@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-11-28T19:54:02+00:00",
+ "gerado_em": "2026-11-29T19:06:04+00:00",
  "fontes": {
   "bcb": {
    "nome": "BCB — Processos administrativos sancionadores (Gepad, API Olinda)",
@@ -24,7 +24,7 @@
    "nivel": "A — divulgação oficial trimestral"
   }
  },
- "sintese": "Nos últimos 12 meses o BCB decidiu 1369 processos sancionadores em 1ª instância, com 1476 decisões por apenado: 1405 multas somando R$ 79.6 milhões (mediana R$ 25 mil), 8 inabilitações e 59 decisões sem penalidade; 149 apenados recorreram. 372 pessoas seguem inabilitadas. A CVM abriu 66 processos sancionadores em 12 meses (178 acusados); 261 seguem em curso, com idade mediana de 21 meses, e os finalizados levaram 32 meses em mediana. Índice mediano de reclamações no ranking do BCB: 70.03 em 2026-3.",
+ "sintese": "Nos últimos 12 meses o BCB decidiu 1368 processos sancionadores em 1ª instância, com 1475 decisões por apenado: 1404 multas somando R$ 79.6 milhões (mediana R$ 25 mil), 8 inabilitações e 59 decisões sem penalidade; 149 apenados recorreram. 375 pessoas seguem inabilitadas. A CVM abriu 66 processos sancionadores em 12 meses (178 acusados); 261 seguem em curso, com idade mediana de 21 meses, e os finalizados levaram 32 meses em mediana. Índice mediano de reclamações no ranking do BCB: 70.03 em 2026-3.",
  "bcb": {
   "disponivel": true,
   "ultima_decisao": "2026-11-27",
@@ -35,36 +35,36 @@
    "apenados_distintos": 11507
   },
   "janela_12m": {
-   "ini": "2025-11-28",
-   "decisoes": 1476,
-   "processos": 1369,
-   "multas_n": 1405,
-   "multas_valor": 79604100.0,
+   "ini": "2025-11-29",
+   "decisoes": 1475,
+   "processos": 1368,
+   "multas_n": 1404,
+   "multas_valor": 79579100.0,
    "multa_mediana": 25000.0,
    "multa_p90": 25000.0,
    "inabilitacoes": 8,
    "sem_penalidade": 59,
    "recursos": 149,
    "pj": 408,
-   "pf": 1068
+   "pf": 1067
   },
   "janela_12m_anterior": {
-   "decisoes": 832,
-   "processos": 660,
-   "multas_n": 698,
-   "multas_valor": 25325383.9,
+   "decisoes": 833,
+   "processos": 661,
+   "multas_n": 699,
+   "multas_valor": 25350383.9,
    "multa_mediana": 25000.0,
    "multa_p90": 25000.0,
    "inabilitacoes": 34,
    "sem_penalidade": 99,
    "recursos": 134,
    "pj": 264,
-   "pf": 568
+   "pf": 569
   },
   "penas_12m": [
    {
     "pena": "MULTA",
-    "n": 1405,
+    "n": 1404,
     "share": 95.19
    },
    {
@@ -91,28 +91,28 @@
   "situacao_12m": [
    {
     "situacao": "MULTA PAGA",
-    "n": 871,
-    "share": 59.01
+    "n": 870,
+    "share": 58.98
    },
    {
     "situacao": "AGUARDANDO PAGAMENTO DA MULTA",
     "n": 151,
-    "share": 10.23
+    "share": 10.24
    },
    {
     "situacao": "MULTA TRANSFERIDA PARA COBRANÇA",
     "n": 150,
-    "share": 10.16
+    "share": 10.17
    },
    {
     "situacao": "AGUARDANDO JULGAMENTO DE RECURSO PELA 2ª INSTÂNCIA",
-    "n": 110,
-    "share": 7.45
+    "n": 118,
+    "share": 8.0
    },
    {
     "situacao": "MULTA VENCIDA E NÃO PAGA",
     "n": 88,
-    "share": 5.96
+    "share": 5.97
    },
    {
     "situacao": "NÃO HOUVE PENALIDADE",
@@ -126,11 +126,6 @@
    },
    {
     "situacao": "AGUARDANDO INÍCIO DO CUMPRIMENTO",
-    "n": 8,
-    "share": 0.54
-   },
-   {
-    "situacao": "AGUARDANDO RETORNO DO PROCESSO AO BC APÓS JULGAMENTO DE 2ª INSTÂNCIA",
     "n": 8,
     "share": 0.54
    },
@@ -183,8 +178,8 @@
    },
    {
     "situacao": "AGUARDANDO JULGAMENTO DE RECURSO PELA 2ª INSTÂNCIA",
-    "n": 111,
-    "share": 0.81
+    "n": 124,
+    "share": 0.9
    },
    {
     "situacao": "MULTA VENCIDA E NÃO PAGA",
@@ -203,8 +198,8 @@
    },
    {
     "situacao": "AGUARDANDO RETORNO DO PROCESSO AO BC APÓS JULGAMENTO DE 2ª INSTÂNCIA",
-    "n": 31,
-    "share": 0.23
+    "n": 18,
+    "share": 0.13
    },
    {
     "situacao": "REGISTRO DE MULTA NÃO DISPONÍVEL",
@@ -832,7 +827,7 @@
    }
   ],
   "inabilitados": {
-   "vigentes": 372,
+   "vigentes": 375,
    "por_prazo": [
     {
      "prazo_anos": 2.0,
@@ -851,12 +846,12 @@
     },
     {
      "prazo_anos": 4.0,
-     "n": 26,
+     "n": 28,
      "encerram_12m": 0
     },
     {
      "prazo_anos": 5.0,
-     "n": 14,
+     "n": 15,
      "encerram_12m": 0
     },
     {
@@ -956,7 +951,7 @@
    "finalizados": 333
   },
   "abertos_12m": {
-   "ini": "2025-11-28",
+   "ini": "2025-11-29",
    "processos": 66,
    "acusados": 178
   },

@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-28T19:53:55+00:00",
+ "gerado_em": "2026-11-29T19:05:57+00:00",
  "aviso": "Plataforma acadêmica e analítica. Nada nesta área constitui recomendação de compra ou venda de valores mobiliários, rating ou aconselhamento de investimento.",
  "piloto": false,
  "universo": "bancos e holdings bancárias listados na B3 (18 companhias validadas em 2026-07; BDRs excluídos — demonstrações fora do padrão CVM DFP)",
@@ -813,6 +813,14 @@
      "lucro": 5137107000.0,
      "lucro_ctrl": 4929600000.0,
      "pl": 89941316000.0
+    },
+    {
+     "period_end": "2026-09-30",
+     "kind": "tri",
+     "stmt": "consolidado",
+     "lucro": 5287293000.0,
+     "lucro_ctrl": 5011447000.0,
+     "pl": 93273088000.0
     }
    ],
    "proventos_por_ano": {
@@ -98993,9 +99001,9 @@
    "stmt": "consolidado",
    "pl_ratio": 14.647763485656974,
    "lpa": 1.3715404416293344,
-   "pvp": 2.606717195820662,
-   "vpa": 7.707011728088575,
-   "pl_base": "2026-06-30",
+   "pvp": 2.5136036563080237,
+   "vpa": 7.9925090614755705,
+   "pl_base": "2026-09-30",
    "roe_cia": 21.901173203442454,
    "dist_exercicio": 5429617987.764324,
    "payout": 33.92246782364576,
