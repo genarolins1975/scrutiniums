@@ -40,10 +40,13 @@ from datetime import date
 MESES = {"janeiro": 1, "fevereiro": 2, "marco": 3, "abril": 4, "maio": 5, "junho": 6, "julho": 7,
          "agosto": 8, "setembro": 9, "outubro": 10, "novembro": 11, "dezembro": 12}
 DATA_PIS_COFINS_FORA = date(2005, 7, 1)
+# Percentual da RTE na classe residencial: marcado nos quadros de 2005 ("( 2,9 % )"); quando a
+# resolução só declara a RTE no artigo (leiaute até 2003), aplica-se o mesmo percentual.
+RTE_B1_PCT = 2.9
 
 _NUM = r"-?\d{1,3}(?:\.\d{3})*,\d{2,5}"
 _RE_ANEXO = re.compile(r"^\s*ANEXO\s*([IVX]+(?:\s*-?\s*[A-Z])?)?\s*$")
-_RE_B1 = re.compile(rf"^\s*B1\s*-?\s*RESIDENCIAL\s*:?\s+({_NUM})\s+({_NUM})\s+({_NUM})\s*$")
+_RE_B1 = re.compile(rf"^\s*B1\s*[-–]?\s*RESIDENCIAL\s*:?\s+({_NUM})(?:\s+({_NUM})\s+({_NUM}))?\s*$")
 _RE_RTE = re.compile(r"\(\s*(\d+,\d+)\s*%\s*\)")
 _RE_CAB = re.compile(r"RESOLU[ÇC][ÃA]O\s+(HOMOLOGAT[ÓO]RIA\s+)?(?:ANEEL\s+)?N\s*[°ºo.]*\s*([\d.]+)\s*,?\s*DE\s+"
                      r"(\d{1,2})\s*[°º]?\s+DE\s+([A-ZÇ]+)\s+DE\s+(\d{4})", re.IGNORECASE)
@@ -78,8 +81,8 @@ def texto_do_pdf(caminho: str) -> str:
 class Quadro:
     anexo: str
     total: float
-    tusd: float
-    te: float
+    tusd: float | None
+    te: float | None
     rte_pct: float | None
     linha: int
 
@@ -89,8 +92,9 @@ class Vigencia:
     anexos: list[str]
     inicio: str | None
     fim: str | None
-    natureza: str  # aplicacao | base_economica | base_sem_vigencia
+    natureza: str  # aplicacao | base_economica | base_sem_vigencia | ...
     trecho: str
+    rte_no_artigo: bool = False
 
 
 @dataclass
@@ -149,7 +153,9 @@ def quadros_b1(texto: str) -> list[Quadro]:
             rte = _num(mr.group(1))
         mb = _RE_B1.match(linha)
         if mb and "BAIXA" not in linha.upper():
-            out.append(Quadro(anexo, _num(mb.group(1)), _num(mb.group(2)), _num(mb.group(3)), rte, i))
+            tusd = _num(mb.group(2)) if mb.group(2) else None
+            te = _num(mb.group(3)) if mb.group(3) else None
+            out.append(Quadro(anexo, _num(mb.group(1)), tusd, te, rte, i))
     return out
 
 
@@ -160,6 +166,12 @@ def _lista_anexos(trecho: str) -> list[str]:
     if not m:
         return []
     return [_norm_anexo(x) for x in re.findall(r"[IVX]+(?:\s*-\s*[A-Z])?", m.group(1))]
+
+
+def _rte_no_artigo(sa: str) -> bool:
+    """Até 2003 a RTE é declarada no inciso ("contemplam a recomposição tarifária
+    extraordinária"), não no cabeçalho do quadro."""
+    return "recomposicao tarifaria extraordinaria" in sa and "nao contemplam" not in sa
 
 
 def vigencias(texto: str) -> list[Vigencia]:
@@ -188,14 +200,14 @@ def vigencias(texto: str) -> list[Vigencia]:
         # Anexo só para o Sistema Isolado (ex.: CEMAT 2005, sem RTE): outro conjunto de consumidores
         if natureza == "aplicacao" and "Sistema Isolado" in artigo and "Interligado" not in artigo:
             natureza = "aplicacao_sistema_isolado"
-        mp = re.search(rf"per[ií]odo de {_DATA}\s+a\s+{_DATA}", f, re.IGNORECASE)
+        mp = re.search(rf"per[ií]odo de {_DATA}\s+(?:a|at[ée])\s+{_DATA}", f, re.IGNORECASE)
         if mp:
             ano_fim = int(mp.group(6))
             fim = _data(mp.group(4), mp.group(5), mp.group(6), None)
             inicio = _data(mp.group(1), mp.group(2), mp.group(3), ano_fim)
             if inicio and fim and inicio > fim and not mp.group(3):
                 inicio = _data(mp.group(1), mp.group(2), str(ano_fim - 1), None)
-            out.append(Vigencia(anexos, inicio, fim, natureza, f.strip()[:400]))
+            out.append(Vigencia(anexos, inicio, fim, natureza, f.strip()[:400], _rte_no_artigo(sa)))
             continue
         ma = re.search(rf"a partir de {_DATA}", f, re.IGNORECASE)
         if ma and "em vigor" in fl:
@@ -225,7 +237,10 @@ def registros_b1(ato: Ato) -> list[dict]:
             v = ato.vigencias[0]
         natureza = v.natureza if v else "indefinido"
         inicio = v.inicio if v else None
-        sem_rte = q.total / (1 + q.rte_pct / 100) if q.rte_pct else q.total
+        rte_pct, rte_origem = q.rte_pct, "quadro" if q.rte_pct else None
+        if rte_pct is None and v is not None and v.rte_no_artigo:
+            rte_pct, rte_origem = RTE_B1_PCT, "artigo"
+        sem_rte = q.total / (1 + rte_pct / 100) if rte_pct else q.total
         pis_cofins = None
         if inicio:
             pis_cofins = date.fromisoformat(inicio) < DATA_PIS_COFINS_FORA
@@ -234,8 +249,8 @@ def registros_b1(ato: Ato) -> list[dict]:
             "distribuidora": ato.distribuidora, "anexo": q.anexo, "natureza": natureza,
             "inicio": inicio, "fim": v.fim if v else None,
             "total_rs_mwh": q.total, "tusd_rs_mwh": q.tusd, "te_rs_mwh": q.te,
-            "rte_pct": q.rte_pct, "total_sem_rte_rs_mwh": round(sem_rte, 2),
-            "pis_cofins_embutidos": pis_cofins, "confere_soma": abs(q.tusd + q.te - q.total) <= 0.02,
+            "rte_pct": rte_pct, "rte_origem": rte_origem, "total_sem_rte_rs_mwh": round(sem_rte, 2),
+            "pis_cofins_embutidos": pis_cofins, "confere_soma": (abs(q.tusd + q.te - q.total) <= 0.02) if q.tusd is not None else None,
             "linha_pdf": q.linha,
         })
     return out

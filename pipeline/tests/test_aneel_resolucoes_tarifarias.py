@@ -1,6 +1,6 @@
 """Leitura das resoluções tarifárias da ANEEL anteriores a 2010 (tarifa B1 residencial).
 
-Fixtures: texto (pdftotext -layout) de oito resoluções do CEDOC baixadas à mão em
+Fixtures: texto (pdftotext -layout) de dez resoluções (2001 a 2010) do CEDOC baixadas à mão em
 30/11/2026, porque o site bloqueia acesso por programa. Os valores esperados foram
 conferidos linha a linha no PDF; a REH 968/2010 confere também com o CSV de dados abertos.
 """
@@ -64,6 +64,23 @@ class TestLeituraB1(unittest.TestCase):
             ("II-A", "aplicacao", "2005-07-01", "2006-04-21", 279.57, 185.22, 94.35, 2.9, False),
             ("III", "base_economica", None, None, 253.97, 168.26, 85.71, None, None),
         ])
+
+    def test_leiaute_ate_2003_valor_unico(self):
+        rs = _registros("res2001159")
+        self.assertEqual([(r["anexo"], r["natureza"], r["inicio"], r["fim"], r["total_rs_mwh"], r["tusd_rs_mwh"],
+                           r["rte_pct"], r["pis_cofins_embutidos"]) for r in rs], [
+            ("I", "aplicacao", "2001-04-22", "2002-04-21", 185.75, None, None, True),
+            ("II", "base_economica", "2002-04-22", None, 185.17, None, None, True),
+        ])
+        self.assertEqual(rs[0]["distribuidora"], "COELBA")
+
+    def test_rte_declarada_no_artigo_2002(self):
+        rs = _registros("res2002176")
+        self.assertEqual((rs[0]["anexo"], rs[0]["inicio"], rs[0]["fim"], rs[0]["total_rs_mwh"]),
+                         ("I", "2002-04-08", "2003-04-07", 238.70))
+        self.assertEqual((rs[0]["rte_pct"], rs[0]["rte_origem"], rs[0]["total_sem_rte_rs_mwh"]), (2.9, "artigo", 231.97))
+        # Anexo II "não contemplam a aludida recomposição": base, sem RTE
+        self.assertEqual((rs[1]["natureza"], rs[1]["rte_pct"], rs[1]["total_rs_mwh"]), ("base_economica", None, 229.10))
 
     def test_forcel_e_cemar_2006(self):
         self.assertEqual([_chave(r) for r in _registros("reh2006366")], [
