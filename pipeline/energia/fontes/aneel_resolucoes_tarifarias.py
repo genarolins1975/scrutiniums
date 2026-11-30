@@ -19,6 +19,10 @@ Classificação de cada anexo, pelos artigos:
 - "base_economica": "somente o reajuste" ou "base de cálculos tarifários subsequentes".
 - "base_sem_vigencia": a resolução homologa a tabela só como base para o processo seguinte
   (ex.: resultado definitivo de revisão, REH 891/2009, LIGHT).
+- "aplicacao_sistema_isolado": tarifa em vigor só para os consumidores do Sistema Isolado
+  (ex.: CEMAT 2005, anexos IV e V, sem RTE); fora da série principal.
+- "apos_fim_rte": tarifa que passa a valer quando terminar o recolhimento da RTE, sem data
+  (ex.: CEMAT 2005, anexo VI); a data sai da resolução seguinte ou da REN 1/2004.
 - "indefinido": nenhum artigo associa o anexo a uma vigência; vai para conferência manual.
 
 Validado contra o CSV de dados abertos na sobreposição: REH 968/2010 (COELCE), anexo I,
@@ -163,19 +167,27 @@ def vigencias(texto: str) -> list[Vigencia]:
     corpo = texto.split("ANEXO", 1)[0]
     corpo = re.sub(r"\s+", " ", corpo)
     frases = re.split(r"(?=\bArt\.?\s*\d+|\b[IVX]+\s*[–-]\s+(?:as|a)\s)", corpo)
-    out = []
+    out, artigo = [], ""
     for f in frases:
+        if re.match(r"Art\.?\s*\d+", f):
+            artigo = f
         if "Anexo" not in f or "TUSD" in f[:200] and "fornecimento" not in f:
             continue
         anexos = _lista_anexos(f)
         if not anexos:
             continue
-        fl = f.lower()
-        if "servirá de base tarifária" in fl or "servira de base tarifaria" in _sem_acento(fl):
+        fl, sa = f.lower(), _sem_acento(f.lower())
+        if "servira de base tarifaria" in sa:
             out.append(Vigencia(anexos, None, None, "base_sem_vigencia", f.strip()[:400]))
             continue
-        natureza = "base_economica" if ("somente o" in fl or "base de cálculos" in fl
-                                        or "base de calculos" in _sem_acento(fl)) else "aplicacao"
+        if "final do recolhimento" in sa and "passarao a vigorar" in sa:
+            # tarifa que só entra quando acabar a RTE, sem data: fica fora da linha do tempo
+            out.append(Vigencia(anexos, None, None, "apos_fim_rte", f.strip()[:400]))
+            continue
+        natureza = "base_economica" if ("somente o" in fl or "base de calculos" in sa) else "aplicacao"
+        # Anexo só para o Sistema Isolado (ex.: CEMAT 2005, sem RTE): outro conjunto de consumidores
+        if natureza == "aplicacao" and "Sistema Isolado" in artigo and "Interligado" not in artigo:
+            natureza = "aplicacao_sistema_isolado"
         mp = re.search(rf"per[ií]odo de {_DATA}\s+a\s+{_DATA}", f, re.IGNORECASE)
         if mp:
             ano_fim = int(mp.group(6))

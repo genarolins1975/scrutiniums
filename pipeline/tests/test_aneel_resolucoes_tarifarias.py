@@ -1,6 +1,6 @@
 """Leitura das resoluções tarifárias da ANEEL anteriores a 2010 (tarifa B1 residencial).
 
-Fixtures: texto (pdftotext -layout) de cinco resoluções do CEDOC baixadas à mão em
+Fixtures: texto (pdftotext -layout) de oito resoluções do CEDOC baixadas à mão em
 30/11/2026, porque o site bloqueia acesso por programa. Os valores esperados foram
 conferidos linha a linha no PDF; a REH 968/2010 confere também com o CSV de dados abertos.
 """
@@ -41,6 +41,30 @@ class TestLeituraB1(unittest.TestCase):
         self.assertEqual(rs[0]["distribuidora"], "COELBA")
         self.assertEqual(rs[1]["total_sem_rte_rs_mwh"], 332.94)
 
+    def test_cemat_2005_sistema_isolado_e_pos_rte(self):
+        rs = _registros("reh2005084")
+        self.assertEqual([(r["anexo"], r["natureza"], r["total_rs_mwh"]) for r in rs], [
+            ("I-A", "aplicacao", 344.98), ("II-A", "aplicacao", 332.62), ("III", "base_economica", 306.05),
+            ("IV", "aplicacao_sistema_isolado", 335.26), ("V", "aplicacao_sistema_isolado", 323.24),
+            ("VI", "apos_fim_rte", 323.24),
+        ])
+        # Conferência independente da RTE: a tarifa do Sistema Isolado (sem RTE) é a do
+        # Interligado dividida por 1,029, com diferença de arredondamento de até 1 centavo.
+        self.assertAlmostEqual(rs[0]["total_sem_rte_rs_mwh"], rs[3]["total_rs_mwh"], delta=0.011)
+        self.assertAlmostEqual(rs[1]["total_sem_rte_rs_mwh"], rs[4]["total_rs_mwh"], delta=0.011)
+
+    def test_cemig_e_cosern_2005(self):
+        self.assertEqual([_chave(r) for r in _registros("reh2005087")], [
+            ("I-A", "aplicacao", "2005-04-08", "2005-06-30", 406.36, 286.45, 119.91, 2.9, True),
+            ("II-A", "aplicacao", "2005-07-01", "2006-04-07", 386.72, 274.37, 112.35, 2.9, False),
+            ("III", "base_economica", None, None, 341.98, 242.63, 99.35, None, None),
+        ])
+        self.assertEqual([_chave(r) for r in _registros("reh2005103")], [
+            ("I-A", "aplicacao", "2005-04-22", "2005-06-30", 298.43, 197.56, 100.87, 2.9, True),
+            ("II-A", "aplicacao", "2005-07-01", "2006-04-21", 279.57, 185.22, 94.35, 2.9, False),
+            ("III", "base_economica", None, None, 253.97, 168.26, 85.71, None, None),
+        ])
+
     def test_forcel_e_cemar_2006(self):
         self.assertEqual([_chave(r) for r in _registros("reh2006366")], [
             ("I", "aplicacao", "2006-08-26", "2007-08-25", 352.69, 255.34, 97.35, None, False),
@@ -58,7 +82,8 @@ class TestLeituraB1(unittest.TestCase):
         self.assertEqual(rs[0]["total_rs_mwh"], 296.20)
 
     def test_soma_tusd_te(self):
-        for nome in ("reh2005107", "reh2006366", "reh2006369", "reh2009891", "reh2010968"):
+        for nome in ("reh2005084", "reh2005087", "reh2005103", "reh2005107", "reh2006366", "reh2006369",
+                     "reh2009891", "reh2010968"):
             for r in _registros(nome):
                 self.assertTrue(r["confere_soma"], (nome, r["anexo"]))
 
