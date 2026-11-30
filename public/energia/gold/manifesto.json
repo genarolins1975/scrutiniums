@@ -5,14 +5,14 @@
  "versao_pipeline": "energia-0.1.0",
  "versao_codigo": "9a86ed34a6e0",
  "disponivel": true,
- "id_publicacao": "b1349e4414f0765e12608bd1cf6db7cc9e8a0d854c05c1550b7d53dd05b2da1f",
+ "id_publicacao": "0ca33c93ab6a3da479ab210edcf28d01e1ea6ce9786b97bc55015c51129d4678",
  "regra_id": "sha256 da lista JSON [caminho, bytes, sha256] de todos os arquivos listados, em ordem de caminho (separadores sem espaço, UTF-8): o mesmo conjunto de bytes tem o mesmo id.",
  "completo": true,
  "fora_do_manifesto": [],
  "repositorio": "https://github.com/genarolins1975/scrutiniums",
  "totais": {
   "arquivos": 291,
-  "bytes": 217187636,
+  "bytes": 217187652,
   "geometrias": 2,
   "golds": 33,
   "series": 231,
@@ -90,8 +90,8 @@
   {
    "caminho": "/energia/gold/conta.json",
    "tipo": "gold",
-   "bytes": 411519,
-   "sha256": "02a1b03a691f2a6790c71213ff36858adf677adb37eeddae5bcb70c0ec78e35f",
+   "bytes": 411522,
+   "sha256": "a381683dbd023bbd841b37aafdedb0adcca19dd7f3aae92c67da63af662a83bb",
    "gerado_em": "2026-09-30T23:56:57Z",
    "disponivel": true
   },
@@ -922,7 +922,7 @@
    "caminho": "/energia/series/conta_b1_resolucoes_linha_do_tempo.csv",
    "tipo": "serie",
    "bytes": 103478,
-   "sha256": "4366780ad502f9a953f96a29ec942c75786f5e7664894ddb6565a76ec0ae82fe",
+   "sha256": "4e16ef131418d894ba34c2ef2852df6153bad97beed2889e9ff8a02ae3177c0f",
    "colunas": [
     "chave",
     "tipo",
@@ -947,8 +947,8 @@
   {
    "caminho": "/energia/series/conta_b1_resolucoes_mensal.csv",
    "tipo": "serie",
-   "bytes": 7208,
-   "sha256": "42bbf1c7d612bfd648ad908bd8e35336fd60b03220336de2af0dfbcc98bdbf2e",
+   "bytes": 7221,
+   "sha256": "b4cd9474e1c596ea1f92a05bff46bd3c34060c884ba162a874679363818f3a4f",
    "colunas": [
     "mes",
     "n",

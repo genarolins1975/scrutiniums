@@ -40,6 +40,14 @@ class TestSerieResolucoes(unittest.TestCase):
             self.assertTrue(x["arquivo"] and x["ato"] and x["pagina_pdf"] and x["linha_na_pagina"], x)
             self.assertGreater(float(x["valor_sem_rte_rs_mwh"]), 0, x)
 
+    def test_ultima_tarifa_com_fim_declarado_tem_a_prorrogacao_presumida(self):
+        # achado da revisão do PR 428: sem sucessora, o teto é o fim declarado mais 12 meses, não o próprio fim
+        for x in _csv("linha_do_tempo.csv"):
+            if not x["ate_exclusivo"] and x["fim_declarado"]:
+                a, m = int(x["fim_declarado"][:4]), int(x["fim_declarado"][5:7]) + 12
+                a, m = a + (m - 1) // 12, (m - 1) % 12 + 1
+                self.assertEqual(x["teto_sem_sucessora"], f"{a:04d}-{m:02d}-{x['fim_declarado'][8:10]}", x)
+
     def test_soma_tusd_te(self):
         self.assertEqual([r["arquivo"] for r in _csv("registros_b1.csv") if r["confere_soma"] == "False"], [])
 

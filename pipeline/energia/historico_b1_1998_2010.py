@@ -110,7 +110,9 @@ def linha_do_tempo() -> tuple[list[dict], list[dict]]:
                            "total_publicado_rs_mwh": r["total_rs_mwh"], "rte_pct": r["rte_pct"],
                            "pis_cofins_embutidos": r["pis_cofins_embutidos"], "ato": r["ato"], "anexo": r["anexo"],
                            "arquivo": r["arquivo"], "pagina_pdf": r["pagina_pdf"], "linha_na_pagina": r["linha_na_pagina"],
-                           "teto_sem_sucessora": "" if prox else (r["fim"] or teto)})
+                           # sem sucessora: com fim declarado, vale a prorrogação presumida de 12 meses; sem fim, 15 meses do início
+                           "teto_sem_sucessora": "" if prox else (_soma_meses(r["fim"], PRORROGACAO_PRESUMIDA_MESES)
+                                                                  if r["fim"] else teto)})
     return linhas, list(sem_id.values())
 
 

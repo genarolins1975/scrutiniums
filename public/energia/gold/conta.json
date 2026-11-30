@@ -4243,99 +4243,99 @@
     ],
     [
      "2004-09",
-     63,
-     288.56,
-     936.57,
      64,
-     8
+     288.29,
+     935.69,
+     65,
+     9
     ],
     [
      "2004-10",
-     63,
-     289.86,
-     936.67,
      64,
-     8
+     289.38,
+     935.12,
+     65,
+     9
     ],
     [
      "2004-11",
-     62,
-     291.54,
-     935.64,
      63,
-     6
+     289.86,
+     930.25,
+     64,
+     7
     ],
     [
      "2004-12",
+     63,
+     295.2,
+     939.31,
+     64,
+     4
+    ],
+    [
+     "2005-01",
      62,
      295.62,
-     940.65,
+     935.22,
+     63,
+     2
+    ],
+    [
+     "2005-02",
+     62,
+     295.62,
+     929.74,
+     63,
+     2
+    ],
+    [
+     "2005-03",
+     62,
+     299.75,
+     937.01,
+     63,
+     2
+    ],
+    [
+     "2005-04",
+     62,
+     300.54,
+     931.38,
      63,
      3
     ],
     [
-     "2005-01",
-     61,
-     296.03,
-     936.52,
-     62,
-     1
-    ],
-    [
-     "2005-02",
-     61,
-     296.03,
-     931.03,
-     62,
-     1
-    ],
-    [
-     "2005-03",
-     61,
-     300.44,
-     939.17,
-     62,
-     1
-    ],
-    [
-     "2005-04",
-     61,
-     300.65,
-     931.72,
-     62,
-     2
-    ],
-    [
      "2005-05",
-     61,
-     302.29,
-     932.23,
      62,
-     1
+     301.49,
+     929.77,
+     63,
+     2
     ],
     [
      "2005-06",
-     61,
-     302.29,
-     932.42,
      62,
-     1
+     301.49,
+     929.96,
+     63,
+     2
     ],
     [
      "2005-07",
-     61,
-     303.85,
-     934.9,
-     53,
-     2
+     62,
+     303.29,
+     933.17,
+     54,
+     3
     ],
     [
      "2005-08",
-     61,
-     303.85,
-     933.31,
-     51,
-     2
+     62,
+     303.07,
+     930.91,
+     52,
+     3
     ],
     [
      "2005-09",
@@ -4739,104 +4739,104 @@
     ],
     [
      "2009-11",
-     62,
-     333.1,
-     845.72,
+     64,
+     331.75,
+     842.29,
      0,
-     4
+     6
     ],
     [
      "2009-12",
-     62,
+     64,
      329.78,
      834.2,
      0,
-     4
+     6
     ],
     [
      "2010-01",
-     61,
-     328.97,
-     825.96,
+     64,
+     329.78,
+     827.99,
      0,
-     4
+     7
     ],
     [
      "2010-02",
-     61,
-     328.97,
-     819.57,
+     64,
+     329.78,
+     821.59,
      0,
-     4
+     7
     ],
     [
      "2010-03",
-     61,
-     328.97,
-     815.33,
+     64,
+     329.78,
+     817.34,
      0,
-     4
+     7
     ],
     [
      "2010-04",
-     60,
+     64,
      329.78,
      812.7,
      0,
-     4
+     8
     ],
     [
      "2010-05",
-     59,
-     328.97,
-     807.24,
+     64,
+     329.78,
+     809.22,
      0,
-     5
+     10
     ],
     [
      "2010-06",
-     59,
-     328.97,
-     807.24,
+     64,
+     329.78,
+     809.22,
      0,
-     5
+     10
     ],
     [
      "2010-07",
-     59,
-     330.59,
-     811.13,
+     64,
+     331.37,
+     813.04,
      0,
-     3
+     8
     ],
     [
      "2010-08",
-     59,
-     330.59,
-     810.81,
+     64,
+     331.37,
+     812.72,
      0,
-     3
+     8
     ],
     [
      "2010-09",
-     59,
-     333.11,
-     813.33,
+     64,
+     333.01,
+     813.09,
      0,
-     2
+     7
     ],
     [
      "2010-10",
-     59,
-     333.11,
-     807.27,
+     64,
+     333.01,
+     807.03,
      0,
-     1
+     6
     ]
    ],
    "universo": "concessionárias de distribuição (as permissionárias, cooperativas que passam a ter tarifa própria sobretudo a partir de 2008, ficam fora antes da emenda)",
-   "cobertura_minima": 51,
-   "n_max": 63,
+   "cobertura_minima": 52,
+   "n_max": 64,
    "emenda": "2010-11",
    "fonte": {
     "orgao": "ANEEL",
@@ -4850,7 +4850,7 @@
     "Tarifa B1 residencial convencional em vigor no dia 1º de cada mês, por distribuidora, contada uma vez; mediana simples.",
     "Valor sem a Recomposição Tarifária Extraordinária (RTE, 2,9% na classe residencial): quando o quadro ou o artigo a inclui, total ÷ 1,029, como na tarifa de aplicação dos dados abertos.",
     "Cada tarifa vale do início até o início da seguinte; depois do fim declarado no ato, por no máximo 12 meses (prorrogação presumida).",
-    "Mediana só nos meses com pelo menos 51 concessionárias com tarifa (80% do maior número mensal, 63)."
+    "Mediana só nos meses com pelo menos 52 concessionárias com tarifa (80% do maior número mensal, 64)."
    ],
    "limitacoes": [
     "Até a transição de 2005 e 2006 a tarifa homologada embutia PIS/PASEP e COFINS; a partir de 1º/07/2005 esses tributos passaram a ser cobrados fora da tarifa, à medida que cada distribuidora teve seu processo. A retirada reduziu a tarifa entre 3,6% e 6,7% nas resoluções lidas (CEMAT, CEMIG, COSERN e COELBA, abril de 2005); nenhum ajuste é aplicado.",
@@ -4861,7 +4861,7 @@
     "tarifas_comparadas": 128,
     "identicas": 123,
     "divergencias": "duas na base de dados abertos (ELETROACRE: PDF 375,45 R$/MWh com diferimento, CSV 413,57; CERR: CSV com TE zero) e três por atos ausentes da coleta (CEMAT REH 1.030/2010; Energisa PB, abril de 2010)",
-    "mediana_nov_2010_resolucoes": 333.11
+    "mediana_nov_2010_resolucoes": 333.37
    },
    "downloads": [
     "/energia/series/conta_b1_resolucoes_mensal.csv",
