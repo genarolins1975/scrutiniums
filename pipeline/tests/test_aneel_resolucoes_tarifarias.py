@@ -1,6 +1,6 @@
 """Leitura das resoluções tarifárias da ANEEL anteriores a 2010 (tarifa B1 residencial).
 
-Fixtures: texto (pdftotext -layout) de dez resoluções (2001 a 2010) do CEDOC baixadas à mão em
+Fixtures: texto (pdftotext -layout) de treze resoluções (1998 a 2010) do CEDOC baixadas à mão em
 30/11/2026, porque o site bloqueia acesso por programa. Os valores esperados foram
 conferidos linha a linha no PDF; a REH 968/2010 confere também com o CSV de dados abertos.
 """
@@ -63,6 +63,26 @@ class TestLeituraB1(unittest.TestCase):
             ("I-A", "aplicacao", "2005-04-22", "2005-06-30", 298.43, 197.56, 100.87, 2.9, True),
             ("II-A", "aplicacao", "2005-07-01", "2006-04-21", 279.57, 185.22, 94.35, 2.9, False),
             ("III", "base_economica", None, None, 253.97, 168.26, 85.71, None, None),
+        ])
+
+    def test_1998_vigencia_pela_publicacao(self):
+        rs = _registros("res1998113")
+        self.assertEqual([(r["anexo"], r["natureza"], r["inicio"], r["inicio_origem"], r["total_rs_mwh"],
+                           r["distribuidora"]) for r in rs],
+                         [("I", "aplicacao", "1998-04-16", "publicacao", 133.02, "CEMIG")])
+
+    def test_1999_dois_anexos_na_mesma_frase(self):
+        rs = _registros("res1999312")
+        self.assertEqual([(r["anexo"], r["natureza"], r["inicio"], r["total_rs_mwh"]) for r in rs],
+                         [("I", "aplicacao", "1999-11-07", 181.65), ("II", "aplicacao", "2000-06-10", 177.66)])
+        self.assertEqual(rs[0]["distribuidora"], "LIGHT")
+
+    def test_2000_ano_sem_preposicao(self):
+        rs = _registros("res2000580")
+        self.assertEqual([(r["anexo"], r["natureza"], r["inicio"], r["fim"], r["total_rs_mwh"]) for r in rs], [
+            ("I", "aplicacao", "2000-12-31", "2001-02-06", 201.19),
+            ("II", "aplicacao", "2001-02-07", "2001-12-30", 204.50),
+            ("III", "base_economica", "2001-12-31", None, 203.65),
         ])
 
     def test_leiaute_ate_2003_valor_unico(self):

@@ -50,7 +50,11 @@ _RE_B1 = re.compile(rf"^\s*B1\s*[-–]?\s*RESIDENCIAL\s*:?\s+({_NUM})(?:\s+({_NU
 _RE_RTE = re.compile(r"\(\s*(\d+,\d+)\s*%\s*\)")
 _RE_CAB = re.compile(r"RESOLU[ÇC][ÃA]O\s+(HOMOLOGAT[ÓO]RIA\s+)?(?:ANEEL\s+)?N\s*[°ºo.]*\s*([\d.]+)\s*,?\s*DE\s+"
                      r"(\d{1,2})\s*[°º]?\s+DE\s+([A-ZÇ]+)\s+DE\s+(\d{4})", re.IGNORECASE)
-_DATA = r"(\d{1,2})\s*[°º]?\s*de\s+([a-zç]+)(?:\s+de\s+(\d{4}))?"
+_DATA = r"(\d{1,2})\s*[°º]?\s*de\s+([a-zç]+)(?:\s+(?:de\s+)?(\d{4}))?"
+
+
+_NAO_SIGLA = {"ANEEL", "TUSD", "TFSEE", "RTE", "DNAEE", "DIJOF", "CEDOC", "PIS", "PASEP", "COFINS", "ICMS",
+              "TUST", "DIT", "FURNAS", "CHESF", "ELETRONORTE", "ELETROSUL"}
 
 
 def _sem_acento(s: str) -> str:
@@ -106,6 +110,8 @@ class Ato:
     distribuidora: str | None
     quadros: list[Quadro] = field(default_factory=list)
     vigencias: list[Vigencia] = field(default_factory=list)
+    publicado_em: str | None = None
+    vigor_na_publicacao: bool = False
 
 
 def _data(dia: str, mes: str, ano: str | None, ano_padrao: int | None) -> str | None:
@@ -136,6 +142,14 @@ def _cabecalho(texto: str) -> tuple[str, int | None, str | None, str, str | None
         mn = re.search(r"referentes? (?:à|a|ao)\s+(.+?)\.?$", ementa)
         if mn:
             sigla = mn.group(1).strip()
+    if not sigla:
+        art1 = re.sub(r"\s+", " ", texto[ini:ini + 4000])
+        art1 = art1[art1.find("Art. 1"):] if "Art. 1" in art1 else ""
+        for fonte in (ementa, art1):
+            ms = [x for x in re.findall(r"\b([A-Z][A-Z0-9]{2,})\b", fonte) if x not in _NAO_SIGLA]
+            if ms:
+                sigla = ms[0]
+                break
     return tipo, numero, data_ato, ementa, sigla
 
 
@@ -185,42 +199,70 @@ def vigencias(texto: str) -> list[Vigencia]:
             artigo = f
         if "Anexo" not in f or "TUSD" in f[:200] and "fornecimento" not in f:
             continue
-        anexos = _lista_anexos(f)
-        if not anexos:
-            continue
-        fl, sa = f.lower(), _sem_acento(f.lower())
-        if "servira de base tarifaria" in sa:
-            out.append(Vigencia(anexos, None, None, "base_sem_vigencia", f.strip()[:400]))
-            continue
-        if "final do recolhimento" in sa and "passarao a vigorar" in sa:
-            # tarifa que só entra quando acabar a RTE, sem data: fica fora da linha do tempo
-            out.append(Vigencia(anexos, None, None, "apos_fim_rte", f.strip()[:400]))
-            continue
-        natureza = "base_economica" if ("somente o" in fl or "base de calculos" in sa) else "aplicacao"
-        # Anexo só para o Sistema Isolado (ex.: CEMAT 2005, sem RTE): outro conjunto de consumidores
-        if natureza == "aplicacao" and "Sistema Isolado" in artigo and "Interligado" not in artigo:
-            natureza = "aplicacao_sistema_isolado"
-        mp = re.search(rf"per[ií]odo de {_DATA}\s+(?:a|at[ée])\s+{_DATA}", f, re.IGNORECASE)
-        if mp:
-            ano_fim = int(mp.group(6))
-            fim = _data(mp.group(4), mp.group(5), mp.group(6), None)
-            inicio = _data(mp.group(1), mp.group(2), mp.group(3), ano_fim)
-            if inicio and fim and inicio > fim and not mp.group(3):
-                inicio = _data(mp.group(1), mp.group(2), str(ano_fim - 1), None)
-            out.append(Vigencia(anexos, inicio, fim, natureza, f.strip()[:400], _rte_no_artigo(sa)))
-            continue
-        ma = re.search(rf"a partir de {_DATA}", f, re.IGNORECASE)
-        if ma and "em vigor" in fl:
-            out.append(Vigencia(anexos, _data(ma.group(1), ma.group(2), ma.group(3), None), None,
-                                natureza, f.strip()[:400]))
-        elif natureza == "base_economica":
-            out.append(Vigencia(anexos, None, None, natureza, f.strip()[:400]))
+        fl_frase = f.lower()
+        sa_frase = _sem_acento(fl_frase)
+        segmentos = [x for x in re.split(r"(?=\b(?:tarifas|as tarifas) d[oa]s? Anexos?\s+[IVX])", f) if x.strip()]
+        if len(segmentos) < 2:
+            segmentos = [f]
+        for seg in segmentos:
+            v = _vigencia_do_trecho(seg, fl_frase, sa_frase, artigo)
+            if v:
+                out.append(v)
     return out
+
+
+def _vigencia_do_trecho(f: str, fl_frase: str, sa_frase: str, artigo: str) -> Vigencia | None:
+    anexos = _lista_anexos(f)
+    if not anexos:
+        return None
+    fl, sa = f.lower(), _sem_acento(f.lower())
+    if "servira de base tarifaria" in sa:
+        return Vigencia(anexos, None, None, "base_sem_vigencia", f.strip()[:400])
+    if "final do recolhimento" in sa and "passarao a vigorar" in sa:
+        # tarifa que só entra quando acabar a RTE, sem data: fica fora da linha do tempo
+        return Vigencia(anexos, None, None, "apos_fim_rte", f.strip()[:400])
+    natureza = "base_economica" if ("somente o" in fl or "base de calculos" in sa
+                                    or "base dos calculos" in sa) else "aplicacao"
+    # Anexo só para o Sistema Isolado (ex.: CEMAT 2005, sem RTE): outro conjunto de consumidores
+    if natureza == "aplicacao" and "Sistema Isolado" in artigo and "Interligado" not in artigo:
+        natureza = "aplicacao_sistema_isolado"
+    mp = re.search(rf"per[ií]odo de {_DATA}\s+(?:a|at[ée])\s+{_DATA}", f, re.IGNORECASE)
+    if mp and mp.group(6):
+        ano_fim = int(mp.group(6))
+        fim = _data(mp.group(4), mp.group(5), mp.group(6), None)
+        inicio = _data(mp.group(1), mp.group(2), mp.group(3), ano_fim)
+        if inicio and fim and inicio > fim and not mp.group(3):
+            inicio = _data(mp.group(1), mp.group(2), str(ano_fim - 1), None)
+        return Vigencia(anexos, inicio, fim, natureza, f.strip()[:400], _rte_no_artigo(sa))
+    ma = re.search(rf"a partir de {_DATA}", f, re.IGNORECASE)
+    if ma and ("em vigor" in fl or "em vigor" in fl_frase or "vigorar" in sa):
+        return Vigencia(anexos, _data(ma.group(1), ma.group(2), ma.group(3), None), None,
+                        natureza, f.strip()[:400], _rte_no_artigo(sa))
+    if natureza == "base_economica":
+        return Vigencia(anexos, None, None, natureza, f.strip()[:400])
+    return None
+
+
+def publicacao(texto: str) -> str | None:
+    """Data da primeira publicação no DOU, lida das notas de rodapé do ato
+    ("Publicado no D.O de 05.11.1999", "nº 72-E, DE 16.04.98")."""
+    datas = []
+    for linha in texto.splitlines():
+        if "D.O" in linha or "DIJOF" in linha or re.search(r"\d+\s*-\s*E\b", linha):
+            for d, m, a in re.findall(r"(\d{2})\.(\d{2})\.(\d{2,4})\b", linha):
+                a = int(a) + (1900 if len(a) == 2 and int(a) > 50 else 2000 if len(a) == 2 else 0)
+                try:
+                    datas.append(date(a, int(m), int(d)).isoformat())
+                except ValueError:
+                    pass
+    return min(datas) if datas else None
 
 
 def le_ato(texto: str) -> Ato:
     tipo, numero, data_ato, ementa, sigla = _cabecalho(texto)
-    return Ato(tipo, numero, data_ato, ementa, sigla, quadros_b1(texto), vigencias(texto))
+    sa = _sem_acento(re.sub(r"\s+", " ", texto.split("ANEXO", 1)[0]).lower())
+    return Ato(tipo, numero, data_ato, ementa, sigla, quadros_b1(texto), vigencias(texto), publicacao(texto),
+               "entra em vigor na data de sua publicacao" in sa)
 
 
 def registros_b1(ato: Ato) -> list[dict]:
@@ -237,6 +279,11 @@ def registros_b1(ato: Ato) -> list[dict]:
             v = ato.vigencias[0]
         natureza = v.natureza if v else "indefinido"
         inicio = v.inicio if v else None
+        inicio_origem = "artigo" if inicio else None
+        if (v is None and not ato.vigencias and len(ato.quadros) == 1 and ato.vigor_na_publicacao
+                and ato.publicado_em):
+            # ato sem vigência própria (ex.: Resolução 113/1998, CEMIG): vale da publicação no DOU
+            natureza, inicio, inicio_origem = "aplicacao", ato.publicado_em, "publicacao"
         rte_pct, rte_origem = q.rte_pct, "quadro" if q.rte_pct else None
         if rte_pct is None and v is not None and v.rte_no_artigo:
             rte_pct, rte_origem = RTE_B1_PCT, "artigo"
@@ -247,7 +294,7 @@ def registros_b1(ato: Ato) -> list[dict]:
         out.append({
             "ato": f"{ato.tipo} {ato.numero}/{(ato.data or '????')[:4]}", "data_ato": ato.data,
             "distribuidora": ato.distribuidora, "anexo": q.anexo, "natureza": natureza,
-            "inicio": inicio, "fim": v.fim if v else None,
+            "inicio": inicio, "inicio_origem": inicio_origem, "fim": v.fim if v else None,
             "total_rs_mwh": q.total, "tusd_rs_mwh": q.tusd, "te_rs_mwh": q.te,
             "rte_pct": rte_pct, "rte_origem": rte_origem, "total_sem_rte_rs_mwh": round(sem_rte, 2),
             "pis_cofins_embutidos": pis_cofins, "confere_soma": (abs(q.tusd + q.te - q.total) <= 0.02) if q.tusd is not None else None,
