@@ -5,17 +5,17 @@
  "versao_pipeline": "energia-0.1.0",
  "versao_codigo": "1042e92016ad",
  "disponivel": true,
- "id_publicacao": "d6ff87a276603455b1369b92346ca655b708965a6a6fdf5cb462b9dc99b0b816",
+ "id_publicacao": "771022936f647a4968d73e0cb687b34de3a1f715632b87c6bebbeea4134dff46",
  "regra_id": "sha256 da lista JSON [caminho, bytes, sha256] de todos os arquivos listados, em ordem de caminho (separadores sem espaço, UTF-8): o mesmo conjunto de bytes tem o mesmo id.",
  "completo": true,
  "fora_do_manifesto": [],
  "repositorio": "https://github.com/genarolins1975/scrutiniums",
  "totais": {
-  "arquivos": 289,
-  "bytes": 216977268,
+  "arquivos": 291,
+  "bytes": 217101486,
   "geometrias": 2,
   "golds": 33,
-  "series": 229,
+  "series": 231,
   "parquets": 25
  },
  "arquivos": [
@@ -42,8 +42,8 @@
   {
    "caminho": "/energia/gold/arquivos.json",
    "tipo": "gold",
-   "bytes": 134729,
-   "sha256": "e68cc3e2a219840cb90d3239b308bed2896e572e68e66f5b8f1cb833ce32f51e",
+   "bytes": 135827,
+   "sha256": "3f3e210598d70eeeff38c99fdb5d67bd968b7da3d65d4714cedbf4c885c717e2",
    "gerado_em": "2026-10-19T17:52:05Z",
    "disponivel": true
   },
@@ -90,8 +90,8 @@
   {
    "caminho": "/energia/gold/conta.json",
    "tipo": "gold",
-   "bytes": 399085,
-   "sha256": "ff27dc2b8ad250c47c38e0933aa8c28d61e726f8bc443f139ef936111dc7190e",
+   "bytes": 411519,
+   "sha256": "02a1b03a691f2a6790c71213ff36858adf677adb37eeddae5bcb70c0ec78e35f",
    "gerado_em": "2026-09-30T23:56:57Z",
    "disponivel": true
   },
@@ -915,6 +915,52 @@
     "N_pesada"
    ],
    "linhas": 1135,
+   "dicionario": true,
+   "parquet": null
+  },
+  {
+   "caminho": "/energia/series/conta_b1_resolucoes_linha_do_tempo.csv",
+   "tipo": "serie",
+   "bytes": 103478,
+   "sha256": "4366780ad502f9a953f96a29ec942c75786f5e7664894ddb6565a76ec0ae82fe",
+   "colunas": [
+    "chave",
+    "tipo",
+    "inicio",
+    "ate_exclusivo",
+    "fim_declarado",
+    "valor_sem_rte_rs_mwh",
+    "total_publicado_rs_mwh",
+    "rte_pct",
+    "pis_cofins_embutidos",
+    "ato",
+    "anexo",
+    "arquivo",
+    "pagina_pdf",
+    "linha_na_pagina",
+    "teto_sem_sucessora"
+   ],
+   "linhas": 924,
+   "dicionario": true,
+   "parquet": null
+  },
+  {
+   "caminho": "/energia/series/conta_b1_resolucoes_mensal.csv",
+   "tipo": "serie",
+   "bytes": 7208,
+   "sha256": "42bbf1c7d612bfd648ad908bd8e35336fd60b03220336de2af0dfbcc98bdbf2e",
+   "colunas": [
+    "mes",
+    "n",
+    "n_concessionarias",
+    "mediana",
+    "mediana_concessionarias",
+    "p25",
+    "p75",
+    "com_pis_cofins_embutidos",
+    "com_prorrogacao_presumida"
+   ],
+   "linhas": 156,
    "dicionario": true,
    "parquet": null
   },

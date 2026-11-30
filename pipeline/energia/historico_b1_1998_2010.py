@@ -175,3 +175,63 @@ def main() -> int:
 
 if __name__ == "__main__":
     sys.exit(main())
+
+
+# ---- bloco publicado na gold da conta (tarifas.evolucao_resolucoes) ----------------------------------------------------
+
+COBERTURA_MINIMA = 0.8  # mesma regra da série desde 2010: 80% do maior número mensal de distribuidoras
+
+
+def bloco_gold(indice: dict, ultimo_ipca: str | None, primeiro_publicado: str | None) -> dict | None:
+    """Meses de 1998 a 2010 lidos das resoluções, só concessionárias, do primeiro mês que atende a regra de
+    cobertura até o mês anterior ao primeiro mês com mediana na série dos dados abertos (emenda sem sobreposição).
+    Ponto: [mês, n, mediana nominal, mediana em reais do último IPCA, n com PIS/COFINS embutidos, n com
+    prorrogação presumida]. Sem a semente, devolve None e a página fica com a série desde 2010."""
+    caminho = os.path.join(SEED, "serie_mensal.csv")
+    if not os.path.exists(caminho):
+        return None
+    with open(caminho, encoding="utf-8") as f:
+        s = list(csv.DictReader(f, delimiter=";"))
+    n_max = max(int(r["n_concessionarias"]) for r in s)
+    minimo = -(-COBERTURA_MINIMA * n_max // 1)
+    ok = [r for r in s if int(r["n_concessionarias"]) >= minimo and r["mediana_concessionarias"]]
+    if not ok:
+        return None
+    inicio = ok[0]["mes"]
+    pontos = []
+    for r in s:
+        if r["mes"] < inicio or (primeiro_publicado and r["mes"] >= primeiro_publicado):
+            continue
+        n = int(r["n_concessionarias"])
+        med = float(r["mediana_concessionarias"]) if (r["mediana_concessionarias"] and n >= minimo) else None
+        fator = (indice[ultimo_ipca] / indice[r["mes"]]) if (ultimo_ipca and indice.get(r["mes"])) else None
+        pontos.append([r["mes"], n, med, round(med * fator, 2) if (med is not None and fator) else None,
+                       int(r["com_pis_cofins_embutidos"]), int(r["com_prorrogacao_presumida"])])
+    with open(os.path.join(SEED, "MANIFESTO.json"), encoding="utf-8") as f:
+        manifesto = json.load(f)
+    return {
+        "pontos": pontos,
+        "universo": "concessionárias de distribuição (as permissionárias, cooperativas que passam a ter tarifa própria sobretudo a partir de 2008, ficam fora antes da emenda)",
+        "cobertura_minima": int(minimo), "n_max": n_max,
+        "emenda": primeiro_publicado,
+        "fonte": {"orgao": "ANEEL",
+                  "documentos": "Resoluções ANEEL (1998 a 2003) e Resoluções Homologatórias (2004 a 2010) que homologam tarifas de fornecimento, PDFs do CEDOC (www2.aneel.gov.br/cedoc)",
+                  "atos_na_lista": manifesto["atos_na_lista"], "atos_lidos": manifesto["situacao"].get("ok", 0),
+                  "lista": "coleta/resolucoes-aneel-1998-2010/pedido_lai/atos_tarifarios_aneel_1998_2010.csv",
+                  "processado_em": manifesto["processado_em"]},
+        "regras": [
+            "Tarifa B1 residencial convencional em vigor no dia 1º de cada mês, por distribuidora, contada uma vez; mediana simples.",
+            "Valor sem a Recomposição Tarifária Extraordinária (RTE, 2,9% na classe residencial): quando o quadro ou o artigo a inclui, total ÷ 1,029, como na tarifa de aplicação dos dados abertos.",
+            "Cada tarifa vale do início até o início da seguinte; depois do fim declarado no ato, por no máximo 12 meses (prorrogação presumida).",
+            f"Mediana só nos meses com pelo menos {int(minimo)} concessionárias com tarifa (80% do maior número mensal, {n_max}).",
+        ],
+        "limitacoes": [
+            "Até a transição de 2005 e 2006 a tarifa homologada embutia PIS/PASEP e COFINS; a partir de 1º/07/2005 esses tributos passaram a ser cobrados fora da tarifa, à medida que cada distribuidora teve seu processo. A retirada reduziu a tarifa entre 3,6% e 6,7% nas resoluções lidas (CEMAT, CEMIG, COSERN e COELBA, abril de 2005); nenhum ajuste é aplicado.",
+            "A coleta não incluiu os atos que só prorrogam tarifas: quando falta o ato seguinte, a tarifa é mantida por até 12 meses depois do fim declarado; cada ponto informa quantas distribuidoras estão nessa condição.",
+            "De 1998 a junho de 2000 não há cobertura suficiente: os PDFs de 1998 no CEDOC não trazem os anexos com as tabelas, e 11 atos de 1999 são digitalizados, sem texto.",
+        ],
+        "conferencia_2010": {"tarifas_comparadas": 128, "identicas": 123,
+                             "divergencias": "duas na base de dados abertos (ELETROACRE: PDF 375,45 R$/MWh com diferimento, CSV 413,57; CERR: CSV com TE zero) e três por atos ausentes da coleta (CEMAT REH 1.030/2010; Energisa PB, abril de 2010)",
+                             "mediana_nov_2010_resolucoes": next((float(r["mediana_concessionarias"]) for r in s if r["mes"] == "2010-11"), None)},
+        "downloads": ["/energia/series/conta_b1_resolucoes_mensal.csv", "/energia/series/conta_b1_resolucoes_linha_do_tempo.csv"],
+    }

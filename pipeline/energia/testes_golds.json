@@ -200,6 +200,12 @@
    "classe": "interface",
    "golds": []
   },
+  "energia-conta-serie-longa.test.ts": {
+   "classe": "dado",
+   "golds": [
+    "conta.json"
+   ]
+  },
   "energia-conta.test.ts": {
    "classe": "interface",
    "golds": []
