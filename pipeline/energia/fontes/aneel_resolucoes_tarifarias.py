@@ -89,6 +89,7 @@ class Quadro:
     te: float | None
     rte_pct: float | None
     linha: int
+    pagina: int = 1
 
 
 @dataclass
@@ -157,19 +158,21 @@ def quadros_b1(texto: str) -> list[Quadro]:
     """Cada linha B1-RESIDENCIAL (não baixa renda) com três valores, com o anexo em que está
     e o percentual de RTE do anexo, quando marcado."""
     out, anexo, rte = [], "UNICO", None
-    for i, linha in enumerate(texto.splitlines(), 1):
-        ma = _RE_ANEXO.match(linha)
-        if ma:
-            anexo, rte = _norm_anexo(ma.group(1)), None
-            continue
-        mr = _RE_RTE.search(linha)
-        if mr and "QUADRO" in linha.upper():
-            rte = _num(mr.group(1))
-        mb = _RE_B1.match(linha)
-        if mb and "BAIXA" not in linha.upper():
-            tusd = _num(mb.group(2)) if mb.group(2) else None
-            te = _num(mb.group(3)) if mb.group(3) else None
-            out.append(Quadro(anexo, _num(mb.group(1)), tusd, te, rte, i))
+    # pdftotext separa as páginas com form feed: página e linha dentro da página dão a origem
+    for pg, pagina in enumerate(texto.split("\f"), 1):
+        for i, linha in enumerate(pagina.split("\n"), 1):
+            ma = _RE_ANEXO.match(linha)
+            if ma:
+                anexo, rte = _norm_anexo(ma.group(1)), None
+                continue
+            mr = _RE_RTE.search(linha)
+            if mr and "QUADRO" in linha.upper():
+                rte = _num(mr.group(1))
+            mb = _RE_B1.match(linha)
+            if mb and "BAIXA" not in linha.upper():
+                tusd = _num(mb.group(2)) if mb.group(2) else None
+                te = _num(mb.group(3)) if mb.group(3) else None
+                out.append(Quadro(anexo, _num(mb.group(1)), tusd, te, rte, i, pg))
     return out
 
 
@@ -298,7 +301,7 @@ def registros_b1(ato: Ato) -> list[dict]:
             "total_rs_mwh": q.total, "tusd_rs_mwh": q.tusd, "te_rs_mwh": q.te,
             "rte_pct": rte_pct, "rte_origem": rte_origem, "total_sem_rte_rs_mwh": round(sem_rte, 2),
             "pis_cofins_embutidos": pis_cofins, "confere_soma": (abs(q.tusd + q.te - q.total) <= 0.02) if q.tusd is not None else None,
-            "linha_pdf": q.linha,
+            "pagina_pdf": q.pagina, "linha_na_pagina": q.linha,
         })
     return out
 
