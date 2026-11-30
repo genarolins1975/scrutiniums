@@ -112,8 +112,8 @@ def explica_e_sai(e: Exception) -> None:
     print("\n")
     if isinstance(e, AcessoNegado):
         print(f"A ANEEL recusou a conexão ({e}).")
-        print("Isso acontece fora do Brasil, em VPN ou em rede corporativa com proxy.")
-        print("Desligue a VPN ou use outra rede e rode de novo: o coletor continua de onde parou.")
+        print("A proteção do site da ANEEL (Cloudflare) bloqueia acesso por programa, inclusive a partir")
+        print("de computadores no Brasil. Não insista: a coleta automática não é possível por este caminho.")
     elif isinstance(e, urllib.error.URLError) and isinstance(e.reason, ssl.SSLCertVerificationError):
         print("O Python desta máquina não reconhece o certificado do site da ANEEL.")
         print("No Mac, abra a pasta Aplicativos > Python 3.x e dê dois cliques em 'Install Certificates.command'.")

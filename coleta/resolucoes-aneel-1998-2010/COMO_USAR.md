@@ -2,7 +2,7 @@
 
 Esta pasta baixa do site da ANEEL as resoluções que fixaram a tarifa residencial (B1) de cada distribuidora entre 1998 e 2010. Com elas, o gráfico "Como a mediana mudou" do painel Conta de luz passa a começar em 1998, e não mais em nov/2010.
 
-A coleta precisa rodar num computador no Brasil, sem VPN: o site da ANEEL recusa conexões de servidores de fora.
+Situação em 30/11/2026: o site da ANEEL bloqueia o acesso por programa (proteção Cloudflare), inclusive a partir de computadores no Brasil. Enquanto o bloqueio durar, a coleta automática não funciona.
 
 ## 1. Antes de começar
 
@@ -41,7 +41,7 @@ Suba os dois para o seu Google Drive e avise no chat o nome dos arquivos. O proc
 
 | Mensagem | O que significa | O que fazer |
 |---|---|---|
-| "A ANEEL recusou a conexão" | O site bloqueou o acesso desta rede | Desligue a VPN ou use outra rede (por exemplo, o roteador do celular) e rode de novo |
+| "A ANEEL recusou a conexão" | A proteção do site da ANEEL (Cloudflare) bloqueia acesso por programa, também a partir do Brasil (constatado em 30/11/2026) | Não insista; a alternativa é o pedido de acesso à informação à ANEEL |
 | "não reconhece o certificado" | Python do Mac sem os certificados instalados | Em Aplicativos > Python 3.x, dê dois cliques em `Install Certificates.command` e rode de novo |
 | "erros de rede seguidos" | Internet instável ou site fora do ar | Espere alguns minutos e rode de novo |
 | "Python 3 não encontrado" | Python não instalado | Veja o passo 1 |
