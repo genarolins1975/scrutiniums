@@ -1,0 +1,233 @@
+"""Leitura das resoluções tarifárias da ANEEL anteriores a 2010 (PDF do CEDOC) para a tarifa
+B1 residencial convencional.
+
+Contexto: o CSV de dados abertos (tarifas homologadas) só cobre vigências desde fev/2010.
+Antes disso a tarifa de cada distribuidora está nas resoluções que homologam reajustes e
+revisões. Este módulo lê o texto dessas resoluções (pdftotext -layout) e devolve, para cada
+quadro com a linha "B1-RESIDENCIAL", o anexo, os valores (total, TUSD, TE em R$/MWh), a
+vigência declarada nos artigos e duas marcas que mudam o conceito do número:
+
+- RTE: até cerca de 2009 a tarifa B1 publicada pode incluir a Recomposição Tarifária
+  Extraordinária (Lei 10.438/2002), em anexo próprio marcado "( 2,9 % )". O valor sem RTE
+  é o total dividido por 1 + percentual.
+- PIS/COFINS: até 30/06/2005 as tarifas homologadas embutiam as alíquotas do PIS/PASEP e
+  da COFINS; a partir de 01/07/2005 o repasse passou a ser feito fora da tarifa, como o
+  ICMS (REH 107/2005, art. 4º e art. 9º, COELBA). O valor anterior não é comparável sem ajuste.
+
+Classificação de cada anexo, pelos artigos:
+- "aplicacao": tarifa em vigor num período (equivale à tarifa de aplicação do CSV).
+- "base_economica": "somente o reajuste" ou "base de cálculos tarifários subsequentes".
+- "base_sem_vigencia": a resolução homologa a tabela só como base para o processo seguinte
+  (ex.: resultado definitivo de revisão, REH 891/2009, LIGHT).
+- "indefinido": nenhum artigo associa o anexo a uma vigência; vai para conferência manual.
+
+Validado contra o CSV de dados abertos na sobreposição: REH 968/2010 (COELCE), anexo I,
+B1 401,99 = TUSD 273,78 + TE 128,21, idêntico ao arquivo da ANEEL.
+"""
+from __future__ import annotations
+
+import re
+import shutil
+import subprocess
+import unicodedata
+from dataclasses import asdict, dataclass, field
+from datetime import date
+
+MESES = {"janeiro": 1, "fevereiro": 2, "marco": 3, "abril": 4, "maio": 5, "junho": 6, "julho": 7,
+         "agosto": 8, "setembro": 9, "outubro": 10, "novembro": 11, "dezembro": 12}
+DATA_PIS_COFINS_FORA = date(2005, 7, 1)
+
+_NUM = r"-?\d{1,3}(?:\.\d{3})*,\d{2,5}"
+_RE_ANEXO = re.compile(r"^\s*ANEXO\s*([IVX]+(?:\s*-?\s*[A-Z])?)?\s*$")
+_RE_B1 = re.compile(rf"^\s*B1\s*-?\s*RESIDENCIAL\s*:?\s+({_NUM})\s+({_NUM})\s+({_NUM})\s*$")
+_RE_RTE = re.compile(r"\(\s*(\d+,\d+)\s*%\s*\)")
+_RE_CAB = re.compile(r"RESOLU[ÇC][ÃA]O\s+(HOMOLOGAT[ÓO]RIA\s+)?(?:ANEEL\s+)?N\s*[°ºo.]*\s*([\d.]+)\s*,?\s*DE\s+"
+                     r"(\d{1,2})\s*[°º]?\s+DE\s+([A-ZÇ]+)\s+DE\s+(\d{4})", re.IGNORECASE)
+_DATA = r"(\d{1,2})\s*[°º]?\s*de\s+([a-zç]+)(?:\s+de\s+(\d{4}))?"
+
+
+def _sem_acento(s: str) -> str:
+    return "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn")
+
+
+def _num(s: str) -> float:
+    return float(s.replace(".", "").replace(",", "."))
+
+
+def _norm_anexo(s: str | None) -> str:
+    if not s:
+        return "UNICO"
+    s = re.sub(r"\s+", "", s.upper()).replace("-", "")
+    m = re.match(r"([IVX]+)([A-Z]?)$", s)
+    return f"{m.group(1)}-{m.group(2)}" if m and m.group(2) else (m.group(1) if m else s)
+
+
+def texto_do_pdf(caminho: str) -> str:
+    """Texto com leiaute preservado; exige o pdftotext (poppler-utils)."""
+    if not shutil.which("pdftotext"):
+        raise RuntimeError("pdftotext não encontrado (pacote poppler-utils)")
+    r = subprocess.run(["pdftotext", "-layout", caminho, "-"], capture_output=True, check=True)
+    return r.stdout.decode("utf-8", errors="replace")
+
+
+@dataclass
+class Quadro:
+    anexo: str
+    total: float
+    tusd: float
+    te: float
+    rte_pct: float | None
+    linha: int
+
+
+@dataclass
+class Vigencia:
+    anexos: list[str]
+    inicio: str | None
+    fim: str | None
+    natureza: str  # aplicacao | base_economica | base_sem_vigencia
+    trecho: str
+
+
+@dataclass
+class Ato:
+    tipo: str            # REH | RES
+    numero: int | None
+    data: str | None
+    ementa: str
+    distribuidora: str | None
+    quadros: list[Quadro] = field(default_factory=list)
+    vigencias: list[Vigencia] = field(default_factory=list)
+
+
+def _data(dia: str, mes: str, ano: str | None, ano_padrao: int | None) -> str | None:
+    m = MESES.get(_sem_acento(mes.lower()))
+    a = int(ano) if ano else ano_padrao
+    if not m or not a:
+        return None
+    return date(a, m, int(dia)).isoformat()
+
+
+def _cabecalho(texto: str) -> tuple[str, int | None, str | None, str, str | None]:
+    m = _RE_CAB.search(texto[:3000])
+    tipo, numero, data_ato = "RES", None, None
+    if m:
+        tipo = "REH" if m.group(1) else "RES"
+        numero = int(m.group(2).replace(".", ""))
+        data_ato = _data(m.group(3), m.group(4), m.group(5), None)
+    ini = m.end() if m else 0
+    fim = texto.find("O DIRETOR", ini)
+    ementa = re.sub(r"\s+", " ", texto[ini:fim if fim > 0 else ini + 800]).strip()
+    for corte in ("Nota Técnica", "Relatório", "Voto"):
+        ementa = ementa.split(corte)[0].strip()
+    sigla = None
+    ms = re.findall(r"[–-]\s*([A-Z][A-Z0-9/]{2,}(?:\s+[A-Z0-9]+)?)\s*\.?\s*$", ementa)
+    if ms:
+        sigla = ms[-1].strip()
+    else:
+        mn = re.search(r"referentes? (?:à|a|ao)\s+(.+?)\.?$", ementa)
+        if mn:
+            sigla = mn.group(1).strip()
+    return tipo, numero, data_ato, ementa, sigla
+
+
+def quadros_b1(texto: str) -> list[Quadro]:
+    """Cada linha B1-RESIDENCIAL (não baixa renda) com três valores, com o anexo em que está
+    e o percentual de RTE do anexo, quando marcado."""
+    out, anexo, rte = [], "UNICO", None
+    for i, linha in enumerate(texto.splitlines(), 1):
+        ma = _RE_ANEXO.match(linha)
+        if ma:
+            anexo, rte = _norm_anexo(ma.group(1)), None
+            continue
+        mr = _RE_RTE.search(linha)
+        if mr and "QUADRO" in linha.upper():
+            rte = _num(mr.group(1))
+        mb = _RE_B1.match(linha)
+        if mb and "BAIXA" not in linha.upper():
+            out.append(Quadro(anexo, _num(mb.group(1)), _num(mb.group(2)), _num(mb.group(3)), rte, i))
+    return out
+
+
+def _lista_anexos(trecho: str) -> list[str]:
+    if re.search(r"\bdo Anexo desta Resolu", trecho):
+        return ["UNICO"]
+    m = re.search(r"Anexos?\s+((?:[IVX]+(?:\s*-\s*[A-Z])?(?:\s*,\s*|\s+e\s+)?)+)", trecho)
+    if not m:
+        return []
+    return [_norm_anexo(x) for x in re.findall(r"[IVX]+(?:\s*-\s*[A-Z])?", m.group(1))]
+
+
+def vigencias(texto: str) -> list[Vigencia]:
+    """Artigos que associam anexos a vigências. Lê frase a frase do dispositivo."""
+    corpo = texto.split("ANEXO", 1)[0]
+    corpo = re.sub(r"\s+", " ", corpo)
+    frases = re.split(r"(?=\bArt\.?\s*\d+|\b[IVX]+\s*[–-]\s+(?:as|a)\s)", corpo)
+    out = []
+    for f in frases:
+        if "Anexo" not in f or "TUSD" in f[:200] and "fornecimento" not in f:
+            continue
+        anexos = _lista_anexos(f)
+        if not anexos:
+            continue
+        fl = f.lower()
+        if "servirá de base tarifária" in fl or "servira de base tarifaria" in _sem_acento(fl):
+            out.append(Vigencia(anexos, None, None, "base_sem_vigencia", f.strip()[:400]))
+            continue
+        natureza = "base_economica" if ("somente o" in fl or "base de cálculos" in fl
+                                        or "base de calculos" in _sem_acento(fl)) else "aplicacao"
+        mp = re.search(rf"per[ií]odo de {_DATA}\s+a\s+{_DATA}", f, re.IGNORECASE)
+        if mp:
+            ano_fim = int(mp.group(6))
+            fim = _data(mp.group(4), mp.group(5), mp.group(6), None)
+            inicio = _data(mp.group(1), mp.group(2), mp.group(3), ano_fim)
+            if inicio and fim and inicio > fim and not mp.group(3):
+                inicio = _data(mp.group(1), mp.group(2), str(ano_fim - 1), None)
+            out.append(Vigencia(anexos, inicio, fim, natureza, f.strip()[:400]))
+            continue
+        ma = re.search(rf"a partir de {_DATA}", f, re.IGNORECASE)
+        if ma and "em vigor" in fl:
+            out.append(Vigencia(anexos, _data(ma.group(1), ma.group(2), ma.group(3), None), None,
+                                natureza, f.strip()[:400]))
+        elif natureza == "base_economica":
+            out.append(Vigencia(anexos, None, None, natureza, f.strip()[:400]))
+    return out
+
+
+def le_ato(texto: str) -> Ato:
+    tipo, numero, data_ato, ementa, sigla = _cabecalho(texto)
+    return Ato(tipo, numero, data_ato, ementa, sigla, quadros_b1(texto), vigencias(texto))
+
+
+def registros_b1(ato: Ato) -> list[dict]:
+    """Uma linha por quadro B1, com a vigência e a natureza do anexo. Valores comparáveis à
+    série desde 2010: sem RTE e, antes de 01/07/2005, marcados como com PIS/COFINS embutidos."""
+    por_anexo: dict[str, Vigencia] = {}
+    for v in ato.vigencias:
+        for a in v.anexos:
+            por_anexo.setdefault(a, v)
+    out = []
+    for q in ato.quadros:
+        v = por_anexo.get(q.anexo)
+        if v is None and q.anexo == "UNICO" and len(ato.vigencias) == 1:
+            v = ato.vigencias[0]
+        natureza = v.natureza if v else "indefinido"
+        inicio = v.inicio if v else None
+        sem_rte = q.total / (1 + q.rte_pct / 100) if q.rte_pct else q.total
+        pis_cofins = None
+        if inicio:
+            pis_cofins = date.fromisoformat(inicio) < DATA_PIS_COFINS_FORA
+        out.append({
+            "ato": f"{ato.tipo} {ato.numero}/{(ato.data or '????')[:4]}", "data_ato": ato.data,
+            "distribuidora": ato.distribuidora, "anexo": q.anexo, "natureza": natureza,
+            "inicio": inicio, "fim": v.fim if v else None,
+            "total_rs_mwh": q.total, "tusd_rs_mwh": q.tusd, "te_rs_mwh": q.te,
+            "rte_pct": q.rte_pct, "total_sem_rte_rs_mwh": round(sem_rte, 2),
+            "pis_cofins_embutidos": pis_cofins, "confere_soma": abs(q.tusd + q.te - q.total) <= 0.02,
+            "linha_pdf": q.linha,
+        })
+    return out
+
+
+def como_dict(ato: Ato) -> dict:
+    return asdict(ato)
