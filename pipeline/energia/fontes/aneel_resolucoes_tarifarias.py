@@ -43,14 +43,19 @@ DATA_PIS_COFINS_FORA = date(2005, 7, 1)
 # Percentual da RTE na classe residencial: marcado nos quadros de 2005 ("( 2,9 % )"); quando a
 # resolução só declara a RTE no artigo (leiaute até 2003), aplica-se o mesmo percentual.
 RTE_B1_PCT = 2.9
+INICIO_NA_PUBLICACAO = "publicacao"
 
 _NUM = r"-?\d{1,3}(?:\.\d{3})*,\d{2,5}"
-_RE_ANEXO = re.compile(r"^\s*ANEXO\s*([IVX]+(?:\s*-?\s*[A-Z])?)?\s*$")
-_RE_B1 = re.compile(rf"^\s*B1\s*[-–]?\s*RESIDENCIAL\s*:?\s+({_NUM})(?:\s+({_NUM})\s+({_NUM}))?\s*$")
+_RE_ANEXO = re.compile(r"(?:^\s*ANEXO\s*$|\bANEXO\s+([IVX]+(?:\s*-?\s*[A-D])?)(?![A-Za-zÀ-ú]))")
+# Rótulo tolerante a erros de reconhecimento de texto em PDFs antigos ("Bl-RESIDENCIAl.")
+_ROT_B1 = r"^\s*B[1lI]\s*[-–]?\s*RESIDENC[I!l]A[Ll]\s*[:.]?"
+_RE_B1 = re.compile(rf"{_ROT_B1}\s+((?:{_NUM}\s*)+)$")
+_RE_B1_SO_ROTULO = re.compile(rf"{_ROT_B1}\s*$")
+_RE_SO_NUMEROS = re.compile(rf"^\s*((?:{_NUM}\s*)+)$")
 _RE_RTE = re.compile(r"\(\s*(\d+,\d+)\s*%\s*\)")
-_RE_CAB = re.compile(r"RESOLU[ÇC][ÃA]O\s+(HOMOLOGAT[ÓO]RIA\s+)?(?:ANEEL\s+)?N\s*[°ºo.]*\s*([\d.]+)\s*,?\s*DE\s+"
+_RE_CAB = re.compile(r"RESOLU[ÇC][ÃA]O\s+(HOMOLOGAT[ÓO]RIA\s+)?(?:ANEEL\s+)?(?:N\s*[°ºo.]*\s*)?([\d.]+)\s*,?\s*DE\s+"
                      r"(\d{1,2})\s*[°º]?\s+DE\s+([A-ZÇ]+)\s+DE\s+(\d{4})", re.IGNORECASE)
-_DATA = r"(\d{1,2})\s*[°º]?\s*de\s+([a-zç]+)(?:\s+(?:de\s+)?(\d{4}))?"
+_DATA = r"(\d{1,2})\s*[°º]?\s*(?:de\s+)?([a-zç]+)(?:\s+(?:de\s+)?(\d{4}))?"
 
 
 _NAO_SIGLA = {"ANEEL", "TUSD", "TFSEE", "RTE", "DNAEE", "DIJOF", "CEDOC", "PIS", "PASEP", "COFINS", "ICMS",
@@ -120,7 +125,10 @@ def _data(dia: str, mes: str, ano: str | None, ano_padrao: int | None) -> str | 
     a = int(ano) if ano else ano_padrao
     if not m or not a:
         return None
-    return date(a, m, int(dia)).isoformat()
+    try:
+        return date(a, m, int(dia)).isoformat()
+    except ValueError:  # data impossível no texto do ato (ex.: "31 de junho"): fica sem data
+        return None
 
 
 def _cabecalho(texto: str) -> tuple[str, int | None, str | None, str, str | None]:
@@ -154,35 +162,61 @@ def _cabecalho(texto: str) -> tuple[str, int | None, str | None, str, str | None
     return tipo, numero, data_ato, ementa, sigla
 
 
+def _decompoe(nums: list[str]) -> tuple[float, float | None, float | None]:
+    """Total (TUSD + TE), TUSD e TE de uma linha B1. Leiautes: 1 valor (até 2003); total, TUSD, TE; total,
+    TUSD, TE de demanda (0,00) e TE de energia (2010); e colunas de demanda zeradas antes de cada valor
+    (2004). Regra: o total é o maior valor que é a soma de outros dois, na ordem em que aparecem."""
+    v = [_num(x) for x in nums]
+    pos = [x for x in v if x != 0]
+    if len(pos) >= 3:
+        for t_i in sorted(range(len(pos)), key=lambda k: -pos[k]):
+            resto = [pos[k] for k in range(len(pos)) if k > t_i]
+            for a in range(len(resto)):
+                for b in range(a + 1, len(resto)):
+                    if abs(resto[a] + resto[b] - pos[t_i]) <= 0.02:
+                        return pos[t_i], resto[a], resto[b]
+        return pos[0], pos[1], pos[-1]  # confere_soma acusa a divergência
+    return (pos[0] if pos else v[0]), None, None
+
+
 def quadros_b1(texto: str) -> list[Quadro]:
     """Cada linha B1-RESIDENCIAL (não baixa renda) com três valores, com o anexo em que está
     e o percentual de RTE do anexo, quando marcado."""
     out, anexo, rte = [], "UNICO", None
     # pdftotext separa as páginas com form feed: página e linha dentro da página dão a origem
     for pg, pagina in enumerate(texto.split("\f"), 1):
-        for i, linha in enumerate(pagina.split("\n"), 1):
-            ma = _RE_ANEXO.match(linha)
+        # "348, 86": espaço espúrio depois da vírgula decimal em alguns PDFs (REH 1054/2010)
+        linhas = [re.sub(r"(\d),\s(\d{2})(?!\d)", r"\1,\2", x) for x in pagina.split("\n")]
+        for i, linha in enumerate(linhas, 1):
+            ma = _RE_ANEXO.search(linha)
             if ma:
                 anexo, rte = _norm_anexo(ma.group(1)), None
                 continue
             mr = _RE_RTE.search(linha)
-            if mr and "QUADRO" in linha.upper():
+            # marca da RTE no cabeçalho do quadro ou sozinha na linha acima dele (CEMIG 2010)
+            if mr and ("QUADRO" in linha.upper() or len(linha.strip()) <= 14):
                 rte = _num(mr.group(1))
             mb = _RE_B1.match(linha)
             if mb and "BAIXA" not in linha.upper():
-                tusd = _num(mb.group(2)) if mb.group(2) else None
-                te = _num(mb.group(3)) if mb.group(3) else None
-                out.append(Quadro(anexo, _num(mb.group(1)), tusd, te, rte, i, pg))
+                total, tusd, te = _decompoe(re.findall(_NUM, mb.group(1)))
+                out.append(Quadro(anexo, total, tusd, te, rte, i, pg))
+            elif _RE_B1_SO_ROTULO.match(linha) and i < len(linhas):
+                # valor quebrado para a linha seguinte (leiaute de 1999)
+                mn = _RE_SO_NUMEROS.match(linhas[i])
+                if mn:
+                    total, tusd, te = _decompoe(re.findall(_NUM, mn.group(1)))
+                    out.append(Quadro(anexo, total, tusd, te, rte, i + 1, pg))
     return out
 
 
 def _lista_anexos(trecho: str) -> list[str]:
-    if re.search(r"\bdo Anexo desta Resolu", trecho):
+    if re.search(r"\bdo Anexo (?:desta|a esta) Resolu", trecho):
         return ["UNICO"]
-    m = re.search(r"Anexos?\s+((?:[IVX]+(?:\s*-\s*[A-Z])?(?:\s*,\s*|\s+e\s+)?)+)", trecho)
+    rom = r"[IVX]+(?:\s*-?\s*[A-D])?(?![A-Za-zÀ-ú])"
+    m = re.search(rf"Anexos?\s+((?:{rom}(?:\s*,\s*|\s+e\s+)?)+)", trecho)
     if not m:
         return []
-    return [_norm_anexo(x) for x in re.findall(r"[IVX]+(?:\s*-\s*[A-Z])?", m.group(1))]
+    return [_norm_anexo(x) for x in re.findall(rom, m.group(1))]
 
 
 def _rte_no_artigo(sa: str) -> bool:
@@ -204,7 +238,9 @@ def vigencias(texto: str) -> list[Vigencia]:
             continue
         fl_frase = f.lower()
         sa_frase = _sem_acento(fl_frase)
-        segmentos = [x for x in re.split(r"(?=\b(?:tarifas|as tarifas) d[oa]s? Anexos?\s+[IVX])", f) if x.strip()]
+        segmentos = [x for x in re.split(
+            r"(?=\b(?:as |os )?(?:tarifas|valores)(?: constantes| contidas| relativas)? d[oa]s? Anexos?\s+[IVX])", f)
+            if x.strip()]
         if len(segmentos) < 2:
             segmentos = [f]
         for seg in segmentos:
@@ -224,20 +260,31 @@ def _vigencia_do_trecho(f: str, fl_frase: str, sa_frase: str, artigo: str) -> Vi
     if "final do recolhimento" in sa and "passarao a vigorar" in sa:
         # tarifa que só entra quando acabar a RTE, sem data: fica fora da linha do tempo
         return Vigencia(anexos, None, None, "apos_fim_rte", f.strip()[:400])
-    natureza = "base_economica" if ("somente o" in fl or "base de calculos" in sa
-                                    or "base dos calculos" in sa) else "aplicacao"
+    natureza = "base_economica" if ("somente o" in fl or re.search(r"base (?:de|dos|para) calculos", sa)
+                                    or "constituirao a base" in sa) else "aplicacao"
     # Anexo só para o Sistema Isolado (ex.: CEMAT 2005, sem RTE): outro conjunto de consumidores
     if natureza == "aplicacao" and "Sistema Isolado" in artigo and "Interligado" not in artigo:
         natureza = "aplicacao_sistema_isolado"
     mp = re.search(rf"per[ií]odo de {_DATA}\s+(?:a|at[ée])\s+{_DATA}", f, re.IGNORECASE)
     if mp and mp.group(6):
+        natureza = "aplicacao" if natureza == "base_economica" else natureza
         ano_fim = int(mp.group(6))
         fim = _data(mp.group(4), mp.group(5), mp.group(6), None)
         inicio = _data(mp.group(1), mp.group(2), mp.group(3), ano_fim)
         if inicio and fim and inicio > fim and not mp.group(3):
             inicio = _data(mp.group(1), mp.group(2), str(ano_fim - 1), None)
         return Vigencia(anexos, inicio, fim, natureza, f.strip()[:400], _rte_no_artigo(sa))
+    if re.search(r"a partir da (?:data da )?publica", sa) and "vigor" in (sa + sa_frase):
+        mf = re.search(rf"(?:vigendo |vigorando )?at[ée] {_DATA}", f, re.IGNORECASE)
+        fim = _data(mf.group(1), mf.group(2), mf.group(3), None) if mf and mf.group(3) else None
+        return Vigencia(anexos, INICIO_NA_PUBLICACAO, fim, natureza, f.strip()[:400], _rte_no_artigo(sa))
     ma = re.search(rf"a partir de {_DATA}", f, re.IGNORECASE)
+    mf = re.search(rf"(?:vigorando|vigendo|vigorar[aã]o?) at[ée] {_DATA}", f, re.IGNORECASE)
+    if ma and mf and mf.group(3) and "vigor" in (fl + fl_frase):
+        # "entram em vigor a partir de D, vigorando até D": período fechado de aplicação (leiaute de 2000)
+        natureza = "aplicacao" if natureza == "base_economica" else natureza
+        return Vigencia(anexos, _data(ma.group(1), ma.group(2), ma.group(3), None),
+                        _data(mf.group(1), mf.group(2), mf.group(3), None), natureza, f.strip()[:400], _rte_no_artigo(sa))
     if ma and ("em vigor" in fl or "em vigor" in fl_frase or "vigorar" in sa):
         return Vigencia(anexos, _data(ma.group(1), ma.group(2), ma.group(3), None), None,
                         natureza, f.strip()[:400], _rte_no_artigo(sa))
@@ -283,7 +330,9 @@ def registros_b1(ato: Ato) -> list[dict]:
         natureza = v.natureza if v else "indefinido"
         inicio = v.inicio if v else None
         inicio_origem = "artigo" if inicio else None
-        if (v is None and not ato.vigencias and len(ato.quadros) == 1 and ato.vigor_na_publicacao
+        if inicio == INICIO_NA_PUBLICACAO:
+            inicio, inicio_origem = ato.publicado_em, "publicacao"
+        if (v is None and not ato.vigencias and len({x.total for x in ato.quadros}) == 1 and ato.vigor_na_publicacao
                 and ato.publicado_em):
             # ato sem vigência própria (ex.: Resolução 113/1998, CEMIG): vale da publicação no DOU
             natureza, inicio, inicio_origem = "aplicacao", ato.publicado_em, "publicacao"

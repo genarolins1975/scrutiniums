@@ -1,0 +1,69 @@
+chave;tipo;cnpj_sucessora_2010;padroes;nota
+AES-SUL;concessionaria;02016440000162;AES[ -]?SUL|Distribuidora Ga[uú]cha de Energia;AES Sul, depois RGE Sul
+AMPLA-CERJ;concessionaria;33050071000158;\bCERJ\b|\bAMPLA\b|Companhia de Eletricidade do Rio de Janeiro;CERJ renomeada Ampla em 2004; hoje Enel RJ
+BANDEIRANTE;concessionaria;02302100000106;BANDEIRANTE|\bEBE\b;Empresa Bandeirante de Energia; hoje EDP SP
+BOA-VISTA;concessionaria;02341470000144;BOA VISTA|\bBVE\b;Boa Vista Energia; hoje Roraima Energia
+BRAGANTINA;concessionaria;60942281000123;BRAGANTINA|Bragatina|\bEEB\b;Empresa Elétrica Bragantina
+CAIUA;concessionaria;07282377000120;CAIU[AÁ];Caiuá; hoje Energisa Sul-Sudeste
+CATAGUAZES;concessionaria;19527639000158;CAT-?LEO|Leopoldina|CFLCL|Cataguazes|\bEMG\b|Energisa Minas Gerais;Cataguazes-Leopoldina, depois Energisa Minas Gerais; hoje Energisa Minas Rio
+CEA;concessionaria;05965546000109;\bCEA\b|Eletricidade do Amap[aá];
+CEAL;concessionaria;12272084000100;\bCEAL\b|Energ[eé]tica de Alagoas;hoje Equatorial Alagoas
+CEAM;concessionaria;02341467000120;\bCEAM\b|Energ[eé]tica do Amazonas;interior do Amazonas; unificada com Manaus Energia em 2008 (Amazonas Energia)
+MANAUS;concessionaria;02341467000120;MANAUS;Manaus Energia; unificada com a CEAM em 2008
+AMAZONAS;concessionaria;02341467000120;ADESA|Amazonas Distribuidora;Amazonas Energia, a partir de 2008
+CEB;concessionaria;07522669000192;\bCEB\b|CEB[ -]DIS|CEB Distribui;hoje Neoenergia Brasília
+CEEE;concessionaria;08467115000100;\bCEEE\b|Estadual de (?:Distribui[cç][aã]o de )?Energia El[eé]trica;
+CELB;concessionaria;08826596000195;\bCELB\b|\bEBO\b|Borborema;hoje Energisa Borborema
+CELESC;concessionaria;08336783000190;CELESC|Centrais El[eé]tricas de Santa Catarina;
+CELG;concessionaria;01543032000104;\bCELG\b|CELG-D;hoje Equatorial Goiás
+CELPA;concessionaria;04895728000180;CELPA|Centrais El[eé]tricas? do Par[aá];hoje Equatorial Pará
+CELPE;concessionaria;10835932000108;CELPE|Energ[eé]tica de Pernambuco;hoje Neoenergia PE
+CELTINS;concessionaria;25086034000171;CELTINS|Estado d[eo] Tocantins;hoje Energisa Tocantins
+CEMAR;concessionaria;06272793000184;CEMAR|Energ[eé]tica do Maranh[aã]o;hoje Equatorial Maranhão
+CEMAT;concessionaria;03467321000199;CEMAT|Matogrossenses;hoje Energisa Mato Grosso
+CEMIG;concessionaria;06981180000116;CEMIG|Energ[eé]tica de Minas Gerais;Cemig até 2004; Cemig Distribuição depois
+CENF;concessionaria;33249046000106;\bCENF\b|\bENF\b|Nova Friburgo;hoje Energisa Nova Friburgo
+CEPISA;concessionaria;06840748000189;CEPISA|Energ[eé]tica do Piau[ií];hoje Equatorial Piauí
+CER-RR;concessionaria;05938444000196;\bCER\b|\bCERR\b|Energ[eé]tica de Roraima;interior de Roraima
+CERON;concessionaria;05914650000166;CERON|Centrais El[eé]tricas de Rond[oô]nia;hoje Energisa Rondônia
+CFLO;concessionaria;77882504000107;\bCFLO\b|\bOESTE\b|For[cç]a e Luz do Oeste;
+CHESP;concessionaria;01377555000110;CHESP|S[aã]o Patr[ií]cio;
+CJE;concessionaria;53859112000169;\bCJE\b|JAGUARI;Companhia Jaguari de Energia
+CLFM;concessionaria;52503802000118;\bCLFM\b|MOCOCA;Companhia Luz e Força de Mococa
+CLFSC;concessionaria;61116265000144;CLFSC|EFLSC|SANTA CRUZ;Companhia Luz e Força Santa Cruz
+CNEE;concessionaria;61416244000144;\bCNEE\b|\bNACIONAL\b|Nacional de Energia El[eé]trica;
+COCEL;concessionaria;75805895000130;COCEL|Campolarguense;
+COELBA;concessionaria;15139629000194;COELBA|Eletricidade do Estado da Bahia;
+COELCE;concessionaria;07047251000170;COELCE|Energ[eé]tica do Cear[aá];hoje Enel CE
+COPEL;concessionaria;04368898000106;COPEL|Paranaense de Energia;
+COSERN;concessionaria;08324196000181;COSERN|Rio Grande do Norte;
+CPEE;concessionaria;61015582000174;\bCPEE\b|Paulista de Energia El[eé]trica;Companhia Paulista de Energia Elétrica; sucessora presumida: Companhia Leste Paulista de Energia (não confirmado)
+CPFL-PAULISTA;concessionaria;33050196000188;CPFL(?! ?[-]?PIRATININGA| ?Piratininga| Sul| SUL)|Paulista de For[cç]a e Luz;
+CPFL-PIRATININGA;concessionaria;04172213000151;PIRATININGA;
+CSPE;concessionaria;60855608000120;\bCSPE\b|Sul Paulista;
+DEMEI;concessionaria;95289500000100;DEMEI|Municipal de Energia de Iju[ií];
+DME-PC;concessionaria;23664303000104;\bDME\b|DME-?PC|DMEPC|Po[cç]os de Caldas;
+EDEVP;concessionaria;07297359000111;EDEVP|\bEEVP\b|Vale Paranapanema|PARANAPANEMA;
+EFLJC;concessionaria;86301124000122;EFLJC|JO[AÃ]O CESA;
+EFLUL;concessionaria;86531175000140;EFLUL|URUSSANGA;
+ELEKTRO;concessionaria;02328280000197;ELEKTRO;
+ELETROACRE;concessionaria;04065033000170;ELETROACRE|Eletricidade do Acre;hoje Energisa Acre
+ELETROCAR;concessionaria;88446034000155;ELETROCAR|Carazinho;
+ELETROPAULO;concessionaria;61695227000193;ELETROPAULO|Eletricidade de S[aã]o Paulo;
+ELFSM;concessionaria;27485069000109;ELFSM|SANTA MARIA;
+ENERGIPE;concessionaria;13017462000163;ENERGIPE|\bESE\b|Energ[eé]tica de Sergipe|Energisa Sergipe;hoje Energisa Sergipe
+ENERSUL;concessionaria;15413826000150;ENERSUL|Mato Grosso do Sul;hoje Energisa Mato Grosso do Sul
+ESCELSA;concessionaria;28152650000171;ESCELSA|Esp[ií]rito Santo;hoje EDP ES
+FORCEL;concessionaria;79850574000109;FORCEL|Coronel Vivida;
+HIDROPAN;concessionaria;91982348000187;HIDROPAN|Panambi;
+IGUACU;concessionaria;;IENERGIA|IGUA[CÇ]U;Iguaçu Distribuidora de Energia Elétrica; sem correspondente na série desde 2010
+LIGHT;concessionaria;60444437000146;\bLIGHT\b|Light Servi[cç]os;
+MUXFELDT;concessionaria;97578090000134;MUX;
+RGE;concessionaria;02016439000138;\bRGE\b|Rio Grande Energia;
+SAELPA;concessionaria;09095183000140;SAELPA|ENERGISA PB|Energisa Para[ií]ba|Energia El[eé]trica da Para[ií]ba;hoje Energisa Paraíba
+SULGIPE;concessionaria;13255658000196;SULGIPE|Sul Sergipana;
+UHENPAL;concessionaria;89889604000144;UHENPAL|Nova Palma;
+XANXERE;concessionaria;;XANXER[EÊ];Hidrelétrica Xanxerê; sem correspondente na série desde 2010
+CEDRAP;permissionaria;60196987000193;CEDRAP;
+CEDRI;permissionaria;50105865000190;CEDRI;
+NAO-DISTRIBUIDORA;nao_distribuidora;;CDSA|Cachoeira Dourada|\bEST\b|Sobra Tempor[aá]ria|PUTINGA|CASTELO|\bCBA\b|Brasileira de Alum[ií]nio|JARI|JARCEL|EVRECY;geração, autoprodutor, prefeitura ou holding: fora do universo

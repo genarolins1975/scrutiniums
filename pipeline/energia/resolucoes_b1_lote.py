@@ -35,7 +35,7 @@ LISTA = os.path.join(RAIZ, "coleta", "resolucoes-aneel-1998-2010", "pedido_lai",
 SAIDA = os.path.join(RAIZ, "pipeline", "energia", "seed", "aneel_resolucoes_b1")
 MIN_CARACTERES = 400  # abaixo disso o PDF não tem camada de texto (digitalizado)
 
-CAMPOS = ["arquivo", "sha256", "ato", "data_ato", "publicado_em", "distribuidora_lista", "distribuidora_ato", "anexo",
+CAMPOS = ["arquivo", "sha256", "ato", "data_ato", "ementa_pdf", "publicado_em", "distribuidora_lista", "distribuidora_ato", "anexo",
           "natureza", "inicio", "inicio_origem", "fim", "total_rs_mwh", "tusd_rs_mwh", "te_rs_mwh", "rte_pct",
           "rte_origem", "total_sem_rte_rs_mwh", "pis_cofins_embutidos", "confere_soma", "pagina_pdf",
           "linha_na_pagina"]
@@ -51,7 +51,7 @@ def sha256(caminho: str) -> str:
     return h.hexdigest()
 
 
-def processa(pasta: str, saida: str) -> dict:
+def processa(pasta: str, saida: str, cache_txt: str | None = None) -> dict:
     with open(LISTA, encoding="utf-8-sig") as f:
         lista = list(csv.DictReader(f, delimiter=";"))
     registros, diag = [], []
@@ -68,19 +68,32 @@ def processa(pasta: str, saida: str) -> dict:
             if f.read(4) != b"%PDF":
                 diag.append({**base, "situacao": "nao_pdf"})
                 continue
-        texto = R.texto_do_pdf(caminho)
+        cache = os.path.join(cache_txt, arq[:-4] + ".txt") if cache_txt else None
+        if cache and os.path.exists(cache):
+            with open(cache, encoding="utf-8") as f:
+                texto = f.read()
+        else:
+            texto = R.texto_do_pdf(caminho)
         paginas = texto.count("\f") + 1
         if len(texto.strip()) < MIN_CARACTERES:
             diag.append({**base, "situacao": "digitalizado", "paginas_texto": paginas,
                          "observacao": "sem camada de texto: transcrição visual"})
             continue
-        ato = R.le_ato(texto)
-        regs = R.registros_b1(ato)
+        try:
+            ato = R.le_ato(texto)
+            regs = R.registros_b1(ato)
+        except Exception as e:  # noqa: BLE001 (registrado no diagnóstico, sem número inventado)
+            diag.append({**base, "situacao": "erro_leitura", "paginas_texto": paginas,
+                         "observacao": f"{type(e).__name__}: {e}"[:200]})
+            continue
         h = sha256(caminho)
         for r in regs:
-            registros.append({"arquivo": arq, "sha256": h, "ato": r["ato"], "data_ato": r["data_ato"],
+            # identificação do ato pela lista (o cabeçalho do PDF pode citar outro ato)
+            rotulo = f"{'REH' if item['tipo_ato'].startswith('Resolução Homologatória') else 'RES'} {int(item['numero'])}/{item['ano']}"
+            registros.append({"arquivo": arq, "sha256": h, "ato": rotulo, "data_ato": r["data_ato"] or item["data"],
+                              "ementa_pdf": ato.ementa[:300],
                               "publicado_em": ato.publicado_em, "distribuidora_lista": base["distribuidora_lista"],
-                              "distribuidora_ato": r["distribuidora"], **{k: r[k] for k in CAMPOS[7:]}})
+                              "distribuidora_ato": r["distribuidora"], **{k: r[k] for k in CAMPOS[8:]}})
         nat = Counter(r["natureza"] for r in regs)
         n_apl = nat["aplicacao"]
         n_base = nat["base_economica"] + nat["base_sem_vigencia"]
@@ -115,8 +128,9 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--pdf", required=True, help="pasta com os PDFs no nome original do CEDOC")
     ap.add_argument("--saida", default=SAIDA)
+    ap.add_argument("--cache-txt", help="pasta com o texto já extraído (pdftotext -layout), um .txt por PDF")
     a = ap.parse_args()
-    print(json.dumps(processa(a.pdf, a.saida), ensure_ascii=False, indent=2))
+    print(json.dumps(processa(a.pdf, a.saida, a.cache_txt), ensure_ascii=False, indent=2))
     return 0
 
 
