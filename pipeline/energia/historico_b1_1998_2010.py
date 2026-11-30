@@ -153,11 +153,9 @@ def serie(linhas: list[dict]) -> list[dict]:
     return out
 
 
-def grava(nome: str, linhas: list[dict]) -> None:
-    if not linhas:
-        return
+def grava(nome: str, linhas: list[dict], campos: list[str] | None = None) -> None:
     with open(os.path.join(SEED, nome), "w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=list(linhas[0]), delimiter=";")
+        w = csv.DictWriter(f, fieldnames=campos or list(linhas[0]), delimiter=";")
         w.writeheader()
         w.writerows(linhas)
 
@@ -167,7 +165,8 @@ def main() -> int:
     s = serie(linhas)
     grava("linha_do_tempo.csv", sorted(linhas, key=lambda x: (x["chave"], x["inicio"])))
     grava("serie_mensal.csv", s)
-    grava("distribuidoras_sem_identificacao.csv", sem_id)
+    grava("distribuidoras_sem_identificacao.csv", sem_id,
+          ["arquivo", "ato", "distribuidora_lista", "distribuidora_ato", "ementa"])
     print(json.dumps({"distribuidoras": len({x["chave"] for x in linhas}),
                       "concessionarias": len({x["chave"] for x in linhas if x["tipo"] == "concessionaria"}),
                       "vigencias": len(linhas), "atos_sem_identificacao": len(sem_id)}, ensure_ascii=False))

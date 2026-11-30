@@ -31,7 +31,9 @@ class TestSerieResolucoes(unittest.TestCase):
         s = {r["mes"]: r for r in _csv("serie_mensal.csv")}
         with open(GOLD, encoding="utf-8") as f:
             ev = {r[0]: r for r in json.load(f)["tarifas"]["evolucao"]}
-        self.assertEqual(float(s["2010-11"]["mediana_concessionarias"]), ev["2010-11"][2])
+        # conjuntos diferentes (só concessionárias, lidas das resoluções, contra todas as distribuidoras do CSV):
+        # o degrau na emenda tem de ficar abaixo de 1%
+        self.assertLess(abs(float(s["2010-11"]["mediana_concessionarias"]) / ev["2010-11"][2] - 1), 0.01)
 
     def test_cada_vigencia_rastreavel(self):
         for x in _csv("linha_do_tempo.csv"):
