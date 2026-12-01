@@ -437,6 +437,8 @@ export type ContaGold = Cabecalho & {
     historico_url: string;
     proveniencia: Proveniencia;
     proveniencia_evolucao: Proveniencia;
+    /** Série de 1998 a 2010 lida das resoluções da ANEEL (só concessionárias), emendada antes do primeiro mês com mediana nos dados abertos. */
+    evolucao_resolucoes?: EvolucaoResolucoes | null;
     evidencia_mediana: Evidencia;
   };
   composicao: Composicao;
@@ -549,4 +551,21 @@ export type HistoricoB1 = {
       incorporada_por: { cnpj: string; ato: string; data: string } | null;
     }
   >;
+};
+
+/** [mês, n de concessionárias com tarifa, mediana nominal, mediana em reais do último IPCA, n com PIS/COFINS embutidos, n com prorrogação presumida] */
+export type PontoResolucoes = [string, number, number | null, number | null, number, number];
+
+export type EvolucaoResolucoes = {
+  pontos: PontoResolucoes[];
+  universo: string;
+  cobertura_minima: number;
+  n_max: number;
+  /** Primeiro mês com mediana na série dos dados abertos (AAAA-MM): a série das resoluções para no mês anterior. */
+  emenda: string | null;
+  fonte: { orgao: string; documentos: string; atos_na_lista: number; atos_lidos: number; lista: string; processado_em: string };
+  regras: string[];
+  limitacoes: string[];
+  conferencia_2010: { tarifas_comparadas: number; identicas: number; divergencias: string; mediana_nov_2010_resolucoes: number | null };
+  downloads: string[];
 };

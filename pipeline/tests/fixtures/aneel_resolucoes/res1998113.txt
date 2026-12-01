@@ -1,0 +1,231 @@
+                  AGÊNCIA NACIONAL DE ENERGIA ELÉTRICA – ANEEL
+
+
+                      RESOLUÇÃO Nº 113, DE 15 DE ABRIL DE 1998 (*)
+
+
+            O DIRETOR-GERAL DA AGÊNCIA NACIONAL DE ENERGIA ELÉTRICA -
+ANEEL, no uso de suas atribuições regimentais, de acordo com Deliberação da Diretoria, e tendo
+em vista o disposto no inciso X do art. 4º do Anexo I do Decreto Nº 2.335, de 06 de outubro de
+1997, no art. 70 da Lei nº 9.069, de 29 de junho de 1995 e na Portaria Interministerial nº 82,
+de.14.de abril de 1998, na quinta subcláusula da Cláusula Sétima dos Contratos de Concessão nºs
+02, 03, 04 e 05/97, firmado entre a COMPANHIA ENERGÉTICA DE MINAS GERAIS - CEMIG
+e a União, em 10 de julho de 1997, resolve :
+
+             Art. 1º Homologar, de acordo com o disposto na Portaria DNAEE Nº 478, de 28 de
+maio de 1993, as tarifas constantes do Anexo I desta Resolução, para os fornecimentos de energia
+elétrica efetuados a consumidores finais pela Companhia Energética de Minas Gerais - CEMIG.
+
+           Art. 2º Homologar as tarifas constantes do Anexo II desta Resolução, para fins de
+faturamento de suprimento de energia elétrica realizados pela CEMIG a outros concessionários.
+
+            Art. 3º Esta Resolução entra em vigor na data de sua publicação.
+
+
+                                 JOSÉ MÁRIO MIRANDA ABDO
+
+
+
+(*) N. da DIJOF: Republicada por ter saído com incorreção, no nº 72-E, DE 16.04.98, Seção I, pág.
+11.
+
+Este texto não substitui o republicado no D.O. de 17.04.1998, seção 1, p. 5, v. 136, n. 73-E.
+                                    ANEXO I
+
+CEMIG                                                   QUADRO A
+                             TARIFA CONVENCIONAL
+                                       DEMANDA     CONSUMO
+                    SUBGRUPO            (R$/kW)    (R$/MWh)
+  A2 (88 a 138 kV)                       12,05       30,34
+  A3 (69 kV)                             12,99       32,70
+  A3a (30 kV a 44                         4,50       66,00
+kV)
+  A4 (2,3 kV a 25                         4,67       68,44
+kV)
+  AS (Subterrâneo)                        6,90       71,62
+  B1-RESIDENCIAL:                                   133,02
+  B1-RESIDENCIAL BAIXA
+RENDA:
+     Consumo mensal até 30 kWh                       46,56
+     Consumo mensal de 31 a 100                      79,81
+kWh
+     Consumo mensal de 101 a                        119,72
+180 kWh
+  B2-RURAL                                           77,85
+  B2-COOPERATIVA DE                                  55,00
+ELETRIFICAÇÃO RURAL
+  B2-SERVIÇO DE                                      71,57
+IRRIGAÇÃO
+  B3-DEMAIS CLASSES                                 124,19
+  B4-ILUMINAÇÃO PÚBLICA:
+     B4a - Rede de Distribuição                      63,99
+     B4b - Bulbo da Lâmpada                          70,23
+     B4c - Nível de IP acima do                     104,04
+Padrão
+
+  CEMIG                                                 QUADRO B
+                     TARIFA HORO-SAZONAL AZUL
+     SEGMENTO HORÁRIO                     DEMANDA (R$/kW)
+          SUBGRUPO                    PONTA      FORA DE PONTA
+ A1 (230 kV ou mais)                    7,07           1,48
+ A2 (88 a 138 kV)                       7,60           1,75
+ A3 (69 kV)                            10,20           2,79
+A3a (30 a                              11,91           3,98
+44 kV)
+ A4 (2,3                               12,35           4,12
+a 25 kV)
+ AS (Subterrâneo)                      12,93           6,32
+
+                                                                   2
+CEMIG                                                 QUADRO C
+                  TARIFA HORO-SAZONAL AZUL
+   SEGMENTO                   CONSUMO (R$/MWh)
+    SAZONAL
+                      PONTA               FORA DE PONTA
+   SUBGRUPO       SECA ÚMIDA      SECA           ÚMIDA
+A1                40,25   35,20   28,48            24,20
+A2                42,64   39,78   30,56            28,02
+A3                48,32   42,83   33,29            28,73
+A3a               78,13   72,32   37,16            32,85
+A4                81,01   74,98   38,52            34,04
+AS (Sub)          84,79   78,47   40,31            35,63
+
+CEMIG                                                   QUADRO D
+           TARIFA DE ULTRAPASSAGEM - HORO-SAZONAL AZUL
+    SEGMENTO HORO-SAZONAL               DEMANDA (R$/kW)
+                                 PONTA       FORA DE PONTA
+             SUBGRUPO           SECA OU      SECA OU ÚMIDA
+                                 ÚMIDA
+ A1 (230 kV ou                    26,21            5,51
+mais)
+ A2 (88 a 138 kV)                 28,15            6,43
+ A3 (69                           37,80           10,33
+kV)
+ A3a (30 a                        40,08           13,35
+44 kV)
+ A4 (2,3                          37,06           12,35
+a 25 kV)
+ AS (Subterrâneo)                 38,78           18,94
+
+CEMIG                                                 QUADRO E
+                     TARIFA HORO-SAZONAL VERDE
+                 SUBGRUPO                  DEMANDA (R$/kW)
+A3a (30 kV a 44 kV)                             3,98
+A4 (2,3 kV a 25 kV)                             4,12
+AS (Subterrâneo)                                6,32
+
+
+
+
+                                                                   3
+CEMIG                                                   QUADRO F
+   SEGMENTO               TARIFA HORO-SAZONAL VERDE
+     HORO-
+    SAZONAL
+                                CONSUMO (R$/MWh)
+                       PONTA             FORA DE PONTA
+   SUBGRUPO       SECA     ÚMIDA SECA            ÚMIDA
+A3a               353,61   347,82  37,16          32,85
+A4                366,59   360,58  38,52          34,04
+AS (Sub)          383,64   377,35  40,31          35,63
+
+
+CEMIG                                                  QUADRO G
+           TARIFA DE ULTRAPASSAGEM – HORO-SAZONAL VERDE
+                SUBGRUPO                   DEMANDA (R$/kW)
+                                        PERÍODO SECO OU ÚMIDO
+ A3a (30 a                                       13,35
+44 kV)
+ A4 (2,3                                         12,35
+a 25 kV)
+ AS (Subterrâneo)                                18,94
+
+CEMIG                                                   QUADRO H
+                         TARIFA DE ETST
+              SUBGRUPO                    CONSUMO (R$/MWh)
+ A1 e                                          10,42
+A2
+ A3                                             11,79
+ A3a                                            12,44
+ A4 e                                           12,17
+AS
+
+
+
+
+                                                                   4
+CEMIG                                                      QUADRO I
+                 TARIFA DE EMERGÊNCIA – AUTOPRODUTOR
+               SUBGRUPO            DEMAND        CONSUMO
+                                       A
+                                   (R$/kW.A       (R$/MWh)
+                                      NO)
+ A2 (88 a 138 kV)                    28,89          126,90
+HORO-SAZONAL AZUL
+ A3 (69 kV)                          29,62          178,37
+HORO-SAZONAL
+AZUL
+ A3a (30 a 44 kV)                    33,55          186,78
+HORO-SAZONAL AZUL
+ A3a (30 a 44 kV)                     8,38          186,78
+HORO-SAZONAL VERDE
+ A4 (2,3 a 25 kV)                    31,03          172,71
+HORO-SAZONAL AZUL
+ A4 (2,3 a 25 kV)                     7,76          172,71
+HORO-SAZONAL VERDE
+
+
+CEMIG                                                      QUADRO J
+                  DESCONTOS PERCENTUAIS
+  UNIDADE CONSUMIDORA        DEMAND             CONSUMO
+                                 A
+ RURAL - GRUPO A               10,00               10,00
+ COOPERATIVAS -                50,00               50,00
+GRUPO A
+ ÁGUA, ESGOTO E                15,00               15,00
+SANEAMENTO - GRUPO A
+ ÁGUA, ESGOTO E                 ......             15,00
+SANEAMENTO - GRUPO B
+
+
+ TARIF     COMPONENTES DAS TARIFAS              MONÔMIA
+  AS                BINÔMIAS
+           ENERGIA          DEMANDA           CONVENCIONAL
+          (R$/MWh)          (R$/kW.mês)
+       PO FOR PON PON FOR PONTA                  R$/MWh
+       NT A DE TA       TA A DE COMPL
+        A PON COM             PON EMENT
+             TA PLE            TA     AR
+                  MEN
+                  TAR
+RESIDE 412, 62,02 109,6 1,44 0,05    0,20         133,02
+NCIAL 62            4
+INDUS 237, 76,24        4,41 2,79                 124,19
+TRIAL 19
+COME 237, 76,24         4,41 2,79                 124,19
+RCIAL 19
+                                                                      5
+                         ANEXO II
+
+SUPRIDOR: CEMIG
+SUPRIDO: COELBA;
+          CATAGUAZES;
+          DMEPC;
+          BRAGANTINA;
+          MOCOCA.
+ TENSÃO    MODALIDADE    DEMANDA    ENERGIA
+    kV                     R$/kW     R$/MWh
+   >= 69     PRÓPRIO        6,83      20,01
+   < 69                     7,50      21,00
+
+SUPRIDOR : CEMIG
+SUPRIDO : FURNAS
+ TENSÃO     MODALIDADE   DEMANDA    ENERGIA
+    kV                     R$/kW     R$/MWh
+ 230 a 500    PRÓPRIO       2,33      30,12
+
+
+
+
+                                              6
+

@@ -1,0 +1,24 @@
+{
+  "processado_em": "2026-11-30T22:27:21Z",
+  "lista": "coleta/resolucoes-aneel-1998-2010/pedido_lai/atos_tarifarios_aneel_1998_2010.csv",
+  "lista_sha256": "c72a0f2f96925b7dad21c692f3b3c9627e7a91eaeff4fecddea1b406a58055cb",
+  "atos_na_lista": 1095,
+  "situacao": {
+    "sem_quadro_b1": 34,
+    "ok": 883,
+    "sem_vigencia": 18,
+    "digitalizado": 11,
+    "so_base": 149
+  },
+  "registros_b1": 2019,
+  "registros_por_natureza": {
+    "aplicacao": 994,
+    "indefinido": 192,
+    "base_economica": 705,
+    "aplicacao_sistema_isolado": 13,
+    "base_sem_vigencia": 97,
+    "apos_fim_rte": 18
+  },
+  "soma_tusd_te_divergente": 0,
+  "fonte": "Resoluções ANEEL (1998 a 2003) e Resoluções Homologatórias (2004 a 2010), PDFs do CEDOC"
+}

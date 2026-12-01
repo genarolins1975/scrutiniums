@@ -1,0 +1,326 @@
+                         AGÊNCIA NACIONAL DE ENERGIA ELÉTRICA - ANEEL
+
+                           RESOLUÇÃO Nº 312, DE 4 DE NOVEMBRO DE 1999
+
+                                                               Homologa as Tarifas de Fornecimento e Suprimento
+                                                               de Energia Elétrica para a LIGHT – Serviços de
+                                                               Eletricidade S/A.
+
+
+            (*) O DIRETOR-GERAL DA AGÊNCIA NACIONAL DE ENERGIA ELÉTRICA -
+ANEEL, no uso de suas atribuições regimentais, de acordo com deliberação da Diretoria, tendo em vista
+o disposto no inciso X do art. 4º do Anexo I do Decreto nº 2.335, de 6 de outubro de 1997, no art. 70 da
+Lei nº 9.069, de 29 de junho de 1995, na Portaria Interministerial nº 281, de 27 de outubro de 1998, na
+Cláusula Sétima do Contrato de Concessão nº 001/96 – ANEEL, firmado entre a LIGHT – Serviços de
+Eletricidade S/A e a União, em 4 de junho de 1996, e o que consta do Processo nº 48500.005360/99-42,
+resolve:
+
+           Art. 1o Homologar as tarifas de energia elétrica apresentadas nos Anexos a esta Resolução,
+para os fornecimentos a consumidores finais e suprimentos a outras concessionárias atendidas pela
+LIGHT – Serviços de Eletricidade S/A
+
+            § 1º As tarifas constantes do Anexo I entram em vigor a partir de 7 de novembro de 1999 e as
+tarifas do Anexo II somente a partir de 10 de junho de 2000.
+
+           § 2º O percentual concedido a título de compensação de dispêndios já realizados, constante
+do Anexo I à Resolução nº 157, de 9 de junho de 1999, vigorará até o dia 9 de junho de 2000.
+
+            (*) Art. 2° O percentual de 0,79%, concedido a título de compensação de dispêndios já
+realizados, constante dos Anexos desta Resolução, vigorará pelo período de doze meses, não tendo efeito
+sobre reajustes e revisões subseqüentes.
+
+              Art. 3° Esta Resolução entra em vigor na data de sua publicação.
+
+
+                                          JOSÉ MÁRIO MIRANDA ABDO
+
+Publicado no D.O de 05.11.1999, seção 1, p. 35, v. 137, n. 212-E.
+
+(*) Anulado o art. 2º, pela RES ANEEL 289 de 02.08.2000, D.O. de 03.08.2000, Seção 1, p. 17, v. 138, n.
+149 - E.
+        ANEXO I
+
+LIGHT                                                             QUADRO A
+                             TARIFA CONVENCIONAL
+                  SUBGRUPO                   DEMANDA           CONSUMO
+                                              (R$/kW)          (R$/MWh)
+A2 (88 a 138 kV)                               15,89              40,02
+A3 (69 kV)                                     17,14              43,15
+A3a (30 kV a 44 kV)                             5,92              87,09
+A4 (2,3 kV a 25 kV)                             6,16              90,29
+AS (Subterrâneo)                                9,12              94,47
+B1-RESIDENCIAL:                                                  181,65
+B1-RESIDENCIAL BAIXA RENDA:
+Consumo mensal até 30 kWh                                         63,58
+Consumo mensal de 31 a 100 kWh                                   109,01
+Consumo mensal de 101 a 140 kWh                                  163,49
+B2-RURAL                                                         102,66
+B2-COOPERATIVA DE ELETRIFICAÇÃO RURAL                             72,57
+B2-SERVIÇO DE IRRIGAÇÃO                                           94,42
+B3-DEMAIS CLASSES                                                163,79
+B4-ILUMINAÇÃO PÚBLICA:
+B4a - Rede de Distribuição                                        84,37
+B4b - Bulbo da Lâmpada                                            92,62
+B4c - Nível de IP acima do Padrão                                137,24
+
+LIGHT
+                                                                  QUADRO B
+                            TARIFA HORO-SAZONAL AZUL
+              SEGMENTO HORÁRIO                        DEMANDA (R$/kW)
+                                                PONTA             FORA DE
+                   SUBGRUPO                                        PONTA
+A1 (230 kV ou mais)                               9,31              1,94
+A2 (88 a 138 kV)                                 10,02              2,32
+A3 (69 kV)                                       13,43              3,67
+A3a (30 a 44 kV)                                 15,71              5,24
+A4 (2,3 a 25 kV)                                 16,29              5,41
+AS (Subterrâneo)                                 17,05              8,33
+
+
+
+
+                                                                             2
+LIGHT
+                                                                QUADRO C
+                           TARIFA HORO-SAZONAL AZUL
+         SEGMENTO                            CONSUMO (R$/MWh)
+          SAZONAL                                 PONTA
+         SUBGRUPO                       SECA                      ÚMIDA
+A1                                       53,08                     46,41
+A2                                       56,26                     52,48
+A3                                       63,73                     56,52
+A3a                                     103,07                     95,42
+A4                                      106,88                     98,90
+AS ( Sub )                              111,84                    103,50
+                                               FORA DE PONTA
+                                        SECA                      ÚMIDA
+A1                                      37,56                      31,90
+A2                                      40,31                      36,98
+A3                                      43,91                      37,90
+A3a                                     49,01                      43,32
+A4                                      50,80                      44,90
+AS ( Sub )                              53,18                      46,99
+
+
+
+LIGHT
+                                                                    QUADRO D
+                   TARIFA DE ULTRAPASSAGEM - HORO-SAZONAL AZUL
+                                                       DEMANDA (R$/kW)
+           SEGMENTO HORO-SAZONAL                 PONTA        FORA DE PONTA
+                                                SECA OU           SECA OU
+                    SUBGRUPO                     ÚMIDA              ÚMIDA
+A1 (230 kV ou mais)                               34,54               7,24
+A2 (88 a 138 kV)                                  37,13               8,47
+A3 (69 kV)                                        49,88              13,62
+A3a (30 a 44 kV)                                  52,89              17,60
+A4 (2,3 a 25 kV)                                  48,88              16,29
+AS (Subterrâneo)                                  51,16              25,00
+
+
+LIGHT
+                                                                    QUADRO E
+                          TARIFA HORO-SAZONAL VERDE
+                   SUBGRUPO                       DEMANDA (R$/kW)
+A3a (30 a 44 kV)                                       5,24
+A4 (2,3 a 25 kV)                                       5,41
+AS (Subterrâneo)                                       8,33
+
+
+
+
+                                                                              3
+LIGHT
+                                                                      QUADRO F
+                            TARIFA HORO-SAZONAL VERDE
+          SEGMENTO                          CONSUMO (R$/MWh)
+       HORO-SAZONAL                              PONTA
+           SUBGRUPO                  SECA                    ÚMIDA
+A3a (30 a 44 kV)                     466,47                  458,82
+A4 (2,3 a 25 kV)                     483,60                  475,68
+AS (Sub)                             506,08                  497,79
+                                             FORA DE PONTA
+                                     SECA                    ÚMIDA
+A3a (30 a 44 kV)                      49,01                   43,32
+A4 (2,3 a 25 kV)                      50,80                   44,90
+AS (Sub)                              53,18                   46,99
+
+LIGHT
+                                                                      QUADRO G
+                  TARIFA DE ULTRAPASSAGEM - HORO-SAZONAL VERDE
+                                                 DEMANDA (R$/kW)
+               SUBGRUPO                       PERIODO SECO OU ÚMIDO
+A3a (30 a 44 kV)                                       17,60
+A4 (2,3 a 25 kV)                                       16,29
+AS (Subterrâneo)                                       25,00
+
+LIGHT
+                                                                      QUADRO I
+                      TARIFA DE EMERGENCIA – AUTOPRODUTOR
+                SUBGRUPO                  DEMANDA            CONSUMO
+                                         (R$/kW.ANO)         (R$/MWh)
+A2 (88 a 138 kV) HORO-SAZONAL AZUL           38,13             167,41
+A3 (69 kV) HORO-SAZONAL AZUL                 39,07             235,31
+A3a (30 a 44 kV) HORO-SAZONAL AZUL           44,25             246,41
+A3a (30 a 44 kV) HORO-SAZONAL VERDE          11,07             246,41
+A4 (2,3 a 25 kV) HORO-SAZONAL AZUL           40,95             227,83
+A4 (2,3 a 25 kV) HORO-SAZONAL VERDE          10,22             227,83
+
+LIGHT
+                                                                      QUADRO J
+                        DESCONTOS PERCENTUAIS
+           UNIDADE CONSUMIDORA              DEMANDA              CONSUMO
+RURAL – GRUPO A                                10                   10
+COOPERATIVAS - GRUPO A                         50                   50
+AGUA, ESGOTO E SANEAMENTO - GRUPO A            15                   15
+AGUA, ESGOTO E SANEAMENTO - GRUPO B             -                   15
+
+SUPRIDOR:       LIGHT
+SUPRIDO:        CEMIG, CAT-LEO
+            TENSÃO               MODALIDADE       DEMANDA        ENERGIA
+               kV                                   R$/kW         R$/MWh
+              13,8                PRÓPRIO            9,26          25,87
+
+                                                                             4
+                               ANEXO II
+LIGHT                                                          QUADRO A
+                            TARIFA CONVENCIONAL
+                 SUBGRUPO                         DEMANDA       CONSUMO
+                                                   (R$/kW)      (R$/MWh)
+A2 (88 a 138 kV)                                    15,54          39,14
+A3 (69 kV)                                          16,76          42,20
+A3a (30 kV a 44 kV)                                  5,79          85,18
+A4 (2,3 kV a 25 kV)                                  6,02          88,30
+AS (Subterrâneo)                                     8,92          92,39
+B1-RESIDENCIAL:                                                   177,66
+B1-RESIDENCIAL BAIXA RENDA:
+Consumo mensal até 30 kWh                                         62,18
+Consumo mensal de 31 a 100 kWh                                   106,61
+Consumo mensal de 101 a 140 kWh                                  159,90
+B2-RURAL                                                         100,40
+B2-COOPERATIVA DE ELETRIFICAÇÃO RURAL                             70,97
+B2-SERVIÇO DE IRRIGAÇÃO                                           92,34
+B3-DEMAIS CLASSES                                                160,19
+B4-ILUMINAÇÃO PÚBLICA:
+B4a - Rede de Distribuição                                        82,52
+B4b - Bulbo da Lâmpada                                            90,58
+B4c - Nível de IP acima do Padrão                                134,22
+
+LIGHT
+                                                                  QUADRO B
+                         TARIFA HORO-SAZONAL AZUL
+          SEGMENTO HORÁRIO                      DEMANDA (R$/kW)
+                                         PONTA                FORA DE
+                SUBGRUPO                                       PONTA
+A1 (230 kV ou mais)                        9,11                 1,90
+A2 (88 a 138 kV)                           9,80                 2,27
+A3 (69 kV)                                13,14                 3,59
+A3a (30 a 44 kV)                          15,37                 5,13
+A4 (2,3 a 25 kV)                          15,93                 5,29
+AS (Subterrâneo)                          16,68                 8,15
+
+
+
+
+                                                                           5
+                                  ANEXO II
+LIGHT
+                                                                  QUADRO C
+                         TARIFA HORO-SAZONAL AZUL
+         SEGMENTO                         CONSUMO (R$/MWh)
+          SAZONAL                              PONTA
+         SUBGRUPO                  SECA                    ÚMIDA
+A1                                  51,92                   45,39
+A2                                  55,03                   51,32
+A3                                  62,33                   55,28
+A3a                                100,81                   93,33
+A4                                 104,54                   96,73
+AS ( Sub )                         109,38                  101,22
+                                           FORA DE PONTA
+                                   SECA                    ÚMIDA
+A1                                  36,74                   31,20
+A2                                  39,42                   36,17
+A3                                  42,95                   37,07
+A3a                                 47,94                   42,37
+A4                                  49,69                   43,92
+AS ( Sub )                          52,02                   45,96
+
+LIGHT
+                                                                  QUADRO D
+                   TARIFA DE ULTRAPASSAGEM - HORO-SAZONAL AZUL
+                                                  DEMANDA (R$/kW)
+      SEGMENTO HORO-SAZONAL                PONTA           FORA DE PONTA
+                                          SECA OU              SECA OU
+                SUBGRUPO                   ÚMIDA                ÚMIDA
+A1 (230 kV ou mais)                         33,78                 7,08
+A2 (88 a 138 kV)                            36,31                 8,29
+A3 (69 kV)                                  48,78                13,33
+A3a (30 a 44 kV)                            51,73                17,22
+A4 (2,3 a 25 kV)                            47,81                15,93
+AS (Subterrâneo)                            50,04                24,45
+
+LIGHT
+                                                                   QUADRO E
+                       TARIFA HORO-SAZONAL VERDE
+                     SUBGRUPO                           DEMANDA (R$/kW)
+A3a (30 a 44 kV)                                             5,13
+A4 (2,3 a 25 kV)                                             5,29
+AS (Subterrâneo)                                             8,15
+
+
+
+
+                                                                           6
+                                     ANEXO II
+LIGHT
+                                                                     QUADRO F
+                             TARIFA HORO-SAZONAL VERDE
+                 SEGMENTO                        CONSUMO (R$/MWh)
+              HORO-SAZONAL                            PONTA
+                 SUBGRUPO                   SECA                 ÚMIDA
+A3a (30 a 44 kV)                            456,22               448,74
+A4 (2,3 a 25 kV)                            472,97               465,22
+AS (Sub)                                    494,96               486,85
+                                                   FORA DE PONTA
+                                            SECA                 ÚMIDA
+A3a (30 a 44 kV)                             47,94                42,37
+A4 (2,3 a 25 kV)                             49,69                43,92
+AS (Sub)                                     52,02                45,96
+
+LIGHT
+                                                                   QUADRO G
+                  TARIFA DE ULTRAPASSAGEM - HORO-SAZONAL VERDE
+                                                  DEMANDA (R$/kW)
+                 SUBGRUPO                      PERIODO SECO OU ÚMIDO
+A3a (30 a 44 kV)                                        17,22
+A4 (2,3 a 25 kV)                                        15,93
+AS (Subterrâneo)                                        24,45
+
+LIGHT                                                             QUADRO I
+                      TARIFA DE EMERGENCIA – AUTOPRODUTOR
+                     SUBGRUPO                     DEMANDA       CONSUMO
+                                                 (R$/kW.ANO)     (R$/MWh)
+A2 (88 a 138 kV) HORO-SAZONAL AZUL                   37,29         163,73
+A3 (69 kV) HORO-SAZONAL AZUL                         38,21         230,14
+A3a (30 a 44 kV) HORO-SAZONAL AZUL                   43,28         241,00
+A3a (30 a 44 kV) HORO-SAZONAL VERDE                  10,83         241,00
+A4 (2,3 a 25 kV) HORO-SAZONAL AZUL                   40,05         222,83
+A4 (2,3 a 25 kV) HORO-SAZONAL VERDE                  10,00         222,83
+
+LIGHT                                                             QUADRO J
+                        DESCONTOS PERCENTUAIS
+           UNIDADE CONSUMIDORA              DEMANDA             CONSUMO
+RURAL – GRUPO A                                10                  10
+COOPERATIVAS - GRUPO A                         50                  50
+AGUA, ESGOTO E SANEAMENTO - GRUPO A            15                  15
+AGUA, ESGOTO E SANEAMENTO - GRUPO B             -                  15
+
+SUPRIDOR: LIGHT
+SUPRIDO:   CEMIG, CAT-LEO
+       TENSÃO             MODALIDADE            DEMANDA         ENERGIA
+          kV                                      R$/kW          R$/MWh
+         13,8               PRÓPRIO                9,06           25,30
+
+
+                                                                             7
+

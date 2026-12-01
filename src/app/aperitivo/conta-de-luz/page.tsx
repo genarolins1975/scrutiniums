@@ -10,7 +10,7 @@ import { rotulosRetorno } from "@/lib/energia/conteudo/rotulos-retorno";
 import { MarcaVisita } from "@/components/telemetria/MarcaVisita";
 import { infoDasDistribuidoras } from "@/app/setor-eletrico/conta-de-luz/dados";
 import { mesCorrenteBrasilia } from "@/lib/energia/bandeira-do-mes";
-import { linhasEvolucao, resumoSerieReal, rotuloDistribuidora } from "@/lib/energia/conta";
+import { linhasEvolucao, linhasSerieLonga, resumoSerieReal, rotuloDistribuidora } from "@/lib/energia/conta";
 import { dataBR, mesAno } from "@/lib/energia/formato";
 import { LIMITE_COMPARACAO } from "@/lib/energia/tabela";
 import { integra, lerGold } from "@/lib/energia/gold";
@@ -70,7 +70,7 @@ function comConta(g: ContaGold | null): string[] {
   }
   const t = g.tarifas;
   const ref = dataBR(g.data_referencia);
-  const serie = resumoSerieReal(linhasEvolucao(t.evolucao), g.reajustes.comparacao_inflacao?.ultimo_ipca ?? null);
+  const serie = resumoSerieReal(linhasSerieLonga(linhasEvolucao(t.evolucao), t.evolucao_resolucoes), g.reajustes.comparacao_inflacao?.ultimo_ipca ?? null);
   const inicioArquivo = t.evolucao[0]?.[0] ?? null;
   const primeiraBandeira = g.bandeiras.acionamento[0]?.m ?? null;
   const primeiroSubsidio = g.subsidios.anual[0]?.ano ?? null;

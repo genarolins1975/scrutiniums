@@ -41,6 +41,8 @@ import {
   coberturaDoRanking,
   foraDoRanking,
   linhasEvolucao,
+  linhasSerieLonga,
+  fimPisCofinsEmbutido,
   mudancaComposicaoEm,
   mudancaTarifa,
   respostaBandeira,
@@ -192,12 +194,21 @@ export default function ContaDeLuzPage() {
   // o que vai aos componentes de cliente viaja em tuplas, e a mesma lista de distribuidoras (a mesma referência) serve à faixa, ao painel de tarifas e à composição
   const vigentesCompactos = compactarVigentes(t.vigentes);
   const tresValores = textoTresValoresTipicos(comp, t.resumo);
-  const serieReal = resumoSerieReal(evolucao, reaj.comparacao_inflacao?.ultimo_ipca ?? null);
+  // série longa do gráfico: 2000 a 2010 lidos das resoluções da ANEEL (só concessionárias) e, depois, a série dos dados abertos
+  const resolucoes = t.evolucao_resolucoes ?? null;
+  const serieLonga = linhasSerieLonga(evolucao, resolucoes);
+  const serieReal = resumoSerieReal(serieLonga, reaj.comparacao_inflacao?.ultimo_ipca ?? null);
+  const trechoResol = serieLonga.filter((l) => l.origem === "resolucoes" && l.mediana !== null);
+  const fimPis = fimPisCofinsEmbutido(serieLonga);
+  const maxProrrog = Math.max(0, ...trechoResol.map((l) => l.prorrogacao ?? 0));
+  const faixa = (ns: number[]) => (ns.length ? (Math.min(...ns) === Math.max(...ns) ? `${ns[0]}` : tx(`${Math.min(...ns)} a ${Math.max(...ns)}`, `${Math.min(...ns)} to ${Math.max(...ns)}`)) : "");
+  const faixaResol = faixa(trechoResol.map((l) => l.n));
+  const faixaAberto = faixa(evolucao.filter((l) => l.mediana !== null).map((l) => l.n));
   const ultimoIpca = reaj.comparacao_inflacao?.ultimo_ipca ?? null;
   const janela12 = reaj.comparacao_inflacao?.janelas.find((j) => j.meses === 12) ?? null;
   const fora = t.resumo.fora_vigencia_recente + t.resumo.fora_sem_tarifa_ha_mais_de_90_dias;
   const semCustoDisponibilidade = Math.min(...g.perfis_kwh) >= sim.regras.custo_disponibilidade_kwh.trifasico;
-  const faixaN = serieReal ? (serieReal.nMin === serieReal.nMax ? `${serieReal.nMin}` : tx(`${serieReal.nMin} a ${serieReal.nMax}`, `${serieReal.nMin} to ${serieReal.nMax}`)) : "";
+  const faixaN = faixaAberto;
 
   const entidades = compactarEntidades(t.vigentes, t.sem_vigente);
 
@@ -497,12 +508,66 @@ export default function ContaDeLuzPage() {
                   }
                   lead={textoSerieReal(serieReal)}
                 >
-                  <ContaSerieReal evolucao={evolucao} ultimoIpca={ultimoIpca} />
+                  <ContaSerieReal
+                    evolucao={serieLonga}
+                    ultimoIpca={ultimoIpca}
+                    marcos={[
+                      ...(trechoResol.length ? [{ x: "2005-07", rotulo: tx("Sem PIS/COFINS", "No PIS/COFINS") }] : []),
+                      ...(trechoResol.length && evolucao[0] ? [{ x: evolucao[0].m, rotulo: tx("Dados abertos", "Open data") }] : []),
+                    ]}
+                  />
+                  {trechoResol.length && resolucoes ? (
+                    <div className="max-w-prose2 text-xs leading-relaxed text-carvao-muted" data-nota="serie-resolucoes">
+                      <p>
+                        {tx(
+                          `De ${mesAno(`${trechoResol[0].m}-01`)} a ${mesAno(`${trechoResol[trechoResol.length - 1].m}-01`)}, a mediana é das concessionárias com tarifa no dia 1º (${faixaResol} por mês), lida de ${resolucoes.fonte.atos_lidos} resoluções da ANEEL; as permissionárias, cooperativas que passam a ter tarifa própria sobretudo a partir de 2008, ficam fora desse trecho. Nesse período:`,
+                          `From ${mesAno(`${trechoResol[0].m}-01`)} to ${mesAno(`${trechoResol[trechoResol.length - 1].m}-01`)}, the median is of the concession holders with a tariff on the 1st (${faixaResol} per month), read from ${resolucoes.fonte.atos_lidos} ANEEL resolutions; permit holders, cooperatives that come to have their own tariff mostly from 2008, are outside this stretch. In that period:`,
+                        )}
+                      </p>
+                      <ul className="mt-1 list-disc space-y-0.5 pl-5">
+                        <li>
+                          {tx(
+                            "a tarifa é a homologada, sem a recomposição tarifária extraordinária de 2,9%, cobrada desde 2002 até o fim do recolhimento de cada distribuidora, como na série dos dados abertos;",
+                            "the tariff is the approved one, without the 2.9% extraordinary tariff recomposition, charged from 2002 until each utility finished collecting it, as in the open-data series;",
+                          )}
+                        </li>
+                        <li>
+                          {tx(
+                            `até ${fimPis ? mesAno(`${fimPis}-01`) : "meados de 2005"}, a maioria das distribuidoras tinha PIS/PASEP e COFINS dentro da tarifa; a saída desses tributos, a partir de julho de 2005, reduziu a tarifa entre 3,6% e 6,7% nas resoluções lidas, e o gráfico não aplica ajuste;`,
+                            `until ${fimPis ? mesAno(`${fimPis}-01`) : "mid-2005"}, most utilities had PIS/PASEP and COFINS inside the tariff; their removal, from July 2005, lowered the tariff by 3.6% to 6.7% in the resolutions read, and the chart applies no adjustment;`,
+                          )}
+                        </li>
+                        <li>
+                          {tx(
+                            `a coleta não incluiu os atos que só prorrogam tarifas: sem o ato seguinte, a tarifa é mantida por até 12 meses além do fim declarado (até ${maxProrrog} concessionárias num mês);`,
+                            `the collection did not include acts that only extend tariffs: without the next act, the tariff is kept for up to 12 months past the declared end (up to ${maxProrrog} concession holders in a month);`,
+                          )}
+                        </li>
+                        <li>
+                          {tx(
+                            `em 2010, ${resolucoes.conferencia_2010.identicas} de ${resolucoes.conferencia_2010.tarifas_comparadas} tarifas lidas das resoluções são idênticas às dos dados abertos.`,
+                            `in 2010, ${resolucoes.conferencia_2010.identicas} of ${resolucoes.conferencia_2010.tarifas_comparadas} tariffs read from the resolutions are identical to those in the open data.`,
+                          )}
+                        </li>
+                      </ul>
+                      <p className="mt-1">
+                        {tx("Tabelas para baixar: ", "Tables to download: ")}
+                        <a className="underline underline-offset-2" href={resolucoes.downloads[0]}>
+                          {tx("mediana mensal", "monthly median")}
+                        </a>
+                        {", "}
+                        <a className="underline underline-offset-2" href={resolucoes.downloads[1]}>
+                          {tx("tarifa de cada distribuidora, com resolução, página e linha", "each utility's tariff, with resolution, page and line")}
+                        </a>
+                        {" (CSV)."}
+                      </p>
+                    </div>
+                  ) : null}
                   <p className="max-w-prose2 text-xs leading-relaxed text-carvao-muted" data-nota="serie-real">
                     {serieReal
                       ? tx(
-                          `Em cada mês a mediana é de ${faixaN} distribuidoras com tarifa no dia 1º, e o conjunto muda ao longo do tempo (fusões, incorporações, permissionárias que passam a ter tarifa própria); o ranking usa só as vigentes em ${dataBR(ref)}, e os dois números podem diferir; a comparação no mesmo conjunto está nas notas do painel. `,
-                          `Each month the median is of ${faixaN} distribution utilities with a tariff on the 1st, and the set changes over time (mergers, incorporations, permit holders that come to have their own tariff); the ranking uses only those in force on ${dataBR(ref)}, and the two numbers may differ; the comparison in the same set is in the panel notes. `,
+                          `${trechoResol.length ? `Desde ${mesAno(`${evolucao[0]?.m}-01`)}, a` : "Em cada mês a"} mediana é de ${faixaN} distribuidoras com tarifa no dia 1º, e o conjunto muda ao longo do tempo (fusões, incorporações, permissionárias que passam a ter tarifa própria); o ranking usa só as vigentes em ${dataBR(ref)}, e os dois números podem diferir; a comparação no mesmo conjunto está nas notas do painel. `,
+                          `${trechoResol.length ? `Since ${mesAno(`${evolucao[0]?.m}-01`)}, the` : "Each month the"} median is of ${faixaN} distribution utilities with a tariff on the 1st, and the set changes over time (mergers, incorporations, permit holders that come to have their own tariff); the ranking uses only those in force on ${dataBR(ref)}, and the two numbers may differ; the comparison in the same set is in the panel notes. `,
                         )
                       : ""}
                     {serieReal?.base

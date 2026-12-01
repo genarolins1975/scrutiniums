@@ -1,0 +1,287 @@
+                     AGÊNCIA NACIONAL DE ENERGIA ELÉTRICA - ANEEL
+
+
+                           RESOLUÇÃO Nº 159, DE 18 DE ABRIL DE 2001
+
+
+                                                     Homologa o reajuste das tarifas de fornecimento e
+                                                     suprimento de energia elétrica da Companhia de
+                                                     Eletricidade do Estado da Bahia - COELBA.
+
+
+           O DIRETOR-GERAL DA AGÊNCIA NACIONAL DE ENERGIA ELÉTRICA - ANEEL,
+no uso de suas atribuições regimentais, de acordo com deliberação da Diretoria, tendo em vista o disposto
+no inciso X, art. 4º, Anexo I, do Decreto nº 2.335, de 6 de outubro de 1997, no art. 15 da Lei nº 9.427, de
+26 de dezembro de 1996, nas Primeira, Segunda, Quarta e Quinta Subcláusulas da Cláusula Sétima do
+Contrato de Concessão nº 10/97, firmado entre a Companhia de Eletricidade do Estado da Bahia -
+COELBA e a União, em 8 de agosto de 1997, e o que consta do Processo no 48500.001602/01-24,
+resolve:
+
+           Art. 1º Homologar o reajuste das tarifas de energia elétrica constantes dos Anexos I e II desta
+Resolução, correspondente ao reajustamento anual para o fornecimento a consumidores finais e
+suprimento a outras concessionárias atendidas pela Companhia de Eletricidade do Estado da Bahia -
+COELBA, conforme especificações a seguir:
+
+             I - as tarifas constantes do Anexo I estarão em vigor no período de 22 de abril de 2001 até 21
+de abril de 2002; e
+
+           II – as tarifas constantes do Anexo II estarão em vigor a partir de 22 de abril de 2002 e
+deverão constituir a base de cálculos tarifários subseqüentes.
+
+           Art. 2º Esta Resolução entra em vigor na data de sua publicação.
+
+
+
+
+                                JOSÉ MÁRIO MIRANDA ABDO
+
+
+Publicado no D.O. de 19.04.2001, Seção 1, p. 42, v. 139, n. 76 - E.
+                              ANEXO I
+COELBA                                                         QUADRO A
+                         TARIFA CONVENCIONAL
+                  SUBGRUPO                      DEMANDA       CONSUMO
+                                                 (R$/kW)      (R$/MWh)
+A2 (88 a 138 kV)                                  18,02          45,29
+A3 (69 kV)                                        19,42          48,83
+A3a (30 kV a 44 kV)                                6,73         98,58
+A4 (2,3 a 25 kV)                                   6,99         102,21
+AS (Subterrâneo)                                  10,29         106,95
+B1 – RESIDENCIAL:                                               185,75
+B1 – RESIDENCIAL BAIXA RENDA:
+Consumo mensal até 30 kWh                                        65,03
+Consumo mensal de 31 a 100 kWh                                  111,46
+Consumo mensal de 101 a 140 kWh                                 167,17
+B2 – RURAL                                                      116,22
+B2 – COOPERATIVA DE ELETRIFICAÇÃO RURAL                          82,13
+B2 – SERVIÇO DE IRRIGAÇÃO                                       106,88
+B3 – DEMAIS CLASSES                                             185,41
+B4 – ILUMINAÇÃO PÚBLICA:
+B4a – Rede de Distribuição                                       95,52
+B4b – Bulbo da Lâmpada                                          104,86
+
+COELBA                                                         QUADRO B
+                          TARIFA HORO-SAZONAL AZUL
+                 SEGMENTO HORÁRIO                    DEMANDA (R$/kW)
+                     SUBGRUPO                      PONTA       FORA DE
+                                                                PONTA
+A1 (230 kV ou mais)                                 10,55         2,18
+A2 (88 a 138 kV)                                    11,33         2,62
+A3 (69 kV)                                          15,22         4,16
+A3a (30 a 44 kV)                                    17,78         5,95
+A4 (2,3 a 25 kV)                                    18,43         6,13
+AS (Subterrâneo)                                    19,32         9,44
+COELBA                                                          QUADRO C
+                        TARIFA HORO-SAZONAL AZUL
+         SEGMENTO                         CONSUMO (R$/MWh)
+          SAZONAL                 PONTA               FORA DE PONTA
+         SUBGRUPO          SECA         ÚMIDA       SECA         ÚMIDA
+A1 (230 kV ou mais)         60,11        52,57      42,50         36,14
+A2 (88 a 138 kV)            63,67        59,39      45,60         41,85
+A3 (69 kV)                  72,16        63,98      49,70         42,92
+A3a (30 a 44 kV)           116,68       107,99      55,49         49,05
+A4 (2,3 a 25 kV)           120,97       111,97      57,51         50,83
+AS (Subterrâneo)           126,61       117,17      60,19         53,20
+
+COELBA                                                           QUADRO D
+                 TARIFA DE ULTRAPASSAGEM – HORO-SAZONAL AZUL
+                      SEGMENTO                        DEMANDA (R$/kW)
+                    HORO-SAZONAL                    PONTA       FORA DE
+                                                                 PONTA
+                      SUBGRUPO                     SECA OU      SECA OU
+                                                    ÚMIDA        ÚMIDA
+A1 (230 kV ou mais)                                  39,13          8,19
+A2 (88 a 138 kV)                                     42,03          9,60
+A3 (69 kV)                                           56,45         15,40
+A3a (30 a 44 kV)                                     59,84         19,92
+A4 (2,3 a 25 kV)                                     55,35         18,43
+AS (Subterrâneo)                                     57,91         28,28
+
+COELBA                                                         QUADRO E
+                        TARIFA HORO-SAZONAL VERDE
+                          SUBGRUPO                            DEMANDA
+                                                               (R$/kW)
+A3a (30 a 44 kV)                                                 5,95
+A4 (2,3 a 25 kV)                                                 6,13
+AS (Subterrâneo)                                                 9,44
+
+COELBA
+                                                                 QUADRO F
+             SEGMENTO                 TARIFA HORO-SAZONAL VERDE
+               HORO-                       CONSUMO (R$/MWh)
+              SAZONAL                PONTA              FORA DE PONTA
+             SUBGRUPO          SECA      ÚMIDA        SECA       ÚMIDA
+A3a (30 a 44 kV)              528,03     519,37      55,49        49,05
+A4 (2,3 a 25 kV)              547,44     538,46      57,51        50,83
+AS (Subterrâneo)              572,91     563,49      60,19        53,20
+COELBA                                                             QUADRO G
+                 TARIFA DE ULTRAPASSAGEM – HORO-SAZONAL VERDE
+                                                        DEMANDA (R$/kW)
+                        SUBGRUPO                     PERÍODO SECO OU ÚMIDO
+A3a (30 a 44 kV)                                              19,92
+A4 (2,3 a 25 kV)                                              18,43
+AS (Subterrâneo)                                              28,28
+
+COELBA                                                                   QUADRO I
+                      TARIFA DE EMERGÊNCIA – AUTOPRODUTOR
+                                              DEMANDA                 CONSUMO
+                                             (R$/kW/ANO)              (R$/MWh)
+A2 (88 a 138 kV) HORO-SAZONAL AZUL               43,13                  189,52
+A3 (69 kV) HORO-SAZONAL AZUL                     44,22                  266,35
+A3a (30 a 44 kV) HORO-SAZONAL AZUL               50,12                  278,93
+A3a (30 a 44 kV) HORO-SAZONAL VERDE              12,53                  278,93
+A4 (2,3 a 25 kV) HORO-SAZONAL AZUL               46,34                  257,92
+A4 (2,3 a 25 kV) HORO-SAZONAL VERDE              11,56                  257,92
+
+COELBA                                                                   QUADRO J
+                        DESCONTOS PERCENTUAIS
+        UNIDADE CONSUMIDORA             DEMANDA                       CONSUMO
+RURAL – GRUPO A                            10                            10
+COOPERATIVAS – GRUPO A                     50                            50
+AGUA, ESGOTO E SANEAMENTO – GRUPO A        15                            15
+AGUA, ESGOTO E SANEAMENTO - GRUPO B         -                            15
+
+
+SUPRIDOR:     COELBA
+SUPRIDO:      CEMIG
+         TENSÃO                 MODALIDADE        DEMANDA             ENERGIA
+            kV                                      R$/kW             R$/MWh
+           13,8                  PRÓPRIO            10,57               29,63
+
+COELBA
+  SERVIÇOS EXECUTADOS                       GRUPO B (EM R$)             GRUPO A
+                                  MONOFÁSICO   BIFÁSICO   TRIFÁSICO      (EM R$)
+I – VISTORIA DE UNIDADE              2,58        3,70         7,40         22,21
+CONSUMIDORA
+II – AFERIÇÃO DE MEDIDOR             3,33        5,55         7,40        37,02
+III – VERIFICAÇÃO DE NÍVEL DE        3,33        5,55         6,66        37,02
+TENSÃO
+IV – RELIGAÇÃO NORMAL                2,95        4,07         12,21       37,02
+V - RELIGAÇÃO DE URGÊNCIA           14,80       22,21         37,02       74,05
+VI – EMISSÃO DE SEGUNDA VIA          1,10        1,10          1,10        2,22
+DE FATURA
+                                    ANEXO II
+COELBA                                                              QUADRO A
+                             TARIFA CONVENCIONAL
+                      SUBGRUPO                      DEMANDA       CONSUMO
+                                                     (R$/kW)      (R$/MWh)
+A2 (88 a 138 kV)                                      17,96          45,15
+A3 (69 kV)                                            19,36          48,68
+A3a (30 kV a 44 kV)                                    6,71         98,27
+A4 (2,3 a 25 kV)                                       6,97         101,89
+AS (Subterrâneo)                                      10,26         106,62
+B1 – RESIDENCIAL:                                                   185,17
+B1 – RESIDENCIAL BAIXA RENDA:
+Consumo mensal até 30 kWh                                            64,83
+Consumo mensal de 31 a 100 kWh                                      111,11
+Consumo mensal de 101 a 140 kWh                                     166,65
+B2 – RURAL                                                          115,85
+B2 – COOPERATIVA DE ELETRIFICAÇÃO RURAL                              81,88
+B2 – SERVIÇO DE IRRIGAÇÃO                                           106,55
+B3 – DEMAIS CLASSES                                                 184,83
+B4 – ILUMINAÇÃO PÚBLICA:
+B4a – Rede de Distribuição                                           95,22
+B4b – Bulbo da Lâmpada                                              104,53
+
+COELBA                                                          QUADRO B
+                          TARIFA HORO-SAZONAL AZUL
+                 SEGMENTO HORÁRIO                     DEMANDA (R$/kW)
+                     SUBGRUPO                      PONTA       FORA DE
+                                                                PONTA
+A1 (230 kV ou mais)                                 10,52         2,18
+A2 (88 a 138 kV)                                    11,30         2,61
+A3 (69 kV)                                          15,17         4,14
+A3a (30 a 44 kV)                                    17,72         5,93
+A4 (2,3 a 25 kV)                                    18,37         6,11
+AS (Subterrâneo)                                    19,26         9,41
+
+COELBA                                                              QUADRO C
+                           TARIFA HORO-SAZONAL AZUL
+      SEGMENTO                            CONSUMO (R$/MWh)
+       SAZONAL                   PONTA                    FORA DE PONTA
+      SUBGRUPO            SECA         ÚMIDA          SECA          ÚMIDA
+A1 (230 kV ou mais)       59,92         52,41          42,37         36,03
+A2 (88 a 138 kV)           63,47         59,21         45,46         41,72
+A3 (69 kV)                71,94          63,78         49,55         42,78
+A3a (30 a 44 kV)          116,31        107,66         55,32         48,89
+A4 (2,3 a 25 kV)          120,59        111,62         57,33         50,67
+AS (Subterrâneo)          126,21        116,80         60,00         53,04
+COELBA                                                           QUADRO D
+                 TARIFA DE ULTRAPASSAGEM – HORO-SAZONAL AZUL
+                      SEGMENTO                         DEMANDA (R$/kW)
+                    HORO-SAZONAL                    PONTA       FORA DE
+                                                                 PONTA
+                      SUBGRUPO                     SECA OU      SECA OU
+                                                    ÚMIDA        ÚMIDA
+A1 (230 kV ou mais)                                  39,00         8,16
+A2 (88 a 138 kV)                                     41,90         9,57
+A3 (69 kV)                                           56,28        15,35
+A3a (30 a 44 kV)                                     59,66        19,86
+A4 (2,3 a 25 kV)                                     55,18        18,37
+AS (Subterrâneo)                                     57,73        28,20
+
+COELBA                                                               QUADRO E
+                            TARIFA HORO-SAZONAL VERDE
+                             SUBGRUPO                              DEMANDA
+                                                                    (R$/kW)
+A3a (30 a 44 kV)                                                      5,93
+A4 (2,3 a 25 kV)                                                      6,11
+AS (Subterrâneo)                                                      9,41
+
+COELBA                                                               QUADRO F
+      SEGMENTO                        TARIFA HORO-SAZONAL VERDE
+         HORO-                              CONSUMO (R$/MWh)
+       SAZONAL                     PONTA                    FORA DE PONTA
+      SUBGRUPO             SECA          ÚMIDA           SECA          ÚMIDA
+A3a (30 a 44 kV)          526,38         517,75         55,32          48,89
+A4 (2,3 a 25 kV)          545,73         536,77         57,33          50,67
+AS (Subterrâneo)          571,12         561,73         60,00          53,04
+
+COELBA                                                               QUADRO G
+                   TARIFA DE ULTRAPASSAGEM – HORO-SAZONAL VERDE
+                                                                    DEMANDA
+                                                                     (R$/kW)
+                             SUBGRUPO                             PERÍODO SECO
+                                                                    OU ÚMIDO
+A3a (30 a 44 kV)                                                      19,86
+A4 (2,3 a 25 kV)                                                      18,37
+AS (Subterrâneo)                                                      28,20
+COELBA                                                                      QUADRO I
+                      TARIFA DE EMERGÊNCIA – AUTOPRODUTOR
+                                                    DEMANDA               CONSUMO
+                                                   (R$/kW/ANO)            (R$/MWh)
+A2 (88 a 138 kV) HORO-SAZONAL AZUL                     43,00                188,93
+A3 (69 kV) HORO-SAZONAL AZUL                           44,09                265,51
+A3a (30 a 44 kV) HORO-SAZONAL AZUL                     49,96                278,06
+A3a (30 a 44 kV) HORO-SAZONAL VERDE                    12,49                278,06
+A4 (2,3 a 25 kV) HORO-SAZONAL AZUL                     46,19                257,11
+A4 (2,3 a 25 kV) HORO-SAZONAL VERDE                    11,53                257,11
+
+COELBA                                                                      QUADRO J
+                        DESCONTOS PERCENTUAIS
+            UNIDADE CONSUMIDORA               DEMANDA                     CONSUMO
+RURAL – GRUPO A                                  10                          10
+COOPERATIVAS – GRUPO A                           50                          50
+AGUA, ESGOTO E SANEAMENTO – GRUPO A              15                          15
+AGUA, ESGOTO E SANEAMENTO - GRUPO B               -                          15
+
+
+SUPRIDOR:    COELBA
+SUPRIDO:     CEMIG
+      TENSÃO             MODALIDADE              DEMANDA                 ENERGIA
+         kV                                        R$/kW                 R$/MWh
+        13,8                PRÓPRIO                10,53                   29,54
+
+COELBA
+  SERVIÇOS EXECUTADOS                      GRUPO B (EM R$)                 GRUPO A
+                                MONOFÁSICO     BIFÁSICO      TRIFÁSICO      (EM R$)
+I – VISTORIA DE UNIDADE            2,58          3,69          7,37           22,14
+CONSUMIDORA
+II – AFERIÇÃO DE MEDIDOR           3,32          5,53          7,37          36,91
+III – VERIFICAÇÃO DE NÍVEL DE      3,32          5,53          6,64          36,91
+TENSÃO
+IV – RELIGAÇÃO NORMAL               2,94          4,05         12,17         36,91
+V - RELIGAÇÃO DE URGÊNCIA          14,76         22,14         36,91         73,82
+VI – EMISSÃO DE SEGUNDA VIA         1,10          1,10          1,10          2,21
+DE FATURA
+
