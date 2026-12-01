@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-11-29T19:06:02+00:00",
+ "gerado_em": "2026-11-30T23:36:58+00:00",
  "fonte": {
   "nome": "BCB — Matriz de Dados do Crédito Rural (MDCR/Sicor)",
   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/",
@@ -1778,14 +1778,14 @@
   {
    "mes": "2026-10",
    "custeio": 13001042949.2,
-   "investimento": 6260629405.09,
+   "investimento": 6261329963.09,
    "comercializacao": 3519698200.15,
    "industrializacao": 1247487165.42,
-   "qtd": 186142,
+   "qtd": 186143,
    "agricola": 16459789687.46,
-   "pecuaria": 7569068032.4,
+   "pecuaria": 7569768590.4,
    "parcial": true,
-   "valor": 24028857719.86
+   "valor": 24029558277.86
   }
  ],
  "safras": [
@@ -1923,10 +1923,10 @@
   },
   {
    "safra": "2026/27",
-   "valor": 111283923738.73,
-   "qtd": 840723,
+   "valor": 111284624296.73,
+   "qtd": 840724,
    "custeio": 65660968331.03,
-   "investimento": 26237296122.69,
+   "investimento": 26237996680.69,
    "comercializacao": 12039052223.93,
    "industrializacao": 7346607061.08,
    "meses": 4,
@@ -2162,7 +2162,7 @@
     "PRONAF": 30288559445.66,
     "PRONAMP": 22946948251.28,
     "Demais programas": 9173801635.63,
-    "Sem programa": 48874614406.16,
+    "Sem programa": 48875314964.16,
     "incompleta": true
    }
   ],
@@ -2599,7 +2599,7 @@
     "BNDES e Finame": 8052797680.63,
     "Outras fontes": 698436940.19,
     "Funcafé": 4752207786.1,
-    "Fundos constitucionais (FNE, FNO, FCO)": 11926213100.49,
+    "Fundos constitucionais (FNE, FNO, FCO)": 11926913658.49,
     "LCA": 41248168261.34,
     "Exigibilidades (MCR 6.2)": 29410538441.97,
     "Poupança rural": 11664724681.09,

@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-11-29T19:05:36+00:00",
+ "gerado_em": "2026-11-30T23:36:23+00:00",
  "titulo": "Quem banca a folha dos servidores",
  "leiloes": [
   {
@@ -131,7 +131,7 @@
  },
  "pncp": {
   "disponivel": true,
-  "total_contratos_if": 320,
+  "total_contratos_if": 321,
   "total_editais": 1213,
   "backfill_completo": false,
   "ranking": [
@@ -159,8 +159,8 @@
    {
     "cnpj8": "00000000",
     "banco": "BANCO DO BRASIL SA",
-    "contratos": 15,
-    "ufs": 7,
+    "contratos": 16,
+    "ufs": 8,
     "como_receita": 1
    },
    {
@@ -550,6 +550,21 @@
    }
   ],
   "recentes": [
+   {
+    "controle": "75392019000120-2-000011/2026",
+    "ente": "MUNICIPIO DE SANTA MARIANA",
+    "esfera": "Municipal",
+    "municipio": "Santa Mariana",
+    "uf": "PR",
+    "modalidade": "Credenciamento",
+    "assinatura": "2026-11-25",
+    "vig_fim": "2027-11-25",
+    "valor": 0.01,
+    "receita": false,
+    "banco": "BANCO DO BRASIL S/A",
+    "cnpj8": "00000000",
+    "url": "https://pncp.gov.br/contratos/75392019000120/2026/11"
+   },
    {
     "controle": "19770288000101-2-000204/2026",
     "ente": "MUNICIPIO DE ALVARENGA",
@@ -1134,21 +1149,6 @@
     "banco": "COOP. DE CREDITO E INVESTIMENTO COM INTERAÇÃO SOLIDÁRIA - VANGUARDA CRESOL VANGUARDA",
     "cnpj8": "03965737",
     "url": "https://pncp.gov.br/contratos/82804212000196/2026/840"
-   },
-   {
-    "controle": "01616271000139-2-000052/2026",
-    "ente": "MUNICIPIO DE ORIZANIA",
-    "esfera": "Municipal",
-    "municipio": "Orizânia",
-    "uf": "MG",
-    "modalidade": "Concorrência - Eletrônica",
-    "assinatura": "2026-09-10",
-    "vig_fim": "2031-09-09",
-    "valor": 0.0,
-    "receita": false,
-    "banco": "COOPERATIVA DE CREDITO CREDISUDESTE LTDA.-SICOOB CREDISUDESTE",
-    "cnpj8": "22656789",
-    "url": "https://pncp.gov.br/contratos/01616271000139/2026/52"
    }
   ],
   "editais_recentes": [

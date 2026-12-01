@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-11-29T19:06:04+00:00",
+ "gerado_em": "2026-11-30T23:37:01+00:00",
  "fontes": {
   "bcb": {
    "nome": "BCB — Processos administrativos sancionadores (Gepad, API Olinda)",
@@ -24,29 +24,29 @@
    "nivel": "A — divulgação oficial trimestral"
   }
  },
- "sintese": "Nos últimos 12 meses o BCB decidiu 1368 processos sancionadores em 1ª instância, com 1475 decisões por apenado: 1404 multas somando R$ 79.6 milhões (mediana R$ 25 mil), 8 inabilitações e 59 decisões sem penalidade; 149 apenados recorreram. 375 pessoas seguem inabilitadas. A CVM abriu 66 processos sancionadores em 12 meses (178 acusados); 261 seguem em curso, com idade mediana de 21 meses, e os finalizados levaram 32 meses em mediana. Índice mediano de reclamações no ranking do BCB: 70.03 em 2026-3.",
+ "sintese": "Nos últimos 12 meses o BCB decidiu 1400 processos sancionadores em 1ª instância, com 1507 decisões por apenado: 1436 multas somando R$ 80.2 milhões (mediana R$ 25 mil), 8 inabilitações e 59 decisões sem penalidade; 149 apenados recorreram. 375 pessoas seguem inabilitadas. A CVM abriu 66 processos sancionadores em 12 meses (178 acusados); 261 seguem em curso, com idade mediana de 21 meses, e os finalizados levaram 32 meses em mediana. Índice mediano de reclamações no ranking do BCB: 70.03 em 2026-3.",
  "bcb": {
   "disponivel": true,
-  "ultima_decisao": "2026-11-27",
+  "ultima_decisao": "2026-11-30",
   "primeira_decisao": "2013-01-16",
   "acervo": {
-   "decisoes": 17149,
-   "processos": 13200,
-   "apenados_distintos": 11507
+   "decisoes": 17181,
+   "processos": 13232,
+   "apenados_distintos": 11524
   },
   "janela_12m": {
-   "ini": "2025-11-29",
-   "decisoes": 1475,
-   "processos": 1368,
-   "multas_n": 1404,
-   "multas_valor": 79579100.0,
+   "ini": "2025-11-30",
+   "decisoes": 1507,
+   "processos": 1400,
+   "multas_n": 1436,
+   "multas_valor": 80179100.0,
    "multa_mediana": 25000.0,
    "multa_p90": 25000.0,
    "inabilitacoes": 8,
    "sem_penalidade": 59,
    "recursos": 149,
-   "pj": 408,
-   "pf": 1067
+   "pj": 414,
+   "pf": 1093
   },
   "janela_12m_anterior": {
    "decisoes": 833,
@@ -64,18 +64,18 @@
   "penas_12m": [
    {
     "pena": "MULTA",
-    "n": 1404,
-    "share": 95.19
+    "n": 1436,
+    "share": 95.29
    },
    {
     "pena": "NÃO HOUVE PENALIDADE",
     "n": 59,
-    "share": 4.0
+    "share": 3.92
    },
    {
     "pena": "INABILITAÇÃO",
     "n": 8,
-    "share": 0.54
+    "share": 0.53
    },
    {
     "pena": "DEVOLVER SUBVENÇÃO",
@@ -91,61 +91,61 @@
   "situacao_12m": [
    {
     "situacao": "MULTA PAGA",
-    "n": 870,
-    "share": 58.98
+    "n": 873,
+    "share": 57.93
    },
    {
     "situacao": "AGUARDANDO PAGAMENTO DA MULTA",
-    "n": 151,
-    "share": 10.24
+    "n": 176,
+    "share": 11.68
    },
    {
     "situacao": "MULTA TRANSFERIDA PARA COBRANÇA",
-    "n": 150,
-    "share": 10.17
+    "n": 151,
+    "share": 10.02
    },
    {
     "situacao": "AGUARDANDO JULGAMENTO DE RECURSO PELA 2ª INSTÂNCIA",
-    "n": 118,
-    "share": 8.0
+    "n": 110,
+    "share": 7.3
    },
    {
     "situacao": "MULTA VENCIDA E NÃO PAGA",
-    "n": 88,
-    "share": 5.97
+    "n": 87,
+    "share": 5.77
    },
    {
     "situacao": "NÃO HOUVE PENALIDADE",
     "n": 54,
-    "share": 3.66
+    "share": 3.58
    },
    {
     "situacao": "MULTA ESTÁ EM RECEBIMENTO PARCELADO",
     "n": 24,
-    "share": 1.63
+    "share": 1.59
+   },
+   {
+    "situacao": "REGISTRO DE MULTA NÃO DISPONÍVEL",
+    "n": 13,
+    "share": 0.86
    },
    {
     "situacao": "AGUARDANDO INÍCIO DO CUMPRIMENTO",
     "n": 8,
-    "share": 0.54
+    "share": 0.53
    },
    {
     "situacao": "PENALIDADE EXTINTA",
     "n": 7,
-    "share": 0.47
+    "share": 0.46
    },
    {
     "situacao": "PENALIDADE ENCAMINHADA PARA A STN",
     "n": 2,
-    "share": 0.14
+    "share": 0.13
    },
    {
     "situacao": "PENALIDADE ESTÁ EM CUMPRIMENTO",
-    "n": 1,
-    "share": 0.07
-   },
-   {
-    "situacao": "REGISTRO DE MULTA NÃO DISPONÍVEL",
     "n": 1,
     "share": 0.07
    },
@@ -158,33 +158,33 @@
   "cobranca_multas": [
    {
     "situacao": "MULTA PAGA",
-    "n": 12007,
-    "share": 87.22
+    "n": 12010,
+    "share": 87.04
    },
    {
     "situacao": "MULTA TRANSFERIDA PARA COBRANÇA",
-    "n": 895,
-    "share": 6.5
+    "n": 896,
+    "share": 6.49
    },
    {
     "situacao": "PENALIDADE EXTINTA",
     "n": 315,
-    "share": 2.29
+    "share": 2.28
    },
    {
     "situacao": "AGUARDANDO PAGAMENTO DA MULTA",
-    "n": 151,
-    "share": 1.1
+    "n": 181,
+    "share": 1.31
    },
    {
     "situacao": "AGUARDANDO JULGAMENTO DE RECURSO PELA 2ª INSTÂNCIA",
-    "n": 124,
-    "share": 0.9
+    "n": 111,
+    "share": 0.8
    },
    {
     "situacao": "MULTA VENCIDA E NÃO PAGA",
-    "n": 95,
-    "share": 0.69
+    "n": 94,
+    "share": 0.68
    },
    {
     "situacao": "PENALIDADE ESTÁ SUSPENSA",
@@ -203,14 +203,14 @@
    },
    {
     "situacao": "REGISTRO DE MULTA NÃO DISPONÍVEL",
-    "n": 1,
-    "share": 0.01
+    "n": 13,
+    "share": 0.09
    }
   ],
   "tempo_citacao_decisao_meses": {
    "mediana": 2.7,
-   "p90": 29.2,
-   "n": 3242
+   "p90": 29.1,
+   "n": 3274
   },
   "anual": [
    {
@@ -410,21 +410,341 @@
    },
    {
     "ano": "2026",
-    "decisoes": 1366,
-    "processos": 1263,
-    "multas_n": 1301,
-    "multas_valor": 77229100.0,
+    "decisoes": 1398,
+    "processos": 1295,
+    "multas_n": 1333,
+    "multas_valor": 77829100.0,
     "inabilitacoes": 8,
     "sem_penalidade": 53,
     "recursos": 138,
-    "pf": 991,
-    "pj": 375,
+    "pf": 1017,
+    "pj": 381,
     "incompleto": true,
-    "recurso_share": 10.1,
-    "sem_penalidade_share": 3.88
+    "recurso_share": 9.87,
+    "sem_penalidade_share": 3.79
    }
   ],
   "recentes": [
+   {
+    "pas": "316139",
+    "nome": "ALDINO ROQUE ROSSO",
+    "pessoa": "PF",
+    "decisao": "2026-11-30",
+    "pena": "MULTA",
+    "multa": 25000.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "316410",
+    "nome": "ALEXANDRE GARRIDO EHRENBERGER",
+    "pessoa": "PF",
+    "decisao": "2026-11-30",
+    "pena": "MULTA",
+    "multa": 12500.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "315920",
+    "nome": "CATHERINE ANN FRIEDLAENDER",
+    "pessoa": "PF",
+    "decisao": "2026-11-30",
+    "pena": "MULTA",
+    "multa": 25000.0,
+    "recurso": "NÃO",
+    "situacao": "REGISTRO DE MULTA NÃO DISPONÍVEL"
+   },
+   {
+    "pas": "315999",
+    "nome": "CESAR DE OLIVEIRA",
+    "pessoa": "PF",
+    "decisao": "2026-11-30",
+    "pena": "MULTA",
+    "multa": 12500.0,
+    "recurso": "NÃO",
+    "situacao": "REGISTRO DE MULTA NÃO DISPONÍVEL"
+   },
+   {
+    "pas": "316033",
+    "nome": "CHRISTIANO FALK FRAGOSO",
+    "pessoa": "PF",
+    "decisao": "2026-11-30",
+    "pena": "MULTA",
+    "multa": 25000.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "316088",
+    "nome": "CPX DISTRIBUIDORA S.A.",
+    "pessoa": "PJ",
+    "decisao": "2026-11-30",
+    "pena": "MULTA",
+    "multa": 25000.0,
+    "recurso": "NÃO",
+    "situacao": "REGISTRO DE MULTA NÃO DISPONÍVEL"
+   },
+   {
+    "pas": "316001",
+    "nome": "DIONE MARIA CAVALCANTE DE VASCONCELOS",
+    "pessoa": "PF",
+    "decisao": "2026-11-30",
+    "pena": "MULTA",
+    "multa": 12500.0,
+    "recurso": "NÃO",
+    "situacao": "REGISTRO DE MULTA NÃO DISPONÍVEL"
+   },
+   {
+    "pas": "316178",
+    "nome": "DONALD ORMOND LINDOSO CLARK",
+    "pessoa": "PF",
+    "decisao": "2026-11-30",
+    "pena": "MULTA",
+    "multa": 25000.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "315879",
+    "nome": "DORON SAPIRA",
+    "pessoa": "PF",
+    "decisao": "2026-11-30",
+    "pena": "MULTA",
+    "multa": 12500.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "316279",
+    "nome": "EDUARDO FERREIRA LAFRAIA",
+    "pessoa": "PF",
+    "decisao": "2026-11-30",
+    "pena": "MULTA",
+    "multa": 12500.0,
+    "recurso": "NÃO",
+    "situacao": "REGISTRO DE MULTA NÃO DISPONÍVEL"
+   },
+   {
+    "pas": "316179",
+    "nome": "ENRICO MINNITI",
+    "pessoa": "PF",
+    "decisao": "2026-11-30",
+    "pena": "MULTA",
+    "multa": 25000.0,
+    "recurso": "NÃO",
+    "situacao": "REGISTRO DE MULTA NÃO DISPONÍVEL"
+   },
+   {
+    "pas": "301005",
+    "nome": "GUILHERME DANTAS ROCHA COELHO",
+    "pessoa": "PF",
+    "decisao": "2026-11-30",
+    "pena": "MULTA",
+    "multa": 12500.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "316352",
+    "nome": "GUILHERME TEIXEIRA AZEVEDO",
+    "pessoa": "PF",
+    "decisao": "2026-11-30",
+    "pena": "MULTA",
+    "multa": 25000.0,
+    "recurso": "NÃO",
+    "situacao": "REGISTRO DE MULTA NÃO DISPONÍVEL"
+   },
+   {
+    "pas": "315907",
+    "nome": "ITALO NOGUEIRA ALVES DE MELO",
+    "pessoa": "PF",
+    "decisao": "2026-11-30",
+    "pena": "MULTA",
+    "multa": 12500.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "315953",
+    "nome": "JOSE EPAMINONDAS FERNANDES DE OLIVEIRA",
+    "pessoa": "PF",
+    "decisao": "2026-11-30",
+    "pena": "MULTA",
+    "multa": 12500.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "316089",
+    "nome": "L.P BRASIL OSB INDUSTRIA E COMERCIO S.A.",
+    "pessoa": "PJ",
+    "decisao": "2026-11-30",
+    "pena": "MULTA",
+    "multa": 25000.0,
+    "recurso": "NÃO",
+    "situacao": "REGISTRO DE MULTA NÃO DISPONÍVEL"
+   },
+   {
+    "pas": "300897",
+    "nome": "LORENTZEN EMPREENDIMENTOS S A",
+    "pessoa": "PJ",
+    "decisao": "2026-11-30",
+    "pena": "MULTA",
+    "multa": 12500.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "315880",
+    "nome": "MALVINA MARIA DE MELO E ALVIM DE ALMEIDA",
+    "pessoa": "PF",
+    "decisao": "2026-11-30",
+    "pena": "MULTA",
+    "multa": 12500.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "315939",
+    "nome": "MARCELO MIRANDA BITTENCOURT",
+    "pessoa": "PF",
+    "decisao": "2026-11-30",
+    "pena": "MULTA",
+    "multa": 12500.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "316667",
+    "nome": "MARCELO PAULO FORTES DE CERQUEIRA",
+    "pessoa": "PF",
+    "decisao": "2026-11-30",
+    "pena": "MULTA",
+    "multa": 25000.0,
+    "recurso": "NÃO",
+    "situacao": "REGISTRO DE MULTA NÃO DISPONÍVEL"
+   },
+   {
+    "pas": "316559",
+    "nome": "MARCIO JOSE DALOCO",
+    "pessoa": "PF",
+    "decisao": "2026-11-30",
+    "pena": "MULTA",
+    "multa": 25000.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "316289",
+    "nome": "MARCOS ANTONIO GERMANO DA SILVA",
+    "pessoa": "PF",
+    "decisao": "2026-11-30",
+    "pena": "MULTA",
+    "multa": 12500.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "316153",
+    "nome": "MARIA SALETE SENS",
+    "pessoa": "PF",
+    "decisao": "2026-11-30",
+    "pena": "MULTA",
+    "multa": 12500.0,
+    "recurso": "NÃO",
+    "situacao": "REGISTRO DE MULTA NÃO DISPONÍVEL"
+   },
+   {
+    "pas": "316526",
+    "nome": "MAYEKAWA DO BRASIL EQUIPAMENTOS INDUSTRIAIS LTDA",
+    "pessoa": "PJ",
+    "decisao": "2026-11-30",
+    "pena": "MULTA",
+    "multa": 12500.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "315998",
+    "nome": "NINA BARCESSAT VASCONCELLOS",
+    "pessoa": "PF",
+    "decisao": "2026-11-30",
+    "pena": "MULTA",
+    "multa": 25000.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "316009",
+    "nome": "PAULO ROBERTO LEITAO DE VASCONCELOS",
+    "pessoa": "PF",
+    "decisao": "2026-11-30",
+    "pena": "MULTA",
+    "multa": 12500.0,
+    "recurso": "NÃO",
+    "situacao": "REGISTRO DE MULTA NÃO DISPONÍVEL"
+   },
+   {
+    "pas": "316034",
+    "nome": "PEDRO HENRIQUE STOLTENBERG LAURO JARDIM",
+    "pessoa": "PF",
+    "decisao": "2026-11-30",
+    "pena": "MULTA",
+    "multa": 25000.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "316079",
+    "nome": "RODAMOINHO PRODUTORA DE EVENTOS LTDA",
+    "pessoa": "PJ",
+    "decisao": "2026-11-30",
+    "pena": "MULTA",
+    "multa": 25000.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "315932",
+    "nome": "ROGERIO GOMES SANT ANNA",
+    "pessoa": "PF",
+    "decisao": "2026-11-30",
+    "pena": "MULTA",
+    "multa": 25000.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "315883",
+    "nome": "ROLF BUDDEMEYER",
+    "pessoa": "PF",
+    "decisao": "2026-11-30",
+    "pena": "MULTA",
+    "multa": 12500.0,
+    "recurso": "NÃO",
+    "situacao": "REGISTRO DE MULTA NÃO DISPONÍVEL"
+   },
+   {
+    "pas": "312210",
+    "nome": "SUZANA ABRAMOVICZ MANDEL",
+    "pessoa": "PF",
+    "decisao": "2026-11-30",
+    "pena": "MULTA",
+    "multa": 25000.0,
+    "recurso": "NÃO",
+    "situacao": "REGISTRO DE MULTA NÃO DISPONÍVEL"
+   },
+   {
+    "pas": "316509",
+    "nome": "UNIAO CASINGS IMPORTACAO E EXPORTACAO LTDA",
+    "pessoa": "PJ",
+    "decisao": "2026-11-30",
+    "pena": "MULTA",
+    "multa": 25000.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
    {
     "pas": "316044",
     "nome": "ALBERT GUENTER ERICH MORGEN JUNIOR",
@@ -498,326 +818,6 @@
    {
     "pas": "316138",
     "nome": "CALIPSON TADEU NOGUEIRA DA GAMA",
-    "pessoa": "PF",
-    "decisao": "2026-11-27",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "315954",
-    "nome": "CAROLINA DE ALMEIDA FERNANDES DIAS MAIA",
-    "pessoa": "PF",
-    "decisao": "2026-11-27",
-    "pena": "MULTA",
-    "multa": 12500.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316101",
-    "nome": "CROPCHEM LTDA.",
-    "pessoa": "PJ",
-    "decisao": "2026-11-27",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316012",
-    "nome": "DALVA NUNES DA SILVA",
-    "pessoa": "PF",
-    "decisao": "2026-11-27",
-    "pena": "MULTA",
-    "multa": 12500.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316380",
-    "nome": "ELAINE MOREIRA DE OLIVEIRA",
-    "pessoa": "PF",
-    "decisao": "2026-11-27",
-    "pena": "MULTA",
-    "multa": 12500.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316203",
-    "nome": "FERNANDO WEIGERT",
-    "pessoa": "PF",
-    "decisao": "2026-11-27",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316092",
-    "nome": "GE POWER CONVERSION BRASIL LTDA.",
-    "pessoa": "PJ",
-    "decisao": "2026-11-27",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316193",
-    "nome": "GIANCARLO BEGA PIZZA",
-    "pessoa": "PF",
-    "decisao": "2026-11-27",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316219",
-    "nome": "HELIO ALMEIDA GOMES",
-    "pessoa": "PF",
-    "decisao": "2026-11-27",
-    "pena": "MULTA",
-    "multa": 12500.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316007",
-    "nome": "HELOISA MARIA PENTAGNA GUIMARAES HENRIQUES",
-    "pessoa": "PF",
-    "decisao": "2026-11-27",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316535",
-    "nome": "HOWDEN SOUTH AMERICA VENTILADORES E COMPRESSORES INDUSTRIA E COMERCIO LTDA.",
-    "pessoa": "PJ",
-    "decisao": "2026-11-27",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316094",
-    "nome": "IMOBILIARIA C ROLIM LTDA",
-    "pessoa": "PJ",
-    "decisao": "2026-11-27",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316216",
-    "nome": "IVAN LIMA",
-    "pessoa": "PF",
-    "decisao": "2026-11-27",
-    "pena": "MULTA",
-    "multa": 12500.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316512",
-    "nome": "JJR EMPREENDIMENTOS E PARTICIPACOES LTDA",
-    "pessoa": "PJ",
-    "decisao": "2026-11-27",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "REGISTRO DE MULTA NÃO DISPONÍVEL"
-   },
-   {
-    "pas": "315904",
-    "nome": "JORGE LUIS MORAN",
-    "pessoa": "PF",
-    "decisao": "2026-11-27",
-    "pena": "MULTA",
-    "multa": 12500.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316003",
-    "nome": "JOSE DA SILVA MENDONCA NETO",
-    "pessoa": "PF",
-    "decisao": "2026-11-27",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316002",
-    "nome": "JOSE EUGENIO BARRETO DA SILVA",
-    "pessoa": "PF",
-    "decisao": "2026-11-27",
-    "pena": "MULTA",
-    "multa": 12500.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "315997",
-    "nome": "JOSE ROBERTO PAES",
-    "pessoa": "PF",
-    "decisao": "2026-11-27",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "315895",
-    "nome": "LIDIA CARVALHO CASTELO BRANCO BARREIRA OLIVEIRA",
-    "pessoa": "PF",
-    "decisao": "2026-11-27",
-    "pena": "MULTA",
-    "multa": 12500.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "315884",
-    "nome": "LUIZ CARLOS WELTER",
-    "pessoa": "PF",
-    "decisao": "2026-11-27",
-    "pena": "MULTA",
-    "multa": 12500.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316183",
-    "nome": "LUIZ FERNANDO CAMARGO VIEIRA ROMANO",
-    "pessoa": "PF",
-    "decisao": "2026-11-27",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316223",
-    "nome": "LUIZA AMORIM GUTJAHR WILLMS",
-    "pessoa": "PF",
-    "decisao": "2026-11-27",
-    "pena": "MULTA",
-    "multa": 12500.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316181",
-    "nome": "MATTHIAS SCHUPP",
-    "pessoa": "PF",
-    "decisao": "2026-11-27",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316136",
-    "nome": "MAURO LUIZ IECKER VIEIRA",
-    "pessoa": "PF",
-    "decisao": "2026-11-27",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316036",
-    "nome": "MURILO PARENTE LIMA DOS SANTOS",
-    "pessoa": "PF",
-    "decisao": "2026-11-27",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "315955",
-    "nome": "PAULO DAWTON BAIOCCHI PIMENTA",
-    "pessoa": "PF",
-    "decisao": "2026-11-27",
-    "pena": "MULTA",
-    "multa": 12500.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316062",
-    "nome": "PBG S/A",
-    "pessoa": "PJ",
-    "decisao": "2026-11-27",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316018",
-    "nome": "PEDRO DE OLIVEIRA CRONEMBERGER",
-    "pessoa": "PF",
-    "decisao": "2026-11-27",
-    "pena": "MULTA",
-    "multa": 12500.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316066",
-    "nome": "POSITIVO TECNOLOGIA S.A.",
-    "pessoa": "PJ",
-    "decisao": "2026-11-27",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316137",
-    "nome": "ROBERTO DE LEPELEIRE",
-    "pessoa": "PF",
-    "decisao": "2026-11-27",
-    "pena": "MULTA",
-    "multa": 12500.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "315885",
-    "nome": "ROSANE PRATES DE AMORIM GUTJAHR",
-    "pessoa": "PF",
-    "decisao": "2026-11-27",
-    "pena": "MULTA",
-    "multa": 12500.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316170",
-    "nome": "RUDOLF EDUARD VON SINNER",
-    "pessoa": "PF",
-    "decisao": "2026-11-27",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316174",
-    "nome": "THOMAS RYAN BROYLES",
     "pessoa": "PF",
     "decisao": "2026-11-27",
     "pena": "MULTA",
@@ -951,7 +951,7 @@
    "finalizados": 333
   },
   "abertos_12m": {
-   "ini": "2025-11-29",
+   "ini": "2025-11-30",
    "processos": 66,
    "acusados": 178
   },

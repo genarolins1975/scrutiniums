@@ -1,23 +1,23 @@
 {
  "disponivel": true,
- "gerado_em": "2026-11-22T18:56:55+00:00",
+ "gerado_em": "2026-11-30T23:36:50+00:00",
  "mes": "2026-10",
  "cobertura_tx_pct": 90.8,
  "mes_tx": "2026-09",
- "sintese": "Em 2026-10, o Pix registrou 8.12 bilhões de transações (+11.8% em 12 meses) movimentando R$ 3.88 trilhões (+17.0%), com valor médio de R$ 478 por transação. No trimestre 2026-T2, o Pix respondeu por 56.0% da quantidade de transações entre os instrumentos comparados. Pagamentos de pessoas a empresas (P2B) já são 46% da quantidade na base transacional.",
+ "sintese": "Em 2026-10, o Pix registrou 8.12 bilhões de transações (+11.9% em 12 meses) movimentando R$ 3.88 trilhões (+17.1%), com valor médio de R$ 478 por transação. No trimestre 2026-T3, o Pix respondeu por 56.8% da quantidade de transações entre os instrumentos comparados. Pagamentos de pessoas a empresas (P2B) já são 46% da quantidade na base transacional.",
  "kpis": {
   "qtd": {
-   "v": 8120646870.0,
-   "yoy": 11.8
+   "v": 8123083010.0,
+   "yoy": 11.9
   },
   "valor": {
-   "v": 3878381880000.0,
-   "yoy": 17.0,
-   "vr": 3878381880000.0
+   "v": 3884411310000.0,
+   "yoy": 17.1,
+   "vr": 3884411310000.0
   },
   "ticket": {
-   "v": 477.6,
-   "yoy": 4.6
+   "v": 478.19,
+   "yoy": 4.7
   },
   "usuarios": {
    "v": 187785690.0,
@@ -26,8 +26,8 @@
    "data": "2026-10-31"
   },
   "part_tri": {
-   "v": 56.0,
-   "tri": "2026-T2"
+   "v": 56.8,
+   "tri": "2026-T3"
   }
  },
  "series": {
@@ -1021,10 +1021,10 @@
    },
    {
     "p": "2026-10",
-    "q": 8120646870.0,
-    "v": 3878381880000.0,
-    "vr": 3878381880000.0,
-    "t": 477.6
+    "q": 8123083010.0,
+    "v": 3884411310000.0,
+    "vr": 3884411310000.0,
+    "t": 478.19
    }
   ],
   "TED": [
@@ -6055,7 +6055,8 @@
    "2025-09-30",
    "2025-12-31",
    "2026-03-31",
-   "2026-06-30"
+   "2026-06-30",
+   "2026-09-30"
   ],
   "dados": {
    "2015-03-31": {
@@ -7464,8 +7465,8 @@
    },
    "2021-09-30": {
     "Boleto": {
-     "q": 1457158940.0,
-     "v": 1846854500000.0
+     "q": 1457245870.0,
+     "v": 1846823070000.0
     },
     "CartaoCredito": {
      "q": 3308864100.0,
@@ -7492,8 +7493,8 @@
      "v": 22306750000.0
     },
     "DebitoDireto": {
-     "q": 1765464800.0,
-     "v": 586001770000.0
+     "q": 1766734540.0,
+     "v": 586003160000.0
     },
     "Pix": {
      "q": 2863336940.0,
@@ -7512,8 +7513,8 @@
      "v": 9257046280000.0
     },
     "TransIntrabancaria": {
-     "q": 253777550.0,
-     "v": 3338509990000.0
+     "q": 253783890.0,
+     "v": 3338694480000.0
     }
    },
    "2021-12-31": {
@@ -7600,8 +7601,8 @@
      "v": 11976360000.0
     },
     "DebitoDireto": {
-     "q": 1912432660.0,
-     "v": 688884850000.0
+     "q": 1912432620.0,
+     "v": 688859850000.0
     },
     "Pix": {
      "q": 4250023750.0,
@@ -7621,7 +7622,7 @@
     },
     "TransIntrabancaria": {
      "q": 283315350.0,
-     "v": 3563470960000.0
+     "v": 3563471690000.0
     }
    },
    "2022-06-30": {
@@ -7654,8 +7655,8 @@
      "v": 17081529999.999998
     },
     "DebitoDireto": {
-     "q": 1872691870.0,
-     "v": 668029570000.0
+     "q": 1872692090.0,
+     "v": 668007540000.0
     },
     "Pix": {
      "q": 5447448220.0,
@@ -7675,7 +7676,7 @@
     },
     "TransIntrabancaria": {
      "q": 273562680.0,
-     "v": 3929159300000.0
+     "v": 3929160060000.0
     }
    },
    "2022-09-30": {
@@ -7729,7 +7730,7 @@
     },
     "TransIntrabancaria": {
      "q": 277870520.0,
-     "v": 4161528920000.0
+     "v": 4161529560000.0
     }
    },
    "2022-12-31": {
@@ -7783,7 +7784,7 @@
     },
     "TransIntrabancaria": {
      "q": 291857260.0,
-     "v": 4217216940000.0005
+     "v": 4217217440000.0005
     }
    },
    "2023-03-31": {
@@ -7837,7 +7838,7 @@
     },
     "TransIntrabancaria": {
      "q": 261953090.0,
-     "v": 4106689190000.0
+     "v": 4106689380000.0
     }
    },
    "2023-06-30": {
@@ -7891,7 +7892,7 @@
     },
     "TransIntrabancaria": {
      "q": 280737460.0,
-     "v": 4213391330000.0
+     "v": 4213391480000.0005
     }
    },
    "2023-09-30": {
@@ -8214,8 +8215,8 @@
      "v": 11660532130000.0
     },
     "TransIntrabancaria": {
-     "q": 558952190.0,
-     "v": 5637627510000.0
+     "q": 559026450.0,
+     "v": 5637763770000.0
     }
    },
    "2025-03-31": {
@@ -8268,8 +8269,8 @@
      "v": 10767686150000.0
     },
     "TransIntrabancaria": {
-     "q": 571106090.0,
-     "v": 5028575070000.0
+     "q": 571183490.0,
+     "v": 5028612790000.0
     }
    },
    "2025-06-30": {
@@ -8541,9 +8542,63 @@
      "q": 992896930.0,
      "v": 5534490940000.0
     }
+   },
+   "2026-09-30": {
+    "Boleto": {
+     "q": 1381362000.0,
+     "v": 2480434340000.0
+    },
+    "CartaoCredito": {
+     "q": 5993769390.0,
+     "v": 838349140000.0
+    },
+    "CartaoDebito": {
+     "q": 4093023090.0,
+     "v": 233512050000.0
+    },
+    "CartaoPrePago": {
+     "q": 1954653270.0,
+     "v": 80172200000.0
+    },
+    "Cheque": {
+     "q": 26824280.0,
+     "v": 181078470000.0
+    },
+    "Convenios": {
+     "q": 682033170.0,
+     "v": 1162124330000.0
+    },
+    "DOC": {
+     "q": 0.0,
+     "v": 0.0
+    },
+    "DebitoDireto": {
+     "q": 2243089060.0,
+     "v": 745129010000.0
+    },
+    "Pix": {
+     "q": 23978339980.0,
+     "v": 11345515600000.0
+    },
+    "Saques": {
+     "q": 576255780.0,
+     "v": 465341660000.0
+    },
+    "TEC": {
+     "q": 0.0,
+     "v": 0.0
+    },
+    "TED": {
+     "q": 197279150.0,
+     "v": 12090610540000.0
+    },
+    "TransIntrabancaria": {
+     "q": 1054943690.0,
+     "v": 5968219100000.0
+    }
    }
   },
-  "tri0": "2026-06-30",
+  "tri0": "2026-09-30",
   "nomes": {
    "Pix": "Pix",
    "TED": "TED",
@@ -14949,8 +15004,8 @@
    "dev_integral_v": 10998092.06,
    "dev_parcial_v": 6013211.68,
    "pct_devolucao": 7.84,
-   "usuarios_marcados": 34381.0,
-   "chaves_marcadas": 37686.0
+   "usuarios_marcados": 34380.0,
+   "chaves_marcadas": 37685.0
   },
   {
    "p": "2022-04",
@@ -14962,8 +15017,8 @@
    "dev_integral_v": 8494563.65,
    "dev_parcial_v": 3582905.43,
    "pct_devolucao": 6.78,
-   "usuarios_marcados": 30809.0,
-   "chaves_marcadas": 34035.0
+   "usuarios_marcados": 30808.0,
+   "chaves_marcadas": 34034.0
   },
   {
    "p": "2022-05",
@@ -14988,8 +15043,8 @@
    "dev_integral_v": 15034322.97,
    "dev_parcial_v": 4462071.77,
    "pct_devolucao": 8.72,
-   "usuarios_marcados": 35891.0,
-   "chaves_marcadas": 40187.0
+   "usuarios_marcados": 35890.0,
+   "chaves_marcadas": 40186.0
   },
   {
    "p": "2022-07",
@@ -15001,8 +15056,8 @@
    "dev_integral_v": 9793327.15,
    "dev_parcial_v": 4361098.23,
    "pct_devolucao": 6.62,
-   "usuarios_marcados": 36583.0,
-   "chaves_marcadas": 40708.0
+   "usuarios_marcados": 36582.0,
+   "chaves_marcadas": 40707.0
   },
   {
    "p": "2022-08",
@@ -15014,8 +15069,8 @@
    "dev_integral_v": 10758903.55,
    "dev_parcial_v": 4878295.45,
    "pct_devolucao": 6.69,
-   "usuarios_marcados": 38951.0,
-   "chaves_marcadas": 41604.0
+   "usuarios_marcados": 38950.0,
+   "chaves_marcadas": 41603.0
   },
   {
    "p": "2022-09",
@@ -15032,10 +15087,10 @@
   },
   {
    "p": "2022-10",
-   "contestados_q": 199364.0,
-   "aceitas_q": 147113.0,
+   "contestados_q": 199363.0,
+   "aceitas_q": 147112.0,
    "aceitas_100mil": 7.18,
-   "valor_contestado": 232190741.27,
+   "valor_contestado": 232190574.26,
    "dev_integral_q": 14840.0,
    "dev_integral_v": 15522803.17,
    "dev_parcial_v": 6667304.82,
@@ -15058,10 +15113,10 @@
   },
   {
    "p": "2022-12",
-   "contestados_q": 272182.0,
-   "aceitas_q": 184605.0,
+   "contestados_q": 272181.0,
+   "aceitas_q": 184604.0,
    "aceitas_100mil": 7.618,
-   "valor_contestado": 777577423.07,
+   "valor_contestado": 777574923.07,
    "dev_integral_q": 16987.0,
    "dev_integral_v": 14551837.02,
    "dev_parcial_v": 7705261.98,
@@ -15071,10 +15126,10 @@
   },
   {
    "p": "2023-01",
-   "contestados_q": 208926.0,
-   "aceitas_q": 140714.0,
+   "contestados_q": 208925.0,
+   "aceitas_q": 140713.0,
    "aceitas_100mil": 6.446,
-   "valor_contestado": 254667303.59,
+   "valor_contestado": 254667253.59,
    "dev_integral_q": 14719.0,
    "dev_integral_v": 12605085.82,
    "dev_parcial_v": 7222005.07,
@@ -15092,21 +15147,21 @@
    "dev_integral_v": 14631634.06,
    "dev_parcial_v": 9850732.78,
    "pct_devolucao": 9.84,
-   "usuarios_marcados": 45957.0,
-   "chaves_marcadas": 51725.0
+   "usuarios_marcados": 45956.0,
+   "chaves_marcadas": 51724.0
   },
   {
    "p": "2023-03",
-   "contestados_q": 278685.0,
-   "aceitas_q": 185651.0,
+   "contestados_q": 278684.0,
+   "aceitas_q": 185650.0,
    "aceitas_100mil": 7.292,
-   "valor_contestado": 322762122.86,
+   "valor_contestado": 322761972.86,
    "dev_integral_q": 19288.0,
    "dev_integral_v": 17933410.5,
-   "dev_parcial_v": 10048435.55,
+   "dev_parcial_v": 10048433.79,
    "pct_devolucao": 8.67,
-   "usuarios_marcados": 55078.0,
-   "chaves_marcadas": 61388.0
+   "usuarios_marcados": 55077.0,
+   "chaves_marcadas": 61387.0
   },
   {
    "p": "2023-04",
@@ -15118,8 +15173,8 @@
    "dev_integral_v": 17104572.55,
    "dev_parcial_v": 13630556.5,
    "pct_devolucao": 9.03,
-   "usuarios_marcados": 53626.0,
-   "chaves_marcadas": 59089.0
+   "usuarios_marcados": 53625.0,
+   "chaves_marcadas": 59088.0
   },
   {
    "p": "2023-05",
@@ -15131,8 +15186,8 @@
    "dev_integral_v": 29141561.1,
    "dev_parcial_v": 10030452.15,
    "pct_devolucao": 9.28,
-   "usuarios_marcados": 65598.0,
-   "chaves_marcadas": 71555.0
+   "usuarios_marcados": 65597.0,
+   "chaves_marcadas": 71554.0
   },
   {
    "p": "2023-06",
@@ -15144,12 +15199,12 @@
    "dev_integral_v": 19854822.46,
    "dev_parcial_v": 10014782.56,
    "pct_devolucao": 9.34,
-   "usuarios_marcados": 66918.0,
+   "usuarios_marcados": 66917.0,
    "chaves_marcadas": 73018.0
   },
   {
    "p": "2023-07",
-   "contestados_q": 403428.0,
+   "contestados_q": 403421.0,
    "aceitas_q": 230453.0,
    "aceitas_100mil": 7.488,
    "valor_contestado": 343271986.06,
@@ -15157,8 +15212,8 @@
    "dev_integral_v": 19533694.57,
    "dev_parcial_v": 9576716.17,
    "pct_devolucao": 8.48,
-   "usuarios_marcados": 72005.0,
-   "chaves_marcadas": 79648.0
+   "usuarios_marcados": 72003.0,
+   "chaves_marcadas": 79646.0
   },
   {
    "p": "2023-08",
@@ -15188,16 +15243,16 @@
   },
   {
    "p": "2023-10",
-   "contestados_q": 477914.0,
-   "aceitas_q": 244351.0,
+   "contestados_q": 477905.0,
+   "aceitas_q": 244344.0,
    "aceitas_100mil": 6.874,
-   "valor_contestado": 455754645.95,
+   "valor_contestado": 455744245.95,
    "dev_integral_q": 31365.0,
    "dev_integral_v": 25891679.47,
    "dev_parcial_v": 15502650.07,
    "pct_devolucao": 9.08,
-   "usuarios_marcados": 64587.0,
-   "chaves_marcadas": 68531.0
+   "usuarios_marcados": 64586.0,
+   "chaves_marcadas": 68530.0
   },
   {
    "p": "2023-11",
@@ -15209,8 +15264,8 @@
    "dev_integral_v": 35898697.93,
    "dev_parcial_v": 11692922.99,
    "pct_devolucao": 10.76,
-   "usuarios_marcados": 64008.0,
-   "chaves_marcadas": 67448.0
+   "usuarios_marcados": 63931.0,
+   "chaves_marcadas": 67372.0
   },
   {
    "p": "2023-12",
@@ -15222,8 +15277,8 @@
    "dev_integral_v": 28030839.98,
    "dev_parcial_v": 8456063.78,
    "pct_devolucao": 8.99,
-   "usuarios_marcados": 75893.0,
-   "chaves_marcadas": 82870.0
+   "usuarios_marcados": 75773.0,
+   "chaves_marcadas": 82753.0
   },
   {
    "p": "2024-01",
@@ -15235,8 +15290,8 @@
    "dev_integral_v": 27264748.79,
    "dev_parcial_v": 12637688.33,
    "pct_devolucao": 8.42,
-   "usuarios_marcados": 77163.0,
-   "chaves_marcadas": 84106.0
+   "usuarios_marcados": 76209.0,
+   "chaves_marcadas": 83271.0
   },
   {
    "p": "2024-02",
@@ -15248,8 +15303,8 @@
    "dev_integral_v": 20329558.97,
    "dev_parcial_v": 10869164.56,
    "pct_devolucao": 7.41,
-   "usuarios_marcados": 72689.0,
-   "chaves_marcadas": 78306.0
+   "usuarios_marcados": 71462.0,
+   "chaves_marcadas": 77199.0
   },
   {
    "p": "2024-03",
@@ -15261,8 +15316,8 @@
    "dev_integral_v": 29350097.63,
    "dev_parcial_v": 15658177.55,
    "pct_devolucao": 8.15,
-   "usuarios_marcados": 80795.0,
-   "chaves_marcadas": 88725.0
+   "usuarios_marcados": 79797.0,
+   "chaves_marcadas": 87782.0
   },
   {
    "p": "2024-04",
@@ -15274,8 +15329,8 @@
    "dev_integral_v": 23131456.96,
    "dev_parcial_v": 10640496.28,
    "pct_devolucao": 7.48,
-   "usuarios_marcados": 80500.0,
-   "chaves_marcadas": 87988.0
+   "usuarios_marcados": 79821.0,
+   "chaves_marcadas": 87321.0
   },
   {
    "p": "2024-05",
@@ -15287,8 +15342,8 @@
    "dev_integral_v": 29102491.12,
    "dev_parcial_v": 18368850.46,
    "pct_devolucao": 8.83,
-   "usuarios_marcados": 109959.0,
-   "chaves_marcadas": 115002.0
+   "usuarios_marcados": 109289.0,
+   "chaves_marcadas": 114322.0
   },
   {
    "p": "2024-06",
@@ -15300,8 +15355,8 @@
    "dev_integral_v": 26670045.76,
    "dev_parcial_v": 12659754.68,
    "pct_devolucao": 8.58,
-   "usuarios_marcados": 96792.0,
-   "chaves_marcadas": 100428.0
+   "usuarios_marcados": 95346.0,
+   "chaves_marcadas": 99642.0
   },
   {
    "p": "2024-07",
@@ -15313,8 +15368,8 @@
    "dev_integral_v": 29139817.57,
    "dev_parcial_v": 14460767.37,
    "pct_devolucao": 7.65,
-   "usuarios_marcados": 122315.0,
-   "chaves_marcadas": 129758.0
+   "usuarios_marcados": 120394.0,
+   "chaves_marcadas": 128648.0
   },
   {
    "p": "2024-08",
@@ -15326,8 +15381,8 @@
    "dev_integral_v": 51285171.91,
    "dev_parcial_v": 31845147.72,
    "pct_devolucao": 9.87,
-   "usuarios_marcados": 110558.0,
-   "chaves_marcadas": 118473.0
+   "usuarios_marcados": 108879.0,
+   "chaves_marcadas": 117425.0
   },
   {
    "p": "2024-09",
@@ -15339,34 +15394,34 @@
    "dev_integral_v": 28637283.24,
    "dev_parcial_v": 12712522.0,
    "pct_devolucao": 7.11,
-   "usuarios_marcados": 106854.0,
-   "chaves_marcadas": 114288.0
+   "usuarios_marcados": 105271.0,
+   "chaves_marcadas": 113263.0
   },
   {
    "p": "2024-10",
-   "contestados_q": 1262995.0,
-   "aceitas_q": 494690.0,
+   "contestados_q": 1262993.0,
+   "aceitas_q": 494689.0,
    "aceitas_100mil": 9.707,
-   "valor_contestado": 628578816.77,
+   "valor_contestado": 628578416.77,
    "dev_integral_q": 122792.0,
    "dev_integral_v": 39914254.85,
-   "dev_parcial_v": 15032820.27,
+   "dev_parcial_v": 15032432.27,
    "pct_devolucao": 8.74,
-   "usuarios_marcados": 107502.0,
-   "chaves_marcadas": 116164.0
+   "usuarios_marcados": 106069.0,
+   "chaves_marcadas": 114861.0
   },
   {
    "p": "2024-11",
-   "contestados_q": 1408725.0,
-   "aceitas_q": 492064.0,
+   "contestados_q": 1408724.0,
+   "aceitas_q": 492063.0,
    "aceitas_100mil": 9.515,
-   "valor_contestado": 628690003.03,
-   "dev_integral_q": 54160.0,
-   "dev_integral_v": 24548545.83,
+   "valor_contestado": 628689878.03,
+   "dev_integral_q": 54159.0,
+   "dev_integral_v": 24548420.83,
    "dev_parcial_v": 15490359.01,
    "pct_devolucao": 6.37,
-   "usuarios_marcados": 121354.0,
-   "chaves_marcadas": 134632.0
+   "usuarios_marcados": 119289.0,
+   "chaves_marcadas": 132598.0
   },
   {
    "p": "2024-12",
@@ -15378,8 +15433,8 @@
    "dev_integral_v": 27761889.91,
    "dev_parcial_v": 15069414.89,
    "pct_devolucao": 7.91,
-   "usuarios_marcados": 118137.0,
-   "chaves_marcadas": 130350.0
+   "usuarios_marcados": 116336.0,
+   "chaves_marcadas": 128654.0
   },
   {
    "p": "2025-01",
@@ -15391,8 +15446,8 @@
    "dev_integral_v": 28833867.69,
    "dev_parcial_v": 37215140.33,
    "pct_devolucao": 12.16,
-   "usuarios_marcados": 104927.0,
-   "chaves_marcadas": 111183.0
+   "usuarios_marcados": 103587.0,
+   "chaves_marcadas": 109964.0
   },
   {
    "p": "2025-02",
@@ -15404,8 +15459,8 @@
    "dev_integral_v": 20715832.37,
    "dev_parcial_v": 12267767.4,
    "pct_devolucao": 4.98,
-   "usuarios_marcados": 98122.0,
-   "chaves_marcadas": 103295.0
+   "usuarios_marcados": 96347.0,
+   "chaves_marcadas": 101751.0
   },
   {
    "p": "2025-03",
@@ -15417,21 +15472,21 @@
    "dev_integral_v": 18537850.49,
    "dev_parcial_v": 10213257.41,
    "pct_devolucao": 5.1,
-   "usuarios_marcados": 102655.0,
-   "chaves_marcadas": 105686.0
+   "usuarios_marcados": 99308.0,
+   "chaves_marcadas": 103014.0
   },
   {
    "p": "2025-04",
-   "contestados_q": 1393655.0,
-   "aceitas_q": 372499.0,
+   "contestados_q": 1393650.0,
+   "aceitas_q": 372496.0,
    "aceitas_100mil": 6.654,
-   "valor_contestado": 603531824.79,
+   "valor_contestado": 603507424.79,
    "dev_integral_q": 80425.0,
    "dev_integral_v": 46416988.07,
    "dev_parcial_v": 21070310.23,
    "pct_devolucao": 11.18,
-   "usuarios_marcados": 112142.0,
-   "chaves_marcadas": 114650.0
+   "usuarios_marcados": 107698.0,
+   "chaves_marcadas": 111250.0
   },
   {
    "p": "2025-05",
@@ -15443,8 +15498,8 @@
    "dev_integral_v": 38849444.74,
    "dev_parcial_v": 15702064.43,
    "pct_devolucao": 11.23,
-   "usuarios_marcados": 104621.0,
-   "chaves_marcadas": 106797.0
+   "usuarios_marcados": 100382.0,
+   "chaves_marcadas": 103557.0
   },
   {
    "p": "2025-06",
@@ -15456,8 +15511,8 @@
    "dev_integral_v": 34476615.69,
    "dev_parcial_v": 18910916.07,
    "pct_devolucao": 7.95,
-   "usuarios_marcados": 99686.0,
-   "chaves_marcadas": 101328.0
+   "usuarios_marcados": 95966.0,
+   "chaves_marcadas": 98522.0
   },
   {
    "p": "2025-07",
@@ -15469,8 +15524,8 @@
    "dev_integral_v": 40389001.35,
    "dev_parcial_v": 28921454.82,
    "pct_devolucao": 9.92,
-   "usuarios_marcados": 115893.0,
-   "chaves_marcadas": 120148.0
+   "usuarios_marcados": 113708.0,
+   "chaves_marcadas": 118063.0
   },
   {
    "p": "2025-08",
@@ -15482,8 +15537,8 @@
    "dev_integral_v": 61592739.4,
    "dev_parcial_v": 26467930.33,
    "pct_devolucao": 12.1,
-   "usuarios_marcados": 107082.0,
-   "chaves_marcadas": 110897.0
+   "usuarios_marcados": 105054.0,
+   "chaves_marcadas": 108782.0
   },
   {
    "p": "2025-09",
@@ -15495,90 +15550,90 @@
    "dev_integral_v": 34541000.24,
    "dev_parcial_v": 16473342.9,
    "pct_devolucao": 8.35,
-   "usuarios_marcados": 103060.0,
-   "chaves_marcadas": 104669.0
+   "usuarios_marcados": 102356.0,
+   "chaves_marcadas": 103715.0
   },
   {
    "p": "2025-10",
-   "contestados_q": 3455718.0,
-   "aceitas_q": 367829.0,
+   "contestados_q": 3455716.0,
+   "aceitas_q": 367827.0,
    "aceitas_100mil": 5.7,
-   "valor_contestado": 769471032.32,
+   "valor_contestado": 769471005.32,
    "dev_integral_q": 64139.0,
    "dev_integral_v": 45095766.71,
    "dev_parcial_v": 25518924.01,
    "pct_devolucao": 9.18,
-   "usuarios_marcados": 164508.0,
-   "chaves_marcadas": 138572.0
+   "usuarios_marcados": 162167.0,
+   "chaves_marcadas": 136163.0
   },
   {
    "p": "2025-11",
-   "contestados_q": 3504874.0,
-   "aceitas_q": 288558.0,
+   "contestados_q": 3504862.0,
+   "aceitas_q": 288557.0,
    "aceitas_100mil": 4.466,
-   "valor_contestado": 859835828.02,
+   "valor_contestado": 859835758.02,
    "dev_integral_q": 49411.0,
    "dev_integral_v": 39053264.89,
    "dev_parcial_v": 19768323.93,
    "pct_devolucao": 6.84,
-   "usuarios_marcados": 116224.0,
-   "chaves_marcadas": 115411.0
+   "usuarios_marcados": 112568.0,
+   "chaves_marcadas": 111844.0
   },
   {
    "p": "2025-12",
-   "contestados_q": 3771572.0,
-   "aceitas_q": 322509.0,
+   "contestados_q": 3771561.0,
+   "aceitas_q": 322507.0,
    "aceitas_100mil": 4.543,
-   "valor_contestado": 573911196.56,
+   "valor_contestado": 573911054.66,
    "dev_integral_q": 52791.0,
    "dev_integral_v": 36928728.49,
    "dev_parcial_v": 18132016.47,
    "pct_devolucao": 9.59,
-   "usuarios_marcados": 120211.0,
-   "chaves_marcadas": 118537.0
+   "usuarios_marcados": 115920.0,
+   "chaves_marcadas": 114296.0
   },
   {
    "p": "2026-01",
-   "contestados_q": 3181511.0,
-   "aceitas_q": 279018.0,
+   "contestados_q": 3181501.0,
+   "aceitas_q": 279016.0,
    "aceitas_100mil": 4.384,
-   "valor_contestado": 722992475.94,
+   "valor_contestado": 722991935.94,
    "dev_integral_q": 43617.0,
    "dev_integral_v": 66084262.74,
-   "dev_parcial_v": 45284055.63,
+   "dev_parcial_v": 45283943.06,
    "pct_devolucao": 15.4,
-   "usuarios_marcados": 100947.0,
-   "chaves_marcadas": 99819.0
+   "usuarios_marcados": 97764.0,
+   "chaves_marcadas": 96524.0
   },
   {
    "p": "2026-02",
-   "contestados_q": 2813637.0,
-   "aceitas_q": 281555.0,
+   "contestados_q": 2813635.0,
+   "aceitas_q": 281554.0,
    "aceitas_100mil": 4.703,
-   "valor_contestado": 655781819.29,
+   "valor_contestado": 655781790.29,
    "dev_integral_q": 42996.0,
    "dev_integral_v": 58309497.87,
    "dev_parcial_v": 28963083.04,
    "pct_devolucao": 13.31,
-   "usuarios_marcados": 95700.0,
-   "chaves_marcadas": 92709.0
+   "usuarios_marcados": 92352.0,
+   "chaves_marcadas": 89322.0
   },
   {
    "p": "2026-03",
-   "contestados_q": 2925080.0,
-   "aceitas_q": 308756.0,
+   "contestados_q": 2925079.0,
+   "aceitas_q": 308755.0,
    "aceitas_100mil": 4.58,
-   "valor_contestado": 705335103.29,
+   "valor_contestado": 681835103.29,
    "dev_integral_q": 43928.0,
    "dev_integral_v": 65667976.41,
    "dev_parcial_v": 27386361.35,
-   "pct_devolucao": 13.19,
-   "usuarios_marcados": 106028.0,
-   "chaves_marcadas": 106061.0
+   "pct_devolucao": 13.65,
+   "usuarios_marcados": 102389.0,
+   "chaves_marcadas": 102423.0
   },
   {
    "p": "2026-04",
-   "contestados_q": 2960143.0,
+   "contestados_q": 2960137.0,
    "aceitas_q": 282959.0,
    "aceitas_100mil": 4.235,
    "valor_contestado": 598115920.98,
@@ -15586,12 +15641,12 @@
    "dev_integral_v": 74690289.26,
    "dev_parcial_v": 22521722.45,
    "pct_devolucao": 16.25,
-   "usuarios_marcados": 98590.0,
-   "chaves_marcadas": 96282.0
+   "usuarios_marcados": 95464.0,
+   "chaves_marcadas": 93039.0
   },
   {
    "p": "2026-05",
-   "contestados_q": 2870892.0,
+   "contestados_q": 2870890.0,
    "aceitas_q": 271633.0,
    "aceitas_100mil": 3.814,
    "valor_contestado": 630597007.04,
@@ -15599,104 +15654,64 @@
    "dev_integral_v": 57363337.79,
    "dev_parcial_v": 22338506.06,
    "pct_devolucao": 12.64,
-   "usuarios_marcados": 106629.0,
-   "chaves_marcadas": 99390.0
+   "usuarios_marcados": 104419.0,
+   "chaves_marcadas": 97020.0
   },
   {
    "p": "2026-06",
-   "contestados_q": 2788443.0,
-   "aceitas_q": 271201.0,
+   "contestados_q": 2788429.0,
+   "aceitas_q": 271196.0,
    "aceitas_100mil": 3.884,
-   "valor_contestado": 558315985.27,
+   "valor_contestado": 558310575.38,
    "dev_integral_q": 34131.0,
    "dev_integral_v": 45017746.26,
-   "dev_parcial_v": 21962470.94,
+   "dev_parcial_v": 21962454.94,
    "pct_devolucao": 12.0,
-   "usuarios_marcados": 88746.0,
-   "chaves_marcadas": 90483.0
+   "usuarios_marcados": 86704.0,
+   "chaves_marcadas": 88208.0
   },
   {
    "p": "2026-07",
-   "contestados_q": 3128823.0,
+   "contestados_q": 3128793.0,
    "aceitas_q": 293631.0,
    "aceitas_100mil": 4.057,
-   "valor_contestado": 521969949.18,
-   "dev_integral_q": 39641.0,
-   "dev_integral_v": 41276141.21,
-   "dev_parcial_v": 19650755.08,
+   "valor_contestado": 521968115.64,
+   "dev_integral_q": 39640.0,
+   "dev_integral_v": 41275615.21,
+   "dev_parcial_v": 19650642.48,
    "pct_devolucao": 11.67,
-   "usuarios_marcados": 89814.0,
-   "chaves_marcadas": 91346.0
+   "usuarios_marcados": 88069.0,
+   "chaves_marcadas": 89401.0
   },
   {
    "p": "2026-08",
-   "contestados_q": 3177329.0,
-   "aceitas_q": 262711.0,
+   "contestados_q": 3177296.0,
+   "aceitas_q": 262699.0,
    "aceitas_100mil": 3.566,
-   "valor_contestado": 610047785.26,
-   "dev_integral_q": 33315.0,
-   "dev_integral_v": 39121012.38,
-   "dev_parcial_v": 24897534.35,
+   "valor_contestado": 610035948.26,
+   "dev_integral_q": 33314.0,
+   "dev_integral_v": 39120862.38,
+   "dev_parcial_v": 24897239.75,
    "pct_devolucao": 10.49,
-   "usuarios_marcados": 90212.0,
-   "chaves_marcadas": 90905.0
+   "usuarios_marcados": 88955.0,
+   "chaves_marcadas": 89452.0
   },
   {
    "p": "2026-09",
-   "contestados_q": 3746803.0,
-   "aceitas_q": 274852.0,
-   "aceitas_100mil": 3.834,
-   "valor_contestado": 733089283.67,
-   "dev_integral_q": 35477.0,
-   "dev_integral_v": 67017333.96,
-   "dev_parcial_v": 39278499.36,
+   "contestados_q": 3746930.0,
+   "aceitas_q": 274823.0,
+   "aceitas_100mil": 3.833,
+   "valor_contestado": 733103624.19,
+   "dev_integral_q": 35474.0,
+   "dev_integral_v": 67028065.91,
+   "dev_parcial_v": 39278375.47,
    "pct_devolucao": 14.5,
-   "usuarios_marcados": 91118.0,
-   "chaves_marcadas": 93080.0
+   "usuarios_marcados": 90015.0,
+   "chaves_marcadas": 91790.0
   }
  ],
  "spi": {
   "diario_ult90": [
-   {
-    "p": "2026-08-24",
-    "q": 220256665.0,
-    "v": 123865974.83
-   },
-   {
-    "p": "2026-08-25",
-    "q": 225727752.0,
-    "v": 127741309.83
-   },
-   {
-    "p": "2026-08-26",
-    "q": 219154610.0,
-    "v": 108007885.82
-   },
-   {
-    "p": "2026-08-27",
-    "q": 226359562.0,
-    "v": 107112753.11
-   },
-   {
-    "p": "2026-08-28",
-    "q": 263056881.0,
-    "v": 136762577.78
-   },
-   {
-    "p": "2026-08-29",
-    "q": 247460680.0,
-    "v": 38528901.12
-   },
-   {
-    "p": "2026-08-30",
-    "q": 182513255.0,
-    "v": 23156698.41
-   },
-   {
-    "p": "2026-08-31",
-    "q": 249798618.0,
-    "v": 184895520.91
-   },
    {
     "p": "2026-09-01",
     "q": 266688114.0,
@@ -16104,8 +16119,48 @@
    },
    {
     "p": "2026-11-21",
-    "q": 236004301.0,
-    "v": 33106038.27
+    "q": 236039166.0,
+    "v": 33113438.83
+   },
+   {
+    "p": "2026-11-22",
+    "q": 178030801.0,
+    "v": 21041392.96
+   },
+   {
+    "p": "2026-11-23",
+    "q": 238874919.0,
+    "v": 176264690.12
+   },
+   {
+    "p": "2026-11-24",
+    "q": 229508893.0,
+    "v": 120994194.17
+   },
+   {
+    "p": "2026-11-25",
+    "q": 238264263.0,
+    "v": 139438495.39
+   },
+   {
+    "p": "2026-11-26",
+    "q": 233694643.0,
+    "v": 123303059.79
+   },
+   {
+    "p": "2026-11-27",
+    "q": 276503886.0,
+    "v": 153756008.65
+   },
+   {
+    "p": "2026-11-28",
+    "q": 255612371.0,
+    "v": 43879791.97
+   },
+   {
+    "p": "2026-11-29",
+    "q": 191047023.0,
+    "v": 24804278.86
    }
   ],
   "pico": {
@@ -16116,243 +16171,243 @@
   "intradia": [
    {
     "h": "00:00",
-    "q": 2560451.0,
-    "v": 317494273.03
+    "q": 2643711.0,
+    "v": 449673883.27
    },
    {
     "h": "00:30",
-    "q": 2234958.0,
-    "v": 228732491.43
+    "q": 2313104.0,
+    "v": 237596375.31
    },
    {
     "h": "01:00",
-    "q": 1830558.0,
-    "v": 278426175.28
+    "q": 1883480.0,
+    "v": 275431492.58
    },
    {
     "h": "01:30",
-    "q": 1466955.0,
-    "v": 175547511.74
+    "q": 1512261.0,
+    "v": 179561239.93
    },
    {
     "h": "02:00",
-    "q": 1192630.0,
-    "v": 149137962.36
+    "q": 1224475.0,
+    "v": 147678153.91
    },
    {
     "h": "02:30",
-    "q": 991990.0,
-    "v": 96804652.03
+    "q": 1021541.0,
+    "v": 122511409.85
    },
    {
     "h": "03:00",
-    "q": 864666.0,
-    "v": 312093117.97
+    "q": 887396.0,
+    "v": 262627220.81
    },
    {
     "h": "03:30",
-    "q": 749669.0,
-    "v": 161123895.29
+    "q": 771010.0,
+    "v": 176037836.22
    },
    {
     "h": "04:00",
-    "q": 779408.0,
-    "v": 451363729.82
+    "q": 790243.0,
+    "v": 529495253.48
    },
    {
     "h": "04:30",
-    "q": 750755.0,
-    "v": 278738779.26
+    "q": 771251.0,
+    "v": 318150974.85
    },
    {
     "h": "05:00",
-    "q": 1019687.0,
-    "v": 306339198.07
+    "q": 1033759.0,
+    "v": 373981712.09
    },
    {
     "h": "05:30",
-    "q": 1343656.0,
-    "v": 341012775.24
+    "q": 1362164.0,
+    "v": 362677337.62
    },
    {
     "h": "06:00",
-    "q": 2112786.0,
-    "v": 873463319.85
+    "q": 2142700.0,
+    "v": 871307496.78
    },
    {
     "h": "06:30",
-    "q": 2760116.0,
-    "v": 910279425.83
+    "q": 2782331.0,
+    "v": 904077555.07
    },
    {
     "h": "07:00",
-    "q": 3613493.0,
-    "v": 1429934837.21
+    "q": 3662840.0,
+    "v": 1415507682.9
    },
    {
     "h": "07:30",
-    "q": 4154875.0,
-    "v": 1442710299.48
+    "q": 4208053.0,
+    "v": 1413168962.42
    },
    {
     "h": "08:00",
-    "q": 4801653.0,
-    "v": 2127700223.88
+    "q": 4857744.0,
+    "v": 2064443275.14
    },
    {
     "h": "08:30",
-    "q": 5402387.0,
-    "v": 2373175392.62
+    "q": 5462386.0,
+    "v": 2382522833.83
    },
    {
     "h": "09:00",
-    "q": 5961631.0,
-    "v": 3697708692.04
+    "q": 6033433.0,
+    "v": 3718097370.83
    },
    {
     "h": "09:30",
-    "q": 6398806.0,
-    "v": 3821140437.13
+    "q": 6487871.0,
+    "v": 3663169923.08
    },
    {
     "h": "10:00",
-    "q": 6716218.0,
-    "v": 3691915887.53
+    "q": 6819071.0,
+    "v": 3673429236.86
    },
    {
     "h": "10:30",
-    "q": 7014906.0,
-    "v": 3870355228.42
+    "q": 7090510.0,
+    "v": 3767309538.59
    },
    {
     "h": "11:00",
-    "q": 7351511.0,
-    "v": 4004444045.77
+    "q": 7437857.0,
+    "v": 3988802946.52
    },
    {
     "h": "11:30",
-    "q": 7668329.0,
-    "v": 4074955723.29
+    "q": 7740601.0,
+    "v": 4021634859.2
    },
    {
     "h": "12:00",
-    "q": 7816119.0,
-    "v": 3908347233.14
+    "q": 7899991.0,
+    "v": 3780488897.04
    },
    {
     "h": "12:30",
-    "q": 7694108.0,
-    "v": 3464596297.82
+    "q": 7770703.0,
+    "v": 3421056507.96
    },
    {
     "h": "13:00",
-    "q": 7307551.0,
-    "v": 3122905956.19
+    "q": 7380478.0,
+    "v": 3131540735.58
    },
    {
     "h": "13:30",
-    "q": 6999941.0,
-    "v": 3421726314.89
+    "q": 7065174.0,
+    "v": 3372120710.09
    },
    {
     "h": "14:00",
-    "q": 6830287.0,
-    "v": 3956154241.67
+    "q": 6878753.0,
+    "v": 3942166106.66
    },
    {
     "h": "14:30",
-    "q": 6775915.0,
-    "v": 4293400123.05
+    "q": 6814135.0,
+    "v": 4252592652.2
    },
    {
     "h": "15:00",
-    "q": 6869766.0,
-    "v": 4759237802.96
+    "q": 6894145.0,
+    "v": 4634888445.23
    },
    {
     "h": "15:30",
-    "q": 6962968.0,
-    "v": 5332853751.71
+    "q": 6980886.0,
+    "v": 5137402584.78
    },
    {
     "h": "16:00",
-    "q": 7211605.0,
-    "v": 5027589451.52
+    "q": 7197146.0,
+    "v": 4935532536.29
    },
    {
     "h": "16:30",
-    "q": 7388823.0,
-    "v": 4916097571.57
+    "q": 7399516.0,
+    "v": 4684418798.61
    },
    {
     "h": "17:00",
-    "q": 7658429.0,
-    "v": 5416250685.92
+    "q": 7641825.0,
+    "v": 5152842779.66
    },
    {
     "h": "17:30",
-    "q": 7821058.0,
-    "v": 3975709728.42
+    "q": 7819601.0,
+    "v": 3868871822.1
    },
    {
     "h": "18:00",
-    "q": 7938507.0,
-    "v": 2854851893.43
+    "q": 7941858.0,
+    "v": 2926042816.11
    },
    {
     "h": "18:30",
-    "q": 7908591.0,
-    "v": 3331298884.36
+    "q": 7912759.0,
+    "v": 3358106383.96
    },
    {
     "h": "19:00",
-    "q": 7538045.0,
-    "v": 2160125473.44
+    "q": 7574380.0,
+    "v": 2198936522.14
    },
    {
     "h": "19:30",
-    "q": 7387004.0,
-    "v": 2512018671.44
+    "q": 7464736.0,
+    "v": 2383038962.08
    },
    {
     "h": "20:00",
-    "q": 6907701.0,
-    "v": 1183953791.65
+    "q": 7022283.0,
+    "v": 1212956416.58
    },
    {
     "h": "20:30",
-    "q": 6549391.0,
-    "v": 1093161184.25
+    "q": 6661960.0,
+    "v": 1092172951.2
    },
    {
     "h": "21:00",
-    "q": 6021708.0,
-    "v": 875531748.29
+    "q": 6163372.0,
+    "v": 884378270.73
    },
    {
     "h": "21:30",
-    "q": 5533147.0,
-    "v": 756364635.17
+    "q": 5646288.0,
+    "v": 780789662.79
    },
    {
     "h": "22:00",
-    "q": 4893098.0,
-    "v": 638904621.29
+    "q": 5001657.0,
+    "v": 647412680.84
    },
    {
     "h": "22:30",
-    "q": 4269505.0,
-    "v": 526545415.1
+    "q": 4346395.0,
+    "v": 542166141.43
    },
    {
     "h": "23:00",
-    "q": 3587859.0,
-    "v": 428595495.53
+    "q": 3637910.0,
+    "v": 439750949.56
    },
    {
     "h": "23:30",
-    "q": 2910275.0,
-    "v": 344692064.24
+    "q": 2932103.0,
+    "v": 352413272.44
    }
   ],
   "disponibilidade": [
