@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-11-30T23:36:58+00:00",
+ "gerado_em": "2026-12-02T08:06:52+00:00",
  "fonte": {
   "nome": "BCB — Matriz de Dados do Crédito Rural (MDCR/Sicor)",
   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/",
@@ -11,42 +11,102 @@
  "universo": {
   "serie_nacional": "FonteRecursos (fecha com Faixa ao centavo)",
   "estadual_e_municipal": "CusteioInvestimentoComercialIndustrialSemFiltros (idem)",
-  "cobertura_regiao_uf_pct": 96.22
+  "cobertura_regiao_uf_pct": 96.27
  },
- "mes_recente": "2026-10",
- "mes_fechado": "2026-09",
+ "mes_recente": "2026-11",
+ "mes_fechado": "2026-10",
  "janela_recuada": null,
  "meses_parciais": [
-  "2026-10"
+  "2026-11"
  ],
  "janela": {
-  "ini": "2025-10",
-  "fim": "2026-09"
+  "ini": "2025-11",
+  "fim": "2026-10"
  },
  "janela_anterior": {
-  "ini": "2023-12",
-  "fim": "2024-11"
+  "ini": "2024-01",
+  "fim": "2024-12"
  },
- "sintese": "Entre 2025-10 e 2026-09, o crédito rural somou R$ 326,9 bilhões em 2.495.418 contratos (-14,0% sobre os 12 meses anteriores). Custeio responde por 52% do valor e o PRONAF por 22%; 62% vem de fontes com taxa controlada. PR concentra 14,5% do valor contratado.",
+ "sintese": "Entre 2025-11 e 2026-10, o crédito rural somou R$ 319,6 bilhões em 2.440.272 contratos (-15,9% sobre os 12 meses anteriores). Custeio responde por 52% do valor e o PRONAF por 22%; 62% vem de fontes com taxa controlada. PR concentra 14,7% do valor contratado.",
  "kpis": {
-  "valor_12m": 326929163975.04,
-  "contratos_12m": 2495418,
-  "ticket_medio": 131011.78,
-  "var_12m_pct": -13.98,
-  "custeio_share": 52.37,
-  "investimento_share": 27.03,
-  "agricola_share": 63.18,
-  "pronaf_share": 21.83,
-  "controlada_share": 62.31,
-  "equalizada_share": 25.86,
-  "mulheres_share_qtd": 37.14,
-  "mulheres_share_valor": 20.23,
-  "cooperativas_share": 29.97,
-  "acima_1mi_share_valor": 53.75,
-  "ate_20mil_share_qtd": 60.84,
+  "valor_12m": 319629890845.23,
+  "contratos_12m": 2440272,
+  "ticket_medio": 130981.26,
+  "var_12m_pct": -15.89,
+  "custeio_share": 52.27,
+  "investimento_share": 26.72,
+  "agricola_share": 63.44,
+  "pronaf_share": 22.06,
+  "controlada_share": 62.46,
+  "equalizada_share": 26.62,
+  "mulheres_share_qtd": 37.02,
+  "mulheres_share_valor": 20.37,
+  "cooperativas_share": 30.6,
+  "acima_1mi_share_valor": 54.23,
+  "ate_20mil_share_qtd": 61.04,
   "municipios_com_contratacao": 5488
  },
  "serie_mensal": [
+  {
+   "mes": "2014-05",
+   "custeio": 8488294961.6,
+   "investimento": 4492156378.52,
+   "comercializacao": 2316675972.08,
+   "industrializacao": 0.0,
+   "qtd": 195250,
+   "agricola": 10659704220.47,
+   "pecuaria": 4637423091.73,
+   "parcial": false,
+   "valor": 15297127312.2
+  },
+  {
+   "mes": "2014-06",
+   "custeio": 9423507556.61,
+   "investimento": 6057357242.59,
+   "comercializacao": 2878199132.11,
+   "industrializacao": 0.0,
+   "qtd": 180089,
+   "agricola": 13278138834.25,
+   "pecuaria": 5080925097.06,
+   "parcial": false,
+   "valor": 18359063931.31
+  },
+  {
+   "mes": "2014-07",
+   "custeio": 7942799593.42,
+   "investimento": 3978951613.84,
+   "comercializacao": 1773365181.16,
+   "industrializacao": 0.0,
+   "qtd": 245773,
+   "agricola": 9941191207.23,
+   "pecuaria": 3753925181.19,
+   "parcial": false,
+   "valor": 13695116388.42
+  },
+  {
+   "mes": "2014-08",
+   "custeio": 10333057231.95,
+   "investimento": 4287126647.06,
+   "comercializacao": 2374887787.53,
+   "industrializacao": 0.0,
+   "qtd": 323159,
+   "agricola": 12040282099.99,
+   "pecuaria": 4954789566.55,
+   "parcial": false,
+   "valor": 16995071666.54
+  },
+  {
+   "mes": "2014-09",
+   "custeio": 8667613637.17,
+   "investimento": 5213896373.95,
+   "comercializacao": 2495400697.17,
+   "industrializacao": 0.0,
+   "qtd": 297148,
+   "agricola": 11098932424.61,
+   "pecuaria": 5277978283.68,
+   "parcial": false,
+   "valor": 16376910708.29
+  },
   {
    "mes": "2014-10",
    "custeio": 7257283067.65,
@@ -1777,28 +1837,51 @@
   },
   {
    "mes": "2026-10",
-   "custeio": 13001042949.2,
-   "investimento": 6261329963.09,
-   "comercializacao": 3519698200.15,
+   "custeio": 13040179387.28,
+   "investimento": 6330741000.99,
+   "comercializacao": 3521640280.15,
    "industrializacao": 1247487165.42,
-   "qtd": 186143,
-   "agricola": 16459789687.46,
-   "pecuaria": 7569768590.4,
+   "qtd": 188732,
+   "agricola": 16528648716.47,
+   "pecuaria": 7611399117.37,
+   "parcial": false,
+   "valor": 24140047833.84
+  },
+  {
+   "mes": "2026-11",
+   "custeio": 6404715802.17,
+   "investimento": 2657966728.26,
+   "comercializacao": 1690519030.13,
+   "industrializacao": 719922767.95,
+   "qtd": 70390,
+   "agricola": 7230482206.62,
+   "pecuaria": 4242642121.89,
    "parcial": true,
-   "valor": 24029558277.86
+   "valor": 11473124328.51
   }
  ],
  "safras": [
   {
-   "safra": "2014/15",
-   "valor": 109010110356.18,
-   "qtd": 1732255,
-   "custeio": 54696469175.62,
-   "investimento": 37905997248.77,
-   "comercializacao": 16407643931.79,
+   "safra": "2013/14",
+   "valor": 33656191243.51,
+   "qtd": 375339,
+   "custeio": 17911802518.21,
+   "investimento": 10549513621.11,
+   "comercializacao": 5194875104.19,
    "industrializacao": 0.0,
-   "meses": 9,
+   "meses": 2,
    "incompleta": true
+  },
+  {
+   "safra": "2014/15",
+   "valor": 156077209119.43,
+   "qtd": 2598335,
+   "custeio": 81639939638.16,
+   "investimento": 51385971883.62,
+   "comercializacao": 23051297597.65,
+   "industrializacao": 0.0,
+   "meses": 12,
+   "incompleta": false
   },
   {
    "safra": "2015/16",
@@ -1923,151 +2006,159 @@
   },
   {
    "safra": "2026/27",
-   "valor": 111284624296.73,
-   "qtd": 840724,
-   "custeio": 65660968331.03,
-   "investimento": 26237996680.69,
-   "comercializacao": 12039052223.93,
-   "industrializacao": 7346607061.08,
-   "meses": 4,
+   "valor": 122868238181.22,
+   "qtd": 913703,
+   "custeio": 72104820571.28,
+   "investimento": 28965374446.85,
+   "comercializacao": 13731513334.06,
+   "industrializacao": 8066529829.03,
+   "meses": 5,
    "incompleta": true
   }
  ],
  "programas": {
   "janela": {
-   "ini": "2025-10",
-   "fim": "2026-09"
+   "ini": "2025-11",
+   "fim": "2026-10"
   },
   "itens": [
    {
     "cd": "0999",
     "nome": "Sem Programa",
-    "valor": 173096188948.46,
-    "qtd": 137075,
-    "share": 52.95,
-    "ticket": 1262784.53,
-    "agricola_share": 70.75,
-    "custeio_share": 49.4
+    "valor": 171287693917.94,
+    "qtd": 130943,
+    "share": 53.59,
+    "ticket": 1308108.83,
+    "agricola_share": 71.01,
+    "custeio_share": 49.05
    },
    {
     "cd": "0001",
     "nome": "PRONAF",
-    "valor": 71352700399.52,
-    "qtd": 2146125,
-    "share": 21.83,
-    "ticket": 33247.22,
-    "agricola_share": 45.17,
-    "custeio_share": 46.82
+    "valor": 70524348716.38,
+    "qtd": 2106690,
+    "share": 22.06,
+    "ticket": 33476.38,
+    "agricola_share": 45.49,
+    "custeio_share": 47.11
    },
    {
     "cd": "0050",
     "nome": "PRONAMP",
-    "valor": 55556485183.15,
-    "qtd": 185866,
-    "share": 16.99,
-    "ticket": 298906.12,
-    "agricola_share": 52.37,
-    "custeio_share": 90.7
+    "valor": 53120564579.33,
+    "qtd": 178350,
+    "share": 16.62,
+    "ticket": 297844.49,
+    "agricola_share": 53.05,
+    "custeio_share": 90.59
    },
    {
     "cd": "0070",
     "nome": "Funcafé (Programa De",
-    "valor": 8034380840.94,
-    "qtd": 2464,
-    "share": 2.46,
-    "ticket": 3260706.51,
+    "valor": 6998505275.38,
+    "qtd": 2190,
+    "share": 2.19,
+    "ticket": 3195664.51,
     "agricola_share": 100.0,
-    "custeio_share": 23.69
+    "custeio_share": 24.32
    },
    {
     "cd": "0222",
     "nome": "Renovagro",
-    "valor": 5216782477.45,
-    "qtd": 3939,
-    "share": 1.6,
-    "ticket": 1324392.61,
-    "agricola_share": 89.53,
+    "valor": 5021996233.2,
+    "qtd": 3755,
+    "share": 1.57,
+    "ticket": 1337415.77,
+    "agricola_share": 89.42,
     "custeio_share": 0.0
    },
    {
     "cd": "0154",
     "nome": "Moderfrota",
-    "valor": 3816380736.07,
-    "qtd": 10569,
-    "share": 1.17,
-    "ticket": 361091.94,
-    "agricola_share": 89.75,
+    "valor": 3504838788.78,
+    "qtd": 9763,
+    "share": 1.1,
+    "ticket": 358991.99,
+    "agricola_share": 89.9,
     "custeio_share": 0.0
    },
    {
     "cd": "0162",
     "nome": "Inovagro",
-    "valor": 3544531898.99,
-    "qtd": 4680,
-    "share": 1.08,
-    "ticket": 757378.61,
-    "agricola_share": 23.75,
+    "valor": 3223851700.86,
+    "qtd": 4154,
+    "share": 1.01,
+    "ticket": 776083.7,
+    "agricola_share": 25.75,
     "custeio_share": 0.0
    },
    {
     "cd": "0163",
     "nome": "Pca",
-    "valor": 3472789923.84,
-    "qtd": 1726,
-    "share": 1.06,
-    "ticket": 2012045.15,
-    "agricola_share": 95.3,
+    "valor": 3191561899.66,
+    "qtd": 1570,
+    "share": 1.0,
+    "ticket": 2032841.97,
+    "agricola_share": 94.94,
     "custeio_share": 0.0
    },
    {
     "cd": "0155",
     "nome": "Prodecoop",
-    "valor": 899432402.41,
-    "qtd": 98,
+    "valor": 895370402.41,
+    "qtd": 94,
     "share": 0.28,
-    "ticket": 9177881.66,
-    "agricola_share": 79.5,
+    "ticket": 9525217.05,
+    "agricola_share": 73.94,
     "custeio_share": 0.0
    },
    {
     "cd": "0152",
     "nome": "Proirriga",
-    "valor": 735132797.45,
-    "qtd": 909,
+    "valor": 717973965.29,
+    "qtd": 880,
     "share": 0.22,
-    "ticket": 808726.95,
-    "agricola_share": 95.94,
+    "ticket": 815879.51,
+    "agricola_share": 96.07,
     "custeio_share": 0.0
    },
    {
     "cd": "0151",
     "nome": "Procap-Agro (Program",
-    "valor": 723459327.16,
-    "qtd": 86,
-    "share": 0.22,
-    "ticket": 8412317.76,
-    "agricola_share": 91.0,
+    "valor": 679561519.16,
+    "qtd": 77,
+    "share": 0.21,
+    "ticket": 8825474.27,
+    "agricola_share": 92.54,
     "custeio_share": 0.0
    },
    {
     "cd": "0201",
     "nome": "Programa Nacional De",
-    "valor": 480899039.6,
-    "qtd": 1881,
+    "valor": 463623846.84,
+    "qtd": 1806,
     "share": 0.15,
-    "ticket": 255661.37,
-    "agricola_share": 86.81,
+    "ticket": 256713.09,
+    "agricola_share": 86.95,
     "custeio_share": 0.0
    }
   ],
   "por_safra": [
    {
-    "safra": "2014/15",
-    "PRONAF": 15684236079.39,
-    "PRONAMP": 11165726128.09,
-    "Demais programas": 18772382564.31,
-    "Sem programa": 63387765584.39,
+    "safra": "2013/14",
+    "PRONAF": 3657588267.51,
+    "PRONAMP": 3974302898.6,
+    "Demais programas": 5215985377.56,
+    "Sem programa": 20808314699.84,
     "incompleta": true
+   },
+   {
+    "safra": "2014/15",
+    "PRONAF": 23841855333.43,
+    "PRONAMP": 16400848345.85,
+    "Demais programas": 25282836301.51,
+    "Sem programa": 90551669138.64,
+    "incompleta": false
    },
    {
     "safra": "2015/16",
@@ -2159,10 +2250,10 @@
    },
    {
     "safra": "2026/27",
-    "PRONAF": 30288559445.66,
-    "PRONAMP": 22946948251.28,
-    "Demais programas": 9173801635.63,
-    "Sem programa": 48875314964.16,
+    "PRONAF": 32958380647.26,
+    "PRONAMP": 25205282934.12,
+    "Demais programas": 9991718793.18,
+    "Sem programa": 54712855806.66,
     "incompleta": true
    }
   ],
@@ -2170,36 +2261,36 @@
  },
  "fontes": {
   "janela": {
-   "ini": "2025-10",
-   "fim": "2026-09"
+   "ini": "2025-11",
+   "fim": "2026-10"
   },
   "itens": [
    {
     "nome": "OBRIGATÓRIOS - MCR 6.2 - DIRECIONADA/CONTROLADA",
     "familia": "Exigibilidades (MCR 6.2)",
-    "valor": 70078975662.96,
-    "qtd": 449206,
-    "share": 21.44,
+    "valor": 66864130093.83,
+    "qtd": 442683,
+    "share": 20.92,
     "controlada": true,
-    "equalizada": false,
-    "livre": false
-   },
-   {
-    "nome": "POUPANÇA RURAL - DIRECIONADA/NÃO CONTROLADA",
-    "familia": "Poupança rural",
-    "valor": 58609229573.07,
-    "qtd": 33881,
-    "share": 17.93,
-    "controlada": false,
     "equalizada": false,
     "livre": false
    },
    {
     "nome": "LETRA DE CRÉDITO DO AGRONEGÓCIO (LCA) - DIRECIONADA/NÃO CONTROLADA",
     "familia": "LCA",
-    "valor": 57319509127.42,
-    "qtd": 37934,
-    "share": 17.53,
+    "valor": 57706731376.08,
+    "qtd": 34532,
+    "share": 18.05,
+    "controlada": false,
+    "equalizada": false,
+    "livre": false
+   },
+   {
+    "nome": "POUPANÇA RURAL - DIRECIONADA/NÃO CONTROLADA",
+    "familia": "Poupança rural",
+    "valor": 55440661086.67,
+    "qtd": 30894,
+    "share": 17.35,
     "controlada": false,
     "equalizada": false,
     "livre": false
@@ -2207,9 +2298,9 @@
    {
     "nome": "LETRA DE CRÉDITO DO AGRONEGÓCIO (LCA) - EQUALIZADA - DIRECIONADA/CONTROLADA",
     "familia": "LCA",
-    "valor": 44043141957.77,
-    "qtd": 187202,
-    "share": 13.47,
+    "valor": 44561353276.85,
+    "qtd": 185304,
+    "share": 13.94,
     "controlada": true,
     "equalizada": true,
     "livre": false
@@ -2217,9 +2308,9 @@
    {
     "nome": "FUNDO CONSTITUCIONAL DE FINANCIAMENTO DO NORDESTE (FNE) - DIRECIONADA/CONTROLADA",
     "familia": "Fundos constitucionais (FNE, FNO, FCO)",
-    "valor": 22406423083.12,
-    "qtd": 1403031,
-    "share": 6.85,
+    "valor": 22515737252.45,
+    "qtd": 1373625,
+    "share": 7.04,
     "controlada": true,
     "equalizada": false,
     "livre": false
@@ -2227,9 +2318,9 @@
    {
     "nome": "BNDES/FINAME - EQUALIZADA - DIRECIONADA/CONTROLADA",
     "familia": "BNDES e Finame",
-    "valor": 19358458373.01,
-    "qtd": 101886,
-    "share": 5.92,
+    "valor": 18955252634.61,
+    "qtd": 98887,
+    "share": 5.93,
     "controlada": true,
     "equalizada": true,
     "livre": false
@@ -2237,9 +2328,9 @@
    {
     "nome": "POUPANÇA RURAL - EQUALIZADA - DIRECIONADA/CONTROLADA",
     "familia": "Poupança rural",
-    "valor": 16350378088.23,
-    "qtd": 97796,
-    "share": 5.0,
+    "valor": 16204931830.8,
+    "qtd": 91156,
+    "share": 5.07,
     "controlada": true,
     "equalizada": true,
     "livre": false
@@ -2247,9 +2338,9 @@
    {
     "nome": "FUNDO CONSTITUCIONAL DE FINANCIAMENTO DO NORTE (FNO) - DIRECIONADA/CONTROLADA",
     "familia": "Fundos constitucionais (FNE, FNO, FCO)",
-    "valor": 8802342345.58,
-    "qtd": 82261,
-    "share": 2.69,
+    "valor": 8396914803.22,
+    "qtd": 83079,
+    "share": 2.63,
     "controlada": true,
     "equalizada": false,
     "livre": false
@@ -2257,9 +2348,9 @@
    {
     "nome": "FUNDO CONSTITUCIONAL DE FINANCIAMENTO DO CENTRO-OESTE (FCO) - DIRECIONADA/CONTROLADA",
     "familia": "Fundos constitucionais (FNE, FNO, FCO)",
-    "valor": 8156401661.95,
-    "qtd": 42511,
-    "share": 2.49,
+    "valor": 8004109580.99,
+    "qtd": 41800,
+    "share": 2.5,
     "controlada": true,
     "equalizada": false,
     "livre": false
@@ -2267,58 +2358,58 @@
    {
     "nome": "FUNCAFE - FUNDO DE DEFESA DA ECONOMIA CAFEEIRA - DIRECIONADA/CONTROLADA",
     "familia": "Funcafé",
-    "valor": 8031380840.94,
-    "qtd": 2463,
-    "share": 2.46,
+    "valor": 6994505275.38,
+    "qtd": 2188,
+    "share": 2.19,
     "controlada": true,
     "equalizada": false,
     "livre": false
    },
    {
-    "nome": "BNDES - LIVRE/NÃO CONTROLADA",
-    "familia": "BNDES e Finame",
-    "valor": 5934438457.32,
-    "qtd": 3806,
-    "share": 1.82,
-    "controlada": false,
-    "equalizada": false,
-    "livre": true
-   },
-   {
     "nome": "RECURSOS LIVRES - EQUALIZADA - LIVRE/CONTROLADA",
     "familia": "Recursos livres",
-    "valor": 4799414106.44,
-    "qtd": 13339,
-    "share": 1.47,
+    "valor": 5356815513.33,
+    "qtd": 13720,
+    "share": 1.68,
     "controlada": true,
     "equalizada": true,
     "livre": true
    },
    {
+    "nome": "BNDES - LIVRE/NÃO CONTROLADA",
+    "familia": "BNDES e Finame",
+    "valor": 5267548112.71,
+    "qtd": 3405,
+    "share": 1.65,
+    "controlada": false,
+    "equalizada": false,
+    "livre": true
+   },
+   {
+    "nome": "RECURSOS LIVRES - LIVRE/NÃO CONTROLADA",
+    "familia": "Recursos livres",
+    "valor": 1123613874.87,
+    "qtd": 3034,
+    "share": 0.35,
+    "controlada": false,
+    "equalizada": false,
+    "livre": true
+   },
+   {
     "nome": "TESOURO NACIONAL - DIRECIONADA/CONTROLADA",
     "familia": "Tesouro Nacional",
-    "valor": 983106891.12,
-    "qtd": 34972,
+    "valor": 955042263.78,
+    "qtd": 33633,
     "share": 0.3,
     "controlada": true,
     "equalizada": false,
     "livre": false
    },
    {
-    "nome": "RECURSOS LIVRES - LIVRE/NÃO CONTROLADA",
-    "familia": "Recursos livres",
-    "valor": 976948731.58,
-    "qtd": 2860,
-    "share": 0.3,
-    "controlada": false,
-    "equalizada": false,
-    "livre": true
-   },
-   {
     "nome": "FUNDO DE TERRAS E DA REFORMA AGRÁRIA - DIRECIONADA/CONTROLADA",
     "familia": "Outras fontes",
-    "valor": 480899039.6,
-    "qtd": 1881,
+    "valor": 463623846.84,
+    "qtd": 1806,
     "share": 0.15,
     "controlada": true,
     "equalizada": false,
@@ -2327,9 +2418,9 @@
    {
     "nome": "CAPTAÇÃO EXTERNA - LIVRE/NÃO CONTROLADA",
     "familia": "Outras fontes",
-    "valor": 379622097.61,
-    "qtd": 210,
-    "share": 0.12,
+    "valor": 451727905.86,
+    "qtd": 230,
+    "share": 0.14,
     "controlada": false,
     "equalizada": false,
     "livre": true
@@ -2337,9 +2428,9 @@
    {
     "nome": "FUNDO DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO (FNDCT) - MP 1374  DIRECIONADA/CONTROLADA",
     "familia": "Outras fontes",
-    "valor": 218493937.32,
-    "qtd": 179,
-    "share": 0.07,
+    "valor": 367192116.96,
+    "qtd": 296,
+    "share": 0.11,
     "controlada": true,
     "equalizada": false,
     "livre": false
@@ -2348,89 +2439,89 @@
   "familias": [
    {
     "familia": "LCA",
-    "valor": 101362651085.19,
-    "qtd": 225136,
-    "controlada": 44043141957.770004,
-    "equalizada": 44043141957.770004,
-    "share": 31.0,
-    "controlada_share": 43.45,
-    "equalizada_share": 43.45
+    "valor": 102268084652.93,
+    "qtd": 219836,
+    "controlada": 44561353276.85,
+    "equalizada": 44561353276.85,
+    "share": 32.0,
+    "controlada_share": 43.57,
+    "equalizada_share": 43.57
    },
    {
     "familia": "Poupança rural",
-    "valor": 74959607661.3,
-    "qtd": 131677,
-    "controlada": 16350378088.23,
-    "equalizada": 16350378088.23,
-    "share": 22.93,
-    "controlada_share": 21.81,
-    "equalizada_share": 21.81
+    "valor": 71645592917.47,
+    "qtd": 122050,
+    "controlada": 16204931830.8,
+    "equalizada": 16204931830.8,
+    "share": 22.42,
+    "controlada_share": 22.62,
+    "equalizada_share": 22.62
    },
    {
     "familia": "Exigibilidades (MCR 6.2)",
-    "valor": 70078975662.96,
-    "qtd": 449206,
-    "controlada": 70078975662.96,
+    "valor": 66864130093.83,
+    "qtd": 442683,
+    "controlada": 66864130093.83,
     "equalizada": 0.0,
-    "share": 21.44,
+    "share": 20.92,
     "controlada_share": 100.0,
     "equalizada_share": 0.0
    },
    {
     "familia": "Fundos constitucionais (FNE, FNO, FCO)",
-    "valor": 39365167090.65,
-    "qtd": 1527803,
-    "controlada": 39365167090.649994,
+    "valor": 38916761636.66,
+    "qtd": 1498504,
+    "controlada": 38916761636.66,
     "equalizada": 0.0,
-    "share": 12.04,
+    "share": 12.18,
     "controlada_share": 100.0,
     "equalizada_share": 0.0
    },
    {
     "familia": "BNDES e Finame",
-    "valor": 25292896830.33,
-    "qtd": 105692,
-    "controlada": 19358458373.01,
-    "equalizada": 19358458373.01,
-    "share": 7.74,
-    "controlada_share": 76.54,
-    "equalizada_share": 76.54
+    "valor": 24222800747.32,
+    "qtd": 102292,
+    "controlada": 18955252634.61,
+    "equalizada": 18955252634.61,
+    "share": 7.58,
+    "controlada_share": 78.25,
+    "equalizada_share": 78.25
    },
    {
     "familia": "Funcafé",
-    "valor": 8031380840.94,
-    "qtd": 2463,
-    "controlada": 8031380840.94,
+    "valor": 6994505275.38,
+    "qtd": 2188,
+    "controlada": 6994505275.38,
     "equalizada": 0.0,
-    "share": 2.46,
+    "share": 2.19,
     "controlada_share": 100.0,
     "equalizada_share": 0.0
    },
    {
     "familia": "Recursos livres",
-    "valor": 5776362838.02,
-    "qtd": 16199,
-    "controlada": 4799414106.440001,
-    "equalizada": 4799414106.440001,
-    "share": 1.77,
-    "controlada_share": 83.09,
-    "equalizada_share": 83.09
+    "valor": 6480429388.2,
+    "qtd": 16754,
+    "controlada": 5356815513.33,
+    "equalizada": 5356815513.33,
+    "share": 2.03,
+    "controlada_share": 82.66,
+    "equalizada_share": 82.66
    },
    {
     "familia": "Outras fontes",
-    "valor": 1079015074.53,
-    "qtd": 2270,
-    "controlada": 699392976.9200001,
+    "valor": 1282543869.66,
+    "qtd": 2332,
+    "controlada": 830815963.8,
     "equalizada": 0.0,
-    "share": 0.33,
-    "controlada_share": 64.82,
+    "share": 0.4,
+    "controlada_share": 64.78,
     "equalizada_share": 0.0
    },
    {
     "familia": "Tesouro Nacional",
-    "valor": 983106891.12,
-    "qtd": 34972,
-    "controlada": 983106891.12,
+    "valor": 955042263.78,
+    "qtd": 33633,
+    "controlada": 955042263.78,
     "equalizada": 0.0,
     "share": 0.3,
     "controlada_share": 100.0,
@@ -2439,17 +2530,30 @@
   ],
   "por_safra": [
    {
-    "safra": "2014/15",
-    "BNDES e Finame": 14446521096.12,
-    "Outras fontes": 1089896340.16,
-    "Funcafé": 1666167715.72,
-    "Fundos constitucionais (FNE, FNO, FCO)": 9126557205.37,
-    "LCA": 701482482.55,
-    "Exigibilidades (MCR 6.2)": 35704584461.18,
-    "Poupança rural": 40060245119.19,
-    "Recursos livres": 6096261696.76,
-    "Tesouro Nacional": 118394239.13,
+    "safra": "2013/14",
+    "BNDES e Finame": 3770265335.42,
+    "Outras fontes": 92155376.86,
+    "Funcafé": 72213030.37,
+    "Fundos constitucionais (FNE, FNO, FCO)": 1698514128.15,
+    "LCA": 2853500.0,
+    "Exigibilidades (MCR 6.2)": 16589526749.71,
+    "Poupança rural": 10162140323.99,
+    "Recursos livres": 1226621389.66,
+    "Tesouro Nacional": 41901409.35,
     "incompleta": true
+   },
+   {
+    "safra": "2014/15",
+    "BNDES e Finame": 19108206233.72,
+    "Outras fontes": 1655576344.38,
+    "Funcafé": 2630423561.36,
+    "Fundos constitucionais (FNE, FNO, FCO)": 12356184052.58,
+    "LCA": 753927482.55,
+    "Exigibilidades (MCR 6.2)": 54484323746.62,
+    "Poupança rural": 56992464904.55,
+    "Recursos livres": 7959403144.75,
+    "Tesouro Nacional": 136699648.92,
+    "incompleta": false
    },
    {
     "safra": "2015/16",
@@ -2596,15 +2700,15 @@
    },
    {
     "safra": "2026/27",
-    "BNDES e Finame": 8052797680.63,
-    "Outras fontes": 698436940.19,
-    "Funcafé": 4752207786.1,
-    "Fundos constitucionais (FNE, FNO, FCO)": 11926913658.49,
-    "LCA": 41248168261.34,
-    "Exigibilidades (MCR 6.2)": 29410538441.97,
-    "Poupança rural": 11664724681.09,
-    "Recursos livres": 3190283018.49,
-    "Tesouro Nacional": 340553828.43,
+    "BNDES e Finame": 8481418494.54,
+    "Outras fontes": 721325391.68,
+    "Funcafé": 5193196314.25,
+    "Fundos constitucionais (FNE, FNO, FCO)": 13229609503.66,
+    "LCA": 46066306442.41,
+    "Exigibilidades (MCR 6.2)": 31555396570.48,
+    "Poupança rural": 13743707745.01,
+    "Recursos livres": 3529290880.84,
+    "Tesouro Nacional": 347986838.35,
     "incompleta": true
    }
   ],
@@ -2612,311 +2716,317 @@
  },
  "faixas": {
   "janela": {
-   "ini": "2025-10",
-   "fim": "2026-09"
+   "ini": "2025-11",
+   "fim": "2026-10"
   },
   "itens": [
    {
     "idx": 1,
     "faixa": "ATÉ 10.000,00",
-    "qtd": 972429,
-    "valor": 4403739021.36,
-    "share_qtd": 38.98,
-    "share_valor": 1.35,
-    "ticket": 4528.6
+    "qtd": 952248,
+    "valor": 4507435729.59,
+    "share_qtd": 39.04,
+    "share_valor": 1.41,
+    "ticket": 4733.47
    },
    {
     "idx": 2,
     "faixa": "10.000,01 A 20.000,00",
-    "qtd": 545359,
-    "valor": 8452739847.1,
-    "share_qtd": 21.86,
-    "share_valor": 2.59,
-    "ticket": 15499.4
+    "qtd": 536847,
+    "valor": 8366374668.6,
+    "share_qtd": 22.01,
+    "share_valor": 2.62,
+    "ticket": 15584.28
    },
    {
     "idx": 3,
     "faixa": "20.000,01 A 30.000,00",
-    "qtd": 96157,
-    "valor": 2442985577.61,
-    "share_qtd": 3.85,
+    "qtd": 94321,
+    "valor": 2394370602.45,
+    "share_qtd": 3.87,
     "share_valor": 0.75,
-    "ticket": 25406.22
+    "ticket": 25385.34
    },
    {
     "idx": 4,
     "faixa": "30.000,01 A 50.000,00",
-    "qtd": 169229,
-    "valor": 6976034102.36,
-    "share_qtd": 6.78,
+    "qtd": 165094,
+    "valor": 6804775761.21,
+    "share_qtd": 6.77,
     "share_valor": 2.13,
-    "ticket": 41222.45
+    "ticket": 41217.58
    },
    {
     "idx": 5,
     "faixa": "50.000,01 A 100.000,00",
-    "qtd": 275858,
-    "valor": 20619470128.04,
-    "share_qtd": 11.06,
+    "qtd": 270004,
+    "valor": 20159592143.27,
+    "share_qtd": 11.07,
     "share_valor": 6.31,
-    "ticket": 74746.68
+    "ticket": 74664.05
    },
    {
     "idx": 6,
     "faixa": "100.000,01 A 200.000,00",
-    "qtd": 192262,
-    "valor": 28428644012.67,
-    "share_qtd": 7.71,
-    "share_valor": 8.7,
-    "ticket": 147864.08
+    "qtd": 187371,
+    "valor": 27689687460.3,
+    "share_qtd": 7.68,
+    "share_valor": 8.66,
+    "ticket": 147780.01
    },
    {
     "idx": 7,
     "faixa": "200.000,01 A 300.000,00",
-    "qtd": 94952,
-    "valor": 23295399112.96,
-    "share_qtd": 3.81,
-    "share_valor": 7.13,
-    "ticket": 245338.69
+    "qtd": 91894,
+    "valor": 22542511633.32,
+    "share_qtd": 3.77,
+    "share_valor": 7.05,
+    "ticket": 245309.94
    },
    {
     "idx": 8,
     "faixa": "300.000,01 A 500.000,00",
-    "qtd": 54594,
-    "valor": 21810137840.27,
-    "share_qtd": 2.19,
-    "share_valor": 6.67,
-    "ticket": 399496.97
+    "qtd": 51753,
+    "valor": 20699569642.29,
+    "share_qtd": 2.12,
+    "share_valor": 6.48,
+    "ticket": 399968.5
    },
    {
     "idx": 9,
     "faixa": "500.000,01 A 1.000.000,00",
-    "qtd": 48690,
-    "valor": 34727462966.9,
-    "share_qtd": 1.95,
-    "share_valor": 10.62,
-    "ticket": 713236.04
+    "qtd": 46324,
+    "valor": 33082758446.44,
+    "share_qtd": 1.9,
+    "share_valor": 10.35,
+    "ticket": 714160.23
    },
    {
     "idx": 10,
     "faixa": "1.000.000,01 A 2.000.000,00",
-    "qtd": 27234,
-    "valor": 38564910113.17,
-    "share_qtd": 1.09,
-    "share_valor": 11.8,
-    "ticket": 1416057.51
+    "qtd": 26205,
+    "valor": 37114844576.9,
+    "share_qtd": 1.07,
+    "share_valor": 11.61,
+    "ticket": 1416326.83
    },
    {
     "idx": 11,
     "faixa": "2.000.000,01 A 3.000.000,00",
-    "qtd": 8650,
-    "valor": 22617723247.21,
+    "qtd": 8549,
+    "valor": 22414289336.18,
     "share_qtd": 0.35,
-    "share_valor": 6.92,
-    "ticket": 2614765.69
+    "share_valor": 7.01,
+    "ticket": 2621860.96
    },
    {
     "idx": 12,
     "faixa": "3.000.000,01 A 5.000.000,00",
-    "qtd": 4709,
-    "valor": 19049358731.16,
-    "share_qtd": 0.19,
-    "share_valor": 5.83,
-    "ticket": 4045308.71
+    "qtd": 4502,
+    "valor": 18228442733.23,
+    "share_qtd": 0.18,
+    "share_valor": 5.7,
+    "ticket": 4048965.51
    },
    {
     "idx": 13,
     "faixa": "ACIMA DE 5.000.000,00",
-    "qtd": 4397,
-    "valor": 95469292724.58,
-    "share_qtd": 0.18,
-    "share_valor": 29.21,
-    "ticket": 21712370.42
+    "qtd": 4260,
+    "valor": 95554166928.07,
+    "share_qtd": 0.17,
+    "share_valor": 29.9,
+    "ticket": 22430555.62
    }
   ],
   "nota": "faixa pelo valor da cédula; quantidade de cédulas, não de produtores"
  },
  "genero": {
   "janela": {
-   "ini": "2025-10",
-   "fim": "2026-09"
+   "ini": "2025-11",
+   "fim": "2026-10"
   },
   "universo": "pessoas físicas com sexo informado no Sicor (a MDCR não abre pessoas jurídicas por gênero)",
-  "cobertura_valor_pct": 72.38,
-  "mulheres_share_valor": 20.23,
-  "mulheres_share_qtd": 37.14,
-  "ticket_mulheres": 51895.04,
-  "ticket_homens": 120889.5,
+  "cobertura_valor_pct": 71.71,
+  "mulheres_share_valor": 20.37,
+  "mulheres_share_qtd": 37.02,
+  "ticket_mulheres": 51920.35,
+  "ticket_homens": 119313.12,
   "por_uf": [
-   {
-    "uf": "PI",
-    "regiao": "Nordeste",
-    "mulheres_share_valor": 28.21,
-    "mulheres_share_qtd": 49.94
-   },
    {
     "uf": "PB",
     "regiao": "Nordeste",
-    "mulheres_share_valor": 41.17,
-    "mulheres_share_qtd": 49.63
+    "mulheres_share_valor": 41.6,
+    "mulheres_share_qtd": 49.42
    },
    {
     "uf": "PE",
     "regiao": "Nordeste",
-    "mulheres_share_valor": 32.6,
-    "mulheres_share_qtd": 49.58
+    "mulheres_share_valor": 33.0,
+    "mulheres_share_qtd": 49.31
+   },
+   {
+    "uf": "PI",
+    "regiao": "Nordeste",
+    "mulheres_share_valor": 28.69,
+    "mulheres_share_qtd": 49.3
    },
    {
     "uf": "RN",
     "regiao": "Nordeste",
-    "mulheres_share_valor": 42.24,
-    "mulheres_share_qtd": 48.5
-   },
-   {
-    "uf": "BA",
-    "regiao": "Nordeste",
-    "mulheres_share_valor": 24.53,
-    "mulheres_share_qtd": 48.36
+    "mulheres_share_valor": 42.79,
+    "mulheres_share_qtd": 48.53
    },
    {
     "uf": "AL",
     "regiao": "Nordeste",
-    "mulheres_share_valor": 33.18,
-    "mulheres_share_qtd": 48.34
+    "mulheres_share_valor": 33.07,
+    "mulheres_share_qtd": 48.15
+   },
+   {
+    "uf": "BA",
+    "regiao": "Nordeste",
+    "mulheres_share_valor": 24.55,
+    "mulheres_share_qtd": 47.96
    },
    {
     "uf": "CE",
     "regiao": "Nordeste",
-    "mulheres_share_valor": 37.07,
-    "mulheres_share_qtd": 47.88
+    "mulheres_share_valor": 37.54,
+    "mulheres_share_qtd": 47.56
    },
    {
     "uf": "MA",
     "regiao": "Nordeste",
-    "mulheres_share_valor": 25.58,
-    "mulheres_share_qtd": 47.51
+    "mulheres_share_valor": 26.86,
+    "mulheres_share_qtd": 47.31
    },
    {
     "uf": "AP",
     "regiao": "Norte",
-    "mulheres_share_valor": 50.51,
-    "mulheres_share_qtd": 47.46
+    "mulheres_share_valor": 50.01,
+    "mulheres_share_qtd": 47.03
    },
    {
     "uf": "SE",
     "regiao": "Nordeste",
-    "mulheres_share_valor": 27.92,
-    "mulheres_share_qtd": 46.29
+    "mulheres_share_valor": 28.56,
+    "mulheres_share_qtd": 46.26
    },
    {
     "uf": "AM",
     "regiao": "Norte",
-    "mulheres_share_valor": 29.18,
-    "mulheres_share_qtd": 41.53
+    "mulheres_share_valor": 27.84,
+    "mulheres_share_qtd": 41.34
    },
    {
     "uf": "AC",
     "regiao": "Norte",
-    "mulheres_share_valor": 28.39,
-    "mulheres_share_qtd": 40.79
+    "mulheres_share_valor": 28.78,
+    "mulheres_share_qtd": 41.28
    },
    {
     "uf": "PA",
     "regiao": "Norte",
-    "mulheres_share_valor": 19.0,
-    "mulheres_share_qtd": 38.42
-   },
-   {
-    "uf": "RR",
-    "regiao": "Norte",
-    "mulheres_share_valor": 20.25,
-    "mulheres_share_qtd": 38.04
+    "mulheres_share_valor": 19.22,
+    "mulheres_share_qtd": 38.76
    },
    {
     "uf": "DF",
     "regiao": "Centro-Oeste",
-    "mulheres_share_valor": 16.75,
-    "mulheres_share_qtd": 37.47
+    "mulheres_share_valor": 18.13,
+    "mulheres_share_qtd": 37.94
+   },
+   {
+    "uf": "RR",
+    "regiao": "Norte",
+    "mulheres_share_valor": 20.03,
+    "mulheres_share_qtd": 37.84
    },
    {
     "uf": "TO",
     "regiao": "Norte",
-    "mulheres_share_valor": 15.1,
-    "mulheres_share_qtd": 31.25
+    "mulheres_share_valor": 15.04,
+    "mulheres_share_qtd": 32.27
    },
    {
     "uf": "MS",
     "regiao": "Centro-Oeste",
-    "mulheres_share_valor": 21.72,
-    "mulheres_share_qtd": 30.04
+    "mulheres_share_valor": 21.77,
+    "mulheres_share_qtd": 30.15
    },
    {
     "uf": "MG",
     "regiao": "Sudeste",
-    "mulheres_share_valor": 16.57,
-    "mulheres_share_qtd": 28.6
-   },
-   {
-    "uf": "GO",
-    "regiao": "Centro-Oeste",
-    "mulheres_share_valor": 20.65,
-    "mulheres_share_qtd": 24.92
+    "mulheres_share_valor": 16.58,
+    "mulheres_share_qtd": 28.7
    },
    {
     "uf": "RO",
     "regiao": "Norte",
-    "mulheres_share_valor": 16.14,
-    "mulheres_share_qtd": 24.26
+    "mulheres_share_valor": 15.79,
+    "mulheres_share_qtd": 26.34
+   },
+   {
+    "uf": "GO",
+    "regiao": "Centro-Oeste",
+    "mulheres_share_valor": 20.98,
+    "mulheres_share_qtd": 25.19
    },
    {
     "uf": "MT",
     "regiao": "Centro-Oeste",
-    "mulheres_share_valor": 16.95,
-    "mulheres_share_qtd": 22.38
-   },
-   {
-    "uf": "SP",
-    "regiao": "Sudeste",
-    "mulheres_share_valor": 18.74,
-    "mulheres_share_qtd": 19.36
+    "mulheres_share_valor": 17.06,
+    "mulheres_share_qtd": 22.6
    },
    {
     "uf": "PR",
     "regiao": "Sul",
-    "mulheres_share_valor": 21.71,
-    "mulheres_share_qtd": 19.24
+    "mulheres_share_valor": 21.77,
+    "mulheres_share_qtd": 19.29
+   },
+   {
+    "uf": "SP",
+    "regiao": "Sudeste",
+    "mulheres_share_valor": 18.7,
+    "mulheres_share_qtd": 19.29
    },
    {
     "uf": "RS",
     "regiao": "Sul",
-    "mulheres_share_valor": 20.02,
-    "mulheres_share_qtd": 18.64
+    "mulheres_share_valor": 19.93,
+    "mulheres_share_qtd": 18.7
    },
    {
     "uf": "ES",
     "regiao": "Sudeste",
-    "mulheres_share_valor": 15.53,
-    "mulheres_share_qtd": 18.18
+    "mulheres_share_valor": 15.92,
+    "mulheres_share_qtd": 18.24
    },
    {
     "uf": "SC",
     "regiao": "Sul",
-    "mulheres_share_valor": 19.08,
-    "mulheres_share_qtd": 17.65
+    "mulheres_share_valor": 19.31,
+    "mulheres_share_qtd": 17.81
    },
    {
     "uf": "RJ",
     "regiao": "Sudeste",
-    "mulheres_share_valor": 12.87,
-    "mulheres_share_qtd": 12.69
+    "mulheres_share_valor": 13.11,
+    "mulheres_share_qtd": 12.79
    }
   ],
   "serie_safra": [
    {
-    "safra": "2014/15",
-    "mulheres_share_valor": 15.6,
-    "mulheres_share_qtd": 26.92,
+    "safra": "2013/14",
+    "mulheres_share_valor": 15.0,
+    "mulheres_share_qtd": 22.82,
     "incompleta": true
+   },
+   {
+    "safra": "2014/15",
+    "mulheres_share_valor": 15.31,
+    "mulheres_share_qtd": 25.28,
+    "incompleta": false
    },
    {
     "safra": "2015/16",
@@ -2986,8 +3096,8 @@
    },
    {
     "safra": "2026/27",
-    "mulheres_share_valor": 20.92,
-    "mulheres_share_qtd": 34.67,
+    "mulheres_share_valor": 20.97,
+    "mulheres_share_qtd": 34.47,
     "incompleta": true
    }
   ]
@@ -2995,24 +3105,24 @@
  "instituicoes": {
   "disponivel": true,
   "janela": {
-   "ini": "2025-10",
-   "fim": "2026-09",
+   "ini": "2025-11",
+   "fim": "2026-10",
    "meses": 12
   },
-  "n_ifs": 442,
-  "hhi": 1195.0,
-  "top5_share": 53.9,
+  "n_ifs": 441,
+  "hhi": 1139.0,
+  "top5_share": 53.47,
   "top": [
    {
     "cnpj": "00000000",
     "nome": "BCO DO BRASIL S.A.",
     "segmento": "101",
     "categoria": "1",
-    "valor": 105009419707.8,
-    "qtd": 434522,
-    "share": 32.13,
-    "ticket": 241666.52,
-    "pronaf_share": 22.38,
+    "valor": 99452723174.22,
+    "qtd": 413899,
+    "share": 31.13,
+    "ticket": 240282.59,
+    "pronaf_share": 22.85,
     "segmento_nome": "Banco comercial"
    },
    {
@@ -3020,11 +3130,11 @@
     "nome": "BCO DO NORDESTE DO BRASIL S.A.",
     "segmento": "108",
     "categoria": "1",
-    "valor": 23809903924.58,
-    "qtd": 1403486,
-    "share": 7.28,
-    "ticket": 16964.83,
-    "pronaf_share": 52.34,
+    "valor": 23992556082.1,
+    "qtd": 1374070,
+    "share": 7.51,
+    "ticket": 17460.94,
+    "pronaf_share": 51.89,
     "segmento_nome": "Banco múltiplo"
    },
    {
@@ -3032,11 +3142,11 @@
     "nome": "BCO BRADESCO S.A.",
     "segmento": "108",
     "categoria": "5",
-    "valor": 18683329662.07,
-    "qtd": 17645,
-    "share": 5.72,
-    "ticket": 1058845.55,
-    "pronaf_share": 5.53,
+    "valor": 19222522912.12,
+    "qtd": 15475,
+    "share": 6.02,
+    "ticket": 1242166.26,
+    "pronaf_share": 5.13,
     "segmento_nome": "Banco múltiplo"
    },
    {
@@ -3044,11 +3154,11 @@
     "nome": "ITAÚ UNIBANCO S.A.",
     "segmento": "108",
     "categoria": "3",
-    "valor": 16297285939.94,
-    "qtd": 4413,
-    "share": 4.99,
-    "ticket": 3693017.43,
-    "pronaf_share": 1.53,
+    "valor": 16482597619.28,
+    "qtd": 4632,
+    "share": 5.16,
+    "ticket": 3558419.18,
+    "pronaf_share": 1.54,
     "segmento_nome": "Banco múltiplo"
    },
    {
@@ -3056,11 +3166,11 @@
     "nome": "CAIXA ECONOMICA FEDERAL",
     "segmento": "106",
     "categoria": "1",
-    "valor": 12355376386.0,
-    "qtd": 38777,
-    "share": 3.78,
-    "ticket": 318626.41,
-    "pronaf_share": 9.3,
+    "valor": 11698435842.95,
+    "qtd": 35401,
+    "share": 3.66,
+    "ticket": 330454.95,
+    "pronaf_share": 9.21,
     "segmento_nome": "segmento 106"
    },
    {
@@ -3068,11 +3178,11 @@
     "nome": "BANCO COOPERATIVO SICREDI",
     "segmento": "111",
     "categoria": "5",
-    "valor": 9852769545.41,
-    "qtd": 44885,
-    "share": 3.01,
-    "ticket": 219511.41,
-    "pronaf_share": 40.68,
+    "valor": 9865645871.53,
+    "qtd": 45250,
+    "share": 3.09,
+    "ticket": 218025.32,
+    "pronaf_share": 41.36,
     "segmento_nome": "Banco cooperativo"
    },
    {
@@ -3080,11 +3190,11 @@
     "nome": "BCO DA AMAZONIA S.A.",
     "segmento": "102",
     "categoria": "1",
-    "valor": 9147204132.59,
-    "qtd": 55387,
-    "share": 2.8,
-    "ticket": 165150.74,
-    "pronaf_share": 21.38,
+    "valor": 8723718203.22,
+    "qtd": 58805,
+    "share": 2.73,
+    "ticket": 148349.94,
+    "pronaf_share": 21.77,
     "segmento_nome": "segmento 102"
    },
    {
@@ -3092,11 +3202,11 @@
     "nome": "BCO SANTANDER (BRASIL) S.A.",
     "segmento": "108",
     "categoria": "4",
-    "valor": 7903660574.47,
-    "qtd": 2228,
-    "share": 2.42,
-    "ticket": 3547423.96,
-    "pronaf_share": 5.06,
+    "valor": 7392701276.12,
+    "qtd": 1957,
+    "share": 2.31,
+    "ticket": 3777568.36,
+    "pronaf_share": 5.2,
     "segmento_nome": "Banco múltiplo"
    },
    {
@@ -3104,11 +3214,11 @@
     "nome": "BCO SAFRA S.A.",
     "segmento": "108",
     "categoria": "3",
-    "valor": 4395727714.14,
-    "qtd": 156,
-    "share": 1.34,
-    "ticket": 28177741.76,
-    "pronaf_share": 6.87,
+    "valor": 4093827599.51,
+    "qtd": 153,
+    "share": 1.28,
+    "ticket": 26757043.13,
+    "pronaf_share": 7.93,
     "segmento_nome": "Banco múltiplo"
    },
    {
@@ -3116,11 +3226,11 @@
     "nome": "BANCO SICOOB S.A.",
     "segmento": "111",
     "categoria": "3",
-    "valor": 4107437703.86,
-    "qtd": 19111,
+    "valor": 4031312126.09,
+    "qtd": 18663,
     "share": 1.26,
-    "ticket": 214925.32,
-    "pronaf_share": 37.65,
+    "ticket": 216005.58,
+    "pronaf_share": 38.11,
     "segmento_nome": "Banco cooperativo"
    },
    {
@@ -3128,10 +3238,10 @@
     "nome": "BANCO BTG PACTUAL S.A.",
     "segmento": "108",
     "categoria": "4",
-    "valor": 3643017913.77,
-    "qtd": 47,
-    "share": 1.11,
-    "ticket": 77511019.44,
+    "valor": 3574678360.23,
+    "qtd": 42,
+    "share": 1.12,
+    "ticket": 85111389.53,
     "pronaf_share": 0.0,
     "segmento_nome": "Banco múltiplo"
    },
@@ -3140,10 +3250,10 @@
     "nome": "BCO BOCOM BBM S.A.",
     "segmento": "108",
     "categoria": "3",
-    "valor": 2974771972.08,
-    "qtd": 75,
-    "share": 0.91,
-    "ticket": 39663626.29,
+    "valor": 3330029625.33,
+    "qtd": 92,
+    "share": 1.04,
+    "ticket": 36195974.19,
     "pronaf_share": 0.0,
     "segmento_nome": "Banco múltiplo"
    },
@@ -3152,11 +3262,11 @@
     "nome": "BCO DO ESTADO DO RS S.A.",
     "segmento": "108",
     "categoria": "2",
-    "valor": 2899160042.25,
-    "qtd": 12528,
-    "share": 0.89,
-    "ticket": 231414.44,
-    "pronaf_share": 17.61,
+    "valor": 3004085762.64,
+    "qtd": 12722,
+    "share": 0.94,
+    "ticket": 236133.14,
+    "pronaf_share": 17.82,
     "segmento_nome": "Banco múltiplo"
    },
    {
@@ -3164,11 +3274,11 @@
     "nome": "BANCO JOHN DEERE S.A.",
     "segmento": "108",
     "categoria": "4",
-    "valor": 2831669949.27,
-    "qtd": 3749,
-    "share": 0.87,
-    "ticket": 755313.4,
-    "pronaf_share": 5.2,
+    "valor": 2560343146.42,
+    "qtd": 3414,
+    "share": 0.8,
+    "ticket": 749954.06,
+    "pronaf_share": 5.35,
     "segmento_nome": "Banco múltiplo"
    },
    {
@@ -3176,11 +3286,11 @@
     "nome": "BD REGIONAL DO EXTREMO SUL",
     "segmento": "105",
     "categoria": "2",
-    "valor": 2664362478.98,
-    "qtd": 9415,
-    "share": 0.82,
-    "ticket": 282991.24,
-    "pronaf_share": 41.32,
+    "valor": 2550546952.27,
+    "qtd": 9182,
+    "share": 0.8,
+    "ticket": 277776.84,
+    "pronaf_share": 42.07,
     "segmento_nome": "Banco de investimento"
    },
    {
@@ -3188,11 +3298,11 @@
     "nome": "COOP SICREDI DEXIS",
     "segmento": "109",
     "categoria": "3",
-    "valor": 2352340429.37,
-    "qtd": 6385,
-    "share": 0.72,
-    "ticket": 368416.67,
-    "pronaf_share": 7.31,
+    "valor": 2336338135.68,
+    "qtd": 6324,
+    "share": 0.73,
+    "ticket": 369439.93,
+    "pronaf_share": 7.01,
     "segmento_nome": "Cooperativa de crédito"
    },
    {
@@ -3200,11 +3310,23 @@
     "nome": "BCO ABC BRASIL S.A.",
     "segmento": "108",
     "categoria": "4",
-    "valor": 2315681505.4,
-    "qtd": 181,
-    "share": 0.71,
-    "ticket": 12793820.47,
-    "pronaf_share": 0.86,
+    "valor": 2044887304.43,
+    "qtd": 173,
+    "share": 0.64,
+    "ticket": 11820157.83,
+    "pronaf_share": 0.98,
+    "segmento_nome": "Banco múltiplo"
+   },
+   {
+    "cnpj": "92894922",
+    "nome": "BANCO ORIGINAL",
+    "segmento": "108",
+    "categoria": "3",
+    "valor": 1918538613.06,
+    "qtd": 49,
+    "share": 0.6,
+    "ticket": 39153849.25,
+    "pronaf_share": 0.0,
     "segmento_nome": "Banco múltiplo"
    },
    {
@@ -3212,11 +3334,11 @@
     "nome": "CC CREDICITRUS",
     "segmento": "109",
     "categoria": "3",
-    "valor": 1856721714.76,
-    "qtd": 3144,
-    "share": 0.57,
-    "ticket": 590560.34,
-    "pronaf_share": 0.49,
+    "valor": 1804337334.43,
+    "qtd": 3073,
+    "share": 0.56,
+    "ticket": 587158.26,
+    "pronaf_share": 0.5,
     "segmento_nome": "Cooperativa de crédito"
    },
    {
@@ -3224,35 +3346,35 @@
     "nome": "CREDICOAMO",
     "segmento": "109",
     "categoria": "3",
-    "valor": 1758695946.97,
-    "qtd": 7597,
-    "share": 0.54,
-    "ticket": 231498.74,
-    "pronaf_share": 9.83,
+    "valor": 1795146675.23,
+    "qtd": 7682,
+    "share": 0.56,
+    "ticket": 233682.2,
+    "pronaf_share": 9.72,
     "segmento_nome": "Cooperativa de crédito"
-   },
-   {
-    "cnpj": "92894922",
-    "nome": "BANCO ORIGINAL",
-    "segmento": "108",
-    "categoria": "3",
-    "valor": 1738038613.06,
-    "qtd": 44,
-    "share": 0.53,
-    "ticket": 39500877.57,
-    "pronaf_share": 0.0,
-    "segmento_nome": "Banco múltiplo"
    },
    {
     "cnpj": "59588111",
     "nome": "BCO VOTORANTIM S.A.",
     "segmento": "108",
     "categoria": "3",
-    "valor": 1713877056.94,
-    "qtd": 109,
+    "valor": 1740532479.56,
+    "qtd": 101,
+    "share": 0.54,
+    "ticket": 17232994.85,
+    "pronaf_share": 0.43,
+    "segmento_nome": "Banco múltiplo"
+   },
+   {
+    "cnpj": "01023570",
+    "nome": "BCO RABOBANK INTL BRASIL S.A.",
+    "segmento": "108",
+    "categoria": "4",
+    "valor": 1664851123.74,
+    "qtd": 270,
     "share": 0.52,
-    "ticket": 15723642.72,
-    "pronaf_share": 0.44,
+    "ticket": 6166115.27,
+    "pronaf_share": 0.0,
     "segmento_nome": "Banco múltiplo"
    },
    {
@@ -3260,59 +3382,35 @@
     "nome": "SICOOB CONEXÃO",
     "segmento": "109",
     "categoria": "3",
-    "valor": 1612296696.71,
-    "qtd": 4283,
-    "share": 0.49,
-    "ticket": 376440.98,
-    "pronaf_share": 18.51,
+    "valor": 1588108083.18,
+    "qtd": 4389,
+    "share": 0.5,
+    "ticket": 361838.25,
+    "pronaf_share": 19.38,
     "segmento_nome": "Cooperativa de crédito"
-   },
-   {
-    "cnpj": "02992446",
-    "nome": "BANCO CNH INDUSTRIAL CAPITAL S.A",
-    "segmento": "108",
-    "categoria": "4",
-    "valor": 1487949690.3,
-    "qtd": 2882,
-    "share": 0.46,
-    "ticket": 516290.66,
-    "pronaf_share": 16.63,
-    "segmento_nome": "Banco múltiplo"
    },
    {
     "cnpj": "81607046",
     "nome": "CCLAA SAO MIGUEL DO OESTE",
     "segmento": "109",
     "categoria": "3",
-    "valor": 1484031380.8,
-    "qtd": 8645,
-    "share": 0.45,
-    "ticket": 171663.55,
-    "pronaf_share": 48.47,
+    "valor": 1481500861.33,
+    "qtd": 8608,
+    "share": 0.46,
+    "ticket": 172107.44,
+    "pronaf_share": 48.66,
     "segmento_nome": "Cooperativa de crédito"
-   },
-   {
-    "cnpj": "01023570",
-    "nome": "BCO RABOBANK INTL BRASIL S.A.",
-    "segmento": "108",
-    "categoria": "4",
-    "valor": 1437447446.83,
-    "qtd": 267,
-    "share": 0.44,
-    "ticket": 5383698.3,
-    "pronaf_share": 0.0,
-    "segmento_nome": "Banco múltiplo"
    },
    {
     "cnpj": "00971300",
     "nome": "COOP CRESOL PIONEIRA",
     "segmento": "109",
     "categoria": "3",
-    "valor": 1433188651.41,
-    "qtd": 6058,
-    "share": 0.44,
-    "ticket": 236577.86,
-    "pronaf_share": 25.15,
+    "valor": 1463912444.43,
+    "qtd": 6177,
+    "share": 0.46,
+    "ticket": 236994.08,
+    "pronaf_share": 25.45,
     "segmento_nome": "Cooperativa de crédito"
    },
    {
@@ -3320,11 +3418,11 @@
     "nome": "COOP SICREDI CAMPOS GERAIS E GRANDE CURITIBA PR/SP",
     "segmento": "109",
     "categoria": "3",
-    "valor": 1409477437.81,
-    "qtd": 2334,
-    "share": 0.43,
-    "ticket": 603889.22,
-    "pronaf_share": 3.64,
+    "valor": 1424731775.25,
+    "qtd": 2303,
+    "share": 0.45,
+    "ticket": 618641.67,
+    "pronaf_share": 3.46,
     "segmento_nome": "Cooperativa de crédito"
    },
    {
@@ -3332,555 +3430,567 @@
     "nome": "COOP SICREDI VALE DO PIQUIRI",
     "segmento": "109",
     "categoria": "3",
-    "valor": 1272761998.53,
-    "qtd": 6232,
-    "share": 0.39,
-    "ticket": 204230.1,
-    "pronaf_share": 14.58,
+    "valor": 1388428080.67,
+    "qtd": 6348,
+    "share": 0.43,
+    "ticket": 218718.98,
+    "pronaf_share": 13.53,
     "segmento_nome": "Cooperativa de crédito"
+   },
+   {
+    "cnpj": "02992446",
+    "nome": "BANCO CNH INDUSTRIAL CAPITAL S.A",
+    "segmento": "108",
+    "categoria": "4",
+    "valor": 1379322689.81,
+    "qtd": 2558,
+    "share": 0.43,
+    "ticket": 539219.19,
+    "pronaf_share": 15.49,
+    "segmento_nome": "Banco múltiplo"
    },
    {
     "cnpj": "88894548",
     "nome": "COOP SICREDI UNIÃO RS",
     "segmento": "109",
     "categoria": "3",
-    "valor": 1237855670.44,
-    "qtd": 11989,
+    "valor": 1216394572.31,
+    "qtd": 11968,
     "share": 0.38,
-    "ticket": 103249.28,
-    "pronaf_share": 44.36,
+    "ticket": 101637.25,
+    "pronaf_share": 45.32,
     "segmento_nome": "Cooperativa de crédito"
    },
    {
-    "cnpj": "05040481",
-    "nome": "BCO DE LAGE LANDEN BRASIL S.A.",
-    "segmento": "108",
-    "categoria": "4",
-    "valor": 1229544399.74,
-    "qtd": 3277,
+    "cnpj": "17343510",
+    "nome": "COOP CRESOL RAIZ",
+    "segmento": "109",
+    "categoria": "3",
+    "valor": 1207892377.77,
+    "qtd": 7565,
     "share": 0.38,
-    "ticket": 375204.27,
-    "pronaf_share": 17.51,
-    "segmento_nome": "Banco múltiplo"
+    "ticket": 159668.52,
+    "pronaf_share": 48.46,
+    "segmento_nome": "Cooperativa de crédito"
    }
   ],
   "por_segmento": [
    {
     "segmento": "101",
-    "valor": 105009419707.8,
-    "qtd": 434522,
+    "valor": 99452723174.22,
+    "qtd": 413899,
     "n": 1,
-    "share": 32.13,
+    "share": 31.13,
     "nome": "Banco comercial"
    },
    {
     "segmento": "108",
-    "valor": 97119754826.18,
-    "qtd": 1454189,
+    "valor": 97091547615.85,
+    "qtd": 1421710,
     "n": 33,
-    "share": 29.71,
+    "share": 30.39,
     "nome": "Banco múltiplo"
    },
    {
     "segmento": "109",
-    "valor": 84004461436.19,
-    "qtd": 437342,
+    "valor": 83875594616.86,
+    "qtd": 435697,
     "n": 395,
-    "share": 25.7,
+    "share": 26.25,
     "nome": "Cooperativa de crédito"
    },
    {
     "segmento": "111",
-    "valor": 13960207249.27,
-    "qtd": 63996,
+    "valor": 13896957997.62,
+    "qtd": 63913,
     "n": 2,
-    "share": 4.27,
+    "share": 4.35,
     "nome": "Banco cooperativo"
    },
    {
     "segmento": "106",
-    "valor": 12355376386.0,
-    "qtd": 38777,
+    "valor": 11698435842.95,
+    "qtd": 35401,
     "n": 1,
-    "share": 3.78,
+    "share": 3.66,
     "nome": "segmento 106"
    },
    {
     "segmento": "102",
-    "valor": 9147204132.59,
-    "qtd": 55387,
+    "valor": 8723718203.22,
+    "qtd": 58805,
     "n": 1,
-    "share": 2.8,
+    "share": 2.73,
     "nome": "segmento 102"
    },
    {
     "segmento": "105",
-    "valor": 3455875266.98,
-    "qtd": 9555,
+    "valor": 3272547002.27,
+    "qtd": 9316,
     "n": 2,
-    "share": 1.06,
+    "share": 1.02,
     "nome": "Banco de investimento"
    },
    {
     "segmento": "104",
-    "valor": 1023627056.28,
-    "qtd": 47,
+    "valor": 806115987.07,
+    "qtd": 45,
     "n": 1,
-    "share": 0.31,
+    "share": 0.25,
     "nome": "Banco de desenvolvimento"
    },
    {
     "segmento": "114",
-    "valor": 473370295.35,
-    "qtd": 491,
+    "valor": 414527902.01,
+    "qtd": 436,
     "n": 2,
-    "share": 0.14,
+    "share": 0.13,
     "nome": "segmento 114"
    },
    {
     "segmento": "130",
-    "valor": 289825335.84,
-    "qtd": 217,
-    "n": 4,
+    "valor": 282680220.6,
+    "qtd": 153,
+    "n": 3,
     "share": 0.09,
     "nome": "segmento 130"
    }
   ],
   "nota": "valor por instituição contratante (CNPJ da IF no Sicor), não por conglomerado; cooperativas singulares aparecem uma a uma. HHI sobre o valor contratado no período — concentração de originação, não de carteira.",
-  "cooperativas_share": 29.97
+  "cooperativas_share": 30.6
  },
  "ufs": [
   {
    "uf": "PR",
    "regiao": "Sul",
-   "valor": 47503726235.31,
-   "qtd": 160134,
-   "share": 14.53,
-   "custeio": 22503217959.17,
-   "investimento": 11055643285.61,
-   "comercializacao": 4254404442.37,
-   "industrializacao": 9690460548.16,
-   "agricola_share": 68.98,
-   "pronaf_share": 18.66,
-   "ticket": 296649.84,
+   "valor": 46964380733.3,
+   "qtd": 157818,
+   "share": 14.69,
+   "custeio": 22421296366.16,
+   "investimento": 10695226129.01,
+   "comercializacao": 4287016268.84,
+   "industrializacao": 9560841969.29,
+   "agricola_share": 68.91,
+   "pronaf_share": 18.84,
+   "ticket": 297585.7,
    "pop": 11890517,
-   "valor_hab": 3995.09
+   "valor_hab": 3949.73
   },
   {
    "uf": "MG",
    "regiao": "Sudeste",
-   "valor": 44202725248.03,
-   "qtd": 264900,
-   "share": 13.52,
-   "custeio": 23705476246.46,
-   "investimento": 10821258734.18,
-   "comercializacao": 7253750391.17,
-   "industrializacao": 2422239876.22,
-   "agricola_share": 65.51,
-   "pronaf_share": 17.4,
-   "ticket": 166865.7,
+   "valor": 42165218421.52,
+   "qtd": 257563,
+   "share": 13.19,
+   "custeio": 22761463069.31,
+   "investimento": 10420176414.92,
+   "comercializacao": 6642396407.35,
+   "industrializacao": 2341182529.94,
+   "agricola_share": 65.57,
+   "pronaf_share": 17.83,
+   "ticket": 163708.37,
    "pop": 21393441,
-   "valor_hab": 2066.18
+   "valor_hab": 1970.94
   },
   {
    "uf": "RS",
    "regiao": "Sul",
-   "valor": 40454859949.15,
-   "qtd": 244397,
-   "share": 12.37,
-   "custeio": 22714861401.02,
-   "investimento": 9601477906.08,
-   "comercializacao": 5057893703.19,
-   "industrializacao": 3080626938.86,
-   "agricola_share": 70.42,
-   "pronaf_share": 37.1,
-   "ticket": 165529.28,
+   "valor": 39760693882.82,
+   "qtd": 241937,
+   "share": 12.44,
+   "custeio": 22675468209.53,
+   "investimento": 9338926617.38,
+   "comercializacao": 4917021108.78,
+   "industrializacao": 2829277947.13,
+   "agricola_share": 70.22,
+   "pronaf_share": 37.7,
+   "ticket": 164343.17,
    "pop": 11233263,
-   "valor_hab": 3601.35
+   "valor_hab": 3539.55
   },
   {
    "uf": "MT",
    "regiao": "Centro-Oeste",
-   "valor": 35076010316.14,
-   "qtd": 36817,
-   "share": 10.73,
-   "custeio": 16173721675.42,
-   "investimento": 9002307339.45,
-   "comercializacao": 6534991580.78,
-   "industrializacao": 3364989720.49,
-   "agricola_share": 71.77,
-   "pronaf_share": 4.58,
-   "ticket": 952712.34,
+   "valor": 34124833403.92,
+   "qtd": 36020,
+   "share": 10.68,
+   "custeio": 15554651474.41,
+   "investimento": 8682097950.04,
+   "comercializacao": 6675004258.98,
+   "industrializacao": 3213079720.49,
+   "agricola_share": 71.59,
+   "pronaf_share": 4.63,
+   "ticket": 947385.71,
    "pop": 3893659,
-   "valor_hab": 9008.5
+   "valor_hab": 8764.21
   },
   {
    "uf": "SP",
    "regiao": "Sudeste",
-   "valor": 29659901092.02,
-   "qtd": 42943,
-   "share": 9.07,
-   "custeio": 16050099095.02,
-   "investimento": 3942165876.02,
-   "comercializacao": 5381732521.81,
-   "industrializacao": 4285903599.17,
-   "agricola_share": 80.51,
-   "pronaf_share": 4.42,
-   "ticket": 690680.7,
+   "valor": 28371389063.86,
+   "qtd": 40678,
+   "share": 8.88,
+   "custeio": 15321006541.89,
+   "investimento": 3753598347.68,
+   "comercializacao": 5095680575.12,
+   "industrializacao": 4201103599.17,
+   "agricola_share": 80.83,
+   "pronaf_share": 4.48,
+   "ticket": 697462.73,
    "pop": 46081801,
-   "valor_hab": 643.64
+   "valor_hab": 615.67
   },
   {
    "uf": "GO",
    "regiao": "Centro-Oeste",
-   "valor": 23236933803.45,
-   "qtd": 46064,
-   "share": 7.11,
-   "custeio": 14081508369.93,
-   "investimento": 4863823433.12,
-   "comercializacao": 2522246933.95,
-   "industrializacao": 1769355066.45,
-   "agricola_share": 53.59,
-   "pronaf_share": 5.81,
-   "ticket": 504448.89,
+   "valor": 22360960878.34,
+   "qtd": 43513,
+   "share": 7.0,
+   "custeio": 13454784635.81,
+   "investimento": 4697622306.74,
+   "comercializacao": 2539198869.34,
+   "industrializacao": 1669355066.45,
+   "agricola_share": 53.68,
+   "pronaf_share": 5.88,
+   "ticket": 513891.5,
    "pop": 7423629,
-   "valor_hab": 3130.13
+   "valor_hab": 3012.13
   },
   {
    "uf": "SC",
    "regiao": "Sul",
-   "valor": 22218435912.56,
-   "qtd": 131035,
-   "share": 6.8,
-   "custeio": 11637392663.72,
-   "investimento": 6302587272.5,
-   "comercializacao": 1384343970.34,
-   "industrializacao": 2894112006.0,
-   "agricola_share": 41.59,
-   "pronaf_share": 43.57,
-   "ticket": 169561.08,
+   "valor": 21805751296.06,
+   "qtd": 128552,
+   "share": 6.82,
+   "custeio": 11574665379.65,
+   "investimento": 5981540699.07,
+   "comercializacao": 1417482711.34,
+   "industrializacao": 2832062506.0,
+   "agricola_share": 41.17,
+   "pronaf_share": 44.02,
+   "ticket": 169625.92,
    "pop": 8187029,
-   "valor_hab": 2713.86
-  },
-  {
-   "uf": "BA",
-   "regiao": "Nordeste",
-   "valor": 14428344665.03,
-   "qtd": 351441,
-   "share": 4.41,
-   "custeio": 7121774850.95,
-   "investimento": 5861534095.22,
-   "comercializacao": 677528399.13,
-   "industrializacao": 767507319.73,
-   "agricola_share": 66.37,
-   "pronaf_share": 31.06,
-   "ticket": 41054.81,
-   "pop": 14870907,
-   "valor_hab": 970.24
+   "valor_hab": 2663.45
   },
   {
    "uf": "MS",
    "regiao": "Centro-Oeste",
-   "valor": 13793689284.41,
-   "qtd": 28572,
-   "share": 4.22,
-   "custeio": 8732099993.19,
-   "investimento": 3514037201.0,
-   "comercializacao": 874303090.22,
-   "industrializacao": 673249000.0,
-   "agricola_share": 60.94,
-   "pronaf_share": 4.55,
-   "ticket": 482769.47,
+   "valor": 15068583200.37,
+   "qtd": 26648,
+   "share": 4.71,
+   "custeio": 8621434486.71,
+   "investimento": 3449178075.92,
+   "comercializacao": 2285668637.74,
+   "industrializacao": 712302000.0,
+   "agricola_share": 65.5,
+   "pronaf_share": 4.03,
+   "ticket": 565467.7,
    "pop": 2924631,
-   "valor_hab": 4716.39
+   "valor_hab": 5152.3
+  },
+  {
+   "uf": "BA",
+   "regiao": "Nordeste",
+   "valor": 14463804526.45,
+   "qtd": 342784,
+   "share": 4.53,
+   "custeio": 7081930507.22,
+   "investimento": 5799897684.9,
+   "comercializacao": 691769014.6,
+   "industrializacao": 890207319.73,
+   "agricola_share": 67.05,
+   "pronaf_share": 30.65,
+   "ticket": 42195.1,
+   "pop": 14870907,
+   "valor_hab": 972.62
   },
   {
    "uf": "ES",
    "regiao": "Sudeste",
-   "valor": 9637613325.98,
-   "qtd": 47078,
-   "share": 2.95,
-   "custeio": 4025004134.61,
-   "investimento": 3350054086.87,
-   "comercializacao": 2175163827.5,
-   "industrializacao": 87391277.0,
-   "agricola_share": 90.27,
-   "pronaf_share": 34.55,
-   "ticket": 204715.86,
+   "valor": 9284964763.56,
+   "qtd": 45954,
+   "share": 2.9,
+   "custeio": 4007492230.23,
+   "investimento": 3212634880.31,
+   "comercializacao": 1965704438.02,
+   "industrializacao": 99133215.0,
+   "agricola_share": 90.06,
+   "pronaf_share": 35.55,
+   "ticket": 202049.11,
    "pop": 4126854,
-   "valor_hab": 2335.34
+   "valor_hab": 2249.89
   },
   {
    "uf": "PA",
    "regiao": "Norte",
-   "valor": 7330795125.2,
-   "qtd": 50719,
-   "share": 2.24,
-   "custeio": 4166022013.83,
-   "investimento": 2979240349.15,
-   "comercializacao": 90732762.22,
-   "industrializacao": 94800000.0,
-   "agricola_share": 38.15,
-   "pronaf_share": 32.82,
-   "ticket": 144537.45,
+   "valor": 6866012370.01,
+   "qtd": 49163,
+   "share": 2.15,
+   "custeio": 3856229320.23,
+   "investimento": 2791408507.56,
+   "comercializacao": 109574542.22,
+   "industrializacao": 108800000.0,
+   "agricola_share": 38.37,
+   "pronaf_share": 33.26,
+   "ticket": 139658.12,
    "pop": 8711196,
-   "valor_hab": 841.54
+   "valor_hab": 788.18
   },
   {
    "uf": "TO",
    "regiao": "Norte",
-   "valor": 6788971723.16,
-   "qtd": 17662,
-   "share": 2.08,
-   "custeio": 4844339605.07,
-   "investimento": 1789171958.73,
-   "comercializacao": 126745334.36,
-   "industrializacao": 28714825.0,
-   "agricola_share": 44.56,
-   "pronaf_share": 8.15,
-   "ticket": 384382.95,
+   "valor": 6540156224.36,
+   "qtd": 17155,
+   "share": 2.05,
+   "custeio": 4690067483.19,
+   "investimento": 1698177210.81,
+   "comercializacao": 124985030.36,
+   "industrializacao": 26926500.0,
+   "agricola_share": 45.09,
+   "pronaf_share": 8.27,
+   "ticket": 381239.07,
    "pop": 1586859,
-   "valor_hab": 4278.25
+   "valor_hab": 4121.45
   },
   {
    "uf": "MA",
    "regiao": "Nordeste",
-   "valor": 6165551948.69,
-   "qtd": 151064,
-   "share": 1.89,
-   "custeio": 3630433590.14,
-   "investimento": 2354163279.09,
-   "comercializacao": 80955079.46,
+   "valor": 6066405763.33,
+   "qtd": 148410,
+   "share": 1.9,
+   "custeio": 3571606461.84,
+   "investimento": 2307844222.03,
+   "comercializacao": 86955079.46,
    "industrializacao": 100000000.0,
-   "agricola_share": 49.33,
-   "pronaf_share": 30.44,
-   "ticket": 40814.17,
+   "agricola_share": 50.63,
+   "pronaf_share": 30.7,
+   "ticket": 40875.99,
    "pop": 7018211,
-   "valor_hab": 878.51
+   "valor_hab": 864.38
   },
   {
    "uf": "RO",
    "regiao": "Norte",
-   "valor": 6120677990.71,
-   "qtd": 35436,
-   "share": 1.87,
-   "custeio": 3694849873.07,
-   "investimento": 2260953373.47,
-   "comercializacao": 102174650.46,
+   "valor": 5819991423.24,
+   "qtd": 36476,
+   "share": 1.82,
+   "custeio": 3461169013.31,
+   "investimento": 2192259847.9,
+   "comercializacao": 103862468.32,
    "industrializacao": 62700093.71,
-   "agricola_share": 24.13,
-   "pronaf_share": 34.95,
-   "ticket": 172724.86,
+   "agricola_share": 25.06,
+   "pronaf_share": 35.5,
+   "ticket": 159556.73,
    "pop": 1751950,
-   "valor_hab": 3493.64
+   "valor_hab": 3322.01
   },
   {
    "uf": "PI",
    "regiao": "Nordeste",
-   "valor": 4165845609.94,
-   "qtd": 188411,
-   "share": 1.27,
-   "custeio": 1979754840.24,
-   "investimento": 1943431208.28,
-   "comercializacao": 143359561.42,
+   "valor": 4194310461.05,
+   "qtd": 183865,
+   "share": 1.31,
+   "custeio": 2068096639.48,
+   "investimento": 1893650180.15,
+   "comercializacao": 133263641.42,
    "industrializacao": 99300000.0,
-   "agricola_share": 62.71,
-   "pronaf_share": 36.14,
-   "ticket": 22110.42,
+   "agricola_share": 63.53,
+   "pronaf_share": 35.94,
+   "ticket": 22811.9,
    "pop": 3384547,
-   "valor_hab": 1230.84
+   "valor_hab": 1239.25
   },
   {
    "uf": "PE",
    "regiao": "Nordeste",
-   "valor": 3571601943.45,
-   "qtd": 160378,
-   "share": 1.09,
-   "custeio": 1476779030.09,
-   "investimento": 1855223410.76,
-   "comercializacao": 7239602.6,
-   "industrializacao": 232359900.0,
-   "agricola_share": 34.79,
-   "pronaf_share": 53.49,
-   "ticket": 22269.9,
+   "valor": 3525018901.86,
+   "qtd": 156434,
+   "share": 1.1,
+   "custeio": 1422450078.9,
+   "investimento": 1819208922.96,
+   "comercializacao": 6000000.0,
+   "industrializacao": 277359900.0,
+   "agricola_share": 34.52,
+   "pronaf_share": 53.38,
+   "ticket": 22533.59,
    "pop": 9562007,
-   "valor_hab": 373.52
+   "valor_hab": 368.65
   },
   {
    "uf": "CE",
    "regiao": "Nordeste",
-   "valor": 3236434889.53,
-   "qtd": 193010,
-   "share": 0.99,
-   "custeio": 869945017.6,
-   "investimento": 1988823676.71,
-   "comercializacao": 158817134.42,
-   "industrializacao": 218849060.8,
-   "agricola_share": 28.97,
+   "valor": 3210340665.53,
+   "qtd": 189146,
+   "share": 1.0,
+   "custeio": 839692748.84,
+   "investimento": 1952004393.31,
+   "comercializacao": 204464462.58,
+   "industrializacao": 214179060.8,
+   "agricola_share": 28.74,
    "pronaf_share": 61.41,
-   "ticket": 16768.22,
+   "ticket": 16972.82,
    "pop": 9268836,
-   "valor_hab": 349.17
+   "valor_hab": 346.36
   },
   {
    "uf": "SE",
    "regiao": "Nordeste",
-   "valor": 1772026989.98,
-   "qtd": 53544,
+   "valor": 1724126834.05,
+   "qtd": 52958,
    "share": 0.54,
-   "custeio": 972325659.54,
-   "investimento": 726354939.74,
+   "custeio": 937511681.99,
+   "investimento": 713268761.36,
    "comercializacao": 69346390.7,
    "industrializacao": 4000000.0,
-   "agricola_share": 54.44,
-   "pronaf_share": 59.37,
-   "ticket": 33094.78,
+   "agricola_share": 54.63,
+   "pronaf_share": 60.73,
+   "ticket": 32556.49,
    "pop": 2299425,
-   "valor_hab": 770.64
+   "valor_hab": 749.81
   },
   {
    "uf": "PB",
    "regiao": "Nordeste",
-   "valor": 1710102130.1,
-   "qtd": 119068,
+   "valor": 1659944747.44,
+   "qtd": 116550,
    "share": 0.52,
-   "custeio": 442818303.69,
-   "investimento": 1219433826.41,
+   "custeio": 442886903.65,
+   "investimento": 1169207843.79,
    "comercializacao": 23000000.0,
    "industrializacao": 24850000.0,
-   "agricola_share": 30.85,
-   "pronaf_share": 66.56,
-   "ticket": 14362.4,
+   "agricola_share": 31.2,
+   "pronaf_share": 68.36,
+   "ticket": 14242.34,
    "pop": 4164468,
-   "valor_hab": 410.64
+   "valor_hab": 398.6
   },
   {
    "uf": "AL",
    "regiao": "Nordeste",
-   "valor": 1512092887.93,
-   "qtd": 63769,
-   "share": 0.46,
-   "custeio": 663314413.33,
-   "investimento": 765905608.58,
-   "comercializacao": 13372866.02,
-   "industrializacao": 69500000.0,
-   "agricola_share": 37.51,
-   "pronaf_share": 59.15,
-   "ticket": 23712.04,
+   "valor": 1443018615.48,
+   "qtd": 62484,
+   "share": 0.45,
+   "custeio": 666332320.24,
+   "investimento": 752713429.22,
+   "comercializacao": 15972866.02,
+   "industrializacao": 8000000.0,
+   "agricola_share": 34.51,
+   "pronaf_share": 60.78,
+   "ticket": 23094.21,
    "pop": 3220848,
-   "valor_hab": 469.47
+   "valor_hab": 448.02
   },
   {
    "uf": "RJ",
    "regiao": "Sudeste",
-   "valor": 1037580702.7,
-   "qtd": 5699,
+   "valor": 1019926039.2,
+   "qtd": 5589,
    "share": 0.32,
-   "custeio": 392333691.52,
-   "investimento": 523617309.35,
-   "comercializacao": 115329701.83,
+   "custeio": 379103450.69,
+   "investimento": 517692886.68,
+   "comercializacao": 116829701.83,
    "industrializacao": 6300000.0,
-   "agricola_share": 52.54,
-   "pronaf_share": 30.66,
-   "ticket": 182063.64,
+   "agricola_share": 53.49,
+   "pronaf_share": 30.73,
+   "ticket": 182488.11,
    "pop": 17223547,
-   "valor_hab": 60.24
+   "valor_hab": 59.22
   },
   {
    "uf": "RN",
    "regiao": "Nordeste",
-   "valor": 958627624.76,
-   "qtd": 76158,
+   "valor": 932362878.34,
+   "qtd": 74170,
    "share": 0.29,
-   "custeio": 220886177.77,
-   "investimento": 723188450.99,
+   "custeio": 204821386.3,
+   "investimento": 712862686.04,
    "comercializacao": 14200000.0,
-   "industrializacao": 352996.0,
-   "agricola_share": 27.61,
-   "pronaf_share": 75.14,
-   "ticket": 12587.35,
+   "industrializacao": 478806.0,
+   "agricola_share": 27.04,
+   "pronaf_share": 76.27,
+   "ticket": 12570.62,
    "pop": 3455236,
-   "valor_hab": 277.44
+   "valor_hab": 269.84
   },
   {
    "uf": "AC",
    "regiao": "Norte",
-   "valor": 931529348.09,
-   "qtd": 11482,
+   "valor": 886618852.17,
+   "qtd": 11183,
    "share": 0.28,
-   "custeio": 483796582.29,
-   "investimento": 385432765.8,
+   "custeio": 445386328.31,
+   "investimento": 368832523.86,
    "comercializacao": 0.0,
-   "industrializacao": 62300000.0,
-   "agricola_share": 14.06,
-   "pronaf_share": 57.42,
-   "ticket": 81129.54,
+   "industrializacao": 72400000.0,
+   "agricola_share": 15.03,
+   "pronaf_share": 58.69,
+   "ticket": 79282.74,
    "pop": 884372,
-   "valor_hab": 1053.32
+   "valor_hab": 1002.54
   },
   {
    "uf": "RR",
    "regiao": "Norte",
-   "valor": 663105373.44,
-   "qtd": 2997,
-   "share": 0.2,
-   "custeio": 375583168.37,
-   "investimento": 287522205.07,
+   "valor": 618606187.28,
+   "qtd": 2932,
+   "share": 0.19,
+   "custeio": 345124853.76,
+   "investimento": 273481333.52,
    "comercializacao": 0.0,
    "industrializacao": 0.0,
-   "agricola_share": 46.99,
-   "pronaf_share": 24.15,
-   "ticket": 221256.38,
+   "agricola_share": 47.92,
+   "pronaf_share": 24.97,
+   "ticket": 210984.37,
    "pop": 738772,
-   "valor_hab": 897.58
+   "valor_hab": 837.34
   },
   {
    "uf": "DF",
    "regiao": "Centro-Oeste",
-   "valor": 371959555.42,
-   "qtd": 412,
-   "share": 0.11,
-   "custeio": 78312854.33,
-   "investimento": 48182661.41,
+   "valor": 384054136.85,
+   "qtd": 388,
+   "share": 0.12,
+   "custeio": 70981392.28,
+   "investimento": 47608704.89,
    "comercializacao": 130264039.68,
-   "industrializacao": 115200000.0,
-   "agricola_share": 91.52,
-   "pronaf_share": 1.69,
-   "ticket": 902814.45,
+   "industrializacao": 135200000.0,
+   "agricola_share": 92.11,
+   "pronaf_share": 1.63,
+   "ticket": 989830.25,
    "pop": 2996899,
-   "valor_hab": 124.11
+   "valor_hab": 128.15
   },
   {
    "uf": "AM",
    "regiao": "Norte",
-   "valor": 281618737.64,
-   "qtd": 7500,
+   "valor": 275383538.43,
+   "qtd": 7399,
    "share": 0.09,
-   "custeio": 158530721.24,
-   "investimento": 110988016.4,
+   "custeio": 164984395.35,
+   "investimento": 98299143.08,
    "comercializacao": 6100000.0,
    "industrializacao": 6000000.0,
-   "agricola_share": 23.78,
-   "pronaf_share": 42.85,
-   "ticket": 37549.17,
+   "agricola_share": 19.84,
+   "pronaf_share": 41.71,
+   "ticket": 37219.02,
    "pop": 4321616,
-   "valor_hab": 65.17
+   "valor_hab": 63.72
   },
   {
    "uf": "AP",
    "regiao": "Norte",
-   "valor": 98401562.22,
-   "qtd": 4728,
+   "valor": 93033036.41,
+   "qtd": 4503,
    "share": 0.03,
-   "custeio": 18574696.11,
-   "investimento": 79826866.11,
+   "custeio": 18514696.11,
+   "investimento": 74518340.3,
    "comercializacao": 0.0,
    "industrializacao": 0.0,
-   "agricola_share": 66.85,
-   "pronaf_share": 80.47,
-   "ticket": 20812.51,
+   "agricola_share": 67.83,
+   "pronaf_share": 79.34,
+   "ticket": 20660.23,
    "pop": 806517,
-   "valor_hab": 122.01
+   "valor_hab": 115.35
   }
  ],
  "populacao_fonte": {
@@ -3890,251 +4000,251 @@
  "produtos": {
   "disponivel": true,
   "janela": {
-   "ini": "2025-10",
-   "fim": "2026-09",
+   "ini": "2025-11",
+   "fim": "2026-10",
    "meses": 12
   },
   "custeio": [
    {
     "produto": "\"Bovinos\"",
-    "valor": 61126165299.83,
-    "qtd": 350729,
+    "valor": 58709798282.5,
+    "qtd": 338545,
     "area_ha": 0.0,
-    "share": 35.7,
+    "share": 35.15,
     "valor_ha": null
    },
    {
     "produto": "\"Soja\"",
-    "valor": 40014912531.95,
-    "qtd": 110025,
+    "valor": 39453465773.96,
+    "qtd": 108637,
     "area_ha": 0.0,
-    "share": 23.37,
+    "share": 23.62,
     "valor_ha": null
    },
    {
     "produto": "\"Milho\"",
-    "valor": 16405527296.25,
-    "qtd": 94045,
+    "valor": 15913180146.02,
+    "qtd": 92065,
     "area_ha": 0.0,
-    "share": 9.58,
+    "share": 9.53,
     "valor_ha": null
    },
    {
     "produto": "\"Café\"",
-    "valor": 11953297570.63,
-    "qtd": 59992,
+    "valor": 11634098233.43,
+    "qtd": 60014,
     "area_ha": 0.0,
-    "share": 6.98,
+    "share": 6.96,
     "valor_ha": null
    },
    {
     "produto": "\"Aquisição De Insumos Para Fornecimento Aos Cooperados\"",
-    "valor": 11368803331.85,
-    "qtd": 952,
+    "valor": 11427082858.31,
+    "qtd": 950,
     "area_ha": 0.0,
-    "share": 6.64,
+    "share": 6.84,
     "valor_ha": null
    },
    {
     "produto": "\"Cana-De-Açucar\"",
-    "valor": 3800511315.69,
-    "qtd": 5602,
+    "valor": 3855128400.89,
+    "qtd": 5228,
     "area_ha": 0.0,
-    "share": 2.22,
+    "share": 2.31,
     "valor_ha": null
    },
    {
     "produto": "\"Algodão\"",
-    "valor": 2982625753.87,
-    "qtd": 308,
+    "valor": 2925777675.73,
+    "qtd": 316,
     "area_ha": 0.0,
-    "share": 1.74,
+    "share": 1.75,
     "valor_ha": null
    },
    {
     "produto": "\"Suínos\"",
-    "valor": 2597248836.59,
-    "qtd": 8732,
+    "valor": 2570639133.27,
+    "qtd": 8677,
     "area_ha": 0.0,
-    "share": 1.52,
+    "share": 1.54,
     "valor_ha": null
    },
    {
     "produto": "\"Galináceos\"",
-    "valor": 2335549166.21,
-    "qtd": 4373,
+    "valor": 2318286678.37,
+    "qtd": 4287,
     "area_ha": 0.0,
-    "share": 1.36,
+    "share": 1.39,
     "valor_ha": null
    },
    {
     "produto": "\"Arroz\"",
-    "valor": 2230682703.34,
-    "qtd": 6393,
+    "valor": 2220977687.83,
+    "qtd": 6362,
     "area_ha": 0.0,
-    "share": 1.3,
+    "share": 1.33,
     "valor_ha": null
    },
    {
     "produto": "\"Trigo\"",
-    "valor": 1639006806.39,
-    "qtd": 17199,
+    "valor": 1632702813.68,
+    "qtd": 17164,
     "area_ha": 0.0,
-    "share": 0.96,
+    "share": 0.98,
     "valor_ha": null
    },
    {
     "produto": "\"Laranja\"",
-    "valor": 1544081088.14,
-    "qtd": 3085,
+    "valor": 1486247575.06,
+    "qtd": 3017,
     "area_ha": 0.0,
-    "share": 0.9,
+    "share": 0.89,
     "valor_ha": null
    },
    {
     "produto": "\"Peixe\"",
-    "valor": 1095392189.44,
-    "qtd": 5262,
+    "valor": 1079471915.73,
+    "qtd": 5275,
     "area_ha": 0.0,
-    "share": 0.64,
+    "share": 0.65,
     "valor_ha": null
    },
    {
     "produto": "\"Uva\"",
-    "valor": 886097219.67,
-    "qtd": 6325,
+    "valor": 881385770.37,
+    "qtd": 6312,
     "area_ha": 0.0,
-    "share": 0.52,
+    "share": 0.53,
     "valor_ha": null
    },
    {
-    "produto": "\"Alho\"",
-    "valor": 640845201.27,
-    "qtd": 644,
+    "produto": "\"Cebola\"",
+    "valor": 609347182.9,
+    "qtd": 4436,
     "area_ha": 0.0,
-    "share": 0.37,
+    "share": 0.36,
     "valor_ha": null
    }
   ],
   "investimento": [
    {
     "produto": "\"Bovinos\"",
-    "valor": 15979078951.78,
-    "qtd": 298327,
+    "valor": 15514724184.34,
+    "qtd": 289458,
     "area_ha": null,
-    "share": 18.1,
+    "share": 18.18,
     "valor_ha": null
    },
    {
     "produto": "\"Trator\"",
-    "valor": 7415783646.09,
-    "qtd": 32437,
+    "valor": 7111429208.37,
+    "qtd": 31242,
     "area_ha": null,
-    "share": 8.4,
+    "share": 8.33,
     "valor_ha": null
    },
    {
     "produto": "\"Correção Intensiva Do Solo\"",
-    "valor": 7060024602.19,
-    "qtd": 18575,
+    "valor": 6867312343.01,
+    "qtd": 18467,
     "area_ha": null,
-    "share": 8.0,
+    "share": 8.05,
     "valor_ha": null
    },
    {
     "produto": "\"Máquinas E Implementos\"",
-    "valor": 6917461317.66,
-    "qtd": 59271,
+    "valor": 6628066659.95,
+    "qtd": 56910,
     "area_ha": null,
-    "share": 7.83,
+    "share": 7.77,
     "valor_ha": null
    },
    {
     "produto": "\"Armazém, Depósito, Silo, Galpão, Paiol, Estufa E Instalações Congêneres\"",
-    "valor": 6850110455.12,
-    "qtd": 28479,
+    "valor": 6481920096.43,
+    "qtd": 27161,
     "area_ha": null,
-    "share": 7.76,
+    "share": 7.59,
     "valor_ha": null
    },
    {
     "produto": "\"Terraços, Porteiras, Mata-Burros, Currais, Cochos, Cercas\"",
-    "valor": 4704310541.45,
-    "qtd": 204801,
+    "valor": 4505696942.47,
+    "qtd": 194685,
     "area_ha": null,
-    "share": 5.33,
+    "share": 5.28,
     "valor_ha": null
    },
    {
     "produto": "\"Colheitadeiras, Colhedeiras E Arrancadeiras\"",
-    "valor": 4326356927.55,
-    "qtd": 9939,
+    "valor": 4182077061.91,
+    "qtd": 9640,
     "area_ha": null,
     "share": 4.9,
     "valor_ha": null
    },
    {
     "produto": "\"Instalações Para Aves, Suínos E Coelhos\"",
-    "valor": 3244407608.23,
-    "qtd": 32215,
+    "valor": 3054097867.54,
+    "qtd": 29647,
     "area_ha": null,
-    "share": 3.67,
+    "share": 3.58,
     "valor_ha": null
    },
    {
     "produto": "\"Pastagem\"",
-    "valor": 3040799215.69,
-    "qtd": 63111,
+    "valor": 2960144073.19,
+    "qtd": 60527,
     "area_ha": null,
-    "share": 3.44,
-    "valor_ha": null
-   },
-   {
-    "produto": "\"Café\"",
-    "valor": 1873040895.28,
-    "qtd": 15787,
-    "area_ha": null,
-    "share": 2.12,
+    "share": 3.47,
     "valor_ha": null
    },
    {
     "produto": "\"Residências Rurais\"",
-    "valor": 1625006863.9,
-    "qtd": 209249,
+    "valor": 1876027200.87,
+    "qtd": 230225,
     "area_ha": null,
-    "share": 1.84,
+    "share": 2.2,
+    "valor_ha": null
+   },
+   {
+    "produto": "\"Café\"",
+    "valor": 1835268696.1,
+    "qtd": 16133,
+    "area_ha": null,
+    "share": 2.15,
     "valor_ha": null
    },
    {
     "produto": "\"Irrigação\"",
-    "valor": 1618098344.36,
-    "qtd": 27055,
+    "valor": 1592379623.69,
+    "qtd": 25844,
     "area_ha": null,
-    "share": 1.83,
+    "share": 1.87,
     "valor_ha": null
    },
    {
     "produto": "\"Adubação Intensiva Do Solo\"",
-    "valor": 1440374107.81,
-    "qtd": 2962,
+    "valor": 1446684322.41,
+    "qtd": 3023,
     "area_ha": null,
-    "share": 1.63,
+    "share": 1.69,
     "valor_ha": null
    },
    {
     "produto": "\"Quintais Produtivos Para Mulheres Rurais\"",
-    "valor": 1192818092.82,
-    "qtd": 63503,
+    "valor": 1285369801.69,
+    "qtd": 68599,
     "area_ha": null,
-    "share": 1.35,
+    "share": 1.51,
     "valor_ha": null
    },
    {
     "produto": "\"Cana-De-Açucar\"",
-    "valor": 1192815637.26,
-    "qtd": 6462,
+    "valor": 1159236938.74,
+    "qtd": 6164,
     "area_ha": null,
-    "share": 1.35,
+    "share": 1.36,
     "valor_ha": null
    }
   ],
@@ -4143,45 +4253,45 @@
     "custeio": [
      {
       "produto": "\"Bovinos\"",
-      "valor": 8626158690.65
+      "valor": 8233325187.46
      },
      {
       "produto": "\"Café\"",
-      "valor": 7416887651.28
+      "valor": 7154763619.34
      },
      {
       "produto": "\"Soja\"",
-      "valor": 2394230074.51
+      "valor": 2343335055.42
      },
      {
       "produto": "\"Aquisição De Insumos Para Fornecimento Aos Cooperados\"",
-      "valor": 969297843.13
+      "valor": 942781635.37
      },
      {
       "produto": "\"Milho\"",
-      "valor": 863041887.56
+      "valor": 807288666.37
      }
     ],
     "investimento": [
      {
       "produto": "\"Bovinos\"",
-      "valor": 1775575633.85
+      "valor": 1711123189.64
      },
      {
       "produto": "\"Trator\"",
-      "valor": 1267746694.61
+      "valor": 1222900127.87
      },
      {
       "produto": "\"Armazém, Depósito, Silo, Galpão, Paiol, Estufa E Instalações Congêneres\"",
-      "valor": 1014583107.01
+      "valor": 942664383.65
      },
      {
       "produto": "\"Café\"",
-      "valor": 728620499.45
+      "valor": 701657586.21
      },
      {
-      "produto": "\"Terraços, Porteiras, Mata-Burros, Currais, Cochos, Cercas\"",
-      "valor": 647249793.64
+      "produto": "\"Correção Intensiva Do Solo\"",
+      "valor": 610759443.12
      }
     ]
    },
@@ -4189,45 +4299,45 @@
     "custeio": [
      {
       "produto": "\"Bovinos\"",
-      "valor": 7564122088.29
+      "valor": 7547699738.49
      },
      {
       "produto": "\"Soja\"",
-      "valor": 6307552858.25
+      "valor": 6128015955.36
      },
      {
       "produto": "\"Milho\"",
-      "valor": 2386775441.6
+      "valor": 2381699128.61
      },
      {
       "produto": "\"Arroz\"",
-      "valor": 1716825571.3
+      "valor": 1706837123.61
      },
      {
       "produto": "\"Aquisição De Insumos Para Fornecimento Aos Cooperados\"",
-      "valor": 971102420.84
+      "valor": 1114088296.19
      }
     ],
     "investimento": [
      {
       "produto": "\"Correção Intensiva Do Solo\"",
-      "valor": 1329660582.64
+      "valor": 1333058656.32
      },
      {
       "produto": "\"Trator\"",
-      "valor": 1282197275.27
+      "valor": 1262177412.69
      },
      {
       "produto": "\"Armazém, Depósito, Silo, Galpão, Paiol, Estufa E Instalações Congêneres\"",
-      "valor": 1037065780.58
+      "valor": 990563576.99
      },
      {
       "produto": "\"Máquinas E Implementos\"",
-      "valor": 978541976.16
+      "valor": 945551507.59
      },
      {
       "produto": "\"Bovinos\"",
-      "valor": 720490959.11
+      "valor": 710090117.98
      }
     ]
    },
@@ -4235,45 +4345,45 @@
     "custeio": [
      {
       "produto": "\"Soja\"",
-      "valor": 7165540289.34
+      "valor": 7160097154.13
      },
      {
       "produto": "\"Bovinos\"",
-      "valor": 4532539325.51
+      "valor": 4477203391.75
      },
      {
       "produto": "\"Milho\"",
-      "valor": 4235899077.62
+      "valor": 4200626150.11
      },
      {
       "produto": "\"Aquisição De Insumos Para Fornecimento Aos Cooperados\"",
-      "valor": 3011902914.52
+      "valor": 3024205712.09
      },
      {
       "produto": "\"Suínos\"",
-      "valor": 621644969.0
+      "valor": 631934210.0
      }
     ],
     "investimento": [
      {
       "produto": "\"Armazém, Depósito, Silo, Galpão, Paiol, Estufa E Instalações Congêneres\"",
-      "valor": 1668630519.72
-     },
-     {
-      "produto": "\"Máquinas E Implementos\"",
-      "valor": 1127234961.45
-     },
-     {
-      "produto": "\"Bovinos\"",
-      "valor": 1103919239.31
+      "valor": 1561251535.1
      },
      {
       "produto": "\"Correção Intensiva Do Solo\"",
-      "valor": 1080156152.83
+      "valor": 1106602754.36
+     },
+     {
+      "produto": "\"Máquinas E Implementos\"",
+      "valor": 1100732411.61
+     },
+     {
+      "produto": "\"Bovinos\"",
+      "valor": 1054785381.84
      },
      {
       "produto": "\"Trator\"",
-      "valor": 979565255.04
+      "valor": 946416361.93
      }
     ]
    },
@@ -4281,45 +4391,45 @@
     "custeio": [
      {
       "produto": "\"Bovinos\"",
-      "valor": 6649233766.54
+      "valor": 6285777318.92
      },
      {
       "produto": "\"Soja\"",
-      "valor": 4891085528.76
+      "valor": 4769684896.95
      },
      {
       "produto": "\"Milho\"",
-      "valor": 1452001195.66
+      "valor": 1388107461.79
      },
      {
       "produto": "\"Cana-De-Açucar\"",
-      "valor": 274822403.15
+      "valor": 264218022.17
      },
      {
       "produto": "\"Suínos\"",
-      "valor": 220534208.3
+      "valor": 221050476.31
      }
     ],
     "investimento": [
      {
       "produto": "\"Bovinos\"",
-      "valor": 1852474576.3
-     },
-     {
-      "produto": "\"Correção Intensiva Do Solo\"",
-      "valor": 491493591.91
+      "valor": 1798218556.42
      },
      {
       "produto": "\"Máquinas E Implementos\"",
-      "valor": 482895806.81
+      "valor": 494177164.82
+     },
+     {
+      "produto": "\"Correção Intensiva Do Solo\"",
+      "valor": 476237185.77
      },
      {
       "produto": "\"Colheitadeiras, Colhedeiras E Arrancadeiras\"",
-      "valor": 281985871.67
+      "valor": 287102221.27
      },
      {
-      "produto": "\"Armazém, Depósito, Silo, Galpão, Paiol, Estufa E Instalações Congêneres\"",
-      "valor": 257965048.34
+      "produto": "\"Pastagem\"",
+      "valor": 244804904.13
      }
     ]
    },
@@ -4327,19 +4437,19 @@
     "custeio": [
      {
       "produto": "\"Soja\"",
-      "valor": 5868230342.78
+      "valor": 5782249291.86
      },
      {
       "produto": "\"Bovinos\"",
-      "valor": 5331515347.46
+      "valor": 5126670366.69
      },
      {
       "produto": "\"Milho\"",
-      "valor": 2491624111.55
+      "valor": 2402217341.75
      },
      {
       "produto": "\"Algodão\"",
-      "valor": 2065355460.89
+      "valor": 1831735246.59
      },
      {
       "produto": "\"Aquisição De Insumos Para Fornecimento Aos Cooperados\"",
@@ -4349,23 +4459,23 @@
     "investimento": [
      {
       "produto": "\"Bovinos\"",
-      "valor": 2083083704.81
+      "valor": 2057490877.03
      },
      {
       "produto": "\"Correção Intensiva Do Solo\"",
-      "valor": 1530959732.83
+      "valor": 1386726707.3
      },
      {
       "produto": "\"Máquinas E Implementos\"",
-      "valor": 1077482098.87
+      "valor": 1019536482.07
      },
      {
       "produto": "\"Colheitadeiras, Colhedeiras E Arrancadeiras\"",
-      "valor": 849131204.01
+      "valor": 805431445.97
      },
      {
       "produto": "\"Armazém, Depósito, Silo, Galpão, Paiol, Estufa E Instalações Congêneres\"",
-      "valor": 590841206.34
+      "valor": 607876405.15
      }
     ]
    },
@@ -4373,45 +4483,45 @@
     "custeio": [
      {
       "produto": "\"Bovinos\"",
-      "valor": 5803371172.61
+      "valor": 5738803447.44
      },
      {
       "produto": "\"Soja\"",
-      "valor": 905771437.46
+      "valor": 887981036.78
      },
      {
       "produto": "\"Galináceos\"",
-      "valor": 813829881.82
+      "valor": 817570797.5
      },
      {
       "produto": "\"Milho\"",
-      "valor": 704972478.11
+      "valor": 698151237.27
      },
      {
-      "produto": "\"Suínos\"",
-      "valor": 555808036.41
+      "produto": "\"Aquisição De Insumos Para Fornecimento Aos Cooperados\"",
+      "valor": 575719798.0
      }
     ],
     "investimento": [
      {
       "produto": "\"Instalações Para Aves, Suínos E Coelhos\"",
-      "valor": 1010171319.48
+      "valor": 944994317.46
      },
      {
       "produto": "\"Trator\"",
-      "valor": 794473703.02
+      "valor": 775258788.63
      },
      {
       "produto": "\"Armazém, Depósito, Silo, Galpão, Paiol, Estufa E Instalações Congêneres\"",
-      "valor": 698739825.18
+      "valor": 669966072.1
      },
      {
       "produto": "\"Bovinos\"",
-      "valor": 508328128.85
+      "valor": 496317739.98
      },
      {
       "produto": "\"Máquinas E Implementos\"",
-      "valor": 450308293.49
+      "valor": 443093977.48
      }
     ]
    },
@@ -4419,45 +4529,45 @@
     "custeio": [
      {
       "produto": "\"Aquisição De Insumos Para Fornecimento Aos Cooperados\"",
-      "valor": 5084581027.65
+      "valor": 4878786834.38
      },
      {
       "produto": "\"Bovinos\"",
-      "valor": 3088522895.69
+      "valor": 2900277149.65
      },
      {
       "produto": "\"Cana-De-Açucar\"",
-      "valor": 2004964000.91
+      "valor": 1828048089.52
      },
      {
       "produto": "\"Laranja\"",
-      "valor": 1127519256.61
+      "valor": 1082508540.83
      },
      {
       "produto": "\"Soja\"",
-      "valor": 1089501721.64
+      "valor": 1049667927.58
      }
     ],
     "investimento": [
      {
       "produto": "\"Trator\"",
-      "valor": 717689694.74
+      "valor": 698364968.32
      },
      {
       "produto": "\"Cana-De-Açucar\"",
-      "valor": 490987916.59
+      "valor": 466855881.24
      },
      {
       "produto": "\"Bovinos\"",
-      "valor": 419662242.04
+      "valor": 410609007.84
      },
      {
       "produto": "\"Máquinas E Implementos\"",
-      "valor": 397566716.13
+      "valor": 377222543.88
      },
      {
       "produto": "\"Armazém, Depósito, Silo, Galpão, Paiol, Estufa E Instalações Congêneres\"",
-      "valor": 269610268.49
+      "valor": 244028419.58
      }
     ]
    },
@@ -4465,45 +4575,91 @@
     "custeio": [
      {
       "produto": "\"Bovinos\"",
-      "valor": 3660985348.85
+      "valor": 3476823141.17
      },
      {
       "produto": "\"Soja\"",
-      "valor": 3039195601.65
+      "valor": 3017354486.08
      },
      {
       "produto": "\"Milho\"",
-      "valor": 1337334582.21
-     },
-     {
-      "produto": "\"Aquisição De Insumos Para Fornecimento Aos Cooperados\"",
-      "valor": 160493000.6
+      "valor": 1245172126.53
      },
      {
       "produto": "\"Cana-De-Açucar\"",
-      "valor": 131249799.4
+      "valor": 273923551.62
+     },
+     {
+      "produto": "\"Aquisição De Insumos Para Fornecimento Aos Cooperados\"",
+      "valor": 266510352.39
      }
     ],
     "investimento": [
      {
       "produto": "\"Bovinos\"",
-      "valor": 817542481.93
+      "valor": 789850884.67
      },
      {
       "produto": "\"Correção Intensiva Do Solo\"",
-      "valor": 521617403.56
+      "valor": 515067604.9
      },
      {
       "produto": "\"Pastagem\"",
-      "valor": 362482734.75
+      "valor": 367333711.11
      },
      {
       "produto": "\"Máquinas E Implementos\"",
-      "valor": 307208075.93
+      "valor": 337209991.25
      },
      {
       "produto": "\"Armazém, Depósito, Silo, Galpão, Paiol, Estufa E Instalações Congêneres\"",
-      "valor": 253650865.98
+      "valor": 241983683.87
+     }
+    ]
+   },
+   "ES": {
+    "custeio": [
+     {
+      "produto": "\"Café\"",
+      "valor": 2848795924.65
+     },
+     {
+      "produto": "\"Bovinos\"",
+      "valor": 438202738.59
+     },
+     {
+      "produto": "\"Aquisição De Insumos Para Fornecimento Aos Cooperados\"",
+      "valor": 251180001.0
+     },
+     {
+      "produto": "\"Mamão\"",
+      "valor": 123346638.12
+     },
+     {
+      "produto": "\"Galináceos\"",
+      "valor": 67341153.69
+     }
+    ],
+    "investimento": [
+     {
+      "produto": "\"Café\"",
+      "valor": 756753643.32
+     },
+     {
+      "produto": "\"Irrigação\"",
+      "valor": 407775382.31
+     },
+     {
+      "produto": "\"Trator\"",
+      "valor": 281086867.4
+     },
+     {
+      "produto": "\"Armazém, Depósito, Silo, Galpão, Paiol, Estufa E Instalações Congêneres\"",
+      "valor": 278196323.39
+     },
+     {
+      "produto": "\"Máquinas E Implementos\"",
+      "valor": 172140774.25
      }
     ]
    },
@@ -4511,19 +4667,19 @@
     "custeio": [
      {
       "produto": "\"Bovinos\"",
-      "valor": 2916719852.44
+      "valor": 2685096468.56
      },
      {
       "produto": "\"Soja\"",
-      "valor": 405478886.87
+      "valor": 401035351.1
      },
      {
       "produto": "\"Milho\"",
-      "valor": 143381373.73
+      "valor": 146510834.42
      },
      {
       "produto": "\"Café\"",
-      "valor": 90710189.51
+      "valor": 86159388.32
      },
      {
       "produto": "\"Aquisição De Insumos Para Fornecimento Aos Cooperados\"",
@@ -4533,23 +4689,23 @@
     "investimento": [
      {
       "produto": "\"Bovinos\"",
-      "valor": 973246986.7
+      "valor": 947618486.79
      },
      {
       "produto": "\"Terraços, Porteiras, Mata-Burros, Currais, Cochos, Cercas\"",
-      "valor": 406095994.89
+      "valor": 386224113.77
      },
      {
       "produto": "\"Armazém, Depósito, Silo, Galpão, Paiol, Estufa E Instalações Congêneres\"",
-      "valor": 111437506.0
+      "valor": 106098503.31
      },
      {
       "produto": "\"Pastagem\"",
-      "valor": 105834357.6
+      "valor": 105593336.5
      },
      {
       "produto": "\"Máquinas E Implementos\"",
-      "valor": 105353052.85
+      "valor": 93215174.73
      }
     ]
    },
@@ -4557,91 +4713,45 @@
     "custeio": [
      {
       "produto": "\"Bovinos\"",
-      "valor": 2813158932.56
+      "valor": 2679928317.88
      },
      {
       "produto": "\"Soja\"",
-      "valor": 1598324090.53
+      "valor": 1617266370.9
      },
      {
       "produto": "\"Milho\"",
-      "valor": 299412146.86
+      "valor": 253272864.55
      },
      {
       "produto": "\"Arroz\"",
-      "valor": 89461978.87
-     },
-     {
-      "produto": "\"Algodão\"",
-      "valor": 11191183.61
-     }
-    ],
-    "investimento": [
-     {
-      "produto": "\"Bovinos\"",
-      "valor": 486500030.74
-     },
-     {
-      "produto": "\"Terraços, Porteiras, Mata-Burros, Currais, Cochos, Cercas\"",
-      "valor": 238046680.43
-     },
-     {
-      "produto": "\"Correção Intensiva Do Solo\"",
-      "valor": 207371127.93
-     },
-     {
-      "produto": "\"Armazém, Depósito, Silo, Galpão, Paiol, Estufa E Instalações Congêneres\"",
-      "valor": 184258189.29
-     },
-     {
-      "produto": "\"Máquinas E Implementos\"",
-      "valor": 138089245.13
-     }
-    ]
-   },
-   "ES": {
-    "custeio": [
-     {
-      "produto": "\"Café\"",
-      "valor": 2808910471.33
-     },
-     {
-      "produto": "\"Bovinos\"",
-      "valor": 456187869.07
+      "valor": 91155617.11
      },
      {
       "produto": "\"Aquisição De Insumos Para Fornecimento Aos Cooperados\"",
-      "valor": 279680001.0
-     },
-     {
-      "produto": "\"Mamão\"",
-      "valor": 122934282.1
-     },
-     {
-      "produto": "\"Galináceos\"",
-      "valor": 73646904.43
+      "valor": 16434271.52
      }
     ],
     "investimento": [
      {
-      "produto": "\"Café\"",
-      "valor": 800715818.42
+      "produto": "\"Bovinos\"",
+      "valor": 442336593.06
      },
      {
-      "produto": "\"Irrigação\"",
-      "valor": 410387080.38
+      "produto": "\"Terraços, Porteiras, Mata-Burros, Currais, Cochos, Cercas\"",
+      "valor": 226178188.03
      },
      {
-      "produto": "\"Trator\"",
-      "valor": 299804720.02
+      "produto": "\"Correção Intensiva Do Solo\"",
+      "valor": 207933238.72
      },
      {
       "produto": "\"Armazém, Depósito, Silo, Galpão, Paiol, Estufa E Instalações Congêneres\"",
-      "valor": 288944291.85
+      "valor": 171452870.85
      },
      {
-      "produto": "\"Máquinas E Implementos\"",
-      "valor": 179544892.92
+      "produto": "\"Pastagem\"",
+      "valor": 115440544.64
      }
     ]
    },
@@ -4649,45 +4759,45 @@
     "custeio": [
      {
       "produto": "\"Bovinos\"",
-      "valor": 2758706581.28
+      "valor": 2554482490.84
      },
      {
       "produto": "\"Soja\"",
-      "valor": 991818231.21
+      "valor": 981353618.19
      },
      {
       "produto": "\"Milho\"",
-      "valor": 252661006.65
+      "valor": 160385440.04
      },
      {
       "produto": "\"Cana-De-Açucar\"",
       "valor": 25000000.0
      },
      {
-      "produto": "\"Dendê\"",
-      "valor": 22300773.67
+      "produto": "\"Abacaxi\"",
+      "valor": 22498422.5
      }
     ],
     "investimento": [
      {
       "produto": "\"Bovinos\"",
-      "valor": 912628854.34
+      "valor": 900132076.31
      },
      {
       "produto": "\"Terraços, Porteiras, Mata-Burros, Currais, Cochos, Cercas\"",
-      "valor": 431440357.49
+      "valor": 396327239.66
      },
      {
       "produto": "\"Açaí\"",
-      "valor": 273564998.0
+      "valor": 258889623.07
      },
      {
       "produto": "\"Correção Intensiva Do Solo\"",
-      "valor": 237905285.9
+      "valor": 211284816.56
      },
      {
       "produto": "\"Máquinas E Implementos\"",
-      "valor": 188829145.9
+      "valor": 159882691.0
      }
     ]
    },
@@ -4695,45 +4805,45 @@
     "custeio": [
      {
       "produto": "\"Soja\"",
-      "valor": 2475283199.63
+      "valor": 2426421967.81
      },
      {
       "produto": "\"Bovinos\"",
-      "valor": 2042458565.75
-     },
-     {
-      "produto": "\"Milho\"",
-      "valor": 676322371.4
+      "valor": 1967340474.41
      },
      {
       "produto": "\"Algodão\"",
-      "valor": 531733514.12
+      "valor": 684403351.95
+     },
+     {
+      "produto": "\"Milho\"",
+      "valor": 665848306.08
      },
      {
       "produto": "\"Café\"",
-      "valor": 414577314.27
+      "valor": 398670697.33
      }
     ],
     "investimento": [
      {
       "produto": "\"Bovinos\"",
-      "valor": 1059010079.62
+      "valor": 1038899476.75
      },
      {
       "produto": "\"Terraços, Porteiras, Mata-Burros, Currais, Cochos, Cercas\"",
-      "valor": 527940902.34
+      "valor": 518596332.49
      },
      {
       "produto": "\"Trator\"",
-      "valor": 348328950.29
-     },
-     {
-      "produto": "\"Máquinas E Implementos\"",
-      "valor": 293917616.77
+      "valor": 348589248.01
      },
      {
       "produto": "\"Quintais Produtivos Para Mulheres Rurais\"",
-      "valor": 258493674.96
+      "valor": 280234153.96
+     },
+     {
+      "produto": "\"Máquinas E Implementos\"",
+      "valor": 278216063.31
      }
     ]
    },
@@ -4741,15 +4851,15 @@
     "custeio": [
      {
       "produto": "\"Bovinos\"",
-      "valor": 1718620047.41
+      "valor": 1605103778.48
      },
      {
       "produto": "\"Soja\"",
-      "valor": 1224735640.78
+      "valor": 1224399607.74
      },
      {
       "produto": "\"Milho\"",
-      "valor": 266148831.2
+      "valor": 243663722.5
      },
      {
       "produto": "\"Algodão\"",
@@ -4757,29 +4867,29 @@
      },
      {
       "produto": "\"Cana-De-Açucar\"",
-      "valor": 83010837.28
+      "valor": 166021674.56
      }
     ],
     "investimento": [
      {
       "produto": "\"Terraços, Porteiras, Mata-Burros, Currais, Cochos, Cercas\"",
-      "valor": 454506612.62
+      "valor": 442259135.96
      },
      {
       "produto": "\"Bovinos\"",
-      "valor": 419730528.63
+      "valor": 409248315.38
      },
      {
       "produto": "\"Correção Intensiva Do Solo\"",
-      "valor": 206676776.28
+      "valor": 194973842.21
      },
      {
       "produto": "\"Máquinas E Implementos\"",
-      "valor": 195653444.67
+      "valor": 185791052.16
      },
      {
       "produto": "\"Pastagem\"",
-      "valor": 179004395.33
+      "valor": 171477166.35
      }
     ]
    },
@@ -4787,45 +4897,45 @@
     "custeio": [
      {
       "produto": "\"Soja\"",
-      "valor": 1415417197.47
+      "valor": 1436915558.47
      },
      {
       "produto": "\"Bovinos\"",
-      "valor": 237008196.12
+      "valor": 218177802.48
      },
      {
       "produto": "\"Milho\"",
-      "valor": 163347196.63
+      "valor": 210390225.12
      },
      {
       "produto": "\"Algodão\"",
-      "valor": 59059696.91
+      "valor": 100217983.38
      },
      {
       "produto": "\"Vacinas, Sais Minerais E Medicamentos\"",
-      "valor": 18036511.94
+      "valor": 17707642.38
      }
     ],
     "investimento": [
      {
       "produto": "\"Bovinos\"",
-      "valor": 217785100.39
+      "valor": 211293217.71
      },
      {
       "produto": "\"Quintais Produtivos Para Mulheres Rurais\"",
-      "valor": 192947745.05
+      "valor": 210890895.03
      },
      {
       "produto": "\"Ovinos\"",
-      "valor": 180530967.69
+      "valor": 171790459.0
      },
      {
       "produto": "\"Terraços, Porteiras, Mata-Burros, Currais, Cochos, Cercas\"",
-      "valor": 166633381.0
+      "valor": 162677663.44
      },
      {
       "produto": "\"Residências Rurais\"",
-      "valor": 121213885.35
+      "valor": 149548642.71
      }
     ]
    },
@@ -4833,45 +4943,45 @@
     "custeio": [
      {
       "produto": "\"Bovinos\"",
-      "valor": 643040863.13
+      "valor": 607849992.02
      },
      {
       "produto": "\"Uva\"",
-      "valor": 296957890.86
+      "valor": 289707213.57
      },
      {
       "produto": "\"Cana-De-Açucar\"",
-      "valor": 144823744.64
+      "valor": 146003652.6
      },
      {
       "produto": "\"Galináceos\"",
-      "valor": 131565537.51
+      "valor": 127037067.89
      },
      {
       "produto": "\"Ovinos\"",
-      "valor": 97415539.42
+      "valor": 94416542.12
      }
     ],
     "investimento": [
      {
       "produto": "\"Bovinos\"",
-      "valor": 569773428.65
+      "valor": 547664811.09
      },
      {
       "produto": "\"Terraços, Porteiras, Mata-Burros, Currais, Cochos, Cercas\"",
-      "valor": 146477935.42
+      "valor": 139046914.79
      },
      {
       "produto": "\"Residências Rurais\"",
-      "valor": 106295343.09
-     },
-     {
-      "produto": "\"Fundiários\"",
-      "valor": 90714263.81
+      "valor": 133213799.16
      },
      {
       "produto": "\"Quintais Produtivos Para Mulheres Rurais\"",
-      "valor": 89089925.47
+      "valor": 96277749.4
+     },
+     {
+      "produto": "\"Ovinos\"",
+      "valor": 84548980.07
      }
     ]
    },
@@ -4883,41 +4993,41 @@
      },
      {
       "produto": "\"Bovinos\"",
-      "valor": 320407643.57
+      "valor": 293036634.64
      },
      {
       "produto": "\"Laranja\"",
-      "valor": 20169207.9
-     },
-     {
-      "produto": "\"Galináceos\"",
-      "valor": 9271430.48
+      "valor": 17840570.71
      },
      {
       "produto": "\"Cana-De-Açucar\"",
-      "valor": 8675057.32
+      "valor": 6466374.23
+     },
+     {
+      "produto": "\"Galináceos\"",
+      "valor": 5121040.38
      }
     ],
     "investimento": [
      {
       "produto": "\"Bovinos\"",
-      "valor": 247168172.73
+      "valor": 242535869.23
      },
      {
       "produto": "\"Trator\"",
-      "valor": 68567240.32
+      "valor": 58867449.29
      },
      {
       "produto": "\"Máquinas E Implementos\"",
-      "valor": 52460766.83
+      "valor": 53601232.14
      },
      {
       "produto": "\"Terraços, Porteiras, Mata-Burros, Currais, Cochos, Cercas\"",
-      "valor": 52232876.62
+      "valor": 49238453.61
      },
      {
       "produto": "\"Residências Rurais\"",
-      "valor": 37949239.84
+      "valor": 47630631.57
      }
     ]
    },
@@ -4925,45 +5035,45 @@
     "custeio": [
      {
       "produto": "\"Bovinos\"",
-      "valor": 378798286.82
+      "valor": 358000477.21
      },
      {
       "produto": "\"Galináceos\"",
-      "valor": 230292348.01
+      "valor": 227167109.17
      },
      {
       "produto": "\"Agroartesanato\"",
-      "valor": 36171865.84
+      "valor": 35327719.09
      },
      {
       "produto": "\"Aves\"",
-      "valor": 35087574.29
+      "valor": 35021919.29
      },
      {
       "produto": "\"Vacinas, Sais Minerais E Medicamentos\"",
-      "valor": 34057545.82
+      "valor": 34048390.55
      }
     ],
     "investimento": [
      {
       "produto": "\"Bovinos\"",
-      "valor": 550146780.51
+      "valor": 536289393.79
      },
      {
       "produto": "\"Terraços, Porteiras, Mata-Burros, Currais, Cochos, Cercas\"",
-      "valor": 241848955.28
-     },
-     {
-      "produto": "\"Quintais Produtivos Para Mulheres Rurais\"",
-      "valor": 149762395.39
+      "valor": 234141186.56
      },
      {
       "produto": "\"Residências Rurais\"",
-      "valor": 146242548.09
+      "valor": 174871596.19
+     },
+     {
+      "produto": "\"Quintais Produtivos Para Mulheres Rurais\"",
+      "valor": 164770731.31
      },
      {
       "produto": "\"Instalações Para Aves, Suínos E Coelhos\"",
-      "valor": 80997861.18
+      "valor": 78292581.95
      }
     ]
    },
@@ -4971,7 +5081,7 @@
     "custeio": [
      {
       "produto": "\"Bovinos\"",
-      "valor": 427809100.21
+      "valor": 391961025.43
      },
      {
       "produto": "\"Galináceos\"",
@@ -4983,7 +5093,7 @@
      },
      {
       "produto": "\"Soja\"",
-      "valor": 9084364.65
+      "valor": 7852257.92
      },
      {
       "produto": "\"Suínos\"",
@@ -4993,23 +5103,23 @@
     "investimento": [
      {
       "produto": "\"Terraços, Porteiras, Mata-Burros, Currais, Cochos, Cercas\"",
-      "valor": 135373955.21
+      "valor": 133495751.93
      },
      {
       "produto": "\"Bovinos\"",
-      "valor": 104303840.27
+      "valor": 98729194.61
      },
      {
       "produto": "\"Aquisição De Sistemas Para Rastreabilidade De Bovinos E Bubalinos\"",
-      "valor": 24304460.0
+      "valor": 21984940.0
      },
      {
       "produto": "\"Armazém, Depósito, Silo, Galpão, Paiol, Estufa E Instalações Congêneres\"",
-      "valor": 20508587.7
+      "valor": 20423721.04
      },
      {
       "produto": "\"Pescado\"",
-      "valor": 16126749.39
+      "valor": 13632399.4
      }
     ]
    },
@@ -5017,11 +5127,11 @@
     "custeio": [
      {
       "produto": "\"Bovinos\"",
-      "valor": 353497505.61
+      "valor": 355712539.67
      },
      {
       "produto": "\"Cana-De-Açucar\"",
-      "valor": 203079520.59
+      "valor": 203839713.15
      },
      {
       "produto": "\"Milho\"",
@@ -5039,23 +5149,23 @@
     "investimento": [
      {
       "produto": "\"Bovinos\"",
-      "valor": 367303174.18
-     },
-     {
-      "produto": "\"Terraços, Porteiras, Mata-Burros, Currais, Cochos, Cercas\"",
-      "valor": 58802709.82
+      "valor": 352398928.21
      },
      {
       "produto": "\"Residências Rurais\"",
-      "valor": 48561534.21
+      "valor": 62104844.21
      },
      {
-      "produto": "\"Cana-De-Açucar\"",
-      "valor": 41033018.36
+      "produto": "\"Terraços, Porteiras, Mata-Burros, Currais, Cochos, Cercas\"",
+      "valor": 56975725.63
      },
      {
       "produto": "\"Quintais Produtivos Para Mulheres Rurais\"",
-      "valor": 40186578.8
+      "valor": 41380056.8
+     },
+     {
+      "produto": "\"Cana-De-Açucar\"",
+      "valor": 38724204.92
      }
     ]
    },
@@ -5063,45 +5173,45 @@
     "custeio": [
      {
       "produto": "\"Bovinos\"",
-      "valor": 248797089.64
+      "valor": 246730185.02
      },
      {
       "produto": "\"Cana-De-Açucar\"",
-      "valor": 72610458.89
+      "valor": 66652915.73
      },
      {
       "produto": "\"Galináceos\"",
-      "valor": 33393152.72
-     },
-     {
-      "produto": "\"Agroartesanato\"",
-      "valor": 26422912.3
+      "valor": 41526751.88
      },
      {
       "produto": "\"Aquisição De Insumos Para Fornecimento Aos Cooperados\"",
       "valor": 25929081.01
+     },
+     {
+      "produto": "\"Agroartesanato\"",
+      "valor": 25786812.3
      }
     ],
     "investimento": [
      {
       "produto": "\"Bovinos\"",
-      "valor": 268067955.72
+      "valor": 256557399.53
      },
      {
       "produto": "\"Terraços, Porteiras, Mata-Burros, Currais, Cochos, Cercas\"",
-      "valor": 198410968.65
+      "valor": 189584854.58
      },
      {
       "produto": "\"Residências Rurais\"",
-      "valor": 97566709.03
+      "valor": 125895560.13
      },
      {
       "produto": "\"Quintais Produtivos Para Mulheres Rurais\"",
-      "valor": 91566036.81
+      "valor": 97932681.81
      },
      {
       "produto": "\"Pastagem\"",
-      "valor": 65199490.53
+      "valor": 61790589.14
      }
     ]
    },
@@ -5109,7 +5219,7 @@
     "custeio": [
      {
       "produto": "\"Bovinos\"",
-      "valor": 121686057.36
+      "valor": 111194322.63
      },
      {
       "produto": "\"Manga\"",
@@ -5117,37 +5227,37 @@
      },
      {
       "produto": "\"Cana-De-Açucar\"",
-      "valor": 13368511.92
+      "valor": 13079920.46
      },
      {
       "produto": "\"Galináceos\"",
-      "valor": 12928489.65
+      "valor": 12602756.12
      },
      {
-      "produto": "\"Carcinicultura (Cultivo De Camarão E Lagosta)\"",
-      "valor": 9735376.78
+      "produto": "\"Aves Exceto Galináceos\"",
+      "valor": 8794844.76
      }
     ],
     "investimento": [
      {
       "produto": "\"Bovinos\"",
-      "valor": 263927500.59
-     },
-     {
-      "produto": "\"Terraços, Porteiras, Mata-Burros, Currais, Cochos, Cercas\"",
-      "valor": 71109403.96
-     },
-     {
-      "produto": "\"Quintais Produtivos Para Mulheres Rurais\"",
-      "valor": 55082066.91
+      "valor": 253722672.64
      },
      {
       "produto": "\"Residências Rurais\"",
-      "valor": 51157282.59
+      "valor": 67872530.52
+     },
+     {
+      "produto": "\"Terraços, Porteiras, Mata-Burros, Currais, Cochos, Cercas\"",
+      "valor": 67758417.04
+     },
+     {
+      "produto": "\"Quintais Produtivos Para Mulheres Rurais\"",
+      "valor": 58141326.91
      },
      {
       "produto": "\"Trator\"",
-      "valor": 27247942.07
+      "valor": 28230320.56
      }
     ]
    },
@@ -5155,23 +5265,23 @@
     "custeio": [
      {
       "produto": "\"Bovinos\"",
-      "valor": 236371379.28
+      "valor": 225512158.25
      },
      {
       "produto": "\"Tomate\"",
-      "valor": 43373247.83
+      "valor": 41751339.7
      },
      {
       "produto": "\"Café\"",
-      "valor": 23671553.92
+      "valor": 23262590.48
      },
      {
       "produto": "\"Abacaxi\"",
-      "valor": 19981989.53
+      "valor": 19748783.88
      },
      {
       "produto": "\"Pimentão\"",
-      "valor": 8985028.38
+      "valor": 9013337.01
      }
     ],
     "investimento": [
@@ -5181,19 +5291,19 @@
      },
      {
       "produto": "\"Bovinos\"",
-      "valor": 74971387.9
+      "valor": 71083584.88
      },
      {
       "produto": "\"Armazém, Depósito, Silo, Galpão, Paiol, Estufa E Instalações Congêneres\"",
-      "valor": 41382715.9
+      "valor": 39929151.55
      },
      {
       "produto": "\"Pastagem\"",
-      "valor": 27449425.75
+      "valor": 28571917.0
      },
      {
       "produto": "\"Terraços, Porteiras, Mata-Burros, Currais, Cochos, Cercas\"",
-      "valor": 27319723.33
+      "valor": 25575762.23
      }
     ]
    },
@@ -5201,15 +5311,15 @@
     "custeio": [
      {
       "produto": "\"Soja\"",
-      "valor": 165381146.18
+      "valor": 157513736.18
      },
      {
       "produto": "\"Bovinos\"",
-      "valor": 101155811.52
+      "valor": 93143193.48
      },
      {
       "produto": "\"Peixe\"",
-      "valor": 70065242.61
+      "valor": 54060655.99
      },
      {
       "produto": "\"Arroz\"",
@@ -5223,23 +5333,23 @@
     "investimento": [
      {
       "produto": "\"Terraços, Porteiras, Mata-Burros, Currais, Cochos, Cercas\"",
-      "valor": 70792344.36
+      "valor": 66190816.08
      },
      {
       "produto": "\"Bovinos\"",
-      "valor": 49641090.62
+      "valor": 49588896.93
      },
      {
       "produto": "\"Correção Intensiva Do Solo\"",
-      "valor": 40603589.35
+      "valor": 42239564.35
      },
      {
       "produto": "\"Máquinas E Implementos\"",
-      "valor": 23411069.56
+      "valor": 23279417.56
      },
      {
       "produto": "\"Adubação Intensiva Do Solo\"",
-      "valor": 16874442.47
+      "valor": 12607712.97
      }
     ]
    },
@@ -5247,45 +5357,45 @@
     "custeio": [
      {
       "produto": "\"Bovinos\"",
-      "valor": 93515557.0
+      "valor": 89607675.08
      },
      {
       "produto": "\"Galináceos\"",
-      "valor": 47523763.14
+      "valor": 62583303.56
      },
      {
       "produto": "\"Soja\"",
-      "valor": 4998321.94
-     },
-     {
-      "produto": "\"Milho\"",
-      "valor": 3783630.87
+      "valor": 4164141.97
      },
      {
       "produto": "\"Peixe\"",
-      "valor": 3228170.33
+      "valor": 1898205.36
+     },
+     {
+      "produto": "\"Milho\"",
+      "valor": 1400000.0
      }
     ],
     "investimento": [
      {
       "produto": "\"Pescado\"",
-      "valor": 26118078.53
+      "valor": 25600010.38
      },
      {
       "produto": "\"Aquisição De Utensílios Domésticos Para Uso Em Meio Rural\"",
-      "valor": 11543654.77
-     },
-     {
-      "produto": "\"Terraços, Porteiras, Mata-Burros, Currais, Cochos, Cercas\"",
-      "valor": 10264263.73
+      "valor": 10455721.99
      },
      {
       "produto": "\"Bovinos\"",
-      "valor": 9629983.1
+      "valor": 9909629.1
      },
      {
       "produto": "\"Embarcação Pequena (Até 20 A/B)\"",
-      "valor": 8764103.44
+      "valor": 8528555.2
+     },
+     {
+      "produto": "\"Terraços, Porteiras, Mata-Burros, Currais, Cochos, Cercas\"",
+      "valor": 8118283.96
      }
     ]
    },
@@ -5293,23 +5403,23 @@
     "custeio": [
      {
       "produto": "\"Soja\"",
-      "valor": 44218776.28
+      "valor": 39092537.5
      },
      {
       "produto": "\"Milho\"",
-      "valor": 12741319.99
+      "valor": 11008886.05
      },
      {
       "produto": "\"Feijão\"",
-      "valor": 7551569.01
+      "valor": 7980563.74
      },
      {
       "produto": "\"Suínos\"",
-      "valor": 5682083.88
+      "valor": 4222076.1
      },
      {
       "produto": "\"Tomate\"",
-      "valor": 2027936.43
+      "valor": 2149552.85
      }
     ],
     "investimento": [
@@ -5323,15 +5433,15 @@
      },
      {
       "produto": "\"Máquinas E Implementos\"",
-      "valor": 8620983.0
+      "valor": 8336299.89
      },
      {
       "produto": "\"Irrigação\"",
-      "valor": 6300603.8
+      "valor": 6579585.3
      },
      {
       "produto": "\"Colheitadeiras, Colhedeiras E Arrancadeiras\"",
-      "valor": 3858200.0
+      "valor": 3944505.39
      }
     ]
    },
@@ -5344,32 +5454,28 @@
      {
       "produto": "\"Milho\"",
       "valor": 465000.0
-     },
-     {
-      "produto": "\"Mandioca (Aipim, Macaxeira)\"",
-      "valor": 60000.0
      }
     ],
     "investimento": [
      {
       "produto": "\"Açaí\"",
-      "valor": 31594950.08
+      "valor": 29613398.16
      },
      {
       "produto": "\"Pescado\"",
-      "valor": 19759785.0
+      "valor": 17556565.0
      },
      {
       "produto": "\"Equipamentos E Utensílios Para Extrativismo De Espécies Nativas\"",
-      "valor": 5595855.0
+      "valor": 5505855.0
      },
      {
       "produto": "\"Aquisição De Utensílios Domésticos Para Uso Em Meio Rural\"",
-      "valor": 4391500.0
+      "valor": 3858000.0
      },
      {
       "produto": "\"Aquisição De Aquecedores, Geradores, Incineradores, Compressores, Ventiladores E Apar. De Ar Condic.\"",
-      "valor": 3579763.0
+      "valor": 3423763.0
      }
     ]
    }
@@ -5379,8 +5485,8 @@
  "municipios_meta": {
   "disponivel": true,
   "janela": {
-   "ini": "2025-10",
-   "fim": "2026-09",
+   "ini": "2025-11",
+   "fim": "2026-10",
    "meses": 12
   },
   "n_municipios": 5571,
@@ -5388,7 +5494,7 @@
   "sem_contratacao": 83,
   "sem_nome": 1,
   "reconciliacao_universo_pct": 100.0,
-  "top50_share": 17.0
+  "top50_share": 17.51
  },
  "rankings": {
   "maior_valor": [
@@ -5396,211 +5502,211 @@
     "cod": "5107909",
     "nome": "Sinop",
     "uf": "MT",
-    "valor": 3191109324.71,
-    "qtd": 339
+    "valor": 3310764652.42,
+    "qtd": 340
    },
    {
     "cod": "3506102",
     "nome": "Bebedouro",
     "uf": "SP",
-    "valor": 2171977035.6,
-    "qtd": 208
-   },
-   {
-    "cod": "5218805",
-    "nome": "Rio Verde",
-    "uf": "GO",
-    "valor": 1763638668.85,
-    "qtd": 1199
-   },
-   {
-    "cod": "4104808",
-    "nome": "Cascavel",
-    "uf": "PR",
-    "valor": 1678722934.86,
-    "qtd": 2116
+    "valor": 2004858037.58,
+    "qtd": 202
    },
    {
     "cod": "2928901",
     "nome": "São Desidério",
     "uf": "BA",
-    "valor": 1665934493.34,
-    "qtd": 506
+    "valor": 1800929288.72,
+    "qtd": 512
    },
    {
-    "cod": "4204202",
-    "nome": "Chapecó",
-    "uf": "SC",
-    "valor": 1635780380.31,
-    "qtd": 912
+    "cod": "5218805",
+    "nome": "Rio Verde",
+    "uf": "GO",
+    "valor": 1642460269.05,
+    "qtd": 1164
+   },
+   {
+    "cod": "4104808",
+    "nome": "Cascavel",
+    "uf": "PR",
+    "valor": 1637738567.24,
+    "qtd": 2098
+   },
+   {
+    "cod": "5008305",
+    "nome": "Três Lagoas",
+    "uf": "MS",
+    "valor": 1565225515.93,
+    "qtd": 248
    },
    {
     "cod": "4106902",
     "nome": "Curitiba",
     "uf": "PR",
-    "valor": 1571560669.12,
-    "qtd": 29
-   },
-   {
-    "cod": "3128709",
-    "nome": "Guaxupé",
-    "uf": "MG",
-    "valor": 1569419718.11,
-    "qtd": 265
+    "valor": 1556294609.62,
+    "qtd": 27
    },
    {
     "cod": "5108402",
     "nome": "Várzea Grande",
     "uf": "MT",
-    "valor": 1502137350.0,
-    "qtd": 14
+    "valor": 1502587349.12,
+    "qtd": 16
+   },
+   {
+    "cod": "4204202",
+    "nome": "Chapecó",
+    "uf": "SC",
+    "valor": 1492373162.12,
+    "qtd": 867
    },
    {
     "cod": "5107875",
     "nome": "Sapezal",
     "uf": "MT",
-    "valor": 1481390112.56,
-    "qtd": 132
-   },
-   {
-    "cod": "3543402",
-    "nome": "Ribeirão Preto",
-    "uf": "SP",
-    "valor": 1441277128.61,
-    "qtd": 68
-   },
-   {
-    "cod": "4104907",
-    "nome": "Castro",
-    "uf": "PR",
-    "valor": 1404148379.23,
-    "qtd": 917
+    "valor": 1449423794.76,
+    "qtd": 125
    },
    {
     "cod": "4124806",
     "nome": "São João",
     "uf": "PR",
-    "valor": 1403063478.28,
-    "qtd": 708
+    "valor": 1446190668.39,
+    "qtd": 716
+   },
+   {
+    "cod": "3128709",
+    "nome": "Guaxupé",
+    "uf": "MG",
+    "valor": 1427064768.19,
+    "qtd": 267
+   },
+   {
+    "cod": "4104907",
+    "nome": "Castro",
+    "uf": "PR",
+    "valor": 1393118481.85,
+    "qtd": 897
+   },
+   {
+    "cod": "3543402",
+    "nome": "Ribeirão Preto",
+    "uf": "SP",
+    "valor": 1385651888.83,
+    "qtd": 65
    },
    {
     "cod": "5103502",
     "nome": "Diamantino",
     "uf": "MT",
-    "valor": 1387248180.68,
-    "qtd": 333
+    "valor": 1354887955.58,
+    "qtd": 317
    },
    {
     "cod": "4103453",
     "nome": "Cafelândia",
     "uf": "PR",
-    "valor": 1344699678.17,
-    "qtd": 520
-   },
-   {
-    "cod": "4115200",
-    "nome": "Maringá",
-    "uf": "PR",
-    "valor": 1270463474.41,
-    "qtd": 222
+    "valor": 1273577946.71,
+    "qtd": 488
    },
    {
     "cod": "5103403",
     "nome": "Cuiabá",
     "uf": "MT",
-    "valor": 1269475393.44,
-    "qtd": 83
+    "valor": 1273168878.47,
+    "qtd": 90
    },
    {
-    "cod": "5107925",
-    "nome": "Sorriso",
-    "uf": "MT",
-    "valor": 1213344897.26,
-    "qtd": 618
+    "cod": "4115200",
+    "nome": "Maringá",
+    "uf": "PR",
+    "valor": 1271797708.43,
+    "qtd": 225
    },
    {
     "cod": "5208707",
     "nome": "Goiânia",
     "uf": "GO",
-    "valor": 1211967876.42,
-    "qtd": 31
+    "valor": 1260910745.1,
+    "qtd": 29
    },
    {
-    "cod": "4109401",
-    "nome": "Guarapuava",
-    "uf": "PR",
-    "valor": 1117239418.35,
-    "qtd": 1116
+    "cod": "5107925",
+    "nome": "Sorriso",
+    "uf": "MT",
+    "valor": 1176832396.68,
+    "qtd": 593
    },
    {
     "cod": "3148103",
     "nome": "Patrocínio",
     "uf": "MG",
-    "valor": 1103553858.89,
-    "qtd": 1842
+    "valor": 1127283277.46,
+    "qtd": 1746
+   },
+   {
+    "cod": "4109401",
+    "nome": "Guarapuava",
+    "uf": "PR",
+    "valor": 1111056354.25,
+    "qtd": 1126
    },
    {
     "cod": "4104303",
     "nome": "Campo Mourão",
     "uf": "PR",
-    "valor": 1080011987.7,
-    "qtd": 1396
+    "valor": 1069570371.76,
+    "qtd": 1406
    },
    {
     "cod": "2911105",
     "nome": "Formosa do Rio Preto",
     "uf": "BA",
-    "valor": 980710003.46,
-    "qtd": 534
+    "valor": 986413609.88,
+    "qtd": 541
    },
    {
-    "cod": "4127700",
-    "nome": "Toledo",
+    "cod": "4115804",
+    "nome": "Medianeira",
     "uf": "PR",
-    "valor": 951000661.18,
-    "qtd": 2454
-   },
-   {
-    "cod": "3550308",
-    "nome": "São Paulo",
-    "uf": "SP",
-    "valor": 920947310.84,
-    "qtd": 29
-   },
-   {
-    "cod": "5211909",
-    "nome": "Jataí",
-    "uf": "GO",
-    "valor": 910529425.72,
-    "qtd": 812
-   },
-   {
-    "cod": "3127107",
-    "nome": "Frutal",
-    "uf": "MG",
-    "valor": 890987904.6,
-    "qtd": 677
+    "valor": 930510302.37,
+    "qtd": 847
    },
    {
     "cod": "5107040",
     "nome": "Primavera do Leste",
     "uf": "MT",
-    "valor": 888955712.71,
-    "qtd": 322
+    "valor": 915777705.68,
+    "qtd": 319
    },
    {
-    "cod": "4117909",
-    "nome": "Palotina",
+    "cod": "4127700",
+    "nome": "Toledo",
     "uf": "PR",
-    "valor": 873816691.1,
-    "qtd": 1111
+    "valor": 912431338.96,
+    "qtd": 2384
    },
    {
-    "cod": "4314902",
-    "nome": "Porto Alegre",
-    "uf": "RS",
-    "valor": 842911075.29,
-    "qtd": 17
+    "cod": "3550308",
+    "nome": "São Paulo",
+    "uf": "SP",
+    "valor": 908961633.84,
+    "qtd": 27
+   },
+   {
+    "cod": "5211909",
+    "nome": "Jataí",
+    "uf": "GO",
+    "valor": 901629148.9,
+    "qtd": 796
+   },
+   {
+    "cod": "3127107",
+    "nome": "Frutal",
+    "uf": "MG",
+    "valor": 885684869.59,
+    "qtd": 664
    }
   ],
   "maior_por_habitante": [
@@ -5608,211 +5714,211 @@
     "cod": "4124806",
     "nome": "São João",
     "uf": "PR",
-    "valor_hab": 118043.37,
+    "valor_hab": 121671.77,
     "pop": 11886.0
    },
    {
     "cod": "2917359",
     "nome": "Jaborandi",
     "uf": "BA",
-    "valor_hab": 85988.14,
+    "valor_hab": 77709.12,
     "pop": 9275.0
    },
    {
     "cod": "5102686",
     "nome": "Campos de Júlio",
     "uf": "MT",
-    "valor_hab": 75536.72,
+    "valor_hab": 75907.28,
     "pop": 8822.0
    },
    {
     "cod": "4103453",
     "nome": "Cafelândia",
     "uf": "PR",
-    "valor_hab": 70784.84,
+    "valor_hab": 67041.0,
     "pop": 18997.0
+   },
+   {
+    "cod": "5107941",
+    "nome": "Tabaporã",
+    "uf": "MT",
+    "valor_hab": 64921.12,
+    "pop": 9818.0
    },
    {
     "cod": "4113734",
     "nome": "Luiziana",
     "uf": "PR",
-    "valor_hab": 65649.65,
+    "valor_hab": 64734.1,
     "pop": 6690.0
    },
    {
     "cod": "5204250",
     "nome": "Cachoeira Dourada",
     "uf": "GO",
-    "valor_hab": 64553.13,
+    "valor_hab": 64460.02,
     "pop": 7782.0
    },
    {
     "cod": "5103502",
     "nome": "Diamantino",
     "uf": "MT",
-    "valor_hab": 63226.3,
+    "valor_hab": 61751.42,
     "pop": 21941.0
-   },
-   {
-    "cod": "5107941",
-    "nome": "Tabaporã",
-    "uf": "MT",
-    "valor_hab": 62808.6,
-    "pop": 9818.0
-   },
-   {
-    "cod": "5104526",
-    "nome": "Ipiranga do Norte",
-    "uf": "MT",
-    "valor_hab": 56967.91,
-    "pop": 7815.0
-   },
-   {
-    "cod": "5213707",
-    "nome": "Montes Claros de Goiás",
-    "uf": "GO",
-    "valor_hab": 53384.83,
-    "pop": 8756.0
-   },
-   {
-    "cod": "5108907",
-    "nome": "Nova Maringá",
-    "uf": "MT",
-    "valor_hab": 52642.64,
-    "pop": 5846.0
-   },
-   {
-    "cod": "5107875",
-    "nome": "Sapezal",
-    "uf": "MT",
-    "valor_hab": 51181.25,
-    "pop": 28944.0
    },
    {
     "cod": "2928901",
     "nome": "São Desidério",
     "uf": "BA",
-    "valor_hab": 50747.36,
+    "valor_hab": 54859.55,
     "pop": 32828.0
+   },
+   {
+    "cod": "5213707",
+    "nome": "Montes Claros de Goiás",
+    "uf": "GO",
+    "valor_hab": 53884.5,
+    "pop": 8756.0
+   },
+   {
+    "cod": "5104526",
+    "nome": "Ipiranga do Norte",
+    "uf": "MT",
+    "valor_hab": 53436.85,
+    "pop": 7815.0
+   },
+   {
+    "cod": "5107875",
+    "nome": "Sapezal",
+    "uf": "MT",
+    "valor_hab": 50076.83,
+    "pop": 28944.0
+   },
+   {
+    "cod": "5108907",
+    "nome": "Nova Maringá",
+    "uf": "MT",
+    "valor_hab": 48105.65,
+    "pop": 5846.0
    },
    {
     "cod": "5207253",
     "nome": "Doverlândia",
     "uf": "GO",
-    "valor_hab": 48401.24,
+    "valor_hab": 47996.69,
     "pop": 6956.0
-   },
-   {
-    "cod": "5006275",
-    "nome": "Paraíso das Águas",
-    "uf": "MS",
-    "valor_hab": 45104.35,
-    "pop": 5510.0
-   },
-   {
-    "cod": "5106802",
-    "nome": "Porto dos Gaúchos",
-    "uf": "MT",
-    "valor_hab": 43193.27,
-    "pop": 5593.0
    },
    {
     "cod": "2201150",
     "nome": "Baixa Grande do Ribeiro",
     "uf": "PI",
-    "valor_hab": 42861.78,
+    "valor_hab": 46000.44,
     "pop": 13272.0
    },
    {
-    "cod": "5107354",
-    "nome": "São José do Xingu",
-    "uf": "MT",
-    "valor_hab": 42268.13,
-    "pop": 5964.0
+    "cod": "5006275",
+    "nome": "Paraíso das Águas",
+    "uf": "MS",
+    "valor_hab": 44886.59,
+    "pop": 5510.0
    },
    {
     "cod": "1100072",
     "nome": "Corumbiara",
     "uf": "RO",
-    "valor_hab": 40861.42,
+    "valor_hab": 43312.66,
     "pop": 7519.0
+   },
+   {
+    "cod": "5107354",
+    "nome": "São José do Xingu",
+    "uf": "MT",
+    "valor_hab": 42505.15,
+    "pop": 5964.0
+   },
+   {
+    "cod": "5106802",
+    "nome": "Porto dos Gaúchos",
+    "uf": "MT",
+    "valor_hab": 40013.19,
+    "pop": 5593.0
    },
    {
     "cod": "5107305",
     "nome": "São José do Rio Claro",
     "uf": "MT",
-    "valor_hab": 40156.64,
+    "valor_hab": 39930.64,
     "pop": 14911.0
-   },
-   {
-    "cod": "3130705",
-    "nome": "Indianópolis",
-    "uf": "MG",
-    "valor_hab": 39717.12,
-    "pop": 6171.0
-   },
-   {
-    "cod": "2911105",
-    "nome": "Formosa do Rio Preto",
-    "uf": "BA",
-    "valor_hab": 37866.71,
-    "pop": 25899.0
    },
    {
     "cod": "2209203",
     "nome": "Santa Filomena",
     "uf": "PI",
-    "valor_hab": 37412.17,
+    "valor_hab": 38149.56,
     "pop": 6087.0
    },
    {
-    "cod": "5204805",
-    "nome": "Campo Alegre de Goiás",
-    "uf": "GO",
-    "valor_hab": 36780.38,
-    "pop": 7422.0
-   },
-   {
-    "cod": "3535804",
-    "nome": "Paranapanema",
-    "uf": "SP",
-    "valor_hab": 36149.92,
-    "pop": 19395.0
-   },
-   {
-    "cod": "3155504",
-    "nome": "Rio Paranaíba",
-    "uf": "MG",
-    "valor_hab": 36047.57,
-    "pop": 14532.0
+    "cod": "2911105",
+    "nome": "Formosa do Rio Preto",
+    "uf": "BA",
+    "valor_hab": 38086.94,
+    "pop": 25899.0
    },
    {
     "cod": "4319158",
     "nome": "São Miguel das Missões",
     "uf": "RS",
-    "valor_hab": 35873.2,
+    "valor_hab": 35103.3,
     "pop": 7056.0
    },
    {
-    "cod": "1702000",
-    "nome": "Araguaçu",
-    "uf": "TO",
-    "valor_hab": 35473.98,
-    "pop": 8133.0
-   },
-   {
-    "cod": "5108006",
-    "nome": "Tapurah",
-    "uf": "MT",
-    "valor_hab": 34918.18,
-    "pop": 14370.0
+    "cod": "5204805",
+    "nome": "Campo Alegre de Goiás",
+    "uf": "GO",
+    "valor_hab": 34709.5,
+    "pop": 7422.0
    },
    {
     "cod": "2915304",
     "nome": "Itagimirim",
     "uf": "BA",
-    "valor_hab": 34637.04,
+    "valor_hab": 34553.39,
     "pop": 6347.0
+   },
+   {
+    "cod": "4103040",
+    "nome": "Boa Ventura de São Roque",
+    "uf": "PR",
+    "valor_hab": 34475.8,
+    "pop": 6378.0
+   },
+   {
+    "cod": "1702000",
+    "nome": "Araguaçu",
+    "uf": "TO",
+    "valor_hab": 34284.45,
+    "pop": 8133.0
+   },
+   {
+    "cod": "4104659",
+    "nome": "Carambeí",
+    "uf": "PR",
+    "valor_hab": 33987.83,
+    "pop": 23283.0
+   },
+   {
+    "cod": "3205176",
+    "nome": "Vila Valério",
+    "uf": "ES",
+    "valor_hab": 33906.28,
+    "pop": 13728.0
+   },
+   {
+    "cod": "4206405",
+    "nome": "Guaraciaba",
+    "uf": "SC",
+    "valor_hab": 33755.37,
+    "pop": 10796.0
    }
   ],
   "maior_pronaf": [
@@ -5821,210 +5927,210 @@
     "nome": "Cametá",
     "uf": "PA",
     "pronaf_share": 100.0,
-    "valor": 66497272.99
+    "valor": 62148865.03
    },
    {
     "cod": "4318457",
     "nome": "São José das Missões",
     "uf": "RS",
-    "pronaf_share": 97.07,
-    "valor": 58191461.22
-   },
-   {
-    "cod": "4312351",
-    "nome": "Montauri",
-    "uf": "RS",
-    "pronaf_share": 94.68,
-    "valor": 67239174.91
-   },
-   {
-    "cod": "4319307",
-    "nome": "São Paulo das Missões",
-    "uf": "RS",
-    "pronaf_share": 94.29,
-    "valor": 52362428.39
+    "pronaf_share": 97.79,
+    "valor": 56923848.19
    },
    {
     "cod": "2910750",
     "nome": "Fátima",
     "uf": "BA",
-    "pronaf_share": 93.72,
-    "valor": 60714743.42
-   },
-   {
-    "cod": "4305959",
-    "nome": "Cotiporã",
-    "uf": "RS",
-    "pronaf_share": 93.37,
-    "valor": 68484575.32
-   },
-   {
-    "cod": "4200705",
-    "nome": "Alfredo Wagner",
-    "uf": "SC",
-    "pronaf_share": 92.31,
-    "valor": 158757164.58
-   },
-   {
-    "cod": "2805406",
-    "nome": "Poço Redondo",
-    "uf": "SE",
-    "pronaf_share": 92.09,
-    "valor": 74186381.43
-   },
-   {
-    "cod": "4310504",
-    "nome": "Iraí",
-    "uf": "RS",
-    "pronaf_share": 92.09,
-    "valor": 93112715.53
-   },
-   {
-    "cod": "2923803",
-    "nome": "Paripiranga",
-    "uf": "BA",
-    "pronaf_share": 92.02,
-    "valor": 66875789.5
+    "pronaf_share": 96.47,
+    "valor": 56744223.51
    },
    {
     "cod": "4304309",
     "nome": "Cândido Godói",
     "uf": "RS",
-    "pronaf_share": 91.27,
-    "valor": 97057482.66
+    "pronaf_share": 93.84,
+    "valor": 95418224.42
    },
    {
-    "cod": "4201901",
-    "nome": "Aurora",
+    "cod": "2805406",
+    "nome": "Poço Redondo",
+    "uf": "SE",
+    "pronaf_share": 93.32,
+    "valor": 71232497.13
+   },
+   {
+    "cod": "4305959",
+    "nome": "Cotiporã",
+    "uf": "RS",
+    "pronaf_share": 93.1,
+    "valor": 67873274.15
+   },
+   {
+    "cod": "4312351",
+    "nome": "Montauri",
+    "uf": "RS",
+    "pronaf_share": 92.94,
+    "valor": 67927939.54
+   },
+   {
+    "cod": "2923803",
+    "nome": "Paripiranga",
+    "uf": "BA",
+    "pronaf_share": 92.65,
+    "valor": 63881946.08
+   },
+   {
+    "cod": "2921500",
+    "nome": "Monte Santo",
+    "uf": "BA",
+    "pronaf_share": 92.62,
+    "valor": 50766977.04
+   },
+   {
+    "cod": "4200705",
+    "nome": "Alfredo Wagner",
     "uf": "SC",
-    "pronaf_share": 91.1,
-    "valor": 63432547.81
-   },
-   {
-    "cod": "4313359",
-    "nome": "Nova Roma do Sul",
-    "uf": "RS",
-    "pronaf_share": 90.91,
-    "valor": 77047019.04
-   },
-   {
-    "cod": "4313086",
-    "nome": "Nova Pádua",
-    "uf": "RS",
-    "pronaf_share": 90.74,
-    "valor": 52407017.22
+    "pronaf_share": 92.22,
+    "valor": 155418245.45
    },
    {
     "cod": "2900355",
     "nome": "Adustina",
     "uf": "BA",
-    "pronaf_share": 90.56,
-    "valor": 78492080.35
+    "pronaf_share": 92.06,
+    "valor": 74357581.15
+   },
+   {
+    "cod": "4310504",
+    "nome": "Iraí",
+    "uf": "RS",
+    "pronaf_share": 91.8,
+    "valor": 91323754.92
+   },
+   {
+    "cod": "4313359",
+    "nome": "Nova Roma do Sul",
+    "uf": "RS",
+    "pronaf_share": 91.56,
+    "valor": 80325932.41
+   },
+   {
+    "cod": "4201901",
+    "nome": "Aurora",
+    "uf": "SC",
+    "pronaf_share": 91.26,
+    "valor": 62743381.13
    },
    {
     "cod": "4209201",
     "nome": "Lacerdópolis",
     "uf": "SC",
-    "pronaf_share": 90.37,
-    "valor": 92614067.65
-   },
-   {
-    "cod": "4207403",
-    "nome": "Imbuia",
-    "uf": "SC",
-    "pronaf_share": 90.35,
-    "valor": 111563016.39
+    "pronaf_share": 91.1,
+    "valor": 91708254.8
    },
    {
     "cod": "2902104",
     "nome": "Araci",
     "uf": "BA",
-    "pronaf_share": 90.21,
-    "valor": 51333567.91
+    "pronaf_share": 90.47,
+    "valor": 51700353.25
    },
    {
-    "cod": "2804201",
-    "nome": "Monte Alegre de Sergipe",
-    "uf": "SE",
-    "pronaf_share": 89.45,
-    "valor": 66388736.56
-   },
-   {
-    "cod": "4215075",
-    "nome": "Riqueza",
-    "uf": "SC",
-    "pronaf_share": 89.31,
-    "valor": 82521821.67
-   },
-   {
-    "cod": "4311601",
-    "nome": "Liberato Salzano",
+    "cod": "4313086",
+    "nome": "Nova Pádua",
     "uf": "RS",
-    "pronaf_share": 89.28,
-    "valor": 89731537.38
+    "pronaf_share": 90.23,
+    "valor": 52888865.85
+   },
+   {
+    "cod": "4207403",
+    "nome": "Imbuia",
+    "uf": "SC",
+    "pronaf_share": 90.17,
+    "valor": 109138882.04
    },
    {
     "cod": "2805604",
     "nome": "Porto da Folha",
     "uf": "SE",
-    "pronaf_share": 89.08,
-    "valor": 70816998.86
+    "pronaf_share": 90.16,
+    "valor": 71974441.78
    },
    {
-    "cod": "4306130",
-    "nome": "Cruzaltense",
+    "cod": "4316204",
+    "nome": "Rondinha",
     "uf": "RS",
-    "pronaf_share": 89.06,
-    "valor": 71796175.28
+    "pronaf_share": 89.58,
+    "valor": 126885012.48
+   },
+   {
+    "cod": "2804201",
+    "nome": "Monte Alegre de Sergipe",
+    "uf": "SE",
+    "pronaf_share": 89.47,
+    "valor": 66583103.25
    },
    {
     "cod": "4305801",
     "nome": "Constantina",
     "uf": "RS",
-    "pronaf_share": 88.91,
-    "valor": 155048976.96
+    "pronaf_share": 89.33,
+    "valor": 153235267.03
    },
    {
-    "cod": "4306304",
-    "nome": "David Canabarro",
+    "cod": "4306130",
+    "nome": "Cruzaltense",
     "uf": "RS",
-    "pronaf_share": 88.61,
-    "valor": 66891107.73
-   },
-   {
-    "cod": "4300505",
-    "nome": "Alpestre",
-    "uf": "RS",
-    "pronaf_share": 88.6,
-    "valor": 78106201.13
-   },
-   {
-    "cod": "2300309",
-    "nome": "Acopiara",
-    "uf": "CE",
-    "pronaf_share": 88.13,
-    "valor": 57998068.09
+    "pronaf_share": 89.2,
+    "valor": 68918462.33
    },
    {
     "cod": "2805505",
     "nome": "Poço Verde",
     "uf": "SE",
-    "pronaf_share": 87.92,
-    "valor": 73427105.19
+    "pronaf_share": 89.07,
+    "valor": 71334599.51
+   },
+   {
+    "cod": "2300309",
+    "nome": "Acopiara",
+    "uf": "CE",
+    "pronaf_share": 88.86,
+    "valor": 56387458.68
    },
    {
     "cod": "2924207",
     "nome": "Pedro Alexandre",
     "uf": "BA",
-    "pronaf_share": 87.53,
-    "valor": 63959549.1
+    "pronaf_share": 88.67,
+    "valor": 62316947.34
    },
    {
-    "cod": "4313607",
-    "nome": "Paim Filho",
+    "cod": "4311601",
+    "nome": "Liberato Salzano",
     "uf": "RS",
-    "pronaf_share": 87.43,
-    "valor": 82167387.3
+    "pronaf_share": 88.4,
+    "valor": 86817045.67
+   },
+   {
+    "cod": "4300505",
+    "nome": "Alpestre",
+    "uf": "RS",
+    "pronaf_share": 88.37,
+    "valor": 77048801.39
+   },
+   {
+    "cod": "3305703",
+    "nome": "Sumidouro",
+    "uf": "RJ",
+    "pronaf_share": 88.09,
+    "valor": 56484907.3
+   },
+   {
+    "cod": "4104501",
+    "nome": "Capanema",
+    "uf": "PR",
+    "pronaf_share": 88.08,
+    "valor": 225325008.12
    }
   ],
   "regra_por_habitante": "só municípios com 5 mil habitantes ou mais (Censo 2022); denominador pequeno fabricaria intensidade",
@@ -6106,8 +6212,8 @@
  ],
  "cautelas": [
   "Contratação é fluxo: um mês forte de custeio (plantio) não significa carteira maior; o saldo rural do sistema está no IF.data e no SGS, em outra régua.",
-  "O recurso RegiaoUF da MDCR cobre 96.22% do universo na janela (fica abaixo em todos os meses medidos); por isso o recorte estadual desta aba é o municipal agregado pelo código IBGE, que fecha com o universo ao centavo.",
-  "Os meses 2026-10 são parciais (cédulas entram no Sicor com atraso). Ficam fora da janela de 12 meses e de todo ranking.",
+  "O recurso RegiaoUF da MDCR cobre 96.27% do universo na janela (fica abaixo em todos os meses medidos); por isso o recorte estadual desta aba é o municipal agregado pelo código IBGE, que fecha com o universo ao centavo.",
+  "Os meses 2026-11 são parciais (cédulas entram no Sicor com atraso). Ficam fora da janela de 12 meses e de todo ranking.",
   "Programa, fonte e finalidade são os declarados na cédula; reclassificações posteriores não voltam à MDCR.",
   "O recorte por instituição é do CNPJ contratante; cooperativas singulares e bancos do mesmo grupo não são consolidados.",
   "Valor por habitante e valor por hectare são intensidades, não medidas de acesso: não dizem quantos produtores foram atendidos."

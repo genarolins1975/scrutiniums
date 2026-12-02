@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-11-30T23:36:23+00:00",
+ "gerado_em": "2026-12-02T08:06:27+00:00",
  "titulo": "Quem banca a folha dos servidores",
  "leiloes": [
   {
@@ -132,7 +132,7 @@
  "pncp": {
   "disponivel": true,
   "total_contratos_if": 321,
-  "total_editais": 1213,
+  "total_editais": 1225,
   "backfill_completo": false,
   "ranking": [
    {
@@ -1153,112 +1153,112 @@
   ],
   "editais_recentes": [
    {
-    "ente": "MUNICIPIO DE ARARUNA",
-    "municipio": "Araruna",
+    "ente": "INSTITUTO DE PREVIDENCIA E ASSIST DOS SERV MUNICIPAIS",
+    "municipio": "Novo Hamburgo",
+    "uf": "RS",
+    "modalidade": "Dispensa",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-01",
+    "url": "https://pncp.gov.br/compras/94707684000100/2026/86"
+   },
+   {
+    "ente": "MUNICIPIO DE MANGUEIRINHA",
+    "municipio": "Mangueirinha",
+    "uf": "PR",
+    "modalidade": "Dispensa",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-01",
+    "url": "https://pncp.gov.br/compras/77774867000129/2026/108"
+   },
+   {
+    "ente": "MUNICIPIO DE RONDON",
+    "municipio": "Rondon",
     "uf": "PR",
     "modalidade": "Pregão - Eletrônico",
     "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-11-27",
-    "url": "https://pncp.gov.br/compras/75359760000199/2026/136"
+    "publicacao": "2026-12-01",
+    "url": "https://pncp.gov.br/compras/75380071000166/2026/185"
    },
    {
-    "ente": "MUNICIPIO DE DIVISOPOLIS",
-    "municipio": "Divisópolis",
-    "uf": "MG",
-    "modalidade": "Pregão - Eletrônico",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-11-26",
-    "url": "https://pncp.gov.br/compras/66234311000123/2026/23"
-   },
-   {
-    "ente": "MUNICIPIO DE NIOAQUE",
-    "municipio": "Nioaque",
-    "uf": "MS",
-    "modalidade": "Pregão - Eletrônico",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-11-26",
-    "url": "https://pncp.gov.br/compras/03073699000108/2026/51"
-   },
-   {
-    "ente": "SETE LAGOAS CAMARA MUNICIPAL",
-    "municipio": "Sete Lagoas",
-    "uf": "MG",
-    "modalidade": "Pregão - Eletrônico",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-11-26",
-    "url": "https://pncp.gov.br/compras/19781236000130/2026/169"
-   },
-   {
-    "ente": "MUNICIPIO DE ANCHIETA",
-    "municipio": "Anchieta",
-    "uf": "ES",
-    "modalidade": "Credenciamento",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-11-26",
-    "url": "https://pncp.gov.br/compras/27142694000158/2026/287"
-   },
-   {
-    "ente": "MUNICIPIO DE EMBU-GUACU",
-    "municipio": "Embu-Guaçu",
+    "ente": "MUNICIPIO DE GARCA",
+    "municipio": "Garça",
     "uf": "SP",
-    "modalidade": "Pregão - Eletrônico",
+    "modalidade": "Pregão - Presencial",
     "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-11-26",
-    "url": "https://pncp.gov.br/compras/46523148000101/2026/80"
+    "publicacao": "2026-12-01",
+    "url": "https://pncp.gov.br/compras/44518371000135/2026/225"
    },
    {
-    "ente": "MUNICIPIO DE PASSO DE CAMARAGIBE",
-    "municipio": "Passo de Camaragibe",
-    "uf": "AL",
-    "modalidade": "Pregão - Eletrônico",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-11-25",
-    "url": "https://pncp.gov.br/compras/12342655000127/2026/11"
-   },
-   {
-    "ente": "MUNICIPIO DE SAO MARTINHO",
-    "municipio": "São Martinho",
+    "ente": "MUNICIPIO DE CERRO GRANDE",
+    "municipio": "Cerro Grande",
     "uf": "RS",
     "modalidade": "Pregão - Eletrônico",
     "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-11-25",
-    "url": "https://pncp.gov.br/compras/87613097000196/2026/134"
+    "publicacao": "2026-12-01",
+    "url": "https://pncp.gov.br/compras/92005545000109/2026/51"
    },
    {
-    "ente": "MUNICIPIO DE FONTOURA XAVIER",
-    "municipio": "Fontoura Xavier",
+    "ente": "MUNICIPIO DE GLORINHA",
+    "municipio": "Glorinha",
     "uf": "RS",
     "modalidade": "Concorrência - Eletrônica",
     "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-11-25",
-    "url": "https://pncp.gov.br/compras/87612768000102/2026/87"
+    "publicacao": "2026-12-01",
+    "url": "https://pncp.gov.br/compras/91338558000137/2026/123"
    },
    {
-    "ente": "MUNICIPIO DE DIVINO DAS LARANJEIRAS",
-    "municipio": "Divino das Laranjeiras",
+    "ente": "MUNICIPIO DE TRIUNFO",
+    "municipio": "Triunfo",
+    "uf": "PB",
+    "modalidade": "Pregão - Eletrônico",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-11-30",
+    "url": "https://pncp.gov.br/compras/08924060000102/2026/46"
+   },
+   {
+    "ente": "MUNICIPIO DE ANGELINA",
+    "municipio": "Angelina",
+    "uf": "SC",
+    "modalidade": "Pregão - Eletrônico",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-11-30",
+    "url": "https://pncp.gov.br/compras/82951195000110/2026/64"
+   },
+   {
+    "ente": "MUNICIPIO DE PASSA QUATRO",
+    "municipio": "Passa Quatro",
     "uf": "MG",
     "modalidade": "Pregão - Eletrônico",
     "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-11-24",
-    "url": "https://pncp.gov.br/compras/18357079000178/2026/38"
+    "publicacao": "2026-11-30",
+    "url": "https://pncp.gov.br/compras/23245806000145/2026/41"
    },
    {
-    "ente": "MUNICIPIO DE OURO VERDE",
-    "municipio": "Ouro Verde",
-    "uf": "SP",
-    "modalidade": "Pregão - Eletrônico",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-11-24",
-    "url": "https://pncp.gov.br/compras/44882637000124/2026/81"
-   },
-   {
-    "ente": "MUNICIPIO DE DIVINO DAS LARANJEIRAS",
-    "municipio": "Divino das Laranjeiras",
+    "ente": "MUNICIPIO DE LIMEIRA DO OESTE",
+    "municipio": "Limeira do Oeste",
     "uf": "MG",
     "modalidade": "Pregão - Eletrônico",
     "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-11-24",
-    "url": "https://pncp.gov.br/compras/18357079000178/2026/37"
+    "publicacao": "2026-11-30",
+    "url": "https://pncp.gov.br/compras/26042556000134/2026/7"
+   },
+   {
+    "ente": "MUNICIPIO DE NOVA ERECHIM",
+    "municipio": "Nova Erechim",
+    "uf": "SC",
+    "modalidade": "Pregão - Eletrônico",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-11-30",
+    "url": "https://pncp.gov.br/compras/83021840000168/2026/275"
+   },
+   {
+    "ente": "MUNICIPIO DE NOVA ERECHIM",
+    "municipio": "Nova Erechim",
+    "uf": "SC",
+    "modalidade": "Pregão - Eletrônico",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-11-30",
+    "url": "https://pncp.gov.br/compras/83021840000168/2026/274"
    }
   ],
   "criterio_if": "Heurística declarada sobre a razão social do fornecedor (denominações do sistema financeiro + marcas bancárias); contratos de software/assessoria de folha ficam fora pelo objeto. Contagem por CNPJ-raiz do fornecedor, como registrado pelo próprio ente no PNCP.",

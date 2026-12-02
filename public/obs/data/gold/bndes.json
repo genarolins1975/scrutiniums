@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-11-30T23:37:00+00:00",
+ "gerado_em": "2026-12-02T08:06:53+00:00",
  "fontes": {
   "sgs": {
    "nome": "BCB — Estatísticas de crédito com recursos direcionados (SGS)",
@@ -3279,8 +3279,8 @@
    "pf_share": 19.99,
    "infraestrutura_share": 32.52,
    "agropecuaria_share": 21.74,
-   "aprov_sobre_consulta": 59.2,
-   "desemb_sobre_aprov": 72.28,
+   "aprov_sobre_consulta": 59.11,
+   "desemb_sobre_aprov": 72.21,
    "via_agentes_share": 57.6,
    "agentes_publicos_share": 15.14,
    "hhi_agentes": 863,
@@ -3827,7 +3827,7 @@
     "total_12m": 136356.35510996002,
     "mpme_12m_share": 17.54,
     "aprovacoes_12m": 170174.51279238006,
-    "consultas_12m": 223946.17757361007
+    "consultas_12m": 223946.1775736101
    },
    {
     "mes": "2010-01",
@@ -3875,7 +3875,7 @@
     "total_12m": 146371.84408326002,
     "mpme_12m_share": 21.35,
     "aprovacoes_12m": 183655.50620419008,
-    "consultas_12m": 203166.13884807008
+    "consultas_12m": 203166.1388480701
    },
    {
     "mes": "2010-05",
@@ -3886,7 +3886,7 @@
     "grande": 6675.02534143,
     "total_12m": 150749.05991391005,
     "mpme_12m_share": 22.12,
-    "aprovacoes_12m": 187992.14244361012,
+    "aprovacoes_12m": 187992.1424436101,
     "consultas_12m": 208477.8239806001
    },
    {
@@ -3899,7 +3899,7 @@
     "total_12m": 153792.93773961006,
     "mpme_12m_share": 23.31,
     "aprovacoes_12m": 178109.96450689013,
-    "consultas_12m": 229981.6221933001
+    "consultas_12m": 229981.62219330014
    },
    {
     "mes": "2010-07",
@@ -3911,7 +3911,7 @@
     "total_12m": 134970.55904666006,
     "mpme_12m_share": 28.4,
     "aprovacoes_12m": 182940.17411207015,
-    "consultas_12m": 227036.2545982801
+    "consultas_12m": 227036.25459828012
    },
    {
     "mes": "2010-08",
@@ -3923,7 +3923,7 @@
     "total_12m": 144230.2527464001,
     "mpme_12m_share": 28.1,
     "aprovacoes_12m": 186082.23456401017,
-    "consultas_12m": 221033.28322367012
+    "consultas_12m": 221033.28322367015
    },
    {
     "mes": "2010-09",
@@ -3934,7 +3934,7 @@
     "grande": 33299.1877411001,
     "total_12m": 168568.1737305902,
     "mpme_12m_share": 24.94,
-    "aprovacoes_12m": 210100.9438175902,
+    "aprovacoes_12m": 210100.94381759016,
     "consultas_12m": 266434.79326597013
    },
    {
@@ -3946,7 +3946,7 @@
     "grande": 9284.70044157999,
     "total_12m": 170786.00552635023,
     "mpme_12m_share": 25.15,
-    "aprovacoes_12m": 204783.22878481023,
+    "aprovacoes_12m": 204783.2287848102,
     "consultas_12m": 263352.3818571002
    },
    {
@@ -3958,7 +3958,7 @@
     "grande": 8804.5501978,
     "total_12m": 172503.88003803024,
     "mpme_12m_share": 25.5,
-    "aprovacoes_12m": 204208.0629263702,
+    "aprovacoes_12m": 204208.06292637018,
     "consultas_12m": 256621.71814639017
    },
    {
@@ -3994,7 +3994,7 @@
     "grande": 5505.39685275,
     "total_12m": 169558.00738085026,
     "mpme_12m_share": 27.54,
-    "aprovacoes_12m": 208627.70918187022,
+    "aprovacoes_12m": 208627.7091818702,
     "consultas_12m": 254662.56874505017
    },
    {
@@ -4006,7 +4006,7 @@
     "grande": 4259.49650458999,
     "total_12m": 167825.79641974025,
     "mpme_12m_share": 27.91,
-    "aprovacoes_12m": 209927.6432347502,
+    "aprovacoes_12m": 209927.64323475017,
     "consultas_12m": 249826.26294701017
    },
    {
@@ -4114,7 +4114,7 @@
     "grande": 16005.2210635999,
     "total_12m": 138873.43665667006,
     "mpme_12m_share": 35.76,
-    "aprovacoes_12m": 164462.48534234022,
+    "aprovacoes_12m": 164462.4853423402,
     "consultas_12m": 195177.34264922029
    },
    {
@@ -4138,7 +4138,7 @@
     "grande": 5005.52395399999,
     "total_12m": 136887.79876992007,
     "mpme_12m_share": 35.72,
-    "aprovacoes_12m": 161566.09574863027,
+    "aprovacoes_12m": 161566.09574863024,
     "consultas_12m": 209747.4018208703
    },
    {
@@ -4163,7 +4163,7 @@
     "total_12m": 139372.94374498003,
     "mpme_12m_share": 34.89,
     "aprovacoes_12m": 152704.30203860023,
-    "consultas_12m": 216126.9134914803
+    "consultas_12m": 216126.91349148029
    },
    {
     "mes": "2012-05",
@@ -4174,8 +4174,8 @@
     "grande": 6382.75345232,
     "total_12m": 139340.68182378006,
     "mpme_12m_share": 34.32,
-    "aprovacoes_12m": 159364.58448052025,
-    "consultas_12m": 217100.3387655002
+    "aprovacoes_12m": 159364.58448052022,
+    "consultas_12m": 217100.33876550017
    },
    {
     "mes": "2012-06",
@@ -4186,8 +4186,8 @@
     "grande": 6228.48385762998,
     "total_12m": 136816.77431317,
     "mpme_12m_share": 34.51,
-    "aprovacoes_12m": 162350.32331738021,
-    "consultas_12m": 222596.51778909017
+    "aprovacoes_12m": 162350.3233173802,
+    "consultas_12m": 222596.51778909014
    },
    {
     "mes": "2012-07",
@@ -4234,7 +4234,7 @@
     "grande": 8921.40819059999,
     "total_12m": 143886.90885566996,
     "mpme_12m_share": 33.18,
-    "aprovacoes_12m": 189671.2681778702,
+    "aprovacoes_12m": 189671.26817787017,
     "consultas_12m": 282134.25490206
    },
    {
@@ -5267,7 +5267,7 @@
     "total_12m": 55313.84367286999,
     "mpme_12m_share": 48.43,
     "aprovacoes_12m": 63076.737826280005,
-    "consultas_12m": 61781.03803181001
+    "consultas_12m": 61781.03803181
    },
    {
     "mes": "2020-01",
@@ -5279,7 +5279,7 @@
     "total_12m": 51802.08818015999,
     "mpme_12m_share": 50.22,
     "aprovacoes_12m": 63268.55657523,
-    "consultas_12m": 70560.80900606001
+    "consultas_12m": 70560.80900606
    },
    {
     "mes": "2020-02",
@@ -5350,7 +5350,7 @@
     "grande": 1303.27766449,
     "total_12m": 58748.58464477001,
     "mpme_12m_share": 52.65,
-    "aprovacoes_12m": 83380.91666731,
+    "aprovacoes_12m": 83380.91666731001,
     "consultas_12m": 111009.01196600997
    },
    {
@@ -5423,7 +5423,7 @@
     "total_12m": 65501.00230465001,
     "mpme_12m_share": 52.08,
     "aprovacoes_12m": 89957.71489087002,
-    "consultas_12m": 117440.68196185
+    "consultas_12m": 117440.68196184999
    },
    {
     "mes": "2021-02",
@@ -5447,7 +5447,7 @@
     "total_12m": 67873.39244354001,
     "mpme_12m_share": 50.81,
     "aprovacoes_12m": 89171.14233243001,
-    "consultas_12m": 117611.64350299998
+    "consultas_12m": 117611.643503
    },
    {
     "mes": "2021-04",
@@ -5459,7 +5459,7 @@
     "total_12m": 66560.19009133,
     "mpme_12m_share": 51.68,
     "aprovacoes_12m": 85522.86652919001,
-    "consultas_12m": 109826.50026122997
+    "consultas_12m": 109826.50026122999
    },
    {
     "mes": "2021-05",
@@ -5483,7 +5483,7 @@
     "total_12m": 62800.50722935001,
     "mpme_12m_share": 51.07,
     "aprovacoes_12m": 82096.16371830003,
-    "consultas_12m": 103956.76544010997
+    "consultas_12m": 103956.76544010999
    },
    {
     "mes": "2021-07",
@@ -5494,7 +5494,7 @@
     "grande": 2755.63511523,
     "total_12m": 62008.589861839995,
     "mpme_12m_share": 48.1,
-    "aprovacoes_12m": 82767.78495151001,
+    "aprovacoes_12m": 82767.78495151002,
     "consultas_12m": 101310.31983801
    },
    {
@@ -5518,8 +5518,8 @@
     "grande": 4952.05906786,
     "total_12m": 65318.681958709996,
     "mpme_12m_share": 45.2,
-    "aprovacoes_12m": 84197.58766193001,
-    "consultas_12m": 113856.73162046999
+    "aprovacoes_12m": 84197.58766193003,
+    "consultas_12m": 113856.73162047
    },
    {
     "mes": "2021-10",
@@ -5530,8 +5530,8 @@
     "grande": 3173.89985001,
     "total_12m": 66264.78382254,
     "mpme_12m_share": 43.94,
-    "aprovacoes_12m": 81051.15027263001,
-    "consultas_12m": 117748.66797432998
+    "aprovacoes_12m": 81051.15027263002,
+    "consultas_12m": 117748.66797432999
    },
    {
     "mes": "2021-11",
@@ -5542,8 +5542,8 @@
     "grande": 3011.99258712,
     "total_12m": 67408.12461816001,
     "mpme_12m_share": 43.43,
-    "aprovacoes_12m": 80482.3693728,
-    "consultas_12m": 116115.08183628997
+    "aprovacoes_12m": 80482.36937280002,
+    "consultas_12m": 116115.08183628999
    },
    {
     "mes": "2021-12",
@@ -5554,7 +5554,7 @@
     "grande": 2480.17402764,
     "total_12m": 64301.89483728001,
     "mpme_12m_share": 46.23,
-    "aprovacoes_12m": 85161.29400123001,
+    "aprovacoes_12m": 85161.29400123002,
     "consultas_12m": 121456.82473929999
    },
    {
@@ -5566,8 +5566,8 @@
     "grande": 1569.21858791,
     "total_12m": 64922.34335319001,
     "mpme_12m_share": 46.15,
-    "aprovacoes_12m": 84127.57738516001,
-    "consultas_12m": 120795.72643567999
+    "aprovacoes_12m": 84127.57738516002,
+    "consultas_12m": 120795.72643568
    },
    {
     "mes": "2022-02",
@@ -5578,7 +5578,7 @@
     "grande": 3656.42350393,
     "total_12m": 66928.38649942,
     "mpme_12m_share": 45.26,
-    "aprovacoes_12m": 84364.00807698001,
+    "aprovacoes_12m": 84364.00807698003,
     "consultas_12m": 120249.5935717
    },
    {
@@ -5590,7 +5590,7 @@
     "grande": 3923.29794839,
     "total_12m": 67758.84574735,
     "mpme_12m_share": 44.52,
-    "aprovacoes_12m": 88123.42660712001,
+    "aprovacoes_12m": 88123.42660712003,
     "consultas_12m": 118804.20670395
    },
    {
@@ -5602,7 +5602,7 @@
     "grande": 3150.95994138,
     "total_12m": 68763.47080365001,
     "mpme_12m_share": 43.94,
-    "aprovacoes_12m": 85526.25639959001,
+    "aprovacoes_12m": 85526.25639959003,
     "consultas_12m": 117030.52003254001
    },
    {
@@ -5614,7 +5614,7 @@
     "grande": 4281.99407219,
     "total_12m": 72005.3230599,
     "mpme_12m_share": 43.88,
-    "aprovacoes_12m": 85158.84342355,
+    "aprovacoes_12m": 85158.84342355002,
     "consultas_12m": 114325.18367987001
    },
    {
@@ -5626,7 +5626,7 @@
     "grande": 4378.4458816,
     "total_12m": 73845.55764890999,
     "mpme_12m_share": 43.27,
-    "aprovacoes_12m": 91591.93242063,
+    "aprovacoes_12m": 91591.93242063001,
     "consultas_12m": 127737.19979563002
    },
    {
@@ -5662,8 +5662,8 @@
     "grande": 3310.40956893,
     "total_12m": 81456.76976459999,
     "mpme_12m_share": 45.79,
-    "aprovacoes_12m": 98394.30473069001,
-    "consultas_12m": 130253.84743857001
+    "aprovacoes_12m": 98394.30473069003,
+    "consultas_12m": 130253.84743857
    },
    {
     "mes": "2022-10",
@@ -5687,7 +5687,7 @@
     "total_12m": 89665.11020054999,
     "mpme_12m_share": 43.82,
     "aprovacoes_12m": 107882.70116586004,
-    "consultas_12m": 144980.62785816006
+    "consultas_12m": 144980.62785816003
    },
    {
     "mes": "2022-12",
@@ -5698,8 +5698,8 @@
     "grande": 9725.68029547,
     "total_12m": 97521.32796273999,
     "mpme_12m_share": 40.91,
-    "aprovacoes_12m": 132013.05141708013,
-    "consultas_12m": 144329.56931750002
+    "aprovacoes_12m": 132013.05141708005,
+    "consultas_12m": 144329.5693175
    },
    {
     "mes": "2023-01",
@@ -5710,7 +5710,7 @@
     "grande": 3374.25486816,
     "total_12m": 99865.32427801,
     "mpme_12m_share": 40.49,
-    "aprovacoes_12m": 132573.08947602013,
+    "aprovacoes_12m": 132573.08947602005,
     "consultas_12m": 149464.28456308
    },
    {
@@ -5722,7 +5722,7 @@
     "grande": 2601.33740994999,
     "total_12m": 98993.95319831998,
     "mpme_12m_share": 41.03,
-    "aprovacoes_12m": 134803.84037207015,
+    "aprovacoes_12m": 134803.84037207003,
     "consultas_12m": 157817.23154013001
    },
    {
@@ -5734,7 +5734,7 @@
     "grande": 6076.6164861,
     "total_12m": 101824.57001944998,
     "mpme_12m_share": 40.56,
-    "aprovacoes_12m": 132050.65107857014,
+    "aprovacoes_12m": 132050.65107857002,
     "consultas_12m": 166385.34791333
    },
    {
@@ -5746,8 +5746,8 @@
     "grande": 4673.10537019,
     "total_12m": 103429.51229916999,
     "mpme_12m_share": 40.01,
-    "aprovacoes_12m": 134083.00826850013,
-    "consultas_12m": 175162.95406381003
+    "aprovacoes_12m": 134083.00826850004,
+    "consultas_12m": 175162.95406381
    },
    {
     "mes": "2023-05",
@@ -5758,7 +5758,7 @@
     "grande": 2591.62613353,
     "total_12m": 101300.43995360998,
     "mpme_12m_share": 40.42,
-    "aprovacoes_12m": 134195.13197635012,
+    "aprovacoes_12m": 134195.13197635004,
     "consultas_12m": 202629.14578866
    },
    {
@@ -5770,7 +5770,7 @@
     "grande": 7262.36900636,
     "total_12m": 104692.45485759998,
     "mpme_12m_share": 39.59,
-    "aprovacoes_12m": 136079.26372966013,
+    "aprovacoes_12m": 136079.26372966004,
     "consultas_12m": 218496.04942727002
    },
    {
@@ -5782,7 +5782,7 @@
     "grande": 4608.93186742,
     "total_12m": 109262.97686445998,
     "mpme_12m_share": 40.31,
-    "aprovacoes_12m": 139823.82560833014,
+    "aprovacoes_12m": 139823.82560833005,
     "consultas_12m": 231679.07945654006
    },
    {
@@ -5794,7 +5794,7 @@
     "grande": 6974.7528539,
     "total_12m": 106574.35001565998,
     "mpme_12m_share": 40.32,
-    "aprovacoes_12m": 149017.87021919014,
+    "aprovacoes_12m": 149017.87021919002,
     "consultas_12m": 238802.38904744005
    },
    {
@@ -5806,7 +5806,7 @@
     "grande": 6990.79498884,
     "total_12m": 110014.38635165998,
     "mpme_12m_share": 38.84,
-    "aprovacoes_12m": 164943.27564172013,
+    "aprovacoes_12m": 164943.27564172,
     "consultas_12m": 241496.06630979007
    },
    {
@@ -5818,7 +5818,7 @@
     "grande": 11526.38431432,
     "total_12m": 116340.68593160997,
     "mpme_12m_share": 37.38,
-    "aprovacoes_12m": 182328.07053282013,
+    "aprovacoes_12m": 182328.07053282,
     "consultas_12m": 242342.78900148004
    },
    {
@@ -5830,7 +5830,7 @@
     "grande": 4724.00668254,
     "total_12m": 115529.97804037998,
     "mpme_12m_share": 38.43,
-    "aprovacoes_12m": 192114.4386492801,
+    "aprovacoes_12m": 192114.43864928003,
     "consultas_12m": 247958.55633351003
    },
    {
@@ -5866,7 +5866,7 @@
     "grande": 2360.85577809,
     "total_12m": 117270.51842312,
     "mpme_12m_share": 40.75,
-    "aprovacoes_12m": 181981.78219261,
+    "aprovacoes_12m": 181981.78219261003,
     "consultas_12m": 290017.17932667007
    },
    {
@@ -5878,7 +5878,7 @@
     "grande": 6245.72350309,
     "total_12m": 118583.68217968999,
     "mpme_12m_share": 41.27,
-    "aprovacoes_12m": 186345.10285887,
+    "aprovacoes_12m": 186345.10285887003,
     "consultas_12m": 294388.29280924005
    },
    {
@@ -5902,7 +5902,7 @@
     "grande": 4401.0448676,
     "total_12m": 122752.07904479999,
     "mpme_12m_share": 41.93,
-    "aprovacoes_12m": 197552.29159608998,
+    "aprovacoes_12m": 197552.29159609,
     "consultas_12m": 283718.38203177
    },
    {
@@ -6059,7 +6059,7 @@
     "total_12m": 138972.49253427997,
     "mpme_12m_share": 47.69,
     "aprovacoes_12m": 219078.81877677998,
-    "consultas_12m": 340624.83223790006
+    "consultas_12m": 340624.8322379
    },
    {
     "mes": "2025-07",
@@ -6071,7 +6071,7 @@
     "total_12m": 143153.48881920998,
     "mpme_12m_share": 46.44,
     "aprovacoes_12m": 216814.31236479996,
-    "consultas_12m": 328579.49835916
+    "consultas_12m": 328579.49835916003
    },
    {
     "mes": "2025-08",
@@ -6118,7 +6118,7 @@
     "grande": 14985.50141933,
     "total_12m": 157466.20735214997,
     "mpme_12m_share": 41.0,
-    "aprovacoes_12m": 223160.64298167,
+    "aprovacoes_12m": 223160.64298166998,
     "consultas_12m": 381891.89761617
    },
    {
@@ -6130,7 +6130,7 @@
     "grande": 18374.31830935,
     "total_12m": 169696.05715844998,
     "mpme_12m_share": 39.58,
-    "aprovacoes_12m": 237856.06386701,
+    "aprovacoes_12m": 237856.06386700997,
     "consultas_12m": 389181.13085663
    },
    {
@@ -6142,8 +6142,8 @@
     "grande": 5509.40991076,
     "total_12m": 171035.11980457,
     "mpme_12m_share": 39.19,
-    "aprovacoes_12m": 233194.31978441004,
-    "consultas_12m": 393636.73543511005
+    "aprovacoes_12m": 233194.31978440998,
+    "consultas_12m": 394646.96704347
    },
    {
     "mes": "2026-02",
@@ -6154,8 +6154,8 @@
     "grande": 5142.42383618,
     "total_12m": 171484.26141764,
     "mpme_12m_share": 40.36,
-    "aprovacoes_12m": 238780.79267606002,
-    "consultas_12m": 399696.35578488006
+    "aprovacoes_12m": 238780.79267606,
+    "consultas_12m": 400531.29683189
    },
    {
     "mes": "2026-03",
@@ -6166,8 +6166,8 @@
     "grande": 7505.97375125,
     "total_12m": 180762.36952170997,
     "mpme_12m_share": 40.69,
-    "aprovacoes_12m": 250088.80554653003,
-    "consultas_12m": 422423.4126919801
+    "aprovacoes_12m": 250331.48222153,
+    "consultas_12m": 423514.91291704
    }
   ],
   "anual": [
@@ -6557,7 +6557,7 @@
     "pequena": 12892.193022039988,
     "media": 20128.09298049,
     "grande": 57622.60957649001,
-    "aprovacoes": 132013.05141708013,
+    "aprovacoes": 132013.05141708005,
     "consultas": 144329.56931750002,
     "infraestrutura": 42192.314305029984,
     "incompleto": false,
@@ -6613,8 +6613,8 @@
     "pequena": 6400.2911458300005,
     "media": 9080.566603,
     "grande": 18157.80749819,
-    "aprovacoes": 45655.88406761001,
-    "consultas": 84434.63386404005,
+    "aprovacoes": 45898.56074261001,
+    "consultas": 85526.13408910001,
     "infraestrutura": 13424.58709796,
     "incompleto": true,
     "mpme_share": 49.89
@@ -6657,43 +6657,43 @@
   "funil": [
    {
     "porte": "Micro",
-    "consultas": 45293.570071799986,
-    "aprovacoes": 15999.28882137,
+    "consultas": 44897.04701301999,
+    "aprovacoes": 16103.490441670001,
     "desembolsos": 11523.282121999988,
-    "aprov_sobre_consulta": 35.32,
-    "desemb_sobre_aprov": 72.02
+    "aprov_sobre_consulta": 35.87,
+    "desemb_sobre_aprov": 71.56
    },
    {
     "porte": "Pequena",
-    "consultas": 53434.47838810005,
-    "aprovacoes": 33521.78162394001,
+    "consultas": 53334.75363067002,
+    "aprovacoes": 33568.75092350998,
     "desembolsos": 22086.714142259993,
-    "aprov_sobre_consulta": 62.73,
-    "desemb_sobre_aprov": 65.89
+    "aprov_sobre_consulta": 62.94,
+    "desemb_sobre_aprov": 65.8
    },
    {
     "porte": "Média",
-    "consultas": 92119.35242489002,
-    "aprovacoes": 62074.199357470025,
+    "consultas": 92545.83486897,
+    "aprovacoes": 62088.33811260002,
     "desembolsos": 39941.022103660005,
-    "aprov_sobre_consulta": 67.38,
-    "desemb_sobre_aprov": 64.34
+    "aprov_sobre_consulta": 67.09,
+    "desemb_sobre_aprov": 64.33
    },
    {
     "porte": "Grande",
-    "consultas": 231576.01180718996,
-    "aprovacoes": 138493.53574375,
+    "consultas": 232737.27740437997,
+    "aprovacoes": 138570.90274375,
     "desembolsos": 107211.35115379,
-    "aprov_sobre_consulta": 59.8,
-    "desemb_sobre_aprov": 77.41
+    "aprov_sobre_consulta": 59.54,
+    "desemb_sobre_aprov": 77.37
    },
    {
     "porte": "Total",
-    "consultas": 422423.41269198,
-    "aprovacoes": 250088.80554653003,
+    "consultas": 423514.91291704,
+    "aprovacoes": 250331.48222153,
     "desembolsos": 180762.36952171,
-    "aprov_sobre_consulta": 59.2,
-    "desemb_sobre_aprov": 72.28
+    "aprov_sobre_consulta": 59.11,
+    "desemb_sobre_aprov": 72.21
    }
   ],
   "por_setor": [
@@ -7385,51 +7385,30 @@
   "finame": {
    "serie": [
     {
-     "mes": "2016-07",
-     "Agrícola": 317.93845923000003,
-     "Demais bens de capital": 285.83898023,
-     "Transporte": 627.67831211,
-     "total": 1231.45575157
-    },
-    {
-     "mes": "2016-08",
-     "Agrícola": 479.93586709,
-     "Demais bens de capital": 254.48218358000003,
-     "Transporte": 560.61476758,
-     "total": 1295.03281825
-    },
-    {
-     "mes": "2016-09",
-     "Agrícola": 594.56577249,
-     "Demais bens de capital": 289.88246341,
-     "Transporte": 442.62282087,
-     "total": 1327.07105677
-    },
-    {
      "mes": "2016-10",
-     "Agrícola": 734.0636808099999,
-     "Demais bens de capital": 321.26703409,
-     "Transporte": 705.11152839,
-     "total": 1760.4422432899999
+     "Agrícola": 734.06168081,
+     "Demais bens de capital": 321.17304479,
+     "Transporte": 705.20751769,
+     "total": 1760.44224329
     },
     {
      "mes": "2016-11",
-     "Agrícola": 838.1842939,
-     "Demais bens de capital": 290.77416185000004,
-     "Transporte": 351.89849700999997,
+     "Agrícola": 838.1824299,
+     "Demais bens de capital": 290.70902585000005,
+     "Transporte": 351.96549701,
      "total": 1480.85695276
     },
     {
      "mes": "2016-12",
-     "Agrícola": 843.38684585,
-     "Demais bens de capital": 410.22062719999997,
+     "Agrícola": 843.3846958500001,
+     "Demais bens de capital": 410.2227772,
      "Transporte": 524.15696364,
      "total": 1777.76443669
     },
     {
      "mes": "2017-01",
-     "Agrícola": 686.46438071,
-     "Demais bens de capital": 311.54725661000003,
+     "Agrícola": 686.84152671,
+     "Demais bens de capital": 311.17011061,
      "Transporte": 430.51062502999997,
      "total": 1428.52226235
     },
@@ -7442,16 +7421,16 @@
     },
     {
      "mes": "2017-03",
-     "Agrícola": 617.04635442,
-     "Demais bens de capital": 391.60495783,
-     "Transporte": 447.17144519,
+     "Agrícola": 617.0438344199999,
+     "Demais bens de capital": 391.58027783,
+     "Transporte": 447.19864519,
      "total": 1455.8227574399998
     },
     {
      "mes": "2017-04",
      "Agrícola": 525.95352223,
-     "Demais bens de capital": 316.0873714,
-     "Transporte": 554.35603654,
+     "Demais bens de capital": 315.96977139999996,
+     "Transporte": 554.4736365399999,
      "total": 1396.39693017
     },
     {
@@ -7463,58 +7442,58 @@
     },
     {
      "mes": "2017-06",
-     "Agrícola": 644.75106476,
-     "Demais bens de capital": 434.12124514,
-     "Transporte": 644.6723633500001,
+     "Agrícola": 644.71983476,
+     "Demais bens de capital": 434.12619514,
+     "Transporte": 644.69864335,
      "total": 1723.54467325
     },
     {
      "mes": "2017-07",
-     "Agrícola": 586.6637824500001,
-     "Demais bens de capital": 979.45795814,
-     "Transporte": 775.10371962,
+     "Agrícola": 586.60779525,
+     "Demais bens de capital": 979.46064534,
+     "Transporte": 775.15701962,
      "total": 2341.22546021
     },
     {
      "mes": "2017-08",
-     "Agrícola": 672.24611739,
-     "Demais bens de capital": 286.30616894999997,
-     "Transporte": 768.4331150700001,
+     "Agrícola": 672.2565897899999,
+     "Demais bens de capital": 286.28362655,
+     "Transporte": 768.4451850700001,
      "total": 1726.9854014100001
     },
     {
      "mes": "2017-09",
-     "Agrícola": 684.28524191,
-     "Demais bens de capital": 261.75619926,
-     "Transporte": 576.23171524,
+     "Agrícola": 684.24659613,
+     "Demais bens de capital": 261.76509504,
+     "Transporte": 576.26146524,
      "total": 1522.27315641
     },
     {
      "mes": "2017-10",
-     "Agrícola": 854.31829901,
+     "Agrícola": 854.23684901,
      "Demais bens de capital": 224.89076955000002,
-     "Transporte": 581.1704259500001,
+     "Transporte": 581.25187595,
      "total": 1660.37949451
     },
     {
      "mes": "2017-11",
-     "Agrícola": 780.26438001,
-     "Demais bens de capital": 228.14795094,
-     "Transporte": 637.27301572,
-     "total": 1645.68534667
+     "Agrícola": 780.23226001,
+     "Demais bens de capital": 228.10027094,
+     "Transporte": 637.3528157200001,
+     "total": 1645.6853466700002
     },
     {
      "mes": "2017-12",
-     "Agrícola": 655.31630935,
-     "Demais bens de capital": 447.17806243,
-     "Transporte": 967.9506237999999,
+     "Agrícola": 655.26016553,
+     "Demais bens de capital": 447.03744625,
+     "Transporte": 968.1473838,
      "total": 2070.44499558
     },
     {
      "mes": "2018-01",
-     "Agrícola": 514.31300335,
-     "Demais bens de capital": 213.82627459,
-     "Transporte": 365.03714575,
+     "Agrícola": 514.21130335,
+     "Demais bens de capital": 213.83122459,
+     "Transporte": 365.13389575,
      "total": 1093.17642369
     },
     {
@@ -7526,9 +7505,9 @@
     },
     {
      "mes": "2018-03",
-     "Agrícola": 591.00781209,
-     "Demais bens de capital": 169.54372267,
-     "Transporte": 657.15445807,
+     "Agrícola": 590.95531209,
+     "Demais bens de capital": 169.54672266999998,
+     "Transporte": 657.20395807,
      "total": 1417.70599283
     },
     {
@@ -7541,71 +7520,71 @@
     {
      "mes": "2018-05",
      "Agrícola": 625.28682557,
-     "Demais bens de capital": 195.05349144,
-     "Transporte": 928.45330641,
+     "Demais bens de capital": 195.02629144,
+     "Transporte": 928.48050641,
      "total": 1748.79362342
     },
     {
      "mes": "2018-06",
-     "Agrícola": 522.85960953,
-     "Demais bens de capital": 183.44884131,
+     "Agrícola": 522.85402153,
+     "Demais bens de capital": 183.45442931,
      "Transporte": 583.6099355299999,
      "total": 1289.9183863699998
     },
     {
      "mes": "2018-07",
-     "Agrícola": 531.23366473,
-     "Demais bens de capital": 244.71879909999998,
-     "Transporte": 929.46695534,
+     "Agrícola": 531.19783033,
+     "Demais bens de capital": 244.7222335,
+     "Transporte": 929.4993553400001,
      "total": 1705.41941917
     },
     {
      "mes": "2018-08",
-     "Agrícola": 595.49076287,
-     "Demais bens de capital": 249.38133655000001,
+     "Agrícola": 595.47946287,
+     "Demais bens de capital": 249.39263655000002,
      "Transporte": 917.8901975900001,
      "total": 1762.76229701
     },
     {
      "mes": "2018-09",
      "Agrícola": 684.75484689,
-     "Demais bens de capital": 216.82339463999998,
-     "Transporte": 821.21215652,
-     "total": 1722.79039805
+     "Demais bens de capital": 216.74839464,
+     "Transporte": 821.2871565199999,
+     "total": 1722.7903980499998
     },
     {
      "mes": "2018-10",
-     "Agrícola": 1037.56222503,
-     "Demais bens de capital": 265.31452366,
+     "Agrícola": 1037.54723426,
+     "Demais bens de capital": 265.32951443,
      "Transporte": 916.2942660900001,
-     "total": 2219.17101478
+     "total": 2219.1710147800004
     },
     {
      "mes": "2018-11",
-     "Agrícola": 879.3565710299999,
-     "Demais bens de capital": 255.61588809,
+     "Agrícola": 879.35063733,
+     "Demais bens de capital": 255.62182178999998,
      "Transporte": 805.0972946100001,
      "total": 1940.06975373
     },
     {
      "mes": "2018-12",
-     "Agrícola": 658.5772279700001,
-     "Demais bens de capital": 240.11123834,
-     "Transporte": 744.47872501,
+     "Agrícola": 658.50368397,
+     "Demais bens de capital": 240.12268234,
+     "Transporte": 744.5408250099999,
      "total": 1643.16719132
     },
     {
      "mes": "2019-01",
-     "Agrícola": 698.35349162,
-     "Demais bens de capital": 259.09794435,
-     "Transporte": 642.90684408,
+     "Agrícola": 698.31407432,
+     "Demais bens de capital": 259.02106165,
+     "Transporte": 643.0231440800001,
      "total": 1600.35828005
     },
     {
      "mes": "2019-02",
-     "Agrícola": 603.9277454099999,
-     "Demais bens de capital": 204.54799128,
-     "Transporte": 473.56196589999996,
+     "Agrícola": 603.9653623099999,
+     "Demais bens de capital": 204.55479838,
+     "Transporte": 473.51754189999997,
      "total": 1282.03770259
     },
     {
@@ -7617,93 +7596,93 @@
     },
     {
      "mes": "2019-04",
-     "Agrícola": 743.27421788,
-     "Demais bens de capital": 255.17267536000003,
-     "Transporte": 652.8290345,
+     "Agrícola": 743.31028588,
+     "Demais bens de capital": 255.17609536,
+     "Transporte": 652.7895465,
      "total": 1651.27592774
     },
     {
      "mes": "2019-05",
-     "Agrícola": 710.70211203,
+     "Agrícola": 710.58862203,
      "Demais bens de capital": 226.9366438,
-     "Transporte": 535.24595771,
+     "Transporte": 535.3594477099999,
      "total": 1472.88471354
     },
     {
      "mes": "2019-06",
-     "Agrícola": 409.19197320999996,
-     "Demais bens de capital": 218.96320563,
+     "Agrícola": 409.18927320999995,
+     "Demais bens de capital": 218.96590563,
      "Transporte": 533.22689858,
      "total": 1161.3820774199999
     },
     {
      "mes": "2019-07",
-     "Agrícola": 395.10494865,
-     "Demais bens de capital": 239.28560577000002,
+     "Agrícola": 395.10152865,
+     "Demais bens de capital": 239.28902577000002,
      "Transporte": 397.88439186,
      "total": 1032.27494628
     },
     {
      "mes": "2019-08",
-     "Agrícola": 530.1366652,
-     "Demais bens de capital": 205.31681138,
-     "Transporte": 386.935945,
+     "Agrícola": 530.0889452,
+     "Demais bens de capital": 205.31953138,
+     "Transporte": 386.980945,
      "total": 1122.38942158
     },
     {
      "mes": "2019-09",
-     "Agrícola": 745.56929523,
-     "Demais bens de capital": 184.12364244,
-     "Transporte": 343.85206768,
-     "total": 1273.5450053499999
+     "Agrícola": 745.61289536,
+     "Demais bens de capital": 184.12940244,
+     "Transporte": 343.80270755000004,
+     "total": 1273.54500535
     },
     {
      "mes": "2019-10",
-     "Agrícola": 1062.23607814,
-     "Demais bens de capital": 260.01426994999997,
-     "Transporte": 354.34482292,
-     "total": 1676.59517101
+     "Agrícola": 1062.10687814,
+     "Demais bens de capital": 260.01786995,
+     "Transporte": 354.47042292000003,
+     "total": 1676.5951710099998
     },
     {
      "mes": "2019-11",
-     "Agrícola": 864.2067268300001,
-     "Demais bens de capital": 184.07237668000002,
-     "Transporte": 250.03537276,
-     "total": 1298.3144762700001
+     "Agrícola": 864.3263132999999,
+     "Demais bens de capital": 183.75864021,
+     "Transporte": 250.22952275999998,
+     "total": 1298.31447627
     },
     {
      "mes": "2019-12",
-     "Agrícola": 680.9771602999999,
-     "Demais bens de capital": 213.58703144,
-     "Transporte": 274.80542879,
+     "Agrícola": 680.9775853,
+     "Demais bens de capital": 213.60828143999998,
+     "Transporte": 274.78375379000005,
      "total": 1169.36962053
     },
     {
      "mes": "2020-01",
-     "Agrícola": 503.15331267,
-     "Demais bens de capital": 172.7074677,
-     "Transporte": 221.54625897,
+     "Agrícola": 502.91911007,
+     "Demais bens de capital": 172.27017030000002,
+     "Transporte": 222.21775897,
      "total": 897.40703934
     },
     {
      "mes": "2020-02",
-     "Agrícola": 373.05366435,
-     "Demais bens de capital": 133.98432688,
+     "Agrícola": 373.04652435,
+     "Demais bens de capital": 133.99146688,
      "Transporte": 159.08685287,
      "total": 666.1248441
     },
     {
      "mes": "2020-03",
-     "Agrícola": 562.03943957,
-     "Demais bens de capital": 172.36428,
-     "Transporte": 265.7203659,
+     "Agrícola": 561.86868957,
+     "Demais bens de capital": 172.34803,
+     "Transporte": 265.9073659,
      "total": 1000.12408547
     },
     {
      "mes": "2020-04",
-     "Agrícola": 485.73374438999997,
-     "Demais bens de capital": 133.6690132,
-     "Transporte": 284.06684538,
+     "Agrícola": 485.68025264,
+     "Demais bens de capital": 133.67530495,
+     "Transporte": 284.11404538,
      "total": 903.46960297
     },
     {
@@ -7715,52 +7694,52 @@
     },
     {
      "mes": "2020-06",
-     "Agrícola": 444.26744464,
-     "Demais bens de capital": 114.24703346,
+     "Agrícola": 444.26489463999997,
+     "Demais bens de capital": 114.24958346,
      "Transporte": 668.61523155,
      "total": 1227.12970965
     },
     {
      "mes": "2020-07",
-     "Agrícola": 322.85935847,
-     "Demais bens de capital": 147.06344259,
+     "Agrícola": 323.06988147000004,
+     "Demais bens de capital": 146.85291959,
      "Transporte": 534.48936721,
      "total": 1004.4121682699999
     },
     {
      "mes": "2020-08",
-     "Agrícola": 743.6524581599999,
-     "Demais bens de capital": 121.91841285,
-     "Transporte": 454.41007307,
+     "Agrícola": 743.7308777999999,
+     "Demais bens de capital": 121.94238784999999,
+     "Transporte": 454.30767843,
      "total": 1319.98094408
     },
     {
      "mes": "2020-09",
-     "Agrícola": 972.83908423,
-     "Demais bens de capital": 144.05222002000002,
-     "Transporte": 407.86703917,
+     "Agrícola": 972.7509587200001,
+     "Demais bens de capital": 144.05818203,
+     "Transporte": 407.94920267000003,
      "total": 1524.75834342
     },
     {
      "mes": "2020-10",
-     "Agrícola": 1161.50968542,
-     "Demais bens de capital": 176.33178217,
-     "Transporte": 529.25432569,
-     "total": 1867.0957932800002
+     "Agrícola": 1161.52248142,
+     "Demais bens de capital": 176.25558617,
+     "Transporte": 529.31772569,
+     "total": 1867.09579328
     },
     {
      "mes": "2020-11",
-     "Agrícola": 972.76131701,
-     "Demais bens de capital": 157.98879524,
-     "Transporte": 430.84671783,
+     "Agrícola": 972.62320901,
+     "Demais bens de capital": 158.00875324,
+     "Transporte": 430.96486783,
      "total": 1561.59683008
     },
     {
      "mes": "2020-12",
-     "Agrícola": 840.18536499,
-     "Demais bens de capital": 185.81547965000001,
-     "Transporte": 576.6284544299999,
-     "total": 1602.62929907
+     "Agrícola": 840.05981999,
+     "Demais bens de capital": 185.70402465,
+     "Transporte": 576.86545443,
+     "total": 1602.6292990700001
     },
     {
      "mes": "2021-01",
@@ -7771,9 +7750,9 @@
     },
     {
      "mes": "2021-02",
-     "Agrícola": 263.67400545,
-     "Demais bens de capital": 149.29413166999998,
-     "Transporte": 330.65641336,
+     "Agrícola": 263.69058044999997,
+     "Demais bens de capital": 149.29753166999998,
+     "Transporte": 330.63643836,
      "total": 743.6245504799999
     },
     {
@@ -7785,8 +7764,8 @@
     },
     {
      "mes": "2021-04",
-     "Agrícola": 121.44283108,
-     "Demais bens de capital": 194.02207819,
+     "Agrícola": 121.42902508,
+     "Demais bens de capital": 194.03588419,
      "Transporte": 490.68158238,
      "total": 806.14649165
     },
@@ -7813,43 +7792,43 @@
     },
     {
      "mes": "2021-08",
-     "Agrícola": 578.34480498,
+     "Agrícola": 578.28480498,
      "Demais bens de capital": 242.32070363,
-     "Transporte": 678.682921,
+     "Transporte": 678.742921,
      "total": 1499.34842961
     },
     {
      "mes": "2021-09",
-     "Agrícola": 847.76871795,
-     "Demais bens de capital": 223.11049696999999,
-     "Transporte": 628.14040322,
+     "Agrícola": 847.69891112,
+     "Demais bens de capital": 223.08549697,
+     "Transporte": 628.23521005,
      "total": 1699.0196181400001
     },
     {
      "mes": "2021-10",
-     "Agrícola": 1141.02130639,
-     "Demais bens de capital": 249.73906183000003,
-     "Transporte": 735.37679585,
+     "Agrícola": 1140.86040139,
+     "Demais bens de capital": 249.74696683000002,
+     "Transporte": 735.52979585,
      "total": 2126.13716407
     },
     {
      "mes": "2021-11",
-     "Agrícola": 864.66017275,
-     "Demais bens de capital": 271.93596357,
-     "Transporte": 868.3081841100001,
+     "Agrícola": 864.60792775,
+     "Demais bens de capital": 271.94420857,
+     "Transporte": 868.35218411,
      "total": 2004.90432043
     },
     {
      "mes": "2021-12",
-     "Agrícola": 675.26426305,
+     "Agrícola": 675.20746305,
      "Demais bens de capital": 306.43571637,
-     "Transporte": 1194.81407073,
+     "Transporte": 1194.87087073,
      "total": 2176.51405015
     },
     {
      "mes": "2022-01",
-     "Agrícola": 408.49920085,
-     "Demais bens de capital": 147.62422065,
+     "Agrícola": 408.49070085,
+     "Demais bens de capital": 147.63272065,
      "Transporte": 694.12374703,
      "total": 1250.24716853
     },
@@ -7862,9 +7841,9 @@
     },
     {
      "mes": "2022-03",
-     "Agrícola": 231.90802121000002,
+     "Agrícola": 231.81017121000002,
      "Demais bens de capital": 247.99328637,
-     "Transporte": 922.50874662,
+     "Transporte": 922.60659662,
      "total": 1402.4100542
     },
     {
@@ -7897,44 +7876,44 @@
     },
     {
      "mes": "2022-08",
-     "Agrícola": 1006.51259745,
-     "Demais bens de capital": 298.80792384,
-     "Transporte": 1446.20076021,
+     "Agrícola": 1006.3127024500001,
+     "Demais bens de capital": 298.81531884,
+     "Transporte": 1446.39326021,
      "total": 2751.5212815
     },
     {
      "mes": "2022-09",
-     "Agrícola": 1434.7255886300002,
+     "Agrícola": 1434.27508863,
      "Demais bens de capital": 270.97526761,
-     "Transporte": 1341.68402484,
+     "Transporte": 1342.1345248399998,
      "total": 3047.38488108
     },
     {
      "mes": "2022-10",
-     "Agrícola": 1190.1011214,
-     "Demais bens de capital": 319.44841243999997,
-     "Transporte": 1504.92140918,
+     "Agrícola": 1190.2294204000002,
+     "Demais bens de capital": 319.41751344,
+     "Transporte": 1504.82400918,
      "total": 3014.47094302
     },
     {
      "mes": "2022-11",
-     "Agrícola": 678.3005765800001,
+     "Agrícola": 678.06957633,
      "Demais bens de capital": 278.89501845999996,
-     "Transporte": 1487.6185679100001,
+     "Transporte": 1487.84956816,
      "total": 2444.81416295
     },
     {
      "mes": "2022-12",
-     "Agrícola": 433.57076882,
+     "Agrícola": 433.44076882,
      "Demais bens de capital": 354.38554988,
-     "Transporte": 2496.26512369,
-     "total": 3284.22144239
+     "Transporte": 2496.39512369,
+     "total": 3284.2214423900004
     },
     {
      "mes": "2023-01",
-     "Agrícola": 173.0776051,
+     "Agrícola": 172.9476051,
      "Demais bens de capital": 197.77437265999998,
-     "Transporte": 1678.1489707,
+     "Transporte": 1678.2789707,
      "total": 2049.00094846
     },
     {
@@ -7946,9 +7925,9 @@
     },
     {
      "mes": "2023-03",
-     "Agrícola": 387.13750134,
-     "Demais bens de capital": 297.66780506,
-     "Transporte": 1039.46877949,
+     "Agrícola": 388.28650134,
+     "Demais bens de capital": 296.40055506,
+     "Transporte": 1039.58702949,
      "total": 1724.2740858900002
     },
     {
@@ -7981,30 +7960,30 @@
     },
     {
      "mes": "2023-08",
-     "Agrícola": 981.52864346,
-     "Demais bens de capital": 220.73439152,
-     "Transporte": 1219.73828503,
-     "total": 2422.00132001
+     "Agrícola": 981.51014346,
+     "Demais bens de capital": 220.65089152000002,
+     "Transporte": 1219.84028503,
+     "total": 2422.0013200099997
     },
     {
      "mes": "2023-09",
-     "Agrícola": 1005.56856966,
+     "Agrícola": 1005.50381966,
      "Demais bens de capital": 235.45895881,
-     "Transporte": 1182.9616073299999,
+     "Transporte": 1183.0263573299999,
      "total": 2423.9891358
     },
     {
      "mes": "2023-10",
-     "Agrícola": 916.10249025,
-     "Demais bens de capital": 274.45391349,
+     "Agrícola": 916.14449025,
+     "Demais bens de capital": 274.41191349,
      "Transporte": 1654.22584727,
      "total": 2844.78225101
     },
     {
      "mes": "2023-11",
-     "Agrícola": 481.49072642000004,
-     "Demais bens de capital": 253.75254463,
-     "Transporte": 1480.1552996199998,
+     "Agrícola": 481.45997642000003,
+     "Demais bens de capital": 253.67354463,
+     "Transporte": 1480.26504962,
      "total": 2215.39857067
     },
     {
@@ -8016,44 +7995,44 @@
     },
     {
      "mes": "2024-01",
-     "Agrícola": 185.52546619,
-     "Demais bens de capital": 285.76789816,
-     "Transporte": 1074.74028778,
+     "Agrícola": 185.50971619,
+     "Demais bens de capital": 285.56209816,
+     "Transporte": 1074.96183778,
      "total": 1546.03365213
     },
     {
      "mes": "2024-02",
-     "Agrícola": 151.06122428,
+     "Agrícola": 150.81197356,
      "Demais bens de capital": 214.01331603999998,
-     "Transporte": 1088.52136528,
-     "total": 1453.5959056000002
+     "Transporte": 1088.770616,
+     "total": 1453.5959056
     },
     {
      "mes": "2024-03",
-     "Agrícola": 151.7482584,
-     "Demais bens de capital": 292.16350412,
-     "Transporte": 1425.154891,
-     "total": 1869.0666535199998
+     "Agrícola": 152.7012584,
+     "Demais bens de capital": 291.15550412,
+     "Transporte": 1425.209891,
+     "total": 1869.06665352
     },
     {
      "mes": "2024-04",
-     "Agrícola": 151.49678531,
+     "Agrícola": 151.44678531,
      "Demais bens de capital": 301.45573981,
-     "Transporte": 1554.11098354,
+     "Transporte": 1554.16098354,
      "total": 2007.06350866
     },
     {
      "mes": "2024-05",
      "Agrícola": 219.85390465,
-     "Demais bens de capital": 418.25645155,
-     "Transporte": 1326.89346009,
+     "Demais bens de capital": 417.80645155,
+     "Transporte": 1327.34346009,
      "total": 1965.00381629
     },
     {
      "mes": "2024-06",
-     "Agrícola": 218.34182302000002,
-     "Demais bens de capital": 448.87298568,
-     "Transporte": 1301.33929204,
+     "Agrícola": 218.12382302,
+     "Demais bens de capital": 448.80148568,
+     "Transporte": 1301.62879204,
      "total": 1968.55410074
     },
     {
@@ -8065,37 +8044,37 @@
     },
     {
      "mes": "2024-08",
-     "Agrícola": 631.37777584,
-     "Demais bens de capital": 472.52332399,
-     "Transporte": 1622.63469612,
+     "Agrícola": 631.30177584,
+     "Demais bens de capital": 472.46332399,
+     "Transporte": 1622.77069612,
      "total": 2726.5357959499997
     },
     {
      "mes": "2024-09",
-     "Agrícola": 814.98379065,
-     "Demais bens de capital": 331.34862548,
-     "Transporte": 1607.2612796300002,
+     "Agrícola": 814.52409065,
+     "Demais bens de capital": 331.27962548,
+     "Transporte": 1607.78997963,
      "total": 2753.59369576
     },
     {
      "mes": "2024-10",
-     "Agrícola": 1025.15558509,
-     "Demais bens de capital": 483.34291973,
-     "Transporte": 1761.21091794,
+     "Agrícola": 1025.16439852,
+     "Demais bens de capital": 482.65213973000004,
+     "Transporte": 1761.89288451,
      "total": 3269.70942276
     },
     {
      "mes": "2024-11",
-     "Agrícola": 767.54347584,
-     "Demais bens de capital": 430.17687103,
-     "Transporte": 1447.63153446,
-     "total": 2645.35188133
+     "Agrícola": 767.66565084,
+     "Demais bens de capital": 430.13587103,
+     "Transporte": 1447.55035946,
+     "total": 2645.3518813299997
     },
     {
      "mes": "2024-12",
-     "Agrícola": 592.97342173,
-     "Demais bens de capital": 492.42570388999997,
-     "Transporte": 1808.92250564,
+     "Agrícola": 592.89527173,
+     "Demais bens de capital": 492.39250389,
+     "Transporte": 1809.0338556400002,
      "total": 2894.3216312600002
     },
     {
@@ -8107,9 +8086,9 @@
     },
     {
      "mes": "2025-02",
-     "Agrícola": 273.94756669,
-     "Demais bens de capital": 325.03910618000003,
-     "Transporte": 973.20238115,
+     "Agrícola": 273.76536669,
+     "Demais bens de capital": 325.03130618,
+     "Transporte": 973.39238115,
      "total": 1572.18905402
     },
     {
@@ -8142,72 +8121,72 @@
     },
     {
      "mes": "2025-07",
-     "Agrícola": 122.67623781,
+     "Agrícola": 122.65383781,
      "Demais bens de capital": 328.12900985000005,
-     "Transporte": 1106.4757192,
+     "Transporte": 1106.4981192,
      "total": 1557.28096686
     },
     {
      "mes": "2025-08",
-     "Agrícola": 425.2165185,
-     "Demais bens de capital": 239.56404072,
-     "Transporte": 977.60109159,
+     "Agrícola": 425.1146685,
+     "Demais bens de capital": 239.55654072,
+     "Transporte": 977.7104415900001,
      "total": 1642.38165081
     },
     {
      "mes": "2025-09",
-     "Agrícola": 548.54383387,
-     "Demais bens de capital": 370.53287293,
+     "Agrícola": 548.53998887,
+     "Demais bens de capital": 370.53671793,
      "Transporte": 1124.65725985,
      "total": 2043.73396665
     },
     {
      "mes": "2025-10",
-     "Agrícola": 511.99916685000005,
-     "Demais bens de capital": 563.47004475,
-     "Transporte": 1373.73074149,
+     "Agrícola": 511.83950585,
+     "Demais bens de capital": 563.19925575,
+     "Transporte": 1374.16119149,
      "total": 2449.1999530900002
     },
     {
      "mes": "2025-11",
-     "Agrícola": 367.72517224,
-     "Demais bens de capital": 609.2370401000001,
-     "Transporte": 1113.12527896,
-     "total": 2090.0874913000002
+     "Agrícola": 367.61439724,
+     "Demais bens de capital": 609.2298151,
+     "Transporte": 1113.24327896,
+     "total": 2090.0874913
     },
     {
      "mes": "2025-12",
-     "Agrícola": 435.47140885000005,
-     "Demais bens de capital": 612.76257529,
-     "Transporte": 1252.9210853299999,
+     "Agrícola": 435.28606269,
+     "Demais bens de capital": 612.7659214500001,
+     "Transporte": 1253.1030853299999,
      "total": 2301.15506947
     },
     {
      "mes": "2026-01",
      "Agrícola": 379.98887437999997,
-     "Demais bens de capital": 360.03744487,
-     "Transporte": 698.0642812899999,
+     "Demais bens de capital": 359.90744487,
+     "Transporte": 698.1942812899999,
      "total": 1438.09060054
     },
     {
      "mes": "2026-02",
      "Agrícola": 352.04667293,
-     "Demais bens de capital": 270.00352757,
-     "Transporte": 1795.13322103,
+     "Demais bens de capital": 269.92652757,
+     "Transporte": 1795.21022103,
      "total": 2417.18342153
     },
     {
      "mes": "2026-03",
-     "Agrícola": 548.8001209,
-     "Demais bens de capital": 493.40282439,
-     "Transporte": 3616.2819529000003,
+     "Agrícola": 548.72268124,
+     "Demais bens de capital": 493.37282439,
+     "Transporte": 3616.38939256,
      "total": 4658.48489819
     },
     {
      "mes": "2026-04",
-     "Agrícola": 476.47337973000003,
-     "Demais bens de capital": 581.3810694,
-     "Transporte": 2559.1938402600003,
+     "Agrícola": 476.09137973,
+     "Demais bens de capital": 581.3130694,
+     "Transporte": 2559.64384026,
      "total": 3617.0482893900003
     },
     {
@@ -8219,13 +8198,34 @@
     },
     {
      "mes": "2026-06",
-     "Agrícola": 332.62506991000004,
-     "Demais bens de capital": 525.4055337799999,
-     "Transporte": 4373.926657970001,
-     "total": 5231.957261660001
+     "Agrícola": 332.58806191,
+     "Demais bens de capital": 525.38253378,
+     "Transporte": 4373.98666597,
+     "total": 5231.95726166
+    },
+    {
+     "mes": "2026-07",
+     "Agrícola": 251.30474738,
+     "Demais bens de capital": 662.61596901,
+     "Transporte": 5563.105711020001,
+     "total": 6477.026427410001
+    },
+    {
+     "mes": "2026-08",
+     "Agrícola": 418.95439256000003,
+     "Demais bens de capital": 558.93567821,
+     "Transporte": 3884.17102921,
+     "total": 4862.06109998
+    },
+    {
+     "mes": "2026-09",
+     "Agrícola": 571.65841243,
+     "Demais bens de capital": 616.07173427,
+     "Transporte": 3688.29132041,
+     "total": 4876.02146711
     }
    ],
-   "mes": "2026-06",
+   "mes": "2026-09",
    "categorias": [
     "Transporte",
     "Demais bens de capital",
@@ -8441,13 +8441,13 @@
    "fim": "2026-08"
   },
   "ultimo_mes": "2026-09",
-  "n_total": 24035,
+  "n_total": 24031,
   "kpis": {
    "n_12m": 1407,
    "contratado_12m": 77572691985.48,
    "desembolsado_12m": 13613224116.34,
    "clientes_12m": 363,
-   "var_12m_pct": -10.4,
+   "var_12m_pct": -7.4,
    "juros_medio": 2.97,
    "amortizacao_media_meses": 185.0,
    "carencia_media_meses": 29.0,
@@ -9291,8 +9291,8 @@
    },
    {
     "ano": "2025",
-    "n": 1334,
-    "contratado": 73497796793.78,
+    "n": 1330,
+    "contratado": 70715796793.78,
     "desembolsado": 21126619808.31,
     "n_publico": 44
    },
@@ -9427,15 +9427,15 @@
    },
    {
     "ano": "2025",
-    "total": 70880894617.26001,
+    "total": 68098894617.26,
     "TJLP": 0.0,
-    "TLP": 54.5,
-    "SELIC": 6.07,
-    "TAXA FIXA": 14.85,
-    "US$ / CESTA": 12.72,
-    "IPCA": 3.75,
-    "TAXA REFERENCIAL (TR)": 7.46,
-    "outros": 0.65
+    "TLP": 52.65,
+    "SELIC": 6.32,
+    "TAXA FIXA": 15.45,
+    "US$ / CESTA": 13.24,
+    "IPCA": 3.9,
+    "TAXA REFERENCIAL (TR)": 7.77,
+    "outros": 0.67
    },
    {
     "ano": "2026",
