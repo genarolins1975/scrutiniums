@@ -1,7 +1,7 @@
 {
   "versao": 1,
   "captura": "2026-11-03T13:09:37.774218+00:00",
-  "capturaSIOP": "2026-11-24T20:41:40.217263+00:00",
+  "capturaSIOP": "2026-12-02T08:02:18.616437+00:00",
   "publicacaoRTN": null,
   "unidadeRTN": "R$ milhões correntes",
   "unidadeSIOP": "R$ correntes",
@@ -22,9 +22,9 @@
   "sha256": {
     "rtn.xlsx": "8eb4abf01278d083b17d3bd4d381173416bd11965394d22afdd63294207aaab4",
     "siop2025.json": "e86a339c9e391d2835b6f3be6b24104f77add6299e184619b2d9b43ee71ebd10",
-    "siop2026.json": "96746b4f84232fcdd8b20d1cb961cc0f23ef2f6cb90e13eef94378ead1560999",
+    "siop2026.json": "c62113830a9dd8108b68e0ede410b1f5ff767252b74a573db6fe78e53068ff8b",
     "gnd2025.json": "f3b1f66ab217a522b0170a0f8176f1885045be41e18aae7131b188ec0f3c9036",
-    "gnd2026.json": "98fa0b17216371cd93dcfbe912886480f5ed629f3c0703aea93aadddb6357563"
+    "gnd2026.json": "2c63bc470944d922093804121ae269bfefea2992dfc92900ba49a488f62a8750"
   },
   "rtnMensal": [
     {
@@ -1270,24 +1270,24 @@
       "ano": 2026,
       "esferas": [
         {
-          "codigo": "20",
-          "nome": "Orçamento da Seguridade Social",
-          "atualizacao": "2026-11-24T01:47:56.566-03:00",
-          "inicial": 1978187902102.0,
-          "atualizada": 1991641172986.0,
-          "empenhado": 1914633663860.0,
-          "liquidado": 1681478360887.0,
-          "pago": 1667905651694.0
-        },
-        {
           "codigo": "10",
           "nome": "Orçamento Fiscal",
-          "atualizacao": "2026-11-24T01:47:56.566-03:00",
+          "atualizacao": "2026-12-01T01:50:48.338-03:00",
           "inicial": 4366136847772.0,
-          "atualizada": 4543223778480.0,
-          "empenhado": 3937154287102.0,
-          "liquidado": 3633591644789.0,
-          "pago": 3621262355015.0
+          "atualizada": 4542557872947.0,
+          "empenhado": 3953974871369.0,
+          "liquidado": 3669031529356.0,
+          "pago": 3637209626795.0
+        },
+        {
+          "codigo": "20",
+          "nome": "Orçamento da Seguridade Social",
+          "atualizacao": "2026-12-01T01:50:48.338-03:00",
+          "inicial": 1978187902102.0,
+          "atualizada": 1991690723588.0,
+          "empenhado": 1917487225064.0,
+          "liquidado": 1752555758110.0,
+          "pago": 1693146640094.0
         }
       ],
       "grupos": [
@@ -1295,61 +1295,61 @@
           "codigo": "1",
           "nome": "Pessoal e Encargos Sociais",
           "inicial": 489545557921.0,
-          "atualizada": 478096963812.0,
-          "empenhado": 448270808714.0,
-          "liquidado": 390680804577.0,
-          "pago": 377359371469.0
+          "atualizada": 478105246051.0,
+          "empenhado": 459338442962.0,
+          "liquidado": 424936748389.0,
+          "pago": 379656264653.0
         },
         {
           "codigo": "2",
           "nome": "Juros e Encargos da Dívida",
           "inicial": 643939797050.0,
           "atualizada": 643939797050.0,
-          "empenhado": 533420878962.0,
-          "liquidado": 528724103836.0,
-          "pago": 528724103836.0
+          "empenhado": 533897412465.0,
+          "liquidado": 529226065591.0,
+          "pago": 529226065591.0
         },
         {
           "codigo": "3",
           "nome": "Outras Despesas Correntes",
           "inicial": 2644253022371.0,
-          "atualizada": 2729228964753.0,
-          "empenhado": 2608638478245.0,
-          "liquidado": 2245736505781.0,
-          "pago": 2235017354727.0
+          "atualizada": 2730104930408.0,
+          "empenhado": 2611750988246.0,
+          "liquidado": 2311637443260.0,
+          "pago": 2267663255521.0
         },
         {
           "codigo": "4",
           "nome": "Investimentos",
           "inicial": 80820961867.0,
-          "atualizada": 83786076784.0,
-          "empenhado": 62140036398.0,
-          "liquidado": 35203068464.0,
-          "pago": 33909326128.0
+          "atualizada": 83696019840.0,
+          "empenhado": 63128936975.0,
+          "liquidado": 36732000588.0,
+          "pago": 35167598936.0
         },
         {
           "codigo": "5",
           "nome": "Inversões Financeiras",
           "inicial": 228703689140.0,
-          "atualizada": 344017516451.0,
-          "empenhado": 317590289904.0,
-          "liquidado": 259372123653.0,
-          "pago": 258804451184.0
+          "atualizada": 343439383826.0,
+          "empenhado": 319169526460.0,
+          "liquidado": 262100589324.0,
+          "pago": 261688641876.0
         },
         {
           "codigo": "6",
           "nome": "Amortização da Dívida",
           "inicial": 2220511416421.0,
           "atualizada": 2220511416421.0,
-          "empenhado": 1881727458739.0,
-          "liquidado": 1855353399366.0,
-          "pago": 1855353399366.0
+          "empenhado": 1884176789325.0,
+          "liquidado": 1856954440312.0,
+          "pago": 1856954440312.0
         },
         {
           "codigo": "9",
           "nome": "Reserva de Contingência",
           "inicial": 36550305104.0,
-          "atualizada": 35284216195.0,
+          "atualizada": 34451802939.0,
           "empenhado": 0.0,
           "liquidado": 0.0,
           "pago": 0.0
@@ -1357,17 +1357,17 @@
       ],
       "total": {
         "inicial": 6344324749874.0,
-        "atualizada": 6534864951466.0,
-        "empenhado": 5851787950962.0,
-        "liquidado": 5315070005676.0,
-        "pago": 5289168006709.0
+        "atualizada": 6534248596535.0,
+        "empenhado": 5871462096433.0,
+        "liquidado": 5421587287466.0,
+        "pago": 5330356266889.0
       },
       "residuosEsferasMenosGND": {
         "inicial": 0.0,
         "atualizada": 0.0,
         "empenhado": 0.0,
-        "liquidado": -1.0,
-        "pago": -1.0
+        "liquidado": 2.0,
+        "pago": 0.0
       }
     }
   ],
