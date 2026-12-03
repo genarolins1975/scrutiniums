@@ -2,8 +2,8 @@
  "dominio": "territorio",
  "gold": "desastres_municipios",
  "versaoPipeline": "territorio-1.0.0",
- "capturadoEm": "2026-11-16T21:20:35+00:00",
- "dataReferencia": "2026-11-16",
+ "capturadoEm": "2026-12-03T13:55:42+00:00",
+ "dataReferencia": "2026-12-03",
  "fonte": {
   "nome": "Atlas Digital de Desastres no Brasil, base consolidada (Sedec/MIDR e Ceped/UFSC), extraída do S2iD",
   "pagina": "https://atlasdigital.mdr.gov.br/paginas/downloads.xhtml",

@@ -3,8 +3,8 @@
  "gold": "queimadas",
  "versaoPipeline": "territorio-1.0.0",
  "id": "queimadas_focos_referencia",
- "capturadoEm": "2026-11-16T21:14:16+00:00",
- "dataReferencia": "2026-11-16",
+ "capturadoEm": "2026-12-03T13:50:10+00:00",
+ "dataReferencia": "2026-12-03",
  "fonte": {
   "nome": "INPE, Programa Queimadas, focos de calor (servidor de dados abertos COIDS)",
   "url": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/",
@@ -251,10 +251,10 @@
   },
   {
    "ano": 2026,
-   "focos": 117285,
+   "focos": 138009,
    "parcial": true,
    "primeiroDia": "2026-01-01",
-   "ultimoDia": "2026-11-15",
+   "ultimoDia": "2026-12-02",
    "origem": "mensal_todos_sats_filtrado",
    "nota": "Ano em curso: soma dos meses disponíveis, inclusive o mês corrente incompleto. Não comparar com anos fechados."
   }
@@ -417,11 +417,19 @@
    },
    {
     "mes": "2026-11",
-    "focos": 14481,
-    "parcial": true,
-    "ultimoDiaComFoco": "2026-11-15",
+    "focos": 33177,
+    "parcial": false,
+    "ultimoDiaComFoco": "2026-11-30",
     "origem": "mensal_todos_sats_filtrado",
     "arquivo": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/mensal/Brasil/focos_mensal_br_202611.csv"
+   },
+   {
+    "mes": "2026-12",
+    "focos": 2028,
+    "parcial": true,
+    "ultimoDiaComFoco": "2026-12-02",
+    "origem": "mensal_todos_sats_filtrado",
+    "arquivo": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/mensal/Brasil/focos_mensal_br_202612.csv"
    }
   ]
  },
@@ -575,114 +583,114 @@
    "rotulo": "acumuladoAnoCorrente",
    "periodo": {
     "inicio": "2026-01-01",
-    "fim": "2026-10-31"
+    "fim": "2026-11-30"
    },
-   "focos": 102804,
+   "focos": 135981,
    "origem": "mensal_todos_sats_filtrado",
    "porUF": [
     {
      "id": "PA",
-     "focos": 24175
+     "focos": 38757
     },
     {
      "id": "MA",
-     "focos": 11351
+     "focos": 18870
     },
     {
      "id": "BA",
-     "focos": 10362
+     "focos": 11714
     },
     {
      "id": "MT",
-     "focos": 10160
+     "focos": 10506
     },
     {
      "id": "TO",
-     "focos": 9390
+     "focos": 10156
     },
     {
      "id": "AM",
-     "focos": 8528
+     "focos": 9250
     },
     {
      "id": "PI",
-     "focos": 5693
+     "focos": 7514
     },
     {
      "id": "MG",
-     "focos": 4403
-    },
-    {
-     "id": "RR",
-     "focos": 2428
+     "focos": 4590
     },
     {
      "id": "CE",
-     "focos": 2411
-    },
-    {
-     "id": "GO",
-     "focos": 2276
-    },
-    {
-     "id": "AC",
-     "focos": 2163
-    },
-    {
-     "id": "RO",
-     "focos": 1343
+     "focos": 4306
     },
     {
      "id": "AP",
-     "focos": 1297
+     "focos": 3248
+    },
+    {
+     "id": "RR",
+     "focos": 2953
+    },
+    {
+     "id": "GO",
+     "focos": 2371
+    },
+    {
+     "id": "AC",
+     "focos": 2334
     },
     {
      "id": "PE",
-     "focos": 1087
+     "focos": 1513
+    },
+    {
+     "id": "RO",
+     "focos": 1485
     },
     {
      "id": "MS",
-     "focos": 949
-    },
-    {
-     "id": "SC",
-     "focos": 743
-    },
-    {
-     "id": "RS",
-     "focos": 684
-    },
-    {
-     "id": "PR",
-     "focos": 648
-    },
-    {
-     "id": "SP",
-     "focos": 601
+     "focos": 965
     },
     {
      "id": "PB",
-     "focos": 461
+     "focos": 829
     },
     {
-     "id": "ES",
-     "focos": 432
+     "id": "SC",
+     "focos": 758
+    },
+    {
+     "id": "RS",
+     "focos": 724
+    },
+    {
+     "id": "PR",
+     "focos": 656
+    },
+    {
+     "id": "SP",
+     "focos": 616
     },
     {
      "id": "RN",
-     "focos": 355
+     "focos": 442
+    },
+    {
+     "id": "ES",
+     "focos": 439
     },
     {
      "id": "AL",
-     "focos": 297
+     "focos": 377
     },
     {
      "id": "RJ",
-     "focos": 261
+     "focos": 264
     },
     {
      "id": "SE",
-     "focos": 185
+     "focos": 223
     },
     {
      "id": "DF",
@@ -692,27 +700,27 @@
    "porBioma": [
     {
      "id": "Amazônia",
-     "focos": 48487
+     "focos": 70125
     },
     {
      "id": "Cerrado",
-     "focos": 35517
+     "focos": 41624
     },
     {
      "id": "Caatinga",
-     "focos": 10972
+     "focos": 15778
     },
     {
      "id": "Mata Atlântica",
-     "focos": 7032
+     "focos": 7567
     },
     {
      "id": "Pantanal",
-     "focos": 510
+     "focos": 569
     },
     {
      "id": "Pampa",
-     "focos": 286
+     "focos": 318
     }
    ]
   },
@@ -720,144 +728,144 @@
    "rotulo": "mesmoPeriodoAnoAnterior",
    "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2025-10-31"
+    "fim": "2025-11-30"
    },
-   "focos": 104423,
+   "focos": 125724,
    "origem": "anual_sat_ref",
    "porUF": [
     {
      "id": "MA",
-     "focos": 15601
-    },
-    {
-     "id": "BA",
-     "focos": 10749
-    },
-    {
-     "id": "TO",
-     "focos": 10618
-    },
-    {
-     "id": "MT",
-     "focos": 10581
+     "focos": 21385
     },
     {
      "id": "PA",
-     "focos": 10003
+     "focos": 15662
+    },
+    {
+     "id": "BA",
+     "focos": 11687
+    },
+    {
+     "id": "TO",
+     "focos": 11421
     },
     {
      "id": "PI",
-     "focos": 9162
+     "focos": 11103
+    },
+    {
+     "id": "MT",
+     "focos": 10856
     },
     {
      "id": "MG",
-     "focos": 8120
-    },
-    {
-     "id": "GO",
-     "focos": 4648
-    },
-    {
-     "id": "AM",
-     "focos": 4156
+     "focos": 8553
     },
     {
      "id": "CE",
-     "focos": 2881
+     "focos": 5783
+    },
+    {
+     "id": "GO",
+     "focos": 4842
+    },
+    {
+     "id": "AM",
+     "focos": 4427
     },
     {
      "id": "SP",
-     "focos": 2273
+     "focos": 2332
     },
     {
      "id": "AC",
-     "focos": 2150
-    },
-    {
-     "id": "RO",
-     "focos": 1747
-    },
-    {
-     "id": "MS",
-     "focos": 1677
-    },
-    {
-     "id": "PR",
-     "focos": 1659
+     "focos": 2183
     },
     {
      "id": "PE",
-     "focos": 1577
+     "focos": 2113
+    },
+    {
+     "id": "RO",
+     "focos": 1870
+    },
+    {
+     "id": "MS",
+     "focos": 1784
+    },
+    {
+     "id": "PR",
+     "focos": 1745
     },
     {
      "id": "RS",
-     "focos": 1530
+     "focos": 1570
     },
     {
      "id": "SC",
-     "focos": 1378
+     "focos": 1428
     },
     {
      "id": "RR",
-     "focos": 1188
+     "focos": 1368
     },
     {
      "id": "PB",
-     "focos": 569
-    },
-    {
-     "id": "RJ",
-     "focos": 480
+     "focos": 888
     },
     {
      "id": "AP",
-     "focos": 430
+     "focos": 765
     },
     {
      "id": "RN",
-     "focos": 379
+     "focos": 534
+    },
+    {
+     "id": "RJ",
+     "focos": 500
     },
     {
      "id": "ES",
-     "focos": 350
+     "focos": 360
     },
     {
      "id": "DF",
-     "focos": 233
+     "focos": 234
     },
     {
      "id": "AL",
-     "focos": 147
+     "focos": 189
     },
     {
      "id": "SE",
-     "focos": 137
+     "focos": 142
     }
    ],
    "porBioma": [
     {
      "id": "Cerrado",
-     "focos": 49171
+     "focos": 54375
     },
     {
      "id": "Amazônia",
-     "focos": 28525
+     "focos": 38093
     },
     {
      "id": "Caatinga",
-     "focos": 14292
+     "focos": 20108
     },
     {
      "id": "Mata Atlântica",
-     "focos": 11172
+     "focos": 11824
     },
     {
      "id": "Pampa",
-     "focos": 660
+     "focos": 675
     },
     {
      "id": "Pantanal",
-     "focos": 603
+     "focos": 649
     }
    ]
   }
@@ -1000,18 +1008,30 @@
    "METOP-C": 15126
   },
   "2026-11": {
-   "GOES-19": 70914,
-   "MSG-03": 1071,
-   "METOP-B": 8976,
-   "TERRA_M-M": 4215,
-   "METOP-C": 7358,
-   "NOAA-20": 68732,
-   "NOAA-21": 66455,
+   "GOES-19": 162176,
+   "MSG-03": 2469,
+   "METOP-B": 18271,
+   "TERRA_M-M": 11004,
+   "METOP-C": 18275,
+   "NOAA-20": 162298,
+   "NOAA-21": 154742,
    "NPP-375D": 2532,
-   "AQUA_M-M": 1468,
-   "TERRA_M-T": 5659,
+   "AQUA_M-M": 3622,
+   "TERRA_M-T": 12061,
    "NPP-375": 4174,
-   "AQUA_M-T": 14481
+   "AQUA_M-T": 33177
+  },
+  "2026-12": {
+   "GOES-19": 9147,
+   "METOP-B": 3079,
+   "MSG-03": 170,
+   "METOP-C": 1812,
+   "TERRA_M-M": 217,
+   "NOAA-21": 12690,
+   "NOAA-20": 12648,
+   "AQUA_M-M": 242,
+   "TERRA_M-T": 10,
+   "AQUA_M-T": 2028
   }
  },
  "originais": {
@@ -1181,9 +1201,14 @@
    "lastModified": "Sun, 01 Nov 2026 23:56:43 GMT"
   },
   "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/mensal/Brasil/focos_mensal_br_202611.csv": {
-   "sha256": "d76ea8f78b9c619120d5b6107abb2019ab3e875e335cb51104d0d123b5d499aa",
-   "bytes": 39416820,
-   "lastModified": "Mon, 16 Nov 2026 17:56:16 GMT"
+   "sha256": "bcbd2cb51d87e7eab810fe329d117cee4fd6e29962e9de298d25a4a0bcee2de9",
+   "bytes": 90018006,
+   "lastModified": "Tue, 01 Dec 2026 23:56:26 GMT"
+  },
+  "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/mensal/Brasil/focos_mensal_br_202612.csv": {
+   "sha256": "283141ead1f2b10bd7ba4151ff1495ed7bc7c0584323dec8491b08ec2a85a726",
+   "bytes": 6517648,
+   "lastModified": "Thu, 03 Dec 2026 11:56:03 GMT"
   }
  },
  "ressalvas": [
@@ -5048,15 +5073,15 @@
  "comparacao": {
   "periodoAtual": {
    "inicio": "2026-01-01",
-   "fim": "2026-10-31"
+   "fim": "2026-11-30"
   },
   "periodoAnterior": {
    "inicio": "2025-01-01",
-   "fim": "2025-10-31"
+   "fim": "2025-11-30"
   },
-  "focosAtual": 102804,
-  "focosAnterior": 104423,
-  "variacaoPct": -1.6,
+  "focosAtual": 135981,
+  "focosAnterior": 125724,
+  "variacaoPct": 8.2,
   "nota": "Mesmos meses completos nos dois anos, satélite de referência. O ano corrente é preliminar: o INPE pode regerar os arquivos mensais."
  }
 }
