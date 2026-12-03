@@ -1,20 +1,20 @@
 {
  "dominio": "energia",
  "gold": "previsoes.json",
- "gerado_em": "2026-12-02T10:00:09Z",
+ "gerado_em": "2026-12-03T10:45:50Z",
  "versao_pipeline": "energia-0.1.0",
- "versao_codigo": "1dbda33fec82",
+ "versao_codigo": "4ecf9325d5bb",
  "disponivel": true,
  "atual": {
   "disponivel": false,
   "motivo_codigo": "NENHUM_MODELO_EM_PRODUCAO",
   "motivo": "Nenhum modelo de previsão do PLD está em produção: todos estão em pesquisa, e modelo em pesquisa não pode alimentar a previsão oficial.",
   "ultima_execucao": {
-   "run_id": "prosp_2026-12-02_20261202T100008Z",
+   "run_id": "prosp_2026-12-03_20261203T104549Z",
    "tipo": "REFERENCIA_EXPERIMENTAL",
-   "origem": "2026-12-02",
-   "cutoff": "2026-12-02T10:00:00Z",
-   "emitido_em": "2026-12-02T10:00:08Z",
+   "origem": "2026-12-03",
+   "cutoff": "2026-12-03T10:00:00Z",
+   "emitido_em": "2026-12-03T10:45:49Z",
    "modelo": "B0",
    "versao_modelo": "B0-v1",
    "estado_modelo": "PESQUISA",
@@ -38,11 +38,11 @@
  "referencia_experimental": {
   "modelo": "B0",
   "ultima_rodada": {
-   "run_id": "prosp_2026-12-02_20261202T100008Z",
+   "run_id": "prosp_2026-12-03_20261203T104549Z",
    "tipo": "REFERENCIA_EXPERIMENTAL",
-   "origem": "2026-12-02",
-   "cutoff": "2026-12-02T10:00:00Z",
-   "emitido_em": "2026-12-02T10:00:08Z",
+   "origem": "2026-12-03",
+   "cutoff": "2026-12-03T10:00:00Z",
+   "emitido_em": "2026-12-03T10:45:49Z",
    "modelo": "B0",
    "versao_modelo": "B0-v1",
    "estado_modelo": "PESQUISA",
@@ -61,6 +61,25 @@
  },
  "publicacoes": 0,
  "rodadas": [
+  {
+   "run_id": "prosp_2026-12-03_20261203T104549Z",
+   "tipo": "REFERENCIA_EXPERIMENTAL",
+   "origem": "2026-12-03",
+   "cutoff": "2026-12-03T10:00:00Z",
+   "emitido_em": "2026-12-03T10:45:49Z",
+   "modelo": "B0",
+   "versao_modelo": "B0-v1",
+   "estado_modelo": "PESQUISA",
+   "celulas": 28,
+   "com_numero": 16,
+   "motivos": [
+    "PERIODO_ELEGIVEL_INCOMPLETO_NO_CORTE"
+   ],
+   "alertas": [
+    "LIMITE_PROVISORIO"
+   ],
+   "modo": "agendada"
+  },
   {
    "run_id": "prosp_2026-12-02_20261202T100008Z",
    "tipo": "REFERENCIA_EXPERIMENTAL",
@@ -922,7 +941,7 @@
    "modo": "manual"
   }
  ],
- "rodadas_total": 47,
+ "rodadas_total": 48,
  "arquivo": [
   {
    "alertas": [
@@ -2176,19 +2195,19 @@
    {
     "mes": "2026-12",
     "url": "/energia/series/previsoes_emissoes_2026-12.json",
-    "registros": 56,
+    "registros": 84,
     "registros_com_campos_omitidos": 0,
     "primeiro": "prosp_2026-12-02_20261202T062916Z:W1:SE:B0",
-    "ultimo_sha256": "50614b5c9f64bef1cd4bf0c628dbbcb87388fad31ac0db1fea89f5593e9ab287",
-    "sha256_particao": "41fc9a98eafc2daa5298e957cd444e6e60ad3415b0825e724a0fa954b8a21f0d",
+    "ultimo_sha256": "a346cb5668ecd2cdd9d8826b57e58e4273ce3b1cb31a744d4059356e9d7a5922",
+    "sha256_particao": "ca3d8094c4094eaa13fd23d6097bfb942f895bab22989f01e4602407547c4248",
     "por_tipo": {
      "PUBLICACAO": 0,
      "RODADA_INTERNA": 0,
-     "REFERENCIA_EXPERIMENTAL": 56
+     "REFERENCIA_EXPERIMENTAL": 84
     }
    }
   ],
-  "registros": 1288,
+  "registros": 1316,
   "cadeia": "íntegra",
   "nota": "Registros a partir do particionamento: um arquivo por mês de inclusão, carregado sob demanda. `arquivo` guarda só os registros anteriores ao particionamento."
  },
