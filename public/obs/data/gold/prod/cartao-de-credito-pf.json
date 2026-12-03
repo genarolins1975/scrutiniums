@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-02T08:06:49+00:00",
+ "gerado_em": "2026-12-03T12:29:46+00:00",
  "fonte": "BCB IF.data — carteiras por modalidade (relatórios 123/128), conglomerados prudenciais e instituições individuais",
  "frequencia": "trimestral",
  "anomes_list": [
@@ -248,8 +248,8 @@
     "npl_inst_pct": 4.01,
     "basileia_pct": 15.56,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 379.54,
-     "Cartão de crédito - parcelado - Prefixado": 179.12
+     "Cartão de crédito - rotativo total - Prefixado": 363.08,
+     "Cartão de crédito - parcelado - Prefixado": 183.25
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -301,8 +301,8 @@
     "npl_inst_pct": 4.03,
     "basileia_pct": 15.34,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 498.39,
-     "Cartão de crédito - parcelado - Prefixado": 224.99
+     "Cartão de crédito - rotativo total - Prefixado": 500.18,
+     "Cartão de crédito - parcelado - Prefixado": 198.69
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -354,8 +354,8 @@
     "npl_inst_pct": 20.76,
     "basileia_pct": 15.68,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 728.43,
-     "Cartão de crédito - parcelado - Prefixado": 255.61
+     "Cartão de crédito - rotativo total - Prefixado": 729.57,
+     "Cartão de crédito - parcelado - Prefixado": 255.95
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -407,8 +407,8 @@
     "npl_inst_pct": 12.63,
     "basileia_pct": 13.89,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 684.65,
-     "Cartão de crédito - parcelado - Prefixado": 152.57
+     "Cartão de crédito - rotativo total - Prefixado": 684.86,
+     "Cartão de crédito - parcelado - Prefixado": 148.19
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -435,8 +435,8 @@
     "npl_inst_pct": 5.07,
     "basileia_pct": 14.4,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 500.68,
-     "Cartão de crédito - parcelado - Prefixado": 239.54
+     "Cartão de crédito - rotativo total - Prefixado": 501.23,
+     "Cartão de crédito - parcelado - Prefixado": 234.56
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -513,8 +513,8 @@
     "npl_inst_pct": 0.38,
     "basileia_pct": 20.29,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 219.0,
-     "Cartão de crédito - parcelado - Prefixado": 142.43
+     "Cartão de crédito - rotativo total - Prefixado": 219.04,
+     "Cartão de crédito - parcelado - Prefixado": 144.52
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -641,8 +641,8 @@
     "npl_inst_pct": 6.64,
     "basileia_pct": 16.04,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 219.04,
-     "Cartão de crédito - parcelado - Prefixado": 79.3
+     "Cartão de crédito - rotativo total - Prefixado": 219.56,
+     "Cartão de crédito - parcelado - Prefixado": 78.86
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -669,8 +669,8 @@
     "npl_inst_pct": 26.18,
     "basileia_pct": 16.77,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 885.0,
-     "Cartão de crédito - parcelado - Prefixado": 485.45
+     "Cartão de crédito - rotativo total - Prefixado": 885.57,
+     "Cartão de crédito - parcelado - Prefixado": 486.27
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -697,8 +697,8 @@
     "npl_inst_pct": 23.01,
     "basileia_pct": 12.62,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 889.43,
-     "Cartão de crédito - parcelado - Prefixado": 210.85
+     "Cartão de crédito - rotativo total - Prefixado": 889.46,
+     "Cartão de crédito - parcelado - Prefixado": 210.56
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -725,8 +725,8 @@
     "npl_inst_pct": 26.65,
     "basileia_pct": 18.22,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 798.37,
-     "Cartão de crédito - parcelado - Prefixado": 460.12
+     "Cartão de crédito - rotativo total - Prefixado": 798.36,
+     "Cartão de crédito - parcelado - Prefixado": 459.1
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -778,8 +778,8 @@
     "npl_inst_pct": 28.5,
     "basileia_pct": 12.11,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 1353.41,
-     "Cartão de crédito - parcelado - Prefixado": 378.43
+     "Cartão de crédito - rotativo total - Prefixado": 1354.14,
+     "Cartão de crédito - parcelado - Prefixado": 381.41
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -856,8 +856,8 @@
     "npl_inst_pct": 2.52,
     "basileia_pct": 12.84,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 64.13,
-     "Cartão de crédito - parcelado - Prefixado": 47.16
+     "Cartão de crédito - rotativo total - Prefixado": 79.64,
+     "Cartão de crédito - parcelado - Prefixado": 47.28
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -900,8 +900,8 @@
     "npl_inst_pct": 3.36,
     "basileia_pct": 13.89,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 44.43,
-     "Cartão de crédito - parcelado - Prefixado": 38.38
+     "Cartão de crédito - rotativo total - Prefixado": 125.01,
+     "Cartão de crédito - parcelado - Prefixado": 39.01
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -953,8 +953,8 @@
     "npl_inst_pct": 35.66,
     "basileia_pct": 8.68,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 802.99,
-     "Cartão de crédito - parcelado - Prefixado": 220.32
+     "Cartão de crédito - rotativo total - Prefixado": 908.12,
+     "Cartão de crédito - parcelado - Prefixado": 223.84
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -1034,8 +1034,8 @@
     "npl_inst_pct": 1.76,
     "basileia_pct": 18.14,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 235.79,
-     "Cartão de crédito - parcelado - Prefixado": 181.63
+     "Cartão de crédito - rotativo total - Prefixado": 217.18,
+     "Cartão de crédito - parcelado - Prefixado": 183.75
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1087,8 +1087,8 @@
     "npl_inst_pct": 20.73,
     "basileia_pct": 14.5,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 992.25,
-     "Cartão de crédito - parcelado - Prefixado": 215.29
+     "Cartão de crédito - rotativo total - Prefixado": 991.39,
+     "Cartão de crédito - parcelado - Prefixado": 200.95
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -1116,7 +1116,7 @@
     "basileia_pct": 14.89,
     "taxas_novas": {
      "Cartão de crédito - rotativo total - Prefixado": 331.16,
-     "Cartão de crédito - parcelado - Prefixado": 210.22
+     "Cartão de crédito - parcelado - Prefixado": 211.64
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1143,8 +1143,8 @@
     "npl_inst_pct": 0.1,
     "basileia_pct": 15.04,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 500.68,
-     "Cartão de crédito - parcelado - Prefixado": 239.54
+     "Cartão de crédito - rotativo total - Prefixado": 501.23,
+     "Cartão de crédito - parcelado - Prefixado": 234.56
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1171,8 +1171,8 @@
     "npl_inst_pct": 5.13,
     "basileia_pct": 14.91,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 348.49,
-     "Cartão de crédito - parcelado - Prefixado": 488.2
+     "Cartão de crédito - rotativo total - Prefixado": 235.48,
+     "Cartão de crédito - parcelado - Prefixado": 488.1
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -1574,8 +1574,8 @@
     "npl_inst_pct": 4.44,
     "basileia_pct": 22.53,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 326.86,
-     "Cartão de crédito - parcelado - Prefixado": 168.76
+     "Cartão de crédito - rotativo total - Prefixado": 312.57,
+     "Cartão de crédito - parcelado - Prefixado": 158.46
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1752,8 +1752,8 @@
     "npl_inst_pct": 5.64,
     "basileia_pct": 16.5,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 293.35,
-     "Cartão de crédito - parcelado - Prefixado": 287.48
+     "Cartão de crédito - rotativo total - Prefixado": 295.84,
+     "Cartão de crédito - parcelado - Prefixado": 279.41
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1830,8 +1830,8 @@
     "npl_inst_pct": 3.61,
     "basileia_pct": 16.74,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 582.17,
-     "Cartão de crédito - parcelado - Prefixado": 176.48
+     "Cartão de crédito - rotativo total - Prefixado": 590.85,
+     "Cartão de crédito - parcelado - Prefixado": 172.34
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -1958,8 +1958,8 @@
     "npl_inst_pct": 27.36,
     "basileia_pct": 16.83,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 507.38,
-     "Cartão de crédito - parcelado - Prefixado": 124.02
+     "Cartão de crédito - rotativo total - Prefixado": 471.45,
+     "Cartão de crédito - parcelado - Prefixado": 116.99
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -2086,8 +2086,8 @@
     "npl_inst_pct": 23.12,
     "basileia_pct": 16.73,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 344.34,
-     "Cartão de crédito - parcelado - Prefixado": 102.57
+     "Cartão de crédito - rotativo total - Prefixado": 282.9,
+     "Cartão de crédito - parcelado - Prefixado": 105.12
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -2164,7 +2164,7 @@
     "npl_inst_pct": 6.45,
     "basileia_pct": 14.7,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 42.18
+     "Cartão de crédito - rotativo total - Prefixado": 55.25
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -2441,7 +2441,7 @@
     "npl_inst_pct": 1.04,
     "basileia_pct": 15.69,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 42.18
+     "Cartão de crédito - rotativo total - Prefixado": 55.25
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -2918,8 +2918,8 @@
     "npl_inst_pct": 5.04,
     "basileia_pct": 21.82,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 500.68,
-     "Cartão de crédito - parcelado - Prefixado": 239.54
+     "Cartão de crédito - rotativo total - Prefixado": 501.23,
+     "Cartão de crédito - parcelado - Prefixado": 234.56
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3362,8 +3362,8 @@
     "npl_inst_pct": 29.45,
     "basileia_pct": 14.85,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 747.26,
-     "Cartão de crédito - parcelado - Prefixado": 87.64
+     "Cartão de crédito - rotativo total - Prefixado": 758.32,
+     "Cartão de crédito - parcelado - Prefixado": 80.94
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -3715,8 +3715,8 @@
     "npl_inst_pct": 41.44,
     "basileia_pct": 49.08,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 919.23,
-     "Cartão de crédito - parcelado - Prefixado": 252.31
+     "Cartão de crédito - rotativo total - Prefixado": 897.27,
+     "Cartão de crédito - parcelado - Prefixado": 241.93
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3868,8 +3868,8 @@
     "npl_inst_pct": 8.04,
     "basileia_pct": 15.14,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 288.55,
-     "Cartão de crédito - parcelado - Prefixado": 137.49
+     "Cartão de crédito - rotativo total - Prefixado": 295.15,
+     "Cartão de crédito - parcelado - Prefixado": 137.6
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -3921,8 +3921,8 @@
     "npl_inst_pct": 3.84,
     "basileia_pct": 7.82,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 179.37,
-     "Cartão de crédito - parcelado - Prefixado": 60.85
+     "Cartão de crédito - rotativo total - Prefixado": 183.56,
+     "Cartão de crédito - parcelado - Prefixado": 57.51
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4075,7 +4075,7 @@
     "basileia_pct": 18.06,
     "taxas_novas": {
      "Cartão de crédito - rotativo total - Prefixado": 442.81,
-     "Cartão de crédito - parcelado - Prefixado": 131.22
+     "Cartão de crédito - parcelado - Prefixado": 134.28
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -4293,8 +4293,8 @@
     "npl_inst_pct": 1.92,
     "basileia_pct": 13.28,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 225.42,
-     "Cartão de crédito - parcelado - Prefixado": 136.88
+     "Cartão de crédito - rotativo total - Prefixado": 239.78,
+     "Cartão de crédito - parcelado - Prefixado": 138.7
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4412,7 +4412,7 @@
     "npl_inst_pct": 9.92,
     "basileia_pct": 15.75,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 505.19
+     "Cartão de crédito - rotativo total - Prefixado": 508.79
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -4689,7 +4689,7 @@
     "npl_inst_pct": 15.51,
     "basileia_pct": null,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 10.16,
+     "Cartão de crédito - rotativo total - Prefixado": 10.31,
      "Cartão de crédito - parcelado - Prefixado": 178.2
     },
     "taxa_casamento": "cnpj8",
@@ -4741,8 +4741,10 @@
     "pct_carteira_inst": 0.3,
     "npl_inst_pct": 4.89,
     "basileia_pct": null,
-    "taxas_novas": null,
-    "taxa_casamento": null,
+    "taxas_novas": {
+     "Cartão de crédito - parcelado - Prefixado": 217.0
+    },
+    "taxa_casamento": "cnpj8",
     "npl_prod_est": {
      "pct": 100.0,
      "m_produto": 0.74,
@@ -4792,8 +4794,8 @@
     "npl_inst_pct": 10.36,
     "basileia_pct": 23.72,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 1.23,
-     "Cartão de crédito - parcelado - Prefixado": 14.27
+     "Cartão de crédito - rotativo total - Prefixado": 1.02,
+     "Cartão de crédito - parcelado - Prefixado": 14.26
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -5195,8 +5197,8 @@
     "npl_inst_pct": 0.16,
     "basileia_pct": 12.1,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 286.18,
-     "Cartão de crédito - parcelado - Prefixado": 142.84
+     "Cartão de crédito - rotativo total - Prefixado": 289.11,
+     "Cartão de crédito - parcelado - Prefixado": 138.28
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -5223,8 +5225,8 @@
     "npl_inst_pct": 2.9,
     "basileia_pct": 20.98,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 287.14,
-     "Cartão de crédito - parcelado - Prefixado": 92.39
+     "Cartão de crédito - rotativo total - Prefixado": 291.15,
+     "Cartão de crédito - parcelado - Prefixado": 84.57
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -5376,7 +5378,7 @@
     "npl_inst_pct": 7.2,
     "basileia_pct": 8.94,
     "taxas_novas": {
-     "Cartão de crédito - parcelado - Prefixado": 63.83
+     "Cartão de crédito - parcelado - Prefixado": 63.24
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -5403,7 +5405,7 @@
     "npl_inst_pct": 4.73,
     "basileia_pct": 13.38,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 297.34,
+     "Cartão de crédito - rotativo total - Prefixado": 295.92,
      "Cartão de crédito - parcelado - Prefixado": 152.03
     },
     "taxa_casamento": "cnpj8",
@@ -5431,8 +5433,8 @@
     "npl_inst_pct": 2.0,
     "basileia_pct": 28.04,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 219.0,
-     "Cartão de crédito - parcelado - Prefixado": 142.43
+     "Cartão de crédito - rotativo total - Prefixado": 219.04,
+     "Cartão de crédito - parcelado - Prefixado": 144.52
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -5831,7 +5833,7 @@
     "npl_inst_pct": 4.81,
     "basileia_pct": 41.31,
     "taxas_novas": {
-     "Cartão de crédito - rotativo total - Prefixado": 424.4
+     "Cartão de crédito - rotativo total - Prefixado": 408.01
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6317,14 +6319,14 @@
     {
      "segmento": "PESSOA FÍSICA",
      "modalidade": "Cartão de crédito - rotativo total - Prefixado",
-     "inicio": "2026-11-10",
-     "fim": "2026-11-16",
+     "inicio": "2026-11-12",
+     "fim": "2026-11-18",
      "n_inst": 63,
-     "mediana_aa": 438.55,
-     "p25_aa": 247.67,
-     "p75_aa": 684.65,
-     "min_aa": 1.23,
-     "max_aa": 1353.41,
+     "mediana_aa": 436.41,
+     "p25_aa": 247.56,
+     "p75_aa": 681.54,
+     "min_aa": 1.02,
+     "max_aa": 1354.14,
      "moeda_estrangeira": false,
      "serie": [
       {
@@ -6972,19 +6974,19 @@
        "n": 62
       },
       {
-       "inicio": "2026-11-10",
-       "mediana_aa": 438.55,
-       "p25_aa": 247.67,
-       "p75_aa": 684.65,
+       "inicio": "2026-11-12",
+       "mediana_aa": 436.41,
+       "p25_aa": 247.56,
+       "p75_aa": 681.54,
        "n": 63
       }
      ],
      "por_segmento": {
       "S1": {
        "n": 12,
-       "mediana_aa": 498.84,
-       "p25_aa": 379.54,
-       "p75_aa": 546.04,
+       "mediana_aa": 500.18,
+       "p25_aa": 363.08,
+       "p75_aa": 544.63,
        "serie": [
         {
          "inicio": "2025-02-14",
@@ -7631,19 +7633,19 @@
          "n": 12
         },
         {
-         "inicio": "2026-11-10",
-         "mediana_aa": 498.84,
-         "p25_aa": 379.54,
-         "p75_aa": 546.04,
+         "inicio": "2026-11-12",
+         "mediana_aa": 500.18,
+         "p25_aa": 363.08,
+         "p75_aa": 544.63,
          "n": 12
         }
        ]
       },
       "S2": {
        "n": 7,
-       "mediana_aa": 288.55,
-       "p25_aa": 246.6,
-       "p75_aa": 344.61,
+       "mediana_aa": 295.15,
+       "p25_aa": 244.77,
+       "p75_aa": 349.22,
        "serie": [
         {
          "inicio": "2025-02-14",
@@ -8290,19 +8292,19 @@
          "n": 7
         },
         {
-         "inicio": "2026-11-10",
-         "mediana_aa": 288.55,
-         "p25_aa": 246.6,
-         "p75_aa": 344.61,
+         "inicio": "2026-11-12",
+         "mediana_aa": 295.15,
+         "p25_aa": 244.77,
+         "p75_aa": 349.22,
          "n": 7
         }
        ]
       },
       "S3": {
-       "n": 16,
-       "mediana_aa": 498.28,
-       "p25_aa": 183.49,
-       "p75_aa": 582.17,
+       "n": 15,
+       "mediana_aa": 430.64,
+       "p25_aa": 199.66,
+       "p75_aa": 508.79,
        "serie": [
         {
          "inicio": "2025-02-14",
@@ -8949,19 +8951,19 @@
          "n": 15
         },
         {
-         "inicio": "2026-11-10",
-         "mediana_aa": 498.28,
-         "p25_aa": 183.49,
-         "p75_aa": 582.17,
-         "n": 16
+         "inicio": "2026-11-12",
+         "mediana_aa": 430.64,
+         "p25_aa": 199.66,
+         "p75_aa": 508.79,
+         "n": 15
         }
        ]
       },
       "S4": {
-       "n": 24,
-       "mediana_aa": 733.77,
-       "p25_aa": 247.67,
-       "p75_aa": 862.23,
+       "n": 25,
+       "mediana_aa": 500.0,
+       "p25_aa": 239.78,
+       "p75_aa": 885.57,
        "serie": [
         {
          "inicio": "2025-02-14",
@@ -9608,11 +9610,11 @@
          "n": 24
         },
         {
-         "inicio": "2026-11-10",
-         "mediana_aa": 733.77,
-         "p25_aa": 247.67,
-         "p75_aa": 862.23,
-         "n": 24
+         "inicio": "2026-11-12",
+         "mediana_aa": 500.0,
+         "p25_aa": 239.78,
+         "p75_aa": 885.57,
+         "n": 25
         }
        ]
       }
@@ -9621,8 +9623,8 @@
       {
        "cnpj8": "05351887",
        "nome": "ZEMA CFI S/A",
-       "taxa_am": 0.1,
-       "taxa_aa": 1.23,
+       "taxa_am": 0.08,
+       "taxa_aa": 1.02,
        "posicao": 1,
        "cod_congl": "C0083584",
        "sr": "S4"
@@ -9630,8 +9632,8 @@
       {
        "cnpj8": "11760553",
        "nome": "GAZINCRED S.A. SCFI",
-       "taxa_am": 0.81,
-       "taxa_aa": 10.16,
+       "taxa_am": 0.82,
+       "taxa_aa": 10.31,
        "posicao": 2,
        "cod_congl": "C0080824",
        "sr": "S4"
@@ -9639,89 +9641,89 @@
       {
        "cnpj8": "14388334",
        "nome": "PARANA BCO S.A.",
-       "taxa_am": 2.98,
-       "taxa_aa": 42.18,
+       "taxa_am": 3.73,
+       "taxa_aa": 55.25,
        "posicao": 3,
        "cod_congl": "C0080233",
        "sr": "S4"
       },
       {
-       "cnpj8": "10664513",
-       "nome": "BCO AGIBANK S.A.",
-       "taxa_am": 3.11,
-       "taxa_aa": 44.43,
-       "posicao": 4,
-       "cod_congl": "C0083694",
-       "sr": "S3"
-      },
-      {
-       "cnpj8": "61186680",
-       "nome": "BCO BMG S.A.",
-       "taxa_am": 3.56,
-       "taxa_aa": 52.18,
-       "posicao": 5,
-       "cod_congl": "C0080178",
-       "sr": "S3"
-      },
-      {
-       "cnpj8": "62232889",
-       "nome": "BCO DAYCOVAL S.A",
-       "taxa_am": 4.22,
-       "taxa_aa": 64.13,
-       "posicao": 6,
-       "cod_congl": "C0081744",
-       "sr": "S3"
-      },
-      {
        "cnpj8": "31895683",
        "nome": "BCO INDUSTRIAL DO BRASIL S.A.",
-       "taxa_am": 4.65,
-       "taxa_aa": 72.44,
-       "posicao": 7,
+       "taxa_am": 4.59,
+       "taxa_aa": 71.41,
+       "posicao": 4,
        "cod_congl": "C0080477",
        "sr": "S4"
       },
       {
+       "cnpj8": "62232889",
+       "nome": "BCO DAYCOVAL S.A",
+       "taxa_am": 5.0,
+       "taxa_aa": 79.64,
+       "posicao": 5,
+       "cod_congl": "C0081744",
+       "sr": "S3"
+      },
+      {
        "cnpj8": "17184037",
        "nome": "BCO MERCANTIL DO BRASIL S.A.",
-       "taxa_am": 5.62,
-       "taxa_aa": 92.83,
-       "posicao": 8,
+       "taxa_am": 6.25,
+       "taxa_aa": 106.89,
+       "posicao": 6,
        "cod_congl": "C0080123",
        "sr": "S3"
       },
       {
-       "cnpj8": "45246410",
-       "nome": "BANCO GENIAL",
-       "taxa_am": 8.94,
-       "taxa_aa": 179.37,
-       "posicao": 9,
-       "cod_congl": "C0080941",
-       "sr": "S4"
+       "cnpj8": "10664513",
+       "nome": "BCO AGIBANK S.A.",
+       "taxa_am": 6.99,
+       "taxa_aa": 125.01,
+       "posicao": 7,
+       "cod_congl": "C0083694",
+       "sr": "S3"
       },
       {
        "cnpj8": "62237425",
        "nome": "BCO STELLANTIS S.A.",
        "taxa_am": 9.07,
        "taxa_aa": 183.49,
-       "posicao": 10,
+       "posicao": 8,
        "cod_congl": "C0087298",
        "sr": "S3"
+      },
+      {
+       "cnpj8": "45246410",
+       "nome": "BANCO GENIAL",
+       "taxa_am": 9.07,
+       "taxa_aa": 183.56,
+       "posicao": 9,
+       "cod_congl": "C0080941",
+       "sr": "S4"
       },
       {
        "cnpj8": "04902979",
        "nome": "BCO DA AMAZONIA S.A.",
        "taxa_am": 9.58,
        "taxa_aa": 199.66,
-       "posicao": 11,
+       "posicao": 10,
        "cod_congl": "C0081249",
        "sr": "S3"
+      },
+      {
+       "cnpj8": "58160789",
+       "nome": "BCO SAFRA S.A.",
+       "taxa_am": 10.1,
+       "taxa_aa": 217.18,
+       "posicao": 11,
+       "cod_congl": "C0080109",
+       "sr": "S2"
       },
       {
        "cnpj8": "02038232",
        "nome": "BANCO SICOOB S.A.",
        "taxa_am": 10.15,
-       "taxa_aa": 219.0,
+       "taxa_aa": 219.04,
        "posicao": 12,
        "cod_congl": "C0080879",
        "sr": "S2"
@@ -9729,35 +9731,35 @@
       {
        "cnpj8": "30306294",
        "nome": "BANCO BTG PACTUAL S.A.",
-       "taxa_am": 10.15,
-       "taxa_aa": 219.04,
+       "taxa_am": 10.17,
+       "taxa_aa": 219.56,
        "posicao": 13,
        "cod_congl": "C0080336",
        "sr": "S1"
       },
       {
+       "cnpj8": "11970623",
+       "nome": "BCO SENFF S.A.",
+       "taxa_am": 10.61,
+       "taxa_aa": 235.48,
+       "posicao": 14,
+       "cod_congl": "C0083670",
+       "sr": "S4"
+      },
+      {
        "cnpj8": "68900810",
        "nome": "BCO RENDIMENTO S.A.",
-       "taxa_am": 10.33,
-       "taxa_aa": 225.42,
-       "posicao": 14,
+       "taxa_am": 10.73,
+       "taxa_aa": 239.78,
+       "posicao": 15,
        "cod_congl": "C0080659",
        "sr": "S4"
       },
       {
-       "cnpj8": "58160789",
-       "nome": "BCO SAFRA S.A.",
-       "taxa_am": 10.62,
-       "taxa_aa": 235.79,
-       "posicao": 15,
-       "cod_congl": "C0080109",
-       "sr": "S2"
-      },
-      {
        "cnpj8": "33264668",
        "nome": "BCO XP S.A.",
-       "taxa_am": 10.91,
-       "taxa_aa": 246.6,
+       "taxa_am": 10.86,
+       "taxa_aa": 244.77,
        "posicao": 16,
        "cod_congl": "C0082475",
        "sr": "S2"
@@ -9766,71 +9768,80 @@
        "cnpj8": "44431743",
        "nome": "RP FINANCEIRA",
        "taxa_am": 10.94,
-       "taxa_aa": 247.67,
+       "taxa_aa": 247.56,
        "posicao": 17,
        "cod_congl": "C0085898",
        "sr": "S4"
       },
       {
+       "cnpj8": "06040559",
+       "nome": "KREDILIG S.A. - CFI",
+       "taxa_am": 11.84,
+       "taxa_aa": 282.9,
+       "posicao": 18,
+       "cod_congl": "C0083498",
+       "sr": "S5"
+      },
+      {
        "cnpj8": "48703388",
        "nome": "ASA SCFI S.A.",
-       "taxa_am": 11.92,
-       "taxa_aa": 286.18,
-       "posicao": 18,
+       "taxa_am": 11.99,
+       "taxa_aa": 289.11,
+       "posicao": 19,
        "cod_congl": "C0086608",
        "sr": "S5"
       },
       {
        "cnpj8": "00556603",
        "nome": "BANCO BARI S.A.",
-       "taxa_am": 11.94,
-       "taxa_aa": 287.14,
-       "posicao": 19,
+       "taxa_am": 12.04,
+       "taxa_aa": 291.15,
+       "posicao": 20,
        "cod_congl": "C0080893",
        "sr": "S4"
       },
       {
        "cnpj8": "07237373",
        "nome": "BCO DO NORDESTE DO BRASIL S.A.",
-       "taxa_am": 11.97,
-       "taxa_aa": 288.55,
-       "posicao": 20,
+       "taxa_am": 12.13,
+       "taxa_aa": 295.15,
+       "posicao": 21,
        "cod_congl": "C0081593",
        "sr": "S2"
       },
       {
        "cnpj8": "60889128",
        "nome": "BCO SOFISA S.A.",
-       "taxa_am": 12.09,
-       "taxa_aa": 293.35,
-       "posicao": 21,
+       "taxa_am": 12.15,
+       "taxa_aa": 295.84,
+       "posicao": 22,
        "cod_congl": "C0080271",
        "sr": "S3"
       },
       {
        "cnpj8": "09313766",
        "nome": "CARUANA SCFI",
-       "taxa_am": 12.18,
-       "taxa_aa": 297.34,
-       "posicao": 22,
+       "taxa_am": 12.15,
+       "taxa_aa": 295.92,
+       "posicao": 23,
        "cod_congl": "C0083591",
        "sr": "S4"
       },
       {
        "cnpj8": "00360305",
        "nome": "CAIXA ECONOMICA FEDERAL",
-       "taxa_am": 12.26,
-       "taxa_aa": 300.51,
-       "posicao": 23,
+       "taxa_am": 12.18,
+       "taxa_aa": 297.03,
+       "posicao": 24,
        "cod_congl": "C0080738",
        "sr": "S1"
       },
       {
        "cnpj8": "00000000",
        "nome": "BCO DO BRASIL S.A.",
-       "taxa_am": 12.86,
-       "taxa_aa": 326.86,
-       "posicao": 24,
+       "taxa_am": 12.54,
+       "taxa_aa": 312.57,
+       "posicao": 25,
        "cod_congl": "C0080329",
        "sr": "S1"
       },
@@ -9839,69 +9850,60 @@
        "nome": "BCO BANESTES S.A.",
        "taxa_am": 12.95,
        "taxa_aa": 331.16,
-       "posicao": 25,
+       "posicao": 26,
        "cod_congl": "C0080147",
        "sr": "S3"
       },
       {
-       "cnpj8": "06040559",
-       "nome": "KREDILIG S.A. - CFI",
-       "taxa_am": 13.23,
-       "taxa_aa": 344.34,
-       "posicao": 26,
-       "cod_congl": "C0083498",
-       "sr": "S5"
-      },
-      {
        "cnpj8": "30680829",
        "nome": "NU FINANCEIRA S.A. CFI",
-       "taxa_am": 13.24,
-       "taxa_aa": 344.61,
+       "taxa_am": 13.34,
+       "taxa_aa": 349.22,
        "posicao": 27,
        "cod_congl": "C0084693",
        "sr": "S2"
       },
       {
-       "cnpj8": "11970623",
-       "nome": "BCO SENFF S.A.",
-       "taxa_am": 13.32,
-       "taxa_aa": 348.49,
-       "posicao": 28,
-       "cod_congl": "C0083670",
-       "sr": "S4"
-      },
-      {
        "cnpj8": "60746948",
        "nome": "BCO BRADESCO S.A.",
-       "taxa_am": 13.96,
-       "taxa_aa": 379.54,
-       "posicao": 29,
+       "taxa_am": 13.62,
+       "taxa_aa": 363.08,
+       "posicao": 28,
        "cod_congl": "C0080075",
        "sr": "S1"
       },
       {
        "cnpj8": "60872504",
        "nome": "ITAÚ UNIBANCO HOLDING S.A.",
-       "taxa_am": 14.31,
-       "taxa_aa": 397.57,
-       "posicao": 30,
+       "taxa_am": 14.16,
+       "taxa_aa": 390.09,
+       "posicao": 29,
        "cod_congl": "C0080099",
        "sr": "S1"
       },
       {
        "cnpj8": "48786608",
        "nome": "ASAAS CFI S.A",
-       "taxa_am": 14.81,
-       "taxa_aa": 424.4,
-       "posicao": 31,
+       "taxa_am": 14.5,
+       "taxa_aa": 408.01,
+       "posicao": 30,
        "cod_congl": "C0085771",
        "sr": "S4"
       },
       {
+       "cnpj8": "61186680",
+       "nome": "BCO BMG S.A.",
+       "taxa_am": 14.92,
+       "taxa_aa": 430.64,
+       "posicao": 31,
+       "cod_congl": "C0080178",
+       "sr": "S3"
+      },
+      {
        "cnpj8": "37229413",
        "nome": "SCFI EFÍ S.A.",
-       "taxa_am": 15.06,
-       "taxa_aa": 438.55,
+       "taxa_am": 15.02,
+       "taxa_aa": 436.41,
        "posicao": 32,
        "cod_congl": "C0084978",
        "sr": "S5"
@@ -9916,119 +9918,128 @@
        "sr": "S5"
       },
       {
-       "cnpj8": "31872495",
-       "nome": "BCO C6 S.A.",
-       "taxa_am": 16.08,
-       "taxa_aa": 498.28,
+       "cnpj8": "07512441",
+       "nome": "HS FINANCEIRA",
+       "taxa_am": 15.63,
+       "taxa_aa": 471.45,
        "posicao": 34,
-       "cod_congl": "C0084844",
-       "sr": "S3"
-      },
-      {
-       "cnpj8": "90400888",
-       "nome": "BCO SANTANDER (BRASIL) S.A.",
-       "taxa_am": 16.08,
-       "taxa_aa": 498.39,
-       "posicao": 35,
-       "cod_congl": "C0080185",
-       "sr": "S1"
+       "cod_congl": "C0083522",
+       "sr": "S4"
       },
       {
        "cnpj8": "06881898",
        "nome": "FIN. ITAU CBD CFI",
-       "taxa_am": 16.09,
-       "taxa_aa": 498.84,
-       "posicao": 36,
+       "taxa_am": 16.04,
+       "taxa_aa": 495.83,
+       "posicao": 35,
        "cod_congl": "C0080099",
+       "sr": "S1"
+      },
+      {
+       "cnpj8": "31872495",
+       "nome": "BCO C6 S.A.",
+       "taxa_am": 16.05,
+       "taxa_aa": 496.61,
+       "posicao": 36,
+       "cod_congl": "C0084844",
+       "sr": "S3"
+      },
+      {
+       "cnpj8": "05503849",
+       "nome": "CLOUDWALK FINANCEIRA S.A. CFI",
+       "taxa_am": 16.1,
+       "taxa_aa": 500.0,
+       "posicao": 37,
+       "cod_congl": "C0086581",
+       "sr": "S4"
+      },
+      {
+       "cnpj8": "90400888",
+       "nome": "BCO SANTANDER (BRASIL) S.A.",
+       "taxa_am": 16.11,
+       "taxa_aa": 500.18,
+       "posicao": 38,
+       "cod_congl": "C0080185",
        "sr": "S1"
       },
       {
        "cnpj8": "00416968",
        "nome": "BANCO INTER",
-       "taxa_am": 16.11,
-       "taxa_aa": 500.68,
-       "posicao": 37,
+       "taxa_am": 16.12,
+       "taxa_aa": 501.23,
+       "posicao": 39,
        "cod_congl": "C0080996",
        "sr": "S3"
       },
       {
        "cnpj8": "02992446",
        "nome": "BANCO CNH INDUSTRIAL CAPITAL S.A",
-       "taxa_am": 16.19,
-       "taxa_aa": 505.19,
-       "posicao": 38,
+       "taxa_am": 16.24,
+       "taxa_aa": 508.79,
+       "posicao": 40,
        "cod_congl": "C0081407",
        "sr": "S3"
       },
       {
-       "cnpj8": "07512441",
-       "nome": "HS FINANCEIRA",
-       "taxa_am": 16.22,
-       "taxa_aa": 507.38,
-       "posicao": 39,
-       "cod_congl": "C0083522",
-       "sr": "S4"
-      },
-      {
        "cnpj8": "61182408",
        "nome": "BANCO INVESTCRED UNIBANCO S.A.",
-       "taxa_am": 16.77,
-       "taxa_aa": 542.88,
-       "posicao": 40,
+       "taxa_am": 16.79,
+       "taxa_aa": 543.91,
+       "posicao": 41,
        "cod_congl": "C0080099",
        "sr": "S1"
       },
       {
        "cnpj8": "02206577",
        "nome": "LUIZACRED S.A. SCFI",
-       "taxa_am": 16.82,
-       "taxa_aa": 546.04,
-       "posicao": 41,
+       "taxa_am": 16.8,
+       "taxa_aa": 544.63,
+       "posicao": 42,
        "cod_congl": "C0080099",
        "sr": "S1"
       },
       {
        "cnpj8": "04913711",
        "nome": "BCO DO EST. DO PA S.A.",
-       "taxa_am": 17.35,
-       "taxa_aa": 582.17,
-       "posicao": 42,
+       "taxa_am": 17.48,
+       "taxa_aa": 590.85,
+       "posicao": 43,
        "cod_congl": "C0081586",
        "sr": "S3"
       },
       {
+       "cnpj8": "91669747",
+       "nome": "DM SCFI",
+       "taxa_am": 17.54,
+       "taxa_aa": 595.41,
+       "posicao": 44,
+       "cod_congl": "C0083467",
+       "sr": "S4"
+      },
+      {
        "cnpj8": "01858774",
        "nome": "BCO BV S.A.",
-       "taxa_am": 17.56,
-       "taxa_aa": 596.96,
-       "posicao": 43,
+       "taxa_am": 17.55,
+       "taxa_aa": 596.3,
+       "posicao": 45,
        "cod_congl": "C0080484",
        "sr": "S2"
       },
       {
        "cnpj8": "04184779",
        "nome": "BANCO BRADESCARD",
-       "taxa_am": 18.0,
-       "taxa_aa": 628.55,
-       "posicao": 44,
+       "taxa_am": 18.08,
+       "taxa_aa": 634.89,
+       "posicao": 46,
        "cod_congl": "C0080075",
        "sr": "S1"
       },
       {
-       "cnpj8": "37679449",
-       "nome": "MERCADO CRÉDITO SCFI S.A.",
-       "taxa_am": 18.01,
-       "taxa_aa": 629.16,
-       "posicao": 45,
-       "cod_congl": "C0084820",
-       "sr": "S3"
-      },
-      {
        "cnpj8": "92702067",
        "nome": "BCO DO ESTADO DO RS S.A.",
-       "taxa_am": 18.53,
-       "taxa_aa": 669.11,
-       "posicao": 46,
+       "taxa_am": 18.69,
+       "taxa_aa": 681.54,
+       "posicao": 47,
        "cod_congl": "C0080154",
        "sr": "S2"
       },
@@ -10036,46 +10047,37 @@
        "cnpj8": "04862600",
        "nome": "PORTOSEG S.A. CFI",
        "taxa_am": 18.73,
-       "taxa_aa": 684.65,
-       "posicao": 47,
+       "taxa_aa": 684.86,
+       "posicao": 48,
        "cod_congl": "C0080642",
        "sr": "S3"
       },
       {
        "cnpj8": "27098060",
        "nome": "BANCO DIGIO",
-       "taxa_am": 18.97,
-       "taxa_aa": 703.93,
-       "posicao": 48,
+       "taxa_am": 19.03,
+       "taxa_aa": 708.48,
+       "posicao": 49,
        "cod_congl": "C0080075",
        "sr": "S1"
       },
       {
-       "cnpj8": "08357240",
-       "nome": "BCO CSF S.A.",
-       "taxa_am": 19.27,
-       "taxa_aa": 728.43,
-       "posicao": 49,
-       "cod_congl": "C0081610",
-       "sr": "S3"
-      },
-      {
        "cnpj8": "36947229",
        "nome": "COBUCCIO S.A. SCFI",
-       "taxa_am": 19.33,
-       "taxa_aa": 733.77,
+       "taxa_am": 19.16,
+       "taxa_aa": 719.89,
        "posicao": 50,
        "cod_congl": "C0085173",
        "sr": "S4"
       },
       {
-       "cnpj8": "05192316",
-       "nome": "VIA CERTA FINANCIADORA S.A. - CFI",
-       "taxa_am": 19.49,
-       "taxa_aa": 747.26,
+       "cnpj8": "08357240",
+       "nome": "BCO CSF S.A.",
+       "taxa_am": 19.28,
+       "taxa_aa": 729.57,
        "posicao": 51,
-       "cod_congl": "C0080831",
-       "sr": "S4"
+       "cod_congl": "C0081610",
+       "sr": "S3"
       },
       {
        "cnpj8": "13009717",
@@ -10089,54 +10091,45 @@
       {
        "cnpj8": "09516419",
        "nome": "PICPAY BANK - BANCO MÚLTIPLO S.A",
-       "taxa_am": 19.52,
-       "taxa_aa": 749.52,
+       "taxa_am": 19.6,
+       "taxa_aa": 756.74,
        "posicao": 53,
        "cod_congl": "C0088022",
        "sr": "S3"
       },
       {
-       "cnpj8": "59285411",
-       "nome": "BANCO PAN",
-       "taxa_am": 19.54,
-       "taxa_aa": 751.71,
+       "cnpj8": "05192316",
+       "nome": "VIA CERTA FINANCIADORA S.A. - CFI",
+       "taxa_am": 19.62,
+       "taxa_aa": 758.32,
        "posicao": 54,
-       "cod_congl": "C0080336",
-       "sr": "S1"
+       "cod_congl": "C0080831",
+       "sr": "S4"
       },
       {
        "cnpj8": "09464032",
        "nome": "MIDWAY S.A. - SCFI",
        "taxa_am": 20.08,
-       "taxa_aa": 798.37,
+       "taxa_aa": 798.36,
        "posicao": 55,
        "cod_congl": "C0083553",
        "sr": "S4"
       },
       {
-       "cnpj8": "04814563",
-       "nome": "BCO AFINZ S.A. - BM",
-       "taxa_am": 20.13,
-       "taxa_aa": 802.99,
+       "cnpj8": "59285411",
+       "nome": "BANCO PAN",
+       "taxa_am": 20.48,
+       "taxa_aa": 834.99,
        "posicao": 56,
-       "cod_congl": "C0083539",
-       "sr": "S4"
-      },
-      {
-       "cnpj8": "91669747",
-       "nome": "DM SCFI",
-       "taxa_am": 20.76,
-       "taxa_aa": 862.23,
-       "posicao": 57,
-       "cod_congl": "C0083467",
-       "sr": "S4"
+       "cod_congl": "C0080336",
+       "sr": "S1"
       },
       {
        "cnpj8": "27351731",
        "nome": "REALIZE SCFI S.A.",
-       "taxa_am": 21.0,
-       "taxa_aa": 885.0,
-       "posicao": 58,
+       "taxa_am": 21.01,
+       "taxa_aa": 885.57,
+       "posicao": 57,
        "cod_congl": "C0084703",
        "sr": "S4"
       },
@@ -10144,25 +10137,34 @@
        "cnpj8": "11285104",
        "nome": "NEON FINANCEIRA - SCFI S.A.",
        "taxa_am": 21.05,
-       "taxa_aa": 889.43,
-       "posicao": 59,
+       "taxa_aa": 889.46,
+       "posicao": 58,
        "cod_congl": "C0085702",
        "sr": "S4"
       },
       {
        "cnpj8": "61033106",
        "nome": "BCO CREFISA S.A.",
-       "taxa_am": 21.35,
-       "taxa_aa": 919.23,
-       "posicao": 60,
+       "taxa_am": 21.13,
+       "taxa_aa": 897.27,
+       "posicao": 59,
        "cod_congl": "C0083632",
+       "sr": "S4"
+      },
+      {
+       "cnpj8": "04814563",
+       "nome": "BCO AFINZ S.A. - BM",
+       "taxa_am": 21.23,
+       "taxa_aa": 908.12,
+       "posicao": 60,
+       "cod_congl": "C0083539",
        "sr": "S4"
       },
       {
        "cnpj8": "37122487",
        "nome": "CALCRED S.A.",
-       "taxa_am": 21.51,
-       "taxa_aa": 935.94,
+       "taxa_am": 21.56,
+       "taxa_aa": 941.53,
        "posicao": 61,
        "cod_congl": "C0088170",
        "sr": "S4"
@@ -10170,8 +10172,8 @@
       {
        "cnpj8": "17351180",
        "nome": "BCO TRIANGULO S.A.",
-       "taxa_am": 22.05,
-       "taxa_aa": 992.25,
+       "taxa_am": 22.04,
+       "taxa_aa": 991.39,
        "posicao": 62,
        "cod_congl": "C0081438",
        "sr": "S4"
@@ -10180,7 +10182,7 @@
        "cnpj8": "43180355",
        "nome": "PEFISA S.A. - C.F.I.",
        "taxa_am": 24.99,
-       "taxa_aa": 1353.41,
+       "taxa_aa": 1354.14,
        "posicao": 63,
        "cod_congl": "C0080305",
        "sr": "S4"
@@ -10190,12 +10192,12 @@
     {
      "segmento": "PESSOA FÍSICA",
      "modalidade": "Cartão de crédito - parcelado - Prefixado",
-     "inicio": "2026-11-10",
-     "fim": "2026-11-16",
-     "n_inst": 61,
-     "mediana_aa": 170.94,
-     "p25_aa": 105.58,
-     "p75_aa": 252.31,
+     "inicio": "2026-11-12",
+     "fim": "2026-11-18",
+     "n_inst": 64,
+     "mediana_aa": 169.05,
+     "p25_aa": 116.99,
+     "p75_aa": 241.93,
      "min_aa": 1.79,
      "max_aa": 747.34,
      "moeda_estrangeira": false,
@@ -10845,19 +10847,19 @@
        "n": 59
       },
       {
-       "inicio": "2026-11-10",
-       "mediana_aa": 170.94,
-       "p25_aa": 105.58,
-       "p75_aa": 252.31,
-       "n": 61
+       "inicio": "2026-11-12",
+       "mediana_aa": 169.05,
+       "p25_aa": 116.99,
+       "p75_aa": 241.93,
+       "n": 64
       }
      ],
      "por_segmento": {
       "S1": {
        "n": 12,
-       "mediana_aa": 224.99,
-       "p25_aa": 179.12,
-       "p75_aa": 285.35,
+       "mediana_aa": 243.29,
+       "p25_aa": 183.25,
+       "p75_aa": 291.14,
        "serie": [
         {
          "inicio": "2025-02-17",
@@ -11497,19 +11499,19 @@
          "n": 12
         },
         {
-         "inicio": "2026-11-10",
-         "mediana_aa": 224.99,
-         "p25_aa": 179.12,
-         "p75_aa": 285.35,
+         "inicio": "2026-11-12",
+         "mediana_aa": 243.29,
+         "p25_aa": 183.25,
+         "p75_aa": 291.14,
          "n": 12
         }
        ]
       },
       "S2": {
        "n": 7,
-       "mediana_aa": 157.25,
-       "p25_aa": 142.43,
-       "p75_aa": 179.53,
+       "mediana_aa": 145.81,
+       "p25_aa": 144.52,
+       "p75_aa": 178.83,
        "serie": [
         {
          "inicio": "2025-02-17",
@@ -12149,19 +12151,19 @@
          "n": 7
         },
         {
-         "inicio": "2026-11-10",
-         "mediana_aa": 157.25,
-         "p25_aa": 142.43,
-         "p75_aa": 179.53,
+         "inicio": "2026-11-12",
+         "mediana_aa": 145.81,
+         "p25_aa": 144.52,
+         "p75_aa": 178.83,
          "n": 7
         }
        ]
       },
       "S3": {
        "n": 16,
-       "mediana_aa": 166.45,
-       "p25_aa": 51.57,
-       "p75_aa": 210.22,
+       "mediana_aa": 148.19,
+       "p25_aa": 47.28,
+       "p75_aa": 211.64,
        "serie": [
         {
          "inicio": "2025-02-14",
@@ -12808,19 +12810,19 @@
          "n": 14
         },
         {
-         "inicio": "2026-11-10",
-         "mediana_aa": 166.45,
-         "p25_aa": 51.57,
-         "p75_aa": 210.22,
+         "inicio": "2026-11-12",
+         "mediana_aa": 148.19,
+         "p25_aa": 47.28,
+         "p75_aa": 211.64,
          "n": 16
         }
        ]
       },
       "S4": {
-       "n": 22,
-       "mediana_aa": 152.03,
-       "p25_aa": 92.39,
-       "p75_aa": 378.43,
+       "n": 25,
+       "mediana_aa": 178.2,
+       "p25_aa": 104.73,
+       "p75_aa": 241.93,
        "serie": [
         {
          "inicio": "2025-02-14",
@@ -13467,11 +13469,11 @@
          "n": 22
         },
         {
-         "inicio": "2026-11-10",
-         "mediana_aa": 152.03,
-         "p25_aa": 92.39,
-         "p75_aa": 378.43,
-         "n": 22
+         "inicio": "2026-11-12",
+         "mediana_aa": 178.2,
+         "p25_aa": 104.73,
+         "p75_aa": 241.93,
+         "n": 25
         }
        ]
       }
@@ -13490,35 +13492,44 @@
        "cnpj8": "05351887",
        "nome": "ZEMA CFI S/A",
        "taxa_am": 1.12,
-       "taxa_aa": 14.27,
+       "taxa_aa": 14.26,
        "posicao": 2,
        "cod_congl": "C0083584",
        "sr": "S4"
       },
       {
+       "cnpj8": "61186680",
+       "nome": "BCO BMG S.A.",
+       "taxa_am": 2.65,
+       "taxa_aa": 36.83,
+       "posicao": 3,
+       "cod_congl": "C0080178",
+       "sr": "S3"
+      },
+      {
        "cnpj8": "10664513",
        "nome": "BCO AGIBANK S.A.",
-       "taxa_am": 2.74,
-       "taxa_aa": 38.38,
-       "posicao": 3,
+       "taxa_am": 2.78,
+       "taxa_aa": 39.01,
+       "posicao": 4,
        "cod_congl": "C0083694",
        "sr": "S3"
       },
       {
-       "cnpj8": "61186680",
-       "nome": "BCO BMG S.A.",
-       "taxa_am": 2.77,
-       "taxa_aa": 38.73,
-       "posicao": 4,
-       "cod_congl": "C0080178",
+       "cnpj8": "17184037",
+       "nome": "BCO MERCANTIL DO BRASIL S.A.",
+       "taxa_am": 2.97,
+       "taxa_aa": 42.04,
+       "posicao": 5,
+       "cod_congl": "C0080123",
        "sr": "S3"
       },
       {
        "cnpj8": "62232889",
        "nome": "BCO DAYCOVAL S.A",
-       "taxa_am": 3.27,
-       "taxa_aa": 47.16,
-       "posicao": 5,
+       "taxa_am": 3.28,
+       "taxa_aa": 47.28,
+       "posicao": 6,
        "cod_congl": "C0081744",
        "sr": "S3"
       },
@@ -13527,24 +13538,15 @@
        "nome": "BCO INDUSTRIAL DO BRASIL S.A.",
        "taxa_am": 3.5,
        "taxa_aa": 51.09,
-       "posicao": 6,
+       "posicao": 7,
        "cod_congl": "C0080477",
        "sr": "S4"
       },
       {
-       "cnpj8": "17184037",
-       "nome": "BCO MERCANTIL DO BRASIL S.A.",
-       "taxa_am": 3.53,
-       "taxa_aa": 51.57,
-       "posicao": 7,
-       "cod_congl": "C0080123",
-       "sr": "S3"
-      },
-      {
        "cnpj8": "45246410",
        "nome": "BANCO GENIAL",
-       "taxa_am": 4.04,
-       "taxa_aa": 60.85,
+       "taxa_am": 3.86,
+       "taxa_aa": 57.51,
        "posicao": 8,
        "cod_congl": "C0080941",
        "sr": "S4"
@@ -13552,8 +13554,8 @@
       {
        "cnpj8": "54403563",
        "nome": "BCO ARBI S.A.",
-       "taxa_am": 4.2,
-       "taxa_aa": 63.83,
+       "taxa_am": 4.17,
+       "taxa_aa": 63.24,
        "posicao": 9,
        "cod_congl": "C0081201",
        "sr": "S4"
@@ -13561,8 +13563,8 @@
       {
        "cnpj8": "30306294",
        "nome": "BANCO BTG PACTUAL S.A.",
-       "taxa_am": 4.99,
-       "taxa_aa": 79.3,
+       "taxa_am": 4.96,
+       "taxa_aa": 78.86,
        "posicao": 10,
        "cod_congl": "C0080336",
        "sr": "S1"
@@ -13570,8 +13572,8 @@
       {
        "cnpj8": "05192316",
        "nome": "VIA CERTA FINANCIADORA S.A. - CFI",
-       "taxa_am": 5.39,
-       "taxa_aa": 87.64,
+       "taxa_am": 5.07,
+       "taxa_aa": 80.94,
        "posicao": 11,
        "cod_congl": "C0080831",
        "sr": "S4"
@@ -13579,8 +13581,8 @@
       {
        "cnpj8": "00556603",
        "nome": "BANCO BARI S.A.",
-       "taxa_am": 5.6,
-       "taxa_aa": 92.39,
+       "taxa_am": 5.24,
+       "taxa_aa": 84.57,
        "posicao": 12,
        "cod_congl": "C0080893",
        "sr": "S4"
@@ -13588,189 +13590,198 @@
       {
        "cnpj8": "31872495",
        "nome": "BCO C6 S.A.",
-       "taxa_am": 5.75,
-       "taxa_aa": 95.52,
+       "taxa_am": 5.34,
+       "taxa_aa": 86.69,
        "posicao": 13,
        "cod_congl": "C0084844",
        "sr": "S3"
       },
       {
+       "cnpj8": "91669747",
+       "nome": "DM SCFI",
+       "taxa_am": 6.15,
+       "taxa_aa": 104.73,
+       "posicao": 14,
+       "cod_congl": "C0083467",
+       "sr": "S4"
+      },
+      {
        "cnpj8": "06040559",
        "nome": "KREDILIG S.A. - CFI",
-       "taxa_am": 6.06,
-       "taxa_aa": 102.57,
-       "posicao": 14,
+       "taxa_am": 6.17,
+       "taxa_aa": 105.12,
+       "posicao": 15,
        "cod_congl": "C0083498",
        "sr": "S5"
       },
       {
        "cnpj8": "00000208",
        "nome": "BRB - BCO DE BRASILIA S.A.",
-       "taxa_am": 6.16,
-       "taxa_aa": 104.85,
-       "posicao": 15,
+       "taxa_am": 6.46,
+       "taxa_aa": 112.05,
+       "posicao": 16,
        "cod_congl": "C0080288",
        "sr": "S3"
       },
       {
-       "cnpj8": "91669747",
-       "nome": "DM SCFI",
-       "taxa_am": 6.19,
-       "taxa_aa": 105.58,
-       "posicao": 16,
-       "cod_congl": "C0083467",
-       "sr": "S4"
-      },
-      {
-       "cnpj8": "37229413",
-       "nome": "SCFI EFÍ S.A.",
-       "taxa_am": 6.81,
-       "taxa_aa": 120.44,
-       "posicao": 17,
-       "cod_congl": "C0084978",
-       "sr": "S5"
-      },
-      {
        "cnpj8": "07512441",
        "nome": "HS FINANCEIRA",
-       "taxa_am": 6.95,
-       "taxa_aa": 124.02,
-       "posicao": 18,
+       "taxa_am": 6.67,
+       "taxa_aa": 116.99,
+       "posicao": 17,
        "cod_congl": "C0083522",
        "sr": "S4"
       },
       {
        "cnpj8": "33264668",
        "nome": "BCO XP S.A.",
-       "taxa_am": 7.13,
-       "taxa_aa": 128.62,
-       "posicao": 19,
+       "taxa_am": 6.68,
+       "taxa_aa": 117.35,
+       "posicao": 18,
        "cod_congl": "C0082475",
        "sr": "S2"
       },
       {
+       "cnpj8": "37229413",
+       "nome": "SCFI EFÍ S.A.",
+       "taxa_am": 6.79,
+       "taxa_aa": 119.89,
+       "posicao": 19,
+       "cod_congl": "C0084978",
+       "sr": "S5"
+      },
+      {
+       "cnpj8": "09516419",
+       "nome": "PICPAY BANK - BANCO MÚLTIPLO S.A",
+       "taxa_am": 7.16,
+       "taxa_aa": 129.27,
+       "posicao": 20,
+       "cod_congl": "C0088022",
+       "sr": "S3"
+      },
+      {
        "cnpj8": "44431743",
        "nome": "RP FINANCEIRA",
-       "taxa_am": 7.23,
-       "taxa_aa": 131.2,
-       "posicao": 20,
+       "taxa_am": 7.25,
+       "taxa_aa": 131.65,
+       "posicao": 21,
        "cod_congl": "C0085898",
        "sr": "S4"
       },
       {
        "cnpj8": "07631026",
        "nome": "GOLCRED S/A - CFI",
-       "taxa_am": 7.23,
-       "taxa_aa": 131.22,
-       "posicao": 21,
+       "taxa_am": 7.35,
+       "taxa_aa": 134.28,
+       "posicao": 22,
        "cod_congl": "C0080965",
        "sr": "S5"
       },
       {
-       "cnpj8": "68900810",
-       "nome": "BCO RENDIMENTO S.A.",
-       "taxa_am": 7.45,
-       "taxa_aa": 136.88,
-       "posicao": 22,
-       "cod_congl": "C0080659",
-       "sr": "S4"
-      },
-      {
        "cnpj8": "07237373",
        "nome": "BCO DO NORDESTE DO BRASIL S.A.",
-       "taxa_am": 7.47,
-       "taxa_aa": 137.49,
+       "taxa_am": 7.48,
+       "taxa_aa": 137.6,
        "posicao": 23,
        "cod_congl": "C0081593",
        "sr": "S2"
       },
       {
+       "cnpj8": "48703388",
+       "nome": "ASA SCFI S.A.",
+       "taxa_am": 7.5,
+       "taxa_aa": 138.28,
+       "posicao": 24,
+       "cod_congl": "C0086608",
+       "sr": "S5"
+      },
+      {
+       "cnpj8": "68900810",
+       "nome": "BCO RENDIMENTO S.A.",
+       "taxa_am": 7.52,
+       "taxa_aa": 138.7,
+       "posicao": 25,
+       "cod_congl": "C0080659",
+       "sr": "S4"
+      },
+      {
        "cnpj8": "02038232",
        "nome": "BANCO SICOOB S.A.",
-       "taxa_am": 7.66,
-       "taxa_aa": 142.43,
-       "posicao": 24,
+       "taxa_am": 7.74,
+       "taxa_aa": 144.52,
+       "posicao": 26,
        "cod_congl": "C0080879",
        "sr": "S2"
       },
       {
-       "cnpj8": "48703388",
-       "nome": "ASA SCFI S.A.",
-       "taxa_am": 7.67,
-       "taxa_aa": 142.84,
-       "posicao": 25,
-       "cod_congl": "C0086608",
-       "sr": "S5"
+       "cnpj8": "92702067",
+       "nome": "BCO DO ESTADO DO RS S.A.",
+       "taxa_am": 7.78,
+       "taxa_aa": 145.81,
+       "posicao": 27,
+       "cod_congl": "C0080154",
+       "sr": "S2"
+      },
+      {
+       "cnpj8": "04862600",
+       "nome": "PORTOSEG S.A. CFI",
+       "taxa_am": 7.87,
+       "taxa_aa": 148.19,
+       "posicao": 28,
+       "cod_congl": "C0080642",
+       "sr": "S3"
+      },
+      {
+       "cnpj8": "36947229",
+       "nome": "COBUCCIO S.A. SCFI",
+       "taxa_am": 7.97,
+       "taxa_aa": 151.04,
+       "posicao": 29,
+       "cod_congl": "C0085173",
+       "sr": "S4"
       },
       {
        "cnpj8": "09313766",
        "nome": "CARUANA SCFI",
        "taxa_am": 8.01,
        "taxa_aa": 152.03,
-       "posicao": 26,
+       "posicao": 30,
        "cod_congl": "C0083591",
        "sr": "S4"
       },
       {
-       "cnpj8": "04862600",
-       "nome": "PORTOSEG S.A. CFI",
-       "taxa_am": 8.03,
-       "taxa_aa": 152.57,
-       "posicao": 27,
-       "cod_congl": "C0080642",
-       "sr": "S3"
-      },
-      {
-       "cnpj8": "92702067",
-       "nome": "BCO DO ESTADO DO RS S.A.",
-       "taxa_am": 8.19,
-       "taxa_aa": 157.25,
-       "posicao": 28,
-       "cod_congl": "C0080154",
-       "sr": "S2"
+       "cnpj8": "00000000",
+       "nome": "BCO DO BRASIL S.A.",
+       "taxa_am": 8.23,
+       "taxa_aa": 158.46,
+       "posicao": 31,
+       "cod_congl": "C0080329",
+       "sr": "S1"
       },
       {
        "cnpj8": "62237425",
        "nome": "BCO STELLANTIS S.A.",
        "taxa_am": 8.51,
        "taxa_aa": 166.45,
-       "posicao": 29,
+       "posicao": 32,
        "cod_congl": "C0087298",
        "sr": "S3"
       },
       {
-       "cnpj8": "00000000",
-       "nome": "BCO DO BRASIL S.A.",
-       "taxa_am": 8.59,
-       "taxa_aa": 168.76,
-       "posicao": 30,
-       "cod_congl": "C0080329",
-       "sr": "S1"
-      },
-      {
        "cnpj8": "00360305",
        "nome": "CAIXA ECONOMICA FEDERAL",
-       "taxa_am": 8.66,
-       "taxa_aa": 170.94,
-       "posicao": 31,
+       "taxa_am": 8.6,
+       "taxa_aa": 169.05,
+       "posicao": 33,
        "cod_congl": "C0080738",
        "sr": "S1"
       },
       {
-       "cnpj8": "09516419",
-       "nome": "PICPAY BANK - BANCO MÚLTIPLO S.A",
-       "taxa_am": 8.72,
-       "taxa_aa": 172.64,
-       "posicao": 32,
-       "cod_congl": "C0088022",
-       "sr": "S3"
-      },
-      {
        "cnpj8": "04913711",
        "nome": "BCO DO EST. DO PA S.A.",
-       "taxa_am": 8.84,
-       "taxa_aa": 176.48,
-       "posicao": 33,
+       "taxa_am": 8.71,
+       "taxa_aa": 172.34,
+       "posicao": 34,
        "cod_congl": "C0081586",
        "sr": "S3"
       },
@@ -13779,214 +13790,232 @@
        "nome": "GAZINCRED S.A. SCFI",
        "taxa_am": 8.9,
        "taxa_aa": 178.2,
-       "posicao": 34,
+       "posicao": 35,
        "cod_congl": "C0080824",
        "sr": "S4"
       },
       {
-       "cnpj8": "60746948",
-       "nome": "BCO BRADESCO S.A.",
-       "taxa_am": 8.93,
-       "taxa_aa": 179.12,
-       "posicao": 35,
-       "cod_congl": "C0080075",
-       "sr": "S1"
-      },
-      {
        "cnpj8": "30680829",
        "nome": "NU FINANCEIRA S.A. CFI",
-       "taxa_am": 8.94,
-       "taxa_aa": 179.53,
+       "taxa_am": 8.92,
+       "taxa_aa": 178.83,
        "posicao": 36,
        "cod_congl": "C0084693",
        "sr": "S2"
       },
       {
-       "cnpj8": "58160789",
-       "nome": "BCO SAFRA S.A.",
-       "taxa_am": 9.01,
-       "taxa_aa": 181.63,
+       "cnpj8": "60746948",
+       "nome": "BCO BRADESCO S.A.",
+       "taxa_am": 9.06,
+       "taxa_aa": 183.25,
        "posicao": 37,
-       "cod_congl": "C0080109",
-       "sr": "S2"
-      },
-      {
-       "cnpj8": "04184779",
-       "nome": "BANCO BRADESCARD",
-       "taxa_am": 9.71,
-       "taxa_aa": 204.08,
-       "posicao": 38,
        "cod_congl": "C0080075",
        "sr": "S1"
       },
       {
-       "cnpj8": "28127603",
-       "nome": "BCO BANESTES S.A.",
-       "taxa_am": 9.89,
-       "taxa_aa": 210.22,
+       "cnpj8": "58160789",
+       "nome": "BCO SAFRA S.A.",
+       "taxa_am": 9.08,
+       "taxa_aa": 183.75,
+       "posicao": 38,
+       "cod_congl": "C0080109",
+       "sr": "S2"
+      },
+      {
+       "cnpj8": "90400888",
+       "nome": "BCO SANTANDER (BRASIL) S.A.",
+       "taxa_am": 9.55,
+       "taxa_aa": 198.69,
        "posicao": 39,
-       "cod_congl": "C0080147",
-       "sr": "S3"
-      },
-      {
-       "cnpj8": "11285104",
-       "nome": "NEON FINANCEIRA - SCFI S.A.",
-       "taxa_am": 9.91,
-       "taxa_aa": 210.85,
-       "posicao": 40,
-       "cod_congl": "C0085702",
-       "sr": "S4"
-      },
-      {
-       "cnpj8": "60872504",
-       "nome": "ITAÚ UNIBANCO HOLDING S.A.",
-       "taxa_am": 9.93,
-       "taxa_aa": 211.41,
-       "posicao": 41,
-       "cod_congl": "C0080099",
+       "cod_congl": "C0080185",
        "sr": "S1"
       },
       {
        "cnpj8": "17351180",
        "nome": "BCO TRIANGULO S.A.",
-       "taxa_am": 10.04,
-       "taxa_aa": 215.29,
-       "posicao": 42,
+       "taxa_am": 9.62,
+       "taxa_aa": 200.95,
+       "posicao": 40,
        "cod_congl": "C0081438",
        "sr": "S4"
       },
       {
+       "cnpj8": "11285104",
+       "nome": "NEON FINANCEIRA - SCFI S.A.",
+       "taxa_am": 9.9,
+       "taxa_aa": 210.56,
+       "posicao": 41,
+       "cod_congl": "C0085702",
+       "sr": "S4"
+      },
+      {
+       "cnpj8": "28127603",
+       "nome": "BCO BANESTES S.A.",
+       "taxa_am": 9.94,
+       "taxa_aa": 211.64,
+       "posicao": 42,
+       "cod_congl": "C0080147",
+       "sr": "S3"
+      },
+      {
+       "cnpj8": "74828799",
+       "nome": "NOVO BCO CONTINENTAL S.A. - BM",
+       "taxa_am": 10.09,
+       "taxa_aa": 217.0,
+       "posicao": 43,
+       "cod_congl": "C0081768",
+       "sr": "S4"
+      },
+      {
+       "cnpj8": "05503849",
+       "nome": "CLOUDWALK FINANCEIRA S.A. CFI",
+       "taxa_am": 10.1,
+       "taxa_aa": 217.19,
+       "posicao": 44,
+       "cod_congl": "C0086581",
+       "sr": "S4"
+      },
+      {
+       "cnpj8": "60872504",
+       "nome": "ITAÚ UNIBANCO HOLDING S.A.",
+       "taxa_am": 10.1,
+       "taxa_aa": 217.27,
+       "posicao": 45,
+       "cod_congl": "C0080099",
+       "sr": "S1"
+      },
+      {
        "cnpj8": "04814563",
        "nome": "BCO AFINZ S.A. - BM",
-       "taxa_am": 10.19,
-       "taxa_aa": 220.32,
-       "posicao": 43,
+       "taxa_am": 10.29,
+       "taxa_aa": 223.84,
+       "posicao": 46,
        "cod_congl": "C0083539",
        "sr": "S4"
       },
       {
-       "cnpj8": "90400888",
-       "nome": "BCO SANTANDER (BRASIL) S.A.",
-       "taxa_am": 10.32,
-       "taxa_aa": 224.99,
-       "posicao": 44,
-       "cod_congl": "C0080185",
-       "sr": "S1"
-      },
-      {
        "cnpj8": "00416968",
        "nome": "BANCO INTER",
-       "taxa_am": 10.72,
-       "taxa_aa": 239.54,
-       "posicao": 45,
+       "taxa_am": 10.59,
+       "taxa_aa": 234.56,
+       "posicao": 47,
        "cod_congl": "C0080996",
        "sr": "S3"
       },
       {
        "cnpj8": "61033106",
        "nome": "BCO CREFISA S.A.",
-       "taxa_am": 11.07,
-       "taxa_aa": 252.31,
-       "posicao": 46,
+       "taxa_am": 10.79,
+       "taxa_aa": 241.93,
+       "posicao": 48,
        "cod_congl": "C0083632",
        "sr": "S4"
       },
       {
+       "cnpj8": "04184779",
+       "nome": "BANCO BRADESCARD",
+       "taxa_am": 10.83,
+       "taxa_aa": 243.29,
+       "posicao": 49,
+       "cod_congl": "C0080075",
+       "sr": "S1"
+      },
+      {
        "cnpj8": "08357240",
        "nome": "BCO CSF S.A.",
-       "taxa_am": 11.15,
-       "taxa_aa": 255.61,
-       "posicao": 47,
+       "taxa_am": 11.16,
+       "taxa_aa": 255.95,
+       "posicao": 50,
        "cod_congl": "C0081610",
        "sr": "S3"
       },
       {
        "cnpj8": "59285411",
        "nome": "BANCO PAN",
-       "taxa_am": 11.46,
-       "taxa_aa": 267.78,
-       "posicao": 48,
+       "taxa_am": 11.63,
+       "taxa_aa": 274.27,
+       "posicao": 51,
        "cod_congl": "C0080336",
        "sr": "S1"
       },
       {
        "cnpj8": "01858774",
        "nome": "BCO BV S.A.",
-       "taxa_am": 11.71,
-       "taxa_aa": 277.52,
-       "posicao": 49,
+       "taxa_am": 11.69,
+       "taxa_aa": 276.76,
+       "posicao": 52,
        "cod_congl": "C0080484",
        "sr": "S2"
       },
       {
-       "cnpj8": "06881898",
-       "nome": "FIN. ITAU CBD CFI",
-       "taxa_am": 11.9,
-       "taxa_aa": 285.35,
-       "posicao": 50,
-       "cod_congl": "C0080099",
-       "sr": "S1"
-      },
-      {
        "cnpj8": "60889128",
        "nome": "BCO SOFISA S.A.",
-       "taxa_am": 11.95,
-       "taxa_aa": 287.48,
-       "posicao": 51,
+       "taxa_am": 11.75,
+       "taxa_aa": 279.41,
+       "posicao": 53,
        "cod_congl": "C0080271",
        "sr": "S3"
       },
       {
-       "cnpj8": "61182408",
-       "nome": "BANCO INVESTCRED UNIBANCO S.A.",
-       "taxa_am": 12.09,
-       "taxa_aa": 293.18,
-       "posicao": 52,
+       "cnpj8": "06881898",
+       "nome": "FIN. ITAU CBD CFI",
+       "taxa_am": 12.04,
+       "taxa_aa": 291.14,
+       "posicao": 54,
        "cod_congl": "C0080099",
        "sr": "S1"
       },
       {
        "cnpj8": "02206577",
        "nome": "LUIZACRED S.A. SCFI",
-       "taxa_am": 12.16,
-       "taxa_aa": 296.37,
-       "posicao": 53,
+       "taxa_am": 12.38,
+       "taxa_aa": 305.84,
+       "posicao": 55,
+       "cod_congl": "C0080099",
+       "sr": "S1"
+      },
+      {
+       "cnpj8": "61182408",
+       "nome": "BANCO INVESTCRED UNIBANCO S.A.",
+       "taxa_am": 12.44,
+       "taxa_aa": 308.57,
+       "posicao": 56,
        "cod_congl": "C0080099",
        "sr": "S1"
       },
       {
        "cnpj8": "27098060",
        "nome": "BANCO DIGIO",
-       "taxa_am": 13.19,
-       "taxa_aa": 342.16,
-       "posicao": 54,
+       "taxa_am": 12.66,
+       "taxa_aa": 318.21,
+       "posicao": 57,
        "cod_congl": "C0080075",
        "sr": "S1"
       },
       {
-       "cnpj8": "43180355",
-       "nome": "PEFISA S.A. - C.F.I.",
-       "taxa_am": 13.93,
-       "taxa_aa": 378.43,
-       "posicao": 55,
-       "cod_congl": "C0080305",
+       "cnpj8": "37122487",
+       "nome": "CALCRED S.A.",
+       "taxa_am": 13.21,
+       "taxa_aa": 343.1,
+       "posicao": 58,
+       "cod_congl": "C0088170",
        "sr": "S4"
       },
       {
-       "cnpj8": "37122487",
-       "nome": "CALCRED S.A.",
-       "taxa_am": 14.34,
-       "taxa_aa": 399.38,
-       "posicao": 56,
-       "cod_congl": "C0088170",
+       "cnpj8": "43180355",
+       "nome": "PEFISA S.A. - C.F.I.",
+       "taxa_am": 13.99,
+       "taxa_aa": 381.41,
+       "posicao": 59,
+       "cod_congl": "C0080305",
        "sr": "S4"
       },
       {
        "cnpj8": "09464032",
        "nome": "MIDWAY S.A. - SCFI",
-       "taxa_am": 15.44,
-       "taxa_aa": 460.12,
-       "posicao": 57,
+       "taxa_am": 15.42,
+       "taxa_aa": 459.1,
+       "posicao": 60,
        "cod_congl": "C0083553",
        "sr": "S4"
       },
@@ -13994,17 +14023,17 @@
        "cnpj8": "37679449",
        "nome": "MERCADO CRÉDITO SCFI S.A.",
        "taxa_am": 15.45,
-       "taxa_aa": 460.46,
-       "posicao": 58,
+       "taxa_aa": 460.52,
+       "posicao": 61,
        "cod_congl": "C0084820",
        "sr": "S3"
       },
       {
        "cnpj8": "27351731",
        "nome": "REALIZE SCFI S.A.",
-       "taxa_am": 15.87,
-       "taxa_aa": 485.45,
-       "posicao": 59,
+       "taxa_am": 15.88,
+       "taxa_aa": 486.27,
+       "posicao": 62,
        "cod_congl": "C0084703",
        "sr": "S4"
       },
@@ -14012,8 +14041,8 @@
        "cnpj8": "11970623",
        "nome": "BCO SENFF S.A.",
        "taxa_am": 15.91,
-       "taxa_aa": 488.2,
-       "posicao": 60,
+       "taxa_aa": 488.1,
+       "posicao": 63,
        "cod_congl": "C0083670",
        "sr": "S4"
       },
@@ -14022,7 +14051,7 @@
        "nome": "BCO DO EST. DE SE S.A.",
        "taxa_am": 19.49,
        "taxa_aa": 747.34,
-       "posicao": 61,
+       "posicao": 64,
        "cod_congl": "C0081634",
        "sr": "S4"
       }

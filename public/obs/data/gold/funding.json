@@ -1692,9 +1692,9 @@
    }
   ],
   "poupanca_sbpe": {
-   "mes": "2026-10",
-   "valor": 1010036000.0,
-   "var_12m_pct": 0.32
+   "mes": "2026-11",
+   "valor": 1004828000.0,
+   "var_12m_pct": -0.55
   },
   "nota": "Saldos em poder do público (M4 e componentes), fim de período. Letras financeiras e depósitos a prazo aqui excluem o que está com outras instituições financeiras; por isso não fecham com o IF.data."
  },
@@ -4109,16 +4109,17 @@
  },
  "fundos": {
   "mes": "2026-07",
-  "mes_parcial_excluido": "2026-10",
+  "mes_parcial_excluido": "2026-11",
   "meses_parciais": [
    "2026-08",
    "2026-09",
-   "2026-10"
+   "2026-10",
+   "2026-11"
   ],
   "sigilo": {
-   "mes": "2026-10",
-   "valor": 527399099668.0,
-   "liberacao_ate": "2027-04-29"
+   "mes": "2026-11",
+   "valor": 18619829076.0,
+   "liberacao_ate": "2027-02-28"
   },
   "cobertura": {
    "classes_com_papel_bancario": 3136,
@@ -5212,6 +5213,18 @@
     "parcial": true,
     "sob_sigilo": 527399099668.0,
     "sigilo_ate": "2027-04-29"
+   },
+   {
+    "mes": "2026-11",
+    "valor": 651352720.6700001,
+    "n_emissores": 20,
+    "lf": 70618646.86,
+    "cdb": 579188063.46,
+    "ligado_share": 88.55,
+    "n_classes": 8,
+    "parcial": true,
+    "sob_sigilo": 18619829076.0,
+    "sigilo_ate": "2027-02-28"
    }
   ],
   "nota": "Posições diretas das classes de fundos (a classe que compra a cota de outra classe aparece como cota, não como papel, então não há dupla contagem do título). 'Ligado' é a marcação da própria classe de que o emissor é ligado ao gestor. A razão CDA ÷ LF do IF.data cruza um mês com um trimestre e é indicativa."
