@@ -1,8 +1,41 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-03T12:29:18+00:00",
+ "gerado_em": "2026-12-04T19:24:57+00:00",
  "titulo": "Sob regime de resolução do BCB",
  "vigentes": [
+  {
+   "cnpj": "11581339000145",
+   "cnpj8": "11581339",
+   "nome": "BMP SOCIEDADE DE CRÉDITO AO MICROEMPREENDEDOR E A EMPRESA DE PEQUENO PORTE LTDA.",
+   "tipo": "LIQUIDAÇÃO EXTRAJUDICIAL",
+   "inicio": "04/12/2026",
+   "inicio_iso": "2026-12-04",
+   "responsavel": "JOSE EDUARDO VICTORIA",
+   "municipio": "São Paulo",
+   "uf": "SP"
+  },
+  {
+   "cnpj": "34337707000100",
+   "cnpj8": "34337707",
+   "nome": "BMP SOCIEDADE DE CRÉDITO DIRETO S.A",
+   "tipo": "LIQUIDAÇÃO EXTRAJUDICIAL",
+   "inicio": "04/12/2026",
+   "inicio_iso": "2026-12-04",
+   "responsavel": "JOSE EDUARDO VICTORIA",
+   "municipio": "São Paulo",
+   "uf": "SP"
+  },
+  {
+   "cnpj": "12473687000161",
+   "cnpj8": "12473687",
+   "nome": "CONTA PRONTA INSTITUICAO DE PAGAMENTO LTDA",
+   "tipo": "LIQUIDAÇÃO EXTRAJUDICIAL",
+   "inicio": "04/12/2026",
+   "inicio_iso": "2026-12-04",
+   "responsavel": "CONVERSE ADMINISTRACAO DE FALENCIAS E EMPRESAS EM RECUPERACAO LTDA",
+   "municipio": "Barueri",
+   "uf": "SP"
+  },
   {
    "cnpj": "61550836000154",
    "cnpj8": "61550836",
