@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-04T19:25:28+00:00",
+ "gerado_em": "2026-12-05T19:18:11+00:00",
  "fonte": "BCB SCR.data v2 (dados abertos) — agregados públicos protegidos pelo BCB",
  "data_base": "2026-10",
  "data_base_anterior": "2026-09",
@@ -367,12 +367,12 @@
   },
   {
    "p": "2026-08",
-   "saldo": 7718921803189,
-   "inad": 5.02,
+   "saldo": 7721021042453,
+   "inad": 5.01,
    "atraso15_90": 0.99,
-   "ap": 8.59,
-   "pf": 4776624090081,
-   "pj": 2942297713109
+   "ap": 8.58,
+   "pf": 4778835504353,
+   "pj": 2942185538100
   },
   {
    "p": "2026-09",
@@ -438,7 +438,7 @@
    "cresc12": 5.15,
    "d_inad_3m": 0.44,
    "d_inad_12m": 1.25,
-   "z_inad": 2.0,
+   "z_inad": 2.01,
    "prod_dominante": "Imobiliário",
    "renda_dominante": "Mais de 1 a 2 salários mínimos"
   },
@@ -990,7 +990,7 @@
    "cresc12": -3.32,
    "d_inad_3m": 0.29,
    "d_inad_12m": 0.78,
-   "z_inad": 1.71,
+   "z_inad": 1.73,
    "prod_dominante": "Imobiliário",
    "renda_dominante": "Mais de 1 a 2 salários mínimos"
   },

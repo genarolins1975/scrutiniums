@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-04T19:24:57+00:00",
+ "gerado_em": "2026-12-05T19:17:50+00:00",
  "titulo": "Quem banca a folha dos servidores",
  "leiloes": [
   {
@@ -132,7 +132,7 @@
  "pncp": {
   "disponivel": true,
   "total_contratos_if": 321,
-  "total_editais": 1225,
+  "total_editais": 1227,
   "backfill_completo": false,
   "ranking": [
    {
@@ -1153,6 +1153,24 @@
   ],
   "editais_recentes": [
    {
+    "ente": "MUNICIPIO DE ITAPOLIS",
+    "municipio": "Itápolis",
+    "uf": "SP",
+    "modalidade": "Pregão - Eletrônico",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-02",
+    "url": "https://pncp.gov.br/compras/49979255000137/2026/123"
+   },
+   {
+    "ente": "MUNICIPIO DE SANTAREM",
+    "municipio": "Santarém",
+    "uf": "PA",
+    "modalidade": "Inexigibilidade",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-02",
+    "url": "https://pncp.gov.br/compras/05182233000176/2026/245"
+   },
+   {
     "ente": "INSTITUTO DE PREVIDENCIA E ASSIST DOS SERV MUNICIPAIS",
     "municipio": "Novo Hamburgo",
     "uf": "RS",
@@ -1241,24 +1259,6 @@
     "situacao": "Divulgada no PNCP",
     "publicacao": "2026-11-30",
     "url": "https://pncp.gov.br/compras/26042556000134/2026/7"
-   },
-   {
-    "ente": "MUNICIPIO DE NOVA ERECHIM",
-    "municipio": "Nova Erechim",
-    "uf": "SC",
-    "modalidade": "Pregão - Eletrônico",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-11-30",
-    "url": "https://pncp.gov.br/compras/83021840000168/2026/275"
-   },
-   {
-    "ente": "MUNICIPIO DE NOVA ERECHIM",
-    "municipio": "Nova Erechim",
-    "uf": "SC",
-    "modalidade": "Pregão - Eletrônico",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-11-30",
-    "url": "https://pncp.gov.br/compras/83021840000168/2026/274"
    }
   ],
   "criterio_if": "Heurística declarada sobre a razão social do fornecedor (denominações do sistema financeiro + marcas bancárias); contratos de software/assessoria de folha ficam fora pelo objeto. Contagem por CNPJ-raiz do fornecedor, como registrado pelo próprio ente no PNCP.",

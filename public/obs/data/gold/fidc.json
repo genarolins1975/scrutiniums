@@ -6,7 +6,8 @@
  "mes_12m": "2025-08",
  "meses_parciais": [
   "2026-09",
-  "2026-10"
+  "2026-10",
+  "2026-11"
  ],
  "fonte": {
   "nome": "CVM — informes mensais de FIDC (dados abertos)",
@@ -15,7 +16,7 @@
   "licenca": "dados abertos da CVM",
   "nivel": "A — informe regulatório mensal dos administradores à CVM"
  },
- "gerado_em": "2026-12-04T19:25:42+00:00",
+ "gerado_em": "2026-12-05T19:18:21+00:00",
  "sistema": {
   "n_fundos": 4220,
   "carteira": 989274138607.0507,
@@ -692,6 +693,19 @@
    "senior_pct": 66.82,
    "financeiro_pct": 32.32,
    "comercial_pct": 26.3
+  },
+  {
+   "mes": "2026-11",
+   "n_fundos": 1227,
+   "carteira": 182296638715.65976,
+   "inad_pct": 7.27,
+   "parcelas_inad_pct": 5.94,
+   "a_vencer_pct": 71.57,
+   "parcial": true,
+   "subordinacao_pct": 45.0,
+   "senior_pct": 55.0,
+   "financeiro_pct": 53.99,
+   "comercial_pct": 25.55
   }
  ],
  "sintese": "Em 2026-08, 4.220 FIDCs somavam R$ 989 bilhões em carteira, com 5,76% em créditos inadimplentes. Entre os 3.260 fundos que abrem o lastro (83% da carteira), o maior segmento é financeiro (43%), puxado por outros financeiros e crédito corporativo. Entre os fundos com duas ou mais classes, a subordinação é de 37% do PL (mezanino e subordinada), abaixo de um ano antes em 0,9 p.p.; 47% do PL está em fundos de classe única, sem subordinação. Nos fundos que informam prazos, 56% dos direitos creditórios vencem em até 180 dias e 43% das parcelas inadimplentes têm mais de 90 dias de atraso.",

@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-04T19:25:39+00:00",
+ "gerado_em": "2026-12-05T19:18:19+00:00",
  "fontes": {
   "sgs": {
    "nome": "BCB — Estatísticas de crédito ampliado ao setor não financeiro (SGS)",
@@ -10517,7 +10517,7 @@
    "n_lideres": 34
   },
   "coleta": {
-   "em": "2026-12-04T18:07:40+00:00",
+   "em": "2026-12-05T18:02:56+00:00",
    "ofertas_regime_anterior": 45702,
    "ofertas_res160": 15409
   },
@@ -12759,7 +12759,8 @@
   "mes": "2026-08",
   "meses_parciais": [
    "2026-09",
-   "2026-10"
+   "2026-10",
+   "2026-11"
   ],
   "kpis": {
    "n_fundos": 4220,
@@ -12964,6 +12965,15 @@
     "inad_pct": 2.17,
     "parcelas_inad_pct": 1.59,
     "a_vencer_pct": 46.53,
+    "parcial": true
+   },
+   {
+    "mes": "2026-11",
+    "n_fundos": 1227,
+    "carteira": 182296638715.65976,
+    "inad_pct": 7.27,
+    "parcelas_inad_pct": 5.94,
+    "a_vencer_pct": 71.57,
     "parcial": true
    }
   ],

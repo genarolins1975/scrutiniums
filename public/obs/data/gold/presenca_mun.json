@@ -1,10 +1,10 @@
 {
- "gerado_em": "2026-12-04T19:25:44+00:00",
+ "gerado_em": "2026-12-05T19:18:23+00:00",
  "titulo": "Presença bancária física por município",
  "aviso": "Mapa de presença FÍSICA. Canais digitais não entram, e a ausência de ponto não equivale a ausência de acesso — assim como a presença de um correspondente não equivale à de uma agência.",
  "posicao": {
-  "dependencias": "26/11/2026",
-  "correspondentes": "26/11/2026"
+  "dependencias": "03/12/2026",
+  "correspondentes": "03/12/2026"
  },
  "fontes": [
   {
@@ -54,8 +54,8 @@
  ],
  "totais": {
   "municipios": 5571,
-  "agencia": 2882,
-  "posto": 2309,
+  "agencia": 2881,
+  "posto": 2310,
   "correspondente": 380,
   "nenhum": 0
  },
@@ -68,9 +68,9 @@
    "correspondente": 2,
    "nenhum": 0,
    "agencia_qtd": 46,
-   "posto_qtd": 49,
+   "posto_qtd": 48,
    "pae_qtd": 79,
-   "corresp_qtd": 636
+   "corresp_qtd": 639
   },
   {
    "uf": "AL",
@@ -79,10 +79,10 @@
    "posto": 58,
    "correspondente": 7,
    "nenhum": 0,
-   "agencia_qtd": 137,
-   "posto_qtd": 153,
+   "agencia_qtd": 136,
+   "posto_qtd": 154,
    "pae_qtd": 264,
-   "corresp_qtd": 3069
+   "corresp_qtd": 3065
   },
   {
    "uf": "AM",
@@ -92,9 +92,9 @@
    "correspondente": 0,
    "nenhum": 0,
    "agencia_qtd": 175,
-   "posto_qtd": 229,
+   "posto_qtd": 227,
    "pae_qtd": 284,
-   "corresp_qtd": 2377
+   "corresp_qtd": 2373
   },
   {
    "uf": "AP",
@@ -115,10 +115,10 @@
    "posto": 210,
    "correspondente": 5,
    "nenhum": 0,
-   "agencia_qtd": 728,
-   "posto_qtd": 893,
-   "pae_qtd": 1239,
-   "corresp_qtd": 14434
+   "agencia_qtd": 725,
+   "posto_qtd": 890,
+   "pae_qtd": 1238,
+   "corresp_qtd": 14431
   },
   {
    "uf": "CE",
@@ -128,9 +128,9 @@
    "correspondente": 1,
    "nenhum": 0,
    "agencia_qtd": 373,
-   "posto_qtd": 432,
-   "pae_qtd": 549,
-   "corresp_qtd": 8684
+   "posto_qtd": 431,
+   "pae_qtd": 547,
+   "corresp_qtd": 8687
   },
   {
    "uf": "DF",
@@ -139,10 +139,10 @@
    "posto": 0,
    "correspondente": 0,
    "nenhum": 0,
-   "agencia_qtd": 211,
-   "posto_qtd": 424,
+   "agencia_qtd": 210,
+   "posto_qtd": 423,
    "pae_qtd": 458,
-   "corresp_qtd": 2748
+   "corresp_qtd": 2751
   },
   {
    "uf": "ES",
@@ -152,9 +152,9 @@
    "correspondente": 0,
    "nenhum": 0,
    "agencia_qtd": 291,
-   "posto_qtd": 499,
-   "pae_qtd": 729,
-   "corresp_qtd": 4797
+   "posto_qtd": 497,
+   "pae_qtd": 731,
+   "corresp_qtd": 4801
   },
   {
    "uf": "GO",
@@ -164,9 +164,9 @@
    "correspondente": 19,
    "nenhum": 0,
    "agencia_qtd": 456,
-   "posto_qtd": 754,
+   "posto_qtd": 753,
    "pae_qtd": 719,
-   "corresp_qtd": 8021
+   "corresp_qtd": 8015
   },
   {
    "uf": "MA",
@@ -175,10 +175,10 @@
    "posto": 125,
    "correspondente": 12,
    "nenhum": 0,
-   "agencia_qtd": 259,
-   "posto_qtd": 290,
-   "pae_qtd": 494,
-   "corresp_qtd": 5755
+   "agencia_qtd": 258,
+   "posto_qtd": 288,
+   "pae_qtd": 493,
+   "corresp_qtd": 5749
   },
   {
    "uf": "MG",
@@ -187,10 +187,10 @@
    "posto": 421,
    "correspondente": 35,
    "nenhum": 0,
-   "agencia_qtd": 1279,
-   "posto_qtd": 2804,
-   "pae_qtd": 3090,
-   "corresp_qtd": 22658
+   "agencia_qtd": 1278,
+   "posto_qtd": 2801,
+   "pae_qtd": 3089,
+   "corresp_qtd": 22644
   },
   {
    "uf": "MS",
@@ -200,9 +200,9 @@
    "correspondente": 0,
    "nenhum": 0,
    "agencia_qtd": 183,
-   "posto_qtd": 405,
+   "posto_qtd": 406,
    "pae_qtd": 300,
-   "corresp_qtd": 4155
+   "corresp_qtd": 4158
   },
   {
    "uf": "MT",
@@ -214,7 +214,7 @@
    "agencia_qtd": 237,
    "posto_qtd": 640,
    "pae_qtd": 355,
-   "corresp_qtd": 4912
+   "corresp_qtd": 4920
   },
   {
    "uf": "PA",
@@ -224,9 +224,9 @@
    "correspondente": 0,
    "nenhum": 0,
    "agencia_qtd": 460,
-   "posto_qtd": 431,
+   "posto_qtd": 429,
    "pae_qtd": 645,
-   "corresp_qtd": 5103
+   "corresp_qtd": 5085
   },
   {
    "uf": "PB",
@@ -236,7 +236,7 @@
    "correspondente": 68,
    "nenhum": 0,
    "agencia_qtd": 181,
-   "posto_qtd": 247,
+   "posto_qtd": 249,
    "pae_qtd": 376,
    "corresp_qtd": 4673
   },
@@ -250,7 +250,7 @@
    "agencia_qtd": 407,
    "posto_qtd": 491,
    "pae_qtd": 643,
-   "corresp_qtd": 7193
+   "corresp_qtd": 7186
   },
   {
    "uf": "PI",
@@ -259,10 +259,10 @@
    "posto": 88,
    "correspondente": 96,
    "nenhum": 0,
-   "agencia_qtd": 141,
-   "posto_qtd": 132,
-   "pae_qtd": 250,
-   "corresp_qtd": 4295
+   "agencia_qtd": 140,
+   "posto_qtd": 131,
+   "pae_qtd": 248,
+   "corresp_qtd": 4293
   },
   {
    "uf": "PR",
@@ -272,9 +272,9 @@
    "correspondente": 5,
    "nenhum": 0,
    "agencia_qtd": 831,
-   "posto_qtd": 2168,
-   "pae_qtd": 1218,
-   "corresp_qtd": 17113
+   "posto_qtd": 2163,
+   "pae_qtd": 1217,
+   "corresp_qtd": 17129
   },
   {
    "uf": "RJ",
@@ -283,10 +283,10 @@
    "posto": 1,
    "correspondente": 0,
    "nenhum": 0,
-   "agencia_qtd": 991,
-   "posto_qtd": 1320,
-   "pae_qtd": 1417,
-   "corresp_qtd": 9952
+   "agencia_qtd": 988,
+   "posto_qtd": 1314,
+   "pae_qtd": 1418,
+   "corresp_qtd": 9991
   },
   {
    "uf": "RN",
@@ -310,7 +310,7 @@
    "agencia_qtd": 106,
    "posto_qtd": 295,
    "pae_qtd": 156,
-   "corresp_qtd": 1755
+   "corresp_qtd": 1754
   },
   {
    "uf": "RR",
@@ -331,10 +331,10 @@
    "posto": 148,
    "correspondente": 1,
    "nenhum": 0,
-   "agencia_qtd": 1288,
+   "agencia_qtd": 1287,
    "posto_qtd": 2131,
-   "pae_qtd": 2360,
-   "corresp_qtd": 15400
+   "pae_qtd": 2373,
+   "corresp_qtd": 15393
   },
   {
    "uf": "SC",
@@ -344,9 +344,9 @@
    "correspondente": 0,
    "nenhum": 0,
    "agencia_qtd": 600,
-   "posto_qtd": 1928,
+   "posto_qtd": 1926,
    "pae_qtd": 1000,
-   "corresp_qtd": 12340
+   "corresp_qtd": 12361
   },
   {
    "uf": "SE",
@@ -356,21 +356,21 @@
    "correspondente": 6,
    "nenhum": 0,
    "agencia_qtd": 173,
-   "posto_qtd": 95,
+   "posto_qtd": 93,
    "pae_qtd": 295,
-   "corresp_qtd": 2290
+   "corresp_qtd": 2288
   },
   {
    "uf": "SP",
    "municipios": 645,
-   "agencia": 411,
-   "posto": 201,
+   "agencia": 410,
+   "posto": 202,
    "correspondente": 33,
    "nenhum": 0,
-   "agencia_qtd": 3592,
-   "posto_qtd": 5966,
+   "agencia_qtd": 3585,
+   "posto_qtd": 5952,
    "pae_qtd": 4655,
-   "corresp_qtd": 47027
+   "corresp_qtd": 47037
   },
   {
    "uf": "TO",
@@ -380,9 +380,9 @@
    "correspondente": 39,
    "nenhum": 0,
    "agencia_qtd": 97,
-   "posto_qtd": 137,
+   "posto_qtd": 136,
    "pae_qtd": 191,
-   "corresp_qtd": 1875
+   "corresp_qtd": 1872
   }
  ],
  "municipios": [
@@ -537,9 +537,9 @@
    "agencia": 8,
    "posto": 20,
    "pae": 7,
-   "corresp": 135,
+   "corresp": 136,
    "ifs_dep": 14,
-   "ifs_corresp": 25,
+   "ifs_corresp": 26,
    "classe": "agencia"
   },
   {
@@ -550,7 +550,7 @@
    "agencia": 2,
    "posto": 6,
    "pae": 2,
-   "corresp": 37,
+   "corresp": 36,
    "ifs_dep": 7,
    "ifs_corresp": 11,
    "classe": "agencia"
@@ -615,7 +615,7 @@
    "agencia": 2,
    "posto": 4,
    "pae": 2,
-   "corresp": 19,
+   "corresp": 18,
    "ifs_dep": 5,
    "ifs_corresp": 8,
    "classe": "agencia"
@@ -667,7 +667,7 @@
    "agencia": 7,
    "posto": 12,
    "pae": 6,
-   "corresp": 149,
+   "corresp": 150,
    "ifs_dep": 13,
    "ifs_corresp": 29,
    "classe": "agencia"
@@ -849,7 +849,7 @@
    "agencia": 0,
    "posto": 6,
    "pae": 2,
-   "corresp": 11,
+   "corresp": 10,
    "ifs_dep": 5,
    "ifs_corresp": 4,
    "classe": "posto"
@@ -1096,9 +1096,9 @@
    "agencia": 4,
    "posto": 2,
    "pae": 3,
-   "corresp": 10,
+   "corresp": 11,
    "ifs_dep": 6,
-   "ifs_corresp": 5,
+   "ifs_corresp": 6,
    "classe": "agencia"
   },
   {
@@ -1137,7 +1137,7 @@
    "pae": 10,
    "corresp": 65,
    "ifs_dep": 8,
-   "ifs_corresp": 15,
+   "ifs_corresp": 16,
    "classe": "agencia"
   },
   {
@@ -1250,11 +1250,11 @@
    "uf": "AC",
    "regiao": "N",
    "agencia": 18,
-   "posto": 26,
+   "posto": 25,
    "pae": 24,
-   "corresp": 314,
+   "corresp": 316,
    "ifs_dep": 13,
-   "ifs_corresp": 37,
+   "ifs_corresp": 38,
    "classe": "agencia"
   },
   {
@@ -1486,7 +1486,7 @@
    "agencia": 1,
    "posto": 0,
    "pae": 1,
-   "corresp": 17,
+   "corresp": 16,
    "ifs_dep": 1,
    "ifs_corresp": 3,
    "classe": "agencia"
@@ -1835,11 +1835,11 @@
    "uf": "AM",
    "regiao": "N",
    "agencia": 91,
-   "posto": 177,
+   "posto": 175,
    "pae": 174,
    "corresp": 1327,
-   "ifs_dep": 31,
-   "ifs_corresp": 53,
+   "ifs_dep": 32,
+   "ifs_corresp": 54,
    "classe": "agencia"
   },
   {
@@ -1889,7 +1889,7 @@
    "agencia": 1,
    "posto": 1,
    "pae": 1,
-   "corresp": 19,
+   "corresp": 18,
    "ifs_dep": 1,
    "ifs_corresp": 4,
    "classe": "agencia"
@@ -1915,7 +1915,7 @@
    "agencia": 1,
    "posto": 0,
    "pae": 0,
-   "corresp": 4,
+   "corresp": 3,
    "ifs_dep": 1,
    "ifs_corresp": 2,
    "classe": "agencia"
@@ -1967,7 +1967,7 @@
    "agencia": 3,
    "posto": 1,
    "pae": 3,
-   "corresp": 18,
+   "corresp": 17,
    "ifs_dep": 4,
    "ifs_corresp": 5,
    "classe": "agencia"
@@ -2019,7 +2019,7 @@
    "agencia": 2,
    "posto": 1,
    "pae": 5,
-   "corresp": 25,
+   "corresp": 26,
    "ifs_dep": 3,
    "ifs_corresp": 3,
    "classe": "agencia"
@@ -2136,7 +2136,7 @@
    "agencia": 1,
    "posto": 0,
    "pae": 1,
-   "corresp": 11,
+   "corresp": 10,
    "ifs_dep": 1,
    "ifs_corresp": 3,
    "classe": "agencia"
@@ -2448,7 +2448,7 @@
    "agencia": 7,
    "posto": 7,
    "pae": 12,
-   "corresp": 99,
+   "corresp": 97,
    "ifs_dep": 10,
    "ifs_corresp": 21,
    "classe": "agencia"
@@ -2474,7 +2474,7 @@
    "agencia": 13,
    "posto": 17,
    "pae": 52,
-   "corresp": 289,
+   "corresp": 288,
    "ifs_dep": 15,
    "ifs_corresp": 37,
    "classe": "agencia"
@@ -2487,7 +2487,7 @@
    "agencia": 1,
    "posto": 2,
    "pae": 0,
-   "corresp": 12,
+   "corresp": 11,
    "ifs_dep": 3,
    "ifs_corresp": 4,
    "classe": "agencia"
@@ -2591,9 +2591,9 @@
    "agencia": 78,
    "posto": 116,
    "pae": 199,
-   "corresp": 973,
-   "ifs_dep": 29,
-   "ifs_corresp": 47,
+   "corresp": 972,
+   "ifs_dep": 30,
+   "ifs_corresp": 48,
    "classe": "agencia"
   },
   {
@@ -2747,7 +2747,7 @@
    "agencia": 1,
    "posto": 0,
    "pae": 1,
-   "corresp": 10,
+   "corresp": 9,
    "ifs_dep": 2,
    "ifs_corresp": 2,
    "classe": "agencia"
@@ -2786,7 +2786,7 @@
    "agencia": 6,
    "posto": 6,
    "pae": 9,
-   "corresp": 66,
+   "corresp": 65,
    "ifs_dep": 11,
    "ifs_corresp": 17,
    "classe": "agencia"
@@ -2851,7 +2851,7 @@
    "agencia": 5,
    "posto": 4,
    "pae": 3,
-   "corresp": 36,
+   "corresp": 35,
    "ifs_dep": 9,
    "ifs_corresp": 10,
    "classe": "agencia"
@@ -2877,7 +2877,7 @@
    "agencia": 1,
    "posto": 1,
    "pae": 1,
-   "corresp": 5,
+   "corresp": 4,
    "ifs_dep": 3,
    "ifs_corresp": 3,
    "classe": "agencia"
@@ -2890,7 +2890,7 @@
    "agencia": 1,
    "posto": 2,
    "pae": 2,
-   "corresp": 11,
+   "corresp": 12,
    "ifs_dep": 4,
    "ifs_corresp": 3,
    "classe": "agencia"
@@ -2942,7 +2942,7 @@
    "agencia": 6,
    "posto": 4,
    "pae": 3,
-   "corresp": 27,
+   "corresp": 26,
    "ifs_dep": 8,
    "ifs_corresp": 10,
    "classe": "agencia"
@@ -3111,7 +3111,7 @@
    "agencia": 2,
    "posto": 2,
    "pae": 3,
-   "corresp": 25,
+   "corresp": 24,
    "ifs_dep": 5,
    "ifs_corresp": 7,
    "classe": "agencia"
@@ -3200,11 +3200,11 @@
    "uf": "PA",
    "regiao": "N",
    "agencia": 16,
-   "posto": 20,
+   "posto": 19,
    "pae": 16,
-   "corresp": 258,
+   "corresp": 259,
    "ifs_dep": 15,
-   "ifs_corresp": 33,
+   "ifs_corresp": 34,
    "classe": "agencia"
   },
   {
@@ -3254,7 +3254,7 @@
    "agencia": 2,
    "posto": 1,
    "pae": 3,
-   "corresp": 12,
+   "corresp": 11,
    "ifs_dep": 4,
    "ifs_corresp": 6,
    "classe": "agencia"
@@ -3358,7 +3358,7 @@
    "agencia": 1,
    "posto": 1,
    "pae": 1,
-   "corresp": 11,
+   "corresp": 10,
    "ifs_dep": 3,
    "ifs_corresp": 4,
    "classe": "agencia"
@@ -3410,7 +3410,7 @@
    "agencia": 3,
    "posto": 2,
    "pae": 4,
-   "corresp": 18,
+   "corresp": 17,
    "ifs_dep": 5,
    "ifs_corresp": 6,
    "classe": "agencia"
@@ -3436,7 +3436,7 @@
    "agencia": 5,
    "posto": 2,
    "pae": 6,
-   "corresp": 30,
+   "corresp": 29,
    "ifs_dep": 4,
    "ifs_corresp": 8,
    "classe": "agencia"
@@ -3475,9 +3475,9 @@
    "agencia": 3,
    "posto": 1,
    "pae": 1,
-   "corresp": 18,
+   "corresp": 20,
    "ifs_dep": 4,
-   "ifs_corresp": 5,
+   "ifs_corresp": 6,
    "classe": "agencia"
   },
   {
@@ -3514,7 +3514,7 @@
    "agencia": 10,
    "posto": 15,
    "pae": 12,
-   "corresp": 167,
+   "corresp": 169,
    "ifs_dep": 13,
    "ifs_corresp": 31,
    "classe": "agencia"
@@ -3592,7 +3592,7 @@
    "agencia": 2,
    "posto": 1,
    "pae": 3,
-   "corresp": 17,
+   "corresp": 16,
    "ifs_dep": 4,
    "ifs_corresp": 4,
    "classe": "agencia"
@@ -3655,7 +3655,7 @@
    "uf": "PA",
    "regiao": "N",
    "agencia": 5,
-   "posto": 13,
+   "posto": 12,
    "pae": 4,
    "corresp": 122,
    "ifs_dep": 13,
@@ -3696,9 +3696,9 @@
    "agencia": 2,
    "posto": 1,
    "pae": 2,
-   "corresp": 16,
+   "corresp": 15,
    "ifs_dep": 4,
-   "ifs_corresp": 8,
+   "ifs_corresp": 7,
    "classe": "agencia"
   },
   {
@@ -3711,7 +3711,7 @@
    "pae": 5,
    "corresp": 32,
    "ifs_dep": 5,
-   "ifs_corresp": 7,
+   "ifs_corresp": 6,
    "classe": "agencia"
   },
   {
@@ -3826,7 +3826,7 @@
    "agencia": 12,
    "posto": 23,
    "pae": 11,
-   "corresp": 258,
+   "corresp": 256,
    "ifs_dep": 13,
    "ifs_corresp": 38,
    "classe": "agencia"
@@ -3878,7 +3878,7 @@
    "agencia": 2,
    "posto": 1,
    "pae": 2,
-   "corresp": 18,
+   "corresp": 17,
    "ifs_dep": 4,
    "ifs_corresp": 7,
    "classe": "agencia"
@@ -3904,7 +3904,7 @@
    "agencia": 5,
    "posto": 3,
    "pae": 3,
-   "corresp": 50,
+   "corresp": 49,
    "ifs_dep": 7,
    "ifs_corresp": 7,
    "classe": "agencia"
@@ -3995,7 +3995,7 @@
    "agencia": 1,
    "posto": 2,
    "pae": 2,
-   "corresp": 27,
+   "corresp": 26,
    "ifs_dep": 3,
    "ifs_corresp": 4,
    "classe": "agencia"
@@ -4086,7 +4086,7 @@
    "agencia": 5,
    "posto": 5,
    "pae": 5,
-   "corresp": 34,
+   "corresp": 33,
    "ifs_dep": 8,
    "ifs_corresp": 8,
    "classe": "agencia"
@@ -4177,7 +4177,7 @@
    "agencia": 2,
    "posto": 1,
    "pae": 2,
-   "corresp": 33,
+   "corresp": 32,
    "ifs_dep": 4,
    "ifs_corresp": 9,
    "classe": "agencia"
@@ -4320,7 +4320,7 @@
    "agencia": 2,
    "posto": 2,
    "pae": 3,
-   "corresp": 25,
+   "corresp": 24,
    "ifs_dep": 4,
    "ifs_corresp": 6,
    "classe": "agencia"
@@ -4333,7 +4333,7 @@
    "agencia": 23,
    "posto": 22,
    "pae": 31,
-   "corresp": 341,
+   "corresp": 342,
    "ifs_dep": 15,
    "ifs_corresp": 34,
    "classe": "agencia"
@@ -4400,7 +4400,7 @@
    "pae": 7,
    "corresp": 56,
    "ifs_dep": 9,
-   "ifs_corresp": 13,
+   "ifs_corresp": 12,
    "classe": "agencia"
   },
   {
@@ -4658,7 +4658,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 1,
-   "corresp": 6,
+   "corresp": 7,
    "ifs_dep": 1,
    "ifs_corresp": 3,
    "classe": "posto"
@@ -4710,9 +4710,9 @@
    "agencia": 0,
    "posto": 0,
    "pae": 0,
-   "corresp": 5,
+   "corresp": 6,
    "ifs_dep": 0,
-   "ifs_corresp": 3,
+   "ifs_corresp": 4,
    "classe": "correspondente"
   },
   {
@@ -4723,7 +4723,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 1,
-   "corresp": 6,
+   "corresp": 5,
    "ifs_dep": 2,
    "ifs_corresp": 3,
    "classe": "posto"
@@ -4853,7 +4853,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 0,
-   "corresp": 9,
+   "corresp": 10,
    "ifs_dep": 0,
    "ifs_corresp": 3,
    "classe": "correspondente"
@@ -5152,7 +5152,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 1,
-   "corresp": 15,
+   "corresp": 14,
    "ifs_dep": 2,
    "ifs_corresp": 3,
    "classe": "posto"
@@ -5178,7 +5178,7 @@
    "agencia": 5,
    "posto": 10,
    "pae": 5,
-   "corresp": 112,
+   "corresp": 111,
    "ifs_dep": 11,
    "ifs_corresp": 24,
    "classe": "agencia"
@@ -5542,7 +5542,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 0,
-   "corresp": 6,
+   "corresp": 5,
    "ifs_dep": 0,
    "ifs_corresp": 3,
    "classe": "correspondente"
@@ -5646,9 +5646,9 @@
    "agencia": 2,
    "posto": 2,
    "pae": 2,
-   "corresp": 13,
+   "corresp": 14,
    "ifs_dep": 5,
-   "ifs_corresp": 4,
+   "ifs_corresp": 5,
    "classe": "agencia"
   },
   {
@@ -5724,7 +5724,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 1,
-   "corresp": 6,
+   "corresp": 5,
    "ifs_dep": 2,
    "ifs_corresp": 3,
    "classe": "posto"
@@ -6151,11 +6151,11 @@
    "uf": "TO",
    "regiao": "N",
    "agencia": 27,
-   "posto": 39,
+   "posto": 38,
    "pae": 33,
    "corresp": 348,
    "ifs_dep": 19,
-   "ifs_corresp": 45,
+   "ifs_corresp": 46,
    "classe": "agencia"
   },
   {
@@ -6179,7 +6179,7 @@
    "agencia": 3,
    "posto": 2,
    "pae": 3,
-   "corresp": 28,
+   "corresp": 27,
    "ifs_dep": 6,
    "ifs_corresp": 6,
    "classe": "agencia"
@@ -6218,7 +6218,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 1,
-   "corresp": 12,
+   "corresp": 11,
    "ifs_dep": 1,
    "ifs_corresp": 6,
    "classe": "posto"
@@ -6569,7 +6569,7 @@
    "agencia": 4,
    "posto": 3,
    "pae": 6,
-   "corresp": 82,
+   "corresp": 83,
    "ifs_dep": 7,
    "ifs_corresp": 14,
    "classe": "agencia"
@@ -6581,9 +6581,9 @@
    "regiao": "NE",
    "agencia": 4,
    "posto": 1,
-   "pae": 4,
+   "pae": 3,
    "corresp": 26,
-   "ifs_dep": 6,
+   "ifs_dep": 5,
    "ifs_corresp": 10,
    "classe": "agencia"
   },
@@ -6829,7 +6829,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 1,
-   "corresp": 15,
+   "corresp": 14,
    "ifs_dep": 1,
    "ifs_corresp": 4,
    "classe": "posto"
@@ -6970,11 +6970,11 @@
    "uf": "MA",
    "regiao": "NE",
    "agencia": 4,
-   "posto": 7,
+   "posto": 6,
    "pae": 4,
-   "corresp": 70,
+   "corresp": 71,
    "ifs_dep": 8,
-   "ifs_corresp": 16,
+   "ifs_corresp": 17,
    "classe": "agencia"
   },
   {
@@ -7050,7 +7050,7 @@
    "agencia": 3,
    "posto": 3,
    "pae": 3,
-   "corresp": 51,
+   "corresp": 52,
    "ifs_dep": 5,
    "ifs_corresp": 10,
    "classe": "agencia"
@@ -7063,7 +7063,7 @@
    "agencia": 2,
    "posto": 0,
    "pae": 4,
-   "corresp": 25,
+   "corresp": 24,
    "ifs_dep": 2,
    "ifs_corresp": 6,
    "classe": "agencia"
@@ -7141,7 +7141,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 1,
-   "corresp": 13,
+   "corresp": 14,
    "ifs_dep": 1,
    "ifs_corresp": 3,
    "classe": "posto"
@@ -7297,7 +7297,7 @@
    "agencia": 2,
    "posto": 1,
    "pae": 2,
-   "corresp": 17,
+   "corresp": 16,
    "ifs_dep": 3,
    "ifs_corresp": 3,
    "classe": "agencia"
@@ -7323,7 +7323,7 @@
    "agencia": 4,
    "posto": 2,
    "pae": 6,
-   "corresp": 48,
+   "corresp": 46,
    "ifs_dep": 5,
    "ifs_corresp": 11,
    "classe": "agencia"
@@ -7349,7 +7349,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 2,
-   "corresp": 19,
+   "corresp": 20,
    "ifs_dep": 2,
    "ifs_corresp": 4,
    "classe": "posto"
@@ -7362,7 +7362,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 2,
-   "corresp": 22,
+   "corresp": 21,
    "ifs_dep": 1,
    "ifs_corresp": 3,
    "classe": "posto"
@@ -7375,7 +7375,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 1,
-   "corresp": 16,
+   "corresp": 15,
    "ifs_dep": 1,
    "ifs_corresp": 3,
    "classe": "posto"
@@ -7401,7 +7401,7 @@
    "agencia": 15,
    "posto": 19,
    "pae": 19,
-   "corresp": 309,
+   "corresp": 310,
    "ifs_dep": 14,
    "ifs_corresp": 36,
    "classe": "agencia"
@@ -7440,7 +7440,7 @@
    "agencia": 1,
    "posto": 2,
    "pae": 2,
-   "corresp": 16,
+   "corresp": 15,
    "ifs_dep": 3,
    "ifs_corresp": 6,
    "classe": "agencia"
@@ -7557,7 +7557,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 1,
-   "corresp": 16,
+   "corresp": 15,
    "ifs_dep": 1,
    "ifs_corresp": 3,
    "classe": "posto"
@@ -7596,7 +7596,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 1,
-   "corresp": 11,
+   "corresp": 10,
    "ifs_dep": 1,
    "ifs_corresp": 3,
    "classe": "posto"
@@ -7700,7 +7700,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 1,
-   "corresp": 16,
+   "corresp": 15,
    "ifs_dep": 1,
    "ifs_corresp": 2,
    "classe": "posto"
@@ -8064,7 +8064,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 1,
-   "corresp": 10,
+   "corresp": 11,
    "ifs_dep": 1,
    "ifs_corresp": 3,
    "classe": "posto"
@@ -8116,7 +8116,7 @@
    "agencia": 0,
    "posto": 2,
    "pae": 2,
-   "corresp": 32,
+   "corresp": 30,
    "ifs_dep": 2,
    "ifs_corresp": 4,
    "classe": "posto"
@@ -8311,7 +8311,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 1,
-   "corresp": 11,
+   "corresp": 10,
    "ifs_dep": 1,
    "ifs_corresp": 3,
    "classe": "posto"
@@ -8350,9 +8350,9 @@
    "agencia": 5,
    "posto": 6,
    "pae": 5,
-   "corresp": 76,
+   "corresp": 78,
    "ifs_dep": 9,
-   "ifs_corresp": 15,
+   "ifs_corresp": 16,
    "classe": "agencia"
   },
   {
@@ -8389,7 +8389,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 1,
-   "corresp": 44,
+   "corresp": 43,
    "ifs_dep": 1,
    "ifs_corresp": 4,
    "classe": "posto"
@@ -8454,7 +8454,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 1,
-   "corresp": 22,
+   "corresp": 21,
    "ifs_dep": 1,
    "ifs_corresp": 3,
    "classe": "posto"
@@ -8506,7 +8506,7 @@
    "agencia": 1,
    "posto": 2,
    "pae": 2,
-   "corresp": 36,
+   "corresp": 35,
    "ifs_dep": 3,
    "ifs_corresp": 3,
    "classe": "agencia"
@@ -8646,12 +8646,12 @@
    "nome": "São Luís",
    "uf": "MA",
    "regiao": "NE",
-   "agencia": 66,
-   "posto": 66,
+   "agencia": 65,
+   "posto": 65,
    "pae": 88,
-   "corresp": 914,
+   "corresp": 918,
    "ifs_dep": 27,
-   "ifs_corresp": 52,
+   "ifs_corresp": 53,
    "classe": "agencia"
   },
   {
@@ -8779,7 +8779,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 0,
-   "corresp": 20,
+   "corresp": 19,
    "ifs_dep": 0,
    "ifs_corresp": 3,
    "classe": "correspondente"
@@ -8909,7 +8909,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 1,
-   "corresp": 9,
+   "corresp": 8,
    "ifs_dep": 1,
    "ifs_corresp": 3,
    "classe": "posto"
@@ -9221,7 +9221,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 1,
-   "corresp": 13,
+   "corresp": 12,
    "ifs_dep": 1,
    "ifs_corresp": 3,
    "classe": "posto"
@@ -9390,7 +9390,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 1,
-   "corresp": 19,
+   "corresp": 18,
    "ifs_dep": 1,
    "ifs_corresp": 5,
    "classe": "posto"
@@ -9897,7 +9897,7 @@
    "agencia": 4,
    "posto": 2,
    "pae": 4,
-   "corresp": 23,
+   "corresp": 22,
    "ifs_dep": 7,
    "ifs_corresp": 9,
    "classe": "agencia"
@@ -9988,7 +9988,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 1,
-   "corresp": 20,
+   "corresp": 21,
    "ifs_dep": 2,
    "ifs_corresp": 5,
    "classe": "posto"
@@ -10014,7 +10014,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 1,
-   "corresp": 13,
+   "corresp": 12,
    "ifs_dep": 1,
    "ifs_corresp": 4,
    "classe": "posto"
@@ -10092,7 +10092,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 0,
-   "corresp": 10,
+   "corresp": 9,
    "ifs_dep": 0,
    "ifs_corresp": 3,
    "classe": "correspondente"
@@ -10144,9 +10144,9 @@
    "agencia": 0,
    "posto": 0,
    "pae": 1,
-   "corresp": 11,
+   "corresp": 12,
    "ifs_dep": 1,
-   "ifs_corresp": 2,
+   "ifs_corresp": 3,
    "classe": "posto"
   },
   {
@@ -10209,7 +10209,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 0,
-   "corresp": 9,
+   "corresp": 8,
    "ifs_dep": 0,
    "ifs_corresp": 3,
    "classe": "correspondente"
@@ -10352,9 +10352,9 @@
    "agencia": 0,
    "posto": 0,
    "pae": 0,
-   "corresp": 12,
+   "corresp": 11,
    "ifs_dep": 0,
-   "ifs_corresp": 4,
+   "ifs_corresp": 3,
    "classe": "correspondente"
   },
   {
@@ -11182,10 +11182,10 @@
    "uf": "PI",
    "regiao": "NE",
    "agencia": 4,
-   "posto": 3,
+   "posto": 2,
    "pae": 3,
    "corresp": 56,
-   "ifs_dep": 6,
+   "ifs_dep": 5,
    "ifs_corresp": 13,
    "classe": "agencia"
   },
@@ -11586,9 +11586,9 @@
    "regiao": "NE",
    "agencia": 3,
    "posto": 0,
-   "pae": 4,
+   "pae": 3,
    "corresp": 34,
-   "ifs_dep": 5,
+   "ifs_dep": 4,
    "ifs_corresp": 6,
    "classe": "agencia"
   },
@@ -11729,7 +11729,7 @@
    "regiao": "NE",
    "agencia": 4,
    "posto": 3,
-   "pae": 5,
+   "pae": 4,
    "corresp": 57,
    "ifs_dep": 8,
    "ifs_corresp": 9,
@@ -11857,11 +11857,11 @@
    "nome": "Teresina",
    "uf": "PI",
    "regiao": "NE",
-   "agencia": 40,
+   "agencia": 39,
    "posto": 56,
    "pae": 51,
-   "corresp": 859,
-   "ifs_dep": 18,
+   "corresp": 862,
+   "ifs_dep": 17,
    "ifs_corresp": 51,
    "classe": "agencia"
   },
@@ -12068,7 +12068,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 1,
-   "corresp": 25,
+   "corresp": 24,
    "ifs_dep": 1,
    "ifs_corresp": 8,
    "classe": "posto"
@@ -12133,7 +12133,7 @@
    "agencia": 5,
    "posto": 3,
    "pae": 2,
-   "corresp": 65,
+   "corresp": 63,
    "ifs_dep": 8,
    "ifs_corresp": 13,
    "classe": "agencia"
@@ -12146,7 +12146,7 @@
    "agencia": 1,
    "posto": 2,
    "pae": 1,
-   "corresp": 21,
+   "corresp": 22,
    "ifs_dep": 3,
    "ifs_corresp": 8,
    "classe": "agencia"
@@ -12211,7 +12211,7 @@
    "agencia": 2,
    "posto": 0,
    "pae": 1,
-   "corresp": 29,
+   "corresp": 30,
    "ifs_dep": 2,
    "ifs_corresp": 5,
    "classe": "agencia"
@@ -12328,9 +12328,9 @@
    "agencia": 1,
    "posto": 1,
    "pae": 2,
-   "corresp": 35,
+   "corresp": 36,
    "ifs_dep": 3,
-   "ifs_corresp": 7,
+   "ifs_corresp": 8,
    "classe": "agencia"
   },
   {
@@ -12353,9 +12353,9 @@
    "regiao": "NE",
    "agencia": 3,
    "posto": 4,
-   "pae": 3,
+   "pae": 2,
    "corresp": 47,
-   "ifs_dep": 7,
+   "ifs_dep": 6,
    "ifs_corresp": 9,
    "classe": "agencia"
   },
@@ -12380,7 +12380,7 @@
    "agencia": 3,
    "posto": 2,
    "pae": 2,
-   "corresp": 88,
+   "corresp": 87,
    "ifs_dep": 5,
    "ifs_corresp": 12,
    "classe": "agencia"
@@ -12497,7 +12497,7 @@
    "agencia": 4,
    "posto": 3,
    "pae": 2,
-   "corresp": 59,
+   "corresp": 60,
    "ifs_dep": 5,
    "ifs_corresp": 12,
    "classe": "agencia"
@@ -12720,7 +12720,7 @@
    "pae": 2,
    "corresp": 28,
    "ifs_dep": 2,
-   "ifs_corresp": 4,
+   "ifs_corresp": 3,
    "classe": "agencia"
   },
   {
@@ -12729,11 +12729,11 @@
    "uf": "CE",
    "regiao": "NE",
    "agencia": 132,
-   "posto": 147,
+   "posto": 146,
    "pae": 150,
-   "corresp": 2347,
+   "corresp": 2349,
    "ifs_dep": 40,
-   "ifs_corresp": 64,
+   "ifs_corresp": 65,
    "classe": "agencia"
   },
   {
@@ -12744,9 +12744,9 @@
    "agencia": 0,
    "posto": 1,
    "pae": 2,
-   "corresp": 14,
+   "corresp": 15,
    "ifs_dep": 2,
-   "ifs_corresp": 4,
+   "ifs_corresp": 5,
    "classe": "posto"
   },
   {
@@ -12939,7 +12939,7 @@
    "agencia": 1,
    "posto": 0,
    "pae": 2,
-   "corresp": 51,
+   "corresp": 50,
    "ifs_dep": 2,
    "ifs_corresp": 6,
    "classe": "agencia"
@@ -12952,9 +12952,9 @@
    "agencia": 3,
    "posto": 1,
    "pae": 3,
-   "corresp": 71,
+   "corresp": 72,
    "ifs_dep": 4,
-   "ifs_corresp": 11,
+   "ifs_corresp": 12,
    "classe": "agencia"
   },
   {
@@ -13069,7 +13069,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 1,
-   "corresp": 12,
+   "corresp": 10,
    "ifs_dep": 1,
    "ifs_corresp": 4,
    "classe": "posto"
@@ -13108,7 +13108,7 @@
    "agencia": 6,
    "posto": 9,
    "pae": 6,
-   "corresp": 138,
+   "corresp": 137,
    "ifs_dep": 10,
    "ifs_corresp": 14,
    "classe": "agencia"
@@ -13172,9 +13172,9 @@
    "regiao": "NE",
    "agencia": 0,
    "posto": 1,
-   "pae": 3,
+   "pae": 2,
    "corresp": 17,
-   "ifs_dep": 3,
+   "ifs_dep": 2,
    "ifs_corresp": 4,
    "classe": "posto"
   },
@@ -13249,7 +13249,7 @@
    "uf": "CE",
    "regiao": "NE",
    "agencia": 10,
-   "posto": 16,
+   "posto": 15,
    "pae": 6,
    "corresp": 231,
    "ifs_dep": 13,
@@ -13420,7 +13420,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 2,
-   "corresp": 30,
+   "corresp": 29,
    "ifs_dep": 2,
    "ifs_corresp": 4,
    "classe": "posto"
@@ -13446,9 +13446,9 @@
    "agencia": 0,
    "posto": 4,
    "pae": 2,
-   "corresp": 27,
+   "corresp": 28,
    "ifs_dep": 4,
-   "ifs_corresp": 7,
+   "ifs_corresp": 8,
    "classe": "posto"
   },
   {
@@ -13472,9 +13472,9 @@
    "agencia": 0,
    "posto": 1,
    "pae": 2,
-   "corresp": 23,
+   "corresp": 25,
    "ifs_dep": 2,
-   "ifs_corresp": 2,
+   "ifs_corresp": 3,
    "classe": "posto"
   },
   {
@@ -13615,7 +13615,7 @@
    "agencia": 4,
    "posto": 3,
    "pae": 3,
-   "corresp": 61,
+   "corresp": 62,
    "ifs_dep": 7,
    "ifs_corresp": 13,
    "classe": "agencia"
@@ -13693,7 +13693,7 @@
    "agencia": 1,
    "posto": 1,
    "pae": 3,
-   "corresp": 38,
+   "corresp": 37,
    "ifs_dep": 3,
    "ifs_corresp": 8,
    "classe": "agencia"
@@ -13706,7 +13706,7 @@
    "agencia": 1,
    "posto": 3,
    "pae": 2,
-   "corresp": 28,
+   "corresp": 29,
    "ifs_dep": 2,
    "ifs_corresp": 9,
    "classe": "agencia"
@@ -13719,7 +13719,7 @@
    "agencia": 1,
    "posto": 1,
    "pae": 0,
-   "corresp": 51,
+   "corresp": 50,
    "ifs_dep": 2,
    "ifs_corresp": 5,
    "classe": "agencia"
@@ -13758,7 +13758,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 1,
-   "corresp": 18,
+   "corresp": 17,
    "ifs_dep": 1,
    "ifs_corresp": 4,
    "classe": "posto"
@@ -13899,7 +13899,7 @@
    "uf": "CE",
    "regiao": "NE",
    "agencia": 5,
-   "posto": 8,
+   "posto": 9,
    "pae": 4,
    "corresp": 67,
    "ifs_dep": 11,
@@ -13953,7 +13953,7 @@
    "agencia": 3,
    "posto": 0,
    "pae": 3,
-   "corresp": 29,
+   "corresp": 28,
    "ifs_dep": 3,
    "ifs_corresp": 6,
    "classe": "agencia"
@@ -13966,7 +13966,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 3,
-   "corresp": 18,
+   "corresp": 19,
    "ifs_dep": 2,
    "ifs_corresp": 4,
    "classe": "posto"
@@ -14018,7 +14018,7 @@
    "agencia": 1,
    "posto": 0,
    "pae": 3,
-   "corresp": 25,
+   "corresp": 26,
    "ifs_dep": 2,
    "ifs_corresp": 5,
    "classe": "agencia"
@@ -14070,7 +14070,7 @@
    "agencia": 3,
    "posto": 3,
    "pae": 4,
-   "corresp": 36,
+   "corresp": 35,
    "ifs_dep": 4,
    "ifs_corresp": 6,
    "classe": "agencia"
@@ -14213,7 +14213,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 2,
-   "corresp": 23,
+   "corresp": 22,
    "ifs_dep": 2,
    "ifs_corresp": 4,
    "classe": "posto"
@@ -14226,9 +14226,9 @@
    "agencia": 5,
    "posto": 4,
    "pae": 4,
-   "corresp": 99,
+   "corresp": 101,
    "ifs_dep": 8,
-   "ifs_corresp": 15,
+   "ifs_corresp": 16,
    "classe": "agencia"
   },
   {
@@ -14356,7 +14356,7 @@
    "agencia": 2,
    "posto": 0,
    "pae": 2,
-   "corresp": 43,
+   "corresp": 44,
    "ifs_dep": 3,
    "ifs_corresp": 7,
    "classe": "agencia"
@@ -14538,7 +14538,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 1,
-   "corresp": 7,
+   "corresp": 6,
    "ifs_dep": 1,
    "ifs_corresp": 3,
    "classe": "posto"
@@ -14824,7 +14824,7 @@
    "agencia": 6,
    "posto": 9,
    "pae": 6,
-   "corresp": 236,
+   "corresp": 237,
    "ifs_dep": 11,
    "ifs_corresp": 29,
    "classe": "agencia"
@@ -15383,7 +15383,7 @@
    "agencia": 4,
    "posto": 1,
    "pae": 3,
-   "corresp": 41,
+   "corresp": 40,
    "ifs_dep": 4,
    "ifs_corresp": 5,
    "classe": "agencia"
@@ -15511,9 +15511,9 @@
    "uf": "RN",
    "regiao": "NE",
    "agencia": 57,
-   "posto": 52,
+   "posto": 51,
    "pae": 63,
-   "corresp": 1045,
+   "corresp": 1046,
    "ifs_dep": 27,
    "ifs_corresp": 42,
    "classe": "agencia"
@@ -15667,10 +15667,10 @@
    "uf": "RN",
    "regiao": "NE",
    "agencia": 1,
-   "posto": 0,
+   "posto": 1,
    "pae": 1,
    "corresp": 13,
-   "ifs_dep": 1,
+   "ifs_dep": 2,
    "ifs_corresp": 4,
    "classe": "agencia"
   },
@@ -16579,7 +16579,7 @@
    "agencia": 1,
    "posto": 0,
    "pae": 2,
-   "corresp": 24,
+   "corresp": 23,
    "ifs_dep": 2,
    "ifs_corresp": 3,
    "classe": "agencia"
@@ -17073,9 +17073,9 @@
    "agencia": 4,
    "posto": 5,
    "pae": 4,
-   "corresp": 112,
+   "corresp": 113,
    "ifs_dep": 9,
-   "ifs_corresp": 21,
+   "ifs_corresp": 22,
    "classe": "agencia"
   },
   {
@@ -17201,7 +17201,7 @@
    "uf": "PB",
    "regiao": "NE",
    "agencia": 15,
-   "posto": 38,
+   "posto": 39,
    "pae": 26,
    "corresp": 429,
    "ifs_dep": 14,
@@ -17515,7 +17515,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 1,
-   "corresp": 19,
+   "corresp": 18,
    "ifs_dep": 1,
    "ifs_corresp": 4,
    "classe": "posto"
@@ -17773,9 +17773,9 @@
    "uf": "PB",
    "regiao": "NE",
    "agencia": 62,
-   "posto": 73,
+   "posto": 74,
    "pae": 78,
-   "corresp": 927,
+   "corresp": 929,
    "ifs_dep": 28,
    "ifs_corresp": 41,
    "classe": "agencia"
@@ -18022,7 +18022,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 1,
-   "corresp": 15,
+   "corresp": 14,
    "ifs_dep": 1,
    "ifs_corresp": 3,
    "classe": "posto"
@@ -18243,7 +18243,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 0,
-   "corresp": 12,
+   "corresp": 11,
    "ifs_dep": 0,
    "ifs_corresp": 3,
    "classe": "correspondente"
@@ -18542,7 +18542,7 @@
    "agencia": 2,
    "posto": 3,
    "pae": 3,
-   "corresp": 28,
+   "corresp": 29,
    "ifs_dep": 6,
    "ifs_corresp": 8,
    "classe": "agencia"
@@ -19751,7 +19751,7 @@
    "agencia": 2,
    "posto": 2,
    "pae": 3,
-   "corresp": 39,
+   "corresp": 38,
    "ifs_dep": 4,
    "ifs_corresp": 6,
    "classe": "agencia"
@@ -19790,7 +19790,7 @@
    "agencia": 2,
    "posto": 1,
    "pae": 2,
-   "corresp": 18,
+   "corresp": 17,
    "ifs_dep": 2,
    "ifs_corresp": 5,
    "classe": "agencia"
@@ -20009,11 +20009,11 @@
    "uf": "PE",
    "regiao": "NE",
    "agencia": 13,
-   "posto": 20,
+   "posto": 19,
    "pae": 15,
    "corresp": 285,
    "ifs_dep": 16,
-   "ifs_corresp": 33,
+   "ifs_corresp": 34,
    "classe": "agencia"
   },
   {
@@ -20050,7 +20050,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 2,
-   "corresp": 29,
+   "corresp": 28,
    "ifs_dep": 2,
    "ifs_corresp": 3,
    "classe": "posto"
@@ -20076,7 +20076,7 @@
    "agencia": 1,
    "posto": 0,
    "pae": 2,
-   "corresp": 28,
+   "corresp": 29,
    "ifs_dep": 2,
    "ifs_corresp": 7,
    "classe": "agencia"
@@ -20167,7 +20167,7 @@
    "agencia": 0,
    "posto": 2,
    "pae": 1,
-   "corresp": 29,
+   "corresp": 28,
    "ifs_dep": 2,
    "ifs_corresp": 4,
    "classe": "posto"
@@ -20323,7 +20323,7 @@
    "agencia": 5,
    "posto": 7,
    "pae": 9,
-   "corresp": 62,
+   "corresp": 61,
    "ifs_dep": 8,
    "ifs_corresp": 15,
    "classe": "agencia"
@@ -20453,7 +20453,7 @@
    "agencia": 5,
    "posto": 7,
    "pae": 10,
-   "corresp": 44,
+   "corresp": 43,
    "ifs_dep": 8,
    "ifs_corresp": 13,
    "classe": "agencia"
@@ -20570,7 +20570,7 @@
    "agencia": 18,
    "posto": 20,
    "pae": 25,
-   "corresp": 241,
+   "corresp": 239,
    "ifs_dep": 11,
    "ifs_corresp": 32,
    "classe": "agencia"
@@ -20869,7 +20869,7 @@
    "agencia": 7,
    "posto": 13,
    "pae": 12,
-   "corresp": 216,
+   "corresp": 218,
    "ifs_dep": 11,
    "ifs_corresp": 36,
    "classe": "agencia"
@@ -20921,7 +20921,7 @@
    "agencia": 4,
    "posto": 4,
    "pae": 4,
-   "corresp": 72,
+   "corresp": 71,
    "ifs_dep": 8,
    "ifs_corresp": 18,
    "classe": "agencia"
@@ -21038,7 +21038,7 @@
    "agencia": 5,
    "posto": 3,
    "pae": 4,
-   "corresp": 41,
+   "corresp": 40,
    "ifs_dep": 9,
    "ifs_corresp": 13,
    "classe": "agencia"
@@ -21062,11 +21062,11 @@
    "uf": "PE",
    "regiao": "NE",
    "agencia": 9,
-   "posto": 26,
+   "posto": 25,
    "pae": 10,
-   "corresp": 345,
+   "corresp": 348,
    "ifs_dep": 14,
-   "ifs_corresp": 34,
+   "ifs_corresp": 36,
    "classe": "agencia"
   },
   {
@@ -21140,10 +21140,10 @@
    "uf": "PE",
    "regiao": "NE",
    "agencia": 123,
-   "posto": 160,
+   "posto": 162,
    "pae": 153,
-   "corresp": 1305,
-   "ifs_dep": 43,
+   "corresp": 1302,
+   "ifs_dep": 44,
    "ifs_corresp": 67,
    "classe": "agencia"
   },
@@ -21259,7 +21259,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 1,
-   "corresp": 17,
+   "corresp": 18,
    "ifs_dep": 1,
    "ifs_corresp": 3,
    "classe": "posto"
@@ -21480,9 +21480,9 @@
    "agencia": 5,
    "posto": 7,
    "pae": 4,
-   "corresp": 97,
+   "corresp": 98,
    "ifs_dep": 10,
-   "ifs_corresp": 19,
+   "ifs_corresp": 20,
    "classe": "agencia"
   },
   {
@@ -21623,7 +21623,7 @@
    "agencia": 1,
    "posto": 0,
    "pae": 2,
-   "corresp": 13,
+   "corresp": 12,
    "ifs_dep": 2,
    "ifs_corresp": 3,
    "classe": "agencia"
@@ -21675,7 +21675,7 @@
    "agencia": 3,
    "posto": 0,
    "pae": 3,
-   "corresp": 25,
+   "corresp": 24,
    "ifs_dep": 3,
    "ifs_corresp": 7,
    "classe": "agencia"
@@ -21870,7 +21870,7 @@
    "agencia": 8,
    "posto": 16,
    "pae": 11,
-   "corresp": 266,
+   "corresp": 265,
    "ifs_dep": 13,
    "ifs_corresp": 31,
    "classe": "agencia"
@@ -22026,7 +22026,7 @@
    "agencia": 1,
    "posto": 1,
    "pae": 4,
-   "corresp": 27,
+   "corresp": 26,
    "ifs_dep": 3,
    "ifs_corresp": 4,
    "classe": "agencia"
@@ -22117,7 +22117,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 2,
-   "corresp": 22,
+   "corresp": 21,
    "ifs_dep": 2,
    "ifs_corresp": 4,
    "classe": "posto"
@@ -22439,12 +22439,12 @@
    "nome": "Maceió",
    "uf": "AL",
    "regiao": "NE",
-   "agencia": 57,
-   "posto": 64,
+   "agencia": 56,
+   "posto": 65,
    "pae": 84,
-   "corresp": 865,
+   "corresp": 868,
    "ifs_dep": 23,
-   "ifs_corresp": 51,
+   "ifs_corresp": 52,
    "classe": "agencia"
   },
   {
@@ -22780,7 +22780,7 @@
    "agencia": 4,
    "posto": 3,
    "pae": 4,
-   "corresp": 64,
+   "corresp": 62,
    "ifs_dep": 8,
    "ifs_corresp": 14,
    "classe": "agencia"
@@ -22910,7 +22910,7 @@
    "agencia": 4,
    "posto": 2,
    "pae": 3,
-   "corresp": 56,
+   "corresp": 55,
    "ifs_dep": 5,
    "ifs_corresp": 12,
    "classe": "agencia"
@@ -22962,7 +22962,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 1,
-   "corresp": 14,
+   "corresp": 13,
    "ifs_dep": 1,
    "ifs_corresp": 3,
    "classe": "posto"
@@ -23194,11 +23194,11 @@
    "uf": "SE",
    "regiao": "NE",
    "agencia": 63,
-   "posto": 43,
+   "posto": 42,
    "pae": 130,
-   "corresp": 733,
+   "corresp": 734,
    "ifs_dep": 20,
-   "ifs_corresp": 46,
+   "ifs_corresp": 47,
    "classe": "agencia"
   },
   {
@@ -23261,7 +23261,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 1,
-   "corresp": 9,
+   "corresp": 8,
    "ifs_dep": 1,
    "ifs_corresp": 4,
    "classe": "posto"
@@ -23521,7 +23521,7 @@
    "agencia": 4,
    "posto": 0,
    "pae": 4,
-   "corresp": 43,
+   "corresp": 42,
    "ifs_dep": 4,
    "ifs_corresp": 9,
    "classe": "agencia"
@@ -23714,10 +23714,10 @@
    "uf": "SE",
    "regiao": "NE",
    "agencia": 1,
-   "posto": 1,
+   "posto": 0,
    "pae": 3,
    "corresp": 15,
-   "ifs_dep": 3,
+   "ifs_dep": 2,
    "ifs_corresp": 5,
    "classe": "agencia"
   },
@@ -23731,7 +23731,7 @@
    "pae": 5,
    "corresp": 48,
    "ifs_dep": 9,
-   "ifs_corresp": 10,
+   "ifs_corresp": 11,
    "classe": "agencia"
   },
   {
@@ -23898,7 +23898,7 @@
    "agencia": 1,
    "posto": 0,
    "pae": 2,
-   "corresp": 21,
+   "corresp": 20,
    "ifs_dep": 2,
    "ifs_corresp": 3,
    "classe": "agencia"
@@ -24236,9 +24236,9 @@
    "agencia": 7,
    "posto": 10,
    "pae": 10,
-   "corresp": 98,
+   "corresp": 99,
    "ifs_dep": 13,
-   "ifs_corresp": 20,
+   "ifs_corresp": 21,
    "classe": "agencia"
   },
   {
@@ -24353,7 +24353,7 @@
    "agencia": 1,
    "posto": 0,
    "pae": 2,
-   "corresp": 25,
+   "corresp": 24,
    "ifs_dep": 2,
    "ifs_corresp": 5,
    "classe": "agencia"
@@ -24483,7 +24483,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 0,
-   "corresp": 8,
+   "corresp": 9,
    "ifs_dep": 0,
    "ifs_corresp": 4,
    "classe": "correspondente"
@@ -24574,7 +24574,7 @@
    "agencia": 3,
    "posto": 1,
    "pae": 4,
-   "corresp": 33,
+   "corresp": 34,
    "ifs_dep": 3,
    "ifs_corresp": 7,
    "classe": "agencia"
@@ -24639,7 +24639,7 @@
    "agencia": 11,
    "posto": 18,
    "pae": 11,
-   "corresp": 165,
+   "corresp": 167,
    "ifs_dep": 14,
    "ifs_corresp": 26,
    "classe": "agencia"
@@ -24704,7 +24704,7 @@
    "agencia": 1,
    "posto": 0,
    "pae": 3,
-   "corresp": 14,
+   "corresp": 15,
    "ifs_dep": 2,
    "ifs_corresp": 5,
    "classe": "agencia"
@@ -24870,7 +24870,7 @@
    "nome": "Brumado",
    "uf": "BA",
    "regiao": "NE",
-   "agencia": 5,
+   "agencia": 4,
    "posto": 7,
    "pae": 5,
    "corresp": 63,
@@ -24990,7 +24990,7 @@
    "agencia": 3,
    "posto": 5,
    "pae": 4,
-   "corresp": 45,
+   "corresp": 44,
    "ifs_dep": 9,
    "ifs_corresp": 14,
    "classe": "agencia"
@@ -25053,9 +25053,9 @@
    "uf": "BA",
    "regiao": "NE",
    "agencia": 11,
-   "posto": 32,
+   "posto": 33,
    "pae": 21,
-   "corresp": 146,
+   "corresp": 145,
    "ifs_dep": 13,
    "ifs_corresp": 25,
    "classe": "agencia"
@@ -25068,7 +25068,7 @@
    "agencia": 2,
    "posto": 2,
    "pae": 3,
-   "corresp": 23,
+   "corresp": 24,
    "ifs_dep": 3,
    "ifs_corresp": 6,
    "classe": "agencia"
@@ -25263,7 +25263,7 @@
    "agencia": 0,
    "posto": 2,
    "pae": 3,
-   "corresp": 19,
+   "corresp": 18,
    "ifs_dep": 3,
    "ifs_corresp": 5,
    "classe": "posto"
@@ -25380,7 +25380,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 1,
-   "corresp": 18,
+   "corresp": 17,
    "ifs_dep": 1,
    "ifs_corresp": 5,
    "classe": "posto"
@@ -25614,7 +25614,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 2,
-   "corresp": 15,
+   "corresp": 16,
    "ifs_dep": 1,
    "ifs_corresp": 6,
    "classe": "posto"
@@ -25770,7 +25770,7 @@
    "agencia": 3,
    "posto": 0,
    "pae": 4,
-   "corresp": 33,
+   "corresp": 32,
    "ifs_dep": 3,
    "ifs_corresp": 5,
    "classe": "agencia"
@@ -25782,9 +25782,9 @@
    "regiao": "NE",
    "agencia": 4,
    "posto": 3,
-   "pae": 4,
+   "pae": 3,
    "corresp": 66,
-   "ifs_dep": 8,
+   "ifs_dep": 7,
    "ifs_corresp": 15,
    "classe": "agencia"
   },
@@ -25833,11 +25833,11 @@
    "uf": "BA",
    "regiao": "NE",
    "agencia": 24,
-   "posto": 42,
+   "posto": 41,
    "pae": 35,
    "corresp": 470,
    "ifs_dep": 17,
-   "ifs_corresp": 43,
+   "ifs_corresp": 44,
    "classe": "agencia"
   },
   {
@@ -25993,7 +25993,7 @@
    "pae": 6,
    "corresp": 121,
    "ifs_dep": 13,
-   "ifs_corresp": 20,
+   "ifs_corresp": 21,
    "classe": "agencia"
   },
   {
@@ -26030,7 +26030,7 @@
    "agencia": 1,
    "posto": 1,
    "pae": 1,
-   "corresp": 58,
+   "corresp": 59,
    "ifs_dep": 2,
    "ifs_corresp": 6,
    "classe": "agencia"
@@ -26186,7 +26186,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 1,
-   "corresp": 17,
+   "corresp": 16,
    "ifs_dep": 1,
    "ifs_corresp": 5,
    "classe": "posto"
@@ -26262,11 +26262,11 @@
    "uf": "BA",
    "regiao": "NE",
    "agencia": 8,
-   "posto": 10,
+   "posto": 9,
    "pae": 14,
-   "corresp": 139,
+   "corresp": 140,
    "ifs_dep": 12,
-   "ifs_corresp": 21,
+   "ifs_corresp": 22,
    "classe": "agencia"
   },
   {
@@ -26381,7 +26381,7 @@
    "agencia": 3,
    "posto": 1,
    "pae": 3,
-   "corresp": 30,
+   "corresp": 31,
    "ifs_dep": 4,
    "ifs_corresp": 6,
    "classe": "agencia"
@@ -26394,7 +26394,7 @@
    "agencia": 5,
    "posto": 6,
    "pae": 3,
-   "corresp": 89,
+   "corresp": 88,
    "ifs_dep": 9,
    "ifs_corresp": 14,
    "classe": "agencia"
@@ -26472,7 +26472,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 0,
-   "corresp": 21,
+   "corresp": 20,
    "ifs_dep": 1,
    "ifs_corresp": 4,
    "classe": "posto"
@@ -26901,7 +26901,7 @@
    "agencia": 7,
    "posto": 4,
    "pae": 7,
-   "corresp": 135,
+   "corresp": 136,
    "ifs_dep": 9,
    "ifs_corresp": 24,
    "classe": "agencia"
@@ -26953,7 +26953,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 1,
-   "corresp": 25,
+   "corresp": 24,
    "ifs_dep": 2,
    "ifs_corresp": 4,
    "classe": "posto"
@@ -26966,7 +26966,7 @@
    "agencia": 9,
    "posto": 17,
    "pae": 9,
-   "corresp": 162,
+   "corresp": 161,
    "ifs_dep": 13,
    "ifs_corresp": 25,
    "classe": "agencia"
@@ -27161,7 +27161,7 @@
    "agencia": 1,
    "posto": 0,
    "pae": 2,
-   "corresp": 29,
+   "corresp": 28,
    "ifs_dep": 2,
    "ifs_corresp": 5,
    "classe": "agencia"
@@ -27265,7 +27265,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 3,
-   "corresp": 22,
+   "corresp": 23,
    "ifs_dep": 1,
    "ifs_corresp": 4,
    "classe": "posto"
@@ -27356,7 +27356,7 @@
    "agencia": 2,
    "posto": 1,
    "pae": 2,
-   "corresp": 28,
+   "corresp": 27,
    "ifs_dep": 3,
    "ifs_corresp": 7,
    "classe": "agencia"
@@ -27382,7 +27382,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 1,
-   "corresp": 13,
+   "corresp": 12,
    "ifs_dep": 1,
    "ifs_corresp": 5,
    "classe": "posto"
@@ -27499,7 +27499,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 1,
-   "corresp": 17,
+   "corresp": 16,
    "ifs_dep": 1,
    "ifs_corresp": 3,
    "classe": "posto"
@@ -27512,7 +27512,7 @@
    "agencia": 4,
    "posto": 1,
    "pae": 4,
-   "corresp": 56,
+   "corresp": 55,
    "ifs_dep": 5,
    "ifs_corresp": 6,
    "classe": "agencia"
@@ -27551,9 +27551,9 @@
    "agencia": 1,
    "posto": 1,
    "pae": 2,
-   "corresp": 16,
+   "corresp": 15,
    "ifs_dep": 2,
-   "ifs_corresp": 6,
+   "ifs_corresp": 5,
    "classe": "agencia"
   },
   {
@@ -27577,7 +27577,7 @@
    "agencia": 3,
    "posto": 4,
    "pae": 4,
-   "corresp": 46,
+   "corresp": 45,
    "ifs_dep": 5,
    "ifs_corresp": 9,
    "classe": "agencia"
@@ -27954,7 +27954,7 @@
    "agencia": 8,
    "posto": 10,
    "pae": 9,
-   "corresp": 158,
+   "corresp": 157,
    "ifs_dep": 11,
    "ifs_corresp": 20,
    "classe": "agencia"
@@ -27967,7 +27967,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 1,
-   "corresp": 14,
+   "corresp": 13,
    "ifs_dep": 2,
    "ifs_corresp": 5,
    "classe": "posto"
@@ -28305,7 +28305,7 @@
    "agencia": 3,
    "posto": 1,
    "pae": 3,
-   "corresp": 18,
+   "corresp": 19,
    "ifs_dep": 3,
    "ifs_corresp": 8,
    "classe": "agencia"
@@ -28383,7 +28383,7 @@
    "agencia": 3,
    "posto": 5,
    "pae": 4,
-   "corresp": 71,
+   "corresp": 70,
    "ifs_dep": 9,
    "ifs_corresp": 14,
    "classe": "agencia"
@@ -28497,10 +28497,10 @@
    "nome": "Salvador",
    "uf": "BA",
    "regiao": "NE",
-   "agencia": 169,
-   "posto": 186,
+   "agencia": 168,
+   "posto": 185,
    "pae": 243,
-   "corresp": 1575,
+   "corresp": 1579,
    "ifs_dep": 55,
    "ifs_corresp": 58,
    "classe": "agencia"
@@ -28697,7 +28697,7 @@
    "pae": 5,
    "corresp": 57,
    "ifs_dep": 6,
-   "ifs_corresp": 10,
+   "ifs_corresp": 11,
    "classe": "agencia"
   },
   {
@@ -28747,7 +28747,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 2,
-   "corresp": 8,
+   "corresp": 9,
    "ifs_dep": 2,
    "ifs_corresp": 4,
    "classe": "posto"
@@ -28760,7 +28760,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 1,
-   "corresp": 40,
+   "corresp": 39,
    "ifs_dep": 1,
    "ifs_corresp": 7,
    "classe": "posto"
@@ -28942,7 +28942,7 @@
    "agencia": 4,
    "posto": 6,
    "pae": 3,
-   "corresp": 108,
+   "corresp": 107,
    "ifs_dep": 9,
    "ifs_corresp": 19,
    "classe": "agencia"
@@ -29007,7 +29007,7 @@
    "agencia": 4,
    "posto": 6,
    "pae": 5,
-   "corresp": 78,
+   "corresp": 79,
    "ifs_dep": 9,
    "ifs_corresp": 17,
    "classe": "agencia"
@@ -29046,7 +29046,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 1,
-   "corresp": 20,
+   "corresp": 21,
    "ifs_dep": 1,
    "ifs_corresp": 5,
    "classe": "posto"
@@ -29173,7 +29173,7 @@
    "nome": "Teixeira de Freitas",
    "uf": "BA",
    "regiao": "NE",
-   "agencia": 8,
+   "agencia": 7,
    "posto": 15,
    "pae": 6,
    "corresp": 177,
@@ -29267,7 +29267,7 @@
    "agencia": 2,
    "posto": 1,
    "pae": 2,
-   "corresp": 42,
+   "corresp": 41,
    "ifs_dep": 3,
    "ifs_corresp": 7,
    "classe": "agencia"
@@ -29306,7 +29306,7 @@
    "agencia": 2,
    "posto": 0,
    "pae": 2,
-   "corresp": 23,
+   "corresp": 24,
    "ifs_dep": 2,
    "ifs_corresp": 5,
    "classe": "agencia"
@@ -29475,7 +29475,7 @@
    "agencia": 2,
    "posto": 1,
    "pae": 3,
-   "corresp": 33,
+   "corresp": 32,
    "ifs_dep": 4,
    "ifs_corresp": 8,
    "classe": "agencia"
@@ -29499,11 +29499,11 @@
    "uf": "BA",
    "regiao": "NE",
    "agencia": 15,
-   "posto": 38,
+   "posto": 37,
    "pae": 27,
-   "corresp": 378,
+   "corresp": 379,
    "ifs_dep": 17,
-   "ifs_corresp": 35,
+   "ifs_corresp": 36,
    "classe": "agencia"
   },
   {
@@ -29553,7 +29553,7 @@
    "agencia": 4,
    "posto": 1,
    "pae": 3,
-   "corresp": 35,
+   "corresp": 34,
    "ifs_dep": 5,
    "ifs_corresp": 7,
    "classe": "agencia"
@@ -29761,7 +29761,7 @@
    "agencia": 6,
    "posto": 13,
    "pae": 14,
-   "corresp": 127,
+   "corresp": 126,
    "ifs_dep": 14,
    "ifs_corresp": 24,
    "classe": "agencia"
@@ -30125,7 +30125,7 @@
    "agencia": 7,
    "posto": 19,
    "pae": 15,
-   "corresp": 164,
+   "corresp": 165,
    "ifs_dep": 14,
    "ifs_corresp": 21,
    "classe": "agencia"
@@ -30164,7 +30164,7 @@
    "agencia": 1,
    "posto": 3,
    "pae": 4,
-   "corresp": 28,
+   "corresp": 27,
    "ifs_dep": 4,
    "ifs_corresp": 9,
    "classe": "agencia"
@@ -30346,7 +30346,7 @@
    "agencia": 6,
    "posto": 13,
    "pae": 14,
-   "corresp": 109,
+   "corresp": 110,
    "ifs_dep": 13,
    "ifs_corresp": 23,
    "classe": "agencia"
@@ -30411,8 +30411,8 @@
    "agencia": 219,
    "posto": 367,
    "pae": 417,
-   "corresp": 3034,
-   "ifs_dep": 96,
+   "corresp": 3035,
+   "ifs_dep": 97,
    "ifs_corresp": 70,
    "classe": "agencia"
   },
@@ -30578,10 +30578,10 @@
    "uf": "MG",
    "regiao": "SE",
    "agencia": 4,
-   "posto": 8,
+   "posto": 9,
    "pae": 12,
    "corresp": 60,
-   "ifs_dep": 7,
+   "ifs_dep": 8,
    "ifs_corresp": 17,
    "classe": "agencia"
   },
@@ -30749,7 +30749,7 @@
    "agencia": 1,
    "posto": 3,
    "pae": 4,
-   "corresp": 24,
+   "corresp": 23,
    "ifs_dep": 4,
    "ifs_corresp": 9,
    "classe": "agencia"
@@ -30775,7 +30775,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 1,
-   "corresp": 5,
+   "corresp": 4,
    "ifs_dep": 2,
    "ifs_corresp": 3,
    "classe": "posto"
@@ -31126,7 +31126,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 0,
-   "corresp": 5,
+   "corresp": 6,
    "ifs_dep": 0,
    "ifs_corresp": 3,
    "classe": "correspondente"
@@ -31297,7 +31297,7 @@
    "pae": 9,
    "corresp": 62,
    "ifs_dep": 7,
-   "ifs_corresp": 14,
+   "ifs_corresp": 15,
    "classe": "agencia"
   },
   {
@@ -31581,7 +31581,7 @@
    "agencia": 3,
    "posto": 1,
    "pae": 6,
-   "corresp": 25,
+   "corresp": 24,
    "ifs_dep": 6,
    "ifs_corresp": 12,
    "classe": "agencia"
@@ -31750,7 +31750,7 @@
    "agencia": 0,
    "posto": 2,
    "pae": 1,
-   "corresp": 7,
+   "corresp": 6,
    "ifs_dep": 2,
    "ifs_corresp": 2,
    "classe": "posto"
@@ -31945,7 +31945,7 @@
    "agencia": 1,
    "posto": 1,
    "pae": 1,
-   "corresp": 9,
+   "corresp": 8,
    "ifs_dep": 2,
    "ifs_corresp": 5,
    "classe": "agencia"
@@ -32049,7 +32049,7 @@
    "agencia": 2,
    "posto": 3,
    "pae": 2,
-   "corresp": 13,
+   "corresp": 12,
    "ifs_dep": 4,
    "ifs_corresp": 7,
    "classe": "agencia"
@@ -32177,11 +32177,11 @@
    "uf": "MG",
    "regiao": "SE",
    "agencia": 4,
-   "posto": 20,
+   "posto": 19,
    "pae": 11,
-   "corresp": 102,
+   "corresp": 103,
    "ifs_dep": 14,
-   "ifs_corresp": 25,
+   "ifs_corresp": 26,
    "classe": "agencia"
   },
   {
@@ -32216,11 +32216,11 @@
    "uf": "MG",
    "regiao": "SE",
    "agencia": 24,
-   "posto": 67,
+   "posto": 66,
    "pae": 63,
    "corresp": 631,
    "ifs_dep": 27,
-   "ifs_corresp": 45,
+   "ifs_corresp": 46,
    "classe": "agencia"
   },
   {
@@ -32335,7 +32335,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 0,
-   "corresp": 10,
+   "corresp": 9,
    "ifs_dep": 0,
    "ifs_corresp": 4,
    "classe": "correspondente"
@@ -32621,7 +32621,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 1,
-   "corresp": 5,
+   "corresp": 4,
    "ifs_dep": 2,
    "ifs_corresp": 3,
    "classe": "posto"
@@ -32764,7 +32764,7 @@
    "agencia": 11,
    "posto": 39,
    "pae": 20,
-   "corresp": 302,
+   "corresp": 304,
    "ifs_dep": 16,
    "ifs_corresp": 34,
    "classe": "agencia"
@@ -33063,7 +33063,7 @@
    "agencia": 2,
    "posto": 1,
    "pae": 5,
-   "corresp": 31,
+   "corresp": 30,
    "ifs_dep": 4,
    "ifs_corresp": 9,
    "classe": "agencia"
@@ -33518,7 +33518,7 @@
    "agencia": 5,
    "posto": 12,
    "pae": 9,
-   "corresp": 91,
+   "corresp": 90,
    "ifs_dep": 10,
    "ifs_corresp": 22,
    "classe": "agencia"
@@ -33648,7 +33648,7 @@
    "agencia": 14,
    "posto": 29,
    "pae": 36,
-   "corresp": 275,
+   "corresp": 276,
    "ifs_dep": 18,
    "ifs_corresp": 37,
    "classe": "agencia"
@@ -33791,7 +33791,7 @@
    "agencia": 3,
    "posto": 8,
    "pae": 11,
-   "corresp": 84,
+   "corresp": 83,
    "ifs_dep": 10,
    "ifs_corresp": 21,
    "classe": "agencia"
@@ -33882,7 +33882,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 1,
-   "corresp": 8,
+   "corresp": 7,
    "ifs_dep": 2,
    "ifs_corresp": 3,
    "classe": "posto"
@@ -34192,11 +34192,11 @@
    "uf": "MG",
    "regiao": "SE",
    "agencia": 14,
-   "posto": 42,
+   "posto": 41,
    "pae": 19,
    "corresp": 248,
    "ifs_dep": 17,
-   "ifs_corresp": 32,
+   "ifs_corresp": 33,
    "classe": "agencia"
   },
   {
@@ -34452,10 +34452,10 @@
    "uf": "MG",
    "regiao": "SE",
    "agencia": 1,
-   "posto": 1,
+   "posto": 2,
    "pae": 3,
    "corresp": 17,
-   "ifs_dep": 3,
+   "ifs_dep": 4,
    "ifs_corresp": 8,
    "classe": "agencia"
   },
@@ -34701,7 +34701,7 @@
    "agencia": 2,
    "posto": 3,
    "pae": 4,
-   "corresp": 46,
+   "corresp": 47,
    "ifs_dep": 6,
    "ifs_corresp": 10,
    "classe": "agencia"
@@ -34726,7 +34726,7 @@
    "regiao": "SE",
    "agencia": 6,
    "posto": 11,
-   "pae": 6,
+   "pae": 5,
    "corresp": 76,
    "ifs_dep": 12,
    "ifs_corresp": 18,
@@ -34857,7 +34857,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 0,
-   "corresp": 7,
+   "corresp": 6,
    "ifs_dep": 1,
    "ifs_corresp": 3,
    "classe": "posto"
@@ -34896,7 +34896,7 @@
    "agencia": 4,
    "posto": 10,
    "pae": 8,
-   "corresp": 98,
+   "corresp": 97,
    "ifs_dep": 12,
    "ifs_corresp": 24,
    "classe": "agencia"
@@ -35015,7 +35015,7 @@
    "pae": 45,
    "corresp": 559,
    "ifs_dep": 26,
-   "ifs_corresp": 43,
+   "ifs_corresp": 44,
    "classe": "agencia"
   },
   {
@@ -35091,7 +35091,7 @@
    "agencia": 5,
    "posto": 5,
    "pae": 7,
-   "corresp": 56,
+   "corresp": 55,
    "ifs_dep": 10,
    "ifs_corresp": 15,
    "classe": "agencia"
@@ -35130,7 +35130,7 @@
    "agencia": 1,
    "posto": 2,
    "pae": 2,
-   "corresp": 15,
+   "corresp": 14,
    "ifs_dep": 4,
    "ifs_corresp": 8,
    "classe": "agencia"
@@ -35273,7 +35273,7 @@
    "agencia": 5,
    "posto": 7,
    "pae": 4,
-   "corresp": 66,
+   "corresp": 65,
    "ifs_dep": 12,
    "ifs_corresp": 20,
    "classe": "agencia"
@@ -35481,7 +35481,7 @@
    "agencia": 2,
    "posto": 3,
    "pae": 6,
-   "corresp": 30,
+   "corresp": 29,
    "ifs_dep": 5,
    "ifs_corresp": 9,
    "classe": "agencia"
@@ -35533,7 +35533,7 @@
    "agencia": 1,
    "posto": 2,
    "pae": 2,
-   "corresp": 13,
+   "corresp": 11,
    "ifs_dep": 3,
    "ifs_corresp": 5,
    "classe": "agencia"
@@ -35572,7 +35572,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 3,
-   "corresp": 6,
+   "corresp": 5,
    "ifs_dep": 3,
    "ifs_corresp": 3,
    "classe": "posto"
@@ -35702,7 +35702,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 1,
-   "corresp": 10,
+   "corresp": 9,
    "ifs_dep": 2,
    "ifs_corresp": 2,
    "classe": "posto"
@@ -35871,7 +35871,7 @@
    "agencia": 1,
    "posto": 2,
    "pae": 4,
-   "corresp": 8,
+   "corresp": 7,
    "ifs_dep": 4,
    "ifs_corresp": 3,
    "classe": "agencia"
@@ -35962,7 +35962,7 @@
    "agencia": 1,
    "posto": 2,
    "pae": 2,
-   "corresp": 25,
+   "corresp": 26,
    "ifs_dep": 4,
    "ifs_corresp": 6,
    "classe": "agencia"
@@ -36051,11 +36051,11 @@
    "uf": "MG",
    "regiao": "SE",
    "agencia": 15,
-   "posto": 43,
+   "posto": 42,
    "pae": 45,
    "corresp": 351,
    "ifs_dep": 19,
-   "ifs_corresp": 39,
+   "ifs_corresp": 40,
    "classe": "agencia"
   },
   {
@@ -36118,7 +36118,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 1,
-   "corresp": 8,
+   "corresp": 6,
    "ifs_dep": 2,
    "ifs_corresp": 3,
    "classe": "posto"
@@ -36144,7 +36144,7 @@
    "agencia": 4,
    "posto": 19,
    "pae": 15,
-   "corresp": 158,
+   "corresp": 159,
    "ifs_dep": 13,
    "ifs_corresp": 22,
    "classe": "agencia"
@@ -36248,7 +36248,7 @@
    "agencia": 1,
    "posto": 2,
    "pae": 2,
-   "corresp": 6,
+   "corresp": 5,
    "ifs_dep": 4,
    "ifs_corresp": 4,
    "classe": "agencia"
@@ -36469,7 +36469,7 @@
    "agencia": 3,
    "posto": 6,
    "pae": 6,
-   "corresp": 54,
+   "corresp": 53,
    "ifs_dep": 10,
    "ifs_corresp": 17,
    "classe": "agencia"
@@ -36560,7 +36560,7 @@
    "agencia": 5,
    "posto": 13,
    "pae": 7,
-   "corresp": 62,
+   "corresp": 63,
    "ifs_dep": 12,
    "ifs_corresp": 14,
    "classe": "agencia"
@@ -36701,10 +36701,10 @@
    "uf": "MG",
    "regiao": "SE",
    "agencia": 5,
-   "posto": 15,
+   "posto": 16,
    "pae": 4,
    "corresp": 97,
-   "ifs_dep": 11,
+   "ifs_dep": 12,
    "ifs_corresp": 22,
    "classe": "agencia"
   },
@@ -36755,7 +36755,7 @@
    "agencia": 1,
    "posto": 2,
    "pae": 5,
-   "corresp": 20,
+   "corresp": 19,
    "ifs_dep": 5,
    "ifs_corresp": 9,
    "classe": "agencia"
@@ -36861,7 +36861,7 @@
    "pae": 11,
    "corresp": 130,
    "ifs_dep": 15,
-   "ifs_corresp": 23,
+   "ifs_corresp": 24,
    "classe": "agencia"
   },
   {
@@ -37379,7 +37379,7 @@
    "agencia": 3,
    "posto": 6,
    "pae": 5,
-   "corresp": 46,
+   "corresp": 47,
    "ifs_dep": 8,
    "ifs_corresp": 15,
    "classe": "agencia"
@@ -37535,9 +37535,9 @@
    "agencia": 8,
    "posto": 28,
    "pae": 28,
-   "corresp": 214,
+   "corresp": 213,
    "ifs_dep": 15,
-   "ifs_corresp": 33,
+   "ifs_corresp": 32,
    "classe": "agencia"
   },
   {
@@ -37834,7 +37834,7 @@
    "agencia": 5,
    "posto": 11,
    "pae": 16,
-   "corresp": 107,
+   "corresp": 106,
    "ifs_dep": 12,
    "ifs_corresp": 19,
    "classe": "agencia"
@@ -38328,7 +38328,7 @@
    "agencia": 7,
    "posto": 12,
    "pae": 11,
-   "corresp": 105,
+   "corresp": 104,
    "ifs_dep": 11,
    "ifs_corresp": 23,
    "classe": "agencia"
@@ -38497,7 +38497,7 @@
    "agencia": 0,
    "posto": 2,
    "pae": 1,
-   "corresp": 13,
+   "corresp": 12,
    "ifs_dep": 2,
    "ifs_corresp": 5,
    "classe": "posto"
@@ -38562,7 +38562,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 2,
-   "corresp": 6,
+   "corresp": 5,
    "ifs_dep": 2,
    "ifs_corresp": 3,
    "classe": "posto"
@@ -38694,7 +38694,7 @@
    "pae": 10,
    "corresp": 23,
    "ifs_dep": 6,
-   "ifs_corresp": 10,
+   "ifs_corresp": 11,
    "classe": "agencia"
   },
   {
@@ -38822,7 +38822,7 @@
    "agencia": 4,
    "posto": 3,
    "pae": 4,
-   "corresp": 60,
+   "corresp": 61,
    "ifs_dep": 8,
    "ifs_corresp": 12,
    "classe": "agencia"
@@ -39277,9 +39277,9 @@
    "agencia": 5,
    "posto": 10,
    "pae": 6,
-   "corresp": 66,
+   "corresp": 67,
    "ifs_dep": 13,
-   "ifs_corresp": 16,
+   "ifs_corresp": 17,
    "classe": "agencia"
   },
   {
@@ -39433,7 +39433,7 @@
    "agencia": 3,
    "posto": 12,
    "pae": 13,
-   "corresp": 101,
+   "corresp": 102,
    "ifs_dep": 10,
    "ifs_corresp": 25,
    "classe": "agencia"
@@ -40211,9 +40211,9 @@
    "uf": "MG",
    "regiao": "SE",
    "agencia": 6,
-   "posto": 8,
+   "posto": 9,
    "pae": 10,
-   "corresp": 151,
+   "corresp": 152,
    "ifs_dep": 12,
    "ifs_corresp": 25,
    "classe": "agencia"
@@ -40250,11 +40250,11 @@
    "uf": "MG",
    "regiao": "SE",
    "agencia": 17,
-   "posto": 49,
+   "posto": 48,
    "pae": 24,
-   "corresp": 431,
+   "corresp": 433,
    "ifs_dep": 18,
-   "ifs_corresp": 33,
+   "ifs_corresp": 34,
    "classe": "agencia"
   },
   {
@@ -40262,12 +40262,12 @@
    "nome": "Uberlândia",
    "uf": "MG",
    "regiao": "SE",
-   "agencia": 44,
-   "posto": 86,
+   "agencia": 43,
+   "posto": 85,
    "pae": 61,
-   "corresp": 987,
+   "corresp": 988,
    "ifs_dep": 35,
-   "ifs_corresp": 57,
+   "ifs_corresp": 56,
    "classe": "agencia"
   },
   {
@@ -40393,11 +40393,11 @@
    "uf": "MG",
    "regiao": "SE",
    "agencia": 11,
-   "posto": 22,
+   "posto": 21,
    "pae": 20,
-   "corresp": 184,
+   "corresp": 185,
    "ifs_dep": 15,
-   "ifs_corresp": 31,
+   "ifs_corresp": 32,
    "classe": "agencia"
   },
   {
@@ -40694,7 +40694,7 @@
    "agencia": 3,
    "posto": 2,
    "pae": 4,
-   "corresp": 64,
+   "corresp": 63,
    "ifs_dep": 6,
    "ifs_corresp": 8,
    "classe": "agencia"
@@ -40746,9 +40746,9 @@
    "agencia": 1,
    "posto": 2,
    "pae": 1,
-   "corresp": 13,
+   "corresp": 12,
    "ifs_dep": 3,
-   "ifs_corresp": 7,
+   "ifs_corresp": 6,
    "classe": "agencia"
   },
   {
@@ -40824,7 +40824,7 @@
    "agencia": 1,
    "posto": 1,
    "pae": 1,
-   "corresp": 12,
+   "corresp": 10,
    "ifs_dep": 2,
    "ifs_corresp": 7,
    "classe": "agencia"
@@ -40848,11 +40848,11 @@
    "uf": "ES",
    "regiao": "SE",
    "agencia": 11,
-   "posto": 25,
+   "posto": 24,
    "pae": 18,
-   "corresp": 292,
+   "corresp": 294,
    "ifs_dep": 17,
-   "ifs_corresp": 28,
+   "ifs_corresp": 29,
    "classe": "agencia"
   },
   {
@@ -40861,11 +40861,11 @@
    "uf": "ES",
    "regiao": "SE",
    "agencia": 12,
-   "posto": 30,
-   "pae": 64,
-   "corresp": 266,
+   "posto": 29,
+   "pae": 65,
+   "corresp": 267,
    "ifs_dep": 13,
-   "ifs_corresp": 30,
+   "ifs_corresp": 31,
    "classe": "agencia"
   },
   {
@@ -40878,7 +40878,7 @@
    "pae": 5,
    "corresp": 71,
    "ifs_dep": 10,
-   "ifs_corresp": 13,
+   "ifs_corresp": 14,
    "classe": "agencia"
   },
   {
@@ -40889,7 +40889,7 @@
    "agencia": 9,
    "posto": 14,
    "pae": 9,
-   "corresp": 199,
+   "corresp": 200,
    "ifs_dep": 14,
    "ifs_corresp": 25,
    "classe": "agencia"
@@ -40926,10 +40926,10 @@
    "uf": "ES",
    "regiao": "SE",
    "agencia": 0,
-   "posto": 2,
+   "posto": 3,
    "pae": 1,
    "corresp": 9,
-   "ifs_dep": 2,
+   "ifs_dep": 3,
    "ifs_corresp": 6,
    "classe": "posto"
   },
@@ -41199,9 +41199,9 @@
    "uf": "ES",
    "regiao": "SE",
    "agencia": 9,
-   "posto": 17,
-   "pae": 21,
-   "corresp": 208,
+   "posto": 16,
+   "pae": 20,
+   "corresp": 209,
    "ifs_dep": 14,
    "ifs_corresp": 34,
    "classe": "agencia"
@@ -41290,10 +41290,10 @@
    "uf": "ES",
    "regiao": "SE",
    "agencia": 0,
-   "posto": 1,
+   "posto": 2,
    "pae": 1,
    "corresp": 9,
-   "ifs_dep": 1,
+   "ifs_dep": 2,
    "ifs_corresp": 5,
    "classe": "posto"
   },
@@ -41318,9 +41318,9 @@
    "agencia": 3,
    "posto": 2,
    "pae": 4,
-   "corresp": 16,
+   "corresp": 15,
    "ifs_dep": 6,
-   "ifs_corresp": 8,
+   "ifs_corresp": 7,
    "classe": "agencia"
   },
   {
@@ -41331,7 +41331,7 @@
    "agencia": 4,
    "posto": 8,
    "pae": 5,
-   "corresp": 91,
+   "corresp": 90,
    "ifs_dep": 12,
    "ifs_corresp": 12,
    "classe": "agencia"
@@ -41422,7 +41422,7 @@
    "agencia": 1,
    "posto": 4,
    "pae": 3,
-   "corresp": 28,
+   "corresp": 27,
    "ifs_dep": 5,
    "ifs_corresp": 7,
    "classe": "agencia"
@@ -41550,11 +41550,11 @@
    "uf": "ES",
    "regiao": "SE",
    "agencia": 19,
-   "posto": 35,
-   "pae": 91,
-   "corresp": 563,
+   "posto": 34,
+   "pae": 94,
+   "corresp": 567,
    "ifs_dep": 14,
-   "ifs_corresp": 40,
+   "ifs_corresp": 41,
    "classe": "agencia"
   },
   {
@@ -41641,11 +41641,11 @@
    "uf": "ES",
    "regiao": "SE",
    "agencia": 25,
-   "posto": 44,
-   "pae": 80,
-   "corresp": 497,
+   "posto": 45,
+   "pae": 79,
+   "corresp": 498,
    "ifs_dep": 19,
-   "ifs_corresp": 42,
+   "ifs_corresp": 44,
    "classe": "agencia"
   },
   {
@@ -41654,9 +41654,9 @@
    "uf": "ES",
    "regiao": "SE",
    "agencia": 54,
-   "posto": 91,
+   "posto": 90,
    "pae": 134,
-   "corresp": 484,
+   "corresp": 485,
    "ifs_dep": 28,
    "ifs_corresp": 47,
    "classe": "agencia"
@@ -41695,7 +41695,7 @@
    "agencia": 5,
    "posto": 11,
    "pae": 7,
-   "corresp": 116,
+   "corresp": 117,
    "ifs_dep": 11,
    "ifs_corresp": 22,
    "classe": "agencia"
@@ -41799,7 +41799,7 @@
    "agencia": 3,
    "posto": 4,
    "pae": 3,
-   "corresp": 36,
+   "corresp": 33,
    "ifs_dep": 7,
    "ifs_corresp": 11,
    "classe": "agencia"
@@ -41810,11 +41810,11 @@
    "uf": "RJ",
    "regiao": "SE",
    "agencia": 10,
-   "posto": 16,
+   "posto": 15,
    "pae": 15,
-   "corresp": 188,
+   "corresp": 192,
    "ifs_dep": 13,
-   "ifs_corresp": 33,
+   "ifs_corresp": 34,
    "classe": "agencia"
   },
   {
@@ -41903,7 +41903,7 @@
    "agencia": 1,
    "posto": 2,
    "pae": 2,
-   "corresp": 15,
+   "corresp": 14,
    "ifs_dep": 3,
    "ifs_corresp": 3,
    "classe": "agencia"
@@ -41955,7 +41955,7 @@
    "agencia": 4,
    "posto": 2,
    "pae": 3,
-   "corresp": 21,
+   "corresp": 20,
    "ifs_dep": 6,
    "ifs_corresp": 5,
    "classe": "agencia"
@@ -41978,10 +41978,10 @@
    "nome": "Duque de Caxias",
    "uf": "RJ",
    "regiao": "SE",
-   "agencia": 24,
+   "agencia": 23,
    "posto": 41,
    "pae": 40,
-   "corresp": 368,
+   "corresp": 372,
    "ifs_dep": 11,
    "ifs_corresp": 35,
    "classe": "agencia"
@@ -42007,7 +42007,7 @@
    "agencia": 1,
    "posto": 5,
    "pae": 3,
-   "corresp": 26,
+   "corresp": 25,
    "ifs_dep": 6,
    "ifs_corresp": 10,
    "classe": "agencia"
@@ -42033,7 +42033,7 @@
    "agencia": 7,
    "posto": 8,
    "pae": 14,
-   "corresp": 122,
+   "corresp": 123,
    "ifs_dep": 7,
    "ifs_corresp": 29,
    "classe": "agencia"
@@ -42059,7 +42059,7 @@
    "agencia": 3,
    "posto": 1,
    "pae": 3,
-   "corresp": 11,
+   "corresp": 10,
    "ifs_dep": 5,
    "ifs_corresp": 4,
    "classe": "agencia"
@@ -42134,8 +42134,8 @@
    "nome": "Macaé",
    "uf": "RJ",
    "regiao": "SE",
-   "agencia": 16,
-   "posto": 24,
+   "agencia": 15,
+   "posto": 23,
    "pae": 23,
    "corresp": 156,
    "ifs_dep": 10,
@@ -42163,7 +42163,7 @@
    "agencia": 7,
    "posto": 9,
    "pae": 12,
-   "corresp": 93,
+   "corresp": 95,
    "ifs_dep": 7,
    "ifs_corresp": 18,
    "classe": "agencia"
@@ -42189,7 +42189,7 @@
    "agencia": 7,
    "posto": 6,
    "pae": 11,
-   "corresp": 119,
+   "corresp": 120,
    "ifs_dep": 9,
    "ifs_corresp": 21,
    "classe": "agencia"
@@ -42215,7 +42215,7 @@
    "agencia": 4,
    "posto": 6,
    "pae": 5,
-   "corresp": 78,
+   "corresp": 79,
    "ifs_dep": 7,
    "ifs_corresp": 15,
    "classe": "agencia"
@@ -42230,7 +42230,7 @@
    "pae": 3,
    "corresp": 21,
    "ifs_dep": 6,
-   "ifs_corresp": 9,
+   "ifs_corresp": 8,
    "classe": "agencia"
   },
   {
@@ -42241,7 +42241,7 @@
    "agencia": 3,
    "posto": 0,
    "pae": 3,
-   "corresp": 36,
+   "corresp": 35,
    "ifs_dep": 4,
    "ifs_corresp": 7,
    "classe": "agencia"
@@ -42280,7 +42280,7 @@
    "agencia": 44,
    "posto": 70,
    "pae": 58,
-   "corresp": 393,
+   "corresp": 401,
    "ifs_dep": 22,
    "ifs_corresp": 39,
    "classe": "agencia"
@@ -42304,11 +42304,11 @@
    "uf": "RJ",
    "regiao": "SE",
    "agencia": 17,
-   "posto": 40,
+   "posto": 39,
    "pae": 29,
-   "corresp": 387,
+   "corresp": 390,
    "ifs_dep": 16,
-   "ifs_corresp": 37,
+   "ifs_corresp": 38,
    "classe": "agencia"
   },
   {
@@ -42369,9 +42369,9 @@
    "uf": "RJ",
    "regiao": "SE",
    "agencia": 20,
-   "posto": 20,
+   "posto": 21,
    "pae": 20,
-   "corresp": 233,
+   "corresp": 232,
    "ifs_dep": 14,
    "ifs_corresp": 27,
    "classe": "agencia"
@@ -42475,7 +42475,7 @@
    "agencia": 8,
    "posto": 23,
    "pae": 9,
-   "corresp": 113,
+   "corresp": 115,
    "ifs_dep": 13,
    "ifs_corresp": 28,
    "classe": "agencia"
@@ -42537,11 +42537,11 @@
    "nome": "Rio de Janeiro",
    "uf": "RJ",
    "regiao": "SE",
-   "agencia": 537,
+   "agencia": 536,
    "posto": 687,
-   "pae": 773,
-   "corresp": 3848,
-   "ifs_dep": 125,
+   "pae": 774,
+   "corresp": 3857,
+   "ifs_dep": 126,
    "ifs_corresp": 71,
    "classe": "agencia"
   },
@@ -42592,7 +42592,7 @@
    "agencia": 3,
    "posto": 3,
    "pae": 3,
-   "corresp": 35,
+   "corresp": 34,
    "ifs_dep": 6,
    "ifs_corresp": 8,
    "classe": "agencia"
@@ -42603,11 +42603,11 @@
    "uf": "RJ",
    "regiao": "SE",
    "agencia": 19,
-   "posto": 24,
+   "posto": 22,
    "pae": 28,
-   "corresp": 408,
+   "corresp": 416,
    "ifs_dep": 10,
-   "ifs_corresp": 36,
+   "ifs_corresp": 37,
    "classe": "agencia"
   },
   {
@@ -42629,11 +42629,11 @@
    "uf": "RJ",
    "regiao": "SE",
    "agencia": 10,
-   "posto": 13,
+   "posto": 12,
    "pae": 21,
-   "corresp": 257,
+   "corresp": 259,
    "ifs_dep": 8,
-   "ifs_corresp": 22,
+   "ifs_corresp": 23,
    "classe": "agencia"
   },
   {
@@ -42670,9 +42670,9 @@
    "agencia": 6,
    "posto": 3,
    "pae": 6,
-   "corresp": 69,
+   "corresp": 71,
    "ifs_dep": 8,
-   "ifs_corresp": 18,
+   "ifs_corresp": 19,
    "classe": "agencia"
   },
   {
@@ -42709,7 +42709,7 @@
    "agencia": 4,
    "posto": 4,
    "pae": 3,
-   "corresp": 75,
+   "corresp": 76,
    "ifs_dep": 8,
    "ifs_corresp": 17,
    "classe": "agencia"
@@ -42722,7 +42722,7 @@
    "agencia": 3,
    "posto": 5,
    "pae": 4,
-   "corresp": 28,
+   "corresp": 29,
    "ifs_dep": 6,
    "ifs_corresp": 9,
    "classe": "agencia"
@@ -42774,7 +42774,7 @@
    "agencia": 10,
    "posto": 14,
    "pae": 9,
-   "corresp": 195,
+   "corresp": 193,
    "ifs_dep": 11,
    "ifs_corresp": 28,
    "classe": "agencia"
@@ -42850,9 +42850,9 @@
    "uf": "RJ",
    "regiao": "SE",
    "agencia": 19,
-   "posto": 28,
+   "posto": 27,
    "pae": 22,
-   "corresp": 319,
+   "corresp": 320,
    "ifs_dep": 12,
    "ifs_corresp": 35,
    "classe": "agencia"
@@ -42904,7 +42904,7 @@
    "agencia": 0,
    "posto": 4,
    "pae": 2,
-   "corresp": 8,
+   "corresp": 7,
    "ifs_dep": 4,
    "ifs_corresp": 3,
    "classe": "posto"
@@ -43099,7 +43099,7 @@
    "agencia": 17,
    "posto": 40,
    "pae": 20,
-   "corresp": 414,
+   "corresp": 413,
    "ifs_dep": 17,
    "ifs_corresp": 32,
    "classe": "agencia"
@@ -43164,9 +43164,9 @@
    "agencia": 5,
    "posto": 12,
    "pae": 3,
-   "corresp": 103,
+   "corresp": 102,
    "ifs_dep": 11,
-   "ifs_corresp": 27,
+   "ifs_corresp": 26,
    "classe": "agencia"
   },
   {
@@ -43244,7 +43244,7 @@
    "pae": 3,
    "corresp": 29,
    "ifs_dep": 6,
-   "ifs_corresp": 9,
+   "ifs_corresp": 10,
    "classe": "agencia"
   },
   {
@@ -43266,11 +43266,11 @@
    "uf": "SP",
    "regiao": "SE",
    "agencia": 18,
-   "posto": 45,
+   "posto": 44,
    "pae": 20,
-   "corresp": 317,
+   "corresp": 318,
    "ifs_dep": 20,
-   "ifs_corresp": 37,
+   "ifs_corresp": 38,
    "classe": "agencia"
   },
   {
@@ -43463,9 +43463,9 @@
    "agencia": 6,
    "posto": 23,
    "pae": 11,
-   "corresp": 176,
+   "corresp": 175,
    "ifs_dep": 13,
-   "ifs_corresp": 32,
+   "ifs_corresp": 31,
    "classe": "agencia"
   },
   {
@@ -43528,9 +43528,9 @@
    "agencia": 6,
    "posto": 19,
    "pae": 4,
-   "corresp": 176,
+   "corresp": 177,
    "ifs_dep": 13,
-   "ifs_corresp": 30,
+   "ifs_corresp": 31,
    "classe": "agencia"
   },
   {
@@ -43697,7 +43697,7 @@
    "agencia": 48,
    "posto": 65,
    "pae": 52,
-   "corresp": 435,
+   "corresp": 436,
    "ifs_dep": 34,
    "ifs_corresp": 56,
    "classe": "agencia"
@@ -43734,10 +43734,10 @@
    "uf": "SP",
    "regiao": "SE",
    "agencia": 26,
-   "posto": 62,
+   "posto": 63,
    "pae": 40,
-   "corresp": 612,
-   "ifs_dep": 23,
+   "corresp": 611,
+   "ifs_dep": 24,
    "ifs_corresp": 43,
    "classe": "agencia"
   },
@@ -43749,9 +43749,9 @@
    "agencia": 6,
    "posto": 17,
    "pae": 8,
-   "corresp": 132,
+   "corresp": 133,
    "ifs_dep": 10,
-   "ifs_corresp": 25,
+   "ifs_corresp": 26,
    "classe": "agencia"
   },
   {
@@ -43801,7 +43801,7 @@
    "agencia": 2,
    "posto": 7,
    "pae": 2,
-   "corresp": 9,
+   "corresp": 8,
    "ifs_dep": 3,
    "ifs_corresp": 4,
    "classe": "agencia"
@@ -43827,7 +43827,7 @@
    "agencia": 2,
    "posto": 1,
    "pae": 2,
-   "corresp": 25,
+   "corresp": 26,
    "ifs_dep": 3,
    "ifs_corresp": 11,
    "classe": "agencia"
@@ -43944,7 +43944,7 @@
    "agencia": 2,
    "posto": 2,
    "pae": 3,
-   "corresp": 26,
+   "corresp": 27,
    "ifs_dep": 5,
    "ifs_corresp": 8,
    "classe": "agencia"
@@ -43981,7 +43981,7 @@
    "uf": "SP",
    "regiao": "SE",
    "agencia": 8,
-   "posto": 19,
+   "posto": 20,
    "pae": 11,
    "corresp": 250,
    "ifs_dep": 14,
@@ -44061,7 +44061,7 @@
    "agencia": 3,
    "posto": 1,
    "pae": 3,
-   "corresp": 30,
+   "corresp": 29,
    "ifs_dep": 4,
    "ifs_corresp": 10,
    "classe": "agencia"
@@ -44267,10 +44267,10 @@
    "uf": "SP",
    "regiao": "SE",
    "agencia": 115,
-   "posto": 210,
-   "pae": 120,
-   "corresp": 1357,
-   "ifs_dep": 53,
+   "posto": 212,
+   "pae": 118,
+   "corresp": 1358,
+   "ifs_dep": 54,
    "ifs_corresp": 59,
    "classe": "agencia"
   },
@@ -44321,7 +44321,7 @@
    "agencia": 0,
    "posto": 3,
    "pae": 1,
-   "corresp": 17,
+   "corresp": 16,
    "ifs_dep": 3,
    "ifs_corresp": 4,
    "classe": "posto"
@@ -44347,7 +44347,7 @@
    "agencia": 2,
    "posto": 6,
    "pae": 5,
-   "corresp": 38,
+   "corresp": 39,
    "ifs_dep": 7,
    "ifs_corresp": 10,
    "classe": "agencia"
@@ -44360,7 +44360,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 1,
-   "corresp": 6,
+   "corresp": 5,
    "ifs_dep": 1,
    "ifs_corresp": 2,
    "classe": "posto"
@@ -44388,7 +44388,7 @@
    "pae": 4,
    "corresp": 48,
    "ifs_dep": 8,
-   "ifs_corresp": 19,
+   "ifs_corresp": 18,
    "classe": "agencia"
   },
   {
@@ -44425,9 +44425,9 @@
    "agencia": 7,
    "posto": 12,
    "pae": 10,
-   "corresp": 137,
+   "corresp": 138,
    "ifs_dep": 13,
-   "ifs_corresp": 28,
+   "ifs_corresp": 29,
    "classe": "agencia"
   },
   {
@@ -44646,7 +44646,7 @@
    "agencia": 1,
    "posto": 2,
    "pae": 2,
-   "corresp": 30,
+   "corresp": 29,
    "ifs_dep": 3,
    "ifs_corresp": 10,
    "classe": "agencia"
@@ -44734,10 +44734,10 @@
    "nome": "Cotia",
    "uf": "SP",
    "regiao": "SE",
-   "agencia": 11,
+   "agencia": 10,
    "posto": 29,
    "pae": 26,
-   "corresp": 190,
+   "corresp": 191,
    "ifs_dep": 13,
    "ifs_corresp": 28,
    "classe": "agencia"
@@ -44841,9 +44841,9 @@
    "agencia": 19,
    "posto": 37,
    "pae": 29,
-   "corresp": 190,
+   "corresp": 189,
    "ifs_dep": 10,
-   "ifs_corresp": 32,
+   "ifs_corresp": 31,
    "classe": "agencia"
   },
   {
@@ -45049,7 +45049,7 @@
    "agencia": 4,
    "posto": 3,
    "pae": 10,
-   "corresp": 26,
+   "corresp": 25,
    "ifs_dep": 7,
    "ifs_corresp": 8,
    "classe": "agencia"
@@ -45179,7 +45179,7 @@
    "agencia": 1,
    "posto": 0,
    "pae": 2,
-   "corresp": 13,
+   "corresp": 12,
    "ifs_dep": 2,
    "ifs_corresp": 4,
    "classe": "agencia"
@@ -45205,9 +45205,9 @@
    "agencia": 5,
    "posto": 6,
    "pae": 7,
-   "corresp": 65,
+   "corresp": 66,
    "ifs_dep": 10,
-   "ifs_corresp": 18,
+   "ifs_corresp": 19,
    "classe": "agencia"
   },
   {
@@ -45268,11 +45268,11 @@
    "uf": "SP",
    "regiao": "SE",
    "agencia": 21,
-   "posto": 56,
+   "posto": 55,
    "pae": 21,
-   "corresp": 470,
+   "corresp": 472,
    "ifs_dep": 21,
-   "ifs_corresp": 38,
+   "ifs_corresp": 39,
    "classe": "agencia"
   },
   {
@@ -45296,7 +45296,7 @@
    "agencia": 6,
    "posto": 8,
    "pae": 11,
-   "corresp": 68,
+   "corresp": 69,
    "ifs_dep": 8,
    "ifs_corresp": 17,
    "classe": "agencia"
@@ -45582,9 +45582,9 @@
    "agencia": 0,
    "posto": 2,
    "pae": 2,
-   "corresp": 12,
+   "corresp": 13,
    "ifs_dep": 3,
-   "ifs_corresp": 4,
+   "ifs_corresp": 5,
    "classe": "posto"
   },
   {
@@ -45621,9 +45621,9 @@
    "agencia": 56,
    "posto": 124,
    "pae": 109,
-   "corresp": 1034,
+   "corresp": 1035,
    "ifs_dep": 24,
-   "ifs_corresp": 51,
+   "ifs_corresp": 52,
    "classe": "agencia"
   },
   {
@@ -45855,7 +45855,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 2,
-   "corresp": 13,
+   "corresp": 12,
    "ifs_dep": 3,
    "ifs_corresp": 7,
    "classe": "posto"
@@ -45907,7 +45907,7 @@
    "agencia": 3,
    "posto": 5,
    "pae": 4,
-   "corresp": 28,
+   "corresp": 30,
    "ifs_dep": 6,
    "ifs_corresp": 11,
    "classe": "agencia"
@@ -46102,7 +46102,7 @@
    "agencia": 3,
    "posto": 3,
    "pae": 3,
-   "corresp": 30,
+   "corresp": 31,
    "ifs_dep": 5,
    "ifs_corresp": 9,
    "classe": "agencia"
@@ -46115,7 +46115,7 @@
    "agencia": 2,
    "posto": 1,
    "pae": 2,
-   "corresp": 26,
+   "corresp": 27,
    "ifs_dep": 3,
    "ifs_corresp": 9,
    "classe": "agencia"
@@ -46139,11 +46139,11 @@
    "uf": "SP",
    "regiao": "SE",
    "agencia": 5,
-   "posto": 9,
+   "posto": 8,
    "pae": 7,
-   "corresp": 73,
+   "corresp": 74,
    "ifs_dep": 10,
-   "ifs_corresp": 18,
+   "ifs_corresp": 19,
    "classe": "agencia"
   },
   {
@@ -46297,7 +46297,7 @@
    "agencia": 9,
    "posto": 14,
    "pae": 14,
-   "corresp": 169,
+   "corresp": 170,
    "ifs_dep": 11,
    "ifs_corresp": 24,
    "classe": "agencia"
@@ -46401,7 +46401,7 @@
    "agencia": 12,
    "posto": 20,
    "pae": 17,
-   "corresp": 210,
+   "corresp": 209,
    "ifs_dep": 15,
    "ifs_corresp": 32,
    "classe": "agencia"
@@ -46414,7 +46414,7 @@
    "agencia": 5,
    "posto": 10,
    "pae": 4,
-   "corresp": 55,
+   "corresp": 56,
    "ifs_dep": 10,
    "ifs_corresp": 13,
    "classe": "agencia"
@@ -46466,9 +46466,9 @@
    "agencia": 10,
    "posto": 26,
    "pae": 18,
-   "corresp": 214,
+   "corresp": 213,
    "ifs_dep": 13,
-   "ifs_corresp": 30,
+   "ifs_corresp": 29,
    "classe": "agencia"
   },
   {
@@ -46518,7 +46518,7 @@
    "agencia": 5,
    "posto": 15,
    "pae": 6,
-   "corresp": 104,
+   "corresp": 105,
    "ifs_dep": 11,
    "ifs_corresp": 18,
    "classe": "agencia"
@@ -46544,7 +46544,7 @@
    "agencia": 3,
    "posto": 6,
    "pae": 12,
-   "corresp": 75,
+   "corresp": 74,
    "ifs_dep": 7,
    "ifs_corresp": 17,
    "classe": "agencia"
@@ -46583,7 +46583,7 @@
    "agencia": 8,
    "posto": 25,
    "pae": 9,
-   "corresp": 193,
+   "corresp": 194,
    "ifs_dep": 12,
    "ifs_corresp": 28,
    "classe": "agencia"
@@ -46607,10 +46607,10 @@
    "uf": "SP",
    "regiao": "SE",
    "agencia": 1,
-   "posto": 2,
+   "posto": 3,
    "pae": 3,
    "corresp": 14,
-   "ifs_dep": 4,
+   "ifs_dep": 5,
    "ifs_corresp": 5,
    "classe": "agencia"
   },
@@ -46635,7 +46635,7 @@
    "agencia": 3,
    "posto": 5,
    "pae": 4,
-   "corresp": 54,
+   "corresp": 56,
    "ifs_dep": 6,
    "ifs_corresp": 13,
    "classe": "agencia"
@@ -46674,7 +46674,7 @@
    "agencia": 34,
    "posto": 98,
    "pae": 48,
-   "corresp": 664,
+   "corresp": 663,
    "ifs_dep": 27,
    "ifs_corresp": 46,
    "classe": "agencia"
@@ -46802,11 +46802,11 @@
    "uf": "SP",
    "regiao": "SE",
    "agencia": 16,
-   "posto": 43,
+   "posto": 42,
    "pae": 21,
-   "corresp": 349,
+   "corresp": 350,
    "ifs_dep": 20,
-   "ifs_corresp": 39,
+   "ifs_corresp": 40,
    "classe": "agencia"
   },
   {
@@ -46841,7 +46841,7 @@
    "uf": "SP",
    "regiao": "SE",
    "agencia": 5,
-   "posto": 13,
+   "posto": 14,
    "pae": 5,
    "corresp": 98,
    "ifs_dep": 9,
@@ -47025,7 +47025,7 @@
    "agencia": 4,
    "posto": 4,
    "pae": 5,
-   "corresp": 70,
+   "corresp": 68,
    "ifs_dep": 8,
    "ifs_corresp": 21,
    "classe": "agencia"
@@ -47101,11 +47101,11 @@
    "uf": "SP",
    "regiao": "SE",
    "agencia": 18,
-   "posto": 51,
+   "posto": 50,
    "pae": 39,
-   "corresp": 285,
+   "corresp": 286,
    "ifs_dep": 20,
-   "ifs_corresp": 38,
+   "ifs_corresp": 39,
    "classe": "agencia"
   },
   {
@@ -47311,7 +47311,7 @@
    "agencia": 5,
    "posto": 12,
    "pae": 5,
-   "corresp": 90,
+   "corresp": 89,
    "ifs_dep": 12,
    "ifs_corresp": 17,
    "classe": "agencia"
@@ -47337,7 +47337,7 @@
    "agencia": 9,
    "posto": 13,
    "pae": 14,
-   "corresp": 225,
+   "corresp": 226,
    "ifs_dep": 13,
    "ifs_corresp": 29,
    "classe": "agencia"
@@ -47558,7 +47558,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 1,
-   "corresp": 6,
+   "corresp": 5,
    "ifs_dep": 2,
    "ifs_corresp": 3,
    "classe": "posto"
@@ -47779,9 +47779,9 @@
    "agencia": 3,
    "posto": 6,
    "pae": 3,
-   "corresp": 58,
+   "corresp": 59,
    "ifs_dep": 8,
-   "ifs_corresp": 18,
+   "ifs_corresp": 19,
    "classe": "agencia"
   },
   {
@@ -47870,7 +47870,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 1,
-   "corresp": 12,
+   "corresp": 10,
    "ifs_dep": 2,
    "ifs_corresp": 4,
    "classe": "posto"
@@ -47896,7 +47896,7 @@
    "agencia": 112,
    "posto": 69,
    "pae": 80,
-   "corresp": 669,
+   "corresp": 671,
    "ifs_dep": 30,
    "ifs_corresp": 47,
    "classe": "agencia"
@@ -47935,7 +47935,7 @@
    "agencia": 5,
    "posto": 19,
    "pae": 10,
-   "corresp": 180,
+   "corresp": 181,
    "ifs_dep": 12,
    "ifs_corresp": 30,
    "classe": "agencia"
@@ -48416,7 +48416,7 @@
    "agencia": 9,
    "posto": 16,
    "pae": 7,
-   "corresp": 125,
+   "corresp": 124,
    "ifs_dep": 14,
    "ifs_corresp": 26,
    "classe": "agencia"
@@ -48494,9 +48494,9 @@
    "agencia": 34,
    "posto": 77,
    "pae": 40,
-   "corresp": 459,
+   "corresp": 460,
    "ifs_dep": 24,
-   "ifs_corresp": 36,
+   "ifs_corresp": 37,
    "classe": "agencia"
   },
   {
@@ -48533,7 +48533,7 @@
    "agencia": 1,
    "posto": 2,
    "pae": 2,
-   "corresp": 22,
+   "corresp": 21,
    "ifs_dep": 4,
    "ifs_corresp": 7,
    "classe": "agencia"
@@ -48598,7 +48598,7 @@
    "agencia": 2,
    "posto": 6,
    "pae": 4,
-   "corresp": 43,
+   "corresp": 42,
    "ifs_dep": 7,
    "ifs_corresp": 11,
    "classe": "agencia"
@@ -48637,7 +48637,7 @@
    "agencia": 4,
    "posto": 8,
    "pae": 7,
-   "corresp": 88,
+   "corresp": 89,
    "ifs_dep": 8,
    "ifs_corresp": 24,
    "classe": "agencia"
@@ -48894,10 +48894,10 @@
    "nome": "Presidente Prudente",
    "uf": "SP",
    "regiao": "SE",
-   "agencia": 20,
+   "agencia": 19,
    "posto": 52,
    "pae": 20,
-   "corresp": 334,
+   "corresp": 333,
    "ifs_dep": 17,
    "ifs_corresp": 40,
    "classe": "agencia"
@@ -48962,7 +48962,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 0,
-   "corresp": 6,
+   "corresp": 7,
    "ifs_dep": 1,
    "ifs_corresp": 3,
    "classe": "posto"
@@ -49196,7 +49196,7 @@
    "agencia": 76,
    "posto": 123,
    "pae": 66,
-   "corresp": 1011,
+   "corresp": 1010,
    "ifs_dep": 37,
    "ifs_corresp": 52,
    "classe": "agencia"
@@ -49261,7 +49261,7 @@
    "agencia": 14,
    "posto": 30,
    "pae": 12,
-   "corresp": 229,
+   "corresp": 230,
    "ifs_dep": 16,
    "ifs_corresp": 29,
    "classe": "agencia"
@@ -49274,7 +49274,7 @@
    "agencia": 2,
    "posto": 4,
    "pae": 4,
-   "corresp": 19,
+   "corresp": 20,
    "ifs_dep": 6,
    "ifs_corresp": 7,
    "classe": "agencia"
@@ -49287,7 +49287,7 @@
    "agencia": 1,
    "posto": 4,
    "pae": 3,
-   "corresp": 11,
+   "corresp": 12,
    "ifs_dep": 5,
    "ifs_corresp": 8,
    "classe": "agencia"
@@ -49339,7 +49339,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 1,
-   "corresp": 6,
+   "corresp": 5,
    "ifs_dep": 1,
    "ifs_corresp": 2,
    "classe": "posto"
@@ -49469,7 +49469,7 @@
    "agencia": 3,
    "posto": 4,
    "pae": 5,
-   "corresp": 43,
+   "corresp": 41,
    "ifs_dep": 6,
    "ifs_corresp": 14,
    "classe": "agencia"
@@ -49534,7 +49534,7 @@
    "agencia": 7,
    "posto": 18,
    "pae": 13,
-   "corresp": 188,
+   "corresp": 189,
    "ifs_dep": 15,
    "ifs_corresp": 28,
    "classe": "agencia"
@@ -49804,12 +49804,12 @@
    "nome": "Santo André",
    "uf": "SP",
    "regiao": "SE",
-   "agencia": 42,
-   "posto": 79,
+   "agencia": 41,
+   "posto": 77,
    "pae": 83,
-   "corresp": 805,
+   "corresp": 807,
    "ifs_dep": 23,
-   "ifs_corresp": 48,
+   "ifs_corresp": 49,
    "classe": "agencia"
   },
   {
@@ -49909,10 +49909,10 @@
    "uf": "SP",
    "regiao": "SE",
    "agencia": 45,
-   "posto": 70,
+   "posto": 71,
    "pae": 52,
-   "corresp": 471,
-   "ifs_dep": 24,
+   "corresp": 470,
+   "ifs_dep": 25,
    "ifs_corresp": 42,
    "classe": "agencia"
   },
@@ -49934,10 +49934,10 @@
    "nome": "São Bernardo do Campo",
    "uf": "SP",
    "regiao": "SE",
-   "agencia": 55,
-   "posto": 106,
+   "agencia": 54,
+   "posto": 103,
    "pae": 77,
-   "corresp": 757,
+   "corresp": 755,
    "ifs_dep": 26,
    "ifs_corresp": 43,
    "classe": "agencia"
@@ -49948,7 +49948,7 @@
    "uf": "SP",
    "regiao": "SE",
    "agencia": 25,
-   "posto": 38,
+   "posto": 36,
    "pae": 27,
    "corresp": 238,
    "ifs_dep": 17,
@@ -49961,11 +49961,11 @@
    "uf": "SP",
    "regiao": "SE",
    "agencia": 19,
-   "posto": 45,
+   "posto": 44,
    "pae": 23,
-   "corresp": 321,
+   "corresp": 323,
    "ifs_dep": 17,
-   "ifs_corresp": 37,
+   "ifs_corresp": 39,
    "classe": "agencia"
   },
   {
@@ -50091,10 +50091,10 @@
    "uf": "SP",
    "regiao": "SE",
    "agencia": 41,
-   "posto": 90,
+   "posto": 91,
    "pae": 39,
-   "corresp": 868,
-   "ifs_dep": 29,
+   "corresp": 866,
+   "ifs_dep": 30,
    "ifs_corresp": 53,
    "classe": "agencia"
   },
@@ -50106,7 +50106,7 @@
    "agencia": 53,
    "posto": 109,
    "pae": 62,
-   "corresp": 708,
+   "corresp": 709,
    "ifs_dep": 36,
    "ifs_corresp": 50,
    "classe": "agencia"
@@ -50168,11 +50168,11 @@
    "nome": "São Paulo",
    "uf": "SP",
    "regiao": "SE",
-   "agencia": 1290,
-   "posto": 1651,
+   "agencia": 1288,
+   "posto": 1642,
    "pae": 1475,
-   "corresp": 10484,
-   "ifs_dep": 405,
+   "corresp": 10488,
+   "ifs_dep": 406,
    "ifs_corresp": 89,
    "classe": "agencia"
   },
@@ -50209,10 +50209,10 @@
    "regiao": "SE",
    "agencia": 5,
    "posto": 11,
-   "pae": 7,
-   "corresp": 90,
-   "ifs_dep": 11,
-   "ifs_corresp": 22,
+   "pae": 9,
+   "corresp": 91,
+   "ifs_dep": 12,
+   "ifs_corresp": 23,
    "classe": "agencia"
   },
   {
@@ -50262,7 +50262,7 @@
    "agencia": 12,
    "posto": 17,
    "pae": 17,
-   "corresp": 164,
+   "corresp": 165,
    "ifs_dep": 11,
    "ifs_corresp": 28,
    "classe": "agencia"
@@ -50377,10 +50377,10 @@
    "uf": "SP",
    "regiao": "SE",
    "agencia": 2,
-   "posto": 1,
+   "posto": 2,
    "pae": 4,
-   "corresp": 17,
-   "ifs_dep": 3,
+   "corresp": 16,
+   "ifs_dep": 4,
    "ifs_corresp": 6,
    "classe": "agencia"
   },
@@ -50389,13 +50389,13 @@
    "nome": "Silveiras",
    "uf": "SP",
    "regiao": "SE",
-   "agencia": 1,
+   "agencia": 0,
    "posto": 0,
    "pae": 1,
-   "corresp": 7,
-   "ifs_dep": 2,
+   "corresp": 6,
+   "ifs_dep": 1,
    "ifs_corresp": 3,
-   "classe": "agencia"
+   "classe": "posto"
   },
   {
    "cod": "3552106",
@@ -50455,11 +50455,11 @@
    "uf": "SP",
    "regiao": "SE",
    "agencia": 11,
-   "posto": 18,
+   "posto": 17,
    "pae": 17,
-   "corresp": 296,
+   "corresp": 297,
    "ifs_dep": 11,
-   "ifs_corresp": 31,
+   "ifs_corresp": 32,
    "classe": "agencia"
   },
   {
@@ -50704,7 +50704,7 @@
    "agencia": 7,
    "posto": 16,
    "pae": 8,
-   "corresp": 100,
+   "corresp": 99,
    "ifs_dep": 12,
    "ifs_corresp": 23,
    "classe": "agencia"
@@ -50717,7 +50717,7 @@
    "agencia": 22,
    "posto": 44,
    "pae": 27,
-   "corresp": 417,
+   "corresp": 418,
    "ifs_dep": 21,
    "ifs_corresp": 45,
    "classe": "agencia"
@@ -50795,7 +50795,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 2,
-   "corresp": 9,
+   "corresp": 8,
    "ifs_dep": 1,
    "ifs_corresp": 3,
    "classe": "posto"
@@ -50834,7 +50834,7 @@
    "agencia": 3,
    "posto": 1,
    "pae": 3,
-   "corresp": 23,
+   "corresp": 19,
    "ifs_dep": 4,
    "ifs_corresp": 10,
    "classe": "agencia"
@@ -51094,9 +51094,9 @@
    "agencia": 3,
    "posto": 2,
    "pae": 4,
-   "corresp": 52,
+   "corresp": 53,
    "ifs_dep": 6,
-   "ifs_corresp": 17,
+   "ifs_corresp": 18,
    "classe": "agencia"
   },
   {
@@ -51380,7 +51380,7 @@
    "agencia": 2,
    "posto": 3,
    "pae": 3,
-   "corresp": 69,
+   "corresp": 68,
    "ifs_dep": 6,
    "ifs_corresp": 15,
    "classe": "agencia"
@@ -51497,7 +51497,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 1,
-   "corresp": 7,
+   "corresp": 6,
    "ifs_dep": 2,
    "ifs_corresp": 5,
    "classe": "posto"
@@ -51759,7 +51759,7 @@
    "pae": 1,
    "corresp": 16,
    "ifs_dep": 3,
-   "ifs_corresp": 9,
+   "ifs_corresp": 10,
    "classe": "posto"
   },
   {
@@ -52004,7 +52004,7 @@
    "agencia": 6,
    "posto": 12,
    "pae": 12,
-   "corresp": 135,
+   "corresp": 136,
    "ifs_dep": 13,
    "ifs_corresp": 23,
    "classe": "agencia"
@@ -52030,7 +52030,7 @@
    "agencia": 8,
    "posto": 19,
    "pae": 6,
-   "corresp": 205,
+   "corresp": 206,
    "ifs_dep": 13,
    "ifs_corresp": 24,
    "classe": "agencia"
@@ -52108,7 +52108,7 @@
    "agencia": 2,
    "posto": 5,
    "pae": 2,
-   "corresp": 27,
+   "corresp": 26,
    "ifs_dep": 7,
    "ifs_corresp": 9,
    "classe": "agencia"
@@ -52136,7 +52136,7 @@
    "pae": 23,
    "corresp": 613,
    "ifs_dep": 27,
-   "ifs_corresp": 43,
+   "ifs_corresp": 42,
    "classe": "agencia"
   },
   {
@@ -52264,7 +52264,7 @@
    "agencia": 8,
    "posto": 14,
    "pae": 11,
-   "corresp": 186,
+   "corresp": 187,
    "ifs_dep": 13,
    "ifs_corresp": 25,
    "classe": "agencia"
@@ -52277,7 +52277,7 @@
    "agencia": 4,
    "posto": 5,
    "pae": 3,
-   "corresp": 33,
+   "corresp": 32,
    "ifs_dep": 7,
    "ifs_corresp": 13,
    "classe": "agencia"
@@ -52340,11 +52340,11 @@
    "uf": "PR",
    "regiao": "S",
    "agencia": 4,
-   "posto": 7,
+   "posto": 6,
    "pae": 5,
-   "corresp": 88,
+   "corresp": 89,
    "ifs_dep": 10,
-   "ifs_corresp": 23,
+   "ifs_corresp": 24,
    "classe": "agencia"
   },
   {
@@ -52457,10 +52457,10 @@
    "uf": "PR",
    "regiao": "S",
    "agencia": 196,
-   "posto": 304,
-   "pae": 247,
-   "corresp": 3025,
-   "ifs_dep": 83,
+   "posto": 302,
+   "pae": 246,
+   "corresp": 3031,
+   "ifs_dep": 84,
    "ifs_corresp": 69,
    "classe": "agencia"
   },
@@ -52485,7 +52485,7 @@
    "agencia": 1,
    "posto": 1,
    "pae": 1,
-   "corresp": 10,
+   "corresp": 9,
    "ifs_dep": 3,
    "ifs_corresp": 5,
    "classe": "agencia"
@@ -52654,7 +52654,7 @@
    "agencia": 6,
    "posto": 8,
    "pae": 4,
-   "corresp": 139,
+   "corresp": 140,
    "ifs_dep": 10,
    "ifs_corresp": 20,
    "classe": "agencia"
@@ -52810,7 +52810,7 @@
    "agencia": 6,
    "posto": 29,
    "pae": 4,
-   "corresp": 179,
+   "corresp": 178,
    "ifs_dep": 14,
    "ifs_corresp": 29,
    "classe": "agencia"
@@ -52862,7 +52862,7 @@
    "agencia": 2,
    "posto": 6,
    "pae": 4,
-   "corresp": 77,
+   "corresp": 76,
    "ifs_dep": 8,
    "ifs_corresp": 17,
    "classe": "agencia"
@@ -52992,7 +52992,7 @@
    "agencia": 9,
    "posto": 36,
    "pae": 14,
-   "corresp": 347,
+   "corresp": 350,
    "ifs_dep": 19,
    "ifs_corresp": 39,
    "classe": "agencia"
@@ -53083,7 +53083,7 @@
    "agencia": 2,
    "posto": 3,
    "pae": 1,
-   "corresp": 26,
+   "corresp": 25,
    "ifs_dep": 5,
    "ifs_corresp": 5,
    "classe": "agencia"
@@ -53382,7 +53382,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 1,
-   "corresp": 5,
+   "corresp": 4,
    "ifs_dep": 2,
    "ifs_corresp": 3,
    "classe": "posto"
@@ -53434,7 +53434,7 @@
    "agencia": 3,
    "posto": 3,
    "pae": 3,
-   "corresp": 49,
+   "corresp": 50,
    "ifs_dep": 6,
    "ifs_corresp": 13,
    "classe": "agencia"
@@ -53720,9 +53720,9 @@
    "agencia": 46,
    "posto": 102,
    "pae": 56,
-   "corresp": 829,
-   "ifs_dep": 29,
-   "ifs_corresp": 47,
+   "corresp": 831,
+   "ifs_dep": 30,
+   "ifs_corresp": 48,
    "classe": "agencia"
   },
   {
@@ -53798,7 +53798,7 @@
    "agencia": 3,
    "posto": 4,
    "pae": 3,
-   "corresp": 28,
+   "corresp": 27,
    "ifs_dep": 6,
    "ifs_corresp": 10,
    "classe": "agencia"
@@ -53811,7 +53811,7 @@
    "agencia": 4,
    "posto": 3,
    "pae": 3,
-   "corresp": 47,
+   "corresp": 48,
    "ifs_dep": 7,
    "ifs_corresp": 15,
    "classe": "agencia"
@@ -53876,9 +53876,9 @@
    "agencia": 4,
    "posto": 16,
    "pae": 3,
-   "corresp": 130,
+   "corresp": 129,
    "ifs_dep": 11,
-   "ifs_corresp": 23,
+   "ifs_corresp": 22,
    "classe": "agencia"
   },
   {
@@ -54045,7 +54045,7 @@
    "agencia": 4,
    "posto": 4,
    "pae": 19,
-   "corresp": 32,
+   "corresp": 33,
    "ifs_dep": 7,
    "ifs_corresp": 11,
    "classe": "agencia"
@@ -54058,7 +54058,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 0,
-   "corresp": 8,
+   "corresp": 9,
    "ifs_dep": 1,
    "ifs_corresp": 4,
    "classe": "posto"
@@ -54149,7 +54149,7 @@
    "agencia": 2,
    "posto": 3,
    "pae": 4,
-   "corresp": 15,
+   "corresp": 16,
    "ifs_dep": 6,
    "ifs_corresp": 5,
    "classe": "agencia"
@@ -54305,7 +54305,7 @@
    "agencia": 3,
    "posto": 4,
    "pae": 3,
-   "corresp": 26,
+   "corresp": 25,
    "ifs_dep": 6,
    "ifs_corresp": 11,
    "classe": "agencia"
@@ -54552,7 +54552,7 @@
    "agencia": 5,
    "posto": 19,
    "pae": 6,
-   "corresp": 144,
+   "corresp": 143,
    "ifs_dep": 13,
    "ifs_corresp": 27,
    "classe": "agencia"
@@ -54578,7 +54578,7 @@
    "agencia": 8,
    "posto": 28,
    "pae": 8,
-   "corresp": 159,
+   "corresp": 160,
    "ifs_dep": 14,
    "ifs_corresp": 28,
    "classe": "agencia"
@@ -54656,7 +54656,7 @@
    "agencia": 0,
    "posto": 3,
    "pae": 1,
-   "corresp": 17,
+   "corresp": 18,
    "ifs_dep": 4,
    "ifs_corresp": 9,
    "classe": "posto"
@@ -54955,7 +54955,7 @@
    "agencia": 2,
    "posto": 10,
    "pae": 5,
-   "corresp": 75,
+   "corresp": 76,
    "ifs_dep": 10,
    "ifs_corresp": 21,
    "classe": "agencia"
@@ -55020,7 +55020,7 @@
    "agencia": 3,
    "posto": 5,
    "pae": 4,
-   "corresp": 52,
+   "corresp": 54,
    "ifs_dep": 8,
    "ifs_corresp": 11,
    "classe": "agencia"
@@ -55111,7 +55111,7 @@
    "agencia": 2,
    "posto": 8,
    "pae": 3,
-   "corresp": 53,
+   "corresp": 54,
    "ifs_dep": 7,
    "ifs_corresp": 13,
    "classe": "agencia"
@@ -55501,7 +55501,7 @@
    "agencia": 0,
    "posto": 3,
    "pae": 2,
-   "corresp": 11,
+   "corresp": 12,
    "ifs_dep": 4,
    "ifs_corresp": 6,
    "classe": "posto"
@@ -55577,7 +55577,7 @@
    "uf": "PR",
    "regiao": "S",
    "agencia": 4,
-   "posto": 10,
+   "posto": 8,
    "pae": 4,
    "corresp": 59,
    "ifs_dep": 8,
@@ -55670,7 +55670,7 @@
    "agencia": 2,
    "posto": 3,
    "pae": 5,
-   "corresp": 42,
+   "corresp": 41,
    "ifs_dep": 6,
    "ifs_corresp": 7,
    "classe": "agencia"
@@ -55787,7 +55787,7 @@
    "agencia": 15,
    "posto": 40,
    "pae": 21,
-   "corresp": 405,
+   "corresp": 406,
    "ifs_dep": 19,
    "ifs_corresp": 36,
    "classe": "agencia"
@@ -55813,9 +55813,9 @@
    "agencia": 3,
    "posto": 6,
    "pae": 3,
-   "corresp": 79,
+   "corresp": 80,
    "ifs_dep": 8,
-   "ifs_corresp": 17,
+   "ifs_corresp": 18,
    "classe": "agencia"
   },
   {
@@ -56164,7 +56164,7 @@
    "agencia": 7,
    "posto": 47,
    "pae": 8,
-   "corresp": 262,
+   "corresp": 263,
    "ifs_dep": 20,
    "ifs_corresp": 31,
    "classe": "agencia"
@@ -56268,7 +56268,7 @@
    "agencia": 6,
    "posto": 24,
    "pae": 13,
-   "corresp": 313,
+   "corresp": 312,
    "ifs_dep": 13,
    "ifs_corresp": 36,
    "classe": "agencia"
@@ -56671,9 +56671,9 @@
    "agencia": 5,
    "posto": 14,
    "pae": 3,
-   "corresp": 176,
+   "corresp": 175,
    "ifs_dep": 15,
-   "ifs_corresp": 36,
+   "ifs_corresp": 35,
    "classe": "agencia"
   },
   {
@@ -56840,7 +56840,7 @@
    "agencia": 2,
    "posto": 7,
    "pae": 4,
-   "corresp": 55,
+   "corresp": 57,
    "ifs_dep": 8,
    "ifs_corresp": 15,
    "classe": "agencia"
@@ -56903,10 +56903,10 @@
    "uf": "SC",
    "regiao": "S",
    "agencia": 38,
-   "posto": 94,
+   "posto": 95,
    "pae": 50,
    "corresp": 521,
-   "ifs_dep": 31,
+   "ifs_dep": 32,
    "ifs_corresp": 45,
    "classe": "agencia"
   },
@@ -57061,9 +57061,9 @@
    "agencia": 7,
    "posto": 7,
    "pae": 5,
-   "corresp": 163,
+   "corresp": 164,
    "ifs_dep": 12,
-   "ifs_corresp": 26,
+   "ifs_corresp": 27,
    "classe": "agencia"
   },
   {
@@ -57165,7 +57165,7 @@
    "agencia": 3,
    "posto": 8,
    "pae": 4,
-   "corresp": 92,
+   "corresp": 91,
    "ifs_dep": 11,
    "ifs_corresp": 20,
    "classe": "agencia"
@@ -57293,10 +57293,10 @@
    "uf": "SC",
    "regiao": "S",
    "agencia": 24,
-   "posto": 73,
+   "posto": 74,
    "pae": 17,
-   "corresp": 553,
-   "ifs_dep": 28,
+   "corresp": 552,
+   "ifs_dep": 29,
    "ifs_corresp": 47,
    "classe": "agencia"
   },
@@ -57308,7 +57308,7 @@
    "agencia": 2,
    "posto": 5,
    "pae": 4,
-   "corresp": 42,
+   "corresp": 41,
    "ifs_dep": 5,
    "ifs_corresp": 13,
    "classe": "agencia"
@@ -57321,9 +57321,9 @@
    "agencia": 7,
    "posto": 27,
    "pae": 5,
-   "corresp": 157,
+   "corresp": 158,
    "ifs_dep": 21,
-   "ifs_corresp": 29,
+   "ifs_corresp": 30,
    "classe": "agencia"
   },
   {
@@ -57386,7 +57386,7 @@
    "agencia": 1,
    "posto": 5,
    "pae": 3,
-   "corresp": 27,
+   "corresp": 28,
    "ifs_dep": 6,
    "ifs_corresp": 11,
    "classe": "agencia"
@@ -57397,9 +57397,9 @@
    "uf": "SC",
    "regiao": "S",
    "agencia": 17,
-   "posto": 42,
+   "posto": 43,
    "pae": 23,
-   "corresp": 451,
+   "corresp": 452,
    "ifs_dep": 22,
    "ifs_corresp": 44,
    "classe": "agencia"
@@ -57566,11 +57566,11 @@
    "uf": "SC",
    "regiao": "S",
    "agencia": 74,
-   "posto": 117,
+   "posto": 115,
    "pae": 105,
-   "corresp": 720,
+   "corresp": 724,
    "ifs_dep": 56,
-   "ifs_corresp": 57,
+   "ifs_corresp": 58,
    "classe": "agencia"
   },
   {
@@ -57711,7 +57711,7 @@
    "agencia": 1,
    "posto": 1,
    "pae": 4,
-   "corresp": 18,
+   "corresp": 19,
    "ifs_dep": 5,
    "ifs_corresp": 8,
    "classe": "agencia"
@@ -57841,7 +57841,7 @@
    "agencia": 3,
    "posto": 10,
    "pae": 3,
-   "corresp": 138,
+   "corresp": 137,
    "ifs_dep": 11,
    "ifs_corresp": 24,
    "classe": "agencia"
@@ -57906,7 +57906,7 @@
    "agencia": 2,
    "posto": 17,
    "pae": 5,
-   "corresp": 92,
+   "corresp": 93,
    "ifs_dep": 12,
    "ifs_corresp": 23,
    "classe": "agencia"
@@ -58010,9 +58010,9 @@
    "agencia": 0,
    "posto": 2,
    "pae": 0,
-   "corresp": 3,
+   "corresp": 4,
    "ifs_dep": 2,
-   "ifs_corresp": 3,
+   "ifs_corresp": 4,
    "classe": "posto"
   },
   {
@@ -58062,7 +58062,7 @@
    "agencia": 18,
    "posto": 53,
    "pae": 15,
-   "corresp": 422,
+   "corresp": 423,
    "ifs_dep": 24,
    "ifs_corresp": 51,
    "classe": "agencia"
@@ -58075,7 +58075,7 @@
    "agencia": 5,
    "posto": 16,
    "pae": 6,
-   "corresp": 98,
+   "corresp": 100,
    "ifs_dep": 14,
    "ifs_corresp": 23,
    "classe": "agencia"
@@ -58164,11 +58164,11 @@
    "uf": "SC",
    "regiao": "S",
    "agencia": 12,
-   "posto": 47,
+   "posto": 46,
    "pae": 17,
-   "corresp": 256,
+   "corresp": 257,
    "ifs_dep": 20,
-   "ifs_corresp": 29,
+   "ifs_corresp": 30,
    "classe": "agencia"
   },
   {
@@ -58192,9 +58192,9 @@
    "agencia": 8,
    "posto": 11,
    "pae": 5,
-   "corresp": 79,
+   "corresp": 80,
    "ifs_dep": 16,
-   "ifs_corresp": 19,
+   "ifs_corresp": 20,
    "classe": "agencia"
   },
   {
@@ -58255,11 +58255,11 @@
    "uf": "SC",
    "regiao": "S",
    "agencia": 9,
-   "posto": 34,
+   "posto": 33,
    "pae": 19,
-   "corresp": 319,
+   "corresp": 320,
    "ifs_dep": 18,
-   "ifs_corresp": 39,
+   "ifs_corresp": 40,
    "classe": "agencia"
   },
   {
@@ -58270,7 +58270,7 @@
    "agencia": 2,
    "posto": 6,
    "pae": 4,
-   "corresp": 60,
+   "corresp": 59,
    "ifs_dep": 10,
    "ifs_corresp": 17,
    "classe": "agencia"
@@ -58374,7 +58374,7 @@
    "agencia": 1,
    "posto": 4,
    "pae": 3,
-   "corresp": 11,
+   "corresp": 12,
    "ifs_dep": 6,
    "ifs_corresp": 6,
    "classe": "agencia"
@@ -58467,7 +58467,7 @@
    "pae": 3,
    "corresp": 86,
    "ifs_dep": 8,
-   "ifs_corresp": 14,
+   "ifs_corresp": 15,
    "classe": "agencia"
   },
   {
@@ -58699,7 +58699,7 @@
    "agencia": 2,
    "posto": 7,
    "pae": 4,
-   "corresp": 50,
+   "corresp": 49,
    "ifs_dep": 9,
    "ifs_corresp": 15,
    "classe": "agencia"
@@ -58777,7 +58777,7 @@
    "agencia": 10,
    "posto": 18,
    "pae": 33,
-   "corresp": 364,
+   "corresp": 366,
    "ifs_dep": 15,
    "ifs_corresp": 42,
    "classe": "agencia"
@@ -58970,7 +58970,7 @@
    "uf": "SC",
    "regiao": "S",
    "agencia": 2,
-   "posto": 8,
+   "posto": 7,
    "pae": 2,
    "corresp": 67,
    "ifs_dep": 7,
@@ -59078,7 +59078,7 @@
    "pae": 3,
    "corresp": 44,
    "ifs_dep": 6,
-   "ifs_corresp": 15,
+   "ifs_corresp": 16,
    "classe": "agencia"
   },
   {
@@ -59349,7 +59349,7 @@
    "agencia": 1,
    "posto": 4,
    "pae": 1,
-   "corresp": 21,
+   "corresp": 20,
    "ifs_dep": 5,
    "ifs_corresp": 14,
    "classe": "agencia"
@@ -59659,11 +59659,11 @@
    "uf": "SC",
    "regiao": "S",
    "agencia": 17,
-   "posto": 37,
+   "posto": 36,
    "pae": 49,
-   "corresp": 586,
+   "corresp": 591,
    "ifs_dep": 25,
-   "ifs_corresp": 52,
+   "ifs_corresp": 53,
    "classe": "agencia"
   },
   {
@@ -59908,7 +59908,7 @@
    "agencia": 4,
    "posto": 10,
    "pae": 3,
-   "corresp": 99,
+   "corresp": 98,
    "ifs_dep": 11,
    "ifs_corresp": 21,
    "classe": "agencia"
@@ -60103,7 +60103,7 @@
    "agencia": 2,
    "posto": 3,
    "pae": 2,
-   "corresp": 29,
+   "corresp": 30,
    "ifs_dep": 5,
    "ifs_corresp": 10,
    "classe": "agencia"
@@ -60181,7 +60181,7 @@
    "agencia": 0,
    "posto": 4,
    "pae": 1,
-   "corresp": 9,
+   "corresp": 10,
    "ifs_dep": 3,
    "ifs_corresp": 5,
    "classe": "posto"
@@ -60205,11 +60205,11 @@
    "uf": "SC",
    "regiao": "S",
    "agencia": 3,
-   "posto": 11,
+   "posto": 12,
    "pae": 9,
-   "corresp": 128,
+   "corresp": 129,
    "ifs_dep": 16,
-   "ifs_corresp": 23,
+   "ifs_corresp": 24,
    "classe": "agencia"
   },
   {
@@ -60336,7 +60336,7 @@
    "regiao": "S",
    "agencia": 7,
    "posto": 7,
-   "pae": 20,
+   "pae": 23,
    "corresp": 102,
    "ifs_dep": 13,
    "ifs_corresp": 20,
@@ -60413,11 +60413,11 @@
    "uf": "RS",
    "regiao": "S",
    "agencia": 6,
-   "posto": 8,
-   "pae": 30,
-   "corresp": 101,
+   "posto": 7,
+   "pae": 29,
+   "corresp": 102,
    "ifs_dep": 10,
-   "ifs_corresp": 24,
+   "ifs_corresp": 25,
    "classe": "agencia"
   },
   {
@@ -60545,7 +60545,7 @@
    "agencia": 1,
    "posto": 2,
    "pae": 1,
-   "corresp": 12,
+   "corresp": 13,
    "ifs_dep": 3,
    "ifs_corresp": 10,
    "classe": "agencia"
@@ -60909,7 +60909,7 @@
    "agencia": 3,
    "posto": 3,
    "pae": 4,
-   "corresp": 20,
+   "corresp": 19,
    "ifs_dep": 6,
    "ifs_corresp": 9,
    "classe": "agencia"
@@ -61049,11 +61049,11 @@
    "nome": "Cachoeira do Sul",
    "uf": "RS",
    "regiao": "S",
-   "agencia": 8,
+   "agencia": 7,
    "posto": 12,
    "pae": 21,
    "corresp": 123,
-   "ifs_dep": 13,
+   "ifs_dep": 12,
    "ifs_corresp": 28,
    "classe": "agencia"
   },
@@ -61169,7 +61169,7 @@
    "agencia": 1,
    "posto": 2,
    "pae": 0,
-   "corresp": 13,
+   "corresp": 15,
    "ifs_dep": 3,
    "ifs_corresp": 4,
    "classe": "agencia"
@@ -61286,7 +61286,7 @@
    "agencia": 3,
    "posto": 8,
    "pae": 5,
-   "corresp": 71,
+   "corresp": 70,
    "ifs_dep": 10,
    "ifs_corresp": 14,
    "classe": "agencia"
@@ -61336,11 +61336,11 @@
    "uf": "RS",
    "regiao": "S",
    "agencia": 6,
-   "posto": 6,
+   "posto": 7,
    "pae": 28,
-   "corresp": 57,
+   "corresp": 56,
    "ifs_dep": 13,
-   "ifs_corresp": 24,
+   "ifs_corresp": 23,
    "classe": "agencia"
   },
   {
@@ -61505,11 +61505,11 @@
    "uf": "RS",
    "regiao": "S",
    "agencia": 53,
-   "posto": 83,
+   "posto": 84,
    "pae": 111,
-   "corresp": 685,
-   "ifs_dep": 28,
-   "ifs_corresp": 53,
+   "corresp": 687,
+   "ifs_dep": 29,
+   "ifs_corresp": 54,
    "classe": "agencia"
   },
   {
@@ -62182,8 +62182,8 @@
    "regiao": "S",
    "agencia": 13,
    "posto": 30,
-   "pae": 20,
-   "corresp": 186,
+   "pae": 21,
+   "corresp": 185,
    "ifs_dep": 18,
    "ifs_corresp": 34,
    "classe": "agencia"
@@ -62377,7 +62377,7 @@
    "regiao": "S",
    "agencia": 8,
    "posto": 14,
-   "pae": 18,
+   "pae": 17,
    "corresp": 89,
    "ifs_dep": 14,
    "ifs_corresp": 21,
@@ -62676,8 +62676,8 @@
    "regiao": "S",
    "agencia": 13,
    "posto": 25,
-   "pae": 55,
-   "corresp": 228,
+   "pae": 56,
+   "corresp": 227,
    "ifs_dep": 13,
    "ifs_corresp": 40,
    "classe": "agencia"
@@ -62729,7 +62729,7 @@
    "agencia": 2,
    "posto": 2,
    "pae": 1,
-   "corresp": 15,
+   "corresp": 14,
    "ifs_dep": 4,
    "ifs_corresp": 7,
    "classe": "agencia"
@@ -62872,7 +62872,7 @@
    "agencia": 3,
    "posto": 5,
    "pae": 9,
-   "corresp": 31,
+   "corresp": 29,
    "ifs_dep": 11,
    "ifs_corresp": 17,
    "classe": "agencia"
@@ -63093,9 +63093,9 @@
    "agencia": 3,
    "posto": 4,
    "pae": 7,
-   "corresp": 40,
+   "corresp": 41,
    "ifs_dep": 9,
-   "ifs_corresp": 14,
+   "ifs_corresp": 15,
    "classe": "agencia"
   },
   {
@@ -63301,7 +63301,7 @@
    "agencia": 2,
    "posto": 1,
    "pae": 1,
-   "corresp": 19,
+   "corresp": 18,
    "ifs_dep": 3,
    "ifs_corresp": 5,
    "classe": "agencia"
@@ -63443,9 +63443,9 @@
    "regiao": "S",
    "agencia": 2,
    "posto": 3,
-   "pae": 1,
+   "pae": 2,
    "corresp": 5,
-   "ifs_dep": 4,
+   "ifs_dep": 5,
    "ifs_corresp": 3,
    "classe": "agencia"
   },
@@ -63834,9 +63834,9 @@
    "agencia": 1,
    "posto": 2,
    "pae": 1,
-   "corresp": 4,
+   "corresp": 3,
    "ifs_dep": 3,
-   "ifs_corresp": 3,
+   "ifs_corresp": 2,
    "classe": "agencia"
   },
   {
@@ -63964,7 +63964,7 @@
    "agencia": 2,
    "posto": 4,
    "pae": 10,
-   "corresp": 14,
+   "corresp": 13,
    "ifs_dep": 8,
    "ifs_corresp": 6,
    "classe": "agencia"
@@ -63992,7 +63992,7 @@
    "pae": 50,
    "corresp": 420,
    "ifs_dep": 20,
-   "ifs_corresp": 37,
+   "ifs_corresp": 38,
    "classe": "agencia"
   },
   {
@@ -64094,7 +64094,7 @@
    "agencia": 3,
    "posto": 6,
    "pae": 7,
-   "corresp": 103,
+   "corresp": 104,
    "ifs_dep": 9,
    "ifs_corresp": 25,
    "classe": "agencia"
@@ -64223,7 +64223,7 @@
    "regiao": "S",
    "agencia": 25,
    "posto": 32,
-   "pae": 37,
+   "pae": 38,
    "corresp": 330,
    "ifs_dep": 19,
    "ifs_corresp": 48,
@@ -64304,7 +64304,7 @@
    "pae": 69,
    "corresp": 356,
    "ifs_dep": 17,
-   "ifs_corresp": 44,
+   "ifs_corresp": 43,
    "classe": "agencia"
   },
   {
@@ -64471,9 +64471,9 @@
    "agencia": 0,
    "posto": 3,
    "pae": 1,
-   "corresp": 4,
+   "corresp": 5,
    "ifs_dep": 4,
-   "ifs_corresp": 3,
+   "ifs_corresp": 4,
    "classe": "posto"
   },
   {
@@ -64496,10 +64496,10 @@
    "regiao": "S",
    "agencia": 226,
    "posto": 235,
-   "pae": 373,
-   "corresp": 1390,
-   "ifs_dep": 83,
-   "ifs_corresp": 70,
+   "pae": 372,
+   "corresp": 1391,
+   "ifs_dep": 84,
+   "ifs_corresp": 71,
    "classe": "agencia"
   },
   {
@@ -64679,7 +64679,7 @@
    "agencia": 1,
    "posto": 3,
    "pae": 0,
-   "corresp": 15,
+   "corresp": 14,
    "ifs_dep": 4,
    "ifs_corresp": 4,
    "classe": "agencia"
@@ -64730,8 +64730,8 @@
    "regiao": "S",
    "agencia": 14,
    "posto": 15,
-   "pae": 53,
-   "corresp": 179,
+   "pae": 54,
+   "corresp": 180,
    "ifs_dep": 13,
    "ifs_corresp": 29,
    "classe": "agencia"
@@ -64809,9 +64809,9 @@
    "agencia": 2,
    "posto": 4,
    "pae": 7,
-   "corresp": 24,
+   "corresp": 22,
    "ifs_dep": 8,
-   "ifs_corresp": 14,
+   "ifs_corresp": 13,
    "classe": "agencia"
   },
   {
@@ -64991,7 +64991,7 @@
    "agencia": 15,
    "posto": 21,
    "pae": 30,
-   "corresp": 241,
+   "corresp": 240,
    "ifs_dep": 14,
    "ifs_corresp": 42,
    "classe": "agencia"
@@ -65002,9 +65002,9 @@
    "uf": "RS",
    "regiao": "S",
    "agencia": 28,
-   "posto": 42,
+   "posto": 41,
    "pae": 75,
-   "corresp": 348,
+   "corresp": 347,
    "ifs_dep": 19,
    "ifs_corresp": 39,
    "classe": "agencia"
@@ -65068,7 +65068,7 @@
    "regiao": "S",
    "agencia": 7,
    "posto": 18,
-   "pae": 15,
+   "pae": 18,
    "corresp": 209,
    "ifs_dep": 13,
    "ifs_corresp": 23,
@@ -65095,7 +65095,7 @@
    "agencia": 3,
    "posto": 2,
    "pae": 2,
-   "corresp": 44,
+   "corresp": 43,
    "ifs_dep": 5,
    "ifs_corresp": 15,
    "classe": "agencia"
@@ -65253,7 +65253,7 @@
    "pae": 4,
    "corresp": 30,
    "ifs_dep": 5,
-   "ifs_corresp": 11,
+   "ifs_corresp": 10,
    "classe": "agencia"
   },
   {
@@ -65446,9 +65446,9 @@
    "agencia": 20,
    "posto": 28,
    "pae": 43,
-   "corresp": 215,
+   "corresp": 216,
    "ifs_dep": 16,
-   "ifs_corresp": 37,
+   "ifs_corresp": 38,
    "classe": "agencia"
   },
   {
@@ -65719,7 +65719,7 @@
    "agencia": 9,
    "posto": 5,
    "pae": 21,
-   "corresp": 143,
+   "corresp": 142,
    "ifs_dep": 10,
    "ifs_corresp": 25,
    "classe": "agencia"
@@ -65823,7 +65823,7 @@
    "agencia": 3,
    "posto": 4,
    "pae": 5,
-   "corresp": 37,
+   "corresp": 38,
    "ifs_dep": 9,
    "ifs_corresp": 11,
    "classe": "agencia"
@@ -66135,7 +66135,7 @@
    "agencia": 6,
    "posto": 6,
    "pae": 16,
-   "corresp": 81,
+   "corresp": 80,
    "ifs_dep": 13,
    "ifs_corresp": 23,
    "classe": "agencia"
@@ -66433,7 +66433,7 @@
    "regiao": "S",
    "agencia": 6,
    "posto": 11,
-   "pae": 12,
+   "pae": 13,
    "corresp": 108,
    "ifs_dep": 12,
    "ifs_corresp": 21,
@@ -66498,7 +66498,7 @@
    "regiao": "S",
    "agencia": 3,
    "posto": 8,
-   "pae": 7,
+   "pae": 8,
    "corresp": 98,
    "ifs_dep": 11,
    "ifs_corresp": 25,
@@ -66525,7 +66525,7 @@
    "agencia": 3,
    "posto": 7,
    "pae": 5,
-   "corresp": 29,
+   "corresp": 28,
    "ifs_dep": 11,
    "ifs_corresp": 14,
    "classe": "agencia"
@@ -66563,7 +66563,7 @@
    "regiao": "S",
    "agencia": 10,
    "posto": 13,
-   "pae": 39,
+   "pae": 42,
    "corresp": 135,
    "ifs_dep": 12,
    "ifs_corresp": 29,
@@ -66978,10 +66978,10 @@
    "uf": "MS",
    "regiao": "CO",
    "agencia": 56,
-   "posto": 132,
+   "posto": 133,
    "pae": 86,
-   "corresp": 1419,
-   "ifs_dep": 36,
+   "corresp": 1421,
+   "ifs_dep": 37,
    "ifs_corresp": 59,
    "classe": "agencia"
   },
@@ -67006,7 +67006,7 @@
    "agencia": 3,
    "posto": 3,
    "pae": 3,
-   "corresp": 36,
+   "corresp": 35,
    "ifs_dep": 5,
    "ifs_corresp": 11,
    "classe": "agencia"
@@ -67136,7 +67136,7 @@
    "agencia": 14,
    "posto": 36,
    "pae": 15,
-   "corresp": 409,
+   "corresp": 412,
    "ifs_dep": 19,
    "ifs_corresp": 40,
    "classe": "agencia"
@@ -67344,9 +67344,9 @@
    "agencia": 0,
    "posto": 2,
    "pae": 2,
-   "corresp": 9,
+   "corresp": 8,
    "ifs_dep": 3,
-   "ifs_corresp": 5,
+   "ifs_corresp": 4,
    "classe": "posto"
   },
   {
@@ -67409,7 +67409,7 @@
    "agencia": 4,
    "posto": 7,
    "pae": 5,
-   "corresp": 92,
+   "corresp": 91,
    "ifs_dep": 9,
    "ifs_corresp": 21,
    "classe": "agencia"
@@ -67565,7 +67565,7 @@
    "agencia": 3,
    "posto": 4,
    "pae": 3,
-   "corresp": 55,
+   "corresp": 56,
    "ifs_dep": 6,
    "ifs_corresp": 14,
    "classe": "agencia"
@@ -67617,7 +67617,7 @@
    "agencia": 0,
    "posto": 3,
    "pae": 2,
-   "corresp": 14,
+   "corresp": 13,
    "ifs_dep": 3,
    "ifs_corresp": 5,
    "classe": "posto"
@@ -67734,7 +67734,7 @@
    "agencia": 7,
    "posto": 18,
    "pae": 13,
-   "corresp": 187,
+   "corresp": 188,
    "ifs_dep": 15,
    "ifs_corresp": 34,
    "classe": "agencia"
@@ -67903,7 +67903,7 @@
    "agencia": 2,
    "posto": 4,
    "pae": 2,
-   "corresp": 18,
+   "corresp": 20,
    "ifs_dep": 4,
    "ifs_corresp": 5,
    "classe": "agencia"
@@ -67968,7 +67968,7 @@
    "agencia": 5,
    "posto": 9,
    "pae": 4,
-   "corresp": 106,
+   "corresp": 107,
    "ifs_dep": 12,
    "ifs_corresp": 28,
    "classe": "agencia"
@@ -68254,9 +68254,9 @@
    "agencia": 48,
    "posto": 95,
    "pae": 58,
-   "corresp": 907,
-   "ifs_dep": 39,
-   "ifs_corresp": 60,
+   "corresp": 910,
+   "ifs_dep": 40,
+   "ifs_corresp": 61,
    "classe": "agencia"
   },
   {
@@ -68436,9 +68436,9 @@
    "agencia": 0,
    "posto": 2,
    "pae": 1,
-   "corresp": 9,
+   "corresp": 8,
    "ifs_dep": 3,
-   "ifs_corresp": 4,
+   "ifs_corresp": 3,
    "classe": "posto"
   },
   {
@@ -68618,7 +68618,7 @@
    "agencia": 0,
    "posto": 4,
    "pae": 2,
-   "corresp": 18,
+   "corresp": 19,
    "ifs_dep": 4,
    "ifs_corresp": 8,
    "classe": "posto"
@@ -68631,7 +68631,7 @@
    "agencia": 2,
    "posto": 4,
    "pae": 3,
-   "corresp": 33,
+   "corresp": 32,
    "ifs_dep": 6,
    "ifs_corresp": 9,
    "classe": "agencia"
@@ -69071,10 +69071,10 @@
    "uf": "MT",
    "regiao": "CO",
    "agencia": 3,
-   "posto": 6,
+   "posto": 7,
    "pae": 2,
    "corresp": 31,
-   "ifs_dep": 8,
+   "ifs_dep": 9,
    "ifs_corresp": 13,
    "classe": "agencia"
   },
@@ -69240,11 +69240,11 @@
    "uf": "MT",
    "regiao": "CO",
    "agencia": 11,
-   "posto": 31,
+   "posto": 30,
    "pae": 11,
-   "corresp": 365,
+   "corresp": 366,
    "ifs_dep": 17,
-   "ifs_corresp": 39,
+   "ifs_corresp": 40,
    "classe": "agencia"
   },
   {
@@ -69385,7 +69385,7 @@
    "agencia": 15,
    "posto": 31,
    "pae": 10,
-   "corresp": 310,
+   "corresp": 311,
    "ifs_dep": 19,
    "ifs_corresp": 33,
    "classe": "agencia"
@@ -69515,7 +69515,7 @@
    "agencia": 11,
    "posto": 24,
    "pae": 15,
-   "corresp": 417,
+   "corresp": 418,
    "ifs_dep": 15,
    "ifs_corresp": 42,
    "classe": "agencia"
@@ -69801,9 +69801,9 @@
    "agencia": 21,
    "posto": 48,
    "pae": 31,
-   "corresp": 411,
+   "corresp": 413,
    "ifs_dep": 15,
-   "ifs_corresp": 40,
+   "ifs_corresp": 41,
    "classe": "agencia"
   },
   {
@@ -69840,7 +69840,7 @@
    "agencia": 13,
    "posto": 26,
    "pae": 22,
-   "corresp": 446,
+   "corresp": 445,
    "ifs_dep": 14,
    "ifs_corresp": 38,
    "classe": "agencia"
@@ -70035,7 +70035,7 @@
    "agencia": 4,
    "posto": 1,
    "pae": 3,
-   "corresp": 34,
+   "corresp": 33,
    "ifs_dep": 5,
    "ifs_corresp": 10,
    "classe": "agencia"
@@ -70087,7 +70087,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 1,
-   "corresp": 14,
+   "corresp": 15,
    "ifs_dep": 2,
    "ifs_corresp": 5,
    "classe": "posto"
@@ -70217,7 +70217,7 @@
    "agencia": 7,
    "posto": 11,
    "pae": 7,
-   "corresp": 120,
+   "corresp": 119,
    "ifs_dep": 12,
    "ifs_corresp": 22,
    "classe": "agencia"
@@ -70646,7 +70646,7 @@
    "agencia": 0,
    "posto": 1,
    "pae": 1,
-   "corresp": 8,
+   "corresp": 7,
    "ifs_dep": 2,
    "ifs_corresp": 4,
    "classe": "posto"
@@ -70737,7 +70737,7 @@
    "agencia": 6,
    "posto": 8,
    "pae": 7,
-   "corresp": 111,
+   "corresp": 112,
    "ifs_dep": 13,
    "ifs_corresp": 19,
    "classe": "agencia"
@@ -70776,9 +70776,9 @@
    "agencia": 0,
    "posto": 1,
    "pae": 1,
-   "corresp": 3,
+   "corresp": 2,
    "ifs_dep": 1,
-   "ifs_corresp": 3,
+   "ifs_corresp": 2,
    "classe": "posto"
   },
   {
@@ -70826,10 +70826,10 @@
    "uf": "GO",
    "regiao": "CO",
    "agencia": 112,
-   "posto": 206,
+   "posto": 205,
    "pae": 171,
-   "corresp": 1838,
-   "ifs_dep": 49,
+   "corresp": 1841,
+   "ifs_dep": 50,
    "ifs_corresp": 68,
    "classe": "agencia"
   },
@@ -71179,7 +71179,7 @@
    "agencia": 1,
    "posto": 1,
    "pae": 2,
-   "corresp": 13,
+   "corresp": 12,
    "ifs_dep": 3,
    "ifs_corresp": 4,
    "classe": "agencia"
@@ -71205,7 +71205,7 @@
    "agencia": 7,
    "posto": 15,
    "pae": 9,
-   "corresp": 190,
+   "corresp": 191,
    "ifs_dep": 12,
    "ifs_corresp": 29,
    "classe": "agencia"
@@ -71452,7 +71452,7 @@
    "agencia": 3,
    "posto": 2,
    "pae": 4,
-   "corresp": 38,
+   "corresp": 35,
    "ifs_dep": 5,
    "ifs_corresp": 9,
    "classe": "agencia"
@@ -71543,7 +71543,7 @@
    "agencia": 3,
    "posto": 4,
    "pae": 3,
-   "corresp": 56,
+   "corresp": 55,
    "ifs_dep": 7,
    "ifs_corresp": 15,
    "classe": "agencia"
@@ -71608,7 +71608,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 1,
-   "corresp": 6,
+   "corresp": 5,
    "ifs_dep": 1,
    "ifs_corresp": 2,
    "classe": "posto"
@@ -71647,7 +71647,7 @@
    "agencia": 2,
    "posto": 6,
    "pae": 3,
-   "corresp": 40,
+   "corresp": 39,
    "ifs_dep": 7,
    "ifs_corresp": 11,
    "classe": "agencia"
@@ -72011,7 +72011,7 @@
    "agencia": 4,
    "posto": 4,
    "pae": 3,
-   "corresp": 41,
+   "corresp": 40,
    "ifs_dep": 8,
    "ifs_corresp": 14,
    "classe": "agencia"
@@ -72167,7 +72167,7 @@
    "agencia": 17,
    "posto": 29,
    "pae": 19,
-   "corresp": 392,
+   "corresp": 391,
    "ifs_dep": 19,
    "ifs_corresp": 38,
    "classe": "agencia"
@@ -72726,7 +72726,7 @@
    "agencia": 3,
    "posto": 10,
    "pae": 5,
-   "corresp": 147,
+   "corresp": 148,
    "ifs_dep": 11,
    "ifs_corresp": 29,
    "classe": "agencia"
@@ -72791,7 +72791,7 @@
    "agencia": 0,
    "posto": 0,
    "pae": 0,
-   "corresp": 8,
+   "corresp": 7,
    "ifs_dep": 0,
    "ifs_corresp": 3,
    "classe": "correspondente"
@@ -72801,11 +72801,11 @@
    "nome": "Brasília",
    "uf": "DF",
    "regiao": "CO",
-   "agencia": 211,
-   "posto": 424,
+   "agencia": 210,
+   "posto": 423,
    "pae": 458,
-   "corresp": 2748,
-   "ifs_dep": 62,
+   "corresp": 2751,
+   "ifs_dep": 61,
    "ifs_corresp": 66,
    "classe": "agencia"
   }
