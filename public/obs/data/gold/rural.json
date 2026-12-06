@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-05T19:18:17+00:00",
+ "gerado_em": "2026-12-06T19:25:54+00:00",
  "fonte": {
   "nome": "BCB — Matriz de Dados do Crédito Rural (MDCR/Sicor)",
   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/",
@@ -47,6 +47,162 @@
   "municipios_com_contratacao": 5488
  },
  "serie_mensal": [
+  {
+   "mes": "2013-03",
+   "custeio": 4600810802.71,
+   "investimento": 2545295356.94,
+   "comercializacao": 1221828378.96,
+   "industrializacao": 0.0,
+   "qtd": 172494,
+   "agricola": 5626378705.04,
+   "pecuaria": 2741555833.57,
+   "parcial": false,
+   "valor": 8367934538.61
+  },
+  {
+   "mes": "2013-04",
+   "custeio": 5245353159.23,
+   "investimento": 3302350172.76,
+   "comercializacao": 1704159808.85,
+   "industrializacao": 0.0,
+   "qtd": 210303,
+   "agricola": 6680561282.7,
+   "pecuaria": 3571301858.14,
+   "parcial": false,
+   "valor": 10251863140.84
+  },
+  {
+   "mes": "2013-05",
+   "custeio": 6315063531.86,
+   "investimento": 3551886905.82,
+   "comercializacao": 1778042053.02,
+   "industrializacao": 0.0,
+   "qtd": 212733,
+   "agricola": 8035803359.77,
+   "pecuaria": 3609189130.93,
+   "parcial": false,
+   "valor": 11644992490.7
+  },
+  {
+   "mes": "2013-06",
+   "custeio": 7593143013.95,
+   "investimento": 6130968974.01,
+   "comercializacao": 2054149850.38,
+   "industrializacao": 0.0,
+   "qtd": 227153,
+   "agricola": 10785618863.91,
+   "pecuaria": 4992642974.43,
+   "parcial": false,
+   "valor": 15778261838.34
+  },
+  {
+   "mes": "2013-07",
+   "custeio": 6385307101.89,
+   "investimento": 2357194136.46,
+   "comercializacao": 1038341907.18,
+   "industrializacao": 0.0,
+   "qtd": 219069,
+   "agricola": 6784806167.38,
+   "pecuaria": 2996036978.15,
+   "parcial": false,
+   "valor": 9780843145.53
+  },
+  {
+   "mes": "2013-08",
+   "custeio": 9814173527.12,
+   "investimento": 3414270248.92,
+   "comercializacao": 1466353666.46,
+   "industrializacao": 0.0,
+   "qtd": 321985,
+   "agricola": 10385470132.98,
+   "pecuaria": 4309327309.52,
+   "parcial": false,
+   "valor": 14694797442.5
+  },
+  {
+   "mes": "2013-09",
+   "custeio": 7966570074.28,
+   "investimento": 4286681544.51,
+   "comercializacao": 1898864524.79,
+   "industrializacao": 0.0,
+   "qtd": 288070,
+   "agricola": 10217179555.0,
+   "pecuaria": 3934936588.58,
+   "parcial": false,
+   "valor": 14152116143.58
+  },
+  {
+   "mes": "2013-10",
+   "custeio": 6840671274.41,
+   "investimento": 4128363759.79,
+   "comercializacao": 2512324072.15,
+   "industrializacao": 0.0,
+   "qtd": 255676,
+   "agricola": 9468211682.93,
+   "pecuaria": 4013147423.42,
+   "parcial": false,
+   "valor": 13481359106.35
+  },
+  {
+   "mes": "2013-11",
+   "custeio": 5959856304.9,
+   "investimento": 5815037012.7,
+   "comercializacao": 2215958202.85,
+   "industrializacao": 0.0,
+   "qtd": 247664,
+   "agricola": 9350883743.11,
+   "pecuaria": 4639967777.34,
+   "parcial": false,
+   "valor": 13990851520.45
+  },
+  {
+   "mes": "2013-12",
+   "custeio": 7053373048.65,
+   "investimento": 6195114048.89,
+   "comercializacao": 2163225614.38,
+   "industrializacao": 0.0,
+   "qtd": 257922,
+   "agricola": 9664521516.28,
+   "pecuaria": 5747191195.64,
+   "parcial": false,
+   "valor": 15411712711.92
+  },
+  {
+   "mes": "2014-01",
+   "custeio": 3381901634.83,
+   "investimento": 2589415329.84,
+   "comercializacao": 1365388476.36,
+   "industrializacao": 0.0,
+   "qtd": 134117,
+   "agricola": 4467640635.27,
+   "pecuaria": 2869064805.76,
+   "parcial": false,
+   "valor": 7336705441.03
+  },
+  {
+   "mes": "2014-02",
+   "custeio": 4455980058.64,
+   "investimento": 3020638326.44,
+   "comercializacao": 1767014418.72,
+   "industrializacao": 0.0,
+   "qtd": 147950,
+   "agricola": 5844563278.98,
+   "pecuaria": 3399069524.82,
+   "parcial": false,
+   "valor": 9243632803.8
+  },
+  {
+   "mes": "2014-03",
+   "custeio": 5450878905.75,
+   "investimento": 3096912510.1,
+   "comercializacao": 1771486314.89,
+   "industrializacao": 0.0,
+   "qtd": 148646,
+   "agricola": 6653445849.0,
+   "pecuaria": 3665831881.74,
+   "parcial": false,
+   "valor": 10319277730.74
+  },
   {
    "mes": "2014-04",
    "custeio": 6549055818.33,
@@ -1874,15 +2030,26 @@
  ],
  "safras": [
   {
-   "safra": "2013/14",
-   "valor": 46104916015.26,
-   "qtd": 558071,
-   "custeio": 24460858336.54,
-   "investimento": 14459272440.38,
-   "comercializacao": 7184785238.34,
+   "safra": "2012/13",
+   "valor": 46043052008.49,
+   "qtd": 822683,
+   "custeio": 23754370507.75,
+   "investimento": 15530501409.53,
+   "comercializacao": 6758180091.21,
    "industrializacao": 0.0,
-   "meses": 3,
+   "meses": 4,
    "incompleta": true
+  },
+  {
+   "safra": "2013/14",
+   "valor": 154516212061.16,
+   "qtd": 2579170,
+   "custeio": 81769570267.01,
+   "investimento": 49362899358.03,
+   "comercializacao": 23383742436.12,
+   "industrializacao": 0.0,
+   "meses": 12,
+   "incompleta": false
   },
   {
    "safra": "2014/15",
@@ -2157,12 +2324,20 @@
   ],
   "por_safra": [
    {
-    "safra": "2013/14",
-    "PRONAF": 5552608205.26,
-    "PRONAMP": 5708982674.94,
-    "Demais programas": 6584551673.83,
-    "Sem programa": 28258773461.23,
+    "safra": "2012/13",
+    "PRONAF": 5624065368.46,
+    "PRONAMP": 3632825469.52,
+    "Demais programas": 6822953324.15,
+    "Sem programa": 29963207846.36,
     "incompleta": true
+   },
+   {
+    "safra": "2013/14",
+    "PRONAF": 21788267116.96,
+    "PRONAMP": 18218793336.92,
+    "Demais programas": 22519658910.19,
+    "Sem programa": 91989492697.09,
+    "incompleta": false
    },
    {
     "safra": "2014/15",
@@ -2542,17 +2717,29 @@
   ],
   "por_safra": [
    {
-    "safra": "2013/14",
-    "BNDES e Finame": 4913832905.68,
-    "Outras fontes": 144582260.19,
-    "Funcafé": 85791438.94,
-    "Fundos constitucionais (FNE, FNO, FCO)": 2332225287.66,
-    "Exigibilidades (MCR 6.2)": 21035648751.35,
-    "Poupança rural": 15894152870.88,
-    "Recursos livres": 1637800696.86,
-    "Tesouro Nacional": 58028303.7,
-    "LCA": 2853500.0,
+    "safra": "2012/13",
+    "BNDES e Finame": 5014187628.84,
+    "Outras fontes": 3343626771.23,
+    "Funcafé": 60037943.12,
+    "Fundos constitucionais (FNE, FNO, FCO)": 3242610339.84,
+    "Exigibilidades (MCR 6.2)": 20622568669.81,
+    "Poupança rural": 12177270090.29,
+    "Recursos livres": 1529938578.96,
+    "Tesouro Nacional": 52811986.4,
     "incompleta": true
+   },
+   {
+    "safra": "2013/14",
+    "BNDES e Finame": 16917511811.72,
+    "Outras fontes": 711360097.85,
+    "Funcafé": 2169761256.47,
+    "Fundos constitucionais (FNE, FNO, FCO)": 9464526422.45,
+    "Exigibilidades (MCR 6.2)": 62752790957.03,
+    "Poupança rural": 57223528587.88,
+    "Recursos livres": 5075026625.58,
+    "Tesouro Nacional": 196225802.18,
+    "LCA": 5480500.0,
+    "incompleta": false
    },
    {
     "safra": "2014/15",
@@ -3029,10 +3216,16 @@
   ],
   "serie_safra": [
    {
-    "safra": "2013/14",
-    "mulheres_share_valor": 15.0,
-    "mulheres_share_qtd": 22.82,
+    "safra": "2012/13",
+    "mulheres_share_valor": 14.52,
+    "mulheres_share_qtd": 24.41,
     "incompleta": true
+   },
+   {
+    "safra": "2013/14",
+    "mulheres_share_valor": 15.01,
+    "mulheres_share_qtd": 22.55,
+    "incompleta": false
    },
    {
     "safra": "2014/15",
@@ -3108,8 +3301,8 @@
    },
    {
     "safra": "2026/27",
-    "mulheres_share_valor": 20.98,
-    "mulheres_share_qtd": 34.54,
+    "mulheres_share_valor": 20.99,
+    "mulheres_share_qtd": 34.6,
     "incompleta": true
    }
   ]

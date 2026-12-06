@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-05T19:18:19+00:00",
+ "gerado_em": "2026-12-06T19:25:56+00:00",
  "fontes": {
   "sgs": {
    "nome": "BCB — Estatísticas de crédito ampliado ao setor não financeiro (SGS)",
@@ -24,7 +24,7 @@
    "nivel": "A — informe regulatório por certificado, mensal"
   }
  },
- "sintese": "Em 2026-10, empresas e famílias deviam R$ 12.4 tri (92% do PIB); 57% desse saldo está no SFN e 22% em títulos e securitização. Nas empresas, o SFN responde por 32% e os títulos privados por 21%. O mercado de capitais registrou R$ 863 bi em ofertas encerradas entre 2025-12 e 2026-11 (-14% sobre os 12 meses anteriores), dos quais R$ 340 bi em debêntures e notas comerciais. Securitização — CRI: R$ 264 bi de créditos vinculados em 2026-09, 1.5% vencidos; CRA: R$ 189 bi de créditos vinculados em 2026-09, 2.0% vencidos.",
+ "sintese": "Em 2026-10, empresas e famílias deviam R$ 12.4 tri (92% do PIB); 57% desse saldo está no SFN e 22% em títulos e securitização. Nas empresas, o SFN responde por 32% e os títulos privados por 21%. O mercado de capitais registrou R$ 863 bi em ofertas encerradas entre 2025-12 e 2026-11 (-14% sobre os 12 meses anteriores), dos quais R$ 340 bi em debêntures e notas comerciais. Securitização — CRI: R$ 265 bi de créditos vinculados em 2026-10, 1.0% vencidos; CRA: R$ 186 bi de créditos vinculados em 2026-10, 1.9% vencidos.",
  "saldo": {
   "disponivel": true,
   "mes": "2026-10",
@@ -10528,19 +10528,19 @@
   "blocos": {
    "cri": {
     "nome": "CRI",
-    "mes": "2026-09",
+    "mes": "2026-10",
     "primeiro_mes_com_credito": "2022-07",
     "meses_parciais": [
-     "2026-10"
+     "2026-11"
     ],
     "kpis": {
-     "n_cert": 2487,
-     "creditos": 263862677571.39053,
-     "vencidos_pct": 1.49,
-     "atraso_pct": 2.84,
-     "pdd_pct": 1.98,
-     "var_12m_pct": 8.1,
-     "vencidos_pct_12m_atras": 1.87
+     "n_cert": 2448,
+     "creditos": 265483815205.24973,
+     "vencidos_pct": 0.97,
+     "atraso_pct": 2.64,
+     "pdd_pct": 2.32,
+     "var_12m_pct": 8.6,
+     "vencidos_pct_12m_atras": 2.03
     },
     "serie": [
      {
@@ -11553,99 +11553,109 @@
      },
      {
       "mes": "2026-09",
-      "n_cert": 2487,
-      "n_com_credito": 2469,
-      "creditos": 263862677571.39053,
-      "vencidos_pct": 1.49,
+      "n_cert": 2489,
+      "n_com_credito": 2475,
+      "creditos": 264068484556.18045,
+      "vencidos_pct": 1.51,
       "atraso_pct": 2.84,
       "pdd_pct": 1.98,
-      "ativo": 267933209953.82037,
-      "excluidos_unidade": 18,
+      "ativo": 268195787726.04037,
+      "excluidos_unidade": 14,
       "parcial": false
      },
      {
       "mes": "2026-10",
-      "n_cert": 1349,
-      "n_com_credito": 1335,
-      "creditos": 129396150448.22011,
-      "vencidos_pct": 1.57,
-      "atraso_pct": 3.52,
-      "pdd_pct": 2.31,
-      "ativo": 131870315375.24005,
-      "excluidos_unidade": 14,
+      "n_cert": 2448,
+      "n_com_credito": 2426,
+      "creditos": 265483815205.24973,
+      "vencidos_pct": 0.97,
+      "atraso_pct": 2.64,
+      "pdd_pct": 2.32,
+      "ativo": 271569459836.02994,
+      "excluidos_unidade": 22,
+      "parcial": false
+     },
+     {
+      "mes": "2026-11",
+      "n_cert": 1,
+      "n_com_credito": 1,
+      "creditos": 2317364.22,
+      "vencidos_pct": 5.16,
+      "atraso_pct": 0.43,
+      "pdd_pct": 0.03,
+      "ativo": 2318659.13,
+      "excluidos_unidade": 0,
       "parcial": true
      }
     ],
     "segmentos": [
      {
       "segmento": "Outros",
-      "valor": 44945853174.359985,
-      "share": 30.84
+      "valor": 45651668349.96997,
+      "share": 30.76
      },
      {
       "segmento": "Aquisição de imóveis",
-      "valor": 41310799871.47999,
-      "share": 28.35
+      "valor": 41803087831.8,
+      "share": 28.17
      },
      {
       "segmento": "Incorporação imobiliária",
-      "valor": 27848762474.419987,
-      "share": 19.11
+      "valor": 27591487616.979996,
+      "share": 18.59
      },
      {
       "segmento": "Multipropriedade",
-      "valor": 12354681245.160002,
-      "share": 8.48
+      "valor": 12469721467.800003,
+      "share": 8.4
      },
      {
       "segmento": "Aluguéis",
-      "valor": 9138440504.809998,
-      "share": 6.27
+      "valor": 10560134384.27,
+      "share": 7.12
      },
      {
       "segmento": "Home equity",
-      "valor": 6710144183.780002,
-      "share": 4.6
+      "valor": 6880143646.800001,
+      "share": 4.64
      },
      {
       "segmento": "Loteamento",
-      "valor": 3408827537.229999,
-      "share": 2.34
+      "valor": 3437433757.569999,
+      "share": 2.32
      }
     ],
     "series_situacao": [
      {
       "situacao": "Adimplente",
-      "n": 2849,
-      "valor": 122092820410.73006,
-      "share_n": 88.45,
-      "share_valor": 88.15
+      "n": 2186,
+      "valor": 82570865784.75984,
+      "share_n": 87.86,
+      "share_valor": 79.58
      },
      {
       "situacao": "Em atraso",
-      "n": 372,
-      "valor": 16420623704.409998,
-      "share_n": 11.55,
-      "share_valor": 11.85
+      "n": 302,
+      "valor": 21189348570.01001,
+      "share_n": 12.14,
+      "share_valor": 20.42
      }
     ],
-    "excluidos_unidade_ultimo_mes": 18
+    "excluidos_unidade_ultimo_mes": 22
    },
    "cra": {
     "nome": "CRA",
-    "mes": "2026-09",
+    "mes": "2026-10",
     "primeiro_mes_com_credito": "2019-09",
-    "meses_parciais": [
-     "2026-10"
-    ],
+    "meses_parciais": [],
     "kpis": {
-     "n_cert": 655,
-     "creditos": 189281527506.73013,
-     "vencidos_pct": 2.03,
-     "atraso_pct": 0.25,
-     "pdd_pct": 0.31,
-     "var_12m_pct": 7.2,
-     "vencidos_pct_12m_atras": 1.03
+     "n_cert": 615,
+     "creditos": 185723310979.66006,
+     "vencidos_pct": 1.89,
+     "atraso_pct": 0.36,
+     "pdd_pct": 0.44,
+     "var_12m_pct": 1.5,
+     "vencidos_pct_12m_atras": 1.01
     },
     "serie": [
      {
@@ -12646,86 +12656,86 @@
      },
      {
       "mes": "2026-08",
-      "n_cert": 645,
-      "n_com_credito": 642,
-      "creditos": 188955076633.2501,
+      "n_cert": 646,
+      "n_com_credito": 643,
+      "creditos": 188961193809.5601,
       "vencidos_pct": 1.44,
       "atraso_pct": 0.25,
       "pdd_pct": 0.26,
-      "ativo": 189894003376.39987,
+      "ativo": 189916319981.7799,
       "excluidos_unidade": 3,
       "parcial": false
      },
      {
       "mes": "2026-09",
-      "n_cert": 655,
-      "n_com_credito": 653,
-      "creditos": 189281527506.73013,
+      "n_cert": 656,
+      "n_com_credito": 654,
+      "creditos": 189288999480.14014,
       "vencidos_pct": 2.03,
       "atraso_pct": 0.25,
       "pdd_pct": 0.31,
-      "ativo": 190037375645.36014,
+      "ativo": 190060814400.59015,
       "excluidos_unidade": 2,
       "parcial": false
      },
      {
       "mes": "2026-10",
-      "n_cert": 363,
-      "n_com_credito": 353,
-      "creditos": 104029194986.44005,
-      "vencidos_pct": 2.11,
-      "atraso_pct": 0.45,
-      "pdd_pct": 0.06,
-      "ativo": 104324874051.52,
-      "excluidos_unidade": 10,
-      "parcial": true
+      "n_cert": 615,
+      "n_com_credito": 603,
+      "creditos": 185723310979.66006,
+      "vencidos_pct": 1.89,
+      "atraso_pct": 0.36,
+      "pdd_pct": 0.44,
+      "ativo": 185989762727.27005,
+      "excluidos_unidade": 12,
+      "parcial": false
      }
     ],
     "segmentos": [
      {
       "segmento": "Produção",
-      "valor": 92205528453.68997,
-      "share": 53.81
+      "valor": 88666821587.87003,
+      "share": 52.56
      },
      {
       "segmento": "Comercialização",
-      "valor": 37631657778.91001,
-      "share": 21.96
+      "valor": 36912804615.69999,
+      "share": 21.88
      },
      {
       "segmento": "Industrialização",
-      "valor": 15967906295.49,
-      "share": 9.32
+      "valor": 16083170562.38,
+      "share": 9.53
      },
      {
       "segmento": "Beneficiamento",
-      "valor": 14030276946.63,
-      "share": 8.19
+      "valor": 14346429649.55,
+      "share": 8.5
      },
      {
       "segmento": "Insumos (comercialização)",
-      "valor": 6052408757.11,
-      "share": 3.53
+      "valor": 5418439294.96,
+      "share": 3.21
      },
      {
       "segmento": "Insumos (industrialização)",
-      "valor": 3853591654.0600004,
-      "share": 2.25
+      "valor": 3860321831.6,
+      "share": 2.29
      },
      {
       "segmento": "Insumos (produção)",
-      "valor": 1201988515.8400002,
-      "share": 0.7
-     },
-     {
-      "segmento": "Máquinas (comercialização)",
-      "valor": 337261707.52,
-      "share": 0.2
+      "valor": 2285834686.1200004,
+      "share": 1.35
      },
      {
       "segmento": "Insumos (beneficiamento)",
-      "valor": 50364676.05,
-      "share": 0.03
+      "valor": 763176387.6500001,
+      "share": 0.45
+     },
+     {
+      "segmento": "Máquinas (comercialização)",
+      "valor": 339783053.53,
+      "share": 0.2
      },
      {
       "segmento": "Máquinas (industrialização)",
@@ -12736,20 +12746,20 @@
     "series_situacao": [
      {
       "situacao": "Adimplente",
-      "n": 1074,
-      "valor": 151038253972.19998,
-      "share_n": 90.1,
-      "share_valor": 92.84
+      "n": 1023,
+      "valor": 147379633070.64026,
+      "share_n": 90.93,
+      "share_valor": 92.45
      },
      {
       "situacao": "Em atraso",
-      "n": 118,
-      "valor": 11648826453.739994,
-      "share_n": 9.9,
-      "share_valor": 7.16
+      "n": 102,
+      "valor": 12039876616.259996,
+      "share_n": 9.07,
+      "share_valor": 7.55
      }
     ],
-    "excluidos_unidade_ultimo_mes": 2
+    "excluidos_unidade_ultimo_mes": 12
    }
   },
   "nota": "Créditos vinculados por certificado (última versão do informe), agregados do sistema. 'Vencidos' são parcelas vencidas e não pagas; 'a vencer com atraso' são contratos com alguma parcela atrasada. Nenhuma das duas é perda: subordinação, sobrecolateral e coobrigação absorvem parte, e as estruturas não são comparáveis entre si."

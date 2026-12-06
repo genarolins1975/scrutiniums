@@ -14,13 +14,13 @@
   "licenca": "dados abertos do Tesouro Nacional",
   "nivel": "A — registro administrativo da STN, atualizado continuamente"
  },
- "gerado_em": "2026-12-05T19:18:22+00:00",
+ "gerado_em": "2026-12-06T19:26:01+00:00",
  "coleta": {
   "linhas": 26848,
   "paginas": 6,
   "mb": 13.9,
-  "data_status_max": "2026-12-04",
-  "coletado_em": "2026-12-05T18:13:14+00:00"
+  "data_status_max": "2026-12-05",
+  "coletado_em": "2026-12-06T18:11:31+00:00"
  },
  "kpis": {
   "mes": "2026-11",
@@ -922,21 +922,21 @@
    "nome": "Deferido: limites verificados, operação liberada",
    "n": 974,
    "valor": 14097591980.93,
-   "share_n_pct": 65.99
+   "share_n_pct": 66.03
   },
   {
    "id": "pgfn",
    "nome": "Manifestação técnica favorável, encaminhado à PGFN (garantia da União)",
    "n": 249,
    "valor": 55470767280.78,
-   "share_n_pct": 16.87
+   "share_n_pct": 16.88
   },
   {
    "id": "arquivado",
    "nome": "Arquivado, indeferido ou cancelado",
    "n": 69,
    "valor": 4131114702.82,
-   "share_n_pct": 4.67
+   "share_n_pct": 4.68
   },
   {
    "id": "regularizado",
@@ -948,9 +948,9 @@
   {
    "id": "tramitacao",
    "nome": "Em análise ou em retificação",
-   "n": 181,
+   "n": 180,
    "valor": 9839190408.74,
-   "share_n_pct": 12.26
+   "share_n_pct": 12.2
   }
  ],
  "moedas_12m": [

@@ -1,24 +1,24 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-05T19:18:15+00:00",
+ "gerado_em": "2026-12-06T19:25:51+00:00",
  "fonte": "BCB — Desenrola Brasil (dados agregados do SCR)",
  "url_dataset": "https://dadosabertos.bcb.gov.br/dataset/desenrola-brasil",
  "licenca": "Open Data Commons Open Database License (ODbL)",
- "coletado_em": "2026-11-09T19:41:59+00:00",
- "bronze_sha": "01caa8efc98528ed4291a13df5ab6368a69bc7e6c0ee054b789dca35d7f1c293",
- "data_base": "2026-09",
+ "coletado_em": "2026-12-06T17:56:12+00:00",
+ "bronze_sha": "aea7b355e4832d6e8d1b7549d8ffc3116a3660e3a62b90540330a9c2b17ccf08",
+ "data_base": "2026-10",
  "data_base_min": "2023-09",
- "meses": 37,
- "linhas_base": 11348,
+ "meses": 38,
+ "linhas_base": 11478,
  "aviso_cobertura": "Esta base cobre somente operações informadas ao SCR como renegociações do Desenrola que resultaram em nova operação de crédito. A própria fonte declara excluir: dívidas quitadas com recursos próprios no momento da renegociação, renegociações não elegíveis ao programa e clientes com dívida total inferior a R$ 200. Credores não financeiros — varejo, serviços públicos, telecomunicações — não reportam ao SCR e não aparecem aqui, embora tenham participado do programa.",
  "fora_do_recorte": {
-  "linhas": 2774,
+  "linhas": 2958,
   "tipos": [
    "4"
   ],
   "periodo_inicio": "2026-05",
-  "periodo_fim": "2026-09",
-  "ressalva": "2.774 linhas de um tipo não descrito na documentação do BCB (2026-05 a 2026-09) ficaram de fora"
+  "periodo_fim": "2026-10",
+  "ressalva": "2.958 linhas de um tipo não descrito na documentação do BCB (2026-05 a 2026-10) ficaram de fora"
  },
  "aviso_tipo3": "O Desenrola Pequenos Negócios (MP 1.213/2024) é um programa distinto, de pessoas jurídicas. Aparece na mesma base do BCB como tipo 3, mas não se soma às faixas 1 e 2: público, porte e valor por operação são de outra ordem. Fica neste painel apenas como quadro de contexto.",
  "aviso_setembro": "Na data-base de setembro de 2023 a fonte informa operações renegociadas no mês OU em meses anteriores. É o único mês acumulado da série: lido como fluxo mensal, cria um pico que não existiu.",
@@ -45,11 +45,11 @@
   ]
  ],
  "totais_scr": {
-  "operacoes": 2682020,
-  "volume": 4510742425.09,
+  "operacoes": 2682278,
+  "volume": 4510996545.76,
   "ticket_medio": 1682,
   "conglomerados": 59,
-  "periodo": "2023-09 a 2026-09"
+  "periodo": "2023-09 a 2026-10"
  },
  "pequenos_negocios": {
   "id": "pequenos_negocios",
@@ -63,10 +63,10 @@
   "fonte": "MP 1.213/2024",
   "alerta": "O Desenrola Pequenos Negócios (MP 1.213/2024) é um programa distinto, de pessoas jurídicas. Aparece na mesma base do BCB como tipo 3, mas não se soma às faixas 1 e 2: público, porte e valor por operação são de outra ordem. Fica neste painel apenas como quadro de contexto.",
   "contexto": true,
-  "operacoes": 72049,
-  "volume": 3150143294.6,
-  "ticket_medio": 43722,
-  "periodo_scr": "2024-05 a 2026-09",
+  "operacoes": 72084,
+  "volume": 3151061753.96,
+  "ticket_medio": 43714,
+  "periodo_scr": "2024-05 a 2026-10",
   "conglomerados": 12,
   "no_scr": true
  },
@@ -127,7 +127,7 @@
   }
  ],
  "reconciliacao": {
-  "scr_volume": 4510742425.09,
+  "scr_volume": 4510996545.76,
   "oficial_regularizado": 53000000000,
   "razao": 11.7,
   "explicacao": "Os dois números medem coisas diferentes e nenhum está errado. O valor oficial de dívidas regularizadas contempla todo o programa, inclusive o que foi quitado à vista com recursos próprios depois de descontos que chegaram a 90%, e as dívidas com credores não financeiros. O valor do SCR contempla apenas o que virou nova operação de crédito registrada no sistema, já líquido de desconto. Depois de um leilão com desconto médio de 83%, a maior parte da Faixa 1 foi liquidada à vista — e liquidação à vista, por definição da própria fonte, não entra nesta base."
@@ -229,10 +229,10 @@
    "garantia": "Sim — Fundo Garantidor de Operações (FGO)",
    "dados": "Base do BCB (tipo 1), apenas quando a renegociação virou nova operação de crédito no SCR",
    "fonte": "Relatório de Avaliação MPO/BID/BCB",
-   "operacoes": 2104352,
-   "volume": 2177503951.41,
+   "operacoes": 2104563,
+   "volume": 2177579716.5,
    "ticket_medio": 1035,
-   "periodo_scr": "2023-10 a 2026-09",
+   "periodo_scr": "2023-10 a 2026-10",
    "conglomerados": 69,
    "no_scr": true
   },
@@ -246,10 +246,10 @@
    "garantia": "Não",
    "dados": "Base do BCB (tipo 2)",
    "fonte": "Relatório de Avaliação MPO/BID/BCB",
-   "operacoes": 577668,
-   "volume": 2333238473.68,
+   "operacoes": 577715,
+   "volume": 2333416829.26,
    "ticket_medio": 4039,
-   "periodo_scr": "2023-09 a 2026-09",
+   "periodo_scr": "2023-09 a 2026-10",
    "conglomerados": 24,
    "no_scr": true
   },
@@ -278,10 +278,10 @@
    "fonte": "MP 1.213/2024",
    "alerta": "O Desenrola Pequenos Negócios (MP 1.213/2024) é um programa distinto, de pessoas jurídicas. Aparece na mesma base do BCB como tipo 3, mas não se soma às faixas 1 e 2: público, porte e valor por operação são de outra ordem. Fica neste painel apenas como quadro de contexto.",
    "contexto": true,
-   "operacoes": 72049,
-   "volume": 3150143294.6,
-   "ticket_medio": 43722,
-   "periodo_scr": "2024-05 a 2026-09",
+   "operacoes": 72084,
+   "volume": 3151061753.96,
+   "ticket_medio": 43714,
+   "periodo_scr": "2024-05 a 2026-10",
    "conglomerados": 12,
    "no_scr": true
   }
@@ -463,8 +463,8 @@
    "mes": "2024-10",
    "acumulado": false,
    "faixa1": {
-    "operacoes": 2949,
-    "volume": 373879.49
+    "operacoes": 2948,
+    "volume": 373864.93
    },
    "faixa2": {
     "operacoes": 387,
@@ -842,6 +842,22 @@
     "operacoes": 39,
     "volume": 912233.28
    }
+  },
+  {
+   "mes": "2026-10",
+   "acumulado": false,
+   "faixa1": {
+    "operacoes": 212,
+    "volume": 75779.65
+   },
+   "faixa2": {
+    "operacoes": 47,
+    "volume": 178355.58
+   },
+   "pequenos_negocios": {
+    "operacoes": 35,
+    "volume": 918459.36
+   }
   }
  ],
  "mapa": [
@@ -850,10 +866,10 @@
    "nome": "São Paulo",
    "regiao": "Sudeste",
    "cod": "35",
-   "operacoes": 708832,
-   "volume": 1275028815.94,
-   "part_br": 28.266,
-   "part_op": 26.429,
+   "operacoes": 708830,
+   "volume": 1274935641.05,
+   "part_br": 28.263,
+   "part_op": 26.426,
    "ticket_medio": 1799,
    "op_por_mil_hab": 15.38,
    "populacao": 46081801
@@ -863,10 +879,10 @@
    "nome": "Rio de Janeiro",
    "regiao": "Sudeste",
    "cod": "33",
-   "operacoes": 301262,
-   "volume": 497969598.92,
-   "part_br": 11.04,
-   "part_op": 11.233,
+   "operacoes": 301247,
+   "volume": 497925693.02,
+   "part_br": 11.038,
+   "part_op": 11.231,
    "ticket_medio": 1653,
    "op_por_mil_hab": 17.49,
    "populacao": 17223547
@@ -876,10 +892,10 @@
    "nome": "Minas Gerais",
    "regiao": "Sudeste",
    "cod": "31",
-   "operacoes": 244034,
-   "volume": 405698253.8,
+   "operacoes": 244075,
+   "volume": 405722272.77,
    "part_br": 8.994,
-   "part_op": 9.099,
+   "part_op": 9.1,
    "ticket_medio": 1662,
    "op_por_mil_hab": 11.41,
    "populacao": 21393441
@@ -889,12 +905,12 @@
    "nome": "Bahia",
    "regiao": "Nordeste",
    "cod": "29",
-   "operacoes": 153269,
-   "volume": 239984308.88,
+   "operacoes": 153236,
+   "volume": 239973121.12,
    "part_br": 5.32,
-   "part_op": 5.715,
+   "part_op": 5.713,
    "ticket_medio": 1566,
-   "op_por_mil_hab": 10.31,
+   "op_por_mil_hab": 10.3,
    "populacao": 14870907
   },
   {
@@ -902,11 +918,11 @@
    "nome": "Rio Grande do Sul",
    "regiao": "Sul",
    "cod": "43",
-   "operacoes": 132862,
-   "volume": 219029759.64,
-   "part_br": 4.856,
-   "part_op": 4.954,
-   "ticket_medio": 1649,
+   "operacoes": 132854,
+   "volume": 218992435.38,
+   "part_br": 4.855,
+   "part_op": 4.953,
+   "ticket_medio": 1648,
    "op_por_mil_hab": 11.83,
    "populacao": 11233263
   },
@@ -915,12 +931,12 @@
    "nome": "Paraná",
    "regiao": "Sul",
    "cod": "41",
-   "operacoes": 127468,
-   "volume": 235058630.23,
-   "part_br": 5.211,
-   "part_op": 4.753,
+   "operacoes": 127527,
+   "volume": 235113015.77,
+   "part_br": 5.212,
+   "part_op": 4.754,
    "ticket_medio": 1844,
-   "op_por_mil_hab": 10.72,
+   "op_por_mil_hab": 10.73,
    "populacao": 11890517
   },
   {
@@ -928,12 +944,12 @@
    "nome": "Ceará",
    "regiao": "Nordeste",
    "cod": "23",
-   "operacoes": 121519,
-   "volume": 174535604.42,
-   "part_br": 3.869,
-   "part_op": 4.531,
+   "operacoes": 121571,
+   "volume": 174581578.35,
+   "part_br": 3.87,
+   "part_op": 4.532,
    "ticket_medio": 1436,
-   "op_por_mil_hab": 13.11,
+   "op_por_mil_hab": 13.12,
    "populacao": 9268836
   },
   {
@@ -941,10 +957,10 @@
    "nome": "Pernambuco",
    "regiao": "Nordeste",
    "cod": "26",
-   "operacoes": 109588,
-   "volume": 173294520.55,
+   "operacoes": 109614,
+   "volume": 173314399.12,
    "part_br": 3.842,
-   "part_op": 4.086,
+   "part_op": 4.087,
    "ticket_medio": 1581,
    "op_por_mil_hab": 11.46,
    "populacao": 9562007
@@ -954,10 +970,10 @@
    "nome": "Goiás",
    "regiao": "Centro-Oeste",
    "cod": "52",
-   "operacoes": 76503,
-   "volume": 131585914.23,
-   "part_br": 2.917,
-   "part_op": 2.852,
+   "operacoes": 76543,
+   "volume": 131639479.36,
+   "part_br": 2.918,
+   "part_op": 2.854,
    "ticket_medio": 1720,
    "op_por_mil_hab": 10.31,
    "populacao": 7423629
@@ -967,10 +983,10 @@
    "nome": "Pará",
    "regiao": "Norte",
    "cod": "15",
-   "operacoes": 74872,
-   "volume": 108963817.07,
-   "part_br": 2.416,
-   "part_op": 2.792,
+   "operacoes": 74847,
+   "volume": 108935100.04,
+   "part_br": 2.415,
+   "part_op": 2.79,
    "ticket_medio": 1455,
    "op_por_mil_hab": 8.59,
    "populacao": 8711196
@@ -980,12 +996,12 @@
    "nome": "Santa Catarina",
    "regiao": "Sul",
    "cod": "42",
-   "operacoes": 74615,
-   "volume": 146078539.92,
-   "part_br": 3.238,
-   "part_op": 2.782,
-   "ticket_medio": 1958,
-   "op_por_mil_hab": 9.11,
+   "operacoes": 74738,
+   "volume": 146222107.27,
+   "part_br": 3.241,
+   "part_op": 2.786,
+   "ticket_medio": 1956,
+   "op_por_mil_hab": 9.13,
    "populacao": 8187029
   },
   {
@@ -993,10 +1009,10 @@
    "nome": "Amazonas",
    "regiao": "Norte",
    "cod": "13",
-   "operacoes": 67395,
-   "volume": 104066994.78,
+   "operacoes": 67381,
+   "volume": 104047501.02,
    "part_br": 2.307,
-   "part_op": 2.513,
+   "part_op": 2.512,
    "ticket_medio": 1544,
    "op_por_mil_hab": 15.59,
    "populacao": 4321616
@@ -1006,12 +1022,12 @@
    "nome": "Distrito Federal",
    "regiao": "Centro-Oeste",
    "cod": "53",
-   "operacoes": 55720,
-   "volume": 100080170.66,
-   "part_br": 2.219,
+   "operacoes": 55733,
+   "volume": 100122848.9,
+   "part_br": 2.22,
    "part_op": 2.078,
    "ticket_medio": 1796,
-   "op_por_mil_hab": 18.59,
+   "op_por_mil_hab": 18.6,
    "populacao": 2996899
   },
   {
@@ -1019,12 +1035,12 @@
    "nome": "Maranhão",
    "regiao": "Nordeste",
    "cod": "21",
-   "operacoes": 50639,
-   "volume": 79975744.81,
-   "part_br": 1.773,
-   "part_op": 1.888,
-   "ticket_medio": 1579,
-   "op_por_mil_hab": 7.22,
+   "operacoes": 50595,
+   "volume": 79943646.23,
+   "part_br": 1.772,
+   "part_op": 1.886,
+   "ticket_medio": 1580,
+   "op_por_mil_hab": 7.21,
    "populacao": 7018211
   },
   {
@@ -1032,8 +1048,8 @@
    "nome": "Paraíba",
    "regiao": "Nordeste",
    "cod": "25",
-   "operacoes": 49932,
-   "volume": 78023862.41,
+   "operacoes": 49947,
+   "volume": 78051099.67,
    "part_br": 1.73,
    "part_op": 1.862,
    "ticket_medio": 1563,
@@ -1045,8 +1061,8 @@
    "nome": "Mato Grosso do Sul",
    "regiao": "Centro-Oeste",
    "cod": "50",
-   "operacoes": 47765,
-   "volume": 82390290.53,
+   "operacoes": 47771,
+   "volume": 82401643.92,
    "part_br": 1.827,
    "part_op": 1.781,
    "ticket_medio": 1725,
@@ -1058,8 +1074,8 @@
    "nome": "Rio Grande do Norte",
    "regiao": "Nordeste",
    "cod": "24",
-   "operacoes": 42002,
-   "volume": 66278197.17,
+   "operacoes": 42006,
+   "volume": 66273579.29,
    "part_br": 1.469,
    "part_op": 1.566,
    "ticket_medio": 1578,
@@ -1071,11 +1087,11 @@
    "nome": "Mato Grosso",
    "regiao": "Centro-Oeste",
    "cod": "51",
-   "operacoes": 41262,
-   "volume": 80733032.04,
+   "operacoes": 41271,
+   "volume": 80744993.7,
    "part_br": 1.79,
-   "part_op": 1.538,
-   "ticket_medio": 1957,
+   "part_op": 1.539,
+   "ticket_medio": 1956,
    "op_por_mil_hab": 10.6,
    "populacao": 3893659
   },
@@ -1084,12 +1100,12 @@
    "nome": "Espírito Santo",
    "regiao": "Sudeste",
    "cod": "32",
-   "operacoes": 41160,
-   "volume": 65933646.42,
-   "part_br": 1.462,
+   "operacoes": 41185,
+   "volume": 66000379.56,
+   "part_br": 1.463,
    "part_op": 1.535,
-   "ticket_medio": 1602,
-   "op_por_mil_hab": 9.97,
+   "ticket_medio": 1603,
+   "op_por_mil_hab": 9.98,
    "populacao": 4126854
   },
   {
@@ -1097,10 +1113,10 @@
    "nome": "Piauí",
    "regiao": "Nordeste",
    "cod": "22",
-   "operacoes": 37030,
-   "volume": 55019722.85,
-   "part_br": 1.22,
-   "part_op": 1.381,
+   "operacoes": 37022,
+   "volume": 55009884.81,
+   "part_br": 1.219,
+   "part_op": 1.38,
    "ticket_medio": 1486,
    "op_por_mil_hab": 10.94,
    "populacao": 3384547
@@ -1110,11 +1126,11 @@
    "nome": "Alagoas",
    "regiao": "Nordeste",
    "cod": "27",
-   "operacoes": 34606,
-   "volume": 48389624.43,
+   "operacoes": 34598,
+   "volume": 48392230.04,
    "part_br": 1.073,
    "part_op": 1.29,
-   "ticket_medio": 1398,
+   "ticket_medio": 1399,
    "op_por_mil_hab": 10.74,
    "populacao": 3220848
   },
@@ -1123,8 +1139,8 @@
    "nome": "Rondônia",
    "regiao": "Norte",
    "cod": "11",
-   "operacoes": 26565,
-   "volume": 42501718.56,
+   "operacoes": 26555,
+   "volume": 42493126.11,
    "part_br": 0.942,
    "part_op": 0.99,
    "ticket_medio": 1600,
@@ -1137,7 +1153,7 @@
    "regiao": "Nordeste",
    "cod": "28",
    "operacoes": 24788,
-   "volume": 35331821.44,
+   "volume": 35326883.91,
    "part_br": 0.783,
    "part_op": 0.924,
    "ticket_medio": 1425,
@@ -1149,12 +1165,12 @@
    "nome": "Tocantins",
    "regiao": "Norte",
    "cod": "17",
-   "operacoes": 11972,
-   "volume": 20197985.82,
+   "operacoes": 11977,
+   "volume": 20209039.27,
    "part_br": 0.448,
-   "part_op": 0.446,
+   "part_op": 0.447,
    "ticket_medio": 1687,
-   "op_por_mil_hab": 7.54,
+   "op_por_mil_hab": 7.55,
    "populacao": 1586859
   },
   {
@@ -1163,10 +1179,10 @@
    "regiao": "Norte",
    "cod": "12",
    "operacoes": 10694,
-   "volume": 17315879.07,
+   "volume": 17342511.59,
    "part_br": 0.384,
    "part_op": 0.399,
-   "ticket_medio": 1619,
+   "ticket_medio": 1622,
    "op_por_mil_hab": 12.09,
    "populacao": 884372
   },
@@ -1175,12 +1191,12 @@
    "nome": "Amapá",
    "regiao": "Norte",
    "cod": "16",
-   "operacoes": 8185,
-   "volume": 14166514.73,
+   "operacoes": 8192,
+   "volume": 14173299.96,
    "part_br": 0.314,
    "part_op": 0.305,
-   "ticket_medio": 1731,
-   "op_por_mil_hab": 10.15,
+   "ticket_medio": 1730,
+   "op_por_mil_hab": 10.16,
    "populacao": 806517
   },
   {
@@ -1189,7 +1205,7 @@
    "regiao": "Norte",
    "cod": "14",
    "operacoes": 7481,
-   "volume": 13109455.77,
+   "volume": 13109034.53,
    "part_br": 0.291,
    "part_op": 0.279,
    "ticket_medio": 1752,
@@ -1201,21 +1217,21 @@
   {
    "cod": "51626",
    "nome": "CAIXA ECONÔMICA FEDERAL",
-   "operacoes": 588555,
-   "volume": 654516888.11,
-   "part_op": 21.944,
-   "part_vol": 14.51,
+   "operacoes": 588566,
+   "volume": 654522033.65,
+   "part_op": 21.943,
+   "part_vol": 14.509,
    "ticket_medio": 1112,
    "ufs": 27,
-   "periodo": "2023-09 a 2026-09",
+   "periodo": "2023-09 a 2026-10",
    "por_faixa": {
     "faixa1": {
-     "operacoes": 543198,
-     "volume": 569665795.24
+     "operacoes": 543205,
+     "volume": 569666703.89
     },
     "faixa2": {
-     "operacoes": 45357,
-     "volume": 84851092.87
+     "operacoes": 45361,
+     "volume": 84855329.76
     }
    },
    "consolidado": {
@@ -1230,8 +1246,8 @@
      {
       "cod": "80738",
       "nome": "CAIXA ECONÔMICA FEDERAL - PRUDENCIAL",
-      "operacoes": 187430,
-      "volume": 188296900.96
+      "operacoes": 187441,
+      "volume": 188302046.5
      }
     ]
    }
@@ -1239,17 +1255,17 @@
   {
    "cod": "52058",
    "nome": "NUBANK",
-   "operacoes": 551549,
-   "volume": 475377271.89,
-   "part_op": 20.565,
+   "operacoes": 551596,
+   "volume": 475392835.09,
+   "part_op": 20.564,
    "part_vol": 10.539,
    "ticket_medio": 862,
    "ufs": 27,
-   "periodo": "2023-10 a 2026-09",
+   "periodo": "2023-10 a 2026-10",
    "por_faixa": {
     "faixa1": {
-     "operacoes": 551549,
-     "volume": 475377271.89
+     "operacoes": 551596,
+     "volume": 475392835.09
     }
    },
    "consolidado": {
@@ -1258,14 +1274,14 @@
      {
       "cod": "52058",
       "nome": "NUBANK",
-      "operacoes": 547423,
-      "volume": 474619890.56
+      "operacoes": 547422,
+      "volume": 474619876.0
      },
      {
       "cod": "84693",
       "nome": "NU PAGAMENTOS - PRUDENCIAL",
-      "operacoes": 4126,
-      "volume": 757381.33
+      "operacoes": 4174,
+      "volume": 772959.09
      }
     ]
    }
@@ -1273,21 +1289,21 @@
   {
    "cod": "10069",
    "nome": "ITAU",
-   "operacoes": 346309,
-   "volume": 682166966.79,
-   "part_op": 12.912,
-   "part_vol": 15.123,
+   "operacoes": 346315,
+   "volume": 682167588.47,
+   "part_op": 12.911,
+   "part_vol": 15.122,
    "ticket_medio": 1970,
    "ufs": 27,
-   "periodo": "2023-09 a 2026-09",
+   "periodo": "2023-09 a 2026-10",
    "por_faixa": {
     "faixa1": {
-     "operacoes": 123262,
-     "volume": 128005074.32
+     "operacoes": 123266,
+     "volume": 128005521.36
     },
     "faixa2": {
-     "operacoes": 223047,
-     "volume": 554161892.47
+     "operacoes": 223049,
+     "volume": 554162067.11
     }
    },
    "consolidado": {
@@ -1302,8 +1318,8 @@
      {
       "cod": "80099",
       "nome": "ITAU - PRUDENCIAL",
-      "operacoes": 43333,
-      "volume": 102599382.6
+      "operacoes": 43339,
+      "volume": 102600004.28
      }
     ]
    }
@@ -1311,17 +1327,17 @@
   {
    "cod": "49944",
    "nome": "BTG PACTUAL",
-   "operacoes": 332723,
-   "volume": 440461564.95,
-   "part_op": 12.406,
-   "part_vol": 9.765,
+   "operacoes": 332728,
+   "volume": 440462325.27,
+   "part_op": 12.405,
+   "part_vol": 9.764,
    "ticket_medio": 1324,
    "ufs": 27,
-   "periodo": "2023-09 a 2026-09",
+   "periodo": "2023-09 a 2026-10",
    "por_faixa": {
     "faixa1": {
-     "operacoes": 329811,
-     "volume": 425563587.34
+     "operacoes": 329816,
+     "volume": 425564347.66
     },
     "faixa2": {
      "operacoes": 2912,
@@ -1340,8 +1356,8 @@
      {
       "cod": "80336",
       "nome": "BTG PACTUAL - PRUDENCIAL",
-      "operacoes": 587,
-      "volume": 128945.12
+      "operacoes": 592,
+      "volume": 129705.44
      }
     ]
    }
@@ -1349,17 +1365,17 @@
   {
    "cod": "30379",
    "nome": "SANTANDER",
-   "operacoes": 282923,
-   "volume": 951226287.84,
-   "part_op": 10.549,
+   "operacoes": 282996,
+   "volume": 951264511.76,
+   "part_op": 10.551,
    "part_vol": 21.088,
-   "ticket_medio": 3362,
+   "ticket_medio": 3361,
    "ufs": 27,
-   "periodo": "2023-09 a 2026-09",
+   "periodo": "2023-09 a 2026-10",
    "por_faixa": {
     "faixa1": {
-     "operacoes": 100857,
-     "volume": 87576922.71
+     "operacoes": 100930,
+     "volume": 87615146.63
     },
     "faixa2": {
      "operacoes": 182066,
@@ -1378,8 +1394,8 @@
      {
       "cod": "80185",
       "nome": "SANTANDER - PRUDENCIAL",
-      "operacoes": 6773,
-      "volume": 7319248.11
+      "operacoes": 6846,
+      "volume": 7357472.03
      }
     ]
    }
@@ -1387,17 +1403,17 @@
   {
    "cod": "51884",
    "nome": "INTER",
-   "operacoes": 213135,
-   "volume": 245052229.68,
-   "part_op": 7.947,
-   "part_vol": 5.433,
+   "operacoes": 213144,
+   "volume": 245053303.17,
+   "part_op": 7.946,
+   "part_vol": 5.432,
    "ticket_medio": 1150,
    "ufs": 27,
-   "periodo": "2023-09 a 2026-09",
+   "periodo": "2023-09 a 2026-10",
    "por_faixa": {
     "faixa1": {
-     "operacoes": 207693,
-     "volume": 219711894.61
+     "operacoes": 207702,
+     "volume": 219712968.1
     },
     "faixa2": {
      "operacoes": 5442,
@@ -1416,8 +1432,8 @@
      {
       "cod": "80996",
       "nome": "INTER - PRUDENCIAL",
-      "operacoes": 267,
-      "volume": 39451.43
+      "operacoes": 276,
+      "volume": 40524.92
      }
     ]
    }
@@ -1425,21 +1441,21 @@
   {
    "cod": "49906",
    "nome": "BB",
-   "operacoes": 115264,
-   "volume": 367159611.09,
-   "part_op": 4.298,
+   "operacoes": 115320,
+   "volume": 367178267.62,
+   "part_op": 4.299,
    "part_vol": 8.14,
-   "ticket_medio": 3185,
+   "ticket_medio": 3184,
    "ufs": 27,
-   "periodo": "2023-09 a 2026-09",
+   "periodo": "2023-09 a 2026-10",
    "por_faixa": {
     "faixa1": {
-     "operacoes": 81572,
-     "volume": 90671917.79
+     "operacoes": 81626,
+     "volume": 90685385.73
     },
     "faixa2": {
-     "operacoes": 33692,
-     "volume": 276487693.3
+     "operacoes": 33694,
+     "volume": 276492881.89
     }
    },
    "consolidado": {
@@ -1454,8 +1470,8 @@
      {
       "cod": "80329",
       "nome": "BB - PRUDENCIAL",
-      "operacoes": 384,
-      "volume": 232470.19
+      "operacoes": 440,
+      "volume": 251126.72
      }
     ]
    }
@@ -1463,21 +1479,21 @@
   {
    "cod": "10045",
    "nome": "BRADESCO",
-   "operacoes": 111149,
-   "volume": 390752334.59,
-   "part_op": 4.144,
+   "operacoes": 111172,
+   "volume": 390805698.44,
+   "part_op": 4.145,
    "part_vol": 8.663,
-   "ticket_medio": 3516,
+   "ticket_medio": 3515,
    "ufs": 27,
-   "periodo": "2023-09 a 2026-09",
+   "periodo": "2023-09 a 2026-10",
    "por_faixa": {
     "faixa1": {
-     "operacoes": 74984,
-     "volume": 74560284.2
+     "operacoes": 74992,
+     "volume": 74564754.07
     },
     "faixa2": {
-     "operacoes": 36165,
-     "volume": 316192050.39
+     "operacoes": 36180,
+     "volume": 316240944.37
     }
    },
    "consolidado": {
@@ -1492,8 +1508,8 @@
      {
       "cod": "80075",
       "nome": "BRADESCO - PRUDENCIAL",
-      "operacoes": 1291,
-      "volume": 7672424.69
+      "operacoes": 1314,
+      "volume": 7725788.54
      }
     ]
    }
@@ -1501,17 +1517,17 @@
   {
    "cod": "30290",
    "nome": "BMG",
-   "operacoes": 57984,
-   "volume": 67509972.44,
+   "operacoes": 57985,
+   "volume": 67510174.52,
    "part_op": 2.162,
    "part_vol": 1.497,
    "ticket_medio": 1164,
    "ufs": 27,
-   "periodo": "2023-10 a 2026-04",
+   "periodo": "2023-10 a 2026-10",
    "por_faixa": {
     "faixa1": {
-     "operacoes": 57984,
-     "volume": 67509972.44
+     "operacoes": 57985,
+     "volume": 67510174.52
     }
    },
    "consolidado": {
@@ -1526,8 +1542,8 @@
      {
       "cod": "80178",
       "nome": "BMG - PRUDENCIAL",
-      "operacoes": 43,
-      "volume": 8562.79
+      "operacoes": 44,
+      "volume": 8764.87
      }
     ]
    }
@@ -1535,21 +1551,21 @@
   {
    "cod": "52072",
    "nome": "C6 BANK",
-   "operacoes": 30223,
-   "volume": 53823300.74,
+   "operacoes": 30231,
+   "volume": 53824974.31,
    "part_op": 1.127,
    "part_vol": 1.193,
-   "ticket_medio": 1781,
+   "ticket_medio": 1780,
    "ufs": 27,
-   "periodo": "2023-10 a 2026-08",
+   "periodo": "2023-10 a 2026-10",
    "por_faixa": {
     "faixa1": {
-     "operacoes": 17865,
-     "volume": 19262178.05
+     "operacoes": 17868,
+     "volume": 19262826.63
     },
     "faixa2": {
-     "operacoes": 12358,
-     "volume": 34561122.69
+     "operacoes": 12363,
+     "volume": 34562147.68
     }
    },
    "consolidado": {
@@ -1564,8 +1580,8 @@
      {
       "cod": "84844",
       "nome": "BANCO C6 - PRUDENCIAL",
-      "operacoes": 651,
-      "volume": 3318143.79
+      "operacoes": 659,
+      "volume": 3319817.36
      }
     ]
    }
@@ -1573,21 +1589,21 @@
   {
    "cod": "51011",
    "nome": "VOTORANTIM",
-   "operacoes": 28153,
-   "volume": 135073485.39,
+   "operacoes": 28170,
+   "volume": 135130726.07,
    "part_op": 1.05,
-   "part_vol": 2.994,
-   "ticket_medio": 4798,
+   "part_vol": 2.996,
+   "ticket_medio": 4797,
    "ufs": 27,
-   "periodo": "2023-09 a 2026-09",
+   "periodo": "2023-09 a 2026-10",
    "por_faixa": {
     "faixa1": {
      "operacoes": 3884,
      "volume": 4706669.89
     },
     "faixa2": {
-     "operacoes": 24269,
-     "volume": 130366815.5
+     "operacoes": 24286,
+     "volume": 130424056.18
     }
    },
    "consolidado": {
@@ -1602,8 +1618,8 @@
      {
       "cod": "80484",
       "nome": "VOTORANTIM - PRUDENCIAL",
-      "operacoes": 1033,
-      "volume": 2819721.63
+      "operacoes": 1050,
+      "volume": 2876962.31
      }
     ]
    }
@@ -1751,17 +1767,17 @@
   {
    "cod": "7237373",
    "nome": "BCO DO NORDESTE DO BRASIL S.A.",
-   "operacoes": 174,
-   "volume": 2306253.62,
-   "part_op": 0.006,
-   "part_vol": 0.051,
-   "ticket_medio": 13254,
-   "ufs": 9,
-   "periodo": "2023-12 a 2026-09",
+   "operacoes": 176,
+   "volume": 2367849.43,
+   "part_op": 0.007,
+   "part_vol": 0.052,
+   "ticket_medio": 13454,
+   "ufs": 11,
+   "periodo": "2023-12 a 2026-10",
    "por_faixa": {
     "faixa2": {
-     "operacoes": 174,
-     "volume": 2306253.62
+     "operacoes": 176,
+     "volume": 2367849.43
     }
    },
    "consolidado": {
@@ -1776,8 +1792,8 @@
      {
       "cod": "81593",
       "nome": "BCO DO NORDESTE DO BRASIL S.A. - PRUDENCIAL",
-      "operacoes": 171,
-      "volume": 2290889.86
+      "operacoes": 173,
+      "volume": 2352485.67
      }
     ]
    }
@@ -2485,7 +2501,7 @@
   }
  ],
  "concentracao": {
-  "hhi_operacoes": 1442.4,
+  "hhi_operacoes": 1442.3,
   "top5_operacoes": 78.4,
   "n_conglomerados": 59,
   "nota_consolidacao": "Grupos que reportam ao SCR sob dois escopos de consolidação (financeiro e prudencial) aparecem em UMA linha consolidada, com os componentes declarados — HHI e top-5 calculados após a consolidação."
@@ -2738,7 +2754,7 @@
    "unidade_analise": "operação de crédito",
    "periodicidade": "mensal",
    "fonte": "BCB — Desenrola Brasil (dados agregados do SCR)",
-   "cobertura": "set/2023 a 2026-09",
+   "cobertura": "set/2023 a 2026-10",
    "limitacoes": "Operação não é pessoa: a base não permite contar beneficiários distintos.",
    "versao": "v1.0"
   },
@@ -2752,7 +2768,7 @@
    "unidade_analise": "operação de crédito",
    "periodicidade": "mensal",
    "fonte": "BCB — Desenrola Brasil (dados agregados do SCR)",
-   "cobertura": "set/2023 a 2026-09",
+   "cobertura": "set/2023 a 2026-10",
    "limitacoes": "É o valor DEPOIS do desconto. Não é a dívida original, não é o valor pago e não permite calcular desconto. Valores nominais, sem deflação.",
    "versao": "v1.0"
   },
@@ -2766,7 +2782,7 @@
    "unidade_analise": "operação de crédito",
    "periodicidade": "mensal",
    "fonte": "BCB — Desenrola Brasil (dados agregados do SCR)",
-   "cobertura": "set/2023 a 2026-09",
+   "cobertura": "set/2023 a 2026-10",
    "limitacoes": "Média de agregados, não de microdados: não há mediana nem distribuição.",
    "versao": "v1.0"
   },
