@@ -5,1404 +5,1663 @@
    "bronze_file": "data/bronze/cvm/20261208/itr_2026_extrato.269bc3716251.json",
    "sha256": "269bc371625169c7343558c3b5e5a5bed03fbecaf242c42c7d8604e71ee6e924",
    "transform": "CVM DFP/ITR consolidado — lucro (DS_CONTA exato) e PL; escala MIL aplicada",
-   "created_at": "2026-12-08T00:06:19+00:00"
+   "created_at": "2026-12-08T22:36:25+00:00"
   },
   {
    "gold_object": "market_fin:anual:2025",
    "bronze_file": "data/bronze/cvm/20261208/dfp_2025_extrato.9f78a34b0e36.json",
    "sha256": "9f78a34b0e36ddddef5dee2b3e013e8254cf7ac55ea87e6c25aa313ac1690bfd",
    "transform": "CVM DFP/ITR consolidado — lucro (DS_CONTA exato) e PL; escala MIL aplicada",
-   "created_at": "2026-12-08T00:06:15+00:00"
+   "created_at": "2026-12-08T22:36:22+00:00"
   },
   {
    "gold_object": "market_fin:anual:2024",
    "bronze_file": "data/bronze/cvm/20261208/dfp_2024_extrato.12b9b60ac6d3.json",
    "sha256": "12b9b60ac6d36728b7dfeba7ee8bfc8927721d2d60e4dd9beffa6c8485c41dd8",
    "transform": "CVM DFP/ITR consolidado — lucro (DS_CONTA exato) e PL; escala MIL aplicada",
-   "created_at": "2026-12-08T00:06:14+00:00"
+   "created_at": "2026-12-08T22:36:21+00:00"
   },
   {
    "gold_object": "cobranca.json",
-   "bronze_file": "data/bronze/datajud/20261207/cobranca_tjro.35438e9a0c45.json",
-   "sha256": "35438e9a0c457f76e13f00b1279c4e580ee0bb334c55f41e108164b33ebf7a88",
-   "transform": "CNJ DataJud TJRO: cobrança judicial por classe e mês (agregação em dois espaços de data), recortes todos e bancário",
-   "created_at": "2026-12-07T23:53:18+00:00"
+   "bronze_file": "data/bronze/datajud/20261208/cobranca_tjmt.ae97be8741e9.json",
+   "sha256": "ae97be8741e9aac8c7715697a6e3d17492f3715a6781e5ba4929c60a6c6a7594",
+   "transform": "CNJ DataJud TJMT: cobrança judicial por classe e mês (agregação em dois espaços de data), recortes todos e bancário",
+   "created_at": "2026-12-08T22:04:27+00:00"
   },
   {
-   "gold_object": "cobranca.json",
-   "bronze_file": "data/bronze/datajud/20261207/cobranca_tjma.2e9881d9a577.json",
-   "sha256": "2e9881d9a5777a2cd06a8a1dc72a099735fc02eb3f3911ec6928cd6b8552c7d2",
-   "transform": "CNJ DataJud TJMA: cobrança judicial por classe e mês (agregação em dois espaços de data), recortes todos e bancário",
-   "created_at": "2026-12-07T23:48:17+00:00"
-  },
-  {
-   "gold_object": "cobranca.json",
-   "bronze_file": "data/bronze/datajud/20261207/cobranca_tjrj.7c5b59fa78fd.json",
-   "sha256": "7c5b59fa78fd179e1f40a28dc773c7cef37fbe13686cb01b79a1c1b7682efbb3",
-   "transform": "CNJ DataJud TJRJ: cobrança judicial por classe e mês (agregação em dois espaços de data), recortes todos e bancário",
-   "created_at": "2026-12-07T23:42:49+00:00"
-  },
-  {
-   "gold_object": "cobranca.json",
-   "bronze_file": "data/bronze/datajud/20261207/cobranca_tjmg.e6aaa19533a3.json",
-   "sha256": "e6aaa19533a376a1c4445fb32758fe41ab6a6028c09ea466e0d4f73a7aaf10b5",
-   "transform": "CNJ DataJud TJMG: cobrança judicial por classe e mês (agregação em dois espaços de data), recortes todos e bancário",
-   "created_at": "2026-12-07T23:32:15+00:00"
-  },
-  {
-   "gold_object": "cobranca.json",
-   "bronze_file": "data/bronze/datajud/20261207/cobranca_tjal.7e76fefcfe22.json",
-   "sha256": "7e76fefcfe229561af312cadb61b42b173b367f7f79b122bfac7fb5bd54532ee",
-   "transform": "CNJ DataJud TJAL: cobrança judicial por classe e mês (agregação em dois espaços de data), recortes todos e bancário",
-   "created_at": "2026-12-07T23:28:39+00:00"
-  },
-  {
-   "gold_object": "cobranca.json",
-   "bronze_file": "data/bronze/datajud/20261207/cobranca_tjto.b03c73684a27.json",
-   "sha256": "b03c73684a27ae4384a87e698b0f78f01bf5ee3568d827004880dcd547328b88",
-   "transform": "CNJ DataJud TJTO: cobrança judicial por classe e mês (agregação em dois espaços de data), recortes todos e bancário",
-   "created_at": "2026-12-07T23:23:14+00:00"
-  },
-  {
-   "gold_object": "series:recuperacao_judicial_tjsc",
-   "bronze_file": "data/bronze/datajud/20261207/recuperacao_judicial_tjsc.8a9bcacfc9c9.json",
-   "sha256": "8a9bcacfc9c93e630d402963239e09d52081616d0aad2217bc5bb15f686e6f8a",
+   "gold_object": "series:falencia_tjba",
+   "bronze_file": "data/bronze/datajud/20261208/falencia_tjba.7739a9fed76f.json",
+   "sha256": "7739a9fed76f7e32e5b6b6712bd3a7307a81a6816038552fe91001cdd1c34fb7",
    "transform": "DataJud _search paginado; dedupe numeroProcesso; parse local de datas; contagem mensal",
-   "created_at": "2026-12-07T23:09:58+00:00"
+   "created_at": "2026-12-08T21:36:24+00:00"
   },
   {
-   "gold_object": "emprego.json",
-   "bronze_file": "data/bronze/ipea_caged/20261207/deslignc.be01d64378cc.json",
-   "sha256": "be01d64378ccd2fa5fcd26c5fea96a3549c2d6ec804898d7876af6783becc211",
-   "transform": "Ipeadata DESLIGNC (MTE/Novo Caged sem ajuste): Brasil e 27 UFs, mensal desde 2020-01",
-   "created_at": "2026-12-07T22:54:59+00:00"
-  },
-  {
-   "gold_object": "emprego.json",
-   "bronze_file": "data/bronze/ipea_caged/20261207/admisnc.a5c11ceedee6.json",
-   "sha256": "a5c11ceedee6f7825e852e4ae99c7ee24b17d52da2a7bc1a11725e3b2e5fcf7f",
-   "transform": "Ipeadata ADMISNC (MTE/Novo Caged sem ajuste): Brasil e 27 UFs, mensal desde 2020-01",
-   "created_at": "2026-12-07T22:54:26+00:00"
-  },
-  {
-   "gold_object": "rural.json",
-   "bronze_file": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/RegiaoUFGenero?$filter=AnoEmissao%20eq%20%272013%27%20and%20MesEmissao%20eq%20%2701%27&$format=json",
-   "sha256": "6616fafb47576eef574d830c6e4f45e41587167e1f05732d4406156782d2606e",
-   "transform": "sicor_genero:2013-01",
-   "created_at": "2026-12-07T22:53:35+00:00"
-  },
-  {
-   "gold_object": "rural.json",
-   "bronze_file": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/Faixa?$filter=AnoEmissao%20eq%20%272013%27%20and%20MesEmissao%20eq%20%2701%27&$format=json",
-   "sha256": "90b8128868feed9f12b12f809c035036e2349bad701ecb1de25f675167e4f66a",
-   "transform": "sicor_faixa:2013-01",
-   "created_at": "2026-12-07T22:53:21+00:00"
-  },
-  {
-   "gold_object": "rural.json",
-   "bronze_file": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/FonteRecursos?$filter=AnoEmissao%20eq%20%272013%27%20and%20MesEmissao%20eq%20%2701%27&$format=json",
-   "sha256": "a9194b53e3b8afaa3a072d484ef8d1fafbb8d695cf1aa62db1c4b584c5d2c312",
-   "transform": "sicor_fonte:2013-01",
-   "created_at": "2026-12-07T22:53:13+00:00"
-  },
-  {
-   "gold_object": "rural.json",
-   "bronze_file": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/RegiaoUF?$filter=AnoEmissao%20eq%20%272013%27%20and%20MesEmissao%20eq%20%2701%27&$format=json",
-   "sha256": "794cfe199bff327bf15793475175529457001fc8fc9126aef5d4272874062aac",
-   "transform": "sicor_uf:2013-01",
-   "created_at": "2026-12-07T22:53:01+00:00"
-  },
-  {
-   "gold_object": "rural.json",
-   "bronze_file": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/RegiaoUFGenero?$filter=AnoEmissao%20eq%20%272013%27%20and%20MesEmissao%20eq%20%2702%27&$format=json",
-   "sha256": "8b5956c6a7a1640e860cb5b053693942f633a472975d2b6d5854f58aefb13dc3",
-   "transform": "sicor_genero:2013-02",
-   "created_at": "2026-12-07T22:52:48+00:00"
-  },
-  {
-   "gold_object": "rural.json",
-   "bronze_file": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/Faixa?$filter=AnoEmissao%20eq%20%272013%27%20and%20MesEmissao%20eq%20%2702%27&$format=json",
-   "sha256": "def9321e32cc73f1d9a0721570d4c2593837c663f451e69a989e278e9ca690c0",
-   "transform": "sicor_faixa:2013-02",
-   "created_at": "2026-12-07T22:52:29+00:00"
-  },
-  {
-   "gold_object": "rural.json",
-   "bronze_file": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/FonteRecursos?$filter=AnoEmissao%20eq%20%272013%27%20and%20MesEmissao%20eq%20%2702%27&$format=json",
-   "sha256": "61c89ed290b0b22a542c0cf7429cafbc4c4d4d6ffae8f8b900f46d7101874bb2",
-   "transform": "sicor_fonte:2013-02",
-   "created_at": "2026-12-07T22:52:26+00:00"
+   "gold_object": "series:recuperacao_judicial_tjba",
+   "bronze_file": "data/bronze/datajud/20261208/recuperacao_judicial_tjba.3538e192655b.json",
+   "sha256": "3538e192655bb3dd9973dfb5f8af3650f60d61ba2a9f8a000e42c6bceaa2fb8a",
+   "transform": "DataJud _search paginado; dedupe numeroProcesso; parse local de datas; contagem mensal",
+   "created_at": "2026-12-08T21:35:57+00:00"
   },
   {
    "gold_object": "rural.json",
    "bronze_file": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/RegiaoUFGenero?$filter=AnoEmissao%20eq%20%272026%27%20and%20MesEmissao%20eq%20%2711%27&$format=json",
    "sha256": "f478991b94c9cb7fc9312c6e3ea6b4bcfd3601b440ac1abcd21ffee95f3b3a55",
    "transform": "sicor_genero:2026-11",
-   "created_at": "2026-12-07T22:52:15+00:00"
+   "created_at": "2026-12-08T21:29:59+00:00"
   },
   {
    "gold_object": "rural.json",
    "bronze_file": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/Faixa?$filter=AnoEmissao%20eq%20%272026%27%20and%20MesEmissao%20eq%20%2711%27&$format=json",
-   "sha256": "2e5038bd09dbca47116b332e353a5c6e15f7fc6678a321d812559bb6488be54b",
+   "sha256": "75c0f7d3738ca994c45ec26e6072433a4c99b51bba977598cdbe61e25c0b7ad6",
    "transform": "sicor_faixa:2026-11",
-   "created_at": "2026-12-07T22:51:57+00:00"
+   "created_at": "2026-12-08T21:29:57+00:00"
   },
   {
    "gold_object": "rural.json",
    "bronze_file": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/FonteRecursos?$filter=AnoEmissao%20eq%20%272026%27%20and%20MesEmissao%20eq%20%2711%27&$format=json",
-   "sha256": "e1bb2e83d8c86ef3d30cad1989fe6fe8a7e85e449c482ee5409815847d5bcaf7",
+   "sha256": "864e05b9232cae0053fdb017b57651fe9c28ccea9046941b0ab4d699cba017a0",
    "transform": "sicor_fonte:2026-11",
-   "created_at": "2026-12-07T22:51:50+00:00"
+   "created_at": "2026-12-08T21:29:53+00:00"
   },
   {
    "gold_object": "rural.json",
    "bronze_file": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/RegiaoUF?$filter=AnoEmissao%20eq%20%272026%27%20and%20MesEmissao%20eq%20%2711%27&$format=json",
-   "sha256": "2bc1832dbadf0a6155b21484d88bbab0d9cc6e8c6ca0d6c1c4cca144e02961ff",
+   "sha256": "8aeabfa14d63025c2d985afe0d182022b148cba8071301afc703c7eb8f87cd93",
    "transform": "sicor_uf:2026-11",
-   "created_at": "2026-12-07T22:51:48+00:00"
-  },
-  {
-   "gold_object": "rural.json",
-   "bronze_file": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/RegiaoUFGenero?$filter=AnoEmissao%20eq%20%272026%27%20and%20MesEmissao%20eq%20%2712%27&$format=json",
-   "sha256": "9555a932c49f56a95117d1b5c7671907a7d202297bfec3553a0aa33c741575e6",
-   "transform": "sicor_genero:2026-12",
-   "created_at": "2026-12-07T22:51:34+00:00"
+   "created_at": "2026-12-08T21:29:52+00:00"
   },
   {
    "gold_object": "rural.json",
    "bronze_file": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/Faixa?$filter=AnoEmissao%20eq%20%272026%27%20and%20MesEmissao%20eq%20%2712%27&$format=json",
    "sha256": "6f219435299327d998662aee74562fe45f933b7edd9952fb44e3de4599a10a51",
    "transform": "sicor_faixa:2026-12",
-   "created_at": "2026-12-07T22:51:16+00:00"
+   "created_at": "2026-12-08T21:29:38+00:00"
+  },
+  {
+   "gold_object": "rural.json",
+   "bronze_file": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/RegiaoUFGenero?$filter=AnoEmissao%20eq%20%272026%27%20and%20MesEmissao%20eq%20%2712%27&$format=json",
+   "sha256": "9555a932c49f56a95117d1b5c7671907a7d202297bfec3553a0aa33c741575e6",
+   "transform": "sicor_genero:2026-12",
+   "created_at": "2026-12-08T21:29:38+00:00"
   },
   {
    "gold_object": "rural.json",
    "bronze_file": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/FonteRecursos?$filter=AnoEmissao%20eq%20%272026%27%20and%20MesEmissao%20eq%20%2712%27&$format=json",
    "sha256": "b1b90200f7bed9ba2d21d760fa1b2e82618eab9ddc7fc27dbc8916f75201ea68",
    "transform": "sicor_fonte:2026-12",
-   "created_at": "2026-12-07T22:51:12+00:00"
+   "created_at": "2026-12-08T21:29:29+00:00"
   },
   {
    "gold_object": "rural.json",
    "bronze_file": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/RegiaoUF?$filter=AnoEmissao%20eq%20%272026%27%20and%20MesEmissao%20eq%20%2712%27&$format=json",
    "sha256": "f86ec7f471f8aae86af90a4c50dac8974f109d3e72d170b9ce4c5d536b89ba90",
    "transform": "sicor_uf:2026-12",
-   "created_at": "2026-12-07T22:51:00+00:00"
+   "created_at": "2026-12-08T21:29:16+00:00"
   },
   {
    "gold_object": "rural.json",
    "bronze_file": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/FonteRecursos?$filter=AnoEmissao%20eq%20%272026%27%20and%20MesEmissao%20eq%20%2711%27&$format=json",
-   "sha256": "e1bb2e83d8c86ef3d30cad1989fe6fe8a7e85e449c482ee5409815847d5bcaf7",
+   "sha256": "864e05b9232cae0053fdb017b57651fe9c28ccea9046941b0ab4d699cba017a0",
    "transform": "sicor_fonte:2026-11",
-   "created_at": "2026-12-07T22:50:48+00:00"
+   "created_at": "2026-12-08T21:29:03+00:00"
   },
   {
    "gold_object": "rural.json",
    "bronze_file": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/FonteRecursos?$filter=AnoEmissao%20eq%20%272026%27%20and%20MesEmissao%20eq%20%2712%27&$format=json",
    "sha256": "b1b90200f7bed9ba2d21d760fa1b2e82618eab9ddc7fc27dbc8916f75201ea68",
    "transform": "sicor_fonte:2026-12",
-   "created_at": "2026-12-07T22:50:37+00:00"
+   "created_at": "2026-12-08T21:28:50+00:00"
   },
   {
    "gold_object": "rural.json",
    "bronze_file": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto?$filter=AnoEmissao%20eq%20%272026%27%20and%20MesEmissao%20eq%20%2711%27&$format=json",
-   "sha256": "77c5a36b4c7712dfbe77e2a53865031cc7a60ac80e479110a8d18eb52045df2b",
+   "sha256": "30b400e4e68ded009da26cbae3d32877c15ae8b581464313f6f6bb98415dfe44",
    "transform": "sicor_produto:2026-11",
-   "created_at": "2026-12-07T22:50:24+00:00"
+   "created_at": "2026-12-08T21:28:34+00:00"
   },
   {
    "gold_object": "rural.json",
    "bronze_file": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto?$filter=AnoEmissao%20eq%20%272026%27%20and%20MesEmissao%20eq%20%2712%27&$format=json",
    "sha256": "8b5773f734dee8d4c0d3266650081b224438f77884decfb3f9ab9e1e88402102",
    "transform": "sicor_produto:2026-12",
-   "created_at": "2026-12-07T22:50:13+00:00"
+   "created_at": "2026-12-08T21:28:22+00:00"
   },
   {
    "gold_object": "rural.json",
    "bronze_file": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/SegmentoIF?$filter=AnoEmissao%20eq%20%272026%27%20and%20MesEmissao%20eq%20%2711%27&$format=json",
-   "sha256": "1d6d7639c2736098db75a4dc760db1968cc45d539713c0568381f484483d9e7d",
+   "sha256": "eaa82802174a22b1bb79e5f30a8344a527475e4f42b1f25a39f83325f58757bb",
    "transform": "sicor_if:2026-11",
-   "created_at": "2026-12-07T22:50:03+00:00"
+   "created_at": "2026-12-08T21:28:17+00:00"
   },
   {
    "gold_object": "rural.json",
    "bronze_file": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/SegmentoIF?$filter=AnoEmissao%20eq%20%272026%27%20and%20MesEmissao%20eq%20%2712%27&$format=json",
    "sha256": "2e2f263fc650388c8b35c4b3c01b6682155db32cf8820f015e076c56d4170964",
    "transform": "sicor_if:2026-12",
-   "created_at": "2026-12-07T22:49:50+00:00"
+   "created_at": "2026-12-08T21:28:02+00:00"
   },
   {
    "gold_object": "rural_mun.json",
    "bronze_file": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioInvestimentoComercialIndustrialSemFiltros?$filter=AnoEmissao%20eq%20%272026%27%20and%20MesEmissao%20eq%20%2711%27&$format=json&$select=codMunicIbge,cdPrograma,cdFonteRecurso,Atividade,QtdCusteio,VlCusteio,QtdInvestimento,VlInvestimento,QtdComercializacao,VlComercializacao,QtdIndustrializacao,VlIndustrializacao,AreaCusteio,AreaInvestimento",
    "sha256": "737c35e284654729786a1c1a62bdb4d3a036dfb3ab028c8587823c623f981047",
    "transform": "sicor_mun:2026-11",
-   "created_at": "2026-12-07T22:49:39+00:00"
+   "created_at": "2026-12-08T21:27:57+00:00"
   },
   {
    "gold_object": "rural_mun.json",
    "bronze_file": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioInvestimentoComercialIndustrialSemFiltros?$filter=AnoEmissao%20eq%20%272026%27%20and%20MesEmissao%20eq%20%2712%27&$format=json&$select=codMunicIbge,cdPrograma,cdFonteRecurso,Atividade,QtdCusteio,VlCusteio,QtdInvestimento,VlInvestimento,QtdComercializacao,VlComercializacao,QtdIndustrializacao,VlIndustrializacao,AreaCusteio,AreaInvestimento",
    "sha256": "2dbeb1be9922ef8c53d039101a174a24bbf2cd32aa79cb1d2f5ea6aadaf21f75",
    "transform": "sicor_mun:2026-12",
-   "created_at": "2026-12-07T22:49:17+00:00"
+   "created_at": "2026-12-08T21:27:55+00:00"
   },
   {
    "gold_object": "tesouro_garantias_externa:2026-08-31",
-   "bronze_file": "data/bronze/tesouro_garantias/20261207/externa_20260831.90ce88cafb14.json",
+   "bronze_file": "data/bronze/tesouro_garantias/20261208/externa_20260831.90ce88cafb14.json",
    "sha256": "90ce88cafb14c84dc2e274ba2c267836e870431802f130d8bfc4e38aed44891b",
    "transform": "Tesouro Transparente: contratos externas com garantia da União, posição 2026-08-31",
-   "created_at": "2026-12-07T22:49:00+00:00"
+   "created_at": "2026-12-08T21:27:32+00:00"
   },
   {
    "gold_object": "tesouro_garantias_interna:2026-08-31",
-   "bronze_file": "data/bronze/tesouro_garantias/20261207/interna_20260831.32bc4e829193.json",
+   "bronze_file": "data/bronze/tesouro_garantias/20261208/interna_20260831.32bc4e829193.json",
    "sha256": "32bc4e82919369a39857d135cff9a141f195b032a454aebd98fe68b39846f5fa",
    "transform": "Tesouro Transparente: contratos internas com garantia da União, posição 2026-08-31",
-   "created_at": "2026-12-07T22:48:57+00:00"
+   "created_at": "2026-12-08T21:27:29+00:00"
   },
   {
    "gold_object": "siconfi_rgf2:2026q2",
-   "bronze_file": "data/bronze/siconfi_rgf/20261207/anexo02_2026q2.acaf817f6cc2.json",
+   "bronze_file": "data/bronze/siconfi_rgf/20261208/anexo02_2026q2.acaf817f6cc2.json",
    "sha256": "acaf817f6cc21b590a2c65d86c1e8c8d237af8fc5bab424d17823a510303653f",
    "transform": "Tesouro Nacional, API Siconfi tt/rgf: RGF Anexo 02 (dívida consolidada líquida) por estado e exercício, último período publicado",
-   "created_at": "2026-12-07T22:48:54+00:00"
+   "created_at": "2026-12-08T21:27:25+00:00"
   },
   {
-   "gold_object": "sadipem_pvl:2026-12-06",
-   "bronze_file": "data/bronze/sadipem/20261207/pvl_202612.77dc5155c7fe.json",
-   "sha256": "77dc5155c7fe19ad02efbeb682057b21e6a11b587c23bce635352d9e343f10ca",
+   "gold_object": "sadipem_pvl:2026-12-07",
+   "bronze_file": "data/bronze/sadipem/20261208/pvl_202612.6390d46dd074.json",
+   "sha256": "6390d46dd0741edaf75aef1c2044f8ff912bd4e56b8eca1be85e5918952306f8",
    "transform": "Tesouro Nacional, API Sadipem tt/pvl: pedidos de verificação de limites de estados e municípios, base inteira paginada",
-   "created_at": "2026-12-07T22:47:59+00:00"
-  },
-  {
-   "gold_object": "susep_prestamista:202609",
-   "bronze_file": "data/bronze/susep_ses/20261207/prestamista_202609.14cf331e22d8.json",
-   "sha256": "14cf331e22d8b19338efafd6c755aca4a921665b2330291e98cef9b56f8f555b",
-   "transform": "SUSEP SES BaseCompleta.zip: Ses_seguros.csv (ramos prestamista 0977, 1377, 1061), Ses_grupos_economicos.csv e Ses_cias.csv, lidos por HTTP Range",
-   "created_at": "2026-12-07T22:47:48+00:00"
+   "created_at": "2026-12-08T21:26:29+00:00"
   },
   {
    "gold_object": "conduta.json",
-   "bronze_file": "data/bronze/cvm_pas/20261207/processo_sancionador.44e25e2b99fe.json",
-   "sha256": "44e25e2b99fe68fed0cd5627aa29ef70455dd4149a8b48489f1f4d1a9efe1569",
+   "bronze_file": "data/bronze/cvm_pas/20261208/processo_sancionador.e806e57f1e12.json",
+   "sha256": "e806e57f1e120d2d4e3f8b9a354b2cd8041b881a6c9937c2236392fd598546f9",
    "transform": "CVM processos sancionadores: processo e acusados, acervo inteiro substituído a cada coleta",
-   "created_at": "2026-12-07T22:46:58+00:00"
+   "created_at": "2026-12-08T21:26:16+00:00"
   },
   {
    "gold_object": "conduta.json",
-   "bronze_file": "data/bronze/bcb_pas/20261207/QuadroGeralProcessoAdministrativoSancionador.ee52a95fbda3.json",
-   "sha256": "ee52a95fbda3ae9b7d7c79e39be6413370c27d0d63b244e462051042dad2728c",
+   "bronze_file": "data/bronze/bcb_pas/20261208/QuadroGeralProcessoAdministrativoSancionador.2246664219ee.json",
+   "sha256": "2246664219eefc7c79aa40c3abb4d8ada21497d638b66bcac128b691ae548f51",
    "transform": "BCB/Gepad QuadroGeralProcessoAdministrativoSancionador: acervo inteiro substituído a cada coleta",
-   "created_at": "2026-12-07T22:46:56+00:00"
+   "created_at": "2026-12-08T21:26:15+00:00"
   },
   {
    "gold_object": "sfn.json",
-   "bronze_file": "data/bronze/sfn_cadastro/20261207/SedesConsorcios.b68f73e2d9b9.json",
-   "sha256": "b68f73e2d9b90ac4c6aef808b2d3912e09d594206d2f4e348bce38f82e34180d",
+   "bronze_file": "data/bronze/sfn_cadastro/20261208/SedesConsorcios.7fe287e49f3d.json",
+   "sha256": "7fe287e49f3d775c0913c23d4a8f63cca41c5dc6fcad58926e1c1fdf5aee6eb7",
    "transform": "BCB/Unicad SedesConsorcios: cadastro de sedes em funcionamento, posição do dia",
-   "created_at": "2026-12-07T22:46:52+00:00"
+   "created_at": "2026-12-08T21:26:06+00:00"
   },
   {
    "gold_object": "sfn.json",
-   "bronze_file": "data/bronze/sfn_cadastro/20261207/SedesSociedades.344d27cd3f5a.json",
-   "sha256": "344d27cd3f5ad80990ade1def48d971b036b7b9dd07445671e87b40130a1e8ed",
+   "bronze_file": "data/bronze/sfn_cadastro/20261208/SedesSociedades.0ea02855ce03.json",
+   "sha256": "0ea02855ce03b4104c4d4555076387d4b1509715d2c5758e24d2e997fea40d9c",
    "transform": "BCB/Unicad SedesSociedades: cadastro de sedes em funcionamento, posição do dia",
-   "created_at": "2026-12-07T22:46:50+00:00"
+   "created_at": "2026-12-08T21:26:03+00:00"
   },
   {
    "gold_object": "sfn.json",
-   "bronze_file": "data/bronze/sfn_cadastro/20261207/SedesCooperativas.71a630502379.json",
+   "bronze_file": "data/bronze/sfn_cadastro/20261208/SedesCooperativas.71a630502379.json",
    "sha256": "71a63050237917624aa867c517f35e7da420fc820329c1f2b566988f49fda323",
    "transform": "BCB/Unicad SedesCooperativas: cadastro de sedes em funcionamento, posição do dia",
-   "created_at": "2026-12-07T22:46:46+00:00"
+   "created_at": "2026-12-08T21:26:02+00:00"
   },
   {
    "gold_object": "sfn.json",
-   "bronze_file": "data/bronze/sfn_cadastro/20261207/SedesBancoComMultCE.1657750b8c0f.json",
+   "bronze_file": "data/bronze/sfn_cadastro/20261208/SedesBancoComMultCE.1657750b8c0f.json",
    "sha256": "1657750b8c0fc7a21cb93629459399e9b71c2121a5dbee90c4c77d54c079920c",
    "transform": "BCB/Unicad SedesBancoComMultCE: cadastro de sedes em funcionamento, posição do dia",
-   "created_at": "2026-12-07T22:46:41+00:00"
+   "created_at": "2026-12-08T21:26:01+00:00"
   },
   {
    "gold_object": "scenario.json",
-   "bronze_file": "data/bronze/focus/20261207/selic_reunioes.736662fc827d.json",
-   "sha256": "736662fc827d511244627d84a1f930187497a175f99f53da4df4787caf97fb3d",
+   "bronze_file": "data/bronze/focus/20261208/selic_reunioes.a7bf2a8a58e3.json",
+   "sha256": "a7bf2a8a58e349700b8085f5f85aefc1cb14185f9701934fcf39506b6620c504",
    "transform": "BCB Focus, Selic esperada por reunião do Copom (base 0)",
-   "created_at": "2026-12-07T22:46:39+00:00"
-  },
-  {
-   "gold_object": "scenario.json",
-   "bronze_file": "data/bronze/focus/20261207/anuais_Taxa_de_desocupação.cb7feb5e1186.json",
-   "sha256": "cb7feb5e118661ba617b4350e61fdb100f6d7089b83f23ca5ccd46b10adb5efa",
-   "transform": "BCB Focus, expectativas anuais de Taxa de desocupação (base 0), últimos 400 dias de divulgação",
-   "created_at": "2026-12-07T22:46:38+00:00"
-  },
-  {
-   "gold_object": "scenario.json",
-   "bronze_file": "data/bronze/focus/20261207/anuais_Câmbio.1443b3d13072.json",
-   "sha256": "1443b3d13072447a5468066b92edd2baaf52b83ea6b97aa501b39ea5a30fdd21",
-   "transform": "BCB Focus, expectativas anuais de Câmbio (base 0), últimos 400 dias de divulgação",
-   "created_at": "2026-12-07T22:46:36+00:00"
-  },
-  {
-   "gold_object": "scenario.json",
-   "bronze_file": "data/bronze/focus/20261207/anuais_PIB_Total.21be7c1681bd.json",
-   "sha256": "21be7c1681bd6f38234f90b5a40d0b0838fa779db04139d894197b002fee238c",
-   "transform": "BCB Focus, expectativas anuais de PIB Total (base 0), últimos 400 dias de divulgação",
-   "created_at": "2026-12-07T22:46:35+00:00"
-  },
-  {
-   "gold_object": "scenario.json",
-   "bronze_file": "data/bronze/focus/20261207/anuais_IPCA.83a171569b3f.json",
-   "sha256": "83a171569b3f8fc5621b59ffa8304312c9764551b4d06c4a51fdd50442fe6f1f",
-   "transform": "BCB Focus, expectativas anuais de IPCA (base 0), últimos 400 dias de divulgação",
-   "created_at": "2026-12-07T22:46:33+00:00"
-  },
-  {
-   "gold_object": "scenario.json",
-   "bronze_file": "data/bronze/focus/20261207/anuais_Selic.fd4534abfbff.json",
-   "sha256": "fd4534abfbff2bf52755015110c4b4d20b7ae18109113ecc8d34ffbd08606b09",
-   "transform": "BCB Focus, expectativas anuais de Selic (base 0), últimos 400 dias de divulgação",
-   "created_at": "2026-12-07T22:46:32+00:00"
+   "created_at": "2026-12-08T21:26:00+00:00"
   },
   {
    "gold_object": "ampliado.json",
-   "bronze_file": "data/bronze/cvm_ofertas/20261207/oferta_distribuicao.5c67dacf5f1e.json",
-   "sha256": "5c67dacf5f1ebf6d6c7ded5d0eed37b783ee3c216881a469f0f05c088e9cc539",
+   "bronze_file": "data/bronze/cvm_ofertas/20261208/oferta_distribuicao.2140b34eb380.json",
+   "sha256": "2140b34eb380bb99905e3017c3fda8f2d5bc7a28217df6a0b9107728e40f7058",
    "transform": "CVM ofertas públicas (regime anterior + Res. 160): uma linha por oferta, família do ativo pelo nome, mês do registro (ou do início), valor total/registrado",
-   "created_at": "2026-12-07T22:45:55+00:00"
+   "created_at": "2026-12-08T21:25:23+00:00"
   },
   {
    "gold_object": "regimes.json",
-   "bronze_file": "data/bronze/regimes/20261207/regimes_vigentes.9aecf7ff72c2.json",
+   "bronze_file": "data/bronze/regimes/20261208/regimes_vigentes.9aecf7ff72c2.json",
    "sha256": "9aecf7ff72c280294701a04788e519555158f5a535254cb05a29acad0b7bf7d5",
    "transform": "BCB Olinda regimes_especiais (lista vigente diária) -> vigentes + histórico append-only",
-   "created_at": "2026-12-07T22:45:52+00:00"
+   "created_at": "2026-12-08T21:25:21+00:00"
+  },
+  {
+   "gold_object": "folha_bancos.json",
+   "bronze_file": "pncp_folha/contratos_novos.json",
+   "sha256": "4f2a44c3567eeee06d6c140acd1b8b475532315c250dcc8259d500025d3aad8e",
+   "transform": "detalhe de contratos PNCP -> pncp_folha_contratos",
+   "created_at": "2026-12-08T21:22:20+00:00"
   },
   {
    "gold_object": "operacional.json",
    "bronze_file": "fca_cia_aberta_2026.zip",
    "sha256": "62c72d77c41612eacf8bab2efffd1d1122a4386617d7158787c33cb838e49bc5",
    "transform": "FCA auditor -> oper_auditores; FCA geral -> oper_cadastro_cvm (setor de atividade)",
-   "created_at": "2026-12-07T22:43:01+00:00"
+   "created_at": "2026-12-08T21:21:45+00:00"
   },
   {
    "gold_object": "operacional.json",
    "bronze_file": "fre_cia_aberta_2026.zip",
    "sha256": "7341c6db7d973fe4fc626f4695351d2487001a0961869f44bf17a26ffb1a8431",
    "transform": "FRE empregado_posicao_local -> oper_empregados (maior versão por companhia)",
-   "created_at": "2026-12-07T22:43:01+00:00"
+   "created_at": "2026-12-08T21:21:45+00:00"
   },
   {
    "gold_object": "moradia.json",
    "bronze_file": "bronze/mercado_imobiliario/series",
    "sha256": "a99fa01b2d52386bfeeb1c629283e65baff2b493c7f3b60272fda8b3e42af373",
    "transform": "BCB Informações do Mercado Imobiliário -> crédito habitacional por UF (residencial/PF, segmentos SFH, FGTS, livre, home equity e comercial)",
-   "created_at": "2026-12-07T22:41:24+00:00"
+   "created_at": "2026-12-08T21:20:08+00:00"
   },
   {
    "gold_object": "pix.json",
    "bronze_file": "pix/pix_tx_202609.csv",
    "sha256": "c4e8272cae675d6663bc0c4f071ed0a12a977e3a3951e1030f7f95e7c9231634",
    "transform": "base transacional Pix (SPI) -> silver pix_tx; cobertura ~91% da qtd do universo doc 1201 (declarada)",
-   "created_at": "2026-12-07T22:40:13+00:00"
-  },
-  {
-   "gold_object": "market_dividends:bmi",
-   "bronze_file": "data/bronze/b3_proventos/20261207/bmi.c362116956df.json",
-   "sha256": "c362116956df7b9bcb65db2e725c701500bfea769a9622b3828265d815a4b23b",
-   "transform": "B3 GetListedCashDividends — dividendos e JCP por classe, valor por ação, data ex e fechamento cum",
-   "created_at": "2026-12-07T22:39:22+00:00"
+   "created_at": "2026-12-08T21:18:26+00:00"
   },
   {
    "gold_object": "market_dividends:alfa",
-   "bronze_file": "data/bronze/b3_proventos/20261207/alfa.91f2b71bf56b.json",
+   "bronze_file": "data/bronze/b3_proventos/20261208/alfa.91f2b71bf56b.json",
    "sha256": "91f2b71bf56b55b63acebf8c28b6f7e421500e8f41ea934275fa2df3c6ce4123",
    "transform": "B3 GetListedCashDividends — dividendos e JCP por classe, valor por ação, data ex e fechamento cum",
-   "created_at": "2026-12-07T22:39:21+00:00"
+   "created_at": "2026-12-08T21:17:33+00:00"
   },
   {
-   "gold_object": "market_dividends:banese",
-   "bronze_file": "data/bronze/b3_proventos/20261207/banese.a477ce2e59a6.json",
-   "sha256": "a477ce2e59a665c96599b0124d5e338f9c5fdedadb1be4e95614961b84d7d148",
+   "gold_object": "market_dividends:bmi",
+   "bronze_file": "data/bronze/b3_proventos/20261208/bmi.c362116956df.json",
+   "sha256": "c362116956df7b9bcb65db2e725c701500bfea769a9622b3828265d815a4b23b",
    "transform": "B3 GetListedCashDividends — dividendos e JCP por classe, valor por ação, data ex e fechamento cum",
-   "created_at": "2026-12-07T22:39:20+00:00"
+   "created_at": "2026-12-08T21:17:33+00:00"
   },
   {
    "gold_object": "market_dividends:brpartners",
-   "bronze_file": "data/bronze/b3_proventos/20261207/brpartners.a7171512a12c.json",
+   "bronze_file": "data/bronze/b3_proventos/20261208/brpartners.a7171512a12c.json",
    "sha256": "a7171512a12cc5fdf339516d902ecc173a251048618aee7a76c76e7e4638155a",
    "transform": "B3 GetListedCashDividends — dividendos e JCP por classe, valor por ação, data ex e fechamento cum",
-   "created_at": "2026-12-07T22:39:20+00:00"
+   "created_at": "2026-12-08T21:17:32+00:00"
+  },
+  {
+   "gold_object": "market_dividends:banese",
+   "bronze_file": "data/bronze/b3_proventos/20261208/banese.a477ce2e59a6.json",
+   "sha256": "a477ce2e59a665c96599b0124d5e338f9c5fdedadb1be4e95614961b84d7d148",
+   "transform": "B3 GetListedCashDividends — dividendos e JCP por classe, valor por ação, data ex e fechamento cum",
+   "created_at": "2026-12-08T21:17:31+00:00"
   },
   {
    "gold_object": "market_dividends:brb",
-   "bronze_file": "data/bronze/b3_proventos/20261207/brb.a8f9a1232bef.json",
+   "bronze_file": "data/bronze/b3_proventos/20261208/brb.a8f9a1232bef.json",
    "sha256": "a8f9a1232bef37280331dc15a8082a4c76ed7521f8900b888a0a3a08ce95fb2f",
    "transform": "B3 GetListedCashDividends — dividendos e JCP por classe, valor por ação, data ex e fechamento cum",
-   "created_at": "2026-12-07T22:39:19+00:00"
+   "created_at": "2026-12-08T21:17:29+00:00"
   },
   {
    "gold_object": "market_dividends:mercantil",
-   "bronze_file": "data/bronze/b3_proventos/20261207/mercantil.9433d684a803.json",
+   "bronze_file": "data/bronze/b3_proventos/20261208/mercantil.9433d684a803.json",
    "sha256": "9433d684a803e193ebf5f8a891c3dca28b7e37770b6913205b16d8323588406a",
    "transform": "B3 GetListedCashDividends — dividendos e JCP por classe, valor por ação, data ex e fechamento cum",
-   "created_at": "2026-12-07T22:39:18+00:00"
+   "created_at": "2026-12-08T21:17:28+00:00"
   },
   {
    "gold_object": "market_dividends:banestes",
-   "bronze_file": "data/bronze/b3_proventos/20261207/banestes.c8d10e3edeaa.json",
+   "bronze_file": "data/bronze/b3_proventos/20261208/banestes.c8d10e3edeaa.json",
    "sha256": "c8d10e3edeaaf6ae64373378cdb7bd535329bebb5341d90e981e99ba1a9a3df2",
    "transform": "B3 GetListedCashDividends — dividendos e JCP por classe, valor por ação, data ex e fechamento cum",
-   "created_at": "2026-12-07T22:39:17+00:00"
+   "created_at": "2026-12-08T21:17:27+00:00"
   },
   {
    "gold_object": "market_dividends:nordeste",
-   "bronze_file": "data/bronze/b3_proventos/20261207/nordeste.35b0eb1dbcca.json",
+   "bronze_file": "data/bronze/b3_proventos/20261208/nordeste.35b0eb1dbcca.json",
    "sha256": "35b0eb1dbcca76563fbae9e649ade38c1de37a1942ba8a41fdda8e83fb83558e",
    "transform": "B3 GetListedCashDividends — dividendos e JCP por classe, valor por ação, data ex e fechamento cum",
-   "created_at": "2026-12-07T22:39:15+00:00"
-  },
-  {
-   "gold_object": "market_dividends:pine",
-   "bronze_file": "data/bronze/b3_proventos/20261207/pine.6e91b574510f.json",
-   "sha256": "6e91b574510fb75f658336f974e2da551eec85ce609b1466e0bfbee689e7dd14",
-   "transform": "B3 GetListedCashDividends — dividendos e JCP por classe, valor por ação, data ex e fechamento cum",
-   "created_at": "2026-12-07T22:39:14+00:00"
+   "created_at": "2026-12-08T21:17:25+00:00"
   },
   {
    "gold_object": "market_dividends:amazonia",
-   "bronze_file": "data/bronze/b3_proventos/20261207/amazonia.e8392e18394f.json",
+   "bronze_file": "data/bronze/b3_proventos/20261208/amazonia.e8392e18394f.json",
    "sha256": "e8392e18394f35ea8122b9542284492907198d91e4fbbba10dd7706b53a4d298",
    "transform": "B3 GetListedCashDividends — dividendos e JCP por classe, valor por ação, data ex e fechamento cum",
-   "created_at": "2026-12-07T22:39:14+00:00"
+   "created_at": "2026-12-08T21:17:24+00:00"
   },
   {
-   "gold_object": "market_dividends:bmg",
-   "bronze_file": "data/bronze/b3_proventos/20261207/bmg.4b3b85e3908a.json",
-   "sha256": "4b3b85e3908a813bd16ff92baa52f9c4df266f60ba38d1322e57365a3f4da851",
+   "gold_object": "market_dividends:pine",
+   "bronze_file": "data/bronze/b3_proventos/20261208/pine.6e91b574510f.json",
+   "sha256": "6e91b574510fb75f658336f974e2da551eec85ce609b1466e0bfbee689e7dd14",
    "transform": "B3 GetListedCashDividends — dividendos e JCP por classe, valor por ação, data ex e fechamento cum",
-   "created_at": "2026-12-07T22:39:13+00:00"
+   "created_at": "2026-12-08T21:17:23+00:00"
   },
   {
    "gold_object": "market_dividends:banrisul",
-   "bronze_file": "data/bronze/b3_proventos/20261207/banrisul.858d42e5f5de.json",
+   "bronze_file": "data/bronze/b3_proventos/20261208/banrisul.858d42e5f5de.json",
    "sha256": "858d42e5f5de396cac613975bd944b5678c4091be6c189450aaa01314365f688",
    "transform": "B3 GetListedCashDividends — dividendos e JCP por classe, valor por ação, data ex e fechamento cum",
-   "created_at": "2026-12-07T22:39:12+00:00"
+   "created_at": "2026-12-08T21:17:22+00:00"
+  },
+  {
+   "gold_object": "market_dividends:bmg",
+   "bronze_file": "data/bronze/b3_proventos/20261208/bmg.4b3b85e3908a.json",
+   "sha256": "4b3b85e3908a813bd16ff92baa52f9c4df266f60ba38d1322e57365a3f4da851",
+   "transform": "B3 GetListedCashDividends — dividendos e JCP por classe, valor por ação, data ex e fechamento cum",
+   "created_at": "2026-12-08T21:17:22+00:00"
   },
   {
    "gold_object": "market_dividends:btg",
-   "bronze_file": "data/bronze/b3_proventos/20261207/btg.17956a5efaf9.json",
+   "bronze_file": "data/bronze/b3_proventos/20261208/btg.17956a5efaf9.json",
    "sha256": "17956a5efaf935eb80ed9b7ea28554ed2fa4a322622d7803dc4a2e44128a2811",
    "transform": "B3 GetListedCashDividends — dividendos e JCP por classe, valor por ação, data ex e fechamento cum",
-   "created_at": "2026-12-07T22:39:10+00:00"
+   "created_at": "2026-12-08T21:17:20+00:00"
   },
   {
    "gold_object": "market_dividends:abc",
-   "bronze_file": "data/bronze/b3_proventos/20261207/abc.2d8b4020b6ea.json",
+   "bronze_file": "data/bronze/b3_proventos/20261208/abc.2d8b4020b6ea.json",
    "sha256": "2d8b4020b6eae5970b01a1bd8d13b57555fff5fd14139e8e3e2fa795fabc40b1",
    "transform": "B3 GetListedCashDividends — dividendos e JCP por classe, valor por ação, data ex e fechamento cum",
-   "created_at": "2026-12-07T22:39:10+00:00"
+   "created_at": "2026-12-08T21:17:20+00:00"
   },
   {
    "gold_object": "market_dividends:santander",
-   "bronze_file": "data/bronze/b3_proventos/20261207/santander.ea6d7f2dcce8.json",
+   "bronze_file": "data/bronze/b3_proventos/20261208/santander.ea6d7f2dcce8.json",
    "sha256": "ea6d7f2dcce81185bd6a136c8a0099a4c689cbc7ae48200ed8f06c67a4b5375d",
    "transform": "B3 GetListedCashDividends — dividendos e JCP por classe, valor por ação, data ex e fechamento cum",
-   "created_at": "2026-12-07T22:39:09+00:00"
+   "created_at": "2026-12-08T21:17:19+00:00"
   },
   {
    "gold_object": "market_dividends:bradesco",
-   "bronze_file": "data/bronze/b3_proventos/20261207/bradesco.7eb8e67e2118.json",
+   "bronze_file": "data/bronze/b3_proventos/20261208/bradesco.7eb8e67e2118.json",
    "sha256": "7eb8e67e21181dca26034eeac6eac77a9be76cdc48bbfc46fb5cc28bfdea759c",
    "transform": "B3 GetListedCashDividends — dividendos e JCP por classe, valor por ação, data ex e fechamento cum",
-   "created_at": "2026-12-07T22:39:07+00:00"
+   "created_at": "2026-12-08T21:17:17+00:00"
   },
   {
    "gold_object": "market_dividends:bb",
-   "bronze_file": "data/bronze/b3_proventos/20261207/bb.9952c62559fd.json",
+   "bronze_file": "data/bronze/b3_proventos/20261208/bb.9952c62559fd.json",
    "sha256": "9952c62559fdc21d0e964e02817908a07ff910f77067a345ff865842d3005196",
    "transform": "B3 GetListedCashDividends — dividendos e JCP por classe, valor por ação, data ex e fechamento cum",
-   "created_at": "2026-12-07T22:39:02+00:00"
+   "created_at": "2026-12-08T21:17:14+00:00"
   },
   {
    "gold_object": "market_dividends:itau",
-   "bronze_file": "data/bronze/b3_proventos/20261207/itau.e20030493ce8.json",
+   "bronze_file": "data/bronze/b3_proventos/20261208/itau.e20030493ce8.json",
    "sha256": "e20030493ce8124094812f644e60f103ffa0c9ec6576b6a1a760ee63a713b63f",
    "transform": "B3 GetListedCashDividends — dividendos e JCP por classe, valor por ação, data ex e fechamento cum",
-   "created_at": "2026-12-07T22:39:00+00:00"
+   "created_at": "2026-12-08T21:17:11+00:00"
   },
   {
    "gold_object": "market_prices:2026",
-   "bronze_file": "data/bronze/b3_cotahist/20261207/extrato_2026.550bd8f69e39.json",
-   "sha256": "550bd8f69e39a4ea5af87622890bb4c869bdeb0ca6178fd04a946148c0a691a3",
+   "bronze_file": "data/bronze/b3_cotahist/20261208/extrato_2026.dcb7ad0172d4.json",
+   "sha256": "dcb7ad0172d45477656e56686412a76fce7d7e4950c0c00f5c5484db4421bd8c",
    "transform": "B3 COTAHIST anual — fechamento e volume, mercado à vista, lote padrão; preços NÃO ajustados",
-   "created_at": "2026-12-07T22:38:56+00:00"
+   "created_at": "2026-12-08T21:17:07+00:00"
   },
   {
    "gold_object": "taxas:PE:Vendor - Prefixado",
-   "bronze_file": "data/bronze/txjuros/20261207/PE_Vendor_-_Prefixado.47b6f514e52e.json",
-   "sha256": "47b6f514e52ef7fef8f52dd9013f1d23d2147f92e3cc1fe37ef36dbfe779d74d",
+   "bronze_file": "data/bronze/txjuros/20261208/PE_Vendor_-_Prefixado.361c06a40231.json",
+   "sha256": "361c06a40231d727e3b9891dd9f9f85c0ffd15fb550378259fe0aa03d881d6b0",
    "transform": "txjuros Olinda v2 — janela mais recente por modalidade, identificação por cnpj8",
-   "created_at": "2026-12-07T22:36:09+00:00"
+   "created_at": "2026-12-08T21:14:47+00:00"
   },
   {
    "gold_object": "taxas:PE:Adiantamento sobre contratos de câmbio (",
-   "bronze_file": "data/bronze/txjuros/20261207/PE_Adiantamento_sobre_contratos_de_câmbio_(.a66d4e245fe1.json",
-   "sha256": "a66d4e245fe1c4864686f9d7c1668838055732b70dd7965a0e8fe9c5ea152257",
+   "bronze_file": "data/bronze/txjuros/20261208/PE_Adiantamento_sobre_contratos_de_câmbio_(.bebe679255b7.json",
+   "sha256": "bebe679255b7da396bf94fb6fa36e3fd6d91fa7439e19d92aa7569028edec76f",
    "transform": "txjuros Olinda v2 — janela mais recente por modalidade, identificação por cnpj8",
-   "created_at": "2026-12-07T22:36:05+00:00"
+   "created_at": "2026-12-08T21:14:42+00:00"
   },
   {
    "gold_object": "taxas:PE:Antecipação de faturas de cartão de créd",
-   "bronze_file": "data/bronze/txjuros/20261207/PE_Antecipação_de_faturas_de_cartão_de_créd.36081477f7a7.json",
-   "sha256": "36081477f7a79bd20be297896457c63254490cef1dd64475157d37ad1eabea72",
+   "bronze_file": "data/bronze/txjuros/20261208/PE_Antecipação_de_faturas_de_cartão_de_créd.3104fce0c1e3.json",
+   "sha256": "3104fce0c1e3da8f40ffaf5eba193202fd5a2b7799f4fac9e957f3b8aafe87a1",
    "transform": "txjuros Olinda v2 — janela mais recente por modalidade, identificação por cnpj8",
-   "created_at": "2026-12-07T22:36:00+00:00"
+   "created_at": "2026-12-08T21:14:39+00:00"
   },
   {
    "gold_object": "taxas:PE:Desconto de cheques - Prefixado",
-   "bronze_file": "data/bronze/txjuros/20261207/PE_Desconto_de_cheques_-_Prefixado.854cf3a51616.json",
-   "sha256": "854cf3a51616602830c499a6d6c22a913916e911b889e2b7681dc921fe7f6916",
+   "bronze_file": "data/bronze/txjuros/20261208/PE_Desconto_de_cheques_-_Prefixado.aba91f776361.json",
+   "sha256": "aba91f776361f361a4089e6b7e5948ec5fbcabdba3fa66bdf84caa384e1fcc79",
    "transform": "txjuros Olinda v2 — janela mais recente por modalidade, identificação por cnpj8",
-   "created_at": "2026-12-07T22:35:54+00:00"
+   "created_at": "2026-12-08T21:14:34+00:00"
   },
   {
    "gold_object": "taxas:PE:Desconto de duplicatas - Prefixado",
-   "bronze_file": "data/bronze/txjuros/20261207/PE_Desconto_de_duplicatas_-_Prefixado.5f29ff44767a.json",
-   "sha256": "5f29ff44767a4b060953a9f74fbc9d0061a002e58b0635ba9752b13b87b9ddbe",
+   "bronze_file": "data/bronze/txjuros/20261208/PE_Desconto_de_duplicatas_-_Prefixado.a11189e6d275.json",
+   "sha256": "a11189e6d275e5e157b2ce156fec88e3b5b6dea128b6747d1225577322e2fcba",
    "transform": "txjuros Olinda v2 — janela mais recente por modalidade, identificação por cnpj8",
-   "created_at": "2026-12-07T22:35:49+00:00"
+   "created_at": "2026-12-08T21:14:32+00:00"
   },
   {
    "gold_object": "taxas:PE:Cheque especial - Prefixado",
-   "bronze_file": "data/bronze/txjuros/20261207/PE_Cheque_especial_-_Prefixado.1a83c3874421.json",
-   "sha256": "1a83c38744212186a3cba2f4f51e9980df1ad71d40669a92bb9a83ba88a180ba",
+   "bronze_file": "data/bronze/txjuros/20261208/PE_Cheque_especial_-_Prefixado.477c250ce5bb.json",
+   "sha256": "477c250ce5bb19d984e92a743cc8f3c7f80fa2be8db2e49ecc6571dd71fb1452",
    "transform": "txjuros Olinda v2 — janela mais recente por modalidade, identificação por cnpj8",
-   "created_at": "2026-12-07T22:35:44+00:00"
+   "created_at": "2026-12-08T21:14:28+00:00"
   },
   {
    "gold_object": "taxas:PE:Conta garantida - Pós-fixado referenciad",
-   "bronze_file": "data/bronze/txjuros/20261207/PE_Conta_garantida_-_Pós-fixado_referenciad.2196406d3ca5.json",
-   "sha256": "2196406d3ca5cf039f32018223de9acc89840cb86603a807bc69d5603923036b",
+   "bronze_file": "data/bronze/txjuros/20261208/PE_Conta_garantida_-_Pós-fixado_referenciad.61e723c178f7.json",
+   "sha256": "61e723c178f791aee6a96c93a241da26585fcad95c9d3c7078ed727c36544721",
    "transform": "txjuros Olinda v2 — janela mais recente por modalidade, identificação por cnpj8",
-   "created_at": "2026-12-07T22:35:39+00:00"
+   "created_at": "2026-12-08T21:14:23+00:00"
   },
   {
    "gold_object": "taxas:PE:Conta garantida - Prefixado",
-   "bronze_file": "data/bronze/txjuros/20261207/PE_Conta_garantida_-_Prefixado.feba04bba315.json",
-   "sha256": "feba04bba315c663b42e88f42079da9d6c87d570ed46dc403bfed5a1b7872d20",
+   "bronze_file": "data/bronze/txjuros/20261208/PE_Conta_garantida_-_Prefixado.9b465f7dc0ae.json",
+   "sha256": "9b465f7dc0ae4c58b07761349c74e53abedef4b240794261f5f635ba6f24c3cf",
    "transform": "txjuros Olinda v2 — janela mais recente por modalidade, identificação por cnpj8",
-   "created_at": "2026-12-07T22:35:34+00:00"
+   "created_at": "2026-12-08T21:14:19+00:00"
   },
   {
    "gold_object": "taxas:PE:Capital de giro com prazo superior a 365",
-   "bronze_file": "data/bronze/txjuros/20261207/PE_Capital_de_giro_com_prazo_superior_a_365.18d70fdab7b9.json",
-   "sha256": "18d70fdab7b99c68413c3639cfd0b6d2a3534b10354acdba6fd20cbbbe318da2",
+   "bronze_file": "data/bronze/txjuros/20261208/PE_Capital_de_giro_com_prazo_superior_a_365.aeaba4a1ea0a.json",
+   "sha256": "aeaba4a1ea0a7c3ab7a1d9059708e8224150b15914acca38f111871a7100d526",
    "transform": "txjuros Olinda v2 — janela mais recente por modalidade, identificação por cnpj8",
-   "created_at": "2026-12-07T22:35:28+00:00"
+   "created_at": "2026-12-08T21:14:16+00:00"
   },
   {
    "gold_object": "taxas:PE:Capital de giro com prazo até 365 dias -",
-   "bronze_file": "data/bronze/txjuros/20261207/PE_Capital_de_giro_com_prazo_até_365_dias_-.9fb11f0362a2.json",
-   "sha256": "9fb11f0362a29888f58f253a3113583a4a048c8ce0f0b0027c5c3d6070fc7cf3",
+   "bronze_file": "data/bronze/txjuros/20261208/PE_Capital_de_giro_com_prazo_até_365_dias_-.0f031f7970be.json",
+   "sha256": "0f031f7970bedf17eb0d6f5b604451920ed228cff3e8df1f8b810c21a1b657a1",
    "transform": "txjuros Olinda v2 — janela mais recente por modalidade, identificação por cnpj8",
-   "created_at": "2026-12-07T22:35:23+00:00"
+   "created_at": "2026-12-08T21:14:11+00:00"
   },
   {
    "gold_object": "taxas:PE:Capital de giro com prazo superior a 365",
-   "bronze_file": "data/bronze/txjuros/20261207/PE_Capital_de_giro_com_prazo_superior_a_365.accdb8f05a66.json",
-   "sha256": "accdb8f05a668ebdb1fbe7a442ae61db58cc2d1a31988d6c8373732483ac578b",
+   "bronze_file": "data/bronze/txjuros/20261208/PE_Capital_de_giro_com_prazo_superior_a_365.caa7aca6eaf2.json",
+   "sha256": "caa7aca6eaf2407f22eba067acaf0cec427645fb9b265737f992903e1f379eb8",
    "transform": "txjuros Olinda v2 — janela mais recente por modalidade, identificação por cnpj8",
-   "created_at": "2026-12-07T22:35:14+00:00"
+   "created_at": "2026-12-08T21:14:07+00:00"
   },
   {
    "gold_object": "taxas:PE:Capital de giro com prazo até 365 dias -",
-   "bronze_file": "data/bronze/txjuros/20261207/PE_Capital_de_giro_com_prazo_até_365_dias_-.9cf9a51b4158.json",
-   "sha256": "9cf9a51b415845312501d127a9ecbdda0722435a46aeea6d6130859a5b3b472f",
+   "bronze_file": "data/bronze/txjuros/20261208/PE_Capital_de_giro_com_prazo_até_365_dias_-.ea97cca55cb6.json",
+   "sha256": "ea97cca55cb67721345308278a3e188a016189e34e48a72cecfa08eb151e073a",
    "transform": "txjuros Olinda v2 — janela mais recente por modalidade, identificação por cnpj8",
-   "created_at": "2026-12-07T22:35:09+00:00"
+   "created_at": "2026-12-08T21:14:04+00:00"
   },
   {
    "gold_object": "taxas:PE:Cheque especial - Prefixado",
-   "bronze_file": "data/bronze/txjuros/20261207/PE_Cheque_especial_-_Prefixado.fd44485a0b22.json",
-   "sha256": "fd44485a0b22c24b827421b3bb653eee5912b30039bdcd33a205fe9461f797d8",
+   "bronze_file": "data/bronze/txjuros/20261208/PE_Cheque_especial_-_Prefixado.93b708ad5ca5.json",
+   "sha256": "93b708ad5ca5dc796f717ee57c8df0337d3192e65a3ac0b9bb79f454b4ac152c",
    "transform": "txjuros Olinda v2 — janela mais recente por modalidade, identificação por cnpj8",
-   "created_at": "2026-12-07T22:35:03+00:00"
+   "created_at": "2026-12-08T21:13:59+00:00"
   },
   {
    "gold_object": "taxas:PE:Aquisição de veículos - Prefixado",
-   "bronze_file": "data/bronze/txjuros/20261207/PE_Aquisição_de_veículos_-_Prefixado.c299047de1d7.json",
-   "sha256": "c299047de1d7ac52303af0b12b9fa927ffdb833d8d711505646d2a1c9a2074dd",
+   "bronze_file": "data/bronze/txjuros/20261208/PE_Aquisição_de_veículos_-_Prefixado.873f0cbd19ec.json",
+   "sha256": "873f0cbd19ecc530d0413f23dee58b13f547fa54d88be34bdf6cdf30584b5013",
    "transform": "txjuros Olinda v2 — janela mais recente por modalidade, identificação por cnpj8",
-   "created_at": "2026-12-07T22:34:58+00:00"
+   "created_at": "2026-12-08T21:13:54+00:00"
   },
   {
    "gold_object": "taxas:PE:Crédito pessoal não consignado - Prefixa",
-   "bronze_file": "data/bronze/txjuros/20261207/PE_Crédito_pessoal_não_consignado_-_Prefixa.5679e9977d4e.json",
-   "sha256": "5679e9977d4e6b02bae5eaf8b2327943d33d507e0ce61ec2c182f3809517563a",
+   "bronze_file": "data/bronze/txjuros/20261208/PE_Crédito_pessoal_não_consignado_-_Prefixa.43dfe93cb547.json",
+   "sha256": "43dfe93cb547a98dcce1c0034f312e7fec0970f3b770f1b8ff042aade0a281fe",
    "transform": "txjuros Olinda v2 — janela mais recente por modalidade, identificação por cnpj8",
-   "created_at": "2026-12-07T22:34:52+00:00"
+   "created_at": "2026-12-08T21:13:51+00:00"
   },
   {
    "gold_object": "taxas:PE:Crédito pessoal consignado público - Pre",
-   "bronze_file": "data/bronze/txjuros/20261207/PE_Crédito_pessoal_consignado_público_-_Pre.345ac05f38c9.json",
-   "sha256": "345ac05f38c9bf1e659ba221ce6808493e7bd41a0ae664575b2de7e7a59e4d70",
+   "bronze_file": "data/bronze/txjuros/20261208/PE_Crédito_pessoal_consignado_público_-_Pre.99316bb54b55.json",
+   "sha256": "99316bb54b5514c99efb22acaa000366db3706718da25f7472fad09989178f53",
    "transform": "txjuros Olinda v2 — janela mais recente por modalidade, identificação por cnpj8",
-   "created_at": "2026-12-07T22:34:45+00:00"
+   "created_at": "2026-12-08T21:13:47+00:00"
   },
   {
    "gold_object": "taxas:PE:Crédito pessoal consignado privado - Pre",
-   "bronze_file": "data/bronze/txjuros/20261207/PE_Crédito_pessoal_consignado_privado_-_Pre.e6490176e824.json",
-   "sha256": "e6490176e824144eb36d6fefeecdd91ed6308a6076562e28407ff505fe3e955d",
+   "bronze_file": "data/bronze/txjuros/20261208/PE_Crédito_pessoal_consignado_privado_-_Pre.3d089058d69a.json",
+   "sha256": "3d089058d69a1c6568ce987b8874a2efc8b721ab424361c83212faa7357de64b",
    "transform": "txjuros Olinda v2 — janela mais recente por modalidade, identificação por cnpj8",
-   "created_at": "2026-12-07T22:34:39+00:00"
+   "created_at": "2026-12-08T21:13:42+00:00"
   },
   {
    "gold_object": "taxas:PE:Crédito pessoal consignado INSS - Prefix",
-   "bronze_file": "data/bronze/txjuros/20261207/PE_Crédito_pessoal_consignado_INSS_-_Prefix.56900c4ccf69.json",
-   "sha256": "56900c4ccf6934c13f63edd007956b0c37445926a2f5b8b70c54adcfe970a138",
+   "bronze_file": "data/bronze/txjuros/20261208/PE_Crédito_pessoal_consignado_INSS_-_Prefix.afafce415d1c.json",
+   "sha256": "afafce415d1c27c1acde63e4ce6244c2b4e42c17887cc3af558a4cc046fe3ff7",
    "transform": "txjuros Olinda v2 — janela mais recente por modalidade, identificação por cnpj8",
-   "created_at": "2026-12-07T22:34:35+00:00"
+   "created_at": "2026-12-08T21:13:35+00:00"
   },
   {
    "gold_object": "taxas:PE:Cartão de crédito - parcelado - Prefixad",
-   "bronze_file": "data/bronze/txjuros/20261207/PE_Cartão_de_crédito_-_parcelado_-_Prefixad.3c7173938c0e.json",
-   "sha256": "3c7173938c0e8ce68ebff97d3da3cbe1bcaf5f8424be9a29d4e9685a132755d3",
+   "bronze_file": "data/bronze/txjuros/20261208/PE_Cartão_de_crédito_-_parcelado_-_Prefixad.f2050caaf1df.json",
+   "sha256": "f2050caaf1df3a6b27a3d087ef61fb9e30c9d1db5da5bfc2b7ce6a6d8c0768cc",
    "transform": "txjuros Olinda v2 — janela mais recente por modalidade, identificação por cnpj8",
-   "created_at": "2026-12-07T22:34:29+00:00"
+   "created_at": "2026-12-08T21:13:30+00:00"
   },
   {
    "gold_object": "taxas:PE:Cartão de crédito - rotativo total - Pre",
-   "bronze_file": "data/bronze/txjuros/20261207/PE_Cartão_de_crédito_-_rotativo_total_-_Pre.f718da376b43.json",
-   "sha256": "f718da376b4315d2039d43b8a6b8ea8218a0f9dc8c4451023a27cdd7793f6c7d",
+   "bronze_file": "data/bronze/txjuros/20261208/PE_Cartão_de_crédito_-_rotativo_total_-_Pre.184535d37173.json",
+   "sha256": "184535d371733277be360db0213207e1f5ffdfd40af65116d2884fe6d8edce00",
    "transform": "txjuros Olinda v2 — janela mais recente por modalidade, identificação por cnpj8",
-   "created_at": "2026-12-07T22:34:24+00:00"
+   "created_at": "2026-12-08T21:13:25+00:00"
   },
   {
    "gold_object": "reclamacoes:2025T4",
-   "bronze_file": "data/bronze/reclamacoes/20261207/ranking_2025T4.ffc20dac2c76.json",
+   "bronze_file": "data/bronze/reclamacoes/20261208/ranking_2025T4.ffc20dac2c76.json",
    "sha256": "ffc20dac2c76fe2d46def2aedd505b5c18e72024e4eec887c7776bb76a1b09b6",
    "transform": "CSV latin-1 do rdrweb; índice com vírgula decimal; posição = ordem do arquivo",
-   "created_at": "2026-12-07T22:34:17+00:00"
+   "created_at": "2026-12-08T21:13:19+00:00"
   },
   {
    "gold_object": "reclamacoes:2026T1",
-   "bronze_file": "data/bronze/reclamacoes/20261207/ranking_2026T1.f81d408167b5.json",
+   "bronze_file": "data/bronze/reclamacoes/20261208/ranking_2026T1.f81d408167b5.json",
    "sha256": "f81d408167b5b9af42cbc9e5955466787637952afde15ed1cfc7752465a7fb79",
    "transform": "CSV latin-1 do rdrweb; índice com vírgula decimal; posição = ordem do arquivo",
-   "created_at": "2026-12-07T22:34:16+00:00"
+   "created_at": "2026-12-08T21:13:18+00:00"
   },
   {
    "gold_object": "reclamacoes:2026T2",
-   "bronze_file": "data/bronze/reclamacoes/20261207/ranking_2026T2.cc5d759cf081.json",
+   "bronze_file": "data/bronze/reclamacoes/20261208/ranking_2026T2.cc5d759cf081.json",
    "sha256": "cc5d759cf08123bb87bd87c4ef1c30a256a2c761ee5b702366ec9f4437bbdf6c",
    "transform": "CSV latin-1 do rdrweb; índice com vírgula decimal; posição = ordem do arquivo",
-   "created_at": "2026-12-07T22:34:14+00:00"
+   "created_at": "2026-12-08T21:13:16+00:00"
   },
   {
    "gold_object": "reclamacoes:2026T3",
-   "bronze_file": "data/bronze/reclamacoes/20261207/ranking_2026T3.1dee103c26ab.json",
+   "bronze_file": "data/bronze/reclamacoes/20261208/ranking_2026T3.1dee103c26ab.json",
    "sha256": "1dee103c26abb19c736f50a2cf43fa88f3c3e78226de0d4839649ee30a07a66a",
    "transform": "CSV latin-1 do rdrweb; índice com vírgula decimal; posição = ordem do arquivo",
-   "created_at": "2026-12-07T22:34:12+00:00"
+   "created_at": "2026-12-08T21:13:14+00:00"
   },
   {
    "gold_object": "of_participants",
-   "bronze_file": "data/bronze/openfinance/20261207/directory_participants.f9993f8cf177.json",
-   "sha256": "f9993f8cf177a67b4ecd144834c1dace8032ece582efd20f8debe20131102ce1",
+   "bronze_file": "data/bronze/openfinance/20261208/directory_participants.1e36add4f1c9.json",
+   "sha256": "1e36add4f1c92030a8f0061a711bbc3a7daec46023ee8a474cd21b7c2d6c08a4",
    "transform": "diretório oficial: papéis e famílias de API por organização",
-   "created_at": "2026-12-07T22:34:09+00:00"
+   "created_at": "2026-12-08T21:13:12+00:00"
   },
   {
    "gold_object": "of_ranking:payment-initiation",
-   "bronze_file": "data/bronze/openfinance/20261207/ranking_org_iniciacao_pagamento.4e1ef36f7714.json",
+   "bronze_file": "data/bronze/openfinance/20261208/ranking_org_iniciacao_pagamento.4e1ef36f7714.json",
    "sha256": "4e1ef36f77148a5989ccf23b22a231488bb0427d01f12df22a71ef527f430a2f",
    "transform": "POST axis=organisation",
-   "created_at": "2026-12-07T22:33:56+00:00"
+   "created_at": "2026-12-08T21:13:01+00:00"
   },
   {
    "gold_object": "of_ranking:open-data",
-   "bronze_file": "data/bronze/openfinance/20261207/ranking_org_dados_abertos.8245df607c62.json",
+   "bronze_file": "data/bronze/openfinance/20261208/ranking_org_dados_abertos.8245df607c62.json",
    "sha256": "8245df607c6234b27525c7172be910f9ec77879d5602d6e38fe441e7ab6dd1aa",
    "transform": "POST axis=organisation",
-   "created_at": "2026-12-07T22:33:55+00:00"
+   "created_at": "2026-12-08T21:12:59+00:00"
   },
   {
    "gold_object": "of_ranking:transactional-data",
-   "bronze_file": "data/bronze/openfinance/20261207/ranking_org_dados_transacionais.bbb77f7a29d1.json",
+   "bronze_file": "data/bronze/openfinance/20261208/ranking_org_dados_transacionais.bbb77f7a29d1.json",
    "sha256": "bbb77f7a29d14cd294fb6661c87c240540c8c8bfe682a4a94c99c4cee0a618b9",
    "transform": "POST axis=organisation",
-   "created_at": "2026-12-07T22:33:54+00:00"
-  },
-  {
-   "gold_object": "series:of_consentimentos_transmitidos",
-   "bronze_file": "data/bronze/openfinance/20261207/consents_server.337579448bb3.json",
-   "sha256": "337579448bb31917b291b70568d967c1cbee5de7d15be07d9aa67ba971f1a58e",
-   "transform": "POST /api/consents; série semanal",
-   "created_at": "2026-12-07T22:33:39+00:00"
+   "created_at": "2026-12-08T21:12:58+00:00"
   },
   {
    "gold_object": "series:of_consentimentos_recebidos",
-   "bronze_file": "data/bronze/openfinance/20261207/consents_client.6a11bd9b34e0.json",
+   "bronze_file": "data/bronze/openfinance/20261208/consents_client.6a11bd9b34e0.json",
    "sha256": "6a11bd9b34e0ce03d0cb6d907aac02c39e2721413f5e244ba1576829e8fd464b",
    "transform": "POST /api/consents; série semanal",
-   "created_at": "2026-12-07T22:33:39+00:00"
+   "created_at": "2026-12-08T21:12:45+00:00"
+  },
+  {
+   "gold_object": "series:of_consentimentos_transmitidos",
+   "bronze_file": "data/bronze/openfinance/20261208/consents_server.337579448bb3.json",
+   "sha256": "337579448bb31917b291b70568d967c1cbee5de7d15be07d9aa67ba971f1a58e",
+   "transform": "POST /api/consents; série semanal",
+   "created_at": "2026-12-08T21:12:44+00:00"
   },
   {
    "gold_object": "institutions_carteiras:202509",
-   "bronze_file": "data/bronze/ifdata_ui/20261207/carteiras_202509.4a0a08d472d2.json",
+   "bronze_file": "data/bronze/ifdata_ui/20261208/carteiras_202509.4a0a08d472d2.json",
    "sha256": "4a0a08d472d29b42e5474c51a7fc22d6f62ec01411a6360858cdd794fdcafb90",
    "transform": "IF.data UI dados_3 (categorias + inadimplência lid 148834 + ativos problemáticos 148833) e dados_1 (perda esperada crédito 140202)",
-   "created_at": "2026-12-07T22:33:37+00:00"
+   "created_at": "2026-12-08T21:12:42+00:00"
   },
   {
    "gold_object": "institutions_carteiras:202512",
-   "bronze_file": "data/bronze/ifdata_ui/20261207/carteiras_202512.e9fb9597f177.json",
+   "bronze_file": "data/bronze/ifdata_ui/20261208/carteiras_202512.e9fb9597f177.json",
    "sha256": "e9fb9597f177df1150c8cc73af8e8f064f23f72420ede2e6933b7d48e7e2321a",
    "transform": "IF.data UI dados_3 (categorias + inadimplência lid 148834 + ativos problemáticos 148833) e dados_1 (perda esperada crédito 140202)",
-   "created_at": "2026-12-07T22:33:21+00:00"
+   "created_at": "2026-12-08T21:12:29+00:00"
   },
   {
    "gold_object": "institutions_carteiras:202603",
-   "bronze_file": "data/bronze/ifdata_ui/20261207/carteiras_202603.b5ab946cacf9.json",
+   "bronze_file": "data/bronze/ifdata_ui/20261208/carteiras_202603.b5ab946cacf9.json",
    "sha256": "b5ab946cacf9d9fbb12e855607ca62e21734dd916083a9b23a73e7e0d4118d51",
    "transform": "IF.data UI dados_3 (categorias + inadimplência lid 148834 + ativos problemáticos 148833) e dados_1 (perda esperada crédito 140202)",
-   "created_at": "2026-12-07T22:33:05+00:00"
+   "created_at": "2026-12-08T21:12:15+00:00"
   },
   {
    "gold_object": "institutions_carteiras:202606",
-   "bronze_file": "data/bronze/ifdata_ui/20261207/carteiras_202606.4404c6186ac6.json",
+   "bronze_file": "data/bronze/ifdata_ui/20261208/carteiras_202606.4404c6186ac6.json",
    "sha256": "4404c6186ac6febb122078dd40dd02e51041100e54c5e0ac4cc5fc7e337a9275",
    "transform": "IF.data UI dados_3 (categorias + inadimplência lid 148834 + ativos problemáticos 148833) e dados_1 (perda esperada crédito 140202)",
-   "created_at": "2026-12-07T22:32:50+00:00"
+   "created_at": "2026-12-08T21:12:01+00:00"
   },
   {
    "gold_object": "institutions_capital:202509",
-   "bronze_file": "data/bronze/ifdata_ui/20261207/capital_202509.2f7098ce96f0.json",
+   "bronze_file": "data/bronze/ifdata_ui/20261208/capital_202509.2f7098ce96f0.json",
    "sha256": "2f7098ce96f013eba65933c8ab2286cd8c9b0f3946798e6e55411443d78f568f",
    "transform": "IF.data UI dados_5.json; lids 79649/50/59/60/61/62/64 -> métricas de capital; zeros tratados como ausência",
-   "created_at": "2026-12-07T22:32:38+00:00"
+   "created_at": "2026-12-08T21:11:50+00:00"
   },
   {
    "gold_object": "institutions_capital:202512",
-   "bronze_file": "data/bronze/ifdata_ui/20261207/capital_202512.bcf3e48faa92.json",
+   "bronze_file": "data/bronze/ifdata_ui/20261208/capital_202512.bcf3e48faa92.json",
    "sha256": "bcf3e48faa92bcc388c74f35bc744407f3dd84ee8b662b129fb4e81bc0099db5",
    "transform": "IF.data UI dados_5.json; lids 79649/50/59/60/61/62/64 -> métricas de capital; zeros tratados como ausência",
-   "created_at": "2026-12-07T22:32:36+00:00"
+   "created_at": "2026-12-08T21:11:48+00:00"
   },
   {
    "gold_object": "institutions_capital:202603",
-   "bronze_file": "data/bronze/ifdata_ui/20261207/capital_202603.3318e2ca3f21.json",
+   "bronze_file": "data/bronze/ifdata_ui/20261208/capital_202603.3318e2ca3f21.json",
    "sha256": "3318e2ca3f217cfefbb05c7cae3519c8629e6f4217b343d1b86c406b493cfde9",
    "transform": "IF.data UI dados_5.json; lids 79649/50/59/60/61/62/64 -> métricas de capital; zeros tratados como ausência",
-   "created_at": "2026-12-07T22:32:34+00:00"
+   "created_at": "2026-12-08T21:11:47+00:00"
   },
   {
    "gold_object": "institutions_capital:202606",
-   "bronze_file": "data/bronze/ifdata_ui/20261207/capital_202606.a2b28dff2b82.json",
+   "bronze_file": "data/bronze/ifdata_ui/20261208/capital_202606.a2b28dff2b82.json",
    "sha256": "a2b28dff2b82883135326c74a8bcb477b5937379da8b17a8d964c0934c07c3ad",
    "transform": "IF.data UI dados_5.json; lids 79649/50/59/60/61/62/64 -> métricas de capital; zeros tratados como ausência",
-   "created_at": "2026-12-07T22:32:33+00:00"
+   "created_at": "2026-12-08T21:11:45+00:00"
   },
   {
    "gold_object": "institutions:202509",
-   "bronze_file": "data/bronze/ifdata/20261207/resumo_202509_t2.a7d6d611766d.json",
+   "bronze_file": "data/bronze/ifdata/20261208/resumo_202509_t2.a7d6d611766d.json",
    "sha256": "a7d6d611766d44194159a14a8ba2581029f5f1939060e56de2d5ac636eb68ab7",
    "transform": "IF.data Olinda Resumo (Saldo em R$); mapeamento de colunas para métricas",
-   "created_at": "2026-12-07T22:32:29+00:00"
+   "created_at": "2026-12-08T21:11:42+00:00"
   },
   {
    "gold_object": "institutions:202509",
-   "bronze_file": "data/bronze/ifdata/20261207/cadastro_202509.e88334ef54a3.json",
+   "bronze_file": "data/bronze/ifdata/20261208/cadastro_202509.e88334ef54a3.json",
    "sha256": "e88334ef54a3c9389d155e899ced2f32273bb1cc5265288c603d6c319f678a4b",
    "transform": "IF.data cadastro",
-   "created_at": "2026-12-07T22:32:29+00:00"
+   "created_at": "2026-12-08T21:11:42+00:00"
   },
   {
    "gold_object": "institutions:202512",
-   "bronze_file": "data/bronze/ifdata/20261207/resumo_202512_t2.da36e4982fc7.json",
+   "bronze_file": "data/bronze/ifdata/20261208/resumo_202512_t2.da36e4982fc7.json",
    "sha256": "da36e4982fc7f6b025285083f6eca1fce018c3fadef9d64796e974f4cb6a795c",
    "transform": "IF.data Olinda Resumo (Saldo em R$); mapeamento de colunas para métricas",
-   "created_at": "2026-12-07T22:32:08+00:00"
+   "created_at": "2026-12-08T21:11:31+00:00"
   },
   {
    "gold_object": "institutions:202512",
-   "bronze_file": "data/bronze/ifdata/20261207/cadastro_202512.c4977e510ca6.json",
-   "sha256": "c4977e510ca6211799d2bde0c1181fafeda1532fb83dca4e0d4f4424596c5f6a",
+   "bronze_file": "data/bronze/ifdata/20261208/cadastro_202512.7170780955fa.json",
+   "sha256": "7170780955fa996101878fb1ddd811b9e8eb3c4a4871725fbc775e82766037fd",
    "transform": "IF.data cadastro",
-   "created_at": "2026-12-07T22:32:08+00:00"
+   "created_at": "2026-12-08T21:11:31+00:00"
   },
   {
    "gold_object": "institutions:202603",
-   "bronze_file": "data/bronze/ifdata/20261207/resumo_202603_t2.276e34d76148.json",
+   "bronze_file": "data/bronze/ifdata/20261208/resumo_202603_t2.276e34d76148.json",
    "sha256": "276e34d76148a6739cc30d2d1907f2cd74be4f2bdbb037bac1666fa073fa1834",
    "transform": "IF.data Olinda Resumo (Saldo em R$); mapeamento de colunas para métricas",
-   "created_at": "2026-12-07T22:31:56+00:00"
+   "created_at": "2026-12-08T21:11:18+00:00"
   },
   {
    "gold_object": "institutions:202603",
-   "bronze_file": "data/bronze/ifdata/20261207/cadastro_202603.048f59705b8a.json",
-   "sha256": "048f59705b8a975412fd00e4fb20f2d62d76bd1fa29d8b69824411b755f36720",
+   "bronze_file": "data/bronze/ifdata/20261208/cadastro_202603.238cbc8683a7.json",
+   "sha256": "238cbc8683a7b3b1afdcb3390614024971e639cee5f7bc2c7136a61347713862",
    "transform": "IF.data cadastro",
-   "created_at": "2026-12-07T22:31:56+00:00"
+   "created_at": "2026-12-08T21:11:18+00:00"
   },
   {
    "gold_object": "institutions:202606",
-   "bronze_file": "data/bronze/ifdata/20261207/resumo_202606_t2.b87fc262538e.json",
+   "bronze_file": "data/bronze/ifdata/20261208/resumo_202606_t2.b87fc262538e.json",
    "sha256": "b87fc262538e17b464a1d13cac44ed17ef3a8c656afd4a2efc450afab69da95b",
    "transform": "IF.data Olinda Resumo (Saldo em R$); mapeamento de colunas para métricas",
-   "created_at": "2026-12-07T22:31:42+00:00"
+   "created_at": "2026-12-08T21:11:09+00:00"
   },
   {
    "gold_object": "institutions:202606",
-   "bronze_file": "data/bronze/ifdata/20261207/cadastro_202606.14e58b9e070c.json",
-   "sha256": "14e58b9e070c8772eff9b2a3bcce4b6461620cefd989fcc3d63d4937d05e249d",
+   "bronze_file": "data/bronze/ifdata/20261208/cadastro_202606.a7b70b42c808.json",
+   "sha256": "a7b70b42c8086253aa5be63afb30028d3f0d04d174c8c1ebbaf1bc1a96570324",
    "transform": "IF.data cadastro",
-   "created_at": "2026-12-07T22:31:42+00:00"
+   "created_at": "2026-12-08T21:11:09+00:00"
   },
   {
    "gold_object": "series:cambio",
-   "bronze_file": "data/bronze/ipeadata/20261207/BM12_ERC12.13c9804e1d0c.json",
+   "bronze_file": "data/bronze/ipeadata/20261208/BM12_ERC12.13c9804e1d0c.json",
    "sha256": "13c9804e1d0cf2a7d99bfb5dc26d2499ed8470b852cc6b0b319e1771b3ab4e14",
    "transform": "parse OData4 ValoresSerie; VALDATA->ISO date",
-   "created_at": "2026-12-07T22:31:27+00:00"
+   "created_at": "2026-12-08T21:10:55+00:00"
   },
   {
    "gold_object": "series:papelao",
-   "bronze_file": "data/bronze/ipeadata/20261207/ABPO12_PAPEL12.d9049df30eba.json",
+   "bronze_file": "data/bronze/ipeadata/20261208/ABPO12_PAPEL12.d9049df30eba.json",
    "sha256": "d9049df30ebab89295be89ad2116242d81f515dd7371b0beb83401689801651c",
    "transform": "parse OData4 ValoresSerie; VALDATA->ISO date",
-   "created_at": "2026-12-07T22:31:24+00:00"
+   "created_at": "2026-12-08T21:10:53+00:00"
   },
   {
    "gold_object": "series:pmc_setorial",
-   "bronze_file": "data/bronze/ibge/20261207/pmc_setorial.57b1adc1dece.json",
-   "sha256": "57b1adc1decece21d0f002baab1173df9ee1408cc21ea62788dba3264867f148",
+   "bronze_file": "data/bronze/ibge/20261208/pmc_setorial.8e721eccd1a1.json",
+   "sha256": "8e721eccd1a1e6fd33d63d34b819be60805bbc0322c339c231baff1b718de506",
    "transform": "parse Sidra (pmc_setorial); um key por atividade, índice de volume 2022=100",
-   "created_at": "2026-12-07T22:31:22+00:00"
+   "created_at": "2026-12-08T21:10:50+00:00"
   },
   {
    "gold_object": "series:pms_setorial",
-   "bronze_file": "data/bronze/ibge/20261207/pms_setorial.476a2f4d9cf6.json",
+   "bronze_file": "data/bronze/ibge/20261208/pms_setorial.476a2f4d9cf6.json",
    "sha256": "476a2f4d9cf6ed7f56c3dc338079c5887f4a376280fdc997987d225617aed0ea",
    "transform": "parse Sidra (pms_setorial); um key por atividade, índice de volume 2022=100",
-   "created_at": "2026-12-07T22:31:20+00:00"
+   "created_at": "2026-12-08T21:10:49+00:00"
   },
   {
    "gold_object": "series:pim_setorial",
-   "bronze_file": "data/bronze/ibge/20261207/pim_setorial.5c353fb177e8.json",
+   "bronze_file": "data/bronze/ibge/20261208/pim_setorial.5c353fb177e8.json",
    "sha256": "5c353fb177e8f77859ea4a866155f2b4d815d98fec91b6db0cd88dd121b3d3d8",
    "transform": "parse Sidra t8888 v12606 c544; um key por atividade CNAE",
-   "created_at": "2026-12-07T22:31:18+00:00"
+   "created_at": "2026-12-08T21:10:47+00:00"
   },
   {
    "gold_object": "series:desemprego",
-   "bronze_file": "data/bronze/ibge/20261207/pnad_desemprego.961ee83ca04b.json",
+   "bronze_file": "data/bronze/ibge/20261208/pnad_desemprego.961ee83ca04b.json",
    "sha256": "961ee83ca04b87e4909cda324c0544a0bbb0da0d3a67c7155e33451ab430390a",
    "transform": "parse API v3 agregados; período AAAAMM->ISO (mês final do trimestre móvel)",
-   "created_at": "2026-12-07T22:31:17+00:00"
+   "created_at": "2026-12-08T21:10:46+00:00"
   },
   {
    "gold_object": "series:fd_papel_moeda",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_27789.cce50fb3305c.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_27789.cce50fb3305c.json",
    "sha256": "cce50fb3305c834d5a8cf3d6b6fbb9d47a0251d746d30e7154d9e400aed138ef",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:31:16+00:00"
+   "created_at": "2026-12-08T21:10:45+00:00"
   },
   {
    "gold_object": "series:fd_nao_residentes",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_27816.f60789112832.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_27816.f60789112832.json",
    "sha256": "f6078911283264643e7ad5d1e76fd0a0a82986f6f56c533c74f23c1342417872",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:31:15+00:00"
-  },
-  {
-   "gold_object": "series:fd_titulos_federais",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_27814.5e600248d089.json",
-   "sha256": "5e600248d089d3a47072e7969c896fd57f3cf1ca993f4b11130d0b88aaa1e610",
-   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:31:14+00:00"
+   "created_at": "2026-12-08T21:10:44+00:00"
   },
   {
    "gold_object": "series:fd_m4",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_27815.b0f9b765965e.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_27815.b0f9b765965e.json",
    "sha256": "b0f9b765965e0e7d5199bd46cfa5cf6c339b297ea4a08204e30d9c6333bb365a",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:31:14+00:00"
+   "created_at": "2026-12-08T21:10:43+00:00"
+  },
+  {
+   "gold_object": "series:fd_titulos_federais",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_27814.5e600248d089.json",
+   "sha256": "5e600248d089d3a47072e7969c896fd57f3cf1ca993f4b11130d0b88aaa1e610",
+   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
+   "created_at": "2026-12-08T21:10:42+00:00"
   },
   {
    "gold_object": "series:fd_m3",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_27813.48aa4e877e4c.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_27813.48aa4e877e4c.json",
    "sha256": "48aa4e877e4ce63cc4d603e603ce0185798ec15d11c3afb878ad7ff88904e474",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:31:12+00:00"
+   "created_at": "2026-12-08T21:10:41+00:00"
   },
   {
    "gold_object": "series:fd_compromissadas",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_27812.f8846a9b95bb.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_27812.f8846a9b95bb.json",
    "sha256": "f8846a9b95bbce819cac90e78aa3a4f3df1cfb171d76c7574c707057fd3f83e3",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:31:11+00:00"
+   "created_at": "2026-12-08T21:10:40+00:00"
   },
   {
    "gold_object": "series:fd_fundos_monetarios",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_27811.1b82fe7e4ae9.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_27811.1b82fe7e4ae9.json",
    "sha256": "1b82fe7e4ae91581872d7a97ae3d43f08a35f363f1f134fc8fd1facf996c484c",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:31:10+00:00"
+   "created_at": "2026-12-08T21:10:39+00:00"
   },
   {
    "gold_object": "series:fd_m2",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_27810.58561087a644.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_27810.58561087a644.json",
    "sha256": "58561087a6448feadca46e0c3cb83389bcc49c94235dc545f5867bcfc4643b32",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:31:09+00:00"
+   "created_at": "2026-12-08T21:10:38+00:00"
   },
   {
    "gold_object": "series:fd_titulos_privados",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_27809.223a9da7dc78.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_27809.223a9da7dc78.json",
    "sha256": "223a9da7dc787561b88f75b2af3ba2fff54c2a6ebd1be40b555181a46422bd24",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:31:08+00:00"
+   "created_at": "2026-12-08T21:10:37+00:00"
   },
   {
    "gold_object": "series:fd_outros_titulos",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_27808.dd4b0eefef3f.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_27808.dd4b0eefef3f.json",
    "sha256": "dd4b0eefef3fb0506c6ab154fd8ddb9930fd6b7894943f0eacaa784ab9841692",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:31:06+00:00"
-  },
-  {
-   "gold_object": "series:fd_lf",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_27806.49b28929c693.json",
-   "sha256": "49b28929c69306e650e41257e50932af478737d370f4d17446547ff8d48ff0df",
-   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:31:05+00:00"
+   "created_at": "2026-12-08T21:10:34+00:00"
   },
   {
    "gold_object": "series:fd_letras_credito",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_27807.c99d42fb7004.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_27807.c99d42fb7004.json",
    "sha256": "c99d42fb7004b585d7164793e8ecda5a8d2629ff1ba03a58e23ab511898f0276",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:31:05+00:00"
+   "created_at": "2026-12-08T21:10:32+00:00"
   },
   {
    "gold_object": "series:fd_prazo",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_27805.cd620a7d59b5.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_27805.cd620a7d59b5.json",
    "sha256": "cd620a7d59b5338f0aa09354210e577eff4869ccf8391b655e1e04e0dc3185be",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:31:04+00:00"
+   "created_at": "2026-12-08T21:10:31+00:00"
+  },
+  {
+   "gold_object": "series:fd_lf",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_27806.49b28929c693.json",
+   "sha256": "49b28929c69306e650e41257e50932af478737d370f4d17446547ff8d48ff0df",
+   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
+   "created_at": "2026-12-08T21:10:31+00:00"
   },
   {
    "gold_object": "series:fd_poupanca_sbpe",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_7836.bd5f63be2d96.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_7836.bd5f63be2d96.json",
    "sha256": "bd5f63be2d965f3c2eef91cc2bd379c73f8be0553d861c0f93e9ec9844e8f81f",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:31:03+00:00"
+   "created_at": "2026-12-08T21:10:30+00:00"
   },
   {
    "gold_object": "series:fd_poupanca",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_1835.706193cbbb8c.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_1835.706193cbbb8c.json",
    "sha256": "706193cbbb8c488eed0895fd07c884cdd17e41b4f1f1864b0e40759bc9ceba35",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:31:01+00:00"
+   "created_at": "2026-12-08T21:10:29+00:00"
   },
   {
    "gold_object": "series:fd_vista",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_27790.0581b0ad3c69.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_27790.0581b0ad3c69.json",
    "sha256": "0581b0ad3c6926e6c1f54e152da3d30d3737e23aa32e8ee6513860034f94c7f3",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:31:00+00:00"
-  },
-  {
-   "gold_object": "series:emp_sa_S",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28804.fe12e7c09fd0.json",
-   "sha256": "fe12e7c09fd006cba5263c20bc40564a150c9dfca6c32496e259c0c1d81e80d6",
-   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:59+00:00"
+   "created_at": "2026-12-08T21:10:27+00:00"
   },
   {
    "gold_object": "series:emp_S",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28783.2676dfd9c931.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28783.2676dfd9c931.json",
    "sha256": "2676dfd9c931d68a5b084a2124df0814999f455eaefc993b3d146cfea22403ef",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:58+00:00"
+   "created_at": "2026-12-08T21:10:26+00:00"
+  },
+  {
+   "gold_object": "series:emp_sa_S",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28804.fe12e7c09fd0.json",
+   "sha256": "fe12e7c09fd006cba5263c20bc40564a150c9dfca6c32496e259c0c1d81e80d6",
+   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
+   "created_at": "2026-12-08T21:10:26+00:00"
   },
   {
    "gold_object": "series:emp_sa_Q",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28803.0b6f537056b6.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28803.0b6f537056b6.json",
    "sha256": "0b6f537056b6481de28f65f41491044a3ab86f680690a41337b2ece74f23c855",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:57+00:00"
+   "created_at": "2026-12-08T21:10:25+00:00"
   },
   {
    "gold_object": "series:emp_Q",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28782.779cebac4ae7.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28782.779cebac4ae7.json",
    "sha256": "779cebac4ae77472bacf2c39f732dc8ab953db9b8e38614664149e43ec9c803e",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:55+00:00"
+   "created_at": "2026-12-08T21:10:24+00:00"
   },
   {
    "gold_object": "series:emp_sa_P",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28802.b9cf0456d525.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28802.b9cf0456d525.json",
    "sha256": "b9cf0456d525038dd7aa0067f1cf4204f0d3ca9484e00bb6feb81585d6fcc47e",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:52+00:00"
+   "created_at": "2026-12-08T21:10:23+00:00"
   },
   {
    "gold_object": "series:emp_P",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28781.88dc526f28aa.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28781.88dc526f28aa.json",
    "sha256": "88dc526f28aa409ea7f8f54c8ad0980cba405d61ec70babd0cd2e5a887de78c9",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:51+00:00"
-  },
-  {
-   "gold_object": "series:emp_sa_O",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28801.b1920015c9b0.json",
-   "sha256": "b1920015c9b071c673e82c5fc90631d97e260260cf0a0cf27722492bc9122c2c",
-   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:50+00:00"
+   "created_at": "2026-12-08T21:10:22+00:00"
   },
   {
    "gold_object": "series:emp_O",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28780.b76e6e585769.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28780.b76e6e585769.json",
    "sha256": "b76e6e5857695bf20cc223ad3a6fd827811f26a57f9d232c96c4e954d8d46475",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:46+00:00"
+   "created_at": "2026-12-08T21:09:50+00:00"
   },
   {
    "gold_object": "series:emp_sa_N",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28800.78618c12cba3.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28800.78618c12cba3.json",
    "sha256": "78618c12cba3a0c69355847291112fb98e36ed259b4b66ceccfeb5d38e08f8ad",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:45+00:00"
+   "created_at": "2026-12-08T21:09:49+00:00"
   },
   {
    "gold_object": "series:emp_N",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28779.e349fa9e5ec5.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28779.e349fa9e5ec5.json",
    "sha256": "e349fa9e5ec5b496393081a18cd446dc1eb373ecf072248a6f5a8e00179a5ee0",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:44+00:00"
-  },
-  {
-   "gold_object": "series:emp_M",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28778.0aff3efa2335.json",
-   "sha256": "0aff3efa23351b9c9857b0bb0fd3d85832bbbf0a9cec1783dd7e332da73b5529",
-   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:40+00:00"
+   "created_at": "2026-12-08T21:09:48+00:00"
   },
   {
    "gold_object": "series:emp_sa_M",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28799.d09051d52aad.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28799.d09051d52aad.json",
    "sha256": "d09051d52aad9b249fc88af70919abf2ad66409ef307db94d8d52e7c366754ca",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:40+00:00"
+   "created_at": "2026-12-08T21:09:47+00:00"
   },
   {
-   "gold_object": "series:emp_sa_L",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28798.a2b42dbbf4ff.json",
-   "sha256": "a2b42dbbf4ff22ec6ad46e0916cbc52fd342966d3643219ad39c948903d1afb7",
+   "gold_object": "series:emp_M",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28778.0aff3efa2335.json",
+   "sha256": "0aff3efa23351b9c9857b0bb0fd3d85832bbbf0a9cec1783dd7e332da73b5529",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:39+00:00"
+   "created_at": "2026-12-08T21:09:46+00:00"
   },
   {
    "gold_object": "series:emp_L",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28777.199aa7d737b0.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28777.199aa7d737b0.json",
    "sha256": "199aa7d737b043fcb7cef83cc6ec89ed61dcf2f392d37cfd1723983bbee4e43d",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:37+00:00"
+   "created_at": "2026-12-08T21:09:45+00:00"
+  },
+  {
+   "gold_object": "series:emp_sa_L",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28798.a2b42dbbf4ff.json",
+   "sha256": "a2b42dbbf4ff22ec6ad46e0916cbc52fd342966d3643219ad39c948903d1afb7",
+   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
+   "created_at": "2026-12-08T21:09:45+00:00"
   },
   {
    "gold_object": "series:emp_sa_K",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28797.94f780fea176.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28797.94f780fea176.json",
    "sha256": "94f780fea17653c679e013498a26960bd941979b7bc5b48c5255e2899e7c17a8",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:36+00:00"
+   "created_at": "2026-12-08T21:09:42+00:00"
   },
   {
    "gold_object": "series:emp_K",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28776.80f660e8f8bb.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28776.80f660e8f8bb.json",
    "sha256": "80f660e8f8bb75b9b06c8b7cf8c98516fdb48d1345c6cfd9610fca289e645703",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:35+00:00"
+   "created_at": "2026-12-08T21:09:40+00:00"
   },
   {
    "gold_object": "series:emp_sa_J",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28796.444323cdbe1d.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28796.444323cdbe1d.json",
    "sha256": "444323cdbe1d5cf01ef079598c83375c423975ad517191782df5250e771c08d4",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:34+00:00"
+   "created_at": "2026-12-08T21:09:39+00:00"
   },
   {
    "gold_object": "series:emp_J",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28775.693b0b4558a1.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28775.693b0b4558a1.json",
    "sha256": "693b0b4558a1c344c324865aa1924889fbe22be7d3d2f35551e31b7ce8bf9b43",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:33+00:00"
+   "created_at": "2026-12-08T21:09:38+00:00"
   },
   {
    "gold_object": "series:emp_sa_I",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28795.772b6f4cab38.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28795.772b6f4cab38.json",
    "sha256": "772b6f4cab3882de52996c5733ed5d9ffe4b3e7a86243f88918f3da278789003",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:31+00:00"
-  },
-  {
-   "gold_object": "series:emp_I",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28774.c441b85b8249.json",
-   "sha256": "c441b85b8249ad5cdfd4e12b7b964f448f6600052cb0593369b2ea41dff71f71",
-   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:30+00:00"
-  },
-  {
-   "gold_object": "series:emp_H",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28773.3e15629bdce3.json",
-   "sha256": "3e15629bdce3d276a9061fd763f3fb7fcd01aac73951767fea63daebfb136d4f",
-   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:29+00:00"
+   "created_at": "2026-12-08T21:09:37+00:00"
   },
   {
    "gold_object": "series:emp_sa_H",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28794.8049e7e613ff.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28794.8049e7e613ff.json",
    "sha256": "8049e7e613ff45121e807dcce05087507b45ac17754944beceb2afa7c343f2f1",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:29+00:00"
+   "created_at": "2026-12-08T21:09:36+00:00"
+  },
+  {
+   "gold_object": "series:emp_I",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28774.c441b85b8249.json",
+   "sha256": "c441b85b8249ad5cdfd4e12b7b964f448f6600052cb0593369b2ea41dff71f71",
+   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
+   "created_at": "2026-12-08T21:09:36+00:00"
   },
   {
    "gold_object": "series:emp_sa_SERV",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28793.81dcc0b6511c.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28793.81dcc0b6511c.json",
    "sha256": "81dcc0b6511c6c03d79221cae6389c9da78ea38d926d678b948155207b0e9775",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:26+00:00"
+   "created_at": "2026-12-08T21:09:34+00:00"
+  },
+  {
+   "gold_object": "series:emp_H",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28773.3e15629bdce3.json",
+   "sha256": "3e15629bdce3d276a9061fd763f3fb7fcd01aac73951767fea63daebfb136d4f",
+   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
+   "created_at": "2026-12-08T21:09:34+00:00"
   },
   {
    "gold_object": "series:emp_SERV",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28772.3bdf07a20550.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28772.3bdf07a20550.json",
    "sha256": "3bdf07a20550c14c411b4f441fb4f1644b566b157d8dc0e65965d8dcf489ea5d",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:25+00:00"
-  },
-  {
-   "gold_object": "series:emp_sa_G",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28792.260d55aa25f0.json",
-   "sha256": "260d55aa25f02161110c311785e871fb17d9afea43dcbd1b09e033b133adda92",
-   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:24+00:00"
+   "created_at": "2026-12-08T21:09:33+00:00"
   },
   {
    "gold_object": "series:emp_G",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28771.435ce27eeccc.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28771.435ce27eeccc.json",
    "sha256": "435ce27eeccc51f05500faf5fe4fd31567bce3e7965a64ace56ff5011a4aa75c",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:23+00:00"
+   "created_at": "2026-12-08T21:09:32+00:00"
+  },
+  {
+   "gold_object": "series:emp_sa_G",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28792.260d55aa25f0.json",
+   "sha256": "260d55aa25f02161110c311785e871fb17d9afea43dcbd1b09e033b133adda92",
+   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
+   "created_at": "2026-12-08T21:09:32+00:00"
   },
   {
    "gold_object": "series:emp_sa_F",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28791.c3ee5146416a.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28791.c3ee5146416a.json",
    "sha256": "c3ee5146416ab655f53a4ea95b6774112a1e15999d34d6932237376ce857bdf2",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:22+00:00"
+   "created_at": "2026-12-08T21:09:31+00:00"
   },
   {
    "gold_object": "series:emp_F",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28770.4976fa605b23.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28770.4976fa605b23.json",
    "sha256": "4976fa605b23ef3f12b566e39d1316a084ce1a1c5ed6544a90d780f15ecf412f",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:20+00:00"
+   "created_at": "2026-12-08T21:09:30+00:00"
   },
   {
    "gold_object": "series:emp_sa_E",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28790.a9ae6e0f1599.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28790.a9ae6e0f1599.json",
    "sha256": "a9ae6e0f1599c2ae7c2867030299bc535a327e5601bb95c14c4d0966e065ecf7",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:19+00:00"
+   "created_at": "2026-12-08T21:09:29+00:00"
   },
   {
    "gold_object": "series:emp_E",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28769.34112a6e23e5.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28769.34112a6e23e5.json",
    "sha256": "34112a6e23e5258955a4fa353194226454e7ffde7cbc5d7d57cdb1696c1771c5",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:18+00:00"
-  },
-  {
-   "gold_object": "series:emp_sa_D",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28789.4b2447b6452a.json",
-   "sha256": "4b2447b6452a1c0524143fb281c279e73bebbee3b23992ac04c7c227db316113",
-   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:17+00:00"
+   "created_at": "2026-12-08T21:09:28+00:00"
   },
   {
    "gold_object": "series:emp_D",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28768.6f0458b1e9f9.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28768.6f0458b1e9f9.json",
    "sha256": "6f0458b1e9f94933bf5f172ec3a8129fd0dd612d28bf2a44872231b878980555",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:16+00:00"
+   "created_at": "2026-12-08T21:09:26+00:00"
+  },
+  {
+   "gold_object": "series:emp_sa_D",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28789.4b2447b6452a.json",
+   "sha256": "4b2447b6452a1c0524143fb281c279e73bebbee3b23992ac04c7c227db316113",
+   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
+   "created_at": "2026-12-08T21:09:26+00:00"
   },
   {
    "gold_object": "series:emp_sa_SIUP",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28788.18e93ef60fae.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28788.18e93ef60fae.json",
    "sha256": "18e93ef60fae879fd5947696358e79d1ce3f4f630239babac07f5b271a996f10",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:14+00:00"
+   "created_at": "2026-12-08T21:09:25+00:00"
   },
   {
    "gold_object": "series:emp_SIUP",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28767.2dfb0c0558ef.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28767.2dfb0c0558ef.json",
    "sha256": "2dfb0c0558efbea9272e62c2ebd9a5913ce11d0caf7bf2663ea22d87a6c14506",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:13+00:00"
+   "created_at": "2026-12-08T21:09:23+00:00"
   },
   {
    "gold_object": "series:emp_sa_C",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28787.5cb5786dcfed.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28787.5cb5786dcfed.json",
    "sha256": "5cb5786dcfed7f1d424d451e31a70291c08c10b984363c1663dde1bff0dfca6c",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:12+00:00"
+   "created_at": "2026-12-08T21:09:22+00:00"
   },
   {
    "gold_object": "series:emp_C",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28766.da20145765a6.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28766.da20145765a6.json",
    "sha256": "da20145765a6667ed4df6949c8e2e20fe5fb1e866b50dc0a74413554e23e5653",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:11+00:00"
+   "created_at": "2026-12-08T21:09:21+00:00"
   },
   {
    "gold_object": "series:emp_sa_B",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28786.896ea36ba01d.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28786.896ea36ba01d.json",
    "sha256": "896ea36ba01dba1fba55469ec17fff5496c1aee9b2f82ee55e1d6f19d2a1fb1e",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:10+00:00"
+   "created_at": "2026-12-08T21:09:20+00:00"
   },
   {
    "gold_object": "series:emp_B",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28765.355cc3a16d31.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28765.355cc3a16d31.json",
    "sha256": "355cc3a16d318fa346a3c23d1579c2a612e88c4a561393684b5a6a2f199e34f7",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:09+00:00"
-  },
-  {
-   "gold_object": "series:emp_sa_A",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28785.6839adb9b708.json",
-   "sha256": "6839adb9b70819bc9df49acdd6190ab79ed459f3d999f5dbdb8710c04043ff41",
-   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:08+00:00"
+   "created_at": "2026-12-08T21:09:19+00:00"
   },
   {
    "gold_object": "series:emp_A",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28764.efd5fbca02c7.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28764.efd5fbca02c7.json",
    "sha256": "efd5fbca02c7d06029e0c1cb7bc92420aed0354f9817404965fb663673e379b1",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:07+00:00"
+   "created_at": "2026-12-08T21:09:18+00:00"
+  },
+  {
+   "gold_object": "series:emp_sa_A",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28785.6839adb9b708.json",
+   "sha256": "6839adb9b70819bc9df49acdd6190ab79ed459f3d999f5dbdb8710c04043ff41",
+   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
+   "created_at": "2026-12-08T21:09:18+00:00"
   },
   {
    "gold_object": "series:emp_sa_total",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28784.c7e1d8bda357.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28784.c7e1d8bda357.json",
    "sha256": "c7e1d8bda35773658dd17dab6c1139a864a5c435df3a4904718eedd40d09340d",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:06+00:00"
-  },
-  {
-   "gold_object": "series:emp_total",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_28763.c16c6142da80.json",
-   "sha256": "c16c6142da800203df85dbf6ea3f72aa7c89cab68729c5558816e4f7ef9c4aa8",
-   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:04+00:00"
+   "created_at": "2026-12-08T21:09:17+00:00"
   },
   {
    "gold_object": "series:cambio_ptax",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_3698.c8a09490f71c.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_3698.c8a09490f71c.json",
    "sha256": "c8a09490f71c9bceae683b0cd8ae350b51461770a6278cba7dd25667ccfc3f7a",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:01+00:00"
+   "created_at": "2026-12-08T21:09:16+00:00"
+  },
+  {
+   "gold_object": "series:emp_total",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28763.c16c6142da80.json",
+   "sha256": "c16c6142da800203df85dbf6ea3f72aa7c89cab68729c5558816e4f7ef9c4aa8",
+   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
+   "created_at": "2026-12-08T21:09:16+00:00"
   },
   {
    "gold_object": "series:desemprego",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_24369.e8ba4e2c17b2.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_24369.e8ba4e2c17b2.json",
    "sha256": "e8ba4e2c17b275be36d80cac429663c8baef64fef57b93753809197707009539",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:30:00+00:00"
-  },
-  {
-   "gold_object": "series:dir_prazo_pj_bndes",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_20906.8c7bb7ae3c14.json",
-   "sha256": "8c7bb7ae3c1475a5d794cd2be2fd1b78c1a5f1bccb60e654abaff30e8f09ee86",
-   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:29:59+00:00"
+   "created_at": "2026-12-08T21:09:14+00:00"
   },
   {
    "gold_object": "series:dir_prazo_pj",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_20896.8e07e789743a.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_20896.8e07e789743a.json",
    "sha256": "8e07e789743ae440c8327e3d1c3efce3e2e2f3316e15b1d0766544bf87ae45c1",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:29:58+00:00"
+   "created_at": "2026-12-08T21:09:13+00:00"
   },
   {
-   "gold_object": "series:dir_inad_pj_bndes",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_21143.073a14b69e7f.json",
-   "sha256": "073a14b69e7f8f14a20a9cefdeb1868aa5b13788d48324d2317c91b691d8c44d",
+   "gold_object": "series:dir_prazo_pj_bndes",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_20906.8c7bb7ae3c14.json",
+   "sha256": "8c7bb7ae3c1475a5d794cd2be2fd1b78c1a5f1bccb60e654abaff30e8f09ee86",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:29:57+00:00"
+   "created_at": "2026-12-08T21:09:13+00:00"
   },
   {
    "gold_object": "series:dir_inad_pf",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_21145.a530784a2f51.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_21145.a530784a2f51.json",
    "sha256": "a530784a2f51648d2952bd49587dbbc010704eda23a47588e97785372d3c8ae2",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:29:56+00:00"
+   "created_at": "2026-12-08T21:09:11+00:00"
+  },
+  {
+   "gold_object": "series:dir_inad_pj_bndes",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_21143.073a14b69e7f.json",
+   "sha256": "073a14b69e7f8f14a20a9cefdeb1868aa5b13788d48324d2317c91b691d8c44d",
+   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
+   "created_at": "2026-12-08T21:09:11+00:00"
   },
   {
    "gold_object": "series:dir_inad_pj",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_21133.8758d8b305c5.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_21133.8758d8b305c5.json",
    "sha256": "8758d8b305c5a6e51332f3f6338ee726c65414eaecf86b90183d0807d80f17b6",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:29:54+00:00"
-  },
-  {
-   "gold_object": "series:dir_taxa_pj_bndes",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_20767.5ad0f75f302f.json",
-   "sha256": "5ad0f75f302f7934ee0cb0a0526db301c3f17e509bf7cdd8dd0cb5828fee92b9",
-   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:29:53+00:00"
+   "created_at": "2026-12-08T21:09:10+00:00"
   },
   {
    "gold_object": "series:dir_inad_total",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_21132.930fb874de39.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_21132.930fb874de39.json",
    "sha256": "930fb874de39c316e08f5889a5f8a0264b7062ede6f029ec20dc35c4f09b7565",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:29:53+00:00"
+   "created_at": "2026-12-08T21:09:09+00:00"
   },
   {
    "gold_object": "series:dir_taxa_pf",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_20768.7d38bb7dd865.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_20768.7d38bb7dd865.json",
    "sha256": "7d38bb7dd865a50e5a0f32f04bc57d4007cb9f514bd0f7c7274b7475869db564",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:29:52+00:00"
+   "created_at": "2026-12-08T21:09:08+00:00"
+  },
+  {
+   "gold_object": "series:dir_taxa_pj_bndes",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_20767.5ad0f75f302f.json",
+   "sha256": "5ad0f75f302f7934ee0cb0a0526db301c3f17e509bf7cdd8dd0cb5828fee92b9",
+   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
+   "created_at": "2026-12-08T21:09:08+00:00"
   },
   {
    "gold_object": "series:dir_taxa_pj",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_20757.c06055965ba1.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_20757.c06055965ba1.json",
    "sha256": "c06055965ba17e73c56f2c4ba36f74f61bf5318024e3f1da6c3d447d374b5853",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:29:51+00:00"
+   "created_at": "2026-12-08T21:09:07+00:00"
   },
   {
    "gold_object": "series:dir_taxa_total",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_20756.003e09a5b1f4.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_20756.003e09a5b1f4.json",
    "sha256": "003e09a5b1f4e0c54ae7c926ae88f1031b2b83803634c851f9cf3a0ba1cc9e23",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:29:50+00:00"
+   "created_at": "2026-12-08T21:09:06+00:00"
   },
   {
    "gold_object": "series:dir_conc_pj_bndes",
-   "bronze_file": "data/bronze/bcb_sgs/20261207/sgs_20696.1efe37314ce7.json",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_20696.1efe37314ce7.json",
    "sha256": "1efe37314ce7d04c36fed576b74a9f274d805b434bb9eb8b1758c58c2fe95580",
    "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
-   "created_at": "2026-12-07T22:29:49+00:00"
+   "created_at": "2026-12-08T21:09:05+00:00"
+  },
+  {
+   "gold_object": "series:dir_conc_pj",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_20686.f160a7b69337.json",
+   "sha256": "f160a7b6933750bf7a585394460b6fd7573c29f2aeb678ff822844bd5474b150",
+   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
+   "created_at": "2026-12-08T21:09:03+00:00"
+  },
+  {
+   "gold_object": "series:dir_conc_pf",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_20698.ffffbcc18dde.json",
+   "sha256": "ffffbcc18dde093090f002e19ffe6fa93d6b07978e2aa22028e6ff36996baf5d",
+   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
+   "created_at": "2026-12-08T21:09:03+00:00"
+  },
+  {
+   "gold_object": "series:dir_conc_total",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_20685.5287ec297e25.json",
+   "sha256": "5287ec297e256d0ea9b8c62c97cdc17256a0208a8b45fd1b9f23526a3538d666",
+   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
+   "created_at": "2026-12-08T21:09:01+00:00"
+  },
+  {
+   "gold_object": "series:dir_saldo_pj_bndes",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_20604.880f5114d847.json",
+   "sha256": "880f5114d847cae427f7b59b36d9ee18cb5463f27aa7b0d8c11e6e49450b7a05",
+   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
+   "created_at": "2026-12-08T21:09:00+00:00"
+  },
+  {
+   "gold_object": "series:dir_saldo_pf_bndes",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_20616.60ace43baae5.json",
+   "sha256": "60ace43baae574e7649f28f4a5b0305fac0632bafc40243511df86b1d501b331",
+   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
+   "created_at": "2026-12-08T21:09:00+00:00"
+  },
+  {
+   "gold_object": "series:dir_saldo_pf",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_20606.fa33613bb500.json",
+   "sha256": "fa33613bb500d3331f5c01bc740b06be18f395afe5b5eae5b50d7b73f016b137",
+   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
+   "created_at": "2026-12-08T21:08:59+00:00"
+  },
+  {
+   "gold_object": "series:dir_saldo_total",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_20593.2fa92f235656.json",
+   "sha256": "2fa92f23565619af91f8b3b2cdfd89e1faf61c91dab37e911a737fa45a547328",
+   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
+   "created_at": "2026-12-08T21:08:58+00:00"
+  },
+  {
+   "gold_object": "series:dir_saldo_pj",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_20594.c36fb1afa18b.json",
+   "sha256": "c36fb1afa18bb5b63c4d2bc2701b01bc125058f726fb4f98ffd5d9e4b5c5af51",
+   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
+   "created_at": "2026-12-08T21:08:58+00:00"
+  },
+  {
+   "gold_object": "series:amp_pf_pib",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28868.8f297d646b65.json",
+   "sha256": "8f297d646b658a8c6e5d6ed1b7c0c62d9c23f6c24bf4bcfb41d39f85ac095798",
+   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
+   "created_at": "2026-12-08T21:08:57+00:00"
+  },
+  {
+   "gold_object": "series:amp_pf_ext",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28864.5e9a6c4a271c.json",
+   "sha256": "5e9a6c4a271cbaa2c7d68190066a541e827470502b20c17069524d1bbf101b86",
+   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
+   "created_at": "2026-12-08T21:08:56+00:00"
+  },
+  {
+   "gold_object": "series:amp_pf_sec",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28863.ece18e6783cf.json",
+   "sha256": "ece18e6783cf488951ab6c47f0c3042d8ee9d2963a7c080f5feb91aa5b4b29e4",
+   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
+   "created_at": "2026-12-08T21:08:55+00:00"
+  },
+  {
+   "gold_object": "series:amp_pf_fg",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28862.82dc5e1782bd.json",
+   "sha256": "82dc5e1782bd9f74f36cd3d1a77116b86717f561b12a31bd853adb5a9762a9d5",
+   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
+   "created_at": "2026-12-08T21:08:54+00:00"
+  },
+  {
+   "gold_object": "series:amp_pf_osf",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28861.ba901db90e11.json",
+   "sha256": "ba901db90e1126d7794c7d979abd95ef87c53f0e2a6afe202fc6d9c961347073",
+   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
+   "created_at": "2026-12-08T21:08:53+00:00"
+  },
+  {
+   "gold_object": "series:amp_pf_sfn",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28860.f1a282931ba8.json",
+   "sha256": "f1a282931ba89ff2d4fa7af04cbc1e3c427b20a6ace668eb87116d3d990d9657",
+   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
+   "created_at": "2026-12-08T21:08:52+00:00"
+  },
+  {
+   "gold_object": "series:amp_pf",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28858.ed7f69134f4e.json",
+   "sha256": "ed7f69134f4efed9d71574fa2db83b5acec19a179d5c75407a79b8b4501210a5",
+   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
+   "created_at": "2026-12-08T21:08:50+00:00"
+  },
+  {
+   "gold_object": "series:amp_pj_pib",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28867.bf17ceeca4a5.json",
+   "sha256": "bf17ceeca4a56ec862672ad8d5200f55394008c42e616d7a5fa90e24a20a3b89",
+   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
+   "created_at": "2026-12-08T21:08:49+00:00"
+  },
+  {
+   "gold_object": "series:amp_pj_ext",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28854.9cad894dc184.json",
+   "sha256": "9cad894dc1841d9ed11abf17769d58fafc56e20f5ca3d32033eed11506b091f3",
+   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
+   "created_at": "2026-12-08T21:08:48+00:00"
+  },
+  {
+   "gold_object": "series:amp_pj_sec",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28853.e194396061ad.json",
+   "sha256": "e194396061ad75eca044341d2ee643e26f952a4fd6df0ceeeee6ebdc3cc5fb37",
+   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
+   "created_at": "2026-12-08T21:08:47+00:00"
+  },
+  {
+   "gold_object": "series:amp_pj_tit",
+   "bronze_file": "data/bronze/bcb_sgs/20261208/sgs_28852.61d379e38144.json",
+   "sha256": "61d379e38144463cf38a1d499de05bcb32ae3fc4bfb79ff8f21b0fbf603a5b25",
+   "transform": "JSON SGS validado integralmente; datas ISO; valores finitos; histórico preservado",
+   "created_at": "2026-12-08T21:08:46+00:00"
   }
  ],
- "n_revisoes_total": 15651,
+ "n_revisoes_total": 15688,
  "revisoes_recentes": [
+  {
+   "key": "pmc_90671",
+   "ref_date": "2026-08-01",
+   "old_value": 106.48399,
+   "new_value": 106.47573,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_90671",
+   "ref_date": "2026-09-01",
+   "old_value": 107.92313,
+   "new_value": 107.18804,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_90672",
+   "ref_date": "2026-09-01",
+   "old_value": 106.38868,
+   "new_value": 106.48846,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_103154",
+   "ref_date": "2026-09-01",
+   "old_value": 107.77435,
+   "new_value": 107.86023,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_90673",
+   "ref_date": "2026-09-01",
+   "old_value": 86.26685,
+   "new_value": 86.13392,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_2759",
+   "ref_date": "2026-09-01",
+   "old_value": 91.2756,
+   "new_value": 91.4803,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_31555",
+   "ref_date": "2026-09-01",
+   "old_value": 87.46656,
+   "new_value": 88.04742,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_31556",
+   "ref_date": "2026-09-01",
+   "old_value": 94.93527,
+   "new_value": 95.02177,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_103155",
+   "ref_date": "2026-09-01",
+   "old_value": 124.52246,
+   "new_value": 124.42714,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_103156",
+   "ref_date": "2026-09-01",
+   "old_value": 68.77368,
+   "new_value": 68.81098,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_103157",
+   "ref_date": "2026-09-01",
+   "old_value": 116.92393,
+   "new_value": 116.7874,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_103158",
+   "ref_date": "2026-09-01",
+   "old_value": 90.51373,
+   "new_value": 90.64365,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_103159",
+   "ref_date": "2025-01-01",
+   "old_value": 116.94633,
+   "new_value": 116.69044,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_103159",
+   "ref_date": "2025-02-01",
+   "old_value": 113.26689,
+   "new_value": 113.03473,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_103159",
+   "ref_date": "2025-03-01",
+   "old_value": 113.79314,
+   "new_value": 113.50638,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_103159",
+   "ref_date": "2025-04-01",
+   "old_value": 112.3551,
+   "new_value": 112.04118,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_103159",
+   "ref_date": "2025-05-01",
+   "old_value": 118.1777,
+   "new_value": 117.95059,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_103159",
+   "ref_date": "2025-06-01",
+   "old_value": 108.71411,
+   "new_value": 108.51411,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_103159",
+   "ref_date": "2025-07-01",
+   "old_value": 120.54302,
+   "new_value": 120.25618,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_103159",
+   "ref_date": "2025-08-01",
+   "old_value": 118.77825,
+   "new_value": 118.54886,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_103159",
+   "ref_date": "2025-09-01",
+   "old_value": 122.08207,
+   "new_value": 121.86003,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_103159",
+   "ref_date": "2025-10-01",
+   "old_value": 128.02901,
+   "new_value": 127.75287,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_103159",
+   "ref_date": "2025-11-01",
+   "old_value": 115.91393,
+   "new_value": 115.60182,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_103159",
+   "ref_date": "2025-12-01",
+   "old_value": 121.61783,
+   "new_value": 121.16833,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_103159",
+   "ref_date": "2026-01-01",
+   "old_value": 113.1914,
+   "new_value": 112.67839,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_103159",
+   "ref_date": "2026-02-01",
+   "old_value": 104.26474,
+   "new_value": 103.88144,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_103159",
+   "ref_date": "2026-03-01",
+   "old_value": 127.97506,
+   "new_value": 127.54628,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_103159",
+   "ref_date": "2026-04-01",
+   "old_value": 115.34058,
+   "new_value": 114.86005,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_103159",
+   "ref_date": "2026-05-01",
+   "old_value": 120.67183,
+   "new_value": 120.28206,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_103159",
+   "ref_date": "2026-06-01",
+   "old_value": 121.54169,
+   "new_value": 121.19521,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_103159",
+   "ref_date": "2026-07-01",
+   "old_value": 126.56451,
+   "new_value": 126.08756,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_103159",
+   "ref_date": "2026-08-01",
+   "old_value": 120.52974,
+   "new_value": 119.96789,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_103159",
+   "ref_date": "2026-09-01",
+   "old_value": 120.23768,
+   "new_value": 118.53302,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_2762",
+   "ref_date": "2026-07-01",
+   "old_value": 108.15029,
+   "new_value": 108.1702,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_2762",
+   "ref_date": "2026-08-01",
+   "old_value": 103.20173,
+   "new_value": 103.38969,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_2762",
+   "ref_date": "2026-09-01",
+   "old_value": 101.47034,
+   "new_value": 101.58039,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
+  {
+   "key": "pmc_56741",
+   "ref_date": "2026-09-01",
+   "old_value": 94.31397,
+   "new_value": 94.64788,
+   "detected_at": "2026-12-08T21:10:50+00:00"
+  },
   {
    "key": "pim_129314",
    "ref_date": "2026-01-01",
@@ -1492,265 +1751,6 @@
    "ref_date": "2026-03-01",
    "old_value": 102.75207,
    "new_value": 102.77194,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129316",
-   "ref_date": "2026-04-01",
-   "old_value": 99.48404,
-   "new_value": 99.5108,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129316",
-   "ref_date": "2026-05-01",
-   "old_value": 104.99012,
-   "new_value": 104.99063,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129316",
-   "ref_date": "2026-06-01",
-   "old_value": 102.87662,
-   "new_value": 102.87014,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129316",
-   "ref_date": "2026-07-01",
-   "old_value": 109.71731,
-   "new_value": 109.71643,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129316",
-   "ref_date": "2026-08-01",
-   "old_value": 109.30905,
-   "new_value": 109.34726,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129316",
-   "ref_date": "2026-09-01",
-   "old_value": 106.89941,
-   "new_value": 106.7857,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129317",
-   "ref_date": "2026-01-01",
-   "old_value": 98.42529,
-   "new_value": 98.40061,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129317",
-   "ref_date": "2026-02-01",
-   "old_value": 91.19383,
-   "new_value": 91.14759,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129317",
-   "ref_date": "2026-03-01",
-   "old_value": 101.5627,
-   "new_value": 101.5141,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129317",
-   "ref_date": "2026-04-01",
-   "old_value": 99.96456,
-   "new_value": 99.94047,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129317",
-   "ref_date": "2026-05-01",
-   "old_value": 107.27048,
-   "new_value": 107.26345,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129317",
-   "ref_date": "2026-06-01",
-   "old_value": 106.06756,
-   "new_value": 106.04472,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129317",
-   "ref_date": "2026-07-01",
-   "old_value": 116.17036,
-   "new_value": 116.15103,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129317",
-   "ref_date": "2026-08-01",
-   "old_value": 117.79709,
-   "new_value": 117.7275,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129317",
-   "ref_date": "2026-09-01",
-   "old_value": 113.47041,
-   "new_value": 113.2682,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129318",
-   "ref_date": "2026-09-01",
-   "old_value": 103.73104,
-   "new_value": 103.92487,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129319",
-   "ref_date": "2026-06-01",
-   "old_value": 174.79378,
-   "new_value": 174.79379,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129320",
-   "ref_date": "2026-01-01",
-   "old_value": 92.46288,
-   "new_value": 92.30872,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129320",
-   "ref_date": "2026-02-01",
-   "old_value": 102.25611,
-   "new_value": 102.26803,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129320",
-   "ref_date": "2026-03-01",
-   "old_value": 115.74268,
-   "new_value": 115.77988,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129320",
-   "ref_date": "2026-04-01",
-   "old_value": 111.0999,
-   "new_value": 111.07581,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129320",
-   "ref_date": "2026-05-01",
-   "old_value": 110.53135,
-   "new_value": 110.49885,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129320",
-   "ref_date": "2026-06-01",
-   "old_value": 108.77723,
-   "new_value": 108.74401,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129320",
-   "ref_date": "2026-07-01",
-   "old_value": 115.83072,
-   "new_value": 115.82007,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129320",
-   "ref_date": "2026-08-01",
-   "old_value": 112.28247,
-   "new_value": 112.01746,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129320",
-   "ref_date": "2026-09-01",
-   "old_value": 110.48143,
-   "new_value": 110.10889,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129321",
-   "ref_date": "2026-01-01",
-   "old_value": 70.67895,
-   "new_value": 70.55804,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129321",
-   "ref_date": "2026-02-01",
-   "old_value": 75.35991,
-   "new_value": 75.38394,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129321",
-   "ref_date": "2026-03-01",
-   "old_value": 93.19477,
-   "new_value": 93.22079,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129321",
-   "ref_date": "2026-04-01",
-   "old_value": 88.03448,
-   "new_value": 88.03006,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129321",
-   "ref_date": "2026-05-01",
-   "old_value": 85.5948,
-   "new_value": 85.66407,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129321",
-   "ref_date": "2026-06-01",
-   "old_value": 87.27625,
-   "new_value": 87.28066,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129321",
-   "ref_date": "2026-07-01",
-   "old_value": 97.71684,
-   "new_value": 97.76601,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129321",
-   "ref_date": "2026-08-01",
-   "old_value": 92.78861,
-   "new_value": 92.82143,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129321",
-   "ref_date": "2026-09-01",
-   "old_value": 94.66699,
-   "new_value": 92.59754,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129322",
-   "ref_date": "2026-09-01",
-   "old_value": 105.93845,
-   "new_value": 106.47322,
-   "detected_at": "2026-12-04T17:44:19+00:00"
-  },
-  {
-   "key": "pim_129323",
-   "ref_date": "2026-01-01",
-   "old_value": 90.90908,
-   "new_value": 90.88745,
    "detected_at": "2026-12-04T17:44:19+00:00"
   }
  ],
