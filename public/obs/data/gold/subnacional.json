@@ -14,13 +14,13 @@
   "licenca": "dados abertos do Tesouro Nacional",
   "nivel": "A — registro administrativo da STN, atualizado continuamente"
  },
- "gerado_em": "2026-12-06T19:26:01+00:00",
+ "gerado_em": "2026-12-08T00:07:10+00:00",
  "coleta": {
   "linhas": 26848,
   "paginas": 6,
   "mb": 13.9,
-  "data_status_max": "2026-12-05",
-  "coletado_em": "2026-12-06T18:11:31+00:00"
+  "data_status_max": "2026-12-06",
+  "coletado_em": "2026-12-07T22:47:59+00:00"
  },
  "kpis": {
   "mes": "2026-11",

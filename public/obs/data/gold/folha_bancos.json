@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-06T19:25:21+00:00",
+ "gerado_em": "2026-12-08T00:06:27+00:00",
  "titulo": "Quem banca a folha dos servidores",
  "leiloes": [
   {
@@ -132,7 +132,7 @@
  "pncp": {
   "disponivel": true,
   "total_contratos_if": 321,
-  "total_editais": 1227,
+  "total_editais": 1229,
   "backfill_completo": false,
   "ranking": [
    {
@@ -1153,6 +1153,24 @@
   ],
   "editais_recentes": [
    {
+    "ente": "MUNICIPIO DE AFONSO CLAUDIO",
+    "municipio": "Afonso Cláudio",
+    "uf": "ES",
+    "modalidade": "Pregão - Eletrônico",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-07",
+    "url": "https://pncp.gov.br/compras/27165562000141/2026/125"
+   },
+   {
+    "ente": "MUNICIPIO DE SANTANA DO MANHUACU",
+    "municipio": "Santana do Manhuaçu",
+    "uf": "MG",
+    "modalidade": "Dispensa",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-07",
+    "url": "https://pncp.gov.br/compras/18385146000168/2026/92"
+   },
+   {
     "ente": "MUNICIPIO DE ITAPOLIS",
     "municipio": "Itápolis",
     "uf": "SP",
@@ -1241,24 +1259,6 @@
     "situacao": "Divulgada no PNCP",
     "publicacao": "2026-11-30",
     "url": "https://pncp.gov.br/compras/82951195000110/2026/64"
-   },
-   {
-    "ente": "MUNICIPIO DE PASSA QUATRO",
-    "municipio": "Passa Quatro",
-    "uf": "MG",
-    "modalidade": "Pregão - Eletrônico",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-11-30",
-    "url": "https://pncp.gov.br/compras/23245806000145/2026/41"
-   },
-   {
-    "ente": "MUNICIPIO DE LIMEIRA DO OESTE",
-    "municipio": "Limeira do Oeste",
-    "uf": "MG",
-    "modalidade": "Pregão - Eletrônico",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-11-30",
-    "url": "https://pncp.gov.br/compras/26042556000134/2026/7"
    }
   ],
   "criterio_if": "Heurística declarada sobre a razão social do fornecedor (denominações do sistema financeiro + marcas bancárias); contratos de software/assessoria de folha ficam fora pelo objeto. Contagem por CNPJ-raiz do fornecedor, como registrado pelo próprio ente no PNCP.",

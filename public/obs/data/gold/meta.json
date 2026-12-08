@@ -1327,7 +1327,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "ampliado": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "ampliado.json"
       ],
@@ -1345,10 +1345,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -1365,7 +1365,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "antecedentes": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "antecedentes.json"
       ],
@@ -1383,10 +1383,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -1403,7 +1403,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "bets": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "bets.json"
       ],
@@ -1421,10 +1421,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -1441,7 +1441,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "bndes": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "bndes.json"
       ],
@@ -1459,10 +1459,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -1556,7 +1556,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "comparador": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "compare.json",
         "cmp/*.json"
@@ -1575,10 +1575,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -1710,7 +1710,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "custos-ti": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "custos_ti.json"
       ],
@@ -1728,10 +1728,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -1748,7 +1748,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "desenrola": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "desenrola.json"
       ],
@@ -1766,10 +1766,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -1826,7 +1826,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "epae": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "epae.json"
       ],
@@ -1844,10 +1844,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -1864,7 +1864,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "exposures": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "exposures.json"
       ],
@@ -1882,10 +1882,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -1902,7 +1902,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "fase2-observacoes": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "fase2_observacoes.json"
       ],
@@ -1920,10 +1920,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -1940,7 +1940,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "fidc": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "fidc.json"
       ],
@@ -1958,10 +1958,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -1978,7 +1978,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "folha": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "folha_bancos.json",
         "folha_balanco.json",
@@ -1998,10 +1998,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -2018,7 +2018,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "fraudes": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "fraudes.json"
       ],
@@ -2036,10 +2036,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -2056,7 +2056,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "funding": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "funding.json"
       ],
@@ -2074,10 +2074,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -2094,7 +2094,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "guidance": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "guidance.json"
       ],
@@ -2112,10 +2112,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -2249,7 +2249,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "juros": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "juros.json"
       ],
@@ -2267,10 +2267,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -2287,7 +2287,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "leading": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "leading.json"
       ],
@@ -2305,10 +2305,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -2325,7 +2325,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "lineage": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "lineage.json"
       ],
@@ -2343,10 +2343,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -2363,7 +2363,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "market": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "market.json"
       ],
@@ -2381,10 +2381,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -2401,7 +2401,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "meta": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "meta.json"
       ],
@@ -2419,10 +2419,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -2477,7 +2477,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "moradia": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "moradia.json",
         "moradia_mun.json"
@@ -2496,10 +2496,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -2516,7 +2516,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "npl": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "npl.json"
       ],
@@ -2534,10 +2534,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -2592,7 +2592,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "operacional": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "operacional.json"
       ],
@@ -2610,10 +2610,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -2668,7 +2668,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "panorama": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "panorama.json",
         "explorer.json",
@@ -2688,10 +2688,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -2708,7 +2708,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "penetracao": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "penetracao.json",
         "penetracao_mun.json",
@@ -2728,10 +2728,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -2748,7 +2748,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "pgfn": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "pgfn.json"
       ],
@@ -2766,10 +2766,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -2786,7 +2786,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "pilar3": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "pilar3.json"
       ],
@@ -2804,10 +2804,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -2901,7 +2901,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "presenca-mun": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "presenca_mun.json"
       ],
@@ -2919,10 +2919,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -2939,7 +2939,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "prestamista": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "prestamista.json"
       ],
@@ -2957,10 +2957,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -2977,7 +2977,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "produtos": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "products.json",
         "prod/*.json"
@@ -2996,10 +2996,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -3092,7 +3092,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "recordes": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "recordes.json"
       ],
@@ -3110,10 +3110,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -3130,7 +3130,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "regimes": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "regimes.json"
       ],
@@ -3148,10 +3148,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -3168,7 +3168,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "regimes-series": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "regimes_series.json"
       ],
@@ -3186,10 +3186,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -3206,7 +3206,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "regulacao": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "regulacao.json",
         "timeline_regulatoria.json"
@@ -3225,10 +3225,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -3321,7 +3321,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "rural": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "rural.json",
         "rural_mun.json"
@@ -3340,10 +3340,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -3398,7 +3398,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "screener": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "screener.json"
       ],
@@ -3416,10 +3416,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -3436,7 +3436,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "sfn": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "sfn.json"
       ],
@@ -3454,10 +3454,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -3474,7 +3474,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "subnacional": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "subnacional.json"
       ],
@@ -3492,10 +3492,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -3512,7 +3512,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "trends": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "trends.json"
       ],
@@ -3530,10 +3530,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",
@@ -3550,7 +3550,7 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "lucro-banco": {
-      "gerado_em": "2026-12-06T19:26:02+00:00",
+      "gerado_em": "2026-12-08T00:07:10+00:00",
       "arquivos": [
         "lucro_banco.json"
       ],
@@ -3568,10 +3568,10 @@
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
         "sicor": "2026-11",
-        "cvm_ofertas": "2026-11",
+        "cvm_ofertas": "2026-12",
         "securit": "2026-11",
         "bndes": "2026-03",
-        "focus": "2026-11",
+        "focus": "2026-12",
         "sfn_cadastro": "2026-12",
         "bcb_pas": "2026-12",
         "cvm_pas": "2026-12",

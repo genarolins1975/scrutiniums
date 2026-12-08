@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-06T19:25:39+00:00",
+ "gerado_em": "2026-12-08T00:06:47+00:00",
  "versao_metodologica": "v1.0 (MVP Fase 1)",
  "principio": "Nenhum indicador isolado determina a conclusão. Coincidente ≠ antecedente ≠ contexto ≠ associação. 'Antecedente candidato' aqui NÃO é validação plena — a promoção usa o protocolo da aba Protocolo e regimes.",
  "sintese": {
@@ -4496,8 +4496,8 @@
    {
     "uf": "SC",
     "tribunal": "TJSC",
-    "rj_mes": 7.0,
-    "rj_yoy_pct": -30.0,
+    "rj_mes": 0.0,
+    "rj_yoy_pct": -100.0,
     "tendencia": "caindo"
    },
    {
