@@ -11,10 +11,10 @@
       "limite": "Agropecuária no sentido das Contas Nacionais: produção dentro da porteira, com pesca e produção florestal. Não inclui insumos, agroindústria e serviços do agronegócio ampliado. Valores correntes; taxas de crescimento em volume.",
       "arquivoRepositorio": "pipeline/agro/seed/cnt.json.gz",
       "commitRepositorio": "",
-      "sha256Original": "2d17bfc34aeda3f3f71020cdecbbcac45b7d13c36cbc88728e209153777ebd39",
-      "sha256Arquivo": "79d17a5a85e05adfc41ef1e68628b1064942299dc647d63dfdcb15a307dac9ec",
+      "sha256Original": "6b38ca3a28f5226fa39c89be3f46a6a9fd7c4cf044e0111f3118c9e47591a7a8",
+      "sha256Arquivo": "ac20579089bba959b9e2ea164ab5a76e9d880d3de0e5d2a702e5872fcdce1753",
       "estadoAcesso": "COLETA_OFICIAL",
-      "capturadoEm": "2026-10-17T18:03:46+00:00"
+      "capturadoEm": "2026-12-10T01:50:49+00:00"
     },
     {
       "id": "lspa",
@@ -81,10 +81,10 @@
       "limite": "Taxa contratada informada pela instituição, em % ao ano, média ponderada pelo valor de cada contrato. Só contratos sem indexador; os indexados (CDI, TLP, IPCA) ficam fora da média. O mês mais recente pode ser completado em revisões.",
       "arquivoRepositorio": "pipeline/agro/seed/sicor.json.gz",
       "commitRepositorio": "",
-      "sha256Original": "0b32349e3198c79d7ffc3e7b4ce64afc80eb667802b20dd56dedc4896051f191",
-      "sha256Arquivo": "b423010aa896ccb0e007267f175d8b4e05ac9f62f675cc3646fa71c886cb15ca",
+      "sha256Original": "6a3c04485b38ddaaa757aa7d0e9ac7f3c149e3fb78561b093b2dc6fa2613a3f2",
+      "sha256Arquivo": "c9609967f6fc79330d6cc7a2d24247336112b3c03cbaf1f78647e33846d1ccc6",
       "estadoAcesso": "COLETA_OFICIAL",
-      "capturadoEm": "2026-11-24T21:37:15+00:00"
+      "capturadoEm": "2026-12-10T01:50:49+00:00"
     },
     {
       "id": "tesouro",
@@ -165,10 +165,10 @@
       "limite": "Valores FOB em US$ correntes e massa líquida em kg, por posição de quatro dígitos do Sistema Harmonizado. Uma posição pode incluir produto de outra origem (álcool etílico de milho, leguminosas que não são feijão, aves que não são frango).",
       "arquivoRepositorio": "pipeline/agro/seed/comexcadeias.json.gz",
       "commitRepositorio": "",
-      "sha256Original": "c17610804c75b45ea1ff0190815bd4d7ed3bde9271fe1f7b59df002e386375af",
-      "sha256Arquivo": "3559d46186f5050cee9ddcaf45e025d32c8cd8f39e335afd007ba4c04fd58307",
+      "sha256Original": "15b261e7033111628f42ab36eb5e58ff749c02a9637b7c2556da395c2181f7aa",
+      "sha256Arquivo": "7a29939feac8626bb4f5248be4264296d04a0a627855b05853eece742fc4dbad",
       "estadoAcesso": "COLETA_OFICIAL",
-      "capturadoEm": "2026-11-24T21:37:15+00:00"
+      "capturadoEm": "2026-12-10T01:50:49+00:00"
     },
     {
       "id": "comex",
@@ -179,10 +179,10 @@
       "limite": "Valores FOB em US$ correntes e massa líquida em kg. O recorte agro por capítulo SH não é o Agrostat/MAPA. Valor unitário de comércio não é preço pago ou recebido na fazenda.",
       "arquivoRepositorio": "pipeline/agro/seed/comex.json.gz",
       "commitRepositorio": "",
-      "sha256Original": "f3005f9dd5f9621cf1cd991a7ca75938a2d1b3bfa309e5fba53d78228e322f71",
-      "sha256Arquivo": "a3abef7673518045e5dd4e5a5d92559706a933734a9fa0210796706a1bdac86d",
+      "sha256Original": "415e1055889181f4c26c5ec4b4f459ac8dca568b1a6fc6fa58a09c5865f8e9f0",
+      "sha256Arquivo": "7d0a0d09b74facc950eaaab851e6b39bea846ab649a0c9a26a3ce1a3d2dd2851",
       "estadoAcesso": "COLETA_OFICIAL",
-      "capturadoEm": "2026-11-24T21:37:15+00:00"
+      "capturadoEm": "2026-12-10T01:50:49+00:00"
     }
   ]
 }
