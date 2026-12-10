@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-08T22:36:30+00:00",
+ "gerado_em": "2026-12-10T00:24:54+00:00",
  "titulo": "Quem banca a folha dos servidores",
  "leiloes": [
   {
@@ -132,7 +132,7 @@
  "pncp": {
   "disponivel": true,
   "total_contratos_if": 326,
-  "total_editais": 1232,
+  "total_editais": 1239,
   "backfill_completo": false,
   "ranking": [
    {
@@ -1153,6 +1153,42 @@
   ],
   "editais_recentes": [
    {
+    "ente": "MUNICIPIO DE FONTOURA XAVIER",
+    "municipio": "Fontoura Xavier",
+    "uf": "RS",
+    "modalidade": "Concorrência - Eletrônica",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-09",
+    "url": "https://pncp.gov.br/compras/87612768000102/2026/89"
+   },
+   {
+    "ente": "MUNICIPIO DE MONTE ALEGRE DE MINAS",
+    "municipio": "Monte Alegre de Minas",
+    "uf": "MG",
+    "modalidade": "Pregão - Eletrônico",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-09",
+    "url": "https://pncp.gov.br/compras/18431155000148/2026/117"
+   },
+   {
+    "ente": "MUNICIPIO DE MILAGRES DO MARANHAO",
+    "municipio": "Milagres do Maranhão",
+    "uf": "MA",
+    "modalidade": "Pregão - Eletrônico",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-08",
+    "url": "https://pncp.gov.br/compras/01612319000130/2026/27"
+   },
+   {
+    "ente": "MUNICIPIO DE SAO JOSE DOS AUSENTES",
+    "municipio": "São José dos Ausentes",
+    "uf": "RS",
+    "modalidade": "Pregão - Eletrônico",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-08",
+    "url": "https://pncp.gov.br/compras/92868850000124/2026/106"
+   },
+   {
     "ente": "MUNICIPIO DE MARAVILHA",
     "municipio": "Maravilha",
     "uf": "SC",
@@ -1180,6 +1216,15 @@
     "url": "https://pncp.gov.br/compras/72887078000180/2026/7"
    },
    {
+    "ente": "MUNICIPIO DE CAMPO NOVO",
+    "municipio": "Campo Novo",
+    "uf": "RS",
+    "modalidade": "Pregão - Eletrônico",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-07",
+    "url": "https://pncp.gov.br/compras/87613162000183/2026/120"
+   },
+   {
     "ente": "MUNICIPIO DE AFONSO CLAUDIO",
     "municipio": "Afonso Cláudio",
     "uf": "ES",
@@ -1198,67 +1243,22 @@
     "url": "https://pncp.gov.br/compras/18385146000168/2026/92"
    },
    {
-    "ente": "MUNICIPIO DE ITAPOLIS",
-    "municipio": "Itápolis",
-    "uf": "SP",
+    "ente": "MUNICIPIO DE CLARO DOS POCOES",
+    "municipio": "Claro dos Poções",
+    "uf": "MG",
     "modalidade": "Pregão - Eletrônico",
     "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-02",
-    "url": "https://pncp.gov.br/compras/49979255000137/2026/123"
+    "publicacao": "2026-12-03",
+    "url": "https://pncp.gov.br/compras/21498274000122/2026/36"
    },
    {
-    "ente": "MUNICIPIO DE SANTAREM",
-    "municipio": "Santarém",
-    "uf": "PA",
-    "modalidade": "Inexigibilidade",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-02",
-    "url": "https://pncp.gov.br/compras/05182233000176/2026/245"
-   },
-   {
-    "ente": "INSTITUTO DE PREVIDENCIA E ASSIST DOS SERV MUNICIPAIS",
-    "municipio": "Novo Hamburgo",
-    "uf": "RS",
-    "modalidade": "Dispensa",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-01",
-    "url": "https://pncp.gov.br/compras/94707684000100/2026/86"
-   },
-   {
-    "ente": "MUNICIPIO DE MANGUEIRINHA",
-    "municipio": "Mangueirinha",
-    "uf": "PR",
-    "modalidade": "Dispensa",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-01",
-    "url": "https://pncp.gov.br/compras/77774867000129/2026/108"
-   },
-   {
-    "ente": "MUNICIPIO DE RONDON",
-    "municipio": "Rondon",
-    "uf": "PR",
+    "ente": "MUNICIPIO DE CARACOL",
+    "municipio": "Caracol",
+    "uf": "PI",
     "modalidade": "Pregão - Eletrônico",
     "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-01",
-    "url": "https://pncp.gov.br/compras/75380071000166/2026/185"
-   },
-   {
-    "ente": "MUNICIPIO DE GARCA",
-    "municipio": "Garça",
-    "uf": "SP",
-    "modalidade": "Pregão - Presencial",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-01",
-    "url": "https://pncp.gov.br/compras/44518371000135/2026/225"
-   },
-   {
-    "ente": "MUNICIPIO DE CERRO GRANDE",
-    "municipio": "Cerro Grande",
-    "uf": "RS",
-    "modalidade": "Pregão - Eletrônico",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-01",
-    "url": "https://pncp.gov.br/compras/92005545000109/2026/51"
+    "publicacao": "2026-12-03",
+    "url": "https://pncp.gov.br/compras/06553622000123/2026/38"
    }
   ],
   "criterio_if": "Heurística declarada sobre a razão social do fornecedor (denominações do sistema financeiro + marcas bancárias); contratos de software/assessoria de folha ficam fora pelo objeto. Contagem por CNPJ-raiz do fornecedor, como registrado pelo próprio ente no PNCP.",
