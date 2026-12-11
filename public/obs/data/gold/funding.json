@@ -4118,8 +4118,8 @@
   ],
   "sigilo": {
    "mes": "2026-11",
-   "valor": 18619829076.0,
-   "liberacao_ate": "2027-02-28"
+   "valor": 309078948315.0,
+   "liberacao_ate": "2027-05-29"
   },
   "cobertura": {
    "classes_com_papel_bancario": 3136,
@@ -5216,15 +5216,15 @@
    },
    {
     "mes": "2026-11",
-    "valor": 651352720.6700001,
-    "n_emissores": 20,
-    "lf": 70618646.86,
-    "cdb": 579188063.46,
-    "ligado_share": 88.55,
-    "n_classes": 8,
+    "valor": 384560699674.7899,
+    "n_emissores": 124,
+    "lf": 283666353837.9299,
+    "cdb": 86351320091.15001,
+    "ligado_share": 23.31,
+    "n_classes": 1061,
     "parcial": true,
-    "sob_sigilo": 18619829076.0,
-    "sigilo_ate": "2027-02-28"
+    "sob_sigilo": 309078948315.0,
+    "sigilo_ate": "2027-05-29"
    }
   ],
   "nota": "Posições diretas das classes de fundos (a classe que compra a cota de outra classe aparece como cota, não como papel, então não há dupla contagem do título). 'Ligado' é a marcação da própria classe de que o emissor é ligado ao gestor. A razão CDA ÷ LF do IF.data cruza um mês com um trimestre e é indicativa."

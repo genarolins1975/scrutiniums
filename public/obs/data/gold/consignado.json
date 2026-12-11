@@ -1,6 +1,6 @@
 {
  "ok": true,
- "gerado_em": "2026-12-10T00:25:30+00:00",
+ "gerado_em": "2026-12-11T02:51:38+00:00",
  "ano": 2025,
  "fator_ipca": 1.2019,
  "populacao_fonte": "IBGE Censo 2022 (pirâmide etária por município; a página trabalha por faixa etária, que só o Censo traz)",
@@ -8714,16 +8714,16 @@
   "geografia": "nacional",
   "modalidade": "Crédito pessoal consignado INSS - Prefixado",
   "janela": {
-   "inicio": "2026-11-17",
-   "fim": "2026-11-24"
+   "inicio": "2026-11-18",
+   "fim": "2026-11-25"
   },
   "stats": {
    "n": 38,
    "min": 19.72,
-   "p25": 23.12,
+   "p25": 23.09,
    "mediana": 24.16,
-   "p75": 24.84,
-   "max": 29.37
+   "p75": 24.76,
+   "max": 29.55
   },
   "spread_selic": 10.41,
   "delta_3m": 0.46,
@@ -8740,225 +8740,225 @@
     "cnpj8": "10264663",
     "nome": "BANCOSEGURO S.A.",
     "taxa_am": 1.54,
-    "taxa_aa": 20.15,
+    "taxa_aa": 20.19,
     "posicao": 2,
-    "vs_mediana": -4.01
+    "vs_mediana": -3.97
    },
    {
     "cnpj8": "62144175",
     "nome": "BCO PINE S.A.",
     "taxa_am": 1.56,
-    "taxa_aa": 20.39,
+    "taxa_aa": 20.36,
     "posicao": 3,
-    "vs_mediana": -3.77
+    "vs_mediana": -3.8
    },
    {
     "cnpj8": "30680829",
     "nome": "NU FINANCEIRA S.A. CFI",
     "taxa_am": 1.58,
-    "taxa_aa": 20.63,
+    "taxa_aa": 20.64,
     "posicao": 4,
-    "vs_mediana": -3.53
+    "vs_mediana": -3.52
    },
    {
     "cnpj8": "10664513",
     "nome": "BCO AGIBANK S.A.",
-    "taxa_am": 1.6,
-    "taxa_aa": 21.02,
+    "taxa_am": 1.61,
+    "taxa_aa": 21.16,
     "posicao": 5,
-    "vs_mediana": -3.14
+    "vs_mediana": -3.0
    },
    {
     "cnpj8": "04866275",
     "nome": "BANCO INBURSA",
-    "taxa_am": 1.64,
-    "taxa_aa": 21.62,
+    "taxa_am": 1.65,
+    "taxa_aa": 21.65,
     "posicao": 6,
-    "vs_mediana": -2.54
-   },
-   {
-    "cnpj8": "58160789",
-    "nome": "BCO SAFRA S.A.",
-    "taxa_am": 1.7,
-    "taxa_aa": 22.38,
-    "posicao": 7,
-    "vs_mediana": -1.78
+    "vs_mediana": -2.51
    },
    {
     "cnpj8": "00416968",
     "nome": "BANCO INTER",
     "taxa_am": 1.7,
-    "taxa_aa": 22.4,
+    "taxa_aa": 22.36,
+    "posicao": 7,
+    "vs_mediana": -1.8
+   },
+   {
+    "cnpj8": "58160789",
+    "nome": "BCO SAFRA S.A.",
+    "taxa_am": 1.7,
+    "taxa_aa": 22.45,
     "posicao": 8,
-    "vs_mediana": -1.76
+    "vs_mediana": -1.71
    },
    {
     "cnpj8": "03311443",
     "nome": "MEUTUDO SCFI",
     "taxa_am": 1.73,
-    "taxa_aa": 22.78,
+    "taxa_aa": 22.87,
     "posicao": 9,
-    "vs_mediana": -1.38
+    "vs_mediana": -1.29
+   },
+   {
+    "cnpj8": "00556603",
+    "nome": "BANCO BARI S.A.",
+    "taxa_am": 1.74,
+    "taxa_aa": 23.07,
+    "posicao": 10,
+    "vs_mediana": -1.09
    },
    {
     "cnpj8": "01181521",
     "nome": "BANCO COOPERATIVO SICREDI",
     "taxa_am": 1.75,
-    "taxa_aa": 23.1,
-    "posicao": 10,
-    "vs_mediana": -1.06
-   },
-   {
-    "cnpj8": "09516419",
-    "nome": "PICPAY BANK - BANCO MÚLTIPLO S.A",
-    "taxa_am": 1.75,
-    "taxa_aa": 23.16,
+    "taxa_aa": 23.15,
     "posicao": 11,
-    "vs_mediana": -1.0
-   },
-   {
-    "cnpj8": "00556603",
-    "nome": "BANCO BARI S.A.",
-    "taxa_am": 1.76,
-    "taxa_aa": 23.26,
-    "posicao": 12,
-    "vs_mediana": -0.9
+    "vs_mediana": -1.01
    },
    {
     "cnpj8": "02038232",
     "nome": "BANCO SICOOB S.A.",
     "taxa_am": 1.76,
-    "taxa_aa": 23.32,
-    "posicao": 13,
-    "vs_mediana": -0.84
+    "taxa_aa": 23.31,
+    "posicao": 12,
+    "vs_mediana": -0.85
    },
    {
-    "cnpj8": "92702067",
-    "nome": "BCO DO ESTADO DO RS S.A.",
-    "taxa_am": 1.78,
-    "taxa_aa": 23.51,
-    "posicao": 14,
-    "vs_mediana": -0.65
+    "cnpj8": "09516419",
+    "nome": "PICPAY BANK - BANCO MÚLTIPLO S.A",
+    "taxa_am": 1.77,
+    "taxa_aa": 23.49,
+    "posicao": 13,
+    "vs_mediana": -0.67
    },
    {
     "cnpj8": "13009717",
     "nome": "BCO DO EST. DE SE S.A.",
     "taxa_am": 1.78,
-    "taxa_aa": 23.57,
+    "taxa_aa": 23.52,
+    "posicao": 14,
+    "vs_mediana": -0.64
+   },
+   {
+    "cnpj8": "92702067",
+    "nome": "BCO DO ESTADO DO RS S.A.",
+    "taxa_am": 1.78,
+    "taxa_aa": 23.56,
     "posicao": 15,
-    "vs_mediana": -0.59
+    "vs_mediana": -0.6
    },
    {
     "cnpj8": "00000000",
     "nome": "BCO DO BRASIL S.A.",
     "taxa_am": 1.81,
-    "taxa_aa": 23.98,
+    "taxa_aa": 23.95,
     "posicao": 16,
-    "vs_mediana": -0.18
+    "vs_mediana": -0.21
    },
    {
     "cnpj8": "15581638",
     "nome": "FACTA S.A. CFI",
     "taxa_am": 1.81,
-    "taxa_aa": 24.0,
+    "taxa_aa": 23.97,
     "posicao": 17,
-    "vs_mediana": -0.16
+    "vs_mediana": -0.19
    },
    {
     "cnpj8": "60701190",
     "nome": "ITAÚ UNIBANCO S.A.",
     "taxa_am": 1.81,
-    "taxa_aa": 24.06,
+    "taxa_aa": 24.02,
     "posicao": 18,
-    "vs_mediana": -0.1
+    "vs_mediana": -0.14
    },
    {
     "cnpj8": "59285411",
     "nome": "BANCO PAN",
     "taxa_am": 1.82,
-    "taxa_aa": 24.16,
+    "taxa_aa": 24.13,
     "posicao": 19,
-    "vs_mediana": 0.0
+    "vs_mediana": -0.03
    },
    {
     "cnpj8": "61186680",
     "nome": "BCO BMG S.A.",
     "taxa_am": 1.82,
-    "taxa_aa": 24.17,
+    "taxa_aa": 24.18,
     "posicao": 20,
-    "vs_mediana": 0.01
+    "vs_mediana": 0.02
    },
    {
     "cnpj8": "09464032",
     "nome": "MIDWAY S.A. - SCFI",
     "taxa_am": 1.83,
-    "taxa_aa": 24.24,
+    "taxa_aa": 24.25,
     "posicao": 21,
-    "vs_mediana": 0.08
+    "vs_mediana": 0.09
    },
    {
     "cnpj8": "00360305",
     "nome": "CAIXA ECONOMICA FEDERAL",
-    "taxa_am": 1.83,
-    "taxa_aa": 24.37,
+    "taxa_am": 1.84,
+    "taxa_aa": 24.38,
     "posicao": 22,
-    "vs_mediana": 0.21
+    "vs_mediana": 0.22
    },
    {
     "cnpj8": "20443996",
     "nome": "BECKER FINANCEIRA SA - CFI",
     "taxa_am": 1.84,
-    "taxa_aa": 24.47,
+    "taxa_aa": 24.39,
     "posicao": 23,
-    "vs_mediana": 0.31
+    "vs_mediana": 0.23
+   },
+   {
+    "cnpj8": "62232889",
+    "nome": "BCO DAYCOVAL S.A",
+    "taxa_am": 1.84,
+    "taxa_aa": 24.46,
+    "posicao": 24,
+    "vs_mediana": 0.3
    },
    {
     "cnpj8": "60746948",
     "nome": "BCO BRADESCO S.A.",
     "taxa_am": 1.84,
     "taxa_aa": 24.5,
-    "posicao": 24,
+    "posicao": 25,
     "vs_mediana": 0.34
    },
    {
-    "cnpj8": "62232889",
-    "nome": "BCO DAYCOVAL S.A",
-    "taxa_am": 1.85,
-    "taxa_aa": 24.57,
-    "posicao": 25,
-    "vs_mediana": 0.41
+    "cnpj8": "28127603",
+    "nome": "BCO BANESTES S.A.",
+    "taxa_am": 1.86,
+    "taxa_aa": 24.67,
+    "posicao": 26,
+    "vs_mediana": 0.51
    },
    {
     "cnpj8": "90400888",
     "nome": "BCO SANTANDER (BRASIL) S.A.",
     "taxa_am": 1.86,
-    "taxa_aa": 24.73,
-    "posicao": 26,
-    "vs_mediana": 0.57
+    "taxa_aa": 24.74,
+    "posicao": 27,
+    "vs_mediana": 0.58
    },
    {
     "cnpj8": "08357240",
     "nome": "BCO CSF S.A.",
     "taxa_am": 1.86,
     "taxa_aa": 24.76,
-    "posicao": 27,
+    "posicao": 28,
     "vs_mediana": 0.6
    },
    {
     "cnpj8": "17184037",
     "nome": "BCO MERCANTIL DO BRASIL S.A.",
     "taxa_am": 1.86,
-    "taxa_aa": 24.77,
-    "posicao": 28,
-    "vs_mediana": 0.61
-   },
-   {
-    "cnpj8": "28127603",
-    "nome": "BCO BANESTES S.A.",
-    "taxa_am": 1.87,
-    "taxa_aa": 24.86,
+    "taxa_aa": 24.76,
     "posicao": 29,
-    "vs_mediana": 0.7
+    "vs_mediana": 0.6
    },
    {
     "cnpj8": "74828799",
@@ -8972,9 +8972,9 @@
     "cnpj8": "36947229",
     "nome": "COBUCCIO S.A. SCFI",
     "taxa_am": 1.88,
-    "taxa_aa": 24.97,
+    "taxa_aa": 24.98,
     "posicao": 31,
-    "vs_mediana": 0.81
+    "vs_mediana": 0.82
    },
    {
     "cnpj8": "61348538",
@@ -8985,28 +8985,28 @@
     "vs_mediana": 0.82
    },
    {
-    "cnpj8": "00795423",
-    "nome": "BANCO SEMEAR",
-    "taxa_am": 1.88,
-    "taxa_aa": 24.99,
-    "posicao": 33,
-    "vs_mediana": 0.83
-   },
-   {
     "cnpj8": "27098060",
     "nome": "BANCO DIGIO",
     "taxa_am": 1.88,
     "taxa_aa": 25.0,
-    "posicao": 34,
+    "posicao": 33,
     "vs_mediana": 0.84
+   },
+   {
+    "cnpj8": "00795423",
+    "nome": "BANCO SEMEAR",
+    "taxa_am": 1.88,
+    "taxa_aa": 25.05,
+    "posicao": 34,
+    "vs_mediana": 0.89
    },
    {
     "cnpj8": "11760553",
     "nome": "GAZINCRED S.A. SCFI",
     "taxa_am": 1.89,
-    "taxa_aa": 25.12,
+    "taxa_aa": 25.14,
     "posicao": 35,
-    "vs_mediana": 0.96
+    "vs_mediana": 0.98
    },
    {
     "cnpj8": "33136888",
@@ -9020,17 +9020,17 @@
     "cnpj8": "14388334",
     "nome": "PARANA BCO S.A.",
     "taxa_am": 1.91,
-    "taxa_aa": 25.43,
+    "taxa_aa": 25.42,
     "posicao": 37,
-    "vs_mediana": 1.27
+    "vs_mediana": 1.26
    },
    {
     "cnpj8": "04862600",
     "nome": "PORTOSEG S.A. CFI",
-    "taxa_am": 2.17,
-    "taxa_aa": 29.37,
+    "taxa_am": 2.18,
+    "taxa_aa": 29.55,
     "posicao": 38,
-    "vs_mediana": 5.21
+    "vs_mediana": 5.39
    }
   ],
   "serie_mensal": [
@@ -9277,8 +9277,8 @@
    {
     "ref": "2026-11-01",
     "mediana": 24.16,
-    "p25": 23.12,
-    "p75": 24.84,
+    "p25": 23.09,
+    "p75": 24.76,
     "min": 19.72,
     "n": 38
    }

@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-10T00:24:54+00:00",
+ "gerado_em": "2026-12-11T02:51:06+00:00",
  "titulo": "Quem banca a folha dos servidores",
  "leiloes": [
   {
@@ -131,21 +131,21 @@
  },
  "pncp": {
   "disponivel": true,
-  "total_contratos_if": 326,
-  "total_editais": 1239,
+  "total_contratos_if": 330,
+  "total_editais": 1242,
   "backfill_completo": false,
   "ranking": [
    {
     "cnpj8": "00360305",
     "banco": "CAIXA ECONOMICA FEDERAL",
-    "contratos": 112,
+    "contratos": 114,
     "ufs": 20,
     "como_receita": 12
    },
    {
     "cnpj8": "60746948",
     "banco": "BANCO BRADESCO S.A.",
-    "contratos": 80,
+    "contratos": 81,
     "ufs": 16,
     "como_receita": 24
    },
@@ -173,7 +173,7 @@
    {
     "cnpj8": "92702067",
     "banco": "BANCO DO ESTADO DO RIO GRANDE DO SUL SA",
-    "contratos": 6,
+    "contratos": 7,
     "ufs": 1,
     "como_receita": 1
    },
@@ -551,6 +551,36 @@
   ],
   "recentes": [
    {
+    "controle": "83102764000115-2-001645/2026",
+    "ente": "MUNICIPIO DE TIMBO",
+    "esfera": "Municipal",
+    "municipio": "Timbó",
+    "uf": "SC",
+    "modalidade": "Pregão - Eletrônico",
+    "assinatura": "2026-12-10",
+    "vig_fim": "2031-12-10",
+    "valor": 3759500.0,
+    "receita": false,
+    "banco": "BANCO BRADESCO S/A",
+    "cnpj8": "60746948",
+    "url": "https://pncp.gov.br/contratos/83102764000115/2026/1645"
+   },
+   {
+    "controle": "75377200000167-2-000067/2026",
+    "ente": "MUNICIPIO DE CIDADE GAUCHA",
+    "esfera": "Municipal",
+    "municipio": "Cidade Gaúcha",
+    "uf": "PR",
+    "modalidade": "Dispensa",
+    "assinatura": "2026-12-09",
+    "vig_fim": "2031-12-09",
+    "valor": 600000.0,
+    "receita": false,
+    "banco": "CAIXA ECONOMICA FEDERAL",
+    "cnpj8": "00360305",
+    "url": "https://pncp.gov.br/contratos/75377200000167/2026/67"
+   },
+   {
     "controle": "88372883000101-2-000134/2026",
     "ente": "MUNICIPIO DE PAROBE",
     "esfera": "Municipal",
@@ -596,6 +626,21 @@
     "url": "https://pncp.gov.br/contratos/05121991000184/2026/152"
    },
    {
+    "controle": "77774867000129-2-000099/2026",
+    "ente": "MUNICIPIO DE MANGUEIRINHA",
+    "esfera": "Municipal",
+    "municipio": "Mangueirinha",
+    "uf": "PR",
+    "modalidade": "Dispensa",
+    "assinatura": "2026-11-30",
+    "vig_fim": "2031-11-29",
+    "valor": 1100000.0,
+    "receita": false,
+    "banco": "CAIXA ECONOMICA FEDERAL",
+    "cnpj8": "00360305",
+    "url": "https://pncp.gov.br/contratos/77774867000129/2026/99"
+   },
+   {
     "controle": "75392019000120-2-000011/2026",
     "ente": "MUNICIPIO DE SANTA MARIANA",
     "esfera": "Municipal",
@@ -639,6 +684,21 @@
     "banco": "COOPERATIVA DE CREDITO, POUPANCA E INVESTIMENTO UN",
     "cnpj8": "88894548",
     "url": "https://pncp.gov.br/contratos/27165638000139/2026/149"
+   },
+   {
+    "controle": "87246120000151-2-000218/2026",
+    "ente": "MUNICIPIO DE ESTRELA",
+    "esfera": "Municipal",
+    "municipio": "Estrela",
+    "uf": "RS",
+    "modalidade": "Dispensa",
+    "assinatura": "2026-11-12",
+    "vig_fim": "2032-02-14",
+    "valor": 1500752.0,
+    "receita": false,
+    "banco": "BANCO DO ESTADO DO RIO GRANDE DO SUL SA",
+    "cnpj8": "92702067",
+    "url": "https://pncp.gov.br/contratos/87246120000151/2026/218"
    },
    {
     "controle": "46177523000109-2-000055/2026",
@@ -1089,69 +1149,27 @@
     "banco": "SICOOB CREDIVAR",
     "cnpj8": "25798596",
     "url": "https://pncp.gov.br/contratos/18194076000160/2026/125"
-   },
-   {
-    "controle": "46634317000180-2-000067/2026",
-    "ente": "MUNICIPIO DE BARRA DO TURVO",
-    "esfera": "Municipal",
-    "municipio": "Barra do Turvo",
-    "uf": "SP",
-    "modalidade": "Pregão - Eletrônico",
-    "assinatura": "2026-09-21",
-    "vig_fim": "2031-09-22",
-    "valor": 50000.0,
-    "receita": false,
-    "banco": "COOPERATIVA DE CREDITO, POUPANCA E INVESTIMENTO CAMPOS GERAIS, GRANDE CURITIBA, VALE DO RIBEIRA E FORCA DOS VENTOS",
-    "cnpj8": "81466286",
-    "url": "https://pncp.gov.br/contratos/46634317000180/2026/67"
-   },
-   {
-    "controle": "06447833000181-2-000178/2026",
-    "ente": "MUNICIPIO DE PIO XII",
-    "esfera": "Municipal",
-    "municipio": "Pio XII",
-    "uf": "MA",
-    "modalidade": "Pregão - Eletrônico",
-    "assinatura": "2026-09-21",
-    "vig_fim": "2031-09-21",
-    "valor": 200000.0,
-    "receita": false,
-    "banco": "BANCO BRADESCO S.A.",
-    "cnpj8": "60746948",
-    "url": "https://pncp.gov.br/contratos/06447833000181/2026/178"
-   },
-   {
-    "controle": "18715383000140-2-002052/2026",
-    "ente": "MUNICIPIO DE BELO HORIZONTE",
-    "esfera": "Municipal",
-    "municipio": "Belo Horizonte",
-    "uf": "MG",
-    "modalidade": "Pregão - Eletrônico",
-    "assinatura": "2026-09-18",
-    "vig_fim": "2031-12-15",
-    "valor": 282103241.93,
-    "receita": true,
-    "banco": "BRADESCO EST UNIF",
-    "cnpj8": "60746948",
-    "url": "https://pncp.gov.br/contratos/18715383000140/2026/2052"
-   },
-   {
-    "controle": "07963259000187-2-000161/2026",
-    "ente": "MUNICIPIO DE CANINDE",
-    "esfera": "Municipal",
-    "municipio": "Canindé",
-    "uf": "CE",
-    "modalidade": "Pregão - Eletrônico",
-    "assinatura": "2026-09-17",
-    "vig_fim": "2031-09-17",
-    "valor": 105096.6,
-    "receita": true,
-    "banco": "BANCO BRADESCO S/A",
-    "cnpj8": "60746948",
-    "url": "https://pncp.gov.br/contratos/07963259000187/2026/161"
    }
   ],
   "editais_recentes": [
+   {
+    "ente": "MUNICIPIO DE SIDROLANDIA",
+    "municipio": "Sidrolândia",
+    "uf": "MS",
+    "modalidade": "Pregão - Eletrônico",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-10",
+    "url": "https://pncp.gov.br/compras/03501574000131/2026/128"
+   },
+   {
+    "ente": "MUNICIPIO DE MORRO DO CHAPEU",
+    "municipio": "Morro do Chapéu",
+    "uf": "BA",
+    "modalidade": "Dispensa",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-10",
+    "url": "https://pncp.gov.br/compras/13717517000148/2026/125"
+   },
    {
     "ente": "MUNICIPIO DE FONTOURA XAVIER",
     "municipio": "Fontoura Xavier",
@@ -1241,24 +1259,6 @@
     "situacao": "Divulgada no PNCP",
     "publicacao": "2026-12-07",
     "url": "https://pncp.gov.br/compras/18385146000168/2026/92"
-   },
-   {
-    "ente": "MUNICIPIO DE CLARO DOS POCOES",
-    "municipio": "Claro dos Poções",
-    "uf": "MG",
-    "modalidade": "Pregão - Eletrônico",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-03",
-    "url": "https://pncp.gov.br/compras/21498274000122/2026/36"
-   },
-   {
-    "ente": "MUNICIPIO DE CARACOL",
-    "municipio": "Caracol",
-    "uf": "PI",
-    "modalidade": "Pregão - Eletrônico",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-03",
-    "url": "https://pncp.gov.br/compras/06553622000123/2026/38"
    }
   ],
   "criterio_if": "Heurística declarada sobre a razão social do fornecedor (denominações do sistema financeiro + marcas bancárias); contratos de software/assessoria de folha ficam fora pelo objeto. Contagem por CNPJ-raiz do fornecedor, como registrado pelo próprio ente no PNCP.",
