@@ -3,7 +3,7 @@
  "nome": "PAGBANK-PAGSEGURO",
  "sr": "S3",
  "tcb": "B1",
- "porte_quartil": "P3",
+ "porte_quartil": null,
  "nivel": "conglomerado prudencial",
  "anomes_list": [
   "201503",
@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -103,6 +104,12 @@
    "202603": 45931485358.11,
    "202606": 47649262336.11
   },
+  "carteira_pf": {
+   "202609": 4137361234.56
+  },
+  "carteira_pj": {
+   "202609": 40461073718.13
+  },
   "captacoes": {
    "202303": 19807936179.18,
    "202306": 19299398423.81,
@@ -135,6 +142,27 @@
    "202603": 36264108.4199996,
    "202606": 64501527.6799999
   },
+  "indice_basileia": {
+   "202609": 16.6057959809207
+  },
+  "indice_capital_principal": {
+   "202609": 16.6057959809207
+  },
+  "indice_capital_nivel1": {
+   "202609": 16.6057959809207
+  },
+  "patrimonio_referencia": {
+   "202609": 5500037055.92
+  },
+  "rwa": {
+   "202609": 5724475814.98
+  },
+  "razao_alavancagem": {
+   "202609": 7.56708415803682
+  },
+  "provisao_credito": {
+   "202609": 307560497.66
+  },
   "roe_periodo": {
    "202303": -0.4130417245198091,
    "202306": 4.366804047069561,
@@ -151,6 +179,15 @@
    "202603": 2.518414744323899,
    "202606": 3.648135040911326
   },
+  "npl_pct": {
+   "202609": 0.552701731510272
+  },
+  "ativos_problematicos_pct": {
+   "202609": 0.6772650092551769
+  },
+  "cobertura_pct": {
+   "202609": 124.77285458156939
+  },
   "cart_ativo_pct": {
    "202303": 4.549444273334426,
    "202306": 5.313034603541847,
@@ -166,36 +203,19 @@
    "202512": 92.06775113184217,
    "202603": 91.09257076463831,
    "202606": 91.03884354732585
+  },
+  "atraso15_cartao_de_credito_pf": {
+   "202609": 0.0
+  },
+  "atraso15_consignado_pf": {
+   "202609": 0.5425103065537794
+  },
+  "atraso15_credito_pessoal_pf": {
+   "202609": 1.1531039327878359
+  },
+  "atraso15_capital_de_giro_pj": {
+   "202609": 0.4160291465399003
   }
  },
- "gerado_em": "2026-12-11T02:51:24+00:00",
- "semelhantes": {
-  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
-  "lista": [
-   {
-    "cod": "C0084686",
-    "nome": "STONE IP - PRUDENCIAL",
-    "sr": "S3",
-    "ativo_brl": 34597394564.01
-   },
-   {
-    "cod": "C0052508",
-    "nome": "STELLANTIS",
-    "sr": "S3",
-    "ativo_brl": 30785055997.01
-   },
-   {
-    "cod": "C0051444",
-    "nome": "PORTO SEGURO",
-    "sr": "S3",
-    "ativo_brl": 25555236213.64
-   },
-   {
-    "cod": "C0051262",
-    "nome": "MERCEDES-BENZ",
-    "sr": "S3",
-    "ativo_brl": 20752682758.15
-   }
-  ]
- }
+ "gerado_em": "2026-12-12T02:56:53+00:00"
 }

@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS FUNCIONÁRIOS DA ELGIN",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": "P1",
+ "porte_quartil": null,
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -205,7 +206,8 @@
    "202509": 6047847.28,
    "202512": 6313457.87,
    "202603": 6557957.58,
-   "202606": 6249786.64
+   "202606": 6249786.64,
+   "202609": 5955724.84
   },
   "captacoes": {
    "201503": 0.0,
@@ -309,7 +311,8 @@
    "202509": 123.279764961522,
    "202512": 125.26083687151699,
    "202603": 123.22986721824401,
-   "202606": 125.348687262449
+   "202606": 125.348687262449,
+   "202609": 127.07898813537099
   },
   "patrimonio_referencia": {
    "202503": 8525475.44,
@@ -317,7 +320,8 @@
    "202509": 8700834.16,
    "202512": 7749227.79,
    "202603": 7987889.52,
-   "202606": 7789420.33
+   "202606": 7789420.33,
+   "202609": 7875875.72
   },
   "rwa": {
    "202503": 6167217.23,
@@ -325,7 +329,8 @@
    "202509": 6311037.89,
    "202512": 5439714.97,
    "202603": 5666355.49,
-   "202606": 5398452.14
+   "202606": 5398452.14,
+   "202609": 5311543.68
   },
   "provisao_credito": {
    "202503": 147082.16,
@@ -333,7 +338,8 @@
    "202509": 163070.89,
    "202512": 205222.18,
    "202603": 240242.25,
-   "202606": 237818.21
+   "202606": 237818.21,
+   "202609": 275177.64
   },
   "roe_periodo": {
    "201503": 2.358684611285597,
@@ -389,7 +395,8 @@
    "202509": 1.451414460981561,
    "202512": 1.867636601493628,
    "202603": 1.6819541550008013,
-   "202606": 1.6864905327392106
+   "202606": 1.6864905327392106,
+   "202609": 1.9875535418456305
   },
   "ativos_problematicos_pct": {
    "202503": 5.253509525719021,
@@ -397,7 +404,8 @@
    "202509": 6.33863691081829,
    "202512": 7.884659567705328,
    "202603": 7.920354830962478,
-   "202606": 8.58775204524422
+   "202606": 8.58775204524422,
+   "202609": 9.06276237570438
   },
   "cobertura_pct": {
    "202503": 240.98441046441573,
@@ -405,7 +413,8 @@
    "202509": 185.77367815407112,
    "202512": 174.04623515158917,
    "202603": 217.80439020781523,
-   "202606": 225.62956549426073
+   "202606": 225.62956549426073,
+   "202609": 232.46612705137193
   },
   "cart_ativo_pct": {
    "201503": 60.341433474375705,
@@ -461,65 +470,14 @@
    "202509": 0.29209285853527706,
    "202512": 0.41183279488645735,
    "202603": 0.5424457414303552,
-   "202606": 0.5292796325472516
+   "202606": 0.5292796325472516,
+   "202609": 0.556408495551669
   },
   "atraso15_credito_pessoal_pf": {
    "202603": 0.0,
-   "202606": 2.50167034192029
+   "202606": 2.50167034192029,
+   "202609": 2.9039509438979825
   }
  },
- "gerado_em": "2026-12-11T02:51:24+00:00",
- "semelhantes": {
-  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
-  "lista": [
-   {
-    "cod": "05841967",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS FABRICANTES DE CALÇADOS DE SAPIRANGA LTDA.",
-    "sr": "S5",
-    "ativo_brl": 10323929.9
-   },
-   {
-    "cod": "07693858",
-    "nome": "HSCM - SOCIEDADE DE CRÉDITO AO MICROEMPREENDEDOR E À EMPRESA DE PEQUENO PORTE LTDA.",
-    "sr": "S5",
-    "ativo_brl": 10487991.11
-   },
-   {
-    "cod": "32982245",
-    "nome": "PAYFACE INSTITUICAO DE PAGAMENTO S.A.",
-    "sr": null,
-    "ativo_brl": 9443648.27
-   },
-   {
-    "cod": "01788147",
-    "nome": "H.COMMCOR DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
-    "sr": "S4",
-    "ativo_brl": 10747884.96
-   },
-   {
-    "cod": "52623311",
-    "nome": "COOPERATIVA DE CRÉDITO RURAL DOS PLANTADORES DE CANA DA REGIÃO DE IGARAPAVA",
-    "sr": "S5",
-    "ativo_brl": 10892902.2
-   },
-   {
-    "cod": "71384697",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS TRABALHADORES NAS INDÚSTRIAS DE EXTRAÇÃO DE FERRO E METAIS BÁSICOS DA REGIÃO DE CONGONHAS LTDA. - COOFERSE",
-    "sr": "S5",
-    "ativo_brl": 9234316.25
-   },
-   {
-    "cod": "62280490",
-    "nome": "TRADERS DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
-    "sr": "S4",
-    "ativo_brl": 9209610.78
-   },
-   {
-    "cod": "57030391",
-    "nome": "NDD INSTITUICAO DE PAGAMENTO LTDA",
-    "sr": null,
-    "ativo_brl": 9120931.08
-   }
-  ]
- }
+ "gerado_em": "2026-12-12T02:56:53+00:00"
 }

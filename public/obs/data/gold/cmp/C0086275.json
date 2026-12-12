@@ -3,7 +3,7 @@
  "nome": "SHPP BRASIL IP - PRUDENCIAL",
  "sr": "S4",
  "tcb": "N1",
- "porte_quartil": "P1",
+ "porte_quartil": null,
  "nivel": "conglomerado prudencial",
  "anomes_list": [
   "201503",
@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -67,6 +68,12 @@
    "202603": 23543861.2,
    "202606": 20025066.3
   },
+  "carteira_pf": {
+   "202609": 27753545.72
+  },
+  "carteira_pj": {
+   "202609": 1002901.53
+  },
   "captacoes": {
    "202603": 0.0,
    "202606": 85588.94
@@ -75,61 +82,50 @@
    "202603": -197866.94,
    "202606": 6504454.23
   },
+  "indice_basileia": {
+   "202609": 28.941251122629602
+  },
+  "indice_capital_principal": {
+   "202609": 28.941251122629602
+  },
+  "indice_capital_nivel1": {
+   "202609": 28.941251122629602
+  },
+  "patrimonio_referencia": {
+   "202609": 634225094.7
+  },
+  "rwa": {
+   "202609": 1742823445.26
+  },
+  "razao_alavancagem": {
+   "202609": 10.6508932118884
+  },
+  "provisao_credito": {
+   "202609": 2669204.84
+  },
   "roe_periodo": {
    "202603": -0.36926194422879116,
    "202606": 5.871147635313959
   },
+  "npl_pct": {
+   "202609": 0.13578662781439388
+  },
+  "ativos_problematicos_pct": {
+   "202609": 4.17107123690323
+  },
+  "cobertura_pct": {
+   "202609": 6835.805089249196
+  },
   "cart_ativo_pct": {
    "202603": 38.52825904892007,
    "202606": 16.200309373529155
+  },
+  "atraso15_credito_pessoal_pf": {
+   "202609": 0.38203316819296845
+  },
+  "atraso15_capital_de_giro_pj": {
+   "202609": 0.45211816557902745
   }
  },
- "gerado_em": "2026-12-11T02:51:25+00:00",
- "semelhantes": {
-  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
-  "lista": [
-   {
-    "cod": "C0052027",
-    "nome": "TULLETT PREBON BRASIL",
-    "sr": "S4",
-    "ativo_brl": 220941039.4
-   },
-   {
-    "cod": "C0051688",
-    "nome": "FINAXIS",
-    "sr": "S4",
-    "ativo_brl": 65132121.08
-   },
-   {
-    "cod": "C0051767",
-    "nome": "WESTERN UNION",
-    "sr": "S4",
-    "ativo_brl": 254945916.7
-   },
-   {
-    "cod": "C0052089",
-    "nome": "CODEPE",
-    "sr": "S4",
-    "ativo_brl": 58227368.73
-   },
-   {
-    "cod": "C0051341",
-    "nome": "PLANNER",
-    "sr": "S4",
-    "ativo_brl": 307149875.22
-   },
-   {
-    "cod": "C0052560",
-    "nome": "BRL TRUST",
-    "sr": "S4",
-    "ativo_brl": 313564360.78
-   },
-   {
-    "cod": "C0052041",
-    "nome": "INTL FCSTONE",
-    "sr": "S4",
-    "ativo_brl": 345614215.38
-   }
-  ]
- }
+ "gerado_em": "2026-12-12T02:56:54+00:00"
 }

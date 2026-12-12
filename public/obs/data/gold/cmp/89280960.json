@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS EMPREGADOS DAS EMPRESAS RANDON",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": "P2",
+ "porte_quartil": null,
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -205,7 +206,8 @@
    "202509": 39948271.91,
    "202512": 36739584.83,
    "202603": 36940297.2,
-   "202606": 35522382.88
+   "202606": 35522382.88,
+   "202609": 33437908.88
   },
   "captacoes": {
    "201503": 3578415.1,
@@ -309,7 +311,8 @@
    "202509": 132.094237816923,
    "202512": 144.695430754033,
    "202603": 145.174730300093,
-   "202606": 145.772357630726
+   "202606": 145.772357630726,
+   "202609": 145.817447350377
   },
   "patrimonio_referencia": {
    "202503": 67353323.75,
@@ -317,7 +320,8 @@
    "202509": 64200703.05,
    "202512": 60130421.91,
    "202603": 62958947.45,
-   "202606": 61023854.19
+   "202606": 61023854.19,
+   "202609": 60882635.92
   },
   "rwa": {
    "202503": 45772898.84,
@@ -325,7 +329,8 @@
    "202509": 42538225.97,
    "202512": 35492573.02,
    "202603": 37236334.02,
-   "202606": 35731062.0
+   "202606": 35731062.0,
+   "202609": 35686711.1
   },
   "provisao_credito": {
    "202503": 5399162.39,
@@ -333,7 +338,8 @@
    "202509": 4974267.31,
    "202512": 4509070.41,
    "202603": 4105671.66,
-   "202606": 3679099.39
+   "202606": 3679099.39,
+   "202609": 2929186.39
   },
   "roe_periodo": {
    "201503": 2.847364381606844,
@@ -389,7 +395,8 @@
    "202509": 11.356102136834584,
    "202512": 11.44891674596531,
    "202603": 10.481491280476215,
-   "202606": 9.718507206180982
+   "202606": 9.718507206180982,
+   "202609": 7.77082950768541
   },
   "ativos_problematicos_pct": {
    "202503": 14.13827711045558,
@@ -397,7 +404,8 @@
    "202509": 15.523763966489938,
    "202512": 15.071431252207756,
    "202603": 13.330598542125424,
-   "202606": 11.977752602840026
+   "202606": 11.977752602840026,
+   "202609": 10.037284933231746
   },
   "cobertura_pct": {
    "202503": 110.9102555092473,
@@ -405,7 +413,8 @@
    "202509": 109.64828233447103,
    "202512": 107.19841778271734,
    "202603": 106.03781064741588,
-   "202606": 106.57120301884456
+   "202606": 106.57120301884456,
+   "202609": 112.73026216500244
   },
   "cart_ativo_pct": {
    "201503": 82.9162873322452,
@@ -461,7 +470,8 @@
    "202509": 3.529945118210389,
    "202512": 3.483752610279896,
    "202603": 3.368010238322736,
-   "202606": 3.1097735355757226
+   "202606": 3.1097735355757226,
+   "202609": 2.4033257993974746
   },
   "atraso15_credito_pessoal_pf": {
    "202503": 6.600074904311566,
@@ -469,7 +479,8 @@
    "202509": 6.441606459170863,
    "202512": 6.5938370224635,
    "202603": 4.9197133366730315,
-   "202606": 4.719251771827125
+   "202606": 4.719251771827125,
+   "202609": 3.1877136368311887
   },
   "atraso15_veiculos_pf": {
    "202503": 0.0,
@@ -477,61 +488,9 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   }
  },
- "gerado_em": "2026-12-11T02:51:24+00:00",
- "semelhantes": {
-  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
-  "lista": [
-   {
-    "cod": "40768766",
-    "nome": "LIONS TRUST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
-    "sr": "S4",
-    "ativo_brl": 81460718.4
-   },
-   {
-    "cod": "28650236",
-    "nome": "GALAPAGOS CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-    "sr": "S4",
-    "ativo_brl": 80676986.26
-   },
-   {
-    "cod": "16814330",
-    "nome": "BK INSTITUIÇÃO DE PAGAMENTO S.A.",
-    "sr": null,
-    "ativo_brl": 82195801.69
-   },
-   {
-    "cod": "19402130",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES DA FUNDAÇÃO HOSPITALAR E EMPREGADOS DOS ESTABELECIMENTOS HOSPITALARES DE BELO HORIZONTE, REGIÃO METROPOLITANA E ZONA DA MATA LTDA.- SICOOB CECREF",
-    "sr": "S5",
-    "ativo_brl": 79194399.54
-   },
-   {
-    "cod": "39669186",
-    "nome": "HEMERA DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
-    "sr": "S4",
-    "ativo_brl": 77903687.84
-   },
-   {
-    "cod": "13178690",
-    "nome": "AGÊNCIA DE FOMENTO DO ESTADO DE PERNAMBUCO S.A.",
-    "sr": "S4",
-    "ativo_brl": 77787331.75
-   },
-   {
-    "cod": "68757681",
-    "nome": "SIMPAUL CORRETORA DE CAMBIO E VALORES MOBILIARIOS  S.A.",
-    "sr": "S4",
-    "ativo_brl": 85540015.41
-   },
-   {
-    "cod": "27171974",
-    "nome": "COOPERÁGUIA - COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DO GRUPO ÁGUIA BRANCA",
-    "sr": "S5",
-    "ativo_brl": 86019049.78
-   }
-  ]
- }
+ "gerado_em": "2026-12-12T02:56:53+00:00"
 }

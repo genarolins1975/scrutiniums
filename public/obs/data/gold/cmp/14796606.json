@@ -3,7 +3,7 @@
  "nome": "ADYEN DO BRASIL INSTITUICAO DE PAGAMENTO LTDA.",
  "sr": null,
  "tcb": "N4",
- "porte_quartil": "P4",
+ "porte_quartil": null,
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -171,58 +172,5 @@
    "202606": 0.0
   }
  },
- "gerado_em": "2026-12-11T02:51:24+00:00",
- "semelhantes": {
-  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
-  "lista": [
-   {
-    "cod": "79086997",
-    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO PARANAPANEMA SERRANA PR/SP/RJ - SICREDI PARANAPANEMA SERRANA PR/SP/RJ",
-    "sr": "S4",
-    "ativo_brl": 3177884731.64
-   },
-   {
-    "cod": "81367880",
-    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DE ASSOCIADOS SUL CATARINENSE - SICOOB CREDISULCA SC",
-    "sr": "S5",
-    "ativo_brl": 3170209714.86
-   },
-   {
-    "cod": "81206039",
-    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO RIO PARANÁ - SICREDI RIO PARANÁ",
-    "sr": "S4",
-    "ativo_brl": 3164020282.27
-   },
-   {
-    "cod": "06332931",
-    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DO CERRADO DE GOIÁS - SICREDI CERRADO GO",
-    "sr": "S4",
-    "ativo_brl": 3204040863.28
-   },
-   {
-    "cod": "04632856",
-    "nome": "CREDISIS - CENTRAL DE COOPERATIVAS DE CRÉDITO LTDA.",
-    "sr": "S4",
-    "ativo_brl": 3149259878.73
-   },
-   {
-    "cod": "01604998",
-    "nome": "COOPERATIVA DE CREDITO DE LIVRE ADMISSÃO DO SUL DE MINAS LTDA - SICOOB CREDIVASS",
-    "sr": "S5",
-    "ativo_brl": 3148823097.26
-   },
-   {
-    "cod": "95213211",
-    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO CAMINHO DAS ÁGUAS RS - SICREDI CAMINHO DAS ÁGUAS RS",
-    "sr": "S4",
-    "ativo_brl": 3236570962.4
-   },
-   {
-    "cod": "37880206",
-    "nome": "CORA SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO S.A.",
-    "sr": "S5",
-    "ativo_brl": 3121460969.63
-   }
-  ]
- }
+ "gerado_em": "2026-12-12T02:56:53+00:00"
 }

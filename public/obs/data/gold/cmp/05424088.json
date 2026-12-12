@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS EMPREGADOS NAS INDUSTRIAS QUIMICAS, FARMACEUTICAS E SIMILARES DA REGIAO METROPOLITANA DO RIO DE JANEIRO LTDA",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": "P1",
+ "porte_quartil": null,
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -205,7 +206,8 @@
    "202509": 419844.6,
    "202512": 382734.41,
    "202603": 315409.26,
-   "202606": 332422.15
+   "202606": 332422.15,
+   "202609": 310584.03
   },
   "captacoes": {
    "201503": 0.0,
@@ -309,7 +311,8 @@
    "202509": 133.271050640343,
    "202512": 125.932769335085,
    "202603": 105.80796854341601,
-   "202606": 108.486603829523
+   "202606": 108.486603829523,
+   "202609": 125.06519137632802
   },
   "patrimonio_referencia": {
    "202503": 1323672.21,
@@ -317,7 +320,8 @@
    "202509": 1120494.03,
    "202512": 1073187.21,
    "202603": 839693.89,
-   "202606": 813927.07
+   "202606": 813927.07,
+   "202609": 802475.11
   },
   "rwa": {
    "202503": 833133.89,
@@ -325,7 +329,8 @@
    "202509": 768266.11,
    "202512": 779693.44,
    "202603": 721705.49,
-   "202606": 678359.57
+   "202606": 678359.57,
+   "202609": 576535.15
   },
   "provisao_credito": {
    "202503": 23487.73,
@@ -333,7 +338,8 @@
    "202509": 18133.91,
    "202512": 24113.06,
    "202603": 10294.95,
-   "202606": 11347.13
+   "202606": 11347.13,
+   "202609": 5159.82
   },
   "roe_periodo": {
    "201503": 1.974873066192975,
@@ -389,7 +395,8 @@
    "202509": 5.410644795717272,
    "202512": 2.531389848119483,
    "202603": 1.9833533105527719,
-   "202606": 4.5270449035962255
+   "202606": 4.5270449035962255,
+   "202609": 1.2662466901469467
   },
   "ativos_problematicos_pct": {
    "202503": 5.472607328573035,
@@ -397,7 +404,8 @@
    "202509": 5.410644795717272,
    "202512": 2.531389848119483,
    "202603": 1.9833533105527719,
-   "202606": 4.5270449035962255
+   "202606": 4.5270449035962255,
+   "202609": 1.2662466901469467
   },
   "cobertura_pct": {
    "202503": 90.05617072834072,
@@ -405,7 +413,8 @@
    "202509": 79.82774483520643,
    "202512": 248.88331527068175,
    "202603": 164.56963911197505,
-   "202606": 75.40172371402561
+   "202606": 75.40172371402561,
+   "202609": 131.20098861868
   },
   "cart_ativo_pct": {
    "201503": 61.276494840105656,
@@ -461,61 +470,9 @@
    "202509": 3.2104974078504287,
    "202512": 2.0696519029997855,
    "202603": 2.415528320252868,
-   "202606": 1.6169018821399233
+   "202606": 1.6169018821399233,
+   "202609": 1.1148834664808747
   }
  },
- "gerado_em": "2026-12-11T02:51:24+00:00",
- "semelhantes": {
-  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
-  "lista": [
-   {
-    "cod": "05669150",
-    "nome": "FATORI SOCIEDADE DE CRÉDITO AO MICROEMPREENDEDOR E À EMPRESA DE PEQUENO PORTE LTDA.",
-    "sr": "S5",
-    "ativo_brl": 937845.12
-   },
-   {
-    "cod": "55841657",
-    "nome": "ÓPERA SOCIEDADE DE CRÉDITO DIRETO S.A.",
-    "sr": "S5",
-    "ativo_brl": 989697.01
-   },
-   {
-    "cod": "41146382",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS FUNCIONÁRIOS DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA LTDA. -  COOPERLEGIS",
-    "sr": "S5",
-    "ativo_brl": 1000794.14
-   },
-   {
-    "cod": "43561343",
-    "nome": "CRYSTAL BMC - INSTITUICAO DE PAGAMENTO LTDA.",
-    "sr": null,
-    "ativo_brl": 686955.03
-   },
-   {
-    "cod": "80202872",
-    "nome": "CORREPARTI CORRETORA DE CAMBIO LTDA",
-    "sr": "S5",
-    "ativo_brl": 1021515.45
-   },
-   {
-    "cod": "10280601",
-    "nome": "FIDUCIAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
-    "sr": "S5",
-    "ativo_brl": 1070394.39
-   },
-   {
-    "cod": "41349521",
-    "nome": "CF GROUP SOCIEDADE DE EMPRÉSTIMO ENTRE PESSOAS S.A.",
-    "sr": "S5",
-    "ativo_brl": 1073827.61
-   },
-   {
-    "cod": "00968834",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DA MOSAIC FERTILIZANTES DO BRASIL - COCRESGO LTDA.",
-    "sr": "S5",
-    "ativo_brl": 1079566.03
-   }
-  ]
- }
+ "gerado_em": "2026-12-12T02:56:53+00:00"
 }

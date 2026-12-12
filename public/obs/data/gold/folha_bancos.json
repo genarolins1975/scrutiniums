@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-11T02:51:06+00:00",
+ "gerado_em": "2026-12-12T02:56:31+00:00",
  "titulo": "Quem banca a folha dos servidores",
  "leiloes": [
   {
@@ -131,14 +131,14 @@
  },
  "pncp": {
   "disponivel": true,
-  "total_contratos_if": 330,
+  "total_contratos_if": 332,
   "total_editais": 1242,
   "backfill_completo": false,
   "ranking": [
    {
     "cnpj8": "00360305",
     "banco": "CAIXA ECONOMICA FEDERAL",
-    "contratos": 114,
+    "contratos": 115,
     "ufs": 20,
     "como_receita": 12
    },
@@ -211,6 +211,13 @@
     "contratos": 3,
     "ufs": 1,
     "como_receita": 1
+   },
+   {
+    "cnpj8": "81466286",
+    "banco": "COOPERATIVA DE CREDITO DE LIVRE ADMISSAO CAMPOS GERAIS - SICREDI C. GERAIS PR",
+    "contratos": 2,
+    "ufs": 2,
+    "como_receita": 0
    },
    {
     "cnpj8": "25606237",
@@ -288,13 +295,6 @@
     "contratos": 1,
     "ufs": 1,
     "como_receita": 1
-   },
-   {
-    "cnpj8": "81466286",
-    "banco": "COOPERATIVA DE CREDITO, POUPANCA E INVESTIMENTO CAMPOS GERAIS, GRANDE CURITIBA, VALE DO RIBEIRA E FORCA DOS VENTOS",
-    "contratos": 1,
-    "ufs": 1,
-    "como_receita": 0
    },
    {
     "cnpj8": "07512780",
@@ -551,6 +551,21 @@
   ],
   "recentes": [
    {
+    "controle": "01134808000124-2-000062/2026",
+    "ente": "MUNICIPIO DE ITAPACI",
+    "esfera": "Municipal",
+    "municipio": "Itapaci",
+    "uf": "GO",
+    "modalidade": "Dispensa",
+    "assinatura": "2026-12-11",
+    "vig_fim": "2031-12-11",
+    "valor": 950000.0,
+    "receita": false,
+    "banco": "CAIXA ECONOMICA FEDERAL",
+    "cnpj8": "00360305",
+    "url": "https://pncp.gov.br/contratos/01134808000124/2026/62"
+   },
+   {
     "controle": "83102764000115-2-001645/2026",
     "ente": "MUNICIPIO DE TIMBO",
     "esfera": "Municipal",
@@ -594,6 +609,21 @@
     "banco": "BANCO DO ESTADO DO RIO GRANDE DO SUL S.A",
     "cnpj8": "92702067",
     "url": "https://pncp.gov.br/contratos/88372883000101/2026/134"
+   },
+   {
+    "controle": "76175918000133-2-000001/2026",
+    "ente": "MUNICIPIO DE IVAI",
+    "esfera": "Municipal",
+    "municipio": "Ivaí",
+    "uf": "PR",
+    "modalidade": "Pregão - Eletrônico",
+    "assinatura": "2026-12-04",
+    "vig_fim": "2027-12-04",
+    "valor": 800333.0,
+    "receita": false,
+    "banco": "COOPERATIVA DE CREDITO DE LIVRE ADMISSAO CAMPOS GERAIS - SICREDI C. GERAIS PR",
+    "cnpj8": "81466286",
+    "url": "https://pncp.gov.br/contratos/76175918000133/2026/1"
    },
    {
     "controle": "94707684000100-2-000089/2026",
@@ -1119,36 +1149,6 @@
     "banco": "COOPERATIVA DE CREDITO, POUPANCA E INVESTIMENTO VALE DO PIQUIRI ABCD - SICREDI VALE DO PIQUIRI ABCD",
     "cnpj8": "81099491",
     "url": "https://pncp.gov.br/contratos/01612444000140/2026/105"
-   },
-   {
-    "controle": "18675975000185-2-000281/2026",
-    "ente": "MUNICIPIO DE CAMBUI",
-    "esfera": "Municipal",
-    "municipio": "Cambuí",
-    "uf": "MG",
-    "modalidade": "Inexigibilidade",
-    "assinatura": "2026-09-23",
-    "vig_fim": "2027-09-23",
-    "valor": 0.01,
-    "receita": true,
-    "banco": "COOPERATIVA DE CREDITO, POUPANCA E INVESTIMENTO CO",
-    "cnpj8": "87733770",
-    "url": "https://pncp.gov.br/contratos/18675975000185/2026/281"
-   },
-   {
-    "controle": "18194076000160-2-000125/2026",
-    "ente": "MUNICIPIO DE BOCAINA DE MINAS",
-    "esfera": "Municipal",
-    "municipio": "Bocaina de Minas",
-    "uf": "MG",
-    "modalidade": "Pregão - Eletrônico",
-    "assinatura": "2026-09-22",
-    "vig_fim": "2031-09-22",
-    "valor": 10000.0,
-    "receita": true,
-    "banco": "SICOOB CREDIVAR",
-    "cnpj8": "25798596",
-    "url": "https://pncp.gov.br/contratos/18194076000160/2026/125"
    }
   ],
   "editais_recentes": [

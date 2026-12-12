@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-11T02:51:06+00:00",
+ "gerado_em": "2026-12-12T02:56:31+00:00",
  "versao": 1,
  "disponivel": true,
  "titulo": "Indicadores operacionais",
@@ -364,15 +364,20 @@
       "mes": "2026-08",
       "agencias": 1239,
       "municipios": 731
+     },
+     {
+      "mes": "2026-09",
+      "agencias": 1220,
+      "municipios": 722
      }
     ],
     "atual": {
-     "mes": "2026-08",
-     "agencias": 1239,
-     "municipios": 731
+     "mes": "2026-09",
+     "agencias": 1220,
+     "municipios": 722
     },
-    "var_12m": -457,
-    "var_12m_pct": -26.9,
+    "var_12m": -430,
+    "var_12m_pct": -26.1,
     "fonte": "BCB/ESTBAN, agências processadas (soma nacional por CNPJ-raiz)",
     "nivel": "A",
     "status": "oficial",
@@ -735,15 +740,20 @@
       "mes": "2026-08",
       "agencias": 3930,
       "municipios": 2300
+     },
+     {
+      "mes": "2026-09",
+      "agencias": 3910,
+      "municipios": 2300
      }
     ],
     "atual": {
-     "mes": "2026-08",
-     "agencias": 3930,
+     "mes": "2026-09",
+     "agencias": 3910,
      "municipios": 2300
     },
-    "var_12m": -57,
-    "var_12m_pct": -1.4,
+    "var_12m": -77,
+    "var_12m_pct": -1.9,
     "fonte": "BCB/ESTBAN, agências processadas (soma nacional por CNPJ-raiz)",
     "nivel": "A",
     "status": "oficial",
@@ -1123,15 +1133,20 @@
       "mes": "2026-08",
       "agencias": 1953,
       "municipios": 1185
+     },
+     {
+      "mes": "2026-09",
+      "agencias": 1917,
+      "municipios": 1152
      }
     ],
     "atual": {
-     "mes": "2026-08",
-     "agencias": 1953,
-     "municipios": 1185
+     "mes": "2026-09",
+     "agencias": 1917,
+     "municipios": 1152
     },
-    "var_12m": -164,
-    "var_12m_pct": -7.7,
+    "var_12m": -187,
+    "var_12m_pct": -8.9,
     "fonte": "BCB/ESTBAN, agências processadas (soma nacional por CNPJ-raiz)",
     "nivel": "A",
     "status": "oficial",
@@ -1548,15 +1563,20 @@
       "mes": "2026-08",
       "agencias": 1161,
       "municipios": 565
+     },
+     {
+      "mes": "2026-09",
+      "agencias": 1089,
+      "municipios": 560
      }
     ],
     "atual": {
-     "mes": "2026-08",
-     "agencias": 1161,
-     "municipios": 565
+     "mes": "2026-09",
+     "agencias": 1089,
+     "municipios": 560
     },
-    "var_12m": -942,
-    "var_12m_pct": -44.8,
+    "var_12m": -913,
+    "var_12m_pct": -45.6,
     "fonte": "BCB/ESTBAN, agências processadas (soma nacional por CNPJ-raiz)",
     "nivel": "A",
     "status": "oficial",
@@ -2015,10 +2035,15 @@
       "mes": "2026-08",
       "agencias": 29,
       "municipios": 14
+     },
+     {
+      "mes": "2026-09",
+      "agencias": 29,
+      "municipios": 14
      }
     ],
     "atual": {
-     "mes": "2026-08",
+     "mes": "2026-09",
      "agencias": 29,
      "municipios": 14
     },
@@ -2376,15 +2401,20 @@
       "mes": "2026-08",
       "agencias": 13,
       "municipios": 13
+     },
+     {
+      "mes": "2026-09",
+      "agencias": 12,
+      "municipios": 12
      }
     ],
     "atual": {
-     "mes": "2026-08",
-     "agencias": 13,
-     "municipios": 13
+     "mes": "2026-09",
+     "agencias": 12,
+     "municipios": 12
     },
-    "var_12m": 1,
-    "var_12m_pct": 8.3,
+    "var_12m": 0,
+    "var_12m_pct": 0.0,
     "fonte": "BCB/ESTBAN, agências processadas (soma nacional por CNPJ-raiz)",
     "nivel": "A",
     "status": "oficial",
@@ -2790,15 +2820,20 @@
       "mes": "2026-08",
       "agencias": 506,
       "municipios": 362
+     },
+     {
+      "mes": "2026-09",
+      "agencias": 505,
+      "municipios": 362
      }
     ],
     "atual": {
-     "mes": "2026-08",
-     "agencias": 506,
+     "mes": "2026-09",
+     "agencias": 505,
      "municipios": 362
     },
-    "var_12m": -5,
-    "var_12m_pct": -1.0,
+    "var_12m": -6,
+    "var_12m_pct": -1.2,
     "fonte": "BCB/ESTBAN, agências processadas (soma nacional por CNPJ-raiz)",
     "nivel": "A",
     "status": "oficial",
@@ -3151,10 +3186,15 @@
       "mes": "2026-08",
       "agencias": 27,
       "municipios": 22
+     },
+     {
+      "mes": "2026-09",
+      "agencias": 27,
+      "municipios": 22
      }
     ],
     "atual": {
-     "mes": "2026-08",
+     "mes": "2026-09",
      "agencias": 27,
      "municipios": 22
     },
@@ -3576,15 +3616,20 @@
       "mes": "2026-08",
       "agencias": 3,
       "municipios": 3
+     },
+     {
+      "mes": "2026-09",
+      "agencias": 2,
+      "municipios": 2
      }
     ],
     "atual": {
-     "mes": "2026-08",
-     "agencias": 3,
-     "municipios": 3
+     "mes": "2026-09",
+     "agencias": 2,
+     "municipios": 2
     },
-    "var_12m": 1,
-    "var_12m_pct": 50.0,
+    "var_12m": 0,
+    "var_12m_pct": 0.0,
     "fonte": "BCB/ESTBAN, agências processadas (soma nacional por CNPJ-raiz)",
     "nivel": "A",
     "status": "oficial",
@@ -3937,15 +3982,20 @@
       "mes": "2026-08",
       "agencias": 115,
       "municipios": 106
+     },
+     {
+      "mes": "2026-09",
+      "agencias": 114,
+      "municipios": 105
      }
     ],
     "atual": {
-     "mes": "2026-08",
-     "agencias": 115,
-     "municipios": 106
+     "mes": "2026-09",
+     "agencias": 114,
+     "municipios": 105
     },
-    "var_12m": 1,
-    "var_12m_pct": 0.9,
+    "var_12m": 0,
+    "var_12m_pct": 0.0,
     "fonte": "BCB/ESTBAN, agências processadas (soma nacional por CNPJ-raiz)",
     "nivel": "A",
     "status": "oficial",
@@ -4298,15 +4348,20 @@
       "mes": "2026-08",
       "agencias": 301,
       "municipios": 277
+     },
+     {
+      "mes": "2026-09",
+      "agencias": 300,
+      "municipios": 276
      }
     ],
     "atual": {
-     "mes": "2026-08",
-     "agencias": 301,
-     "municipios": 277
+     "mes": "2026-09",
+     "agencias": 300,
+     "municipios": 276
     },
-    "var_12m": 1,
-    "var_12m_pct": 0.3,
+    "var_12m": 0,
+    "var_12m_pct": 0.0,
     "fonte": "BCB/ESTBAN, agências processadas (soma nacional por CNPJ-raiz)",
     "nivel": "A",
     "status": "oficial",
@@ -4664,15 +4719,20 @@
       "mes": "2026-08",
       "agencias": 86,
       "municipios": 60
+     },
+     {
+      "mes": "2026-09",
+      "agencias": 85,
+      "municipios": 59
      }
     ],
     "atual": {
-     "mes": "2026-08",
-     "agencias": 86,
-     "municipios": 60
+     "mes": "2026-09",
+     "agencias": 85,
+     "municipios": 59
     },
-    "var_12m": 1,
-    "var_12m_pct": 1.2,
+    "var_12m": 0,
+    "var_12m_pct": 0.0,
     "fonte": "BCB/ESTBAN, agências processadas (soma nacional por CNPJ-raiz)",
     "nivel": "A",
     "status": "oficial",
@@ -5068,15 +5128,20 @@
       "mes": "2026-08",
       "agencias": 3,
       "municipios": 2
+     },
+     {
+      "mes": "2026-09",
+      "agencias": 2,
+      "municipios": 1
      }
     ],
     "atual": {
-     "mes": "2026-08",
-     "agencias": 3,
-     "municipios": 2
+     "mes": "2026-09",
+     "agencias": 2,
+     "municipios": 1
     },
-    "var_12m": 1,
-    "var_12m_pct": 50.0,
+    "var_12m": 0,
+    "var_12m_pct": 0.0,
     "fonte": "BCB/ESTBAN, agências processadas (soma nacional por CNPJ-raiz)",
     "nivel": "A",
     "status": "oficial",
@@ -5439,10 +5504,15 @@
       "mes": "2026-08",
       "agencias": 0,
       "municipios": 0
+     },
+     {
+      "mes": "2026-09",
+      "agencias": 0,
+      "municipios": 0
      }
     ],
     "atual": {
-     "mes": "2026-08",
+     "mes": "2026-09",
      "agencias": 0,
      "municipios": 0
     },
@@ -5805,15 +5875,20 @@
       "mes": "2026-08",
       "agencias": 65,
       "municipios": 44
+     },
+     {
+      "mes": "2026-09",
+      "agencias": 64,
+      "municipios": 43
      }
     ],
     "atual": {
-     "mes": "2026-08",
-     "agencias": 65,
-     "municipios": 44
+     "mes": "2026-09",
+     "agencias": 64,
+     "municipios": 43
     },
-    "var_12m": 1,
-    "var_12m_pct": 1.6,
+    "var_12m": 0,
+    "var_12m_pct": 0.0,
     "fonte": "BCB/ESTBAN, agências processadas (soma nacional por CNPJ-raiz)",
     "nivel": "A",
     "status": "oficial",
@@ -6281,10 +6356,15 @@
       "mes": "2026-08",
       "agencias": 10,
       "municipios": 8
+     },
+     {
+      "mes": "2026-09",
+      "agencias": 10,
+      "municipios": 8
      }
     ],
     "atual": {
-     "mes": "2026-08",
+     "mes": "2026-09",
      "agencias": 10,
      "municipios": 8
     },
@@ -6759,15 +6839,20 @@
       "mes": "2026-08",
       "agencias": 165,
       "municipios": 145
+     },
+     {
+      "mes": "2026-09",
+      "agencias": 164,
+      "municipios": 144
      }
     ],
     "atual": {
-     "mes": "2026-08",
-     "agencias": 165,
-     "municipios": 145
+     "mes": "2026-09",
+     "agencias": 164,
+     "municipios": 144
     },
-    "var_12m": 1,
-    "var_12m_pct": 0.6,
+    "var_12m": 0,
+    "var_12m_pct": 0.0,
     "fonte": "BCB/ESTBAN, agências processadas (soma nacional por CNPJ-raiz)",
     "nivel": "A",
     "status": "oficial",
@@ -7125,10 +7210,15 @@
       "mes": "2026-08",
       "agencias": 53,
       "municipios": 48
+     },
+     {
+      "mes": "2026-09",
+      "agencias": 53,
+      "municipios": 48
      }
     ],
     "atual": {
-     "mes": "2026-08",
+     "mes": "2026-09",
      "agencias": 53,
      "municipios": 48
     },
@@ -7496,15 +7586,20 @@
       "mes": "2026-08",
       "agencias": 2,
       "municipios": 2
+     },
+     {
+      "mes": "2026-09",
+      "agencias": 1,
+      "municipios": 1
      }
     ],
     "atual": {
-     "mes": "2026-08",
-     "agencias": 2,
-     "municipios": 2
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     },
-    "var_12m": 1,
-    "var_12m_pct": 100.0,
+    "var_12m": 0,
+    "var_12m_pct": 0.0,
     "fonte": "BCB/ESTBAN, agências processadas (soma nacional por CNPJ-raiz)",
     "nivel": "A",
     "status": "oficial",
@@ -8083,15 +8178,20 @@
       "mes": "2026-08",
       "agencias": 2,
       "municipios": 2
+     },
+     {
+      "mes": "2026-09",
+      "agencias": 1,
+      "municipios": 1
      }
     ],
     "atual": {
-     "mes": "2026-08",
-     "agencias": 2,
-     "municipios": 2
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     },
-    "var_12m": 1,
-    "var_12m_pct": 100.0,
+    "var_12m": 0,
+    "var_12m_pct": 0.0,
     "fonte": "BCB/ESTBAN, agências processadas (soma nacional por CNPJ-raiz)",
     "nivel": "A",
     "status": "oficial",
@@ -8439,15 +8539,20 @@
       "mes": "2026-08",
       "agencias": 2,
       "municipios": 2
+     },
+     {
+      "mes": "2026-09",
+      "agencias": 1,
+      "municipios": 1
      }
     ],
     "atual": {
-     "mes": "2026-08",
-     "agencias": 2,
-     "municipios": 2
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     },
-    "var_12m": 1,
-    "var_12m_pct": 100.0,
+    "var_12m": 0,
+    "var_12m_pct": 0.0,
     "fonte": "BCB/ESTBAN, agências processadas (soma nacional por CNPJ-raiz)",
     "nivel": "A",
     "status": "oficial",
@@ -8774,15 +8879,20 @@
       "mes": "2026-08",
       "agencias": 2984,
       "municipios": 1630
+     },
+     {
+      "mes": "2026-09",
+      "agencias": 2984,
+      "municipios": 1630
      }
     ],
     "atual": {
-     "mes": "2026-08",
+     "mes": "2026-09",
      "agencias": 2984,
      "municipios": 1630
     },
-    "var_12m": -261,
-    "var_12m_pct": -8.0,
+    "var_12m": -223,
+    "var_12m_pct": -7.0,
     "fonte": "BCB/ESTBAN, agências processadas (soma nacional por CNPJ-raiz)",
     "nivel": "A",
     "status": "oficial",
@@ -9110,10 +9220,15 @@
       "mes": "2026-08",
       "agencias": 129,
       "municipios": 55
+     },
+     {
+      "mes": "2026-09",
+      "agencias": 129,
+      "municipios": 55
      }
     ],
     "atual": {
-     "mes": "2026-08",
+     "mes": "2026-09",
      "agencias": 129,
      "municipios": 55
     },
@@ -9473,6 +9588,12 @@
      "agencias": 13077,
      "municipios": 2907,
      "bancos": 109
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 12837,
+     "municipios": 2900,
+     "bancos": 109
     }
    ],
    "nota": "Soma de agências processadas de todos os bancos no ESTBAN e contagem de municípios com ao menos uma agência (código de município do próprio ESTBAN)."
@@ -9481,11 +9602,11 @@
  "rede_por_cnpj8": {
   "00000000": {
    "nome": "BCO DO BRASIL S.A.",
-   "mes": "2026-08",
-   "agencias": 3930,
+   "mes": "2026-09",
+   "agencias": 3910,
    "municipios": 2300,
-   "var_12m": -57,
-   "var_12m_pct": -1.4,
+   "var_12m": -77,
+   "var_12m_pct": -1.9,
    "serie": [
     {
      "mes": "2022-11",
@@ -9716,16 +9837,21 @@
      "mes": "2026-08",
      "agencias": 3930,
      "municipios": 2300
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 3910,
+     "municipios": 2300
     }
    ]
   },
   "00360305": {
    "nome": "CAIXA ECONOMICA FEDERAL",
-   "mes": "2026-08",
+   "mes": "2026-09",
    "agencias": 2984,
    "municipios": 1630,
-   "var_12m": -261,
-   "var_12m_pct": -8.0,
+   "var_12m": -223,
+   "var_12m_pct": -7.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -9956,16 +10082,21 @@
      "mes": "2026-08",
      "agencias": 2984,
      "municipios": 1630
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 2984,
+     "municipios": 1630
     }
    ]
   },
   "00416968": {
    "nome": "BANCO INTER",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -10196,16 +10327,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "00517645": {
    "nome": "BCO RIBEIRAO PRETO S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -10436,16 +10572,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "00556603": {
    "nome": "BANCO BARI S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -10676,16 +10817,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "00795423": {
    "nome": "BANCO SEMEAR",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -10916,16 +11062,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "00997185": {
    "nome": "BCO B3 S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -11156,12 +11307,17 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "01023570": {
    "nome": "BCO RABOBANK INTL BRASIL S.A.",
-   "mes": "2026-08",
+   "mes": "2026-09",
    "agencias": 19,
    "municipios": 18,
    "var_12m": 1,
@@ -11396,16 +11552,21 @@
      "mes": "2026-08",
      "agencias": 19,
      "municipios": 18
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 19,
+     "municipios": 18
     }
    ]
   },
   "01181521": {
    "nome": "BANCO COOPERATIVO SICREDI",
-   "mes": "2026-08",
-   "agencias": 6,
-   "municipios": 5,
-   "var_12m": 1,
-   "var_12m_pct": 20.0,
+   "mes": "2026-09",
+   "agencias": 5,
+   "municipios": 4,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -11636,16 +11797,21 @@
      "mes": "2026-08",
      "agencias": 6,
      "municipios": 5
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 5,
+     "municipios": 4
     }
    ]
   },
   "01522368": {
    "nome": "BCO BNP PARIBAS BRASIL S A",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -11876,16 +12042,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "01852137": {
    "nome": "BCO BRASILEIRO DE CRÉDITO S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -12116,16 +12287,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "01858774": {
    "nome": "BCO BV S.A.",
-   "mes": "2026-08",
-   "agencias": 3,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 50.0,
+   "mes": "2026-09",
+   "agencias": 2,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -12356,12 +12532,17 @@
      "mes": "2026-08",
      "agencias": 3,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 2,
+     "municipios": 1
     }
    ]
   },
   "02038232": {
    "nome": "BANCO SICOOB S.A.",
-   "mes": "2026-08",
+   "mes": "2026-09",
    "agencias": 5,
    "municipios": 4,
    "var_12m": 1,
@@ -12596,16 +12777,21 @@
      "mes": "2026-08",
      "agencias": 5,
      "municipios": 4
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 5,
+     "municipios": 4
     }
    ]
   },
   "02318507": {
    "nome": "BCO KEB HANA DO BRASIL S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -12836,16 +13022,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "02801938": {
    "nome": "BCO MORGAN STANLEY S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -13076,16 +13267,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "03017677": {
    "nome": "BCO. J.SAFRA S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -13316,12 +13512,17 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "03323840": {
    "nome": "BCO ALFA S.A.",
-   "mes": "2026-08",
+   "mes": "2026-09",
    "agencias": 10,
    "municipios": 8,
    "var_12m": 1,
@@ -13556,16 +13757,21 @@
      "mes": "2026-08",
      "agencias": 10,
      "municipios": 8
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 10,
+     "municipios": 8
     }
    ]
   },
   "03532415": {
    "nome": "BANCO ABN AMRO CLEARING S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -13796,16 +14002,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "03609817": {
    "nome": "BCO CARGILL S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -14036,16 +14247,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "04184779": {
    "nome": "BANCO BRADESCARD",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -14276,16 +14492,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "04866275": {
    "nome": "BANCO INBURSA",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -14516,16 +14737,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "04902979": {
    "nome": "BCO DA AMAZONIA S.A.",
-   "mes": "2026-08",
-   "agencias": 115,
-   "municipios": 106,
-   "var_12m": 1,
-   "var_12m_pct": 0.9,
+   "mes": "2026-09",
+   "agencias": 114,
+   "municipios": 105,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -14756,16 +14982,21 @@
      "mes": "2026-08",
      "agencias": 115,
      "municipios": 106
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 114,
+     "municipios": 105
     }
    ]
   },
   "04913711": {
    "nome": "BCO DO EST. DO PA S.A.",
-   "mes": "2026-08",
-   "agencias": 165,
-   "municipios": 145,
-   "var_12m": 1,
-   "var_12m_pct": 0.6,
+   "mes": "2026-09",
+   "agencias": 164,
+   "municipios": 144,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -14996,259 +15227,269 @@
      "mes": "2026-08",
      "agencias": 165,
      "municipios": 145
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 164,
+     "municipios": 144
     }
    ]
   },
   "06271464": {
    "nome": "BCO BBI S.A.",
-   "mes": "2026-08",
-   "agencias": 5,
-   "municipios": 4,
-   "var_12m": 1,
-   "var_12m_pct": 25.0,
-   "serie": [
-    {
-     "mes": "2022-11",
-     "agencias": 3,
-     "municipios": 2
-    },
-    {
-     "mes": "2022-12",
-     "agencias": 3,
-     "municipios": 2
-    },
-    {
-     "mes": "2023-01",
-     "agencias": 3,
-     "municipios": 2
-    },
-    {
-     "mes": "2023-02",
-     "agencias": 3,
-     "municipios": 2
-    },
-    {
-     "mes": "2023-03",
-     "agencias": 3,
-     "municipios": 2
-    },
-    {
-     "mes": "2023-04",
-     "agencias": 3,
-     "municipios": 2
-    },
-    {
-     "mes": "2023-05",
-     "agencias": 3,
-     "municipios": 2
-    },
-    {
-     "mes": "2023-06",
-     "agencias": 3,
-     "municipios": 2
-    },
-    {
-     "mes": "2023-07",
-     "agencias": 3,
-     "municipios": 2
-    },
-    {
-     "mes": "2023-08",
-     "agencias": 3,
-     "municipios": 2
-    },
-    {
-     "mes": "2023-09",
-     "agencias": 3,
-     "municipios": 2
-    },
-    {
-     "mes": "2023-10",
-     "agencias": 3,
-     "municipios": 2
-    },
-    {
-     "mes": "2023-11",
-     "agencias": 3,
-     "municipios": 2
-    },
-    {
-     "mes": "2023-12",
-     "agencias": 3,
-     "municipios": 2
-    },
-    {
-     "mes": "2024-01",
-     "agencias": 3,
-     "municipios": 2
-    },
-    {
-     "mes": "2024-02",
-     "agencias": 3,
-     "municipios": 2
-    },
-    {
-     "mes": "2024-03",
-     "agencias": 3,
-     "municipios": 2
-    },
-    {
-     "mes": "2024-04",
-     "agencias": 3,
-     "municipios": 2
-    },
-    {
-     "mes": "2024-05",
-     "agencias": 3,
-     "municipios": 2
-    },
-    {
-     "mes": "2024-06",
-     "agencias": 3,
-     "municipios": 2
-    },
-    {
-     "mes": "2024-07",
-     "agencias": 3,
-     "municipios": 2
-    },
-    {
-     "mes": "2024-08",
-     "agencias": 3,
-     "municipios": 2
-    },
-    {
-     "mes": "2024-09",
-     "agencias": 3,
-     "municipios": 2
-    },
-    {
-     "mes": "2024-10",
-     "agencias": 3,
-     "municipios": 2
-    },
-    {
-     "mes": "2024-11",
-     "agencias": 3,
-     "municipios": 2
-    },
-    {
-     "mes": "2024-12",
-     "agencias": 3,
-     "municipios": 2
-    },
-    {
-     "mes": "2025-01",
-     "agencias": 4,
-     "municipios": 3
-    },
-    {
-     "mes": "2025-02",
-     "agencias": 4,
-     "municipios": 3
-    },
-    {
-     "mes": "2025-03",
-     "agencias": 4,
-     "municipios": 3
-    },
-    {
-     "mes": "2025-04",
-     "agencias": 4,
-     "municipios": 3
-    },
-    {
-     "mes": "2025-05",
-     "agencias": 4,
-     "municipios": 3
-    },
-    {
-     "mes": "2025-06",
-     "agencias": 4,
-     "municipios": 3
-    },
-    {
-     "mes": "2025-07",
-     "agencias": 4,
-     "municipios": 3
-    },
-    {
-     "mes": "2025-08",
-     "agencias": 4,
-     "municipios": 3
-    },
-    {
-     "mes": "2025-09",
-     "agencias": 4,
-     "municipios": 3
-    },
-    {
-     "mes": "2025-10",
-     "agencias": 4,
-     "municipios": 3
-    },
-    {
-     "mes": "2025-11",
-     "agencias": 4,
-     "municipios": 3
-    },
-    {
-     "mes": "2025-12",
-     "agencias": 4,
-     "municipios": 3
-    },
-    {
-     "mes": "2026-01",
-     "agencias": 4,
-     "municipios": 3
-    },
-    {
-     "mes": "2026-02",
-     "agencias": 4,
-     "municipios": 3
-    },
-    {
-     "mes": "2026-03",
-     "agencias": 4,
-     "municipios": 3
-    },
-    {
-     "mes": "2026-04",
-     "agencias": 5,
-     "municipios": 4
-    },
-    {
-     "mes": "2026-05",
-     "agencias": 5,
-     "municipios": 4
-    },
-    {
-     "mes": "2026-06",
-     "agencias": 5,
-     "municipios": 4
-    },
-    {
-     "mes": "2026-07",
-     "agencias": 5,
-     "municipios": 4
-    },
-    {
-     "mes": "2026-08",
-     "agencias": 5,
-     "municipios": 4
-    }
-   ]
-  },
-  "07207996": {
-   "nome": "BCO BRADESCO FINANC. S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
+   "mes": "2026-09",
+   "agencias": 4,
+   "municipios": 3,
    "var_12m": 0,
    "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2022-12",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2023-01",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2023-02",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2023-03",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2023-04",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2023-05",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2023-06",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2023-07",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2023-08",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2023-09",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2023-10",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2023-11",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2023-12",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2024-01",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2024-02",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2024-03",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2024-04",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2024-05",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2024-06",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2024-07",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2024-08",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2024-09",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2024-10",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2024-11",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2024-12",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2025-01",
+     "agencias": 4,
+     "municipios": 3
+    },
+    {
+     "mes": "2025-02",
+     "agencias": 4,
+     "municipios": 3
+    },
+    {
+     "mes": "2025-03",
+     "agencias": 4,
+     "municipios": 3
+    },
+    {
+     "mes": "2025-04",
+     "agencias": 4,
+     "municipios": 3
+    },
+    {
+     "mes": "2025-05",
+     "agencias": 4,
+     "municipios": 3
+    },
+    {
+     "mes": "2025-06",
+     "agencias": 4,
+     "municipios": 3
+    },
+    {
+     "mes": "2025-07",
+     "agencias": 4,
+     "municipios": 3
+    },
+    {
+     "mes": "2025-08",
+     "agencias": 4,
+     "municipios": 3
+    },
+    {
+     "mes": "2025-09",
+     "agencias": 4,
+     "municipios": 3
+    },
+    {
+     "mes": "2025-10",
+     "agencias": 4,
+     "municipios": 3
+    },
+    {
+     "mes": "2025-11",
+     "agencias": 4,
+     "municipios": 3
+    },
+    {
+     "mes": "2025-12",
+     "agencias": 4,
+     "municipios": 3
+    },
+    {
+     "mes": "2026-01",
+     "agencias": 4,
+     "municipios": 3
+    },
+    {
+     "mes": "2026-02",
+     "agencias": 4,
+     "municipios": 3
+    },
+    {
+     "mes": "2026-03",
+     "agencias": 4,
+     "municipios": 3
+    },
+    {
+     "mes": "2026-04",
+     "agencias": 5,
+     "municipios": 4
+    },
+    {
+     "mes": "2026-05",
+     "agencias": 5,
+     "municipios": 4
+    },
+    {
+     "mes": "2026-06",
+     "agencias": 5,
+     "municipios": 4
+    },
+    {
+     "mes": "2026-07",
+     "agencias": 5,
+     "municipios": 4
+    },
+    {
+     "mes": "2026-08",
+     "agencias": 5,
+     "municipios": 4
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 4,
+     "municipios": 3
+    }
+   ]
+  },
+  "07207996": {
+   "nome": "BCO BRADESCO FINANC. S.A.",
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": -1,
+   "var_12m_pct": -50.0,
+   "serie": [
+    {
+     "mes": "2022-11",
      "agencias": 2,
      "municipios": 2
     },
@@ -15476,16 +15717,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "07237373": {
    "nome": "BCO DO NORDESTE DO BRASIL S.A.",
-   "mes": "2026-08",
-   "agencias": 301,
-   "municipios": 277,
-   "var_12m": 1,
-   "var_12m_pct": 0.3,
+   "mes": "2026-09",
+   "agencias": 300,
+   "municipios": 276,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -15716,12 +15962,17 @@
      "mes": "2026-08",
      "agencias": 301,
      "municipios": 277
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 300,
+     "municipios": 276
     }
    ]
   },
   "07450604": {
    "nome": "BOC BRASIL",
-   "mes": "2026-08",
+   "mes": "2026-09",
    "agencias": 8,
    "municipios": 7,
    "var_12m": 0,
@@ -15956,16 +16207,21 @@
      "mes": "2026-08",
      "agencias": 8,
      "municipios": 7
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 8,
+     "municipios": 7
     }
    ]
   },
   "07656500": {
    "nome": "BCO KDB BRASIL S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -16196,16 +16452,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "07679404": {
    "nome": "BANCO TOPÁZIO S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -16436,16 +16697,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "09274232": {
    "nome": "STATE STREET BR S.A. BCO COMERCIAL",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -16676,16 +16942,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "09516419": {
    "nome": "PICPAY BANK - BANCO MÚLTIPLO S.A",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -16916,16 +17187,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "10264663": {
    "nome": "BANCOSEGURO S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -17156,16 +17432,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "10371492": {
    "nome": "BCO YAMAHA MOTOR S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2023-08",
@@ -17351,256 +17632,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
-    }
-   ]
-  },
-  "10664513": {
-   "nome": "BCO AGIBANK S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
-   "serie": [
+    },
     {
-     "mes": "2022-11",
+     "mes": "2026-09",
      "agencias": 1,
      "municipios": 1
-    },
-    {
-     "mes": "2022-12",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2023-01",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2023-02",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2023-03",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2023-04",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2023-05",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2023-06",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2023-07",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2023-08",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2023-09",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2023-10",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2023-11",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2023-12",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2024-01",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2024-02",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2024-03",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2024-04",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2024-05",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2024-06",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2024-07",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2024-08",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2024-09",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2024-10",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2024-11",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2024-12",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2025-01",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2025-02",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2025-03",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2025-04",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2025-05",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2025-06",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2025-07",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2025-08",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2025-09",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2025-10",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2025-11",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2025-12",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2026-01",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2026-02",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2026-03",
-     "agencias": 1,
-     "municipios": 1
-    },
-    {
-     "mes": "2026-04",
-     "agencias": 2,
-     "municipios": 2
-    },
-    {
-     "mes": "2026-05",
-     "agencias": 2,
-     "municipios": 2
-    },
-    {
-     "mes": "2026-06",
-     "agencias": 2,
-     "municipios": 2
-    },
-    {
-     "mes": "2026-07",
-     "agencias": 2,
-     "municipios": 2
-    },
-    {
-     "mes": "2026-08",
-     "agencias": 2,
-     "municipios": 2
     }
    ]
   },
   "10690848": {
    "nome": "BCO DA CHINA BRASIL S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -17831,16 +17877,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "10866788": {
    "nome": "BCO BANDEPE S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -18071,16 +18122,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "11703662": {
    "nome": "BANCO TRAVELEX S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2025-06",
@@ -18156,16 +18212,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "11758741": {
    "nome": "BANCO FINAXIS",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -18396,16 +18457,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "11970623": {
    "nome": "BCO SENFF S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -18636,16 +18702,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "13009717": {
    "nome": "BCO DO EST. DE SE S.A.",
-   "mes": "2026-08",
-   "agencias": 65,
-   "municipios": 44,
-   "var_12m": 1,
-   "var_12m_pct": 1.6,
+   "mes": "2026-09",
+   "agencias": 64,
+   "municipios": 43,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -18876,16 +18947,21 @@
      "mes": "2026-08",
      "agencias": 65,
      "municipios": 44
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 64,
+     "municipios": 43
     }
    ]
   },
   "13720915": {
    "nome": "BCO WESTERN UNION",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -19116,16 +19192,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "14388334": {
    "nome": "PARANA BCO S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -19356,16 +19437,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "15114366": {
    "nome": "BCO BOCOM BBM S.A.",
-   "mes": "2026-08",
-   "agencias": 4,
-   "municipios": 4,
-   "var_12m": 1,
-   "var_12m_pct": 33.3,
+   "mes": "2026-09",
+   "agencias": 3,
+   "municipios": 3,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -19596,16 +19682,21 @@
      "mes": "2026-08",
      "agencias": 4,
      "municipios": 4
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 3,
+     "municipios": 3
     }
    ]
   },
   "15357060": {
    "nome": "BCO WOORI BANK DO BRASIL S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -19836,16 +19927,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "17184037": {
    "nome": "BCO MERCANTIL DO BRASIL S.A.",
-   "mes": "2026-08",
-   "agencias": 3,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 50.0,
+   "mes": "2026-09",
+   "agencias": 2,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -20076,16 +20172,21 @@
      "mes": "2026-08",
      "agencias": 3,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 2,
+     "municipios": 1
     }
    ]
   },
   "17351180": {
    "nome": "BCO TRIANGULO S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -20316,16 +20417,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "17453575": {
    "nome": "ICBC DO BRASIL BM S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -20556,16 +20662,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "28127603": {
    "nome": "BCO BANESTES S.A.",
-   "mes": "2026-08",
-   "agencias": 86,
-   "municipios": 60,
-   "var_12m": 1,
-   "var_12m_pct": 1.2,
+   "mes": "2026-09",
+   "agencias": 85,
+   "municipios": 59,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -20796,16 +20907,21 @@
      "mes": "2026-08",
      "agencias": 86,
      "municipios": 60
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 85,
+     "municipios": 59
     }
    ]
   },
   "28195667": {
    "nome": "BCO ABC BRASIL S.A.",
-   "mes": "2026-08",
-   "agencias": 13,
-   "municipios": 13,
-   "var_12m": 1,
-   "var_12m_pct": 8.3,
+   "mes": "2026-09",
+   "agencias": 12,
+   "municipios": 12,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -21036,14 +21152,19 @@
      "mes": "2026-08",
      "agencias": 13,
      "municipios": 13
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 12,
+     "municipios": 12
     }
    ]
   },
   "28811341": {
    "nome": "BCO STONEX S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
    "var_12m": null,
    "var_12m_pct": null,
    "serie": [
@@ -21081,16 +21202,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "29030467": {
    "nome": "SCOTIABANK BRASIL",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -21321,12 +21447,17 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "30306294": {
    "nome": "BANCO BTG PACTUAL S.A.",
-   "mes": "2026-08",
+   "mes": "2026-09",
    "agencias": 29,
    "municipios": 14,
    "var_12m": 4,
@@ -21561,16 +21692,21 @@
      "mes": "2026-08",
      "agencias": 29,
      "municipios": 14
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 29,
+     "municipios": 14
     }
    ]
   },
   "31597552": {
    "nome": "BCO CLASSICO S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -21801,16 +21937,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "31872495": {
    "nome": "BCO C6 S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -22041,16 +22182,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "31880826": {
    "nome": "BCO GUANABARA S.A.",
-   "mes": "2026-08",
-   "agencias": 3,
-   "municipios": 3,
-   "var_12m": 1,
-   "var_12m_pct": 50.0,
+   "mes": "2026-09",
+   "agencias": 2,
+   "municipios": 2,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -22281,16 +22427,21 @@
      "mes": "2026-08",
      "agencias": 3,
      "municipios": 3
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 2,
+     "municipios": 2
     }
    ]
   },
   "31895683": {
    "nome": "BCO INDUSTRIAL DO BRASIL S.A.",
-   "mes": "2026-08",
-   "agencias": 11,
-   "municipios": 11,
-   "var_12m": 2,
-   "var_12m_pct": 22.2,
+   "mes": "2026-09",
+   "agencias": 10,
+   "municipios": 10,
+   "var_12m": 1,
+   "var_12m_pct": 11.1,
    "serie": [
     {
      "mes": "2022-11",
@@ -22521,16 +22672,21 @@
      "mes": "2026-08",
      "agencias": 11,
      "municipios": 11
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 10,
+     "municipios": 10
     }
    ]
   },
   "32062580": {
    "nome": "BCO UBS BRASIL",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -22761,16 +22917,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "33042151": {
    "nome": "BCO LA NACION ARGENTINA",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -23001,16 +23162,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "33042953": {
    "nome": "CITIBANK N.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -23241,16 +23407,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "33132044": {
    "nome": "BCO CEDULA S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -23481,16 +23652,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "33147315": {
    "nome": "BCO BRADESCO BERJ S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -23721,16 +23897,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "33172537": {
    "nome": "BCO J.P. MORGAN S.A.",
-   "mes": "2026-08",
-   "agencias": 3,
-   "municipios": 3,
-   "var_12m": 1,
-   "var_12m_pct": 50.0,
+   "mes": "2026-09",
+   "agencias": 2,
+   "municipios": 2,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -23961,16 +24142,21 @@
      "mes": "2026-08",
      "agencias": 3,
      "municipios": 3
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 2,
+     "municipios": 2
     }
    ]
   },
   "33264668": {
    "nome": "BCO XP S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -24201,16 +24387,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "33466988": {
    "nome": "BCO CAIXA GERAL BRASIL S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -24441,12 +24632,17 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "33479023": {
    "nome": "BCO CITIBANK S.A.",
-   "mes": "2026-08",
+   "mes": "2026-09",
    "agencias": 44,
    "municipios": 22,
    "var_12m": -2,
@@ -24681,16 +24877,21 @@
      "mes": "2026-08",
      "agencias": 44,
      "municipios": 22
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 44,
+     "municipios": 22
     }
    ]
   },
   "33644196": {
    "nome": "BCO FATOR S.A.",
-   "mes": "2026-08",
-   "agencias": 3,
-   "municipios": 3,
-   "var_12m": 1,
-   "var_12m_pct": 50.0,
+   "mes": "2026-09",
+   "agencias": 2,
+   "municipios": 2,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -24921,16 +25122,21 @@
      "mes": "2026-08",
      "agencias": 3,
      "municipios": 3
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 2,
+     "municipios": 2
     }
    ]
   },
   "42272526": {
    "nome": "BNY MELLON BCO S.A.",
-   "mes": "2026-08",
-   "agencias": 3,
-   "municipios": 3,
-   "var_12m": 1,
-   "var_12m_pct": 50.0,
+   "mes": "2026-09",
+   "agencias": 2,
+   "municipios": 2,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -25161,16 +25367,21 @@
      "mes": "2026-08",
      "agencias": 3,
      "municipios": 3
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 2,
+     "municipios": 2
     }
    ]
   },
   "44189447": {
    "nome": "BCO LA PROVINCIA B AIRES BCE",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -25401,16 +25612,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "45246410": {
    "nome": "BANCO GENIAL",
-   "mes": "2026-08",
-   "agencias": 3,
-   "municipios": 3,
-   "var_12m": 1,
-   "var_12m_pct": 50.0,
+   "mes": "2026-09",
+   "agencias": 2,
+   "municipios": 2,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -25641,16 +25857,21 @@
      "mes": "2026-08",
      "agencias": 3,
      "municipios": 3
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 2,
+     "municipios": 2
     }
    ]
   },
   "46518205": {
    "nome": "JPMORGAN CHASE BANK",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -25881,14 +26102,19 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "48795256": {
    "nome": "BCO ANDBANK S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
    "var_12m": null,
    "var_12m_pct": null,
    "serie": [
@@ -25901,16 +26127,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "50585090": {
    "nome": "BANCO BMG CONSIGNADO S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -26141,16 +26372,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "53518684": {
    "nome": "BCO HSBC S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -26381,16 +26617,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "54403563": {
    "nome": "BCO ARBI S.A.",
-   "mes": "2026-08",
-   "agencias": 5,
-   "municipios": 4,
-   "var_12m": 1,
-   "var_12m_pct": 25.0,
+   "mes": "2026-09",
+   "agencias": 4,
+   "municipios": 3,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -26621,16 +26862,21 @@
      "mes": "2026-08",
      "agencias": 5,
      "municipios": 4
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 4,
+     "municipios": 3
     }
    ]
   },
   "55230916": {
    "nome": "INTESA SANPAOLO BRASIL S.A. BM",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -26861,12 +27107,17 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "58160789": {
    "nome": "BCO SAFRA S.A.",
-   "mes": "2026-08",
+   "mes": "2026-09",
    "agencias": 129,
    "municipios": 55,
    "var_12m": 3,
@@ -27101,16 +27352,21 @@
      "mes": "2026-08",
      "agencias": 129,
      "municipios": 55
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 129,
+     "municipios": 55
     }
    ]
   },
   "58616418": {
    "nome": "BCO FIBRA S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -27341,16 +27597,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "59118133": {
    "nome": "BCO LUSO BRASILEIRO S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -27581,16 +27842,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "59285411": {
    "nome": "BANCO PAN",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -27821,16 +28087,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "59588111": {
    "nome": "BCO VOTORANTIM S.A.",
-   "mes": "2026-08",
-   "agencias": 4,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 33.3,
+   "mes": "2026-09",
+   "agencias": 3,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -28061,16 +28332,21 @@
      "mes": "2026-08",
      "agencias": 4,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 3,
+     "municipios": 1
     }
    ]
   },
   "60394079": {
    "nome": "BCO ITAUBANK S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -28301,16 +28577,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "60498557": {
    "nome": "BCO MUFG BRASIL S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -28541,16 +28822,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "60518222": {
    "nome": "BCO SUMITOMO MITSUI BRASIL S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -28781,16 +29067,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "60701190": {
    "nome": "ITAÚ UNIBANCO S.A.",
-   "mes": "2026-08",
-   "agencias": 1239,
-   "municipios": 731,
-   "var_12m": -457,
-   "var_12m_pct": -26.9,
+   "mes": "2026-09",
+   "agencias": 1220,
+   "municipios": 722,
+   "var_12m": -430,
+   "var_12m_pct": -26.1,
    "serie": [
     {
      "mes": "2022-11",
@@ -29021,16 +29312,21 @@
      "mes": "2026-08",
      "agencias": 1239,
      "municipios": 731
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1220,
+     "municipios": 722
     }
    ]
   },
   "60746948": {
    "nome": "BCO BRADESCO S.A.",
-   "mes": "2026-08",
-   "agencias": 1953,
-   "municipios": 1185,
-   "var_12m": -164,
-   "var_12m_pct": -7.7,
+   "mes": "2026-09",
+   "agencias": 1917,
+   "municipios": 1152,
+   "var_12m": -187,
+   "var_12m_pct": -8.9,
    "serie": [
     {
      "mes": "2022-11",
@@ -29261,16 +29557,21 @@
      "mes": "2026-08",
      "agencias": 1953,
      "municipios": 1185
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1917,
+     "municipios": 1152
     }
    ]
   },
   "60850229": {
    "nome": "OMNI BANCO S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -29501,16 +29802,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "60889128": {
    "nome": "BCO SOFISA S.A.",
-   "mes": "2026-08",
-   "agencias": 24,
-   "municipios": 24,
-   "var_12m": 2,
-   "var_12m_pct": 9.1,
+   "mes": "2026-09",
+   "agencias": 23,
+   "municipios": 23,
+   "var_12m": 1,
+   "var_12m_pct": 4.5,
    "serie": [
     {
      "mes": "2022-11",
@@ -29741,16 +30047,21 @@
      "mes": "2026-08",
      "agencias": 24,
      "municipios": 24
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 23,
+     "municipios": 23
     }
    ]
   },
   "61033106": {
    "nome": "BCO CREFISA S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -29981,16 +30292,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "61088183": {
    "nome": "BCO MIZUHO S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -30221,16 +30537,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "61182408": {
    "nome": "BANCO INVESTCRED UNIBANCO S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -30461,12 +30782,17 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "61186680": {
    "nome": "BCO BMG S.A.",
-   "mes": "2026-08",
+   "mes": "2026-09",
    "agencias": 27,
    "municipios": 22,
    "var_12m": 1,
@@ -30701,16 +31027,21 @@
      "mes": "2026-08",
      "agencias": 27,
      "municipios": 22
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 27,
+     "municipios": 22
     }
    ]
   },
   "61348538": {
    "nome": "BCO C6 CONSIG",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -30941,16 +31272,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "61533584": {
    "nome": "BCO SOCIETE GENERALE BRASIL",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -31181,16 +31517,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "61820817": {
    "nome": "BCO PAULISTA S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -31421,16 +31762,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "62073200": {
    "nome": "BOFA MERRILL LYNCH BM S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -31661,16 +32007,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "62144175": {
    "nome": "BCO PINE S.A.",
-   "mes": "2026-08",
-   "agencias": 3,
-   "municipios": 3,
-   "var_12m": 1,
-   "var_12m_pct": 50.0,
+   "mes": "2026-09",
+   "agencias": 2,
+   "municipios": 2,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -31901,12 +32252,17 @@
      "mes": "2026-08",
      "agencias": 3,
      "municipios": 3
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 2,
+     "municipios": 2
     }
    ]
   },
   "62232889": {
    "nome": "BCO DAYCOVAL S.A",
-   "mes": "2026-08",
+   "mes": "2026-09",
    "agencias": 53,
    "municipios": 48,
    "var_12m": 0,
@@ -32141,16 +32497,21 @@
      "mes": "2026-08",
      "agencias": 53,
      "municipios": 48
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 53,
+     "municipios": 48
     }
    ]
   },
   "62331228": {
    "nome": "DEUTSCHE BANK S.A.BCO ALEMAO",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -32381,16 +32742,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "62421979": {
    "nome": "BANCO BMG SOLUÇÕES FINANCEIRAS S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -32621,12 +32987,17 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "68900810": {
    "nome": "BCO RENDIMENTO S.A.",
-   "mes": "2026-08",
+   "mes": "2026-09",
    "agencias": 7,
    "municipios": 6,
    "var_12m": 0,
@@ -32861,16 +33232,21 @@
      "mes": "2026-08",
      "agencias": 7,
      "municipios": 6
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 7,
+     "municipios": 6
     }
    ]
   },
   "71027866": {
    "nome": "BCO BS2 S.A.",
-   "mes": "2026-08",
-   "agencias": 3,
-   "municipios": 3,
-   "var_12m": 1,
-   "var_12m_pct": 50.0,
+   "mes": "2026-09",
+   "agencias": 2,
+   "municipios": 2,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -33101,16 +33477,21 @@
      "mes": "2026-08",
      "agencias": 3,
      "municipios": 3
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 2,
+     "municipios": 2
     }
    ]
   },
   "74828799": {
    "nome": "NOVO BCO CONTINENTAL S.A. - BM",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -33341,16 +33722,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "75647891": {
    "nome": "BCO CRÉDIT AGRICOLE BR S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -33581,16 +33967,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "78626983": {
    "nome": "BCO VR S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -33821,16 +34212,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "78632767": {
    "nome": "OURIBANK S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -34061,16 +34457,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "90400888": {
    "nome": "BCO SANTANDER (BRASIL) S.A.",
-   "mes": "2026-08",
-   "agencias": 1161,
-   "municipios": 565,
-   "var_12m": -942,
-   "var_12m_pct": -44.8,
+   "mes": "2026-09",
+   "agencias": 1089,
+   "municipios": 560,
+   "var_12m": -913,
+   "var_12m_pct": -45.6,
    "serie": [
     {
      "mes": "2022-11",
@@ -34301,16 +34702,21 @@
      "mes": "2026-08",
      "agencias": 1161,
      "municipios": 565
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1089,
+     "municipios": 560
     }
    ]
   },
   "91884981": {
    "nome": "BANCO JOHN DEERE S.A.",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -34541,16 +34947,21 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   },
   "92702067": {
    "nome": "BCO DO ESTADO DO RS S.A.",
-   "mes": "2026-08",
-   "agencias": 506,
+   "mes": "2026-09",
+   "agencias": 505,
    "municipios": 362,
-   "var_12m": -5,
-   "var_12m_pct": -1.0,
+   "var_12m": -6,
+   "var_12m_pct": -1.2,
    "serie": [
     {
      "mes": "2022-11",
@@ -34781,16 +35192,266 @@
      "mes": "2026-08",
      "agencias": 506,
      "municipios": 362
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 505,
+     "municipios": 362
+    }
+   ]
+  },
+  "92874270": {
+   "nome": "BCO DIGIMAIS S.A.",
+   "mes": "2026-09",
+   "agencias": 2,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
+   "serie": [
+    {
+     "mes": "2022-11",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2022-12",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2023-01",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2023-02",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2023-03",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2023-04",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2023-05",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2023-06",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2023-07",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2023-08",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2023-09",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2023-10",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2023-11",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2023-12",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2024-01",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2024-02",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2024-03",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2024-04",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2024-05",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2024-06",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2024-07",
+     "agencias": 2,
+     "municipios": 1
+    },
+    {
+     "mes": "2024-08",
+     "agencias": 2,
+     "municipios": 1
+    },
+    {
+     "mes": "2024-09",
+     "agencias": 2,
+     "municipios": 1
+    },
+    {
+     "mes": "2024-10",
+     "agencias": 2,
+     "municipios": 1
+    },
+    {
+     "mes": "2024-11",
+     "agencias": 2,
+     "municipios": 2
+    },
+    {
+     "mes": "2024-12",
+     "agencias": 2,
+     "municipios": 1
+    },
+    {
+     "mes": "2025-01",
+     "agencias": 2,
+     "municipios": 1
+    },
+    {
+     "mes": "2025-02",
+     "agencias": 2,
+     "municipios": 1
+    },
+    {
+     "mes": "2025-03",
+     "agencias": 2,
+     "municipios": 1
+    },
+    {
+     "mes": "2025-04",
+     "agencias": 2,
+     "municipios": 1
+    },
+    {
+     "mes": "2025-05",
+     "agencias": 2,
+     "municipios": 1
+    },
+    {
+     "mes": "2025-06",
+     "agencias": 2,
+     "municipios": 1
+    },
+    {
+     "mes": "2025-07",
+     "agencias": 2,
+     "municipios": 1
+    },
+    {
+     "mes": "2025-08",
+     "agencias": 2,
+     "municipios": 1
+    },
+    {
+     "mes": "2025-09",
+     "agencias": 2,
+     "municipios": 1
+    },
+    {
+     "mes": "2025-10",
+     "agencias": 2,
+     "municipios": 1
+    },
+    {
+     "mes": "2025-11",
+     "agencias": 2,
+     "municipios": 1
+    },
+    {
+     "mes": "2025-12",
+     "agencias": 2,
+     "municipios": 1
+    },
+    {
+     "mes": "2026-01",
+     "agencias": 2,
+     "municipios": 1
+    },
+    {
+     "mes": "2026-02",
+     "agencias": 2,
+     "municipios": 1
+    },
+    {
+     "mes": "2026-03",
+     "agencias": 2,
+     "municipios": 1
+    },
+    {
+     "mes": "2026-04",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2026-05",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2026-06",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2026-07",
+     "agencias": 3,
+     "municipios": 2
+    },
+    {
+     "mes": "2026-08",
+     "agencias": 0,
+     "municipios": 0
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 2,
+     "municipios": 1
     }
    ]
   },
   "92894922": {
    "nome": "BANCO ORIGINAL",
-   "mes": "2026-08",
-   "agencias": 2,
-   "municipios": 2,
-   "var_12m": 1,
-   "var_12m_pct": 100.0,
+   "mes": "2026-09",
+   "agencias": 1,
+   "municipios": 1,
+   "var_12m": 0,
+   "var_12m_pct": 0.0,
    "serie": [
     {
      "mes": "2022-11",
@@ -35021,6 +35682,11 @@
      "mes": "2026-08",
      "agencias": 2,
      "municipios": 2
+    },
+    {
+     "mes": "2026-09",
+     "agencias": 1,
+     "municipios": 1
     }
    ]
   }
@@ -47858,11 +48524,11 @@
   {
    "id": "agencias_sfn",
    "rotulo": "Agências bancárias em funcionamento no país",
-   "valor": 13077,
-   "exibir": "13.077",
-   "unidade": "agências processadas · 2026-08",
+   "valor": 12837,
+   "exibir": "12.837",
+   "unidade": "agências processadas · 2026-09",
    "conceito": "Agências processadas na estatística bancária mensal do BCB, somadas para todos os bancos; não inclui postos de atendimento nem correspondentes",
-   "data_ref": "2026-08",
+   "data_ref": "2026-09",
    "nivel": "A",
    "status": "oficial",
    "fonte": "BCB/ESTBAN",
@@ -47871,11 +48537,11 @@
   {
    "id": "municipios_com_agencia",
    "rotulo": "Municípios com ao menos uma agência bancária",
-   "valor": 2907,
-   "exibir": "2.907 de 5.570",
-   "unidade": "municípios · 2026-08",
+   "valor": 2900,
+   "exibir": "2.900 de 5.570",
+   "unidade": "municípios · 2026-09",
    "conceito": "Municípios (código do próprio ESTBAN) com pelo menos uma agência processada de qualquer banco — os demais dependem de postos, correspondentes e canais digitais",
-   "data_ref": "2026-08",
+   "data_ref": "2026-09",
    "nivel": "A",
    "status": "oficial",
    "fonte": "BCB/ESTBAN",
@@ -47884,11 +48550,11 @@
   {
    "id": "var_agencias_sfn_12m",
    "rotulo": "Variação líquida de agências em 12 meses",
-   "valor": -1849,
-   "exibir": "-1.849",
-   "unidade": "agências · 2025-08 → 2026-08",
+   "valor": -1891,
+   "exibir": "-1.891",
+   "unidade": "agências · 2025-09 → 2026-09",
    "conceito": "Diferença simples entre os totais de agências processadas; parte das quedas de bancos individuais é migração societária entre CNPJs do mesmo grupo",
-   "data_ref": "2026-08",
+   "data_ref": "2026-09",
    "nivel": "A",
    "status": "calculado",
    "fonte": "BCB/ESTBAN (derivação por subtração)",
@@ -47897,11 +48563,11 @@
   {
    "id": "maior_fechamento_12m",
    "rotulo": "Maior fechamento líquido de agências em 12 meses (piloto)",
-   "valor": 942,
-   "exibir": "942 (Banco Santander (Brasil) S.A.)",
-   "unidade": "agências · 12 meses até 2026-08",
+   "valor": 913,
+   "exibir": "913 (Banco Santander (Brasil) S.A.)",
+   "unidade": "agências · 12 meses até 2026-09",
    "conceito": "Entre as instituições acompanhadas; quedas abruptas podem refletir reorganização societária (agências migradas de CNPJ), sinalizada em flag no painel",
-   "data_ref": "2026-08",
+   "data_ref": "2026-09",
    "nivel": "A",
    "status": "calculado",
    "fonte": "BCB/ESTBAN (derivação por subtração)",
@@ -47978,17 +48644,17 @@
    "instituicao": "Itau Unibanco Holding S.A.",
    "indicador": "rede",
    "regra": "queda_12m",
-   "valor": -26.9,
-   "referencia": "2026-08",
-   "detalhe": "queda de 26.9% nas agências em 12 meses (1696 → 1239) — verificar reorganização societária"
+   "valor": -26.1,
+   "referencia": "2026-09",
+   "detalhe": "queda de 26.1% nas agências em 12 meses (1650 → 1220) — verificar reorganização societária"
   },
   {
    "instituicao": "Banco Santander (Brasil) S.A.",
    "indicador": "rede",
    "regra": "queda_12m",
-   "valor": -44.8,
-   "referencia": "2026-08",
-   "detalhe": "queda de 44.8% nas agências em 12 meses (2103 → 1161) — verificar reorganização societária"
+   "valor": -45.6,
+   "referencia": "2026-09",
+   "detalhe": "queda de 45.6% nas agências em 12 meses (2002 → 1089) — verificar reorganização societária"
   },
   {
    "instituicao": "Banco Btg Pactual S.A.",
@@ -48003,7 +48669,7 @@
    "indicador": "rede",
    "regra": "queda_12m",
    "valor": -100.0,
-   "referencia": "2026-08",
+   "referencia": "2026-09",
    "detalhe": "queda de 100.0% nas agências em 12 meses (64 → 0) — verificar reorganização societária"
   },
   {

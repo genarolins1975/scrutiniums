@@ -3,7 +3,7 @@
  "nome": "BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO E SOCIAL",
  "sr": "S2",
  "tcb": "B4",
- "porte_quartil": "P4",
+ "porte_quartil": null,
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -365,7 +366,8 @@
    "202509": 8462014085.48,
    "202512": 8069086070.41,
    "202603": 8385188458.52,
-   "202606": 8289043071.24
+   "202606": 8289043071.24,
+   "202609": 7788774101.79
   },
   "roe_periodo": {
    "201503": 5.1452136306781435,
@@ -504,5 +506,5 @@
    "202606": 0.0
   }
  },
- "gerado_em": "2026-12-11T02:51:24+00:00"
+ "gerado_em": "2026-12-12T02:56:53+00:00"
 }

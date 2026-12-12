@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS FUNCIONARIOS DA GKN DO BRASIL LTDA",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": "P1",
+ "porte_quartil": null,
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -205,7 +206,8 @@
    "202509": 520604.28,
    "202512": 298172.27,
    "202603": 160108.48,
-   "202606": 75389.08
+   "202606": 75389.08,
+   "202609": 34524.17
   },
   "captacoes": {
    "201503": 0.0,
@@ -309,7 +311,8 @@
    "202509": 236.369279330525,
    "202512": 240.590321275856,
    "202603": 200.868492383287,
-   "202606": 216.122006832272
+   "202606": 216.122006832272,
+   "202609": 218.82746611629398
   },
   "patrimonio_referencia": {
    "202503": 2861264.82,
@@ -317,7 +320,8 @@
    "202509": 2909651.96,
    "202512": 2712618.22,
    "202603": 2550046.14,
-   "202606": 2516955.53
+   "202606": 2516955.53,
+   "202609": 2470595.77
   },
   "rwa": {
    "202503": 1261559.92,
@@ -325,7 +329,8 @@
    "202509": 1068278.07,
    "202512": 964785.21,
    "202603": 1113180.46,
-   "202606": 1008269.56
+   "202606": 1008269.56,
+   "202609": 1005922.52
   },
   "provisao_credito": {
    "202503": 13212.07,
@@ -333,7 +338,8 @@
    "202509": 10779.73,
    "202512": 10878.47,
    "202603": 9070.61,
-   "202606": 7205.75
+   "202606": 7205.75,
+   "202609": 8928.27
   },
   "roe_periodo": {
    "201503": 0.27515410998851353,
@@ -389,7 +395,8 @@
    "202509": 1.5778145350629849,
    "202512": 4.457282362306863,
    "202603": 7.443347160625096,
-   "202606": 10.824856862558875
+   "202606": 10.824856862558875,
+   "202609": 23.44059248926187
   },
   "ativos_problematicos_pct": {
    "202503": 0.5782260161907632,
@@ -397,7 +404,8 @@
    "202509": 2.3377833159573718,
    "202512": 4.994270593975758,
    "202603": 7.901192991151998,
-   "202606": 11.158393231486574
+   "202606": 11.158393231486574,
+   "202609": 31.5300266451011
   },
   "cobertura_pct": {
    "202503": 432.7413686372256,
@@ -405,7 +413,8 @@
    "202509": 131.2333443305897,
    "202512": 81.85221190063791,
    "202603": 76.11213155856589,
-   "202606": 88.29753601380264
+   "202606": 88.29753601380264,
+   "202609": 110.32539322621582
   },
   "cart_ativo_pct": {
    "201503": 83.36594253992165,
@@ -461,61 +470,9 @@
    "202509": 1.0402622890461062,
    "202512": 2.8256417003499354,
    "202603": 5.937480638127349,
-   "202606": 10.912800633725732
+   "202606": 10.912800633725732,
+   "202609": 27.52935117629186
   }
  },
- "gerado_em": "2026-12-11T02:51:24+00:00",
- "semelhantes": {
-  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
-  "lista": [
-   {
-    "cod": "62451088",
-    "nome": "CONLIFE SOCIEDADE DE CRÉDITO DIRETO S/A",
-    "sr": "S5",
-    "ativo_brl": 2876554.85
-   },
-   {
-    "cod": "18145784",
-    "nome": "NUMATUR CORRETORA DE CÂMBIO LTDA.",
-    "sr": "S5",
-    "ativo_brl": 2708974.12
-   },
-   {
-    "cod": "23010182",
-    "nome": "GOOD CORRETORA DE CÂMBIO LTDA",
-    "sr": "S5",
-    "ativo_brl": 2665289.83
-   },
-   {
-    "cod": "55428859",
-    "nome": "FREEX CORRETORA DE CAMBIO S.A.",
-    "sr": "S5",
-    "ativo_brl": 2934348.34
-   },
-   {
-    "cod": "34190991",
-    "nome": "EUROINVEST S.A. CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS",
-    "sr": "S4",
-    "ativo_brl": 2658493.05
-   },
-   {
-    "cod": "73279093",
-    "nome": "PACIFIC INVEST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA",
-    "sr": "S4",
-    "ativo_brl": 2599293.64
-   },
-   {
-    "cod": "51982465",
-    "nome": "INFINIA BRASIL INSTITUICAO DE PAGAMENTO LTDA",
-    "sr": null,
-    "ativo_brl": 3097551.57
-   },
-   {
-    "cod": "58674454",
-    "nome": "PB SOCIEDADE DE CREDITO DIRETO S.A.",
-    "sr": "S5",
-    "ativo_brl": 2514486.73
-   }
-  ]
- }
+ "gerado_em": "2026-12-12T02:56:53+00:00"
 }

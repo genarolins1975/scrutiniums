@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-11T02:51:43+00:00",
+ "gerado_em": "2026-12-12T02:57:12+00:00",
  "fontes": {
   "sgs": {
    "nome": "BCB — Estatísticas de crédito ampliado ao setor não financeiro (SGS)",
@@ -24,7 +24,7 @@
    "nivel": "A — informe regulatório por certificado, mensal"
   }
  },
- "sintese": "Em 2026-10, empresas e famílias deviam R$ 12.4 tri (92% do PIB); 57% desse saldo está no SFN e 22% em títulos e securitização. Nas empresas, o SFN responde por 32% e os títulos privados por 21%. O mercado de capitais registrou R$ 871 bi em ofertas encerradas entre 2025-12 e 2026-11 (-13% sobre os 12 meses anteriores), dos quais R$ 341 bi em debêntures e notas comerciais. Securitização — CRI: R$ 265 bi de créditos vinculados em 2026-10, 1.0% vencidos; CRA: R$ 186 bi de créditos vinculados em 2026-10, 1.9% vencidos.",
+ "sintese": "Em 2026-10, empresas e famílias deviam R$ 12.4 tri (92% do PIB); 57% desse saldo está no SFN e 22% em títulos e securitização. Nas empresas, o SFN responde por 32% e os títulos privados por 21%. O mercado de capitais registrou R$ 873 bi em ofertas encerradas entre 2025-12 e 2026-11 (-13% sobre os 12 meses anteriores), dos quais R$ 341 bi em debêntures e notas comerciais. Securitização — CRI: R$ 265 bi de créditos vinculados em 2026-10, 1.0% vencidos; CRA: R$ 186 bi de créditos vinculados em 2026-10, 1.9% vencidos.",
  "saldo": {
   "disponivel": true,
   "mes": "2026-10",
@@ -6346,15 +6346,15 @@
   "ultimo_mes_com_oferta": "2026-11",
   "unidade": "R$ (valor total da oferta no regime anterior; valor registrado da oferta encerrada na Res. 160)",
   "kpis": {
-   "valor_12m": 871174620050.71,
-   "n_12m": 3209,
-   "var_12m_pct": -13.0,
-   "divida_corporativa_12m": 340917593547.41,
-   "securitizacao_12m": 254475120529.37,
+   "valor_12m": 873094419339.21,
+   "n_12m": 3214,
+   "var_12m_pct": -12.8,
+   "divida_corporativa_12m": 340938251802.41,
+   "securitizacao_12m": 254564870529.37,
    "divida_corporativa_var_12m_pct": -34.8,
-   "profissional_share": 83.1,
+   "profissional_share": 83.14,
    "incentivadas_share_debentures": 20.89,
-   "hhi_lideres": 1637,
+   "hhi_lideres": 1638,
    "top5_lideres_share": 76.85,
    "emissores_distintos_divida": 592
   },
@@ -6375,72 +6375,72 @@
   "por_familia": [
    {
     "familia": "Debêntures",
-    "valor": 285712429029.41,
-    "n": 463,
-    "share": 32.8,
+    "valor": 285733087284.41,
+    "n": 464,
+    "share": 32.73,
     "var_12m_pct": -39.8
    },
    {
     "familia": "Cotas de FII e FIAGRO",
-    "valor": 182671690570.43,
-    "n": 458,
-    "share": 20.97,
-    "var_12m_pct": 72.4
+    "valor": 184481081603.93,
+    "n": 460,
+    "share": 21.13,
+    "var_12m_pct": 74.1
    },
    {
     "familia": "Cotas de FIDC",
-    "valor": 124227631130.58,
-    "n": 1035,
-    "share": 14.26,
-    "var_12m_pct": 5.5
+    "valor": 124317381130.58,
+    "n": 1037,
+    "share": 14.24,
+    "var_12m_pct": 5.6
    },
    {
     "familia": "Outros títulos de securitização",
     "valor": 69617673825.66,
     "n": 117,
-    "share": 7.99,
+    "share": 7.97,
     "var_12m_pct": 55.4
    },
    {
     "familia": "Notas comerciais e promissórias",
     "valor": 55205164518.0,
     "n": 276,
-    "share": 6.34,
+    "share": 6.32,
     "var_12m_pct": 14.9
    },
    {
     "familia": "CRI",
     "valor": 42446788573.13,
     "n": 422,
-    "share": 4.87,
+    "share": 4.86,
     "var_12m_pct": -10.8
    },
    {
     "familia": "Ações",
     "valor": 38337609626.03,
     "n": 14,
-    "share": 4.4,
+    "share": 4.39,
     "var_12m_pct": 156.3
    },
    {
     "familia": "Cotas de FIP",
     "valor": 29094207594.33,
     "n": 162,
-    "share": 3.34,
+    "share": 3.33,
     "var_12m_pct": -14.3
    },
    {
     "familia": "Cotas de outros fundos",
     "valor": 25490013578.12,
     "n": 156,
-    "share": 2.93,
+    "share": 2.92,
     "var_12m_pct": -60.3
    },
    {
     "familia": "CRA",
     "valor": 18183027000.0,
     "n": 101,
-    "share": 2.09,
+    "share": 2.08,
     "var_12m_pct": -58.7
    },
    {
@@ -9786,12 +9786,12 @@
    },
    {
     "mes": "2026-07",
-    "total": 76503723784.35,
-    "n": 185,
+    "total": 76529723784.35,
+    "n": 186,
     "Cotas de FII e FIAGRO": 17968037830.92,
     "CRI": 2552423629.0,
     "Debêntures": 23861678000.0,
-    "Cotas de FIDC": 5919206754.349999,
+    "Cotas de FIDC": 5945206754.349999,
     "CRA": 1732700000.0,
     "Cotas de outros fundos": 375974999.97,
     "Cotas de FIP": 306004199.11,
@@ -9801,18 +9801,18 @@
     "Letras financeiras": 0.0,
     "Outros": 0.0,
     "divida_corporativa": 26810707400.0,
-    "securitizacao": 21483477504.35
+    "securitizacao": 21509477504.35
    },
    {
     "mes": "2026-08",
-    "total": 74508486557.33,
-    "n": 149,
+    "total": 76009117590.83,
+    "n": 150,
     "Outros títulos de securitização": 3743557000.0,
     "CRI": 2506208350.0,
     "Notas comerciais e promissórias": 1312625000.0,
     "Cotas de FIDC": 7104823997.02,
     "Debêntures": 13256764511.48,
-    "Cotas de FII e FIAGRO": 44580944068.35,
+    "Cotas de FII e FIAGRO": 46081575101.85,
     "CRA": 1170000000.0,
     "Cotas de outros fundos": 483563629.48,
     "Cotas de FIP": 350000001.0,
@@ -9824,13 +9824,13 @@
    },
    {
     "mes": "2026-09",
-    "total": 88726882630.48999,
-    "n": 229,
+    "total": 89035642630.48999,
+    "n": 230,
     "Notas comerciais e promissórias": 6227720300.0,
     "CRI": 3293576638.22,
     "Debêntures": 40524109808.88,
     "Cotas de FIDC": 19290321557.14,
-    "Cotas de FII e FIAGRO": 15459311900.52,
+    "Cotas de FII e FIAGRO": 15768071900.52,
     "CRA": 853000000.0,
     "Cotas de FIP": 527459425.73,
     "Cotas de outros fundos": 620720000.0,
@@ -9843,10 +9843,10 @@
    },
    {
     "mes": "2026-10",
-    "total": 37497460143.23999,
-    "n": 129,
+    "total": 37561210143.23999,
+    "n": 130,
     "CRI": 3318060000.0,
-    "Cotas de FIDC": 6863498000.05,
+    "Cotas de FIDC": 6927248000.05,
     "Debêntures": 10736306500.0,
     "Cotas de FII e FIAGRO": 5692078021.8,
     "Outros títulos de securitização": 4941388671.389999,
@@ -9858,16 +9858,16 @@
     "Letras financeiras": 0.0,
     "Outros": 0.0,
     "divida_corporativa": 15301517500.0,
-    "securitizacao": 15620946671.439999
+    "securitizacao": 15684696671.439999
    },
    {
     "mes": "2026-11",
-    "total": 28986538006.34,
-    "n": 79,
+    "total": 29007196261.34,
+    "n": 80,
     "Cotas de FII e FIAGRO": 12665974999.37,
     "CRI": 1885886216.33,
     "Cotas de FIDC": 1827000000.0,
-    "Debêntures": 6344694906.0,
+    "Debêntures": 6365353161.0,
     "Notas comerciais e promissórias": 3973020000.0,
     "Cotas de FIP": 25877000.0,
     "Cotas de outros fundos": 10199999.97,
@@ -9876,7 +9876,7 @@
     "Ações": 0.0,
     "Letras financeiras": 0.0,
     "Outros": 0.0,
-    "divida_corporativa": 10317714906.0,
+    "divida_corporativa": 10338373161.0,
     "securitizacao": 5966771101.0
    }
   ],
@@ -10219,19 +10219,19 @@
    },
    {
     "ano": "2026",
-    "total": 737406335445.4698,
-    "n": 2593,
-    "divida_corporativa": 282729370071.36,
-    "securitizacao": 205632515718.61,
+    "total": 739326134733.9698,
+    "n": 2598,
+    "divida_corporativa": 282750028326.36,
+    "securitizacao": 205722265718.61,
     "meses": 11,
     "Ações": 37763485663.03,
     "CRA": 10961104000.0,
     "CRI": 32385355754.130005,
-    "Cotas de FIDC": 103888058539.82,
-    "Cotas de FII e FIAGRO": 163405194760.93997,
+    "Cotas de FIDC": 103977808539.82,
+    "Cotas de FII e FIAGRO": 165214585794.43997,
     "Cotas de FIP": 25644576697.23,
     "Cotas de outros fundos": 22076267098.780003,
-    "Debêntures": 236920532911.36002,
+    "Debêntures": 236941191166.36002,
     "Letras financeiras": 0.0,
     "Notas comerciais e promissórias": 45808837160.0,
     "Outros": 154925435.52,
@@ -10244,52 +10244,52 @@
     "ini": "2025-12",
     "fim": "2026-11"
    },
-   "valor": 870986235445.69,
-   "n": 3204,
+   "valor": 872906034734.19,
+   "n": 3209,
    "publico_alvo": [
     {
      "publico": "Profissional",
-     "n": 2838,
-     "valor": 723784975835.28,
-     "share": 83.1
+     "n": 2843,
+     "valor": 725704775123.78,
+     "share": 83.14
     },
     {
      "publico": "Qualificado",
      "n": 280,
      "valor": 87194284203.29,
-     "share": 10.01
+     "share": 9.99
     },
     {
      "publico": "Público Geral",
      "n": 86,
      "valor": 60006975407.12,
-     "share": 6.89
+     "share": 6.87
     }
    ],
    "regime_distribuicao": [
     {
      "regime": "Melhores Esforços",
-     "n": 2310,
-     "valor": 445957339502.18,
-     "share": 51.2
+     "n": 2313,
+     "valor": 447787388790.68,
+     "share": 51.3
     },
     {
      "regime": "Garantia Firme de Colocação",
-     "n": 754,
-     "valor": 320302156523.63,
-     "share": 36.77
+     "n": 755,
+     "valor": 320328156523.63,
+     "share": 36.7
     },
     {
      "regime": "Misto",
-     "n": 124,
-     "valor": 63035055862.6,
-     "share": 7.24
+     "n": 125,
+     "valor": 63098805862.6,
+     "share": 7.23
     },
     {
      "regime": "Garantia Firme de Liquidação",
      "n": 14,
      "valor": 38935092560.48,
-     "share": 4.47
+     "share": 4.46
     },
     {
      "regime": "não informado",
@@ -10299,16 +10299,16 @@
     }
    ],
    "debentures": {
-    "valor": 285712429029.41,
-    "n": 463,
+    "valor": 285733087284.41,
+    "n": 464,
     "incentivadas_share": 20.89,
     "incentivadas_n": 70,
     "sustentaveis_share": 5.02,
     "sustentaveis_n": 20
    },
    "em_andamento": {
-    "n": 1518,
-    "valor_registrado": 151050810080.84
+    "n": 1531,
+    "valor_registrado": 151141293560.17
    }
   },
   "divida_corporativa": {
@@ -10316,8 +10316,8 @@
     "ini": "2025-12",
     "fim": "2026-11"
    },
-   "valor": 340917593547.41,
-   "n": 739,
+   "valor": 340938251802.41,
+   "n": 740,
    "emissores_distintos": 592,
    "top_emissores": [
     {
@@ -10437,8 +10437,8 @@
     {
      "nome": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
      "cnpj": "04.845.753/0001-59",
-     "n": 201,
-     "valor": 85018403943.0,
+     "n": 202,
+     "valor": 85039062198.0,
      "share": 24.94
     },
     {
@@ -10512,14 +10512,14 @@
      "share": 0.73
     }
    ],
-   "hhi_lideres": 1637,
+   "hhi_lideres": 1638,
    "top5_lideres_share": 76.85,
    "n_lideres": 34
   },
   "coleta": {
-   "em": "2026-12-11T02:36:12+00:00",
+   "em": "2026-12-12T02:27:41+00:00",
    "ofertas_regime_anterior": 45702,
-   "ofertas_res160": 15465
+   "ofertas_res160": 15486
   },
   "nota": "Fluxo pela data do registro (ou do início, nas dispensadas do regime anterior). Regime anterior: valor total da oferta. Res. 160 (rito automático): valor registrado das ofertas encerradas; as em andamento aparecem à parte e não entram nos totais. Fundos abertos com registro automático (ICVM 555) ficam fora: o valor lá é teto cadastral."
  },

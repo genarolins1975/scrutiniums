@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS EMPREGADOS DOS LABORATORIOS B.BRAUN LTDA",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": "P1",
+ "porte_quartil": null,
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -205,7 +206,8 @@
    "202509": 2711488.16,
    "202512": 2751720.26,
    "202603": 3084191.06,
-   "202606": 3139911.41
+   "202606": 3139911.41,
+   "202609": 3458692.96
   },
   "captacoes": {
    "201503": 0.0,
@@ -309,7 +311,8 @@
    "202509": 98.7085692471649,
    "202512": 95.034604382564,
    "202603": 106.591872718285,
-   "202606": 101.255444573735
+   "202606": 101.255444573735,
+   "202609": 100.89285712438001
   },
   "patrimonio_referencia": {
    "202503": 4549082.83,
@@ -317,7 +320,8 @@
    "202509": 4657850.46,
    "202512": 4676515.11,
    "202603": 5304269.72,
-   "202606": 5338039.61
+   "202606": 5338039.61,
+   "202609": 5362895.36
   },
   "rwa": {
    "202503": 4031515.73,
@@ -325,7 +329,8 @@
    "202509": 4458577.02,
    "202512": 4660641.68,
    "202603": 4697637.89,
-   "202606": 4993250.12
+   "202606": 4993250.12,
+   "202609": 5032218.53
   },
   "provisao_credito": {
    "202503": 22340.76,
@@ -333,7 +338,8 @@
    "202509": 22565.89,
    "202512": 24728.95,
    "202603": 31560.92,
-   "202606": 25968.2
+   "202606": 25968.2,
+   "202609": 29423.6
   },
   "roe_periodo": {
    "201503": 2.747808520552114,
@@ -389,7 +395,8 @@
    "202509": 0.41923362114183077,
    "202512": 0.4131041285424849,
    "202603": 0.5659257050047996,
-   "202606": 0.3532023217177328
+   "202606": 0.3532023217177328,
+   "202609": 0.3112114930259667
   },
   "ativos_problematicos_pct": {
    "202503": 0.4893783774554113,
@@ -397,7 +404,8 @@
    "202509": 0.41923362114183077,
    "202512": 0.4131041285424849,
    "202603": 0.5659257050047996,
-   "202606": 0.3532023217177328
+   "202606": 0.3532023217177328,
+   "202609": 0.3580222397075686
   },
   "cobertura_pct": {
    "202503": 385.46132146277074,
@@ -405,7 +413,8 @@
    "202509": 198.51286170097657,
    "202512": 217.54137024333474,
    "202603": 180.82103879689907,
-   "202606": 234.15363418645586
+   "202606": 234.15363418645586,
+   "202609": 273.35572309164473
   },
   "cart_ativo_pct": {
    "201503": 74.79657142715416,
@@ -461,7 +470,8 @@
    "202509": 0.0,
    "202512": 0.007006995866368234,
    "202603": 0.1503962841505032,
-   "202606": 0.043673725888512385
+   "202606": 0.043673725888512385,
+   "202609": 0.05085291637333568
   },
   "atraso15_credito_pessoal_pf": {
    "202503": 16.833625706197193,
@@ -469,61 +479,9 @@
    "202509": 15.500182484185714,
    "202512": 20.13576683277264,
    "202603": 18.49977826092772,
-   "202606": 11.012403832546283
+   "202606": 11.012403832546283,
+   "202609": 11.969009711291136
   }
  },
- "gerado_em": "2026-12-11T02:51:24+00:00",
- "semelhantes": {
-  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
-  "lista": [
-   {
-    "cod": "59394633",
-    "nome": "SRM DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
-    "sr": "S4",
-    "ativo_brl": 5849873.75
-   },
-   {
-    "cod": "44353942",
-    "nome": "CUMBUCA INSTITUIÇÃO DE PAGAMENTO LTDA.",
-    "sr": null,
-    "ativo_brl": 5697688.01
-   },
-   {
-    "cod": "94968518",
-    "nome": "EFX CORRETORA DE CÂMBIO LTDA.",
-    "sr": "S4",
-    "ativo_brl": 5683674.9
-   },
-   {
-    "cod": "01504952",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS FUNCIONÁRIOS DAS EMPRESAS MELHORAMENTOS DE SÃO PAULO - COOPERMEL",
-    "sr": "S5",
-    "ativo_brl": 5869558.36
-   },
-   {
-    "cod": "30304919",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DA CNC, SESC E SENAC ADMINISTRAÇÕES NACIONAIS LTDA.",
-    "sr": "S5",
-    "ativo_brl": 5894706.0
-   },
-   {
-    "cod": "01819799",
-    "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS SERVIDORES MUNICIPAIS DO SUL FLUMINENSE LTDA.",
-    "sr": "S5",
-    "ativo_brl": 5924930.7
-   },
-   {
-    "cod": "53932869",
-    "nome": "COOPERATIVA DE CRÉDITO MÚTUO DOS FUNCIONÁRIOS DAS EMPRESAS FERROVIÁRIAS NO ESTADO DE SÃO PAULO",
-    "sr": "S5",
-    "ativo_brl": 5926420.6
-   },
-   {
-    "cod": "47215387",
-    "nome": "CATÁLISE DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA",
-    "sr": "S4",
-    "ativo_brl": 5932256.45
-   }
-  ]
- }
+ "gerado_em": "2026-12-12T02:56:53+00:00"
 }

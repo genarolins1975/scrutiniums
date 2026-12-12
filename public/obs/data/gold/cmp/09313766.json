@@ -3,7 +3,7 @@
  "nome": "CARUANA S.A. - SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
  "sr": "S4",
  "tcb": "N1",
- "porte_quartil": "P3",
+ "porte_quartil": null,
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -357,7 +358,8 @@
    "202509": 75543173.91,
    "202512": 78526200.2,
    "202603": 80919901.61,
-   "202606": 65512512.68
+   "202606": 65512512.68,
+   "202609": 62728092.99
   },
   "roe_periodo": {
    "201503": 0.6678167952581548,
@@ -536,58 +538,5 @@
    "202606": 2.7798360292069653
   }
  },
- "gerado_em": "2026-12-11T02:51:24+00:00",
- "semelhantes": {
-  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
-  "lista": [
-   {
-    "cod": "65697260",
-    "nome": "REPOM INSTITUIÇÃO DE PAGAMENTO HUSA S.A.",
-    "sr": null,
-    "ativo_brl": 1151799447.75
-   },
-   {
-    "cod": "00991143",
-    "nome": "WORLDPAY DO BRASIL INSTITUICAO DE PAGAMENTO LTDA",
-    "sr": null,
-    "ativo_brl": 1157796682.13
-   },
-   {
-    "cod": "20520298",
-    "nome": "BS2 PAYMENTS INSTITUIÇÃO DE PAGAMENTO S.A.",
-    "sr": "S3",
-    "ativo_brl": 1226883803.42
-   },
-   {
-    "cod": "62816426",
-    "nome": "BPCE EQUIPMENT SOLUTIONS BRASIL S.A. - ARRENDAMENTO MERCANTIL",
-    "sr": "S4",
-    "ativo_brl": 1228780437.81
-   },
-   {
-    "cod": "44431743",
-    "nome": "RP FINANCEIRA S.A. - SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
-    "sr": "S4",
-    "ativo_brl": 1046794938.97
-   },
-   {
-    "cod": "15111975",
-    "nome": "IUGU INSTITUIÇÃO DE PAGAMENTO S.A.",
-    "sr": null,
-    "ativo_brl": 1273180228.03
-   },
-   {
-    "cod": "36113876",
-    "nome": "OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIARIOS S.A.",
-    "sr": "S4",
-    "ativo_brl": 1026357663.56
-   },
-   {
-    "cod": "00259231",
-    "nome": "SICOOB UNIMAIS METROPOLITANA - COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO",
-    "sr": "S5",
-    "ativo_brl": 1005391023.92
-   }
-  ]
- }
+ "gerado_em": "2026-12-12T02:56:53+00:00"
 }

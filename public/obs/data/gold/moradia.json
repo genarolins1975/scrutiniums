@@ -1,6 +1,6 @@
 {
  "ok": true,
- "gerado_em": "2026-12-11T02:51:38+00:00",
+ "gerado_em": "2026-12-12T02:57:07+00:00",
  "modelos": {
   "penetracao": {
    "selo": "estimado",
@@ -15,25 +15,25 @@
   "saldo": {
    "ok": true,
    "n": 1478,
-   "r2": 0.8031,
-   "r2_aj": 0.8022,
-   "sigma": 0.6677,
-   "duan": 1.2143,
+   "r2": 0.8027,
+   "r2_aj": 0.8017,
+   "sigma": 0.6692,
+   "duan": 1.2154,
    "especificacao": "ln(saldo 169) = β₀ + β₁·ln(domicílios) + β₂·ln(renda domiciliar per capita) + β₃·urbanização + efeitos fixos de região",
    "coeficientes": {
-    "intercepto": -3.78,
-    "ln_domicilios": 0.9885,
-    "ln_renda_pc": 1.5253,
-    "urbanizacao": 1.6301,
-    "regiao_Nordeste": 0.9639,
-    "regiao_Centro-Oeste": 0.7822,
-    "regiao_Sudeste": 0.5553,
-    "regiao_Sul": 0.7167
+    "intercepto": -3.8023,
+    "ln_domicilios": 0.9884,
+    "ln_renda_pc": 1.5287,
+    "urbanizacao": 1.6324,
+    "regiao_Nordeste": 0.9692,
+    "regiao_Centro-Oeste": 0.7857,
+    "regiao_Sudeste": 0.5569,
+    "regiao_Sul": 0.7175
    },
    "referencia": "mediana condicional, exp(valor ajustado)",
-   "lacuna_total": 128681007741.0,
-   "municipios_abaixo": 681,
-   "faixa": "Com σ ≈ 0.67 em logaritmo, a faixa de um desvio vai de cerca de 51% a 1.9 vezes o valor central. A lacuna de um município isolado é indicativa; a soma de muitos é mais informativa que qualquer linha do ranking.",
+   "lacuna_total": 129577101482.0,
+   "municipios_abaixo": 678,
+   "faixa": "Com σ ≈ 0.67 em logaritmo, a faixa de um desvio vai de cerca de 51% a 2.0 vezes o valor central. A lacuna de um município isolado é indicativa; a soma de muitos é mais informativa que qualquer linha do ranking.",
    "selo": "estimado",
    "aviso": "Referência contrafactual sobre um saldo contabilizado na dependência bancária. Não mede crédito tomado por moradores do município, e a lacuna não é demanda comprovada nem restrição de oferta demonstrada."
   }
@@ -45,7 +45,7 @@
     "n": "Extremoz",
     "uf": "RN",
     "v": 45.26,
-    "sel": "media"
+    "sel": "baixa"
    },
    {
     "c": "5221858",
@@ -572,355 +572,355 @@
   ],
   "maior_saldo": [
    {
-    "c": "5300108",
-    "n": "Brasília",
-    "uf": "DF",
-    "v": 1615781298978.0,
-    "sel": "baixa"
-   },
-   {
     "c": "3550308",
     "n": "São Paulo",
     "uf": "SP",
-    "v": 394264063852.0,
+    "v": 398711789451.0,
     "sel": "baixa"
    },
    {
     "c": "3534401",
     "n": "Osasco",
     "uf": "SP",
-    "v": 143507035922.0,
+    "v": 144705683740.0,
     "sel": "baixa"
    },
    {
     "c": "3304557",
     "n": "Rio de Janeiro",
     "uf": "RJ",
-    "v": 42012346152.0,
+    "v": 42139462405.0,
     "sel": "media"
    },
    {
     "c": "3106200",
     "n": "Belo Horizonte",
     "uf": "MG",
-    "v": 39566727815.0,
+    "v": 40139687356.0,
     "sel": "media"
+   },
+   {
+    "c": "5300108",
+    "n": "Brasília",
+    "uf": "DF",
+    "v": 33493437552.0,
+    "sel": "baixa"
    },
    {
     "c": "4314902",
     "n": "Porto Alegre",
     "uf": "RS",
-    "v": 29550175511.0,
+    "v": 29694671846.0,
     "sel": "media"
    },
    {
     "c": "5208707",
     "n": "Goiânia",
     "uf": "GO",
-    "v": 27751875458.0,
+    "v": 27828817705.0,
     "sel": "media"
    },
    {
     "c": "4106902",
     "n": "Curitiba",
     "uf": "PR",
-    "v": 27124556800.0,
+    "v": 27430622716.0,
     "sel": "media"
    },
    {
     "c": "2611606",
     "n": "Recife",
     "uf": "PE",
-    "v": 21189923546.0,
+    "v": 21304295490.0,
     "sel": "media"
    },
    {
     "c": "2304400",
     "n": "Fortaleza",
     "uf": "CE",
-    "v": 17618885235.0,
+    "v": 17757391097.0,
     "sel": "media"
    },
    {
     "c": "2927408",
     "n": "Salvador",
     "uf": "BA",
-    "v": 17512487373.0,
+    "v": 17726016821.0,
     "sel": "media"
    },
    {
     "c": "2507507",
     "n": "João Pessoa",
     "uf": "PB",
-    "v": 13905800911.0,
+    "v": 14054465658.0,
     "sel": "media"
    },
    {
     "c": "3170206",
     "n": "Uberlândia",
     "uf": "MG",
-    "v": 12606061193.0,
+    "v": 12662947465.0,
     "sel": "media"
    },
    {
     "c": "3543402",
     "n": "Ribeirão Preto",
     "uf": "SP",
-    "v": 11341263089.0,
+    "v": 11406072125.0,
     "sel": "media"
    },
    {
     "c": "3509502",
     "n": "Campinas",
     "uf": "SP",
-    "v": 10493512080.0,
+    "v": 10565013937.0,
     "sel": "media"
    },
    {
     "c": "5002704",
     "n": "Campo Grande",
     "uf": "MS",
-    "v": 10197869633.0,
+    "v": 10259988944.0,
     "sel": "media"
    },
    {
     "c": "3549805",
     "n": "São José do Rio Preto",
     "uf": "SP",
-    "v": 9786927112.0,
+    "v": 9878227964.0,
     "sel": "media"
    },
    {
     "c": "2800308",
     "n": "Aracaju",
     "uf": "SE",
-    "v": 9484801411.0,
+    "v": 9559178237.0,
     "sel": "media"
    },
    {
     "c": "2408102",
     "n": "Natal",
     "uf": "RN",
-    "v": 9451632968.0,
+    "v": 9485568766.0,
     "sel": "media"
    },
    {
     "c": "3552205",
     "n": "Sorocaba",
     "uf": "SP",
-    "v": 9227784819.0,
+    "v": 9297600855.0,
     "sel": "media"
    },
    {
     "c": "1501402",
     "n": "Belém",
     "uf": "PA",
-    "v": 9109294746.0,
+    "v": 9108294398.0,
     "sel": "media"
    },
    {
     "c": "2111300",
     "n": "São Luís",
     "uf": "MA",
-    "v": 8754557454.0,
+    "v": 8787047323.0,
     "sel": "media"
    },
    {
     "c": "5103403",
     "n": "Cuiabá",
     "uf": "MT",
-    "v": 8595289298.0,
+    "v": 8639545396.0,
     "sel": "media"
    },
    {
     "c": "1302603",
     "n": "Manaus",
     "uf": "AM",
-    "v": 8362136621.0,
+    "v": 8484895244.0,
     "sel": "alta"
    },
    {
     "c": "4115200",
     "n": "Maringá",
     "uf": "PR",
-    "v": 8060668236.0,
+    "v": 8116904587.0,
     "sel": "media"
    }
   ],
   "maior_saldo_por_domicilio": [
    {
-    "c": "2403608",
-    "n": "Extremoz",
-    "uf": "RN",
-    "v": 54954.0,
-    "sel": "media"
-   },
-   {
     "c": "3205309",
     "n": "Vitória",
     "uf": "ES",
-    "v": 53791.0,
+    "v": 54006.0,
     "sel": "media"
    },
    {
     "c": "4314902",
     "n": "Porto Alegre",
     "uf": "RS",
-    "v": 52973.0,
+    "v": 53232.0,
     "sel": "media"
    },
    {
     "c": "3549805",
     "n": "São José do Rio Preto",
     "uf": "SP",
-    "v": 52728.0,
+    "v": 53220.0,
     "sel": "media"
    },
    {
     "c": "4115200",
     "n": "Maringá",
     "uf": "PR",
-    "v": 51510.0,
+    "v": 51870.0,
     "sel": "media"
    },
    {
     "c": "5208707",
     "n": "Goiânia",
     "uf": "GO",
-    "v": 50493.0,
+    "v": 50633.0,
     "sel": "media"
    },
    {
     "c": "2304285",
     "n": "Eusébio",
     "uf": "CE",
-    "v": 50336.0,
-    "sel": "media"
-   },
-   {
-    "c": "4112108",
-    "n": "Jandaia do Sul",
-    "uf": "PR",
-    "v": 47103.0,
-    "sel": "media"
-   },
-   {
-    "c": "3170206",
-    "n": "Uberlândia",
-    "uf": "MG",
-    "v": 47034.0,
+    "v": 50426.0,
     "sel": "media"
    },
    {
     "c": "2507507",
     "n": "João Pessoa",
     "uf": "PB",
-    "v": 46944.0,
+    "v": 47446.0,
+    "sel": "media"
+   },
+   {
+    "c": "4112108",
+    "n": "Jandaia do Sul",
+    "uf": "PR",
+    "v": 47386.0,
+    "sel": "media"
+   },
+   {
+    "c": "3170206",
+    "n": "Uberlândia",
+    "uf": "MG",
+    "v": 47247.0,
     "sel": "media"
    },
    {
     "c": "4311403",
     "n": "Lajeado",
     "uf": "RS",
-    "v": 45418.0,
+    "v": 46212.0,
     "sel": "media"
    },
    {
     "c": "4102000",
     "n": "Assis Chateaubriand",
     "uf": "PR",
-    "v": 45247.0,
+    "v": 45527.0,
     "sel": "media"
    },
    {
     "c": "3106200",
     "n": "Belo Horizonte",
     "uf": "MG",
-    "v": 44495.0,
+    "v": 45139.0,
     "sel": "media"
    },
    {
     "c": "2800308",
     "n": "Aracaju",
     "uf": "SE",
-    "v": 43400.0,
+    "v": 43740.0,
     "sel": "media"
    },
    {
     "c": "3543402",
     "n": "Ribeirão Preto",
     "uf": "SP",
-    "v": 42624.0,
+    "v": 42867.0,
     "sel": "media"
    },
    {
     "c": "3529005",
     "n": "Marília",
     "uf": "SP",
-    "v": 42030.0,
+    "v": 42380.0,
     "sel": "media"
    },
    {
     "c": "3506003",
     "n": "Bauru",
     "uf": "SP",
-    "v": 41291.0,
+    "v": 41634.0,
     "sel": "media"
    },
    {
     "c": "3523909",
     "n": "Itu",
     "uf": "SP",
-    "v": 41143.0,
+    "v": 41503.0,
     "sel": "media"
    },
    {
     "c": "4119905",
     "n": "Ponta Grossa",
     "uf": "PR",
-    "v": 40995.0,
+    "v": 41134.0,
     "sel": "media"
    },
    {
     "c": "5210000",
     "n": "Inhumas",
     "uf": "GO",
-    "v": 40193.0,
+    "v": 40479.0,
     "sel": "media"
    },
    {
     "c": "4106902",
     "n": "Curitiba",
     "uf": "PR",
-    "v": 39555.0,
+    "v": 40002.0,
     "sel": "media"
    },
    {
     "c": "4105508",
     "n": "Cianorte",
     "uf": "PR",
-    "v": 38993.0,
+    "v": 39612.0,
     "sel": "media"
    },
    {
     "c": "3554003",
     "n": "Tatuí",
     "uf": "SP",
-    "v": 38853.0,
+    "v": 38930.0,
     "sel": "media"
    },
    {
     "c": "4216305",
     "n": "São João Batista",
     "uf": "SC",
-    "v": 38772.0,
+    "v": 38930.0,
     "sel": "media"
    },
    {
     "c": "2611606",
     "n": "Recife",
     "uf": "PE",
-    "v": 38700.0,
+    "v": 38909.0,
+    "sel": "media"
+   },
+   {
+    "c": "4117503",
+    "n": "Paiçandu",
+    "uf": "PR",
+    "v": 38528.0,
     "sel": "media"
    }
   ],
@@ -1106,175 +1106,175 @@
     "c": "3304557",
     "n": "Rio de Janeiro",
     "uf": "RJ",
-    "v": 22227418060.0,
+    "v": 22514024219.0,
     "sel": "media"
    },
    {
     "c": "3303302",
     "n": "Niterói",
     "uf": "RJ",
-    "v": 5515997660.0,
+    "v": 5546846497.0,
     "sel": "media"
    },
    {
     "c": "2927408",
     "n": "Salvador",
     "uf": "BA",
-    "v": 4983418292.0,
+    "v": 4975505194.0,
     "sel": "media"
    },
    {
     "c": "4205407",
     "n": "Florianópolis",
     "uf": "SC",
-    "v": 4780815637.0,
+    "v": 4831881189.0,
     "sel": "media"
    },
    {
     "c": "3547809",
     "n": "Santo André",
     "uf": "SP",
-    "v": 3347258943.0,
+    "v": 3355387150.0,
     "sel": "alta"
    },
    {
     "c": "4106902",
     "n": "Curitiba",
     "uf": "PR",
-    "v": 3076184796.0,
+    "v": 2970672077.0,
+    "sel": "media"
+   },
+   {
+    "c": "3548500",
+    "n": "Santos",
+    "uf": "SP",
+    "v": 2367870234.0,
     "sel": "media"
    },
    {
     "c": "4202008",
     "n": "Balneário Camboriú",
     "uf": "SC",
-    "v": 2345318206.0,
+    "v": 2359367392.0,
     "sel": "alta"
-   },
-   {
-    "c": "3548500",
-    "n": "Santos",
-    "uf": "SP",
-    "v": 2326829444.0,
-    "sel": "media"
    },
    {
     "c": "3144805",
     "n": "Nova Lima",
     "uf": "MG",
-    "v": 2144347706.0,
+    "v": 2164269993.0,
     "sel": "alta"
    },
    {
     "c": "3509502",
     "n": "Campinas",
     "uf": "SP",
-    "v": 2108599372.0,
+    "v": 2122962339.0,
     "sel": "media"
    },
    {
     "c": "3547304",
     "n": "Santana de Parnaíba",
     "uf": "SP",
-    "v": 2101127315.0,
+    "v": 2115826658.0,
     "sel": "alta"
    },
    {
     "c": "3548807",
     "n": "São Caetano do Sul",
     "uf": "SP",
-    "v": 2073553603.0,
+    "v": 2084494032.0,
     "sel": "media"
    },
    {
     "c": "2607901",
     "n": "Jaboatão dos Guararapes",
     "uf": "PE",
-    "v": 1836777405.0,
+    "v": 1858103262.0,
     "sel": "alta"
    },
    {
     "c": "3548708",
     "n": "São Bernardo do Campo",
     "uf": "SP",
-    "v": 1681628380.0,
+    "v": 1654873664.0,
     "sel": "media"
    },
    {
     "c": "3205200",
     "n": "Vila Velha",
     "uf": "ES",
-    "v": 1540012014.0,
+    "v": 1547966765.0,
     "sel": "alta"
    },
    {
     "c": "2403251",
     "n": "Parnamirim",
     "uf": "RN",
-    "v": 1177674406.0,
+    "v": 1189286669.0,
     "sel": "alta"
    },
    {
     "c": "3513009",
     "n": "Cotia",
     "uf": "SP",
-    "v": 1142906738.0,
+    "v": 1147208663.0,
     "sel": "alta"
    },
    {
     "c": "3552809",
     "n": "Taboão da Serra",
     "uf": "SP",
-    "v": 1098173461.0,
+    "v": 1108329340.0,
     "sel": "alta"
    },
    {
     "c": "3505708",
     "n": "Barueri",
     "uf": "SP",
-    "v": 1031470931.0,
+    "v": 1039476355.0,
     "sel": "alta"
    },
    {
     "c": "2609600",
     "n": "Olinda",
     "uf": "PE",
-    "v": 1020227462.0,
+    "v": 1030101457.0,
     "sel": "alta"
    },
    {
     "c": "3303906",
     "n": "Petrópolis",
     "uf": "RJ",
-    "v": 939220927.0,
+    "v": 972043467.0,
     "sel": "alta"
    },
    {
     "c": "3556206",
     "n": "Valinhos",
     "uf": "SP",
-    "v": 898319202.0,
+    "v": 907828934.0,
     "sel": "media"
    },
    {
     "c": "2610707",
     "n": "Paulista",
     "uf": "PE",
-    "v": 888847097.0,
+    "v": 897170288.0,
     "sel": "alta"
    },
    {
     "c": "3304904",
     "n": "São Gonçalo",
     "uf": "RJ",
-    "v": 880875670.0,
+    "v": 887898119.0,
     "sel": "alta"
    },
    {
     "c": "4316907",
     "n": "Santa Maria",
     "uf": "RS",
-    "v": 872138894.0,
+    "v": 884311379.0,
     "sel": "media"
    }
   ],
@@ -1283,42 +1283,42 @@
     "c": "2313500",
     "n": "Trairi",
     "uf": "CE",
-    "v": 9987.5,
+    "v": 9987.6,
     "sel": "alta"
    },
    {
     "c": "4301404",
     "n": "Arvorezinha",
     "uf": "RS",
-    "v": 9985.3,
+    "v": 9985.4,
     "sel": "alta"
    },
    {
     "c": "3200805",
     "n": "Baixo Guandu",
     "uf": "ES",
-    "v": 9972.9,
+    "v": 9973.0,
     "sel": "alta"
    },
    {
     "c": "3515103",
     "n": "Embu-Guaçu",
     "uf": "SP",
-    "v": 9968.0,
+    "v": 9968.4,
     "sel": "alta"
    },
    {
     "c": "3305109",
     "n": "São João de Meriti",
     "uf": "RJ",
-    "v": 9967.2,
+    "v": 9968.0,
     "sel": "alta"
    },
    {
     "c": "3304904",
     "n": "São Gonçalo",
     "uf": "RJ",
-    "v": 9964.8,
+    "v": 9965.1,
     "sel": "alta"
    },
    {
@@ -1332,127 +1332,127 @@
     "c": "2412005",
     "n": "São Gonçalo do Amarante",
     "uf": "RN",
-    "v": 9958.1,
+    "v": 9958.5,
     "sel": "alta"
    },
    {
     "c": "2610707",
     "n": "Paulista",
     "uf": "PE",
-    "v": 9957.4,
+    "v": 9957.9,
     "sel": "alta"
    },
    {
     "c": "3302858",
     "n": "Mesquita",
     "uf": "RJ",
-    "v": 9951.3,
+    "v": 9952.6,
     "sel": "alta"
    },
    {
     "c": "3541703",
     "n": "Quatá",
     "uf": "SP",
-    "v": 9951.3,
+    "v": 9951.7,
     "sel": "alta"
    },
    {
     "c": "4313060",
     "n": "Nova Hartz",
     "uf": "RS",
-    "v": 9950.0,
+    "v": 9950.5,
     "sel": "media"
    },
    {
     "c": "2906709",
     "n": "Cândido Sales",
     "uf": "BA",
-    "v": 9948.6,
+    "v": 9949.1,
     "sel": "alta"
    },
    {
     "c": "2615409",
     "n": "Toritama",
     "uf": "PE",
-    "v": 9942.8,
+    "v": 9942.7,
     "sel": "alta"
    },
    {
     "c": "3516309",
     "n": "Francisco Morato",
     "uf": "SP",
-    "v": 9941.2,
+    "v": 9942.0,
     "sel": "alta"
    },
    {
     "c": "3110905",
     "n": "Campanha",
     "uf": "MG",
-    "v": 9941.1,
+    "v": 9941.3,
     "sel": "alta"
-   },
-   {
-    "c": "4310801",
-    "n": "Ivoti",
-    "uf": "RS",
-    "v": 9939.1,
-    "sel": "media"
    },
    {
     "c": "3303500",
     "n": "Nova Iguaçu",
     "uf": "RJ",
-    "v": 9937.0,
+    "v": 9937.8,
     "sel": "alta"
    },
    {
     "c": "3519303",
     "n": "Ibaté",
     "uf": "SP",
-    "v": 9935.8,
-    "sel": "alta"
-   },
-   {
-    "c": "2601904",
-    "n": "Bezerros",
-    "uf": "PE",
-    "v": 9934.5,
-    "sel": "alta"
-   },
-   {
-    "c": "3300209",
-    "n": "Araruama",
-    "uf": "RJ",
-    "v": 9927.7,
+    "v": 9936.3,
     "sel": "alta"
    },
    {
     "c": "3157005",
     "n": "Salinas",
     "uf": "MG",
-    "v": 9927.5,
+    "v": 9934.6,
     "sel": "alta"
    },
    {
-    "c": "5221403",
-    "n": "Trindade",
-    "uf": "GO",
-    "v": 9927.3,
-    "sel": "media"
-   },
-   {
-    "c": "3302205",
-    "n": "Itaperuna",
-    "uf": "RJ",
-    "v": 9923.6,
+    "c": "2601904",
+    "n": "Bezerros",
+    "uf": "PE",
+    "v": 9934.0,
     "sel": "alta"
    },
    {
     "c": "3303005",
     "n": "Miracema",
     "uf": "RJ",
-    "v": 9922.9,
+    "v": 9927.9,
     "sel": "alta"
+   },
+   {
+    "c": "5221403",
+    "n": "Trindade",
+    "uf": "GO",
+    "v": 9927.9,
+    "sel": "media"
+   },
+   {
+    "c": "3300209",
+    "n": "Araruama",
+    "uf": "RJ",
+    "v": 9927.2,
+    "sel": "alta"
+   },
+   {
+    "c": "4120606",
+    "n": "Prudentópolis",
+    "uf": "PR",
+    "v": 9924.8,
+    "sel": "alta"
+   },
+   {
+    "c": "4310801",
+    "n": "Ivoti",
+    "uf": "RS",
+    "v": 9924.6,
+    "sel": "media"
    }
   ]
  },
@@ -1554,7 +1554,7 @@
    "t": "Saldo de financiamentos imobiliários contabilizado no município",
    "selo": "observado",
    "d": "Verbete 169 do ESTBAN, somado sobre todas as dependências bancárias localizadas no município.",
-   "f": "BCB, Estatística Bancária Mensal por Município, data-base 2026-08.",
+   "f": "BCB, Estatística Bancária Mensal por Município, data-base 2026-09.",
    "l": "Não é crédito habitacional: soma imóveis residenciais, não residenciais, carteiras de LIG e financiamentos de infraestrutura, sem separar pessoa física de jurídica. E é o município da agência que escritura, não o do tomador."
   },
   {
@@ -1623,7 +1623,7 @@
  ],
  "limitacoes": [
   "O verbete 169 do ESTBAN não é crédito habitacional residencial de pessoa física: soma quatro rubricas COSIF, incluindo imóveis não residenciais e financiamentos de infraestrutura.",
-  "26,29% do saldo imobiliário nacional está contabilizado em um ou dois municípios, por 29 das 36 instituições com saldo no verbete. O mapa municipal mostra escrituração, não moradia.",
+  "26,43% do saldo imobiliário nacional está contabilizado em um ou dois municípios, por 30 das 36 instituições com saldo no verbete. O mapa municipal mostra escrituração, não moradia.",
   "3071 municípios não têm nenhuma dependência bancária reportando saldo imobiliário. Ausência de saldo não é ausência de crédito: é ausência de agência que o contabilize.",
   "As Informações do Mercado Imobiliário do BCB não têm detalhamento municipal. Nenhuma série dessa publicação é apresentada aqui em nível de município.",
   "O Censo 2022 é de julho de 2022; os dados de crédito são das data-bases correntes. A comparação entre os dois é estrutural, não temporal.",
@@ -1655,7 +1655,7 @@
  ],
  "datas": {
   "censo": 2022,
-  "estban": "2026-08",
+  "estban": "2026-09",
   "mi_credito": "2026-09-30",
   "mi_imoveis": "2026-08-31",
   "scr": "2026-10",
@@ -1674,7 +1674,8 @@
    "2026-05",
    "2026-06",
    "2026-07",
-   "2026-08"
+   "2026-08",
+   "2026-09"
   ],
   "excluida": {
    "data_base": "2025-03",
@@ -7860,11 +7861,11 @@
    "pgp": 3.78,
    "alp": 13.91,
    "renda_pc": 1068.16,
-   "estban169": 1560949486.0,
-   "poupanca": 2081895518.0,
+   "estban169": 1559734727.0,
+   "poupanca": 2091481773.0,
    "mi_carteira_pf": 1673277201.0,
-   "scr_imob_pf": 1665962039.0,
-   "scr_operacoes": 9167,
+   "scr_imob_pf": 1665433524.0,
+   "scr_operacoes": 9165,
    "scr_inad_pct": 0.7,
    "taxa_sfh": 13.91,
    "ltv_sfh": 69.39,
@@ -7885,11 +7886,11 @@
    "pgp": 8.07,
    "alp": 20.09,
    "renda_pc": 1035.41,
-   "estban169": 11699411990.0,
-   "poupanca": 9525511231.0,
+   "estban169": 11776448272.0,
+   "poupanca": 9564697121.0,
    "mi_carteira_pf": 12418149863.0,
-   "scr_imob_pf": 12560399770.0,
-   "scr_operacoes": 117888,
+   "scr_imob_pf": 12557760673.0,
+   "scr_operacoes": 117863,
    "scr_inad_pct": 1.67,
    "taxa_sfh": 13.9,
    "ltv_sfh": 66.86,
@@ -7897,7 +7898,7 @@
    "inad_sfh": 1.47,
    "valor_compra": 190000.0,
    "area_privativa": 69.99,
-   "razao_estban_mi": 0.94,
+   "razao_estban_mi": 0.95,
    "razao_mi_scr": 0.99
   },
   {
@@ -7910,11 +7911,11 @@
    "pgp": 4.68,
    "alp": 18.48,
    "renda_pc": 979.46,
-   "estban169": 8665029820.0,
-   "poupanca": 6906508505.0,
+   "estban169": 8786221376.0,
+   "poupanca": 6893447577.0,
    "mi_carteira_pf": 11463727277.0,
-   "scr_imob_pf": 11559831615.0,
-   "scr_operacoes": 70285,
+   "scr_imob_pf": 11555485724.0,
+   "scr_operacoes": 70260,
    "scr_inad_pct": 1.87,
    "taxa_sfh": 13.86,
    "ltv_sfh": 73.49,
@@ -7922,7 +7923,7 @@
    "inad_sfh": 1.57,
    "valor_compra": 395000.0,
    "area_privativa": 42.15,
-   "razao_estban_mi": 0.76,
+   "razao_estban_mi": 0.77,
    "razao_mi_scr": 0.99
   },
   {
@@ -7935,11 +7936,11 @@
    "pgp": 5.89,
    "alp": 15.19,
    "renda_pc": 1142.29,
-   "estban169": 1779269755.0,
-   "poupanca": 1680744772.0,
+   "estban169": 1780900263.0,
+   "poupanca": 1678887826.0,
    "mi_carteira_pf": 1396394119.0,
-   "scr_imob_pf": 1404713686.0,
-   "scr_operacoes": 7825,
+   "scr_imob_pf": 1404140816.0,
+   "scr_operacoes": 7823,
    "scr_inad_pct": 0.85,
    "taxa_sfh": 13.89,
    "ltv_sfh": 68.01,
@@ -7947,7 +7948,7 @@
    "inad_sfh": 0.83,
    "valor_compra": null,
    "area_privativa": null,
-   "razao_estban_mi": 1.27,
+   "razao_estban_mi": 1.28,
    "razao_mi_scr": 0.99
   },
   {
@@ -7960,11 +7961,11 @@
    "pgp": 4.99,
    "alp": 15.87,
    "renda_pc": 1079.58,
-   "estban169": 42727614241.0,
-   "poupanca": 54889183209.0,
+   "estban169": 43092595292.0,
+   "poupanca": 55055169424.0,
    "mi_carteira_pf": 46954808834.0,
-   "scr_imob_pf": 46977147465.0,
-   "scr_operacoes": 355789,
+   "scr_imob_pf": 46971308543.0,
+   "scr_operacoes": 355736,
    "scr_inad_pct": 2.09,
    "taxa_sfh": 13.87,
    "ltv_sfh": 66.81,
@@ -7972,7 +7973,7 @@
    "inad_sfh": 1.6,
    "valor_compra": 223780.0,
    "area_privativa": 66.0,
-   "razao_estban_mi": 0.91,
+   "razao_estban_mi": 0.92,
    "razao_mi_scr": 1.0
   },
   {
@@ -7985,11 +7986,11 @@
    "pgp": 5.31,
    "alp": 21.93,
    "renda_pc": 1056.24,
-   "estban169": 30645244405.0,
-   "poupanca": 24576082171.0,
+   "estban169": 30902775720.0,
+   "poupanca": 24585967188.0,
    "mi_carteira_pf": 35428572445.0,
-   "scr_imob_pf": 35718762793.0,
-   "scr_operacoes": 257416,
+   "scr_imob_pf": 35725660367.0,
+   "scr_operacoes": 257439,
    "scr_inad_pct": 1.57,
    "taxa_sfh": 13.93,
    "ltv_sfh": 69.04,
@@ -7997,7 +7998,7 @@
    "inad_sfh": 1.07,
    "valor_compra": 210000.0,
    "area_privativa": 76.64,
-   "razao_estban_mi": 0.86,
+   "razao_estban_mi": 0.87,
    "razao_mi_scr": 0.99
   },
   {
@@ -8010,11 +8011,11 @@
    "pgp": 9.53,
    "alp": 33.25,
    "renda_pc": 2999.18,
-   "estban169": 1615781298978.0,
-   "poupanca": 1037112967428.0,
+   "estban169": 33493437552.0,
+   "poupanca": 27052058054.0,
    "mi_carteira_pf": 37435179099.0,
-   "scr_imob_pf": 37619047231.0,
-   "scr_operacoes": 224775,
+   "scr_imob_pf": 37614686835.0,
+   "scr_operacoes": 224717,
    "scr_inad_pct": 1.28,
    "taxa_sfh": 13.85,
    "ltv_sfh": 64.93,
@@ -8022,7 +8023,7 @@
    "inad_sfh": 0.75,
    "valor_compra": 495000.0,
    "area_privativa": 60.24,
-   "razao_estban_mi": 43.16,
+   "razao_estban_mi": 0.89,
    "razao_mi_scr": 1.0
   },
   {
@@ -8035,11 +8036,11 @@
    "pgp": 5.05,
    "alp": 23.5,
    "renda_pc": 1651.38,
-   "estban169": 16259424715.0,
-   "poupanca": 19054052846.0,
+   "estban169": 16325485151.0,
+   "poupanca": 18927496863.0,
    "mi_carteira_pf": 17957516013.0,
-   "scr_imob_pf": 17945044611.0,
-   "scr_operacoes": 109057,
+   "scr_imob_pf": 17944183561.0,
+   "scr_operacoes": 109056,
    "scr_inad_pct": 0.86,
    "taxa_sfh": 13.73,
    "ltv_sfh": 62.32,
@@ -8060,11 +8061,11 @@
    "pgp": 14.36,
    "alp": 27.67,
    "renda_pc": 1696.52,
-   "estban169": 60372864203.0,
-   "poupanca": 26137877369.0,
+   "estban169": 60684193900.0,
+   "poupanca": 26012444044.0,
    "mi_carteira_pf": 78849198445.0,
-   "scr_imob_pf": 78906606518.0,
-   "scr_operacoes": 544382,
+   "scr_imob_pf": 78915810324.0,
+   "scr_operacoes": 544488,
    "scr_inad_pct": 2.11,
    "taxa_sfh": 13.85,
    "ltv_sfh": 67.0,
@@ -8085,12 +8086,12 @@
    "pgp": 5.41,
    "alp": 11.96,
    "renda_pc": 900.46,
-   "estban169": 13362729712.0,
-   "poupanca": 16239957840.0,
+   "estban169": 13432573552.0,
+   "poupanca": 16328715166.0,
    "mi_carteira_pf": 16961664095.0,
-   "scr_imob_pf": 17066042818.0,
-   "scr_operacoes": 145934,
-   "scr_inad_pct": 2.35,
+   "scr_imob_pf": 17061952270.0,
+   "scr_operacoes": 145892,
+   "scr_inad_pct": 2.34,
    "taxa_sfh": 13.91,
    "ltv_sfh": 70.01,
    "parcela_sfh": 1357.0,
@@ -8110,11 +8111,11 @@
    "pgp": 8.49,
    "alp": 22.47,
    "renda_pc": 1611.77,
-   "estban169": 124243003887.0,
-   "poupanca": 105635872346.0,
+   "estban169": 125214480004.0,
+   "poupanca": 105420962187.0,
    "mi_carteira_pf": 133423894797.0,
-   "scr_imob_pf": 133420383200.0,
-   "scr_operacoes": 981741,
+   "scr_imob_pf": 133424105907.0,
+   "scr_operacoes": 981776,
    "scr_inad_pct": 1.19,
    "taxa_sfh": 13.91,
    "ltv_sfh": 64.73,
@@ -8122,7 +8123,7 @@
    "inad_sfh": 0.81,
    "valor_compra": 347770.0,
    "area_privativa": 69.87,
-   "razao_estban_mi": 0.93,
+   "razao_estban_mi": 0.94,
    "razao_mi_scr": 1.0
   },
   {
@@ -8135,11 +8136,11 @@
    "pgp": 13.37,
    "alp": 24.52,
    "renda_pc": 1710.48,
-   "estban169": 17701627796.0,
-   "poupanca": 6626390838.0,
+   "estban169": 17820167179.0,
+   "poupanca": 6613596154.0,
    "mi_carteira_pf": 22674672284.0,
-   "scr_imob_pf": 22487311046.0,
-   "scr_operacoes": 163600,
+   "scr_imob_pf": 22486760952.0,
+   "scr_operacoes": 163604,
    "scr_inad_pct": 1.94,
    "taxa_sfh": 13.84,
    "ltv_sfh": 65.7,
@@ -8147,7 +8148,7 @@
    "inad_sfh": 1.75,
    "valor_compra": 330000.0,
    "area_privativa": 84.05,
-   "razao_estban_mi": 0.78,
+   "razao_estban_mi": 0.79,
    "razao_mi_scr": 1.01
   },
   {
@@ -8160,11 +8161,11 @@
    "pgp": 9.77,
    "alp": 27.78,
    "renda_pc": 1825.48,
-   "estban169": 22100944169.0,
-   "poupanca": 8041077306.0,
+   "estban169": 22287532950.0,
+   "poupanca": 7999224132.0,
    "mi_carteira_pf": 30595685109.0,
-   "scr_imob_pf": 30671483440.0,
-   "scr_operacoes": 187347,
+   "scr_imob_pf": 30672136615.0,
+   "scr_operacoes": 187322,
    "scr_inad_pct": 2.09,
    "taxa_sfh": 13.95,
    "ltv_sfh": 64.34,
@@ -8172,7 +8173,7 @@
    "inad_sfh": 1.67,
    "valor_compra": 424375.0,
    "area_privativa": 80.2,
-   "razao_estban_mi": 0.72,
+   "razao_estban_mi": 0.73,
    "razao_mi_scr": 1.0
   },
   {
@@ -8185,11 +8186,11 @@
    "pgp": 5.38,
    "alp": 15.36,
    "renda_pc": 993.75,
-   "estban169": 16505121551.0,
-   "poupanca": 15805961095.0,
+   "estban169": 16547130119.0,
+   "poupanca": 15798668496.0,
    "mi_carteira_pf": 16089144081.0,
-   "scr_imob_pf": 16142987147.0,
-   "scr_operacoes": 119199,
+   "scr_imob_pf": 16138477737.0,
+   "scr_operacoes": 119166,
    "scr_inad_pct": 1.3,
    "taxa_sfh": 13.39,
    "ltv_sfh": 68.19,
@@ -8210,11 +8211,11 @@
    "pgp": 8.46,
    "alp": 20.25,
    "renda_pc": 1098.88,
-   "estban169": 22683713804.0,
-   "poupanca": 13552770938.0,
+   "estban169": 22897761658.0,
+   "poupanca": 13607833985.0,
    "mi_carteira_pf": 24843360597.0,
-   "scr_imob_pf": 25113544420.0,
-   "scr_operacoes": 221104,
+   "scr_imob_pf": 25114525567.0,
+   "scr_operacoes": 221114,
    "scr_inad_pct": 1.01,
    "taxa_sfh": 13.87,
    "ltv_sfh": 65.82,
@@ -8222,7 +8223,7 @@
    "inad_sfh": 0.57,
    "valor_compra": 194985.0,
    "area_privativa": 49.99,
-   "razao_estban_mi": 0.91,
+   "razao_estban_mi": 0.92,
    "razao_mi_scr": 0.99
   },
   {
@@ -8235,11 +8236,11 @@
    "pgp": 5.04,
    "alp": 21.32,
    "renda_pc": 1141.74,
-   "estban169": 37805907418.0,
-   "poupanca": 30914658678.0,
+   "estban169": 38046936517.0,
+   "poupanca": 30951024667.0,
    "mi_carteira_pf": 36689302729.0,
-   "scr_imob_pf": 36947134192.0,
-   "scr_operacoes": 292823,
+   "scr_imob_pf": 36944269542.0,
+   "scr_operacoes": 292806,
    "scr_inad_pct": 0.87,
    "taxa_sfh": 13.93,
    "ltv_sfh": 67.24,
@@ -8247,7 +8248,7 @@
    "inad_sfh": 0.68,
    "valor_compra": 210000.0,
    "area_privativa": 62.65,
-   "razao_estban_mi": 1.03,
+   "razao_estban_mi": 1.04,
    "razao_mi_scr": 0.99
   },
   {
@@ -8260,11 +8261,11 @@
    "pgp": 6.26,
    "alp": 10.97,
    "renda_pc": 1009.94,
-   "estban169": 9467941985.0,
-   "poupanca": 11770698355.0,
+   "estban169": 9520248287.0,
+   "poupanca": 11891138753.0,
    "mi_carteira_pf": 10323656329.0,
-   "scr_imob_pf": 10389441217.0,
-   "scr_operacoes": 95461,
+   "scr_imob_pf": 10388183062.0,
+   "scr_operacoes": 95452,
    "scr_inad_pct": 2.17,
    "taxa_sfh": 13.84,
    "ltv_sfh": 66.39,
@@ -8285,11 +8286,11 @@
    "pgp": 12.6,
    "alp": 22.69,
    "renda_pc": 1965.31,
-   "estban169": 94475741323.0,
-   "poupanca": 49281692381.0,
+   "estban169": 95137871821.0,
+   "poupanca": 49203125360.0,
    "mi_carteira_pf": 113546648763.0,
-   "scr_imob_pf": 112793565754.0,
-   "scr_operacoes": 782935,
+   "scr_imob_pf": 112799838954.0,
+   "scr_operacoes": 782978,
    "scr_inad_pct": 0.61,
    "taxa_sfh": 13.89,
    "ltv_sfh": 64.65,
@@ -8297,7 +8298,7 @@
    "inad_sfh": 0.53,
    "valor_compra": 350000.0,
    "area_privativa": 69.32,
-   "razao_estban_mi": 0.83,
+   "razao_estban_mi": 0.84,
    "razao_mi_scr": 1.01
   },
   {
@@ -8310,11 +8311,11 @@
    "pgp": 5.55,
    "alp": 23.55,
    "renda_pc": 1847.44,
-   "estban169": 69342744203.0,
-   "poupanca": 112089671300.0,
+   "estban169": 69628192206.0,
+   "poupanca": 111819814934.0,
    "mi_carteira_pf": 90174905991.0,
-   "scr_imob_pf": 90113900845.0,
-   "scr_operacoes": 520902,
+   "scr_imob_pf": 90108287915.0,
+   "scr_operacoes": 520865,
    "scr_inad_pct": 2.08,
    "taxa_sfh": 13.95,
    "ltv_sfh": 64.21,
@@ -8335,11 +8336,11 @@
    "pgp": 8.83,
    "alp": 21.7,
    "renda_pc": 1247.15,
-   "estban169": 18329046845.0,
-   "poupanca": 10049238679.0,
+   "estban169": 18422827330.0,
+   "poupanca": 10055423007.0,
    "mi_carteira_pf": 18111538662.0,
-   "scr_imob_pf": 18285259768.0,
-   "scr_operacoes": 175107,
+   "scr_imob_pf": 18282262621.0,
+   "scr_operacoes": 175108,
    "scr_inad_pct": 1.29,
    "taxa_sfh": 13.91,
    "ltv_sfh": 66.53,
@@ -8347,7 +8348,7 @@
    "inad_sfh": 0.83,
    "valor_compra": 175000.0,
    "area_privativa": 67.35,
-   "razao_estban_mi": 1.01,
+   "razao_estban_mi": 1.02,
    "razao_mi_scr": 0.99
   },
   {
@@ -8360,11 +8361,11 @@
    "pgp": 7.27,
    "alp": 20.09,
    "renda_pc": 1374.26,
-   "estban169": 6629874292.0,
-   "poupanca": 4144023491.0,
+   "estban169": 6673420520.0,
+   "poupanca": 4109799024.0,
    "mi_carteira_pf": 7461887027.0,
-   "scr_imob_pf": 7454727337.0,
-   "scr_operacoes": 51584,
+   "scr_imob_pf": 7453321368.0,
+   "scr_operacoes": 51579,
    "scr_inad_pct": 0.77,
    "taxa_sfh": 13.77,
    "ltv_sfh": 67.73,
@@ -8385,11 +8386,11 @@
    "pgp": 5.62,
    "alp": 24.92,
    "renda_pc": 1143.94,
-   "estban169": 1735923006.0,
-   "poupanca": 1273816760.0,
+   "estban169": 1743863464.0,
+   "poupanca": 1292226052.0,
    "mi_carteira_pf": 2069673862.0,
-   "scr_imob_pf": 2074885915.0,
-   "scr_operacoes": 13444,
+   "scr_imob_pf": 2074041694.0,
+   "scr_operacoes": 13438,
    "scr_inad_pct": 1.15,
    "taxa_sfh": 13.83,
    "ltv_sfh": 70.48,
@@ -8410,11 +8411,11 @@
    "pgp": 10.8,
    "alp": 17.93,
    "renda_pc": 2042.57,
-   "estban169": 85118738869.0,
-   "poupanca": 91418712289.0,
+   "estban169": 85573462523.0,
+   "poupanca": 91281941708.0,
    "mi_carteira_pf": 94255598156.0,
-   "scr_imob_pf": 93780972574.0,
-   "scr_operacoes": 654042,
+   "scr_imob_pf": 93778345896.0,
+   "scr_operacoes": 654026,
    "scr_inad_pct": 1.83,
    "taxa_sfh": 13.82,
    "ltv_sfh": 64.4,
@@ -8422,7 +8423,7 @@
    "inad_sfh": 1.35,
    "valor_compra": 312000.0,
    "area_privativa": 54.55,
-   "razao_estban_mi": 0.9,
+   "razao_estban_mi": 0.91,
    "razao_mi_scr": 1.01
   },
   {
@@ -8435,11 +8436,11 @@
    "pgp": 10.58,
    "alp": 26.32,
    "renda_pc": 2221.02,
-   "estban169": 57514609381.0,
-   "poupanca": 34171542549.0,
+   "estban169": 57862690461.0,
+   "poupanca": 34031074562.0,
    "mi_carteira_pf": 71533691878.0,
-   "scr_imob_pf": 71281847732.0,
-   "scr_operacoes": 439930,
+   "scr_imob_pf": 71288104845.0,
+   "scr_operacoes": 439999,
    "scr_inad_pct": 0.68,
    "taxa_sfh": 13.86,
    "ltv_sfh": 63.07,
@@ -8447,7 +8448,7 @@
    "inad_sfh": 0.57,
    "valor_compra": 481771.0,
    "area_privativa": 73.2,
-   "razao_estban_mi": 0.8,
+   "razao_estban_mi": 0.81,
    "razao_mi_scr": 1.0
   },
   {
@@ -8460,11 +8461,11 @@
    "pgp": 7.72,
    "alp": 20.95,
    "renda_pc": 1181.91,
-   "estban169": 13040006345.0,
-   "poupanca": 10244173611.0,
+   "estban169": 13143827603.0,
+   "poupanca": 10237970828.0,
    "mi_carteira_pf": 12700494705.0,
-   "scr_imob_pf": 12177444542.0,
-   "scr_operacoes": 109759,
+   "scr_imob_pf": 12176842677.0,
+   "scr_operacoes": 109756,
    "scr_inad_pct": 1.63,
    "taxa_sfh": 13.67,
    "ltv_sfh": 66.32,
@@ -8485,11 +8486,11 @@
    "pgp": 11.43,
    "alp": 26.0,
    "renda_pc": 2092.42,
-   "estban169": 759849423344.0,
-   "poupanca": 309335335654.0,
+   "estban169": 767020763089.0,
+   "poupanca": 308683338917.0,
    "mi_carteira_pf": 517514896261.0,
-   "scr_imob_pf": 515353631258.0,
-   "scr_operacoes": 2943210,
+   "scr_imob_pf": 515365410055.0,
+   "scr_operacoes": 2943275,
    "scr_inad_pct": 1.29,
    "taxa_sfh": 13.97,
    "ltv_sfh": 64.5,
@@ -8497,7 +8498,7 @@
    "inad_sfh": 0.88,
    "valor_compra": 390000.0,
    "area_privativa": 63.72,
-   "razao_estban_mi": 1.47,
+   "razao_estban_mi": 1.48,
    "razao_mi_scr": 1.0
   },
   {
@@ -8510,11 +8511,11 @@
    "pgp": 8.12,
    "alp": 21.03,
    "renda_pc": 1392.66,
-   "estban169": 5683388521.0,
-   "poupanca": 4066366833.0,
+   "estban169": 5714804144.0,
+   "poupanca": 4038070557.0,
    "mi_carteira_pf": 6665993625.0,
-   "scr_imob_pf": 6655977098.0,
-   "scr_operacoes": 43822,
+   "scr_imob_pf": 6656717987.0,
+   "scr_operacoes": 43824,
    "scr_inad_pct": 1.41,
    "taxa_sfh": 13.92,
    "ltv_sfh": 65.7,
@@ -8522,7 +8523,7 @@
    "inad_sfh": 0.99,
    "valor_compra": 270742.0,
    "area_privativa": 83.47,
-   "razao_estban_mi": 0.85,
+   "razao_estban_mi": 0.86,
    "razao_mi_scr": 1.0
   }
  ],
@@ -8531,8 +8532,8 @@
    "i": 0,
    "nome": "CAIXA ECONOMICA FEDERAL",
    "cnpj8": "00360305",
-   "saldo": 2218741226004.0,
-   "part_nacional": 70.1,
+   "saldo": 1117612662716.0,
+   "part_nacional": 70.07,
    "municipios": 1618,
    "ql_mediano": 1.38,
    "ql_p90": 1.42
@@ -8541,117 +8542,117 @@
    "i": 1,
    "nome": "ITAÚ UNIBANCO S.A.",
    "cnpj8": "60701190",
-   "saldo": 341618172316.0,
-   "part_nacional": 10.79,
-   "municipios": 2,
-   "ql_na": "contabiliza em 2 município(s)"
+   "saldo": 172750236163.0,
+   "part_nacional": 10.83,
+   "municipios": 1,
+   "ql_na": "contabiliza em 1 município(s)"
   },
   {
    "i": 2,
    "nome": "BCO BRADESCO S.A.",
    "cnpj8": "60746948",
-   "saldo": 277967561026.0,
-   "part_nacional": 8.78,
-   "municipios": 2,
-   "ql_na": "contabiliza em 2 município(s)"
+   "saldo": 140137741120.0,
+   "part_nacional": 8.79,
+   "municipios": 1,
+   "ql_na": "contabiliza em 1 município(s)"
   },
   {
    "i": 3,
    "nome": "BCO SANTANDER (BRASIL) S.A.",
    "cnpj8": "90400888",
-   "saldo": 146954409106.0,
-   "part_nacional": 4.64,
-   "municipios": 2,
-   "ql_na": "contabiliza em 2 município(s)"
+   "saldo": 74133379684.0,
+   "part_nacional": 4.65,
+   "municipios": 1,
+   "ql_na": "contabiliza em 1 município(s)"
   },
   {
    "i": 4,
    "nome": "BCO DO BRASIL S.A.",
    "cnpj8": "00000000",
-   "saldo": 98594159327.0,
-   "part_nacional": 3.12,
+   "saldo": 49220706429.0,
+   "part_nacional": 3.09,
    "municipios": 2271,
-   "ql_mediano": 2.07,
-   "ql_p90": 32.1
+   "ql_mediano": 2.09,
+   "ql_p90": 32.41
   },
   {
    "i": 5,
    "nome": "BANCO INTER",
    "cnpj8": "00416968",
-   "saldo": 22654977618.0,
-   "part_nacional": 0.72,
-   "municipios": 2,
-   "ql_na": "contabiliza em 2 município(s)"
+   "saldo": 11749596766.0,
+   "part_nacional": 0.74,
+   "municipios": 1,
+   "ql_na": "contabiliza em 1 município(s)"
   },
   {
    "i": 6,
    "nome": "BCO DO ESTADO DO RS S.A.",
    "cnpj8": "92702067",
-   "saldo": 12870312044.0,
-   "part_nacional": 0.41,
-   "municipios": 2,
-   "ql_na": "contabiliza em 2 município(s)"
+   "saldo": 6411999779.0,
+   "part_nacional": 0.4,
+   "municipios": 1,
+   "ql_na": "contabiliza em 1 município(s)"
   },
   {
    "i": 7,
    "nome": "BCO DO NORDESTE DO BRASIL S.A.",
    "cnpj8": "07237373",
-   "saldo": 8156546883.0,
-   "part_nacional": 0.26,
-   "municipios": 9,
-   "ql_na": "contabiliza em 9 município(s)"
+   "saldo": 4039220801.0,
+   "part_nacional": 0.25,
+   "municipios": 8,
+   "ql_na": "contabiliza em 8 município(s)"
   },
   {
    "i": 8,
    "nome": "BANCO COOPERATIVO SICREDI",
    "cnpj8": "01181521",
-   "saldo": 7048195374.0,
-   "part_nacional": 0.22,
-   "municipios": 2,
-   "ql_na": "contabiliza em 2 município(s)"
+   "saldo": 3645145396.0,
+   "part_nacional": 0.23,
+   "municipios": 1,
+   "ql_na": "contabiliza em 1 município(s)"
   },
   {
    "i": 9,
    "nome": "BANCO BTG PACTUAL S.A.",
    "cnpj8": "30306294",
-   "saldo": 6633950940.0,
+   "saldo": 3329715156.0,
    "part_nacional": 0.21,
-   "municipios": 2,
-   "ql_na": "contabiliza em 2 município(s)"
+   "municipios": 1,
+   "ql_na": "contabiliza em 1 município(s)"
   },
   {
    "i": 10,
    "nome": "BCO BANESTES S.A.",
    "cnpj8": "28127603",
-   "saldo": 5461109116.0,
+   "saldo": 2758125107.0,
    "part_nacional": 0.17,
-   "municipios": 2,
-   "ql_na": "contabiliza em 2 município(s)"
+   "municipios": 1,
+   "ql_na": "contabiliza em 1 município(s)"
   },
   {
    "i": 11,
    "nome": "BCO ABC BRASIL S.A.",
    "cnpj8": "28195667",
-   "saldo": 3152607160.0,
+   "saldo": 1593670232.0,
    "part_nacional": 0.1,
-   "municipios": 2,
-   "ql_na": "contabiliza em 2 município(s)"
+   "municipios": 1,
+   "ql_na": "contabiliza em 1 município(s)"
   },
   {
    "i": 12,
    "nome": "BCO DO EST. DO PA S.A.",
    "cnpj8": "04913711",
-   "saldo": 3037260529.0,
+   "saldo": 1533716935.0,
    "part_nacional": 0.1,
-   "municipios": 107,
-   "ql_mediano": 530.5,
-   "ql_p90": 1042.08
+   "municipios": 106,
+   "ql_mediano": 556.64,
+   "ql_p90": 1040.02
   },
   {
    "i": 13,
    "nome": "BANCO SICOOB S.A.",
    "cnpj8": "02038232",
-   "saldo": 2897202979.0,
+   "saldo": 1484174517.0,
    "part_nacional": 0.09,
    "municipios": 1,
    "ql_na": "contabiliza em 1 município(s)"
@@ -8660,208 +8661,208 @@
    "i": 14,
    "nome": "BCO SAFRA S.A.",
    "cnpj8": "58160789",
-   "saldo": 2344243398.0,
+   "saldo": 1185002241.0,
    "part_nacional": 0.07,
-   "municipios": 3,
-   "ql_na": "contabiliza em 3 município(s)"
+   "municipios": 2,
+   "ql_na": "contabiliza em 2 município(s)"
   },
   {
    "i": 15,
    "nome": "BCO DO EST. DE SE S.A.",
    "cnpj8": "13009717",
-   "saldo": 1792739756.0,
+   "saldo": 903136007.0,
    "part_nacional": 0.06,
-   "municipios": 44,
-   "ql_mediano": 169.15,
-   "ql_p90": 1765.5
+   "municipios": 43,
+   "ql_mediano": 180.99,
+   "ql_p90": 1766.17
   },
   {
    "i": 16,
    "nome": "BANCO ORIGINAL",
    "cnpj8": "92894922",
-   "saldo": 1082320518.0,
-   "part_nacional": 0.03,
-   "municipios": 2,
-   "ql_na": "contabiliza em 2 município(s)"
+   "saldo": 573900434.0,
+   "part_nacional": 0.04,
+   "municipios": 1,
+   "ql_na": "contabiliza em 1 município(s)"
   },
   {
    "i": 17,
    "nome": "BCO RIBEIRAO PRETO S.A.",
    "cnpj8": "00517645",
-   "saldo": 910918980.0,
+   "saldo": 453669657.0,
    "part_nacional": 0.03,
-   "municipios": 2,
-   "ql_na": "contabiliza em 2 município(s)"
+   "municipios": 1,
+   "ql_na": "contabiliza em 1 município(s)"
   },
   {
    "i": 18,
    "nome": "BCO BS2 S.A.",
    "cnpj8": "71027866",
-   "saldo": 522766466.0,
+   "saldo": 268012783.0,
    "part_nacional": 0.02,
-   "municipios": 2,
-   "ql_na": "contabiliza em 2 município(s)"
+   "municipios": 1,
+   "ql_na": "contabiliza em 1 município(s)"
   },
   {
    "i": 19,
    "nome": "BCO SOFISA S.A.",
    "cnpj8": "60889128",
-   "saldo": 454462916.0,
+   "saldo": 237912106.0,
    "part_nacional": 0.01,
-   "municipios": 4,
-   "ql_na": "contabiliza em 4 município(s)"
+   "municipios": 3,
+   "ql_na": "contabiliza em 3 município(s)"
   },
   {
    "i": 20,
    "nome": "BCO C6 S.A.",
    "cnpj8": "31872495",
-   "saldo": 412327238.0,
+   "saldo": 206017275.0,
    "part_nacional": 0.01,
-   "municipios": 2,
-   "ql_na": "contabiliza em 2 município(s)"
+   "municipios": 1,
+   "ql_na": "contabiliza em 1 município(s)"
   },
   {
    "i": 21,
    "nome": "BCO PINE S.A.",
    "cnpj8": "62144175",
-   "saldo": 396117754.0,
+   "saldo": 184122852.0,
    "part_nacional": 0.01,
-   "municipios": 2,
-   "ql_na": "contabiliza em 2 município(s)"
+   "municipios": 1,
+   "ql_na": "contabiliza em 1 município(s)"
   },
   {
    "i": 22,
    "nome": "BCO DAYCOVAL S.A",
    "cnpj8": "62232889",
-   "saldo": 267312810.0,
+   "saldo": 129454674.0,
    "part_nacional": 0.01,
-   "municipios": 2,
-   "ql_na": "contabiliza em 2 município(s)"
+   "municipios": 1,
+   "ql_na": "contabiliza em 1 município(s)"
   },
   {
    "i": 23,
-   "nome": "BCO XP S.A.",
-   "cnpj8": "33264668",
-   "saldo": 222668724.0,
+   "nome": "BANCO BARI S.A.",
+   "cnpj8": "00556603",
+   "saldo": 103610606.0,
    "part_nacional": 0.01,
-   "municipios": 2,
-   "ql_na": "contabiliza em 2 município(s)"
+   "municipios": 1,
+   "ql_na": "contabiliza em 1 município(s)"
   },
   {
    "i": 24,
-   "nome": "BANCO BARI S.A.",
-   "cnpj8": "00556603",
-   "saldo": 198564016.0,
+   "nome": "BCO BOCOM BBM S.A.",
+   "cnpj8": "15114366",
+   "saldo": 97677461.0,
    "part_nacional": 0.01,
-   "municipios": 2,
-   "ql_na": "contabiliza em 2 município(s)"
+   "municipios": 1,
+   "ql_na": "contabiliza em 1 município(s)"
   },
   {
    "i": 25,
-   "nome": "BCO BOCOM BBM S.A.",
-   "cnpj8": "15114366",
-   "saldo": 198164604.0,
-   "part_nacional": 0.01,
-   "municipios": 2,
-   "ql_na": "contabiliza em 2 município(s)"
+   "nome": "BCO XP S.A.",
+   "cnpj8": "33264668",
+   "saldo": 62564761.0,
+   "part_nacional": 0.0,
+   "municipios": 1,
+   "ql_na": "contabiliza em 1 município(s)"
   },
   {
    "i": 26,
    "nome": "BCO GUANABARA S.A.",
    "cnpj8": "31880826",
-   "saldo": 118020242.0,
+   "saldo": 57938960.0,
    "part_nacional": 0.0,
-   "municipios": 2,
-   "ql_na": "contabiliza em 2 município(s)"
+   "municipios": 1,
+   "ql_na": "contabiliza em 1 município(s)"
   },
   {
    "i": 27,
-   "nome": "BCO MERCANTIL DO BRASIL S.A.",
-   "cnpj8": "17184037",
-   "saldo": 78014210.0,
+   "nome": "BCO LUSO BRASILEIRO S.A.",
+   "cnpj8": "59118133",
+   "saldo": 42125192.0,
    "part_nacional": 0.0,
-   "municipios": 2,
-   "ql_na": "contabiliza em 2 município(s)"
+   "municipios": 1,
+   "ql_na": "contabiliza em 1 município(s)"
   },
   {
    "i": 28,
-   "nome": "BCO PAULISTA S.A.",
-   "cnpj8": "61820817",
-   "saldo": 62248168.0,
+   "nome": "BCO MERCANTIL DO BRASIL S.A.",
+   "cnpj8": "17184037",
+   "saldo": 38802906.0,
    "part_nacional": 0.0,
-   "municipios": 2,
-   "ql_na": "contabiliza em 2 município(s)"
+   "municipios": 1,
+   "ql_na": "contabiliza em 1 município(s)"
   },
   {
    "i": 29,
-   "nome": "BCO BMG S.A.",
-   "cnpj8": "61186680",
-   "saldo": 58758854.0,
+   "nome": "BCO PAULISTA S.A.",
+   "cnpj8": "61820817",
+   "saldo": 30477847.0,
    "part_nacional": 0.0,
-   "municipios": 2,
-   "ql_na": "contabiliza em 2 município(s)"
+   "municipios": 1,
+   "ql_na": "contabiliza em 1 município(s)"
   },
   {
    "i": 30,
-   "nome": "BANCO PAN",
-   "cnpj8": "59285411",
-   "saldo": 54874484.0,
+   "nome": "BCO BMG S.A.",
+   "cnpj8": "61186680",
+   "saldo": 28900377.0,
    "part_nacional": 0.0,
-   "municipios": 2,
-   "ql_na": "contabiliza em 2 município(s)"
+   "municipios": 1,
+   "ql_na": "contabiliza em 1 município(s)"
   },
   {
    "i": 31,
-   "nome": "OURIBANK S.A.",
-   "cnpj8": "78632767",
-   "saldo": 51244940.0,
+   "nome": "BANCO PAN",
+   "cnpj8": "59285411",
+   "saldo": 27252914.0,
    "part_nacional": 0.0,
-   "municipios": 2,
-   "ql_na": "contabiliza em 2 município(s)"
+   "municipios": 1,
+   "ql_na": "contabiliza em 1 município(s)"
   },
   {
    "i": 32,
-   "nome": "BANCO SEMEAR",
-   "cnpj8": "00795423",
-   "saldo": 34302226.0,
+   "nome": "OURIBANK S.A.",
+   "cnpj8": "78632767",
+   "saldo": 27191737.0,
    "part_nacional": 0.0,
-   "municipios": 2,
-   "ql_na": "contabiliza em 2 município(s)"
+   "municipios": 1,
+   "ql_na": "contabiliza em 1 município(s)"
   },
   {
    "i": 33,
-   "nome": "BCO FIBRA S.A.",
-   "cnpj8": "58616418",
-   "saldo": 26687576.0,
+   "nome": "BANCO SEMEAR",
+   "cnpj8": "00795423",
+   "saldo": 16997314.0,
    "part_nacional": 0.0,
-   "municipios": 2,
-   "ql_na": "contabiliza em 2 município(s)"
+   "municipios": 1,
+   "ql_na": "contabiliza em 1 município(s)"
   },
   {
    "i": 34,
-   "nome": "BCO LUSO BRASILEIRO S.A.",
-   "cnpj8": "59118133",
-   "saldo": 5862732.0,
+   "nome": "BCO FIBRA S.A.",
+   "cnpj8": "58616418",
+   "saldo": 14835904.0,
    "part_nacional": 0.0,
-   "municipios": 2,
-   "ql_na": "contabiliza em 2 município(s)"
+   "municipios": 1,
+   "ql_na": "contabiliza em 1 município(s)"
   },
   {
    "i": 35,
    "nome": "BOC BRASIL",
    "cnpj8": "07450604",
-   "saldo": 1283010.0,
+   "saldo": 650871.0,
    "part_nacional": 0.0,
-   "municipios": 2,
-   "ql_na": "contabiliza em 2 município(s)"
+   "municipios": 1,
+   "ql_na": "contabiliza em 1 município(s)"
   }
  ],
  "concentracao_contabil": {
   "selo": "calculado",
   "instituicoes_total": 36,
-  "instituicoes_ate_2_municipios": 29,
-  "saldo_dessas": 831960955231.0,
-  "part_dessas": 26.29,
+  "instituicoes_ate_2_municipios": 30,
+  "saldo_dessas": 421542990686.0,
+  "part_dessas": 26.43,
   "leitura": "Um terço do saldo imobiliário do país está contabilizado em um ou dois municípios por instituições que operam em todo o território. O mapa do verbete 169 mostra onde o saldo é escriturado, não onde moram as pessoas que tomaram o crédito."
  },
  "nomes_instituicoes": [
@@ -8888,10 +8889,11 @@
   "BCO C6 S.A.",
   "BCO PINE S.A.",
   "BCO DAYCOVAL S.A",
-  "BCO XP S.A.",
   "BANCO BARI S.A.",
   "BCO BOCOM BBM S.A.",
+  "BCO XP S.A.",
   "BCO GUANABARA S.A.",
+  "BCO LUSO BRASILEIRO S.A.",
   "BCO MERCANTIL DO BRASIL S.A.",
   "BCO PAULISTA S.A.",
   "BCO BMG S.A.",
@@ -8899,7 +8901,6 @@
   "OURIBANK S.A.",
   "BANCO SEMEAR",
   "BCO FIBRA S.A.",
-  "BCO LUSO BRASILEIRO S.A.",
   "BOC BRASIL"
  ],
  "simulador": {
@@ -8924,15 +8925,15 @@
   ]
  },
  "totais": {
-  "estban169": 3165081594044.0,
+  "estban169": 1595090345680.0,
   "municipios_com_saldo": 2499,
   "municipios_sem_dependencia": 3071,
   "instituicoes_no_169": 36,
-  "mediana_saldo_por_domicilio": 5546.0,
+  "mediana_saldo_por_domicilio": 5572.0,
   "selos": {
-   "alta": 1014,
-   "media": 1467,
-   "baixa": 18,
+   "alta": 1011,
+   "media": 1468,
+   "baixa": 20,
    "sem_dependencia": 3071
   }
  },

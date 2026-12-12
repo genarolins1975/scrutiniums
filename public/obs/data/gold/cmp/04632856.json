@@ -3,7 +3,7 @@
  "nome": "CREDISIS - CENTRAL DE COOPERATIVAS DE CRÉDITO LTDA.",
  "sr": "S4",
  "tcb": "B3C",
- "porte_quartil": "P4",
+ "porte_quartil": null,
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -205,7 +206,8 @@
    "202509": 94174718.08,
    "202512": 92867824.05,
    "202603": 96217942.51,
-   "202606": 99595075.36
+   "202606": 99595075.36,
+   "202609": 82731942.01
   },
   "captacoes": {
    "201503": 3135199.46,
@@ -309,7 +311,8 @@
    "202509": 27.721709536905596,
    "202512": 26.8743723676654,
    "202603": 25.5593059667164,
-   "202606": 24.5548706434355
+   "202606": 24.5548706434355,
+   "202609": 23.041388708211898
   },
   "indice_capital_principal": {
    "202503": 17.4645969820615,
@@ -317,7 +320,8 @@
    "202509": 27.721709536905596,
    "202512": 26.8743723676654,
    "202603": 25.5593059667164,
-   "202606": 24.5548706434355
+   "202606": 24.5548706434355,
+   "202609": 23.041388708211898
   },
   "indice_capital_nivel1": {
    "202503": 17.4645969820615,
@@ -325,7 +329,8 @@
    "202509": 27.721709536905596,
    "202512": 26.8743723676654,
    "202603": 25.5593059667164,
-   "202606": 24.5548706434355
+   "202606": 24.5548706434355,
+   "202609": 23.041388708211898
   },
   "patrimonio_referencia": {
    "202503": 109977893.47,
@@ -333,7 +338,8 @@
    "202509": 126933725.1,
    "202512": 143120430.87,
    "202603": 143696259.79,
-   "202606": 145277108.28
+   "202606": 145277108.28,
+   "202609": 141976071.28
   },
   "rwa": {
    "202503": 298557606.45,
@@ -341,7 +347,8 @@
    "202509": 257223159.89,
    "202512": 288970716.97,
    "202603": 288505835.71,
-   "202606": 323999692.74
+   "202606": 323999692.74,
+   "202609": 356049366.01
   },
   "razao_alavancagem": {
    "202503": 7.08467066910807,
@@ -349,7 +356,8 @@
    "202509": 6.68842488022527,
    "202512": 7.31376977120205,
    "202603": 7.29855966919481,
-   "202606": 5.88626017257132
+   "202606": 5.88626017257132,
+   "202609": 5.39385964600182
   },
   "provisao_credito": {
    "202503": 2076256.96,
@@ -357,7 +365,8 @@
    "202509": 1789319.65,
    "202512": 1764488.66,
    "202603": 1828140.92,
-   "202606": 1892306.43
+   "202606": 1892306.43,
+   "202609": 1571906.89
   },
   "roe_periodo": {
    "201503": -0.33542693669340323,
@@ -461,61 +470,9 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   }
  },
- "gerado_em": "2026-12-11T02:51:24+00:00",
- "semelhantes": {
-  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
-  "lista": [
-   {
-    "cod": "37880206",
-    "nome": "CORA SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO S.A.",
-    "sr": "S5",
-    "ativo_brl": 3121460969.63
-   },
-   {
-    "cod": "14796606",
-    "nome": "ADYEN DO BRASIL INSTITUICAO DE PAGAMENTO LTDA.",
-    "sr": null,
-    "ativo_brl": 3178633057.75
-   },
-   {
-    "cod": "19540550",
-    "nome": "ASAAS GESTÃO FINANCEIRA INSTITUIÇÃO DE PAGAMENTO S.A.",
-    "sr": "S4",
-    "ativo_brl": 3015510473.04
-   },
-   {
-    "cod": "14568725",
-    "nome": "COOPERATIVA CENTRAL DE ECONOMIA E CRÉDITO SICOOB UNIMAIS RIO LTDA.",
-    "sr": "S4",
-    "ativo_brl": 2971468160.27
-   },
-   {
-    "cod": "24313102",
-    "nome": "99PAY INSTITUICAO DE PAGAMENTO S.A.",
-    "sr": "S5",
-    "ativo_brl": 3355480116.6
-   },
-   {
-    "cod": "22177858",
-    "nome": "INTER PAG INSTITUIÇÃO DE PAGAMENTO S.A.",
-    "sr": "S3",
-    "ativo_brl": 2922090961.72
-   },
-   {
-    "cod": "16668076",
-    "nome": "SUMUP INSTITUICAO DE PAGAMENTO BRASIL LTDA",
-    "sr": "S4",
-    "ativo_brl": 2843509822.12
-   },
-   {
-    "cod": "87437687",
-    "nome": "COOPERATIVA CENTRAL DE CRÉDITO, POUPANÇA E INVESTIMENTO DO SUL E SUDESTE - CENTRAL SICREDI SUL/SUDESTE",
-    "sr": "S4",
-    "ativo_brl": 2830095876.88
-   }
-  ]
- }
+ "gerado_em": "2026-12-12T02:56:53+00:00"
 }

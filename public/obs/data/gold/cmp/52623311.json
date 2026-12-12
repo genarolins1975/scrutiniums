@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO RURAL DOS PLANTADORES DE CANA DA REGIÃO DE IGARAPAVA",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": "P1",
+ "porte_quartil": null,
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -204,7 +205,8 @@
    "202506": 5219124.06,
    "202509": 5215642.25,
    "202512": 6161075.87,
-   "202606": 6800636.47
+   "202606": 6800636.47,
+   "202609": 7042414.29
   },
   "captacoes": {
    "201503": 0.0,
@@ -308,7 +310,8 @@
    "202509": 156.784657104501,
    "202512": 146.393206328249,
    "202603": 136.28293892080902,
-   "202606": 136.147526950034
+   "202606": 136.147526950034,
+   "202609": 135.015100521725
   },
   "patrimonio_referencia": {
    "202503": 8967006.09,
@@ -316,7 +319,8 @@
    "202509": 9016316.12,
    "202512": 9068532.38,
    "202603": 9177892.82,
-   "202606": 9289798.89
+   "202606": 9289798.89,
+   "202609": 9385661.73
   },
   "rwa": {
    "202503": 5101802.08,
@@ -324,7 +328,8 @@
    "202509": 5498888.21,
    "202512": 5942764.07,
    "202603": 6477359.41,
-   "202606": 6566252.18
+   "202606": 6566252.18,
+   "202609": 6696119.39
   },
   "provisao_credito": {
    "202503": 93171.34,
@@ -332,7 +337,8 @@
    "202509": 99097.18,
    "202512": 117060.44,
    "202603": 124574.72,
-   "202606": 119221.14
+   "202606": 119221.14,
+   "202609": 123452.0
   },
   "roe_periodo": {
    "201503": 0.13118132975285376,
@@ -435,68 +441,17 @@
    "202506": 0.0,
    "202509": 0.0,
    "202512": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "atraso15_rural_pf": {
    "202503": 0.0,
    "202506": 0.0,
    "202509": 0.0,
    "202512": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   }
  },
- "gerado_em": "2026-12-11T02:51:24+00:00",
- "semelhantes": {
-  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
-  "lista": [
-   {
-    "cod": "01788147",
-    "nome": "H.COMMCOR DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
-    "sr": "S4",
-    "ativo_brl": 10747884.96
-   },
-   {
-    "cod": "02104058",
-    "nome": "COOPERATIVA DE CRÉDITO MÚTUO DOS EMPREGADOS DA PILKINGTON BRASIL",
-    "sr": "S5",
-    "ativo_brl": 11074993.85
-   },
-   {
-    "cod": "44077014",
-    "nome": "BR-CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-    "sr": "S4",
-    "ativo_brl": 11175262.95
-   },
-   {
-    "cod": "38593706",
-    "nome": "MULTICRED SOCIEDADE DE CRÉDITO DIRETO S.A.",
-    "sr": "S5",
-    "ativo_brl": 11214565.9
-   },
-   {
-    "cod": "07693858",
-    "nome": "HSCM - SOCIEDADE DE CRÉDITO AO MICROEMPREENDEDOR E À EMPRESA DE PEQUENO PORTE LTDA.",
-    "sr": "S5",
-    "ativo_brl": 10487991.11
-   },
-   {
-    "cod": "32192325",
-    "nome": "UZZIPAY INSTITUIÇÃO DE PAGAMENTO S.A.",
-    "sr": null,
-    "ativo_brl": 11330578.38
-   },
-   {
-    "cod": "48584954",
-    "nome": "DGBK CREDIT S.A. - SOCIEDADE DE CRÉDITO DIRETO.",
-    "sr": "S5",
-    "ativo_brl": 11427164.31
-   },
-   {
-    "cod": "17312661",
-    "nome": "AMARIL FRANKLIN CORRETORA DE TÍTULOS E VALORES LTDA",
-    "sr": "S4",
-    "ativo_brl": 11443143.87
-   }
-  ]
- }
+ "gerado_em": "2026-12-12T02:56:53+00:00"
 }

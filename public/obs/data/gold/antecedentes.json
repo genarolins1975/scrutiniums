@@ -389,15 +389,15 @@
      "transformacao": "yoy",
      "racional": "Atividade agregada antecede renda e emprego, que determinam a capacidade de servir dívidas.",
      "melhor_defasagem_meses": 1,
-     "correlacao_melhor_defasagem": 0.139,
+     "correlacao_melhor_defasagem": 0.137,
      "ccf": [
       {
        "lag": 0,
-       "corr": 0.018
+       "corr": 0.016
       },
       {
        "lag": 1,
-       "corr": 0.139
+       "corr": 0.137
       },
       {
        "lag": 2,
@@ -409,7 +409,7 @@
       },
       {
        "lag": 4,
-       "corr": 0.1
+       "corr": 0.103
       },
       {
        "lag": 5,
@@ -417,15 +417,15 @@
       },
       {
        "lag": 6,
-       "corr": 0.049
+       "corr": 0.05
       },
       {
        "lag": 7,
-       "corr": 0.086
+       "corr": 0.089
       },
       {
        "lag": 8,
-       "corr": 0.092
+       "corr": 0.091
       },
       {
        "lag": 9,
@@ -433,7 +433,7 @@
       },
       {
        "lag": 10,
-       "corr": 0.057
+       "corr": 0.06
       },
       {
        "lag": 11,
@@ -441,14 +441,14 @@
       },
       {
        "lag": 12,
-       "corr": 0.026
+       "corr": 0.027
       }
      ],
-     "granger_F": 1.54,
+     "granger_F": 1.55,
      "granger_significativo_5pct": false,
-     "ganho_oos_pct": 1.5,
+     "ganho_oos_pct": 1.9,
      "estabilidade_metade1": -0.269,
-     "estabilidade_metade2": 0.351,
+     "estabilidade_metade2": 0.345,
      "estavel": false,
      "criterios": {
       "lideranca_temporal": false,
@@ -458,7 +458,7 @@
      },
      "criterios_atendidos": "0/4",
      "status": "reprovado",
-     "n_obs": 162
+     "n_obs": 163
     },
     {
      "candidato": "concessoes_total",
@@ -1006,15 +1006,15 @@
      "transformacao": "yoy",
      "racional": "Atividade agregada antecede renda e emprego, que determinam a capacidade de servir dívidas.",
      "melhor_defasagem_meses": 8,
-     "correlacao_melhor_defasagem": 0.181,
+     "correlacao_melhor_defasagem": 0.179,
      "ccf": [
       {
        "lag": 0,
-       "corr": 0.023
+       "corr": 0.021
       },
       {
        "lag": 1,
-       "corr": 0.168
+       "corr": 0.166
       },
       {
        "lag": 2,
@@ -1026,23 +1026,23 @@
       },
       {
        "lag": 4,
-       "corr": 0.175
+       "corr": 0.177
       },
       {
        "lag": 5,
-       "corr": 0.161
+       "corr": 0.162
       },
       {
        "lag": 6,
-       "corr": 0.107
+       "corr": 0.108
       },
       {
        "lag": 7,
-       "corr": 0.153
+       "corr": 0.157
       },
       {
        "lag": 8,
-       "corr": 0.181
+       "corr": 0.179
       },
       {
        "lag": 9,
@@ -1050,7 +1050,7 @@
       },
       {
        "lag": 10,
-       "corr": 0.143
+       "corr": 0.146
       },
       {
        "lag": 11,
@@ -1061,11 +1061,11 @@
        "corr": 0.096
       }
      ],
-     "granger_F": 2.21,
+     "granger_F": 2.23,
      "granger_significativo_5pct": false,
-     "ganho_oos_pct": 3.9,
-     "estabilidade_metade1": 0.006,
-     "estabilidade_metade2": 0.212,
+     "ganho_oos_pct": 4.2,
+     "estabilidade_metade1": 0.029,
+     "estabilidade_metade2": 0.214,
      "estavel": false,
      "criterios": {
       "lideranca_temporal": false,
@@ -1075,7 +1075,7 @@
      },
      "criterios_atendidos": "1/4",
      "status": "reprovado",
-     "n_obs": 162
+     "n_obs": 163
     },
     {
      "candidato": "papelao",
@@ -1795,7 +1795,7 @@
       },
       {
        "lag": 4,
-       "corr": -0.002
+       "corr": -0.001
       },
       {
        "lag": 5,
@@ -1811,7 +1811,7 @@
       },
       {
        "lag": 8,
-       "corr": -0.019
+       "corr": -0.02
       },
       {
        "lag": 9,
@@ -1819,11 +1819,11 @@
       },
       {
        "lag": 10,
-       "corr": -0.043
+       "corr": -0.042
       },
       {
        "lag": 11,
-       "corr": -0.003
+       "corr": -0.002
       },
       {
        "lag": 12,
@@ -1832,9 +1832,9 @@
      ],
      "granger_F": 0.43,
      "granger_significativo_5pct": false,
-     "ganho_oos_pct": -0.3,
-     "estabilidade_metade1": -0.287,
-     "estabilidade_metade2": 0.335,
+     "ganho_oos_pct": -0.0,
+     "estabilidade_metade1": -0.288,
+     "estabilidade_metade2": 0.334,
      "estavel": false,
      "criterios": {
       "lideranca_temporal": false,
@@ -1844,7 +1844,7 @@
      },
      "criterios_atendidos": "0/4",
      "status": "reprovado",
-     "n_obs": 162
+     "n_obs": 163
     }
    ],
    "n_testes_executados": 8,
@@ -1852,5 +1852,5 @@
    "limitacoes": "Aproximação qui-quadrado no teste F; sem controle formal de múltiplos testes (mitigado por lista ex-ante pequena); ganho OOS medido em h=1 — horizontes longos na integração ao ensemble (Fase 2b); dados revisados podem diferir do vintage disponível em tempo real (nowcasting na Fase 2b)."
   }
  },
- "gerado_em": "2026-12-11T02:51:07+00:00"
+ "gerado_em": "2026-12-12T02:56:32+00:00"
 }

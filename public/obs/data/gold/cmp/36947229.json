@@ -3,7 +3,7 @@
  "nome": "COBUCCIO S/A - SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTOS",
  "sr": "S4",
  "tcb": "N1",
- "porte_quartil": "P3",
+ "porte_quartil": null,
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -202,7 +203,8 @@
    "202509": 387177.16,
    "202512": 272057.43,
    "202603": 336143.6,
-   "202606": 367057.29
+   "202606": 367057.29,
+   "202609": 406138.0
   },
   "roe_periodo": {
    "202006": 0.0,
@@ -274,58 +276,5 @@
    "202603": 68.70949480447584
   }
  },
- "gerado_em": "2026-12-11T02:51:24+00:00",
- "semelhantes": {
-  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
-  "lista": [
-   {
-    "cod": "19307785",
-    "nome": "BRAZA BANK S.A. BANCO DE CÂMBIO",
-    "sr": "S4",
-    "ativo_brl": 352776080.4
-   },
-   {
-    "cod": "10314753",
-    "nome": "STRADA PAY INSTITUIÇÃO DE PAGAMENTO LTDA.",
-    "sr": null,
-    "ativo_brl": 357224688.5
-   },
-   {
-    "cod": "26264220",
-    "nome": "ZERO INSTITUIÇÃO DE PAGAMENTO S.A.",
-    "sr": null,
-    "ativo_brl": 360181560.05
-   },
-   {
-    "cod": "09437293",
-    "nome": "BRINKS PAY INSTITUICAO DE PAGAMENTO LTDA",
-    "sr": null,
-    "ativo_brl": 342800565.82
-   },
-   {
-    "cod": "32343119",
-    "nome": "MÊNTORE INSTITUIÇÃO DE PAGAMENTO S.A.",
-    "sr": null,
-    "ativo_brl": 340339975.12
-   },
-   {
-    "cod": "03183937",
-    "nome": "AGÊNCIA DE FOMENTO DO ESTADO DO AMAZONAS S.A. - AFEAM",
-    "sr": "S4",
-    "ativo_brl": 367623027.59
-   },
-   {
-    "cod": "03311443",
-    "nome": "PARATI - CREDITO, FINANCIAMENTO E INVESTIMENTO S.A.",
-    "sr": "S5",
-    "ativo_brl": 336902922.3
-   },
-   {
-    "cod": "51342763",
-    "nome": "REVOLUT SOCIEDADE DE CRÉDITO DIRETO S.A.",
-    "sr": "S5",
-    "ativo_brl": 370004687.76
-   }
-  ]
- }
+ "gerado_em": "2026-12-12T02:56:53+00:00"
 }

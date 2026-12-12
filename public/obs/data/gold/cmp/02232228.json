@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DO GRUPO SBF LTDA. - COOPER ATIVA SBF",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": "P1",
+ "porte_quartil": null,
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -205,7 +206,8 @@
    "202509": 12875006.03,
    "202512": 13635105.56,
    "202603": 13790955.77,
-   "202606": 14182276.48
+   "202606": 14182276.48,
+   "202609": 15722201.65
   },
   "captacoes": {
    "201503": 0.0,
@@ -309,7 +311,8 @@
    "202509": 99.711676325664,
    "202512": 105.301542199045,
    "202603": 106.379008516911,
-   "202606": 96.6590281794286
+   "202606": 96.6590281794286,
+   "202609": 97.29959649541749
   },
   "patrimonio_referencia": {
    "202503": 14070692.73,
@@ -317,7 +320,8 @@
    "202509": 14323708.25,
    "202512": 15748180.4,
    "202603": 16765540.66,
-   "202606": 16457733.42
+   "202606": 16457733.42,
+   "202609": 17304014.65
   },
   "rwa": {
    "202503": 11755719.39,
@@ -325,7 +329,8 @@
    "202509": 13018380.56,
    "202512": 13608572.16,
    "202603": 14251833.95,
-   "202606": 15518224.45
+   "202606": 15518224.45,
+   "202609": 16132048.5
   },
   "provisao_credito": {
    "202503": 420750.94,
@@ -333,7 +338,8 @@
    "202509": 484183.16,
    "202512": 675401.87,
    "202603": 869283.78,
-   "202606": 1132584.72
+   "202606": 1132584.72,
+   "202609": 1299517.52
   },
   "roe_periodo": {
    "201503": 1.0436737778131675,
@@ -389,7 +395,8 @@
    "202509": 3.253174398707447,
    "202512": 4.610272265468255,
    "202603": 6.776376602069256,
-   "202606": 8.687013976475518
+   "202606": 8.687013976475518,
+   "202609": 8.983256489398862
   },
   "ativos_problematicos_pct": {
    "202503": 3.7503693119948127,
@@ -397,7 +404,8 @@
    "202509": 5.188697142691746,
    "202512": 7.124696070193092,
    "202603": 8.515960601909756,
-   "202606": 10.943797296497213
+   "202606": 10.943797296497213,
+   "202609": 11.190369575243299
   },
   "cobertura_pct": {
    "202503": 98.01642455751478,
@@ -405,7 +413,8 @@
    "202509": 115.59921727869691,
    "202512": 107.44276600629105,
    "202603": 93.01857377918736,
-   "202606": 91.92935866418784
+   "202606": 91.92935866418784,
+   "202609": 92.00998863113145
   },
   "cart_ativo_pct": {
    "201503": 72.42889469266787,
@@ -461,7 +470,8 @@
    "202509": 1.5872772745296564,
    "202512": 2.872362432869867,
    "202603": 5.212277812464082,
-   "202606": 6.681944713215818
+   "202606": 6.681944713215818,
+   "202609": 7.109409547372311
   },
   "atraso15_credito_pessoal_pf": {
    "202503": 42.68070635609775,
@@ -469,61 +479,9 @@
    "202509": 48.360641181378675,
    "202512": 52.92733780498675,
    "202603": 46.164982657666506,
-   "202606": 60.638739074026574
+   "202606": 60.638739074026574,
+   "202609": 70.74327938751404
   }
  },
- "gerado_em": "2026-12-11T02:51:24+00:00",
- "semelhantes": {
-  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
-  "lista": [
-   {
-    "cod": "02115870",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS FUNCIONÁRIOS PÚBLICOS MUNICIPAIS DE ITAPIRA - CREDITA",
-    "sr": "S5",
-    "ativo_brl": 18553528.04
-   },
-   {
-    "cod": "13673855",
-    "nome": "OSLO CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A",
-    "sr": "S4",
-    "ativo_brl": 18545369.39
-   },
-   {
-    "cod": "18310649",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES PÚBLICOS MUNICIPAIS EM JOÃO MONLEVADE LTDA. - COPREMON",
-    "sr": "S5",
-    "ativo_brl": 19517951.0
-   },
-   {
-    "cod": "01582158",
-    "nome": "OPPORTUNITY DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA",
-    "sr": "S4",
-    "ativo_brl": 19523135.7
-   },
-   {
-    "cod": "44728700",
-    "nome": "ATF SOCIEDADE DE CRÉDITO DIRETO S.A.",
-    "sr": "S5",
-    "ativo_brl": 18323883.98
-   },
-   {
-    "cod": "02083914",
-    "nome": "COOPERATIVA DE CRÉDITO MÚTUO DOS POLICIAIS FEDERAIS E SERVIDORES PÚBLICOS NO ESPÍRITO SANTO - CREDFEDERAL",
-    "sr": "S5",
-    "ativo_brl": 18255231.76
-   },
-   {
-    "cod": "73302408",
-    "nome": "EXIM CORRETORA DE CAMBIO LTDA",
-    "sr": "S4",
-    "ativo_brl": 18225736.13
-   },
-   {
-    "cod": "01235921",
-    "nome": "COOPERATIVA DE CRÉDITO DOS SERVIDORES PÚBLICOS MUNICIPAIS DA GRANDE VITÓRIA/ES",
-    "sr": "S5",
-    "ativo_brl": 19739463.23
-   }
-  ]
- }
+ "gerado_em": "2026-12-12T02:56:53+00:00"
 }

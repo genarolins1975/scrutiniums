@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS COLABORADORES DA CEBRACE",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": "P2",
+ "porte_quartil": null,
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -205,7 +206,8 @@
    "202509": 17567013.77,
    "202512": 17694809.68,
    "202603": 16696964.35,
-   "202606": 17283461.07
+   "202606": 17283461.07,
+   "202609": 17226239.14
   },
   "captacoes": {
    "201503": 0.0,
@@ -309,7 +311,8 @@
    "202509": 117.51500496377301,
    "202512": 104.070915718563,
    "202603": 117.021087328345,
-   "202606": 116.46431741843
+   "202606": 116.46431741843,
+   "202609": 114.94381701621901
   },
   "patrimonio_referencia": {
    "202503": 18357788.07,
@@ -317,7 +320,8 @@
    "202509": 19953630.03,
    "202512": 18690216.83,
    "202603": 19204703.81,
-   "202606": 19659430.16
+   "202606": 19659430.16,
+   "202609": 20812589.76
   },
   "rwa": {
    "202503": 14722859.3,
@@ -325,7 +329,8 @@
    "202509": 15995644.76,
    "202512": 16975116.64,
    "202603": 15361243.59,
-   "202606": 15830142.26
+   "202606": 15830142.26,
+   "202609": 17003417.46
   },
   "provisao_credito": {
    "202503": 238633.52,
@@ -333,7 +338,8 @@
    "202509": 284007.59,
    "202512": 351154.51,
    "202603": 352658.71,
-   "202606": 434080.97
+   "202606": 434080.97,
+   "202609": 424691.16
   },
   "roe_periodo": {
    "201503": 3.0425088318804607,
@@ -389,7 +395,8 @@
    "202509": 0.9551242015107727,
    "202512": 1.0051519808152014,
    "202603": 0.9328435201456245,
-   "202606": 2.0252986284534735
+   "202606": 2.0252986284534735,
+   "202609": 1.8860174142456494
   },
   "ativos_problematicos_pct": {
    "202503": 1.1861839649016657,
@@ -397,7 +404,8 @@
    "202509": 1.1234410275070903,
    "202512": 1.6090703158102575,
    "202603": 1.5122475840945304,
-   "202606": 2.439886943315804
+   "202606": 2.439886943315804,
+   "202609": 2.139180334170143
   },
   "cobertura_pct": {
    "202503": 124.41508489406887,
@@ -405,7 +413,8 @@
    "202509": 169.2669447179397,
    "202512": 197.43339878003863,
    "202603": 226.41661618724865,
-   "202606": 124.00835957544484
+   "202606": 124.00835957544484,
+   "202609": 130.71849854844658
   },
   "cart_ativo_pct": {
    "201503": 85.14159514108474,
@@ -461,67 +470,16 @@
    "202509": 0.946446674437654,
    "202512": 0.8798075903482718,
    "202603": 0.8342411783319823,
-   "202606": 0.8302564423294592
+   "202606": 0.8302564423294592,
+   "202609": 0.5259291862525342
   },
   "atraso15_credito_pessoal_pf": {
    "202509": 0.0,
    "202512": 0.0,
    "202603": 6.52172335519416,
-   "202606": 13.04344671038832
+   "202606": 13.04344671038832,
+   "202609": 19.565170065582482
   }
  },
- "gerado_em": "2026-12-11T02:51:24+00:00",
- "semelhantes": {
-  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
-  "lista": [
-   {
-    "cod": "60717928",
-    "nome": "TORRA SOCIEDADE DE CRÉDITO DIRETO S.A.",
-    "sr": "S5",
-    "ativo_brl": 19810689.62
-   },
-   {
-    "cod": "01582158",
-    "nome": "OPPORTUNITY DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA",
-    "sr": "S4",
-    "ativo_brl": 19523135.7
-   },
-   {
-    "cod": "18310649",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES PÚBLICOS MUNICIPAIS EM JOÃO MONLEVADE LTDA. - COPREMON",
-    "sr": "S5",
-    "ativo_brl": 19517951.0
-   },
-   {
-    "cod": "35542555",
-    "nome": "UNLIMIT BRASIL INSTITUICAO DE PAGAMENTO LTDA",
-    "sr": null,
-    "ativo_brl": 20903613.22
-   },
-   {
-    "cod": "07115294",
-    "nome": "BOKU NETWORK BRASIL INSTITUICAO DE PAGAMENTO LTDA",
-    "sr": null,
-    "ativo_brl": 21004870.68
-   },
-   {
-    "cod": "02115870",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS FUNCIONÁRIOS PÚBLICOS MUNICIPAIS DE ITAPIRA - CREDITA",
-    "sr": "S5",
-    "ativo_brl": 18553528.04
-   },
-   {
-    "cod": "13673855",
-    "nome": "OSLO CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A",
-    "sr": "S4",
-    "ativo_brl": 18545369.39
-   },
-   {
-    "cod": "16944141",
-    "nome": "BROKER BRASIL CORRETORA DE CÂMBIO LTDA.",
-    "sr": "S4",
-    "ativo_brl": 21749120.83
-   }
-  ]
- }
+ "gerado_em": "2026-12-12T02:56:53+00:00"
 }

@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DA MOSAIC FERTILIZANTES DE UBERABA - COPERURA LTDA.",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": "P1",
+ "porte_quartil": null,
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -205,7 +206,8 @@
    "202509": 3504952.3,
    "202512": 3237274.41,
    "202603": 3336448.85,
-   "202606": 2978108.86
+   "202606": 2978108.86,
+   "202609": 2780136.81
   },
   "captacoes": {
    "201503": 0.0,
@@ -309,7 +311,8 @@
    "202509": 104.33202911388099,
    "202512": 102.81075911974,
    "202603": 105.433261640833,
-   "202606": 104.255222384064
+   "202606": 104.255222384064,
+   "202609": 102.790785981649
   },
   "patrimonio_referencia": {
    "202503": 6866298.57,
@@ -317,7 +320,8 @@
    "202509": 6778278.25,
    "202512": 6819591.19,
    "202603": 7228086.08,
-   "202606": 6872715.22
+   "202606": 6872715.22,
+   "202609": 6692209.91
   },
   "rwa": {
    "202503": 5491139.34,
@@ -325,7 +329,8 @@
    "202509": 6097320.77,
    "202512": 6233636.58,
    "202603": 6433761.44,
-   "202606": 6170360.57
+   "202606": 6170360.57,
+   "202609": 6073344.81
   },
   "provisao_credito": {
    "202503": 27074.3,
@@ -333,7 +338,8 @@
    "202509": 25617.7,
    "202512": 25158.85,
    "202603": 24290.19,
-   "202606": 27322.17
+   "202606": 27322.17,
+   "202609": 19525.17
   },
   "roe_periodo": {
    "201503": 3.6442700533612835,
@@ -389,7 +395,8 @@
    "202509": 0.11219182640516963,
    "202512": 0.0672887041417042,
    "202603": 0.203320665323552,
-   "202606": 0.12325137100596116
+   "202606": 0.12325137100596116,
+   "202609": 0.17495577852515826
   },
   "ativos_problematicos_pct": {
    "202503": 0.017140564519365305,
@@ -397,7 +404,8 @@
    "202509": 0.11219182640516963,
    "202512": 0.0672887041417042,
    "202603": 0.203320665323552,
-   "202606": 1.1363882782981949
+   "202606": 1.1363882782981949,
+   "202609": 0.17495577852515826
   },
   "cobertura_pct": {
    "202503": 4379.962468049309,
@@ -405,7 +413,8 @@
    "202509": 651.4735763312285,
    "202512": 1154.9657534246574,
    "202603": 358.0675119293482,
-   "202606": 744.3597162285863
+   "202606": 744.3597162285863,
+   "202609": 401.42125530169545
   },
   "cart_ativo_pct": {
    "201503": 68.84082871619609,
@@ -461,7 +470,8 @@
    "202509": 0.0,
    "202512": 0.051756240976910055,
    "202603": 0.030776624043875937,
-   "202606": 0.14657651913259992
+   "202606": 0.14657651913259992,
+   "202609": 0.14099829586487975
   },
   "atraso15_credito_pessoal_pf": {
    "202503": 0.5259485160549024,
@@ -469,61 +479,9 @@
    "202509": 0.8167109097482528,
    "202512": 4.5379077313121945,
    "202603": 5.707295932021154,
-   "202606": 5.5142269282882515
+   "202606": 5.5142269282882515,
+   "202609": 4.45007646151653
   }
  },
- "gerado_em": "2026-12-11T02:51:24+00:00",
- "semelhantes": {
-  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
-  "lista": [
-   {
-    "cod": "73077398",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DA EATON",
-    "sr": "S5",
-    "ativo_brl": 7180864.05
-   },
-   {
-    "cod": "04772908",
-    "nome": "ATLANTA SOCIEDADE DE CRÉDITO AO MICROEMPREENDEDOR LTDA",
-    "sr": "S5",
-    "ativo_brl": 7286529.85
-   },
-   {
-    "cod": "30183111",
-    "nome": "TROCKA CORRETORA DE CAMBIO LTDA.",
-    "sr": "S4",
-    "ativo_brl": 7056376.83
-   },
-   {
-    "cod": "17904906",
-    "nome": "BRX CORRETORA DE CÂMBIO LTDA.",
-    "sr": "S4",
-    "ativo_brl": 7357788.31
-   },
-   {
-    "cod": "19086249",
-    "nome": "EXECUTIVE CORRETORA DE CÂMBIO LTDA.",
-    "sr": "S5",
-    "ativo_brl": 7420187.31
-   },
-   {
-    "cod": "00141155",
-    "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS EMPREGADOS DAS EMPRESAS DE TRANSPORTES COLETIVOS RODOVIÁRIOS DE PASSAGEIROS DO GRANDE RIO LTDA",
-    "sr": "S5",
-    "ativo_brl": 6929424.55
-   },
-   {
-    "cod": "47227569",
-    "nome": "GLOBAL INVESTMENT SERVICES DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
-    "sr": "S4",
-    "ativo_brl": 6923237.48
-   },
-   {
-    "cod": "02541707",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS FUNCIONÁRIOS DAS EMPRESAS DE CERÂMICA - COOPASPACER",
-    "sr": "S5",
-    "ativo_brl": 7508829.05
-   }
-  ]
- }
+ "gerado_em": "2026-12-12T02:56:53+00:00"
 }

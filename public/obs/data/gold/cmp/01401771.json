@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA CENTRAL DE CRÉDITO COM INTERAÇÃO SOLIDÁRIA - CENTRAL CRESOL BASER",
  "sr": "S3",
  "tcb": "B3C",
- "porte_quartil": "P4",
+ "porte_quartil": null,
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -205,7 +206,8 @@
    "202509": 18480.0,
    "202512": 17490.0,
    "202603": 16500.0,
-   "202606": 15510.0
+   "202606": 15510.0,
+   "202609": 14520.0
   },
   "carteira_pj": {
    "202503": 60705462.93,
@@ -213,7 +215,8 @@
    "202509": 78088923.43,
    "202512": 97265848.78,
    "202603": 94873270.18,
-   "202606": 99055330.46
+   "202606": 99055330.46,
+   "202609": 81187754.27
   },
   "captacoes": {
    "201503": 1063813865.23,
@@ -317,7 +320,8 @@
    "202509": 14.1335505233605,
    "202512": 14.446694456149,
    "202603": 15.1673074257435,
-   "202606": 15.8556150346065
+   "202606": 15.8556150346065,
+   "202609": 15.5104412026631
   },
   "indice_capital_principal": {
    "202503": 14.748619583418701,
@@ -325,7 +329,8 @@
    "202509": 14.1335505233605,
    "202512": 14.446694456149,
    "202603": 15.1673074257435,
-   "202606": 15.8556150346065
+   "202606": 15.8556150346065,
+   "202609": 15.5104412026631
   },
   "indice_capital_nivel1": {
    "202503": 14.748619583418701,
@@ -333,7 +338,8 @@
    "202509": 14.1335505233605,
    "202512": 14.446694456149,
    "202603": 15.1673074257435,
-   "202606": 15.8556150346065
+   "202606": 15.8556150346065,
+   "202609": 15.5104412026631
   },
   "patrimonio_referencia": {
    "202503": 623838195.25,
@@ -341,7 +347,8 @@
    "202509": 668350776.38,
    "202512": 713651775.92,
    "202603": 751292561.88,
-   "202606": 788107835.22
+   "202606": 788107835.22,
+   "202609": 836926441.06
   },
   "rwa": {
    "202503": 2937221727.65,
@@ -349,7 +356,8 @@
    "202509": 2906368400.73,
    "202512": 3127705791.86,
    "202603": 3303442240.39,
-   "202606": 3301565005.85
+   "202606": 3301565005.85,
+   "202609": 3542952917.18
   },
   "razao_alavancagem": {
    "202503": 4.49730366658141,
@@ -365,7 +373,8 @@
    "202509": 11247.45,
    "202512": 14008.79,
    "202603": 13664.14,
-   "202606": 14266.2
+   "202606": 14266.2,
+   "202609": 11693.13
   },
   "roe_periodo": {
    "201503": 0.5554107581802633,
@@ -418,12 +427,14 @@
   "npl_pct": {
    "202512": 15.35122831646712,
    "202603": 13.436837243692015,
-   "202606": 5.164314137484002
+   "202606": 5.164314137484002,
+   "202609": 44.640926914767796
   },
   "cobertura_pct": {
    "202512": 0.09380349648684772,
    "202603": 0.1071681790743854,
-   "202606": 0.27883661955449307
+   "202606": 0.27883661955449307,
+   "202609": 0.03225740162727902
   },
   "cart_ativo_pct": {
    "201503": 1.2384149702645852,
@@ -479,7 +490,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "atraso15_infraestrutura_pj": {
    "202503": 0.0,
@@ -487,61 +499,9 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   }
  },
- "gerado_em": "2026-12-11T02:51:24+00:00",
- "semelhantes": {
-  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
-  "lista": [
-   {
-    "cod": "00315557",
-    "nome": "COOPERATIVA CENTRAL DE CRÉDITO UNICRED DO BRASIL - UNICRED DO BRASIL",
-    "sr": "S3",
-    "ativo_brl": 17572425261.39
-   },
-   {
-    "cod": "13220493",
-    "nome": "BR PARTNERS BANCO DE INVESTIMENTO S.A.",
-    "sr": "S4",
-    "ativo_brl": 18254444495.72
-   },
-   {
-    "cod": "63917579",
-    "nome": "COOPERATIVA CENTRAL DE CRÉDITO DO ESTADO DE SÃO PAULO - SICOOB SÃO PAULO",
-    "sr": "S3",
-    "ativo_brl": 19289667338.06
-   },
-   {
-    "cod": "32428294",
-    "nome": "COOPERATIVA CENTRAL DE CREDITO DO ESPIRITO SANTO - SICOOB CENTRAL ES",
-    "sr": "S4",
-    "ativo_brl": 15057606534.32
-   },
-   {
-    "cod": "05463212",
-    "nome": "COOPERATIVA CENTRAL DE CRÉDITO - AILOS",
-    "sr": "S3",
-    "ativo_brl": 15013283297.99
-   },
-   {
-    "cod": "22896431",
-    "nome": "PICPAY INSTITUIÇÃO DE PAGAMENTO S.A.",
-    "sr": "S3",
-    "ativo_brl": 12442385557.53
-   },
-   {
-    "cod": "00309024",
-    "nome": "CENTRAL DAS COOPERATIVAS DE ECONOMIA E CREDITO DO ESTADO DE MINAS GERAIS LTDA. - SICOOB CENTRAL CECREMGE",
-    "sr": "S3",
-    "ativo_brl": 27630783336.68
-   },
-   {
-    "cod": "80160260",
-    "nome": "COOPERATIVA CENTRAL DE CRÉDITO DE SANTA CATARINA E RIO GRANDE DO SUL - SICOOB CENTRAL SC/RS",
-    "sr": "S3",
-    "ativo_brl": 29002303571.92
-   }
-  ]
- }
+ "gerado_em": "2026-12-12T02:56:53+00:00"
 }

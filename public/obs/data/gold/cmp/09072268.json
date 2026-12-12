@@ -51,15 +51,83 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
+  "carteira_pf": {
+   "202609": 42523003758.65
+  },
+  "carteira_pj": {
+   "202609": 9972783650.65
+  },
+  "indice_basileia": {
+   "202609": 15.6398441856537
+  },
+  "indice_capital_principal": {
+   "202609": 12.1953683210379
+  },
+  "indice_capital_nivel1": {
+   "202609": 13.3867469764
+  },
+  "patrimonio_referencia": {
+   "202609": 7650486366.12
+  },
+  "rwa": {
+   "202609": 39022262615.98
+  },
   "provisao_credito": {
    "202512": 19328234.15,
    "202603": 20579110.08,
-   "202606": 773507.4
+   "202606": 773507.4,
+   "202609": 3160776389.09
+  },
+  "npl_pct": {
+   "202609": 5.346545248643649
+  },
+  "ativos_problematicos_pct": {
+   "202609": 8.045959079093127
+  },
+  "cobertura_pct": {
+   "202609": 112.61495601630065
+  },
+  "atraso15_cartao_de_credito_pf": {
+   "202609": 13.598081825827574
+  },
+  "atraso15_consignado_pf": {
+   "202609": 2.1432681529310975
+  },
+  "atraso15_credito_pessoal_pf": {
+   "202609": 2.021656954658992
+  },
+  "atraso15_veiculos_pf": {
+   "202609": 0.3204093953107679
+  },
+  "atraso15_imobiliario_pf": {
+   "202609": 0.18710728861977027
+  },
+  "atraso15_rural_pf": {
+   "202609": 0.0
+  },
+  "atraso15_capital_de_giro_pj": {
+   "202609": 1.3845654886330483
+  },
+  "atraso15_conta_garantida_pj": {
+   "202609": 18.18103069565388
+  },
+  "atraso15_recebiveis_pj": {
+   "202609": 0.721718268072505
+  },
+  "atraso15_comercio_exterior_pj": {
+   "202609": 0.0
+  },
+  "atraso15_infraestrutura_pj": {
+   "202609": 0.8541791212140397
+  },
+  "atraso15_rural_pj": {
+   "202609": 0.13785036743762322
   }
  },
- "gerado_em": "2026-12-11T02:51:25+00:00"
+ "gerado_em": "2026-12-12T02:56:53+00:00"
 }

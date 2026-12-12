@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES DA FEDERAÇÃO DO COMÉRCIO, SESC E SENAC DE SÃO PAULO",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": "P2",
+ "porte_quartil": null,
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -205,7 +206,8 @@
    "202509": 181435177.67,
    "202512": 179954409.22,
    "202603": 198626859.59,
-   "202606": 194941138.64
+   "202606": 194941138.64,
+   "202609": 206521497.81
   },
   "captacoes": {
    "201503": 0.0,
@@ -309,7 +311,8 @@
    "202509": 115.843656431621,
    "202512": 103.90439582726701,
    "202603": 118.008243621431,
-   "202606": 115.129688243328
+   "202606": 115.129688243328,
+   "202609": 115.441671731196
   },
   "patrimonio_referencia": {
    "202503": 208145119.42,
@@ -317,7 +320,8 @@
    "202509": 224971230.66,
    "202512": 213830313.45,
    "202603": 223664801.91,
-   "202606": 224668420.44
+   "202606": 224668420.44,
+   "202609": 236110508.28
   },
   "rwa": {
    "202503": 170678987.79,
@@ -325,7 +329,8 @@
    "202509": 183510190.59,
    "202512": 195102982.7,
    "202603": 178148459.1,
-   "202606": 183759033.39
+   "202606": 183759033.39,
+   "202609": 192531891.67
   },
   "provisao_credito": {
    "202503": 4266147.55,
@@ -333,7 +338,8 @@
    "202509": 4837122.07,
    "202512": 5025161.4,
    "202603": 5238257.77,
-   "202606": 5293049.19
+   "202606": 5293049.19,
+   "202609": 5582726.25
   },
   "roe_periodo": {
    "201503": 3.893626701713118,
@@ -389,7 +395,8 @@
    "202509": 1.9791485510771183,
    "202512": 1.981270025810374,
    "202603": 1.6693797993103536,
-   "202606": 1.885305331465771
+   "202606": 1.885305331465771,
+   "202609": 1.9076139926238898
   },
   "ativos_problematicos_pct": {
    "202503": 2.3243901186687217,
@@ -397,7 +404,8 @@
    "202509": 2.730702371847271,
    "202512": 2.7299458909029113,
    "202603": 2.6969470448545994,
-   "202606": 2.7647664303188253
+   "202606": 2.7647664303188253,
+   "202609": 2.87773702642216
   },
   "cobertura_pct": {
    "202503": 143.7364048122982,
@@ -405,7 +413,8 @@
    "202509": 134.7060682638872,
    "202512": 140.94311113754557,
    "202603": 157.97695397342957,
-   "202606": 144.01931334101545
+   "202606": 144.01931334101545,
+   "202609": 141.70675959335998
   },
   "cart_ativo_pct": {
    "201503": 85.4358676518681,
@@ -461,7 +470,8 @@
    "202509": 0.6107668508191153,
    "202512": 0.6287163652520881,
    "202603": 0.5287342097905952,
-   "202606": 0.5047870865921678
+   "202606": 0.5047870865921678,
+   "202609": 0.5377270085542462
   },
   "atraso15_credito_pessoal_pf": {
    "202503": 9.582046076863545,
@@ -469,61 +479,9 @@
    "202509": 10.708270353387132,
    "202512": 11.801878626121058,
    "202603": 12.983197451580269,
-   "202606": 13.016921087955383
+   "202606": 13.016921087955383,
+   "202609": 12.357361677220286
   }
  },
- "gerado_em": "2026-12-11T02:51:24+00:00",
- "semelhantes": {
-  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
-  "lista": [
-   {
-    "cod": "12815827",
-    "nome": "ROADCARD INSTITUICAO DE PAGAMENTO INTEGRADO DA LOGISTICA S.A.",
-    "sr": null,
-    "ativo_brl": 233621620.74
-   },
-   {
-    "cod": "32206435",
-    "nome": "SUL AMERICA INVESTIMENTOS DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-    "sr": "S4",
-    "ativo_brl": 228176285.56
-   },
-   {
-    "cod": "22575466",
-    "nome": "SRM BANK INSTITUIÇÃO DE PAGAMENTO S/A",
-    "sr": "S4",
-    "ativo_brl": 219609445.42
-   },
-   {
-    "cod": "50489148",
-    "nome": "MONTE BRAVO CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-    "sr": "S4",
-    "ativo_brl": 244156099.75
-   },
-   {
-    "cod": "33775974",
-    "nome": "ATIVA INVESTIMENTOS S.A. CORRETORA DE TÍTULOS, CÂMBIO E VALORES",
-    "sr": "S4",
-    "ativo_brl": 244827961.89
-   },
-   {
-    "cod": "28080769",
-    "nome": "BOLT CARD INSTITUIÇÃO DE PAGAMENTOS LTDA.",
-    "sr": "S4",
-    "ativo_brl": 218166101.02
-   },
-   {
-    "cod": "03428338",
-    "nome": "COOPERATIVA DE CRÉDITO - SICOOB CREDUNI",
-    "sr": "S5",
-    "ativo_brl": 245862650.26
-   },
-   {
-    "cod": "70119680",
-    "nome": "COOPERATIVA CENTRAL DE CRÉDITO, POUPANÇA E INVESTIMENTO DO NORDESTE - CENTRAL SICREDI NORDESTE",
-    "sr": "S4",
-    "ativo_brl": 246439614.84
-   }
-  ]
- }
+ "gerado_em": "2026-12-12T02:56:53+00:00"
 }

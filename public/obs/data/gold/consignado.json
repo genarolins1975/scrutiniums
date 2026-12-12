@@ -1,8 +1,8 @@
 {
  "ok": true,
- "gerado_em": "2026-12-11T02:51:38+00:00",
+ "gerado_em": "2026-12-12T02:57:08+00:00",
  "ano": 2025,
- "fator_ipca": 1.2019,
+ "fator_ipca": 1.2062,
  "populacao_fonte": "IBGE Censo 2022 (pirâmide etária por município; a página trabalha por faixa etária, que só o Censo traz)",
  "brasil": {
   "selo": "observado",
@@ -21,10 +21,10 @@
   "pensoes": 8514399,
   "assistenciais": 6468831,
   "valor_dez": 74193453316.0,
-  "valor_real": 61729562880.0,
+  "valor_real": 61508133599.0,
   "valor_medio": 1781.71,
   "ben100_60": 129.7,
-  "peso": 18.65,
+  "peso": 18.58,
   "piramide": [
    {
     "g": "0 a 4",
@@ -5413,226 +5413,226 @@
  "scr": {
   "selo": "observado",
   "data_base": "2026-10",
-  "total_nacional": 776125462834.0,
-  "aposentados_nacional": 153099872354.0,
-  "part_aposentados": 19.73,
-  "operacoes_aposentados": 11609505,
+  "total_nacional": 820479060425.0,
+  "aposentados_nacional": 158456675101.0,
+  "part_aposentados": 19.31,
+  "operacoes_aposentados": 12508994,
   "por_uf": {
    "AC": {
-    "total": 4319761526.0,
-    "aposentados": 750871609.0,
-    "part_aposentados": 17.38,
-    "operacoes_aposentados": 44153,
-    "inad_aposentados": 1.93,
-    "inad_total": 2.93
+    "total": 4605945967.0,
+    "aposentados": 770675519.0,
+    "part_aposentados": 16.73,
+    "operacoes_aposentados": 47300,
+    "inad_aposentados": 1.92,
+    "inad_total": 2.9
    },
    "AL": {
-    "total": 10560280370.0,
-    "aposentados": 2047789599.0,
-    "part_aposentados": 19.39,
-    "operacoes_aposentados": 179542,
-    "inad_aposentados": 2.12,
-    "inad_total": 3.41
+    "total": 11488017866.0,
+    "aposentados": 2133766292.0,
+    "part_aposentados": 18.57,
+    "operacoes_aposentados": 194327,
+    "inad_aposentados": 2.05,
+    "inad_total": 3.33
    },
    "AM": {
-    "total": 12478652870.0,
-    "aposentados": 1860486920.0,
-    "part_aposentados": 14.91,
-    "operacoes_aposentados": 142008,
-    "inad_aposentados": 2.36,
-    "inad_total": 4.75
+    "total": 13450788229.0,
+    "aposentados": 1941210065.0,
+    "part_aposentados": 14.43,
+    "operacoes_aposentados": 154329,
+    "inad_aposentados": 2.3,
+    "inad_total": 4.66
    },
    "AP": {
-    "total": 6912755931.0,
-    "aposentados": 717525311.0,
-    "part_aposentados": 10.38,
-    "operacoes_aposentados": 31424,
-    "inad_aposentados": 3.09,
-    "inad_total": 3.95
+    "total": 7087605636.0,
+    "aposentados": 731254091.0,
+    "part_aposentados": 10.32,
+    "operacoes_aposentados": 33252,
+    "inad_aposentados": 3.07,
+    "inad_total": 3.94
    },
    "BA": {
-    "total": 42719675221.0,
-    "aposentados": 7029250082.0,
-    "part_aposentados": 16.45,
-    "operacoes_aposentados": 635624,
-    "inad_aposentados": 2.73,
-    "inad_total": 3.91
-   },
-   "CE": {
-    "total": 27326320511.0,
-    "aposentados": 3493570576.0,
-    "part_aposentados": 12.78,
-    "operacoes_aposentados": 283391,
-    "inad_aposentados": 1.93,
-    "inad_total": 3.24
-   },
-   "DF": {
-    "total": 25083176459.0,
-    "aposentados": 5740046661.0,
-    "part_aposentados": 22.88,
-    "operacoes_aposentados": 235916,
-    "inad_aposentados": 2.09,
-    "inad_total": 2.72
-   },
-   "ES": {
-    "total": 13048638959.0,
-    "aposentados": 2897992709.0,
-    "part_aposentados": 22.21,
-    "operacoes_aposentados": 217021,
-    "inad_aposentados": 1.89,
-    "inad_total": 3.54
-   },
-   "GO": {
-    "total": 27326965837.0,
-    "aposentados": 5176597397.0,
-    "part_aposentados": 18.94,
-    "operacoes_aposentados": 323010,
-    "inad_aposentados": 3.19,
-    "inad_total": 4.38
-   },
-   "MA": {
-    "total": 22909513078.0,
-    "aposentados": 2352016605.0,
-    "part_aposentados": 10.27,
-    "operacoes_aposentados": 237126,
-    "inad_aposentados": 2.15,
-    "inad_total": 3.49
-   },
-   "MG": {
-    "total": 66324202605.0,
-    "aposentados": 13625694747.0,
-    "part_aposentados": 20.54,
-    "operacoes_aposentados": 1075205,
-    "inad_aposentados": 1.96,
+    "total": 45846414657.0,
+    "aposentados": 7368509629.0,
+    "part_aposentados": 16.07,
+    "operacoes_aposentados": 692247,
+    "inad_aposentados": 2.63,
     "inad_total": 3.84
    },
-   "MS": {
-    "total": 14898321806.0,
-    "aposentados": 2952078682.0,
-    "part_aposentados": 19.81,
-    "operacoes_aposentados": 174424,
-    "inad_aposentados": 2.24,
-    "inad_total": 3.82
+   "CE": {
+    "total": 29991456949.0,
+    "aposentados": 3694299500.0,
+    "part_aposentados": 12.32,
+    "operacoes_aposentados": 319296,
+    "inad_aposentados": 1.86,
+    "inad_total": 3.1
    },
-   "MT": {
-    "total": 14215050046.0,
-    "aposentados": 2303530301.0,
-    "part_aposentados": 16.2,
-    "operacoes_aposentados": 156545,
-    "inad_aposentados": 3.32,
-    "inad_total": 4.26
+   "DF": {
+    "total": 25586489486.0,
+    "aposentados": 5832167575.0,
+    "part_aposentados": 22.79,
+    "operacoes_aposentados": 247165,
+    "inad_aposentados": 2.08,
+    "inad_total": 2.76
    },
-   "PA": {
-    "total": 32230452098.0,
-    "aposentados": 4294882880.0,
-    "part_aposentados": 13.33,
-    "operacoes_aposentados": 226951,
-    "inad_aposentados": 1.99,
-    "inad_total": 3.63
-   },
-   "PB": {
-    "total": 13710197587.0,
-    "aposentados": 2292309322.0,
-    "part_aposentados": 16.72,
-    "operacoes_aposentados": 167138,
-    "inad_aposentados": 2.22,
-    "inad_total": 3.16
-   },
-   "PE": {
-    "total": 27686151506.0,
-    "aposentados": 5496545343.0,
-    "part_aposentados": 19.85,
-    "operacoes_aposentados": 421321,
-    "inad_aposentados": 2.14,
+   "ES": {
+    "total": 13699781458.0,
+    "aposentados": 2992393722.0,
+    "part_aposentados": 21.84,
+    "operacoes_aposentados": 232624,
+    "inad_aposentados": 1.85,
     "inad_total": 3.62
    },
+   "GO": {
+    "total": 28671165198.0,
+    "aposentados": 5331932709.0,
+    "part_aposentados": 18.6,
+    "operacoes_aposentados": 347285,
+    "inad_aposentados": 3.12,
+    "inad_total": 4.42
+   },
+   "MA": {
+    "total": 25344176479.0,
+    "aposentados": 2512424353.0,
+    "part_aposentados": 9.91,
+    "operacoes_aposentados": 269694,
+    "inad_aposentados": 2.05,
+    "inad_total": 3.34
+   },
+   "MG": {
+    "total": 69459406825.0,
+    "aposentados": 14075893251.0,
+    "part_aposentados": 20.26,
+    "operacoes_aposentados": 1152955,
+    "inad_aposentados": 1.92,
+    "inad_total": 3.9
+   },
+   "MS": {
+    "total": 15602976667.0,
+    "aposentados": 3025826768.0,
+    "part_aposentados": 19.39,
+    "operacoes_aposentados": 186994,
+    "inad_aposentados": 2.2,
+    "inad_total": 3.87
+   },
+   "MT": {
+    "total": 15004701509.0,
+    "aposentados": 2382372548.0,
+    "part_aposentados": 15.88,
+    "operacoes_aposentados": 170301,
+    "inad_aposentados": 3.25,
+    "inad_total": 4.32
+   },
+   "PA": {
+    "total": 34546267465.0,
+    "aposentados": 4453120460.0,
+    "part_aposentados": 12.89,
+    "operacoes_aposentados": 254403,
+    "inad_aposentados": 1.95,
+    "inad_total": 3.57
+   },
+   "PB": {
+    "total": 14817956249.0,
+    "aposentados": 2391596252.0,
+    "part_aposentados": 16.14,
+    "operacoes_aposentados": 184615,
+    "inad_aposentados": 2.15,
+    "inad_total": 3.06
+   },
+   "PE": {
+    "total": 29913783284.0,
+    "aposentados": 5728710492.0,
+    "part_aposentados": 19.15,
+    "operacoes_aposentados": 459959,
+    "inad_aposentados": 2.09,
+    "inad_total": 3.53
+   },
    "PI": {
-    "total": 11788466297.0,
-    "aposentados": 1600788503.0,
-    "part_aposentados": 13.58,
-    "operacoes_aposentados": 119469,
-    "inad_aposentados": 2.14,
-    "inad_total": 3.26
+    "total": 12862249271.0,
+    "aposentados": 1683827451.0,
+    "part_aposentados": 13.09,
+    "operacoes_aposentados": 133231,
+    "inad_aposentados": 2.07,
+    "inad_total": 3.14
    },
    "PR": {
-    "total": 45195852746.0,
-    "aposentados": 7880249504.0,
-    "part_aposentados": 17.44,
-    "operacoes_aposentados": 656029,
-    "inad_aposentados": 1.59,
-    "inad_total": 3.64
+    "total": 47105820956.0,
+    "aposentados": 8092174615.0,
+    "part_aposentados": 17.18,
+    "operacoes_aposentados": 693311,
+    "inad_aposentados": 1.56,
+    "inad_total": 3.8
    },
    "RJ": {
-    "total": 72993939004.0,
-    "aposentados": 20187132061.0,
-    "part_aposentados": 27.66,
-    "operacoes_aposentados": 1435268,
-    "inad_aposentados": 2.99,
-    "inad_total": 4.37
+    "total": 75885702108.0,
+    "aposentados": 20758686846.0,
+    "part_aposentados": 27.36,
+    "operacoes_aposentados": 1519477,
+    "inad_aposentados": 2.94,
+    "inad_total": 4.39
    },
    "RN": {
-    "total": 12764416764.0,
-    "aposentados": 2577453386.0,
-    "part_aposentados": 20.19,
-    "operacoes_aposentados": 171792,
-    "inad_aposentados": 2.16,
-    "inad_total": 3.12
+    "total": 13828583033.0,
+    "aposentados": 2681731691.0,
+    "part_aposentados": 19.39,
+    "operacoes_aposentados": 189027,
+    "inad_aposentados": 2.11,
+    "inad_total": 3.04
    },
    "RO": {
-    "total": 7284598053.0,
-    "aposentados": 1192647155.0,
-    "part_aposentados": 16.37,
-    "operacoes_aposentados": 67902,
-    "inad_aposentados": 2.3,
+    "total": 7688497675.0,
+    "aposentados": 1236849697.0,
+    "part_aposentados": 16.09,
+    "operacoes_aposentados": 73919,
+    "inad_aposentados": 2.28,
     "inad_total": 3.62
    },
    "RR": {
-    "total": 4499997750.0,
-    "aposentados": 393536865.0,
-    "part_aposentados": 8.75,
-    "operacoes_aposentados": 20700,
-    "inad_aposentados": 2.27,
-    "inad_total": 5.05
+    "total": 4636683333.0,
+    "aposentados": 404638557.0,
+    "part_aposentados": 8.73,
+    "operacoes_aposentados": 22126,
+    "inad_aposentados": 2.24,
+    "inad_total": 5.04
    },
    "RS": {
-    "total": 45229044704.0,
-    "aposentados": 10361335372.0,
-    "part_aposentados": 22.91,
-    "operacoes_aposentados": 863983,
-    "inad_aposentados": 2.65,
-    "inad_total": 4.35
-   },
-   "SC": {
-    "total": 28091923191.0,
-    "aposentados": 6084622333.0,
-    "part_aposentados": 21.66,
-    "operacoes_aposentados": 505421,
-    "inad_aposentados": 1.66,
-    "inad_total": 4.01
-   },
-   "SE": {
-    "total": 5182147114.0,
-    "aposentados": 979091142.0,
-    "part_aposentados": 18.89,
-    "operacoes_aposentados": 89652,
-    "inad_aposentados": 2.79,
+    "total": 47169817517.0,
+    "aposentados": 10650457871.0,
+    "part_aposentados": 22.58,
+    "operacoes_aposentados": 913403,
+    "inad_aposentados": 2.61,
     "inad_total": 4.46
    },
+   "SC": {
+    "total": 29411703019.0,
+    "aposentados": 6260643198.0,
+    "part_aposentados": 21.29,
+    "operacoes_aposentados": 536769,
+    "inad_aposentados": 1.64,
+    "inad_total": 4.19
+   },
+   "SE": {
+    "total": 5812137348.0,
+    "aposentados": 1051741162.0,
+    "part_aposentados": 18.1,
+    "operacoes_aposentados": 101251,
+    "inad_aposentados": 2.64,
+    "inad_total": 4.23
+   },
    "SP": {
-    "total": 174716870701.0,
-    "aposentados": 37979492289.0,
-    "part_aposentados": 21.74,
-    "operacoes_aposentados": 3076384,
-    "inad_aposentados": 1.82,
-    "inad_total": 4.48
+    "total": 183947769931.0,
+    "aposentados": 39413265042.0,
+    "part_aposentados": 21.43,
+    "operacoes_aposentados": 3323297,
+    "inad_aposentados": 1.79,
+    "inad_total": 4.59
    },
    "TO": {
-    "total": 6628090101.0,
-    "aposentados": 832335002.0,
-    "part_aposentados": 12.56,
-    "operacoes_aposentados": 52106,
-    "inad_aposentados": 2.83,
-    "inad_total": 4.12
+    "total": 7013162310.0,
+    "aposentados": 856505748.0,
+    "part_aposentados": 12.21,
+    "operacoes_aposentados": 56437,
+    "inad_aposentados": 2.76,
+    "inad_total": 4.06
    }
   },
   "serie_total": [
@@ -5836,9 +5836,9 @@
    },
    {
     "d": "2026-10",
-    "saldo": 776.13,
-    "op": 81.44,
-    "inad": 3.98
+    "saldo": 820.48,
+    "op": 89.85,
+    "inad": 4.01
    }
   ],
   "serie_aposentados": [
@@ -6042,60 +6042,60 @@
    },
    {
     "d": "2026-10",
-    "saldo": 153.1,
-    "op": 11.61,
-    "inad": 2.23
+    "saldo": 158.46,
+    "op": 12.51,
+    "inad": 2.18
    }
   ],
   "composicao_ocupacao": [
    {
     "grupo": "Servidor ou empregado público",
-    "saldo": 272647115561.0,
-    "part": 35.13,
-    "op": 13399316,
-    "inad": 2.82
+    "saldo": 273805629116.0,
+    "part": 33.37,
+    "op": 13560742,
+    "inad": 2.83
    },
    {
     "grupo": "Outros",
-    "saldo": 221745555126.0,
-    "part": 28.57,
-    "op": 40031745,
-    "inad": 5.72
+    "saldo": 252703383663.0,
+    "part": 30.8,
+    "op": 46023247,
+    "inad": 5.56
    },
    {
     "grupo": "Aposentado/pensionista",
-    "saldo": 153099872354.0,
-    "part": 19.73,
-    "op": 11609505,
-    "inad": 2.23
+    "saldo": 158456675101.0,
+    "part": 19.31,
+    "op": 12508994,
+    "inad": 2.18
    },
    {
     "grupo": "Empregado de empresa privada",
-    "saldo": 95432097557.0,
-    "part": 12.3,
-    "op": 12335728,
-    "inad": 6.14
+    "saldo": 99764386568.0,
+    "part": 12.16,
+    "op": 13242192,
+    "inad": 6.3
    },
    {
     "grupo": "Empresário",
-    "saldo": 16179911111.0,
-    "part": 2.08,
-    "op": 1866517,
+    "saldo": 17213087404.0,
+    "part": 2.1,
+    "op": 2051930,
     "inad": 3.1
    },
    {
     "grupo": "Autônomo",
-    "saldo": 14782335590.0,
-    "part": 1.9,
-    "op": 1900169,
-    "inad": 4.2
+    "saldo": 16086779353.0,
+    "part": 1.96,
+    "op": 2135539,
+    "inad": 4.22
    },
    {
     "grupo": "MEI",
-    "saldo": 2238575535.0,
-    "part": 0.29,
-    "op": 295035,
-    "inad": 5.47
+    "saldo": 2449119220.0,
+    "part": 0.3,
+    "op": 332328,
+    "inad": 5.7
    }
   ],
   "aviso_grupo": "O grupo “Aposentado/pensionista” do SCR é mais amplo que o público do INSS: inclui aposentados e pensionistas de regimes próprios de previdência. Não é, e não é chamado aqui de, consignado do INSS."
@@ -6115,21 +6115,21 @@
    "ass": 40976,
    "elegiveis": 73074,
    "vdez": 174517169.0,
-   "vreal": 145199719.0,
+   "vreal": 144678875.0,
    "ben100_60": 153.8,
-   "peso": 16.51,
+   "peso": 16.45,
    "prural": 67.05,
    "pass": 33.98,
-   "cons_obs": 750871609.0,
-   "cons_total": 4319761526.0,
-   "part_apos": 17.38,
-   "op_apos": 44153,
-   "inad_apos": 1.93,
-   "cons_por_elegivel": 10275.0,
-   "cons_sobre_mes": 5.17,
-   "saldo_por_operacao": 17006.0,
+   "cons_obs": 770675519.0,
+   "cons_total": 4605945967.0,
+   "part_apos": 16.73,
+   "op_apos": 47300,
+   "inad_apos": 1.92,
+   "cons_por_elegivel": 10547.0,
+   "cons_sobre_mes": 5.33,
+   "saldo_por_operacao": 16293.0,
    "outras_censo": 26.27,
-   "cons_por_60": 9575.0,
+   "cons_por_60": 9828.0,
    "renda_por_hab": 1060.0,
    "ben_medio": 1447.06,
    "pass_uf": 33.98
@@ -6148,21 +6148,21 @@
    "ass": 140764,
    "elegiveis": 439603,
    "vdez": 932459579.0,
-   "vreal": 775814033.0,
+   "vreal": 773031121.0,
    "ben100_60": 152.6,
-   "peso": 24.06,
+   "peso": 23.97,
    "prural": 45.51,
    "pass": 22.54,
-   "cons_obs": 2047789599.0,
-   "cons_total": 10560280370.0,
-   "part_apos": 19.39,
-   "op_apos": 179542,
-   "inad_apos": 2.12,
-   "cons_por_elegivel": 4658.0,
-   "cons_sobre_mes": 2.64,
-   "saldo_por_operacao": 11406.0,
+   "cons_obs": 2133766292.0,
+   "cons_total": 11488017866.0,
+   "part_apos": 18.57,
+   "op_apos": 194327,
+   "inad_apos": 2.05,
+   "cons_por_elegivel": 4854.0,
+   "cons_sobre_mes": 2.76,
+   "saldo_por_operacao": 10980.0,
    "outras_censo": 32.41,
-   "cons_por_60": 5004.0,
+   "cons_por_60": 5214.0,
    "renda_por_hab": 1031.0,
    "ben_medio": 1493.05,
    "pass_uf": 22.54
@@ -6181,21 +6181,21 @@
    "ass": 155830,
    "elegiveis": 276338,
    "vdez": 691066835.0,
-   "vreal": 574973286.0,
+   "vreal": 572910807.0,
    "ben100_60": 128.1,
-   "peso": 14.94,
+   "peso": 14.89,
    "prural": 48.54,
    "pass": 34.08,
-   "cons_obs": 1860486920.0,
-   "cons_total": 12478652870.0,
-   "part_apos": 14.91,
-   "op_apos": 142008,
-   "inad_apos": 2.36,
-   "cons_por_elegivel": 6733.0,
-   "cons_sobre_mes": 3.24,
-   "saldo_por_operacao": 13101.0,
+   "cons_obs": 1941210065.0,
+   "cons_total": 13450788229.0,
+   "part_apos": 14.43,
+   "op_apos": 154329,
+   "inad_apos": 2.3,
+   "cons_por_elegivel": 7025.0,
+   "cons_sobre_mes": 3.39,
+   "saldo_por_operacao": 12578.0,
    "outras_censo": 23.09,
-   "cons_por_60": 5212.0,
+   "cons_por_60": 5438.0,
    "renda_por_hab": 976.0,
    "ben_medio": 1511.19,
    "pass_uf": 34.08
@@ -6214,21 +6214,21 @@
    "ass": 38482,
    "elegiveis": 41068,
    "vdez": 114075965.0,
-   "vreal": 94912140.0,
+   "vreal": 94571682.0,
    "ben100_60": 134.0,
-   "peso": 11.4,
+   "peso": 11.36,
    "prural": 54.37,
    "pass": 46.38,
-   "cons_obs": 717525311.0,
-   "cons_total": 6912755931.0,
-   "part_apos": 10.38,
-   "op_apos": 31424,
-   "inad_apos": 3.09,
-   "cons_por_elegivel": 17472.0,
-   "cons_sobre_mes": 7.56,
-   "saldo_por_operacao": 22834.0,
+   "cons_obs": 731254091.0,
+   "cons_total": 7087605636.0,
+   "part_apos": 10.32,
+   "op_apos": 33252,
+   "inad_apos": 3.07,
+   "cons_por_elegivel": 17806.0,
+   "cons_sobre_mes": 7.73,
+   "saldo_por_operacao": 21991.0,
    "outras_censo": 19.71,
-   "cons_por_60": 11589.0,
+   "cons_por_60": 11810.0,
    "renda_por_hab": 1135.0,
    "ben_medio": 1374.92,
    "pass_uf": 46.38
@@ -6247,21 +6247,21 @@
    "ass": 603823,
    "elegiveis": 2287975,
    "vdez": 4691253147.0,
-   "vreal": 3903161171.0,
+   "vreal": 3889160194.0,
    "ben100_60": 139.7,
-   "peso": 25.65,
+   "peso": 25.56,
    "prural": 56.55,
    "pass": 20.02,
-   "cons_obs": 7029250082.0,
-   "cons_total": 42719675221.0,
-   "part_apos": 16.45,
-   "op_apos": 635624,
-   "inad_apos": 2.73,
-   "cons_por_elegivel": 3072.0,
-   "cons_sobre_mes": 1.8,
-   "saldo_por_operacao": 11059.0,
+   "cons_obs": 7368509629.0,
+   "cons_total": 45846414657.0,
+   "part_apos": 16.07,
+   "op_apos": 692247,
+   "inad_apos": 2.63,
+   "cons_por_elegivel": 3221.0,
+   "cons_sobre_mes": 1.89,
+   "saldo_por_operacao": 10644.0,
    "outras_censo": 32.07,
-   "cons_por_60": 3255.0,
+   "cons_por_60": 3412.0,
    "renda_por_hab": 1076.0,
    "ben_medio": 1555.15,
    "pass_uf": 20.02
@@ -6280,21 +6280,21 @@
    "ass": 434666,
    "elegiveis": 1358580,
    "vdez": 2730004119.0,
-   "vreal": 2271385862.0,
+   "vreal": 2263238205.0,
    "ben100_60": 145.1,
-   "peso": 24.54,
+   "peso": 24.45,
    "prural": 60.19,
    "pass": 23.22,
-   "cons_obs": 3493570576.0,
-   "cons_total": 27326320511.0,
-   "part_apos": 12.78,
-   "op_apos": 283391,
-   "inad_apos": 1.93,
-   "cons_por_elegivel": 2571.0,
-   "cons_sobre_mes": 1.54,
-   "saldo_por_operacao": 12328.0,
+   "cons_obs": 3694299500.0,
+   "cons_total": 29991456949.0,
+   "part_apos": 12.32,
+   "op_apos": 319296,
+   "inad_apos": 1.86,
+   "cons_por_elegivel": 2719.0,
+   "cons_sobre_mes": 1.63,
+   "saldo_por_operacao": 11570.0,
    "outras_censo": 31.58,
-   "cons_por_60": 2707.0,
+   "cons_por_60": 2863.0,
    "renda_por_hab": 1052.0,
    "ben_medio": 1458.35,
    "pass_uf": 23.22
@@ -6313,22 +6313,22 @@
    "ass": 80099,
    "elegiveis": 283883,
    "vdez": 857614714.0,
-   "vreal": 713542490.0,
+   "vreal": 710982951.0,
    "ben100_60": 108.6,
-   "peso": 8.52,
+   "peso": 8.49,
    "prural": 5.97,
    "pass": 20.21,
-   "cons_obs": 5740046661.0,
-   "cons_total": 25083176459.0,
-   "part_apos": 22.88,
-   "op_apos": 235916,
-   "inad_apos": 2.09,
-   "cons_por_elegivel": 20220.0,
-   "cons_sobre_mes": 8.04,
-   "saldo_por_operacao": 24331.0,
+   "cons_obs": 5832167575.0,
+   "cons_total": 25586489486.0,
+   "part_apos": 22.79,
+   "op_apos": 247165,
+   "inad_apos": 2.08,
+   "cons_por_elegivel": 20544.0,
+   "cons_sobre_mes": 8.2,
+   "saldo_por_operacao": 23596.0,
    "outras_censo": 22.33,
-   "cons_por_60": 15722.0,
-   "renda_por_hab": 2973.0,
+   "cons_por_60": 15975.0,
+   "renda_por_hab": 2972.0,
    "ben_medio": 2163.79,
    "pass_uf": 20.21
   },
@@ -6346,21 +6346,21 @@
    "ass": 111977,
    "elegiveis": 645947,
    "vdez": 1425270550.0,
-   "vreal": 1185836810.0,
+   "vreal": 1181583111.0,
    "ben100_60": 127.0,
-   "peso": 18.87,
+   "peso": 18.8,
    "prural": 30.32,
    "pass": 13.96,
-   "cons_obs": 2897992709.0,
-   "cons_total": 13048638959.0,
-   "part_apos": 22.21,
-   "op_apos": 217021,
-   "inad_apos": 1.89,
-   "cons_por_elegivel": 4486.0,
-   "cons_sobre_mes": 2.44,
-   "saldo_por_operacao": 13354.0,
+   "cons_obs": 2992393722.0,
+   "cons_total": 13699781458.0,
+   "part_apos": 21.84,
+   "op_apos": 232624,
+   "inad_apos": 1.85,
+   "cons_por_elegivel": 4633.0,
+   "cons_sobre_mes": 2.53,
+   "saldo_por_operacao": 12864.0,
    "outras_censo": 23.85,
-   "cons_por_60": 4590.0,
+   "cons_por_60": 4739.0,
    "renda_por_hab": 1639.0,
    "ben_medio": 1777.18,
    "pass_uf": 13.96
@@ -6379,22 +6379,22 @@
    "ass": 220961,
    "elegiveis": 837903,
    "vdez": 1838433206.0,
-   "vreal": 1529591536.0,
+   "vreal": 1524104758.0,
    "ben100_60": 117.8,
-   "peso": 12.83,
+   "peso": 12.79,
    "prural": 34.41,
    "pass": 19.45,
-   "cons_obs": 5176597397.0,
-   "cons_total": 27326965837.0,
-   "part_apos": 18.94,
-   "op_apos": 323010,
-   "inad_apos": 3.19,
-   "cons_por_elegivel": 6178.0,
-   "cons_sobre_mes": 3.38,
-   "saldo_por_operacao": 16026.0,
+   "cons_obs": 5331932709.0,
+   "cons_total": 28671165198.0,
+   "part_apos": 18.6,
+   "op_apos": 347285,
+   "inad_apos": 3.12,
+   "cons_por_elegivel": 6363.0,
+   "cons_sobre_mes": 3.5,
+   "saldo_por_operacao": 15353.0,
    "outras_censo": 19.1,
-   "cons_por_60": 5368.0,
-   "renda_por_hab": 1690.0,
+   "cons_por_60": 5529.0,
+   "renda_por_hab": 1689.0,
    "ben_medio": 1618.18,
    "pass_uf": 19.45
   },
@@ -6412,21 +6412,21 @@
    "ass": 217156,
    "elegiveis": 1075843,
    "vdez": 1774676777.0,
-   "vreal": 1476545663.0,
+   "vreal": 1471249166.0,
    "ben100_60": 162.8,
-   "peso": 24.28,
+   "peso": 24.19,
    "prural": 79.8,
    "pass": 16.22,
-   "cons_obs": 2352016605.0,
-   "cons_total": 22909513078.0,
-   "part_apos": 10.27,
-   "op_apos": 237126,
-   "inad_apos": 2.15,
-   "cons_por_elegivel": 2186.0,
-   "cons_sobre_mes": 1.59,
-   "saldo_por_operacao": 9919.0,
+   "cons_obs": 2512424353.0,
+   "cons_total": 25344176479.0,
+   "part_apos": 9.91,
+   "op_apos": 269694,
+   "inad_apos": 2.05,
+   "cons_por_elegivel": 2335.0,
+   "cons_sobre_mes": 1.71,
+   "saldo_por_operacao": 9316.0,
    "outras_censo": 31.44,
-   "cons_por_60": 2861.0,
+   "cons_por_60": 3057.0,
    "renda_por_hab": 897.0,
    "ben_medio": 1325.94,
    "pass_uf": 16.22
@@ -6445,22 +6445,22 @@
    "ass": 606722,
    "elegiveis": 3821977,
    "vdez": 8151976870.0,
-   "vreal": 6782511749.0,
+   "vreal": 6758182292.0,
    "ben100_60": 128.2,
-   "peso": 20.59,
+   "peso": 20.52,
    "prural": 27.79,
    "pass": 12.93,
-   "cons_obs": 13625694747.0,
-   "cons_total": 66324202605.0,
-   "part_apos": 20.54,
-   "op_apos": 1075205,
-   "inad_apos": 1.96,
-   "cons_por_elegivel": 3565.0,
-   "cons_sobre_mes": 2.01,
-   "saldo_por_operacao": 12673.0,
+   "cons_obs": 14075893251.0,
+   "cons_total": 69459406825.0,
+   "part_apos": 20.26,
+   "op_apos": 1152955,
+   "inad_apos": 1.92,
+   "cons_por_elegivel": 3683.0,
+   "cons_sobre_mes": 2.08,
+   "saldo_por_operacao": 12209.0,
    "outras_censo": 25.61,
-   "cons_por_60": 3723.0,
-   "renda_por_hab": 1604.0,
+   "cons_por_60": 3846.0,
+   "renda_por_hab": 1603.0,
    "ben_medio": 1737.45,
    "pass_uf": 12.93
   },
@@ -6478,21 +6478,21 @@
    "ass": 114417,
    "elegiveis": 350752,
    "vdez": 813278947.0,
-   "vreal": 676654767.0,
+   "vreal": 674227548.0,
    "ben100_60": 130.5,
-   "peso": 14.46,
+   "peso": 14.41,
    "prural": 27.82,
    "pass": 22.42,
-   "cons_obs": 2952078682.0,
-   "cons_total": 14898321806.0,
-   "part_apos": 19.81,
-   "op_apos": 174424,
-   "inad_apos": 2.24,
-   "cons_por_elegivel": 8416.0,
-   "cons_sobre_mes": 4.36,
-   "saldo_por_operacao": 16925.0,
+   "cons_obs": 3025826768.0,
+   "cons_total": 15602976667.0,
+   "part_apos": 19.39,
+   "op_apos": 186994,
+   "inad_apos": 2.2,
+   "cons_por_elegivel": 8627.0,
+   "cons_sobre_mes": 4.49,
+   "saldo_por_operacao": 16181.0,
    "outras_censo": 20.35,
-   "cons_por_60": 7548.0,
+   "cons_por_60": 7737.0,
    "renda_por_hab": 1697.0,
    "ben_medio": 1593.85,
    "pass_uf": 22.42
@@ -6511,21 +6511,21 @@
    "ass": 116044,
    "elegiveis": 408341,
    "vdez": 897869548.0,
-   "vreal": 747034843.0,
+   "vreal": 744355164.0,
    "ben100_60": 133.1,
-   "peso": 11.26,
+   "peso": 11.22,
    "prural": 41.5,
    "pass": 20.26,
-   "cons_obs": 2303530301.0,
-   "cons_total": 14215050046.0,
-   "part_apos": 16.2,
-   "op_apos": 156545,
-   "inad_apos": 3.32,
-   "cons_por_elegivel": 5641.0,
-   "cons_sobre_mes": 3.08,
-   "saldo_por_operacao": 14715.0,
+   "cons_obs": 2382372548.0,
+   "cons_total": 15004701509.0,
+   "part_apos": 15.88,
+   "op_apos": 170301,
+   "inad_apos": 3.25,
+   "cons_por_elegivel": 5834.0,
+   "cons_sobre_mes": 3.2,
+   "saldo_por_operacao": 13989.0,
    "outras_censo": 15.48,
-   "cons_por_60": 5351.0,
+   "cons_por_60": 5534.0,
    "renda_por_hab": 1813.0,
    "ben_medio": 1567.25,
    "pass_uf": 20.26
@@ -6544,21 +6544,21 @@
    "ass": 313008,
    "elegiveis": 802062,
    "vdez": 1652628548.0,
-   "vreal": 1375000533.0,
+   "vreal": 1370068287.0,
    "ben100_60": 132.9,
-   "peso": 17.11,
+   "peso": 17.05,
    "prural": 63.02,
    "pass": 26.88,
-   "cons_obs": 4294882880.0,
-   "cons_total": 32230452098.0,
-   "part_apos": 13.33,
-   "op_apos": 226951,
-   "inad_apos": 1.99,
-   "cons_por_elegivel": 5355.0,
-   "cons_sobre_mes": 3.12,
-   "saldo_por_operacao": 18924.0,
+   "cons_obs": 4453120460.0,
+   "cons_total": 34546267465.0,
+   "part_apos": 12.89,
+   "op_apos": 254403,
+   "inad_apos": 1.95,
+   "cons_por_elegivel": 5552.0,
+   "cons_sobre_mes": 3.25,
+   "saldo_por_operacao": 17504.0,
    "outras_censo": 26.26,
-   "cons_por_60": 4901.0,
+   "cons_por_60": 5082.0,
    "renda_por_hab": 990.0,
    "ben_medio": 1419.37,
    "pass_uf": 26.88
@@ -6577,21 +6577,21 @@
    "ass": 179167,
    "elegiveis": 655207,
    "vdez": 1308953703.0,
-   "vreal": 1089060238.0,
+   "vreal": 1085153685.0,
    "ben100_60": 143.9,
-   "peso": 25.06,
+   "peso": 24.97,
    "prural": 55.19,
    "pass": 20.24,
-   "cons_obs": 2292309322.0,
-   "cons_total": 13710197587.0,
-   "part_apos": 16.72,
-   "op_apos": 167138,
-   "inad_apos": 2.22,
-   "cons_por_elegivel": 3499.0,
-   "cons_sobre_mes": 2.1,
-   "saldo_por_operacao": 13715.0,
+   "cons_obs": 2391596252.0,
+   "cons_total": 14817956249.0,
+   "part_apos": 16.14,
+   "op_apos": 184615,
+   "inad_apos": 2.15,
+   "cons_por_elegivel": 3650.0,
+   "cons_sobre_mes": 2.2,
+   "saldo_por_operacao": 12955.0,
    "outras_censo": 34.88,
-   "cons_por_60": 3725.0,
+   "cons_por_60": 3887.0,
    "renda_por_hab": 1093.0,
    "ben_medio": 1478.79,
    "pass_uf": 20.24
@@ -6610,22 +6610,22 @@
    "ass": 424228,
    "elegiveis": 1270675,
    "vdez": 2792911851.0,
-   "vreal": 2323725612.0,
+   "vreal": 2315390207.0,
    "ben100_60": 133.7,
-   "peso": 22.59,
+   "peso": 22.51,
    "prural": 46.84,
    "pass": 23.82,
-   "cons_obs": 5496545343.0,
-   "cons_total": 27686151506.0,
-   "part_apos": 19.85,
-   "op_apos": 421321,
-   "inad_apos": 2.14,
-   "cons_por_elegivel": 4326.0,
-   "cons_sobre_mes": 2.37,
-   "saldo_por_operacao": 13046.0,
+   "cons_obs": 5728710492.0,
+   "cons_total": 29913783284.0,
+   "part_apos": 19.15,
+   "op_apos": 459959,
+   "inad_apos": 2.09,
+   "cons_por_elegivel": 4508.0,
+   "cons_sobre_mes": 2.47,
+   "saldo_por_operacao": 12455.0,
    "outras_censo": 30.57,
-   "cons_por_60": 4126.0,
-   "renda_por_hab": 1136.0,
+   "cons_por_60": 4300.0,
+   "renda_por_hab": 1135.0,
    "ben_medio": 1568.09,
    "pass_uf": 23.82
   },
@@ -6643,21 +6643,21 @@
    "ass": 112317,
    "elegiveis": 620307,
    "vdez": 1096122286.0,
-   "vreal": 911982750.0,
+   "vreal": 908711389.0,
    "ben100_60": 156.2,
-   "peso": 27.71,
+   "peso": 27.61,
    "prural": 70.48,
    "pass": 14.56,
-   "cons_obs": 1600788503.0,
-   "cons_total": 11788466297.0,
-   "part_apos": 13.58,
-   "op_apos": 119469,
-   "inad_apos": 2.14,
-   "cons_por_elegivel": 2581.0,
-   "cons_sobre_mes": 1.76,
-   "saldo_por_operacao": 13399.0,
+   "cons_obs": 1683827451.0,
+   "cons_total": 12862249271.0,
+   "part_apos": 13.09,
+   "op_apos": 133231,
+   "inad_apos": 2.07,
+   "cons_por_elegivel": 2715.0,
+   "cons_sobre_mes": 1.85,
+   "saldo_por_operacao": 12638.0,
    "outras_censo": 35.73,
-   "cons_por_60": 3241.0,
+   "cons_por_60": 3409.0,
    "renda_por_hab": 1006.0,
    "ben_medio": 1420.81,
    "pass_uf": 14.56
@@ -6676,21 +6676,21 @@
    "ass": 278882,
    "elegiveis": 2025652,
    "vdez": 4380103149.0,
-   "vreal": 3644281816.0,
+   "vreal": 3631209462.0,
    "ben100_60": 129.8,
-   "peso": 16.28,
+   "peso": 16.22,
    "prural": 26.71,
    "pass": 11.35,
-   "cons_obs": 7880249504.0,
-   "cons_total": 45195852746.0,
-   "part_apos": 17.44,
-   "op_apos": 656029,
-   "inad_apos": 1.59,
-   "cons_por_elegivel": 3890.0,
-   "cons_sobre_mes": 2.16,
-   "saldo_por_operacao": 12012.0,
+   "cons_obs": 8092174615.0,
+   "cons_total": 47105820956.0,
+   "part_apos": 17.18,
+   "op_apos": 693311,
+   "inad_apos": 1.56,
+   "cons_por_elegivel": 3995.0,
+   "cons_sobre_mes": 2.23,
+   "saldo_por_operacao": 11672.0,
    "outras_censo": 21.0,
-   "cons_por_60": 4163.0,
+   "cons_por_60": 4275.0,
    "renda_por_hab": 1956.0,
    "ben_medio": 1782.59,
    "pass_uf": 11.35
@@ -6709,21 +6709,21 @@
    "ass": 519083,
    "elegiveis": 2626442,
    "vdez": 6749515227.0,
-   "vreal": 5615652136.0,
+   "vreal": 5595508306.0,
    "ben100_60": 109.8,
-   "peso": 19.03,
+   "peso": 18.96,
    "prural": 2.57,
    "pass": 15.63,
-   "cons_obs": 20187132061.0,
-   "cons_total": 72993939004.0,
-   "part_apos": 27.66,
-   "op_apos": 1435268,
-   "inad_apos": 2.99,
-   "cons_por_elegivel": 7686.0,
-   "cons_sobre_mes": 3.59,
-   "saldo_por_operacao": 14065.0,
+   "cons_obs": 20758686846.0,
+   "cons_total": 75885702108.0,
+   "part_apos": 27.36,
+   "op_apos": 1519477,
+   "inad_apos": 2.94,
+   "cons_por_elegivel": 7904.0,
+   "cons_sobre_mes": 3.71,
+   "saldo_por_operacao": 13662.0,
    "outras_censo": 28.82,
-   "cons_por_60": 6672.0,
+   "cons_por_60": 6861.0,
    "renda_por_hab": 1838.0,
    "ben_medio": 2031.86,
    "pass_uf": 15.63
@@ -6742,21 +6742,21 @@
    "ass": 130595,
    "elegiveis": 518422,
    "vdez": 1022586806.0,
-   "vreal": 850800626.0,
+   "vreal": 847748731.0,
    "ben100_60": 138.1,
-   "peso": 20.73,
+   "peso": 20.65,
    "prural": 51.64,
    "pass": 18.99,
-   "cons_obs": 2577453386.0,
-   "cons_total": 12764416764.0,
-   "part_apos": 20.19,
-   "op_apos": 171792,
-   "inad_apos": 2.16,
-   "cons_por_elegivel": 4972.0,
-   "cons_sobre_mes": 3.03,
-   "saldo_por_operacao": 15003.0,
+   "cons_obs": 2681731691.0,
+   "cons_total": 13828583033.0,
+   "part_apos": 19.39,
+   "op_apos": 189027,
+   "inad_apos": 2.11,
+   "cons_por_elegivel": 5173.0,
+   "cons_sobre_mes": 3.16,
+   "saldo_por_operacao": 14187.0,
    "outras_censo": 33.15,
-   "cons_por_60": 5177.0,
+   "cons_por_60": 5386.0,
    "renda_por_hab": 1243.0,
    "ben_medio": 1486.76,
    "pass_uf": 18.99
@@ -6775,21 +6775,21 @@
    "ass": 61809,
    "elegiveis": 220124,
    "vdez": 456779558.0,
-   "vreal": 380044346.0,
+   "vreal": 378681094.0,
    "ben100_60": 157.8,
-   "peso": 17.58,
+   "peso": 17.52,
    "prural": 61.44,
    "pass": 19.98,
-   "cons_obs": 1192647155.0,
-   "cons_total": 7284598053.0,
-   "part_apos": 16.37,
-   "op_apos": 67902,
-   "inad_apos": 2.3,
-   "cons_por_elegivel": 5418.0,
-   "cons_sobre_mes": 3.14,
-   "saldo_por_operacao": 17564.0,
+   "cons_obs": 1236849697.0,
+   "cons_total": 7688497675.0,
+   "part_apos": 16.09,
+   "op_apos": 73919,
+   "inad_apos": 2.28,
+   "cons_por_elegivel": 5619.0,
+   "cons_sobre_mes": 3.27,
+   "saldo_por_operacao": 16733.0,
    "outras_censo": 21.37,
-   "cons_por_60": 6084.0,
+   "cons_por_60": 6309.0,
    "renda_por_hab": 1367.0,
    "ben_medio": 1476.54,
    "pass_uf": 19.98
@@ -6808,22 +6808,22 @@
    "ass": 24988,
    "elegiveis": 36647,
    "vdez": 89430470.0,
-   "vreal": 74406886.0,
+   "vreal": 74139982.0,
    "ben100_60": 127.4,
-   "peso": 10.46,
+   "peso": 10.43,
    "prural": 59.92,
    "pass": 38.87,
-   "cons_obs": 393536865.0,
-   "cons_total": 4499997750.0,
-   "part_apos": 8.75,
-   "op_apos": 20700,
-   "inad_apos": 2.27,
-   "cons_por_elegivel": 10739.0,
-   "cons_sobre_mes": 5.29,
-   "saldo_por_operacao": 19011.0,
+   "cons_obs": 404638557.0,
+   "cons_total": 4636683333.0,
+   "part_apos": 8.73,
+   "op_apos": 22126,
+   "inad_apos": 2.24,
+   "cons_por_elegivel": 11042.0,
+   "cons_sobre_mes": 5.46,
+   "saldo_por_operacao": 18288.0,
    "outras_censo": 19.28,
-   "cons_por_60": 7799.0,
-   "renda_por_hab": 1117.0,
+   "cons_por_60": 8019.0,
+   "renda_por_hab": 1116.0,
    "ben_medio": 1391.09,
    "pass_uf": 38.87
   },
@@ -6841,22 +6841,22 @@
    "ass": 266045,
    "elegiveis": 2546463,
    "vdez": 5616819833.0,
-   "vreal": 4673240260.0,
+   "vreal": 4656476943.0,
    "ben100_60": 137.8,
-   "peso": 21.16,
+   "peso": 21.08,
    "prural": 23.44,
    "pass": 8.8,
-   "cons_obs": 10361335372.0,
-   "cons_total": 45229044704.0,
-   "part_apos": 22.91,
-   "op_apos": 863983,
-   "inad_apos": 2.65,
-   "cons_por_elegivel": 4069.0,
-   "cons_sobre_mes": 2.22,
-   "saldo_por_operacao": 11993.0,
+   "cons_obs": 10650457871.0,
+   "cons_total": 47169817517.0,
+   "part_apos": 22.58,
+   "op_apos": 913403,
+   "inad_apos": 2.61,
+   "cons_por_elegivel": 4182.0,
+   "cons_sobre_mes": 2.29,
+   "saldo_por_operacao": 11660.0,
    "outras_censo": 27.29,
-   "cons_por_60": 4724.0,
-   "renda_por_hab": 2029.0,
+   "cons_por_60": 4856.0,
+   "renda_por_hab": 2030.0,
    "ben_medio": 1857.9,
    "pass_uf": 8.8
   },
@@ -6874,21 +6874,21 @@
    "ass": 110820,
    "elegiveis": 1488783,
    "vdez": 3383156675.0,
-   "vreal": 2814814156.0,
+   "vreal": 2804717175.0,
    "ben100_60": 152.5,
-   "peso": 16.74,
+   "peso": 16.68,
    "prural": 19.34,
    "pass": 6.14,
-   "cons_obs": 6084622333.0,
-   "cons_total": 28091923191.0,
-   "part_apos": 21.66,
-   "op_apos": 505421,
-   "inad_apos": 1.66,
-   "cons_por_elegivel": 4087.0,
-   "cons_sobre_mes": 2.16,
-   "saldo_por_operacao": 12039.0,
+   "cons_obs": 6260643198.0,
+   "cons_total": 29411703019.0,
+   "part_apos": 21.29,
+   "op_apos": 536769,
+   "inad_apos": 1.64,
+   "cons_por_elegivel": 4205.0,
+   "cons_sobre_mes": 2.23,
+   "saldo_por_operacao": 11664.0,
    "outras_censo": 20.27,
-   "cons_por_60": 5137.0,
+   "cons_por_60": 5286.0,
    "renda_por_hab": 2209.0,
    "ben_medio": 1873.54,
    "pass_uf": 6.14
@@ -6907,21 +6907,21 @@
    "ass": 93668,
    "elegiveis": 325774,
    "vdez": 693358618.0,
-   "vreal": 576880068.0,
+   "vreal": 574810749.0,
    "ben100_60": 151.5,
-   "peso": 22.17,
+   "peso": 22.09,
    "prural": 48.82,
    "pass": 20.99,
-   "cons_obs": 979091142.0,
-   "cons_total": 5182147114.0,
-   "part_apos": 18.89,
-   "op_apos": 89652,
-   "inad_apos": 2.79,
-   "cons_por_elegivel": 3005.0,
-   "cons_sobre_mes": 1.7,
-   "saldo_por_operacao": 10921.0,
+   "cons_obs": 1051741162.0,
+   "cons_total": 5812137348.0,
+   "part_apos": 18.1,
+   "op_apos": 101251,
+   "inad_apos": 2.64,
+   "cons_por_elegivel": 3228.0,
+   "cons_sobre_mes": 1.83,
+   "saldo_por_operacao": 10387.0,
    "outras_censo": 31.07,
-   "cons_por_60": 3323.0,
+   "cons_por_60": 3570.0,
    "renda_por_hab": 1177.0,
    "ben_medio": 1553.71,
    "pass_uf": 20.99
@@ -6940,21 +6940,21 @@
    "ass": 1017441,
    "elegiveis": 7426415,
    "vdez": 19479846815.0,
-   "vreal": 16207392635.0,
+   "vreal": 16149255316.0,
    "ben100_60": 118.1,
-   "peso": 17.55,
+   "peso": 17.49,
    "prural": 6.11,
    "pass": 11.26,
-   "cons_obs": 37979492289.0,
-   "cons_total": 174716870701.0,
-   "part_apos": 21.74,
-   "op_apos": 3076384,
-   "inad_apos": 1.82,
-   "cons_por_elegivel": 5114.0,
-   "cons_sobre_mes": 2.34,
-   "saldo_por_operacao": 12345.0,
+   "cons_obs": 39413265042.0,
+   "cons_total": 183947769931.0,
+   "part_apos": 21.43,
+   "op_apos": 3323297,
+   "inad_apos": 1.79,
+   "cons_por_elegivel": 5307.0,
+   "cons_sobre_mes": 2.44,
+   "saldo_por_operacao": 11860.0,
    "outras_censo": 20.72,
-   "cons_por_60": 4964.0,
+   "cons_por_60": 5152.0,
    "renda_por_hab": 2079.0,
    "ben_medio": 2155.33,
    "pass_uf": 11.26
@@ -6973,22 +6973,22 @@
    "ass": 54863,
    "elegiveis": 194820,
    "vdez": 378742351.0,
-   "vreal": 315116749.0,
+   "vreal": 313986398.0,
    "ben100_60": 139.7,
-   "peso": 15.03,
+   "peso": 14.97,
    "prural": 63.95,
    "pass": 20.79,
-   "cons_obs": 832335002.0,
-   "cons_total": 6628090101.0,
-   "part_apos": 12.56,
-   "op_apos": 52106,
-   "inad_apos": 2.83,
-   "cons_por_elegivel": 4272.0,
-   "cons_sobre_mes": 2.64,
-   "saldo_por_operacao": 15974.0,
+   "cons_obs": 856505748.0,
+   "cons_total": 7013162310.0,
+   "part_apos": 12.21,
+   "op_apos": 56437,
+   "inad_apos": 2.76,
+   "cons_por_elegivel": 4396.0,
+   "cons_sobre_mes": 2.73,
+   "saldo_por_operacao": 15176.0,
    "outras_censo": 21.16,
-   "cons_por_60": 4406.0,
-   "renda_por_hab": 1387.0,
+   "cons_por_60": 4534.0,
+   "renda_por_hab": 1388.0,
    "ben_medio": 1434.94,
    "pass_uf": 20.79
   }
@@ -6996,7 +6996,7 @@
  "circularidade": {
   "selo": "observado",
   "n_uf": 27,
-  "referencia": -0.43,
+  "referencia": -0.427,
   "especificacoes": [
    {
     "id": "compartilhada",
@@ -7013,7 +7013,7 @@
     "rotulo": "Peso dos benefícios × consignado por pessoa de 60 anos ou mais",
     "esquerdo": "peso",
     "direito": "cons_por_60",
-    "r": -0.714,
+    "r": -0.712,
     "n": 27,
     "referencia": false,
     "obs": "Tira a quantidade de benefícios do denominador do lado direito. O lado esquerdo continua vindo do registro da Previdência."
@@ -7023,7 +7023,7 @@
     "rotulo": "Rendimento de outras fontes × consignado por benefício elegível",
     "esquerdo": "outras_censo",
     "direito": "cons_por_elegivel",
-    "r": -0.434,
+    "r": -0.433,
     "n": 27,
     "referencia": false,
     "obs": "Troca o lado esquerdo por medida exclusivamente do Censo. Sobra a quantidade de benefícios no denominador do lado direito."
@@ -7033,27 +7033,27 @@
     "rotulo": "Rendimento de outras fontes × consignado por pessoa de 60 anos ou mais",
     "esquerdo": "outras_censo",
     "direito": "cons_por_60",
-    "r": -0.43,
+    "r": -0.427,
     "n": 27,
     "referencia": true,
     "obs": "Nenhum termo compartilhado. É a especificação de referência desta página."
    }
   ],
-  "correlacao_mecanica": -0.267,
+  "correlacao_mecanica": -0.265,
   "controles": [
    {
     "variavel": "renda domiciliar por habitante",
-    "parcial_referencia": -0.264,
-    "parcial_compartilhada": -0.673
+    "parcial_referencia": -0.263,
+    "parcial_compartilhada": -0.674
    },
    {
     "variavel": "participação de benefícios assistenciais",
-    "parcial_referencia": -0.411,
+    "parcial_referencia": -0.407,
     "parcial_compartilhada": -0.67
    },
    {
     "variavel": "participação da clientela rural",
-    "parcial_referencia": -0.365,
+    "parcial_referencia": -0.362,
     "parcial_compartilhada": -0.704
    }
   ],
@@ -7062,25 +7062,25 @@
    "testados": [
     {
      "variavel": "valor médio do benefício",
-     "com_consignado_por_60": 0.279,
+     "com_consignado_por_60": 0.275,
      "com_peso": -0.229,
      "leitura": "Margem consignável é percentual do benefício, então benefício maior comportaria saldo maior. A associação é fraca demais para sustentar o resultado."
     },
     {
      "variavel": "participação de benefícios assistenciais",
-     "com_consignado_por_60": 0.452,
+     "com_consignado_por_60": 0.456,
      "com_peso": -0.377,
      "leitura": "Benefício assistencial tem regra de consignação distinta. A associação tem sinal oposto ao que a hipótese previa."
     },
     {
      "variavel": "participação da clientela rural",
-     "com_consignado_por_60": -0.293,
+     "com_consignado_por_60": -0.288,
      "com_peso": 0.327,
      "leitura": "Aposentadoria rural concentra-se no piso previdenciário. Associação fraca."
     },
     {
      "variavel": "renda domiciliar por habitante",
-     "com_consignado_por_60": 0.452,
+     "com_consignado_por_60": 0.446,
      "com_peso": -0.49,
      "leitura": "Estados mais pobres teriam menos crédito de qualquer natureza. Explica parte da associação, não a maior parte."
     }
@@ -7524,140 +7524,140 @@
      "c": "2302404",
      "n": "Boa Viagem",
      "uf": "CE",
-     "v": 53.51,
+     "v": 53.32,
      "sel": "media"
     },
     {
      "c": "2921500",
      "n": "Monte Santo",
      "uf": "BA",
-     "v": 53.04,
+     "v": 52.85,
      "sel": "alta"
     },
     {
      "c": "2301307",
      "n": "Araripe",
      "uf": "CE",
-     "v": 52.77,
+     "v": 52.58,
      "sel": "media"
     },
     {
      "c": "2313203",
      "n": "Tamboril",
      "uf": "CE",
-     "v": 52.33,
+     "v": 52.15,
      "sel": "alta"
     },
     {
      "c": "2305902",
      "n": "Ipueiras",
      "uf": "CE",
-     "v": 51.88,
+     "v": 51.69,
      "sel": "alta"
     },
     {
      "c": "2314102",
      "n": "Viçosa do Ceará",
      "uf": "CE",
-     "v": 51.78,
+     "v": 51.59,
      "sel": "media"
     },
     {
      "c": "2922904",
      "n": "Nova Soure",
      "uf": "BA",
-     "v": 51.52,
+     "v": 51.34,
      "sel": "alta"
     },
     {
      "c": "2304657",
      "n": "Graça",
      "uf": "CE",
-     "v": 51.48,
+     "v": 51.29,
      "sel": "alta"
     },
     {
      "c": "2309508",
      "n": "Orós",
      "uf": "CE",
-     "v": 51.39,
+     "v": 51.21,
      "sel": "alta"
     },
     {
      "c": "2307403",
      "n": "Jucás",
      "uf": "CE",
-     "v": 51.36,
+     "v": 51.18,
      "sel": "alta"
     },
     {
      "c": "2304236",
      "n": "Croatá",
      "uf": "CE",
-     "v": 51.33,
+     "v": 51.14,
      "sel": "alta"
     },
     {
      "c": "2924504",
      "n": "Pindaí",
      "uf": "BA",
-     "v": 51.13,
+     "v": 50.95,
      "sel": "alta"
     },
     {
      "c": "2205805",
      "n": "Luzilândia",
      "uf": "PI",
-     "v": 50.44,
+     "v": 50.26,
      "sel": "media"
     },
     {
      "c": "2931053",
      "n": "Tanque Novo",
      "uf": "BA",
-     "v": 49.85,
+     "v": 49.67,
      "sel": "alta"
     },
     {
      "c": "2303204",
      "n": "Caririaçu",
      "uf": "CE",
-     "v": 49.81,
+     "v": 49.63,
      "sel": "alta"
     },
     {
      "c": "2703205",
      "n": "Igreja Nova",
      "uf": "AL",
-     "v": 49.51,
+     "v": 49.34,
      "sel": "alta"
     },
     {
      "c": "2920106",
      "n": "Mairi",
      "uf": "BA",
-     "v": 49.51,
+     "v": 49.33,
      "sel": "alta"
     },
     {
      "c": "2110500",
      "n": "São Bento",
      "uf": "MA",
-     "v": 49.37,
+     "v": 49.19,
      "sel": "media"
     },
     {
      "c": "2925808",
      "n": "Queimadas",
      "uf": "BA",
-     "v": 49.34,
+     "v": 49.16,
      "sel": "alta"
     },
     {
      "c": "2305209",
      "n": "Hidrolândia",
      "uf": "CE",
-     "v": 49.15,
+     "v": 48.97,
      "sel": "alta"
     }
    ],
@@ -7667,6 +7667,13 @@
      "n": "Carutapera",
      "uf": "MA",
      "v": 228.3,
+     "sel": "media"
+    },
+    {
+     "c": "2108108",
+     "n": "Paulo Ramos",
+     "uf": "MA",
+     "v": 227.3,
      "sel": "media"
     },
     {
@@ -7775,6 +7782,13 @@
      "sel": "media"
     },
     {
+     "c": "4204806",
+     "n": "Curitibanos",
+     "uf": "SC",
+     "v": 207.7,
+     "sel": "media"
+    },
+    {
      "c": "1200609",
      "n": "Tarauacá",
      "uf": "AC",
@@ -7786,20 +7800,6 @@
      "n": "Bragança",
      "uf": "PA",
      "v": 205.4,
-     "sel": "media"
-    },
-    {
-     "c": "5218300",
-     "n": "Posse",
-     "uf": "GO",
-     "v": 204.4,
-     "sel": "media"
-    },
-    {
-     "c": "2105906",
-     "n": "Lago Verde",
-     "uf": "MA",
-     "v": 203.9,
      "sel": "media"
     }
    ],
@@ -7928,7 +7928,7 @@
      "n": "Paulo Ramos",
      "uf": "MA",
      "v": 95.9,
-     "sel": "baixa"
+     "sel": "media"
     },
     {
      "c": "2104651",
@@ -8094,140 +8094,140 @@
      "c": "3550308",
      "n": "São Paulo",
      "uf": "SP",
-     "v": 10056659173.0,
+     "v": 10436310480.0,
      "sel": "alta"
     },
     {
      "c": "3304557",
      "n": "Rio de Janeiro",
      "uf": "RJ",
-     "v": 8841413548.0,
+     "v": 9091738963.0,
      "sel": "alta"
     },
     {
      "c": "5300108",
      "n": "Brasília",
      "uf": "DF",
-     "v": 5740046661.0,
+     "v": 5832167575.0,
      "sel": "alta"
     },
     {
      "c": "3106200",
      "n": "Belo Horizonte",
      "uf": "MG",
-     "v": 1880403537.0,
+     "v": 1942532836.0,
      "sel": "alta"
     },
     {
      "c": "4106902",
      "n": "Curitiba",
      "uf": "PR",
-     "v": 1349598133.0,
+     "v": 1385893143.0,
      "sel": "alta"
     },
     {
      "c": "4314902",
      "n": "Porto Alegre",
      "uf": "RS",
-     "v": 1338554245.0,
-     "sel": "alta"
-    },
-    {
-     "c": "5208707",
-     "n": "Goiânia",
-     "uf": "GO",
-     "v": 1160587869.0,
+     "v": 1375905237.0,
      "sel": "alta"
     },
     {
      "c": "2611606",
      "n": "Recife",
      "uf": "PE",
-     "v": 1159652435.0,
+     "v": 1208634271.0,
+     "sel": "alta"
+    },
+    {
+     "c": "5208707",
+     "n": "Goiânia",
+     "uf": "GO",
+     "v": 1195413888.0,
      "sel": "alta"
     },
     {
      "c": "3509502",
      "n": "Campinas",
      "uf": "SP",
-     "v": 1151410851.0,
+     "v": 1194878033.0,
      "sel": "alta"
     },
     {
      "c": "2927408",
      "n": "Salvador",
      "uf": "BA",
-     "v": 1056647926.0,
+     "v": 1107645955.0,
      "sel": "alta"
     },
     {
      "c": "5002704",
      "n": "Campo Grande",
      "uf": "MS",
-     "v": 934206589.0,
+     "v": 957544703.0,
      "sel": "alta"
     },
     {
      "c": "1302603",
      "n": "Manaus",
      "uf": "AM",
-     "v": 905467310.0,
+     "v": 944753890.0,
      "sel": "alta"
     },
     {
      "c": "3304904",
      "n": "São Gonçalo",
      "uf": "RJ",
-     "v": 886170489.0,
+     "v": 911260481.0,
      "sel": "alta"
     },
     {
      "c": "3301702",
      "n": "Duque de Caxias",
      "uf": "RJ",
-     "v": 881758659.0,
+     "v": 906723740.0,
      "sel": "alta"
     },
     {
      "c": "1501402",
      "n": "Belém",
      "uf": "PA",
-     "v": 859783009.0,
+     "v": 891460237.0,
      "sel": "alta"
     },
     {
      "c": "3518800",
      "n": "Guarulhos",
      "uf": "SP",
-     "v": 820134242.0,
+     "v": 851095323.0,
      "sel": "alta"
     },
     {
      "c": "3303302",
      "n": "Niterói",
      "uf": "RJ",
-     "v": 814082428.0,
+     "v": 837131403.0,
      "sel": "alta"
     },
     {
      "c": "2304400",
      "n": "Fortaleza",
      "uf": "CE",
-     "v": 727892776.0,
+     "v": 769715070.0,
      "sel": "alta"
     },
     {
      "c": "3547809",
      "n": "Santo André",
      "uf": "SP",
-     "v": 703558139.0,
+     "v": 730118327.0,
      "sel": "alta"
     },
     {
      "c": "3303500",
      "n": "Nova Iguaçu",
      "uf": "RJ",
-     "v": 685862677.0,
+     "v": 705281389.0,
      "sel": "alta"
     }
    ],
@@ -8236,140 +8236,140 @@
      "c": "5300108",
      "n": "Brasília",
      "uf": "DF",
-     "v": 20220.0,
+     "v": 20544.0,
      "sel": "alta"
     },
     {
      "c": "1600154",
      "n": "Pedra Branca do Amapari",
      "uf": "AP",
-     "v": 17472.0,
+     "v": 17806.0,
      "sel": "alta"
     },
     {
      "c": "1600204",
      "n": "Calçoene",
      "uf": "AP",
-     "v": 17472.0,
+     "v": 17806.0,
      "sel": "media"
     },
     {
      "c": "1600279",
      "n": "Laranjal do Jari",
      "uf": "AP",
-     "v": 17472.0,
+     "v": 17806.0,
      "sel": "media"
     },
     {
      "c": "1600303",
      "n": "Macapá",
      "uf": "AP",
-     "v": 17472.0,
+     "v": 17806.0,
      "sel": "alta"
     },
     {
      "c": "1600402",
      "n": "Mazagão",
      "uf": "AP",
-     "v": 17472.0,
+     "v": 17806.0,
      "sel": "media"
     },
     {
      "c": "1600501",
      "n": "Oiapoque",
      "uf": "AP",
-     "v": 17472.0,
+     "v": 17806.0,
      "sel": "media"
     },
     {
      "c": "1600535",
      "n": "Porto Grande",
      "uf": "AP",
-     "v": 17472.0,
+     "v": 17806.0,
      "sel": "alta"
     },
     {
      "c": "1600600",
      "n": "Santana",
      "uf": "AP",
-     "v": 17472.0,
+     "v": 17806.0,
      "sel": "media"
     },
     {
      "c": "1600709",
      "n": "Tartarugalzinho",
      "uf": "AP",
-     "v": 17472.0,
+     "v": 17806.0,
      "sel": "alta"
     },
     {
      "c": "1600808",
      "n": "Vitória do Jari",
      "uf": "AP",
-     "v": 17472.0,
+     "v": 17806.0,
      "sel": "media"
     },
     {
      "c": "1400050",
      "n": "Alto Alegre",
      "uf": "RR",
-     "v": 10739.0,
+     "v": 11042.0,
      "sel": "alta"
     },
     {
      "c": "1400100",
      "n": "Boa Vista",
      "uf": "RR",
-     "v": 10739.0,
+     "v": 11042.0,
      "sel": "alta"
     },
     {
      "c": "1400159",
      "n": "Bonfim",
      "uf": "RR",
-     "v": 10739.0,
+     "v": 11042.0,
      "sel": "media"
     },
     {
      "c": "1400209",
      "n": "Caracaraí",
      "uf": "RR",
-     "v": 10739.0,
+     "v": 11042.0,
      "sel": "alta"
     },
     {
      "c": "1400308",
      "n": "Mucajaí",
      "uf": "RR",
-     "v": 10739.0,
+     "v": 11042.0,
      "sel": "media"
     },
     {
      "c": "1400407",
      "n": "Normandia",
      "uf": "RR",
-     "v": 10739.0,
+     "v": 11042.0,
      "sel": "media"
     },
     {
      "c": "1400456",
      "n": "Pacaraima",
      "uf": "RR",
-     "v": 10739.0,
+     "v": 11042.0,
      "sel": "alta"
     },
     {
      "c": "1400472",
      "n": "Rorainópolis",
      "uf": "RR",
-     "v": 10739.0,
+     "v": 11042.0,
      "sel": "alta"
     },
     {
      "c": "1400704",
      "n": "Uiramutã",
      "uf": "RR",
-     "v": 10739.0,
+     "v": 11042.0,
      "sel": "media"
     }
    ],
@@ -8378,140 +8378,140 @@
      "c": "1600709",
      "n": "Tartarugalzinho",
      "uf": "AP",
-     "v": 17.11,
+     "v": 17.43,
      "sel": "alta"
     },
     {
      "c": "1600501",
      "n": "Oiapoque",
      "uf": "AP",
-     "v": 16.71,
+     "v": 17.03,
      "sel": "media"
     },
     {
      "c": "1600204",
      "n": "Calçoene",
      "uf": "AP",
-     "v": 16.68,
+     "v": 17.0,
      "sel": "media"
     },
     {
      "c": "1600402",
      "n": "Mazagão",
      "uf": "AP",
-     "v": 16.57,
+     "v": 16.88,
      "sel": "media"
     },
     {
      "c": "1600154",
      "n": "Pedra Branca do Amapari",
      "uf": "AP",
-     "v": 16.11,
+     "v": 16.42,
      "sel": "alta"
     },
     {
      "c": "1600535",
      "n": "Porto Grande",
      "uf": "AP",
-     "v": 15.73,
+     "v": 16.03,
      "sel": "alta"
     },
     {
      "c": "1600808",
      "n": "Vitória do Jari",
      "uf": "AP",
-     "v": 15.53,
+     "v": 15.82,
      "sel": "media"
     },
     {
      "c": "1600600",
      "n": "Santana",
      "uf": "AP",
-     "v": 15.37,
+     "v": 15.66,
      "sel": "media"
     },
     {
      "c": "1600303",
      "n": "Macapá",
      "uf": "AP",
-     "v": 14.98,
+     "v": 15.26,
      "sel": "alta"
     },
     {
      "c": "1600279",
      "n": "Laranjal do Jari",
      "uf": "AP",
-     "v": 13.74,
+     "v": 14.0,
      "sel": "media"
     },
     {
      "c": "5300108",
      "n": "Brasília",
      "uf": "DF",
-     "v": 11.12,
+     "v": 11.3,
      "sel": "alta"
     },
     {
      "c": "1400407",
      "n": "Normandia",
      "uf": "RR",
-     "v": 10.44,
+     "v": 10.74,
      "sel": "media"
     },
     {
      "c": "1400704",
      "n": "Uiramutã",
      "uf": "RR",
-     "v": 10.15,
+     "v": 10.43,
      "sel": "media"
     },
     {
      "c": "1400456",
      "n": "Pacaraima",
      "uf": "RR",
-     "v": 9.98,
+     "v": 10.26,
      "sel": "alta"
     },
     {
      "c": "1400209",
      "n": "Caracaraí",
      "uf": "RR",
-     "v": 9.97,
+     "v": 10.25,
      "sel": "alta"
     },
     {
      "c": "1400159",
      "n": "Bonfim",
      "uf": "RR",
-     "v": 9.93,
+     "v": 10.21,
      "sel": "media"
     },
     {
      "c": "1400472",
      "n": "Rorainópolis",
      "uf": "RR",
-     "v": 9.88,
+     "v": 10.16,
      "sel": "alta"
     },
     {
      "c": "1400050",
      "n": "Alto Alegre",
      "uf": "RR",
-     "v": 9.83,
+     "v": 10.11,
      "sel": "alta"
     },
     {
      "c": "1400308",
      "n": "Mucajaí",
      "uf": "RR",
-     "v": 9.55,
+     "v": 9.82,
      "sel": "media"
     },
     {
      "c": "1200393",
      "n": "Porto Walter",
      "uf": "AC",
-     "v": 9.49,
+     "v": 9.74,
      "sel": "alta"
     }
    ],
@@ -8714,43 +8714,43 @@
   "geografia": "nacional",
   "modalidade": "Crédito pessoal consignado INSS - Prefixado",
   "janela": {
-   "inicio": "2026-11-18",
-   "fim": "2026-11-25"
+   "inicio": "2026-11-19",
+   "fim": "2026-11-26"
   },
   "stats": {
    "n": 38,
-   "min": 19.72,
-   "p25": 23.09,
-   "mediana": 24.16,
+   "min": 19.75,
+   "p25": 23.07,
+   "mediana": 24.13,
    "p75": 24.76,
-   "max": 29.55
+   "max": 29.63
   },
-  "spread_selic": 10.41,
-  "delta_3m": 0.46,
+  "spread_selic": 10.38,
+  "delta_3m": 0.43,
   "ranking": [
    {
     "cnpj8": "61820817",
     "nome": "BCO PAULISTA S.A.",
     "taxa_am": 1.51,
-    "taxa_aa": 19.72,
+    "taxa_aa": 19.75,
     "posicao": 1,
-    "vs_mediana": -4.44
+    "vs_mediana": -4.38
    },
    {
     "cnpj8": "10264663",
     "nome": "BANCOSEGURO S.A.",
-    "taxa_am": 1.54,
-    "taxa_aa": 20.19,
+    "taxa_am": 1.55,
+    "taxa_aa": 20.26,
     "posicao": 2,
-    "vs_mediana": -3.97
+    "vs_mediana": -3.87
    },
    {
     "cnpj8": "62144175",
     "nome": "BCO PINE S.A.",
     "taxa_am": 1.56,
-    "taxa_aa": 20.36,
+    "taxa_aa": 20.37,
     "posicao": 3,
-    "vs_mediana": -3.8
+    "vs_mediana": -3.76
    },
    {
     "cnpj8": "30680829",
@@ -8758,199 +8758,199 @@
     "taxa_am": 1.58,
     "taxa_aa": 20.64,
     "posicao": 4,
-    "vs_mediana": -3.52
+    "vs_mediana": -3.49
    },
    {
     "cnpj8": "10664513",
     "nome": "BCO AGIBANK S.A.",
-    "taxa_am": 1.61,
-    "taxa_aa": 21.16,
+    "taxa_am": 1.63,
+    "taxa_aa": 21.34,
     "posicao": 5,
-    "vs_mediana": -3.0
+    "vs_mediana": -2.79
    },
    {
     "cnpj8": "04866275",
     "nome": "BANCO INBURSA",
     "taxa_am": 1.65,
-    "taxa_aa": 21.65,
+    "taxa_aa": 21.66,
     "posicao": 6,
-    "vs_mediana": -2.51
+    "vs_mediana": -2.47
+   },
+   {
+    "cnpj8": "58160789",
+    "nome": "BCO SAFRA S.A.",
+    "taxa_am": 1.68,
+    "taxa_aa": 22.1,
+    "posicao": 7,
+    "vs_mediana": -2.03
    },
    {
     "cnpj8": "00416968",
     "nome": "BANCO INTER",
     "taxa_am": 1.7,
-    "taxa_aa": 22.36,
-    "posicao": 7,
-    "vs_mediana": -1.8
-   },
-   {
-    "cnpj8": "58160789",
-    "nome": "BCO SAFRA S.A.",
-    "taxa_am": 1.7,
-    "taxa_aa": 22.45,
+    "taxa_aa": 22.42,
     "posicao": 8,
     "vs_mediana": -1.71
    },
    {
     "cnpj8": "03311443",
     "nome": "MEUTUDO SCFI",
-    "taxa_am": 1.73,
-    "taxa_aa": 22.87,
+    "taxa_am": 1.74,
+    "taxa_aa": 22.93,
     "posicao": 9,
-    "vs_mediana": -1.29
+    "vs_mediana": -1.2
    },
    {
     "cnpj8": "00556603",
     "nome": "BANCO BARI S.A.",
     "taxa_am": 1.74,
-    "taxa_aa": 23.07,
+    "taxa_aa": 23.06,
     "posicao": 10,
-    "vs_mediana": -1.09
+    "vs_mediana": -1.07
    },
    {
     "cnpj8": "01181521",
     "nome": "BANCO COOPERATIVO SICREDI",
     "taxa_am": 1.75,
-    "taxa_aa": 23.15,
+    "taxa_aa": 23.09,
     "posicao": 11,
-    "vs_mediana": -1.01
+    "vs_mediana": -1.04
    },
    {
     "cnpj8": "02038232",
     "nome": "BANCO SICOOB S.A.",
     "taxa_am": 1.76,
-    "taxa_aa": 23.31,
+    "taxa_aa": 23.33,
     "posicao": 12,
-    "vs_mediana": -0.85
-   },
-   {
-    "cnpj8": "09516419",
-    "nome": "PICPAY BANK - BANCO MÚLTIPLO S.A",
-    "taxa_am": 1.77,
-    "taxa_aa": 23.49,
-    "posicao": 13,
-    "vs_mediana": -0.67
+    "vs_mediana": -0.8
    },
    {
     "cnpj8": "13009717",
     "nome": "BCO DO EST. DE SE S.A.",
     "taxa_am": 1.78,
-    "taxa_aa": 23.52,
+    "taxa_aa": 23.5,
+    "posicao": 13,
+    "vs_mediana": -0.63
+   },
+   {
+    "cnpj8": "09516419",
+    "nome": "PICPAY BANK - BANCO MÚLTIPLO S.A",
+    "taxa_am": 1.78,
+    "taxa_aa": 23.59,
     "posicao": 14,
-    "vs_mediana": -0.64
+    "vs_mediana": -0.54
    },
    {
     "cnpj8": "92702067",
     "nome": "BCO DO ESTADO DO RS S.A.",
     "taxa_am": 1.78,
-    "taxa_aa": 23.56,
+    "taxa_aa": 23.6,
     "posicao": 15,
-    "vs_mediana": -0.6
+    "vs_mediana": -0.53
    },
    {
     "cnpj8": "00000000",
     "nome": "BCO DO BRASIL S.A.",
-    "taxa_am": 1.81,
-    "taxa_aa": 23.95,
+    "taxa_am": 1.8,
+    "taxa_aa": 23.91,
     "posicao": 16,
-    "vs_mediana": -0.21
-   },
-   {
-    "cnpj8": "15581638",
-    "nome": "FACTA S.A. CFI",
-    "taxa_am": 1.81,
-    "taxa_aa": 23.97,
-    "posicao": 17,
-    "vs_mediana": -0.19
+    "vs_mediana": -0.22
    },
    {
     "cnpj8": "60701190",
     "nome": "ITAÚ UNIBANCO S.A.",
     "taxa_am": 1.81,
-    "taxa_aa": 24.02,
+    "taxa_aa": 23.97,
+    "posicao": 17,
+    "vs_mediana": -0.16
+   },
+   {
+    "cnpj8": "15581638",
+    "nome": "FACTA S.A. CFI",
+    "taxa_am": 1.81,
+    "taxa_aa": 24.03,
     "posicao": 18,
-    "vs_mediana": -0.14
+    "vs_mediana": -0.1
    },
    {
     "cnpj8": "59285411",
     "nome": "BANCO PAN",
-    "taxa_am": 1.82,
-    "taxa_aa": 24.13,
+    "taxa_am": 1.81,
+    "taxa_aa": 24.07,
     "posicao": 19,
-    "vs_mediana": -0.03
+    "vs_mediana": -0.06
    },
    {
     "cnpj8": "61186680",
     "nome": "BCO BMG S.A.",
     "taxa_am": 1.82,
-    "taxa_aa": 24.18,
+    "taxa_aa": 24.2,
     "posicao": 20,
-    "vs_mediana": 0.02
+    "vs_mediana": 0.07
    },
    {
     "cnpj8": "09464032",
     "nome": "MIDWAY S.A. - SCFI",
-    "taxa_am": 1.83,
-    "taxa_aa": 24.25,
+    "taxa_am": 1.82,
+    "taxa_aa": 24.21,
     "posicao": 21,
-    "vs_mediana": 0.09
+    "vs_mediana": 0.08
    },
    {
     "cnpj8": "00360305",
     "nome": "CAIXA ECONOMICA FEDERAL",
-    "taxa_am": 1.84,
-    "taxa_aa": 24.38,
+    "taxa_am": 1.83,
+    "taxa_aa": 24.37,
     "posicao": 22,
-    "vs_mediana": 0.22
+    "vs_mediana": 0.24
+   },
+   {
+    "cnpj8": "62232889",
+    "nome": "BCO DAYCOVAL S.A",
+    "taxa_am": 1.83,
+    "taxa_aa": 24.37,
+    "posicao": 23,
+    "vs_mediana": 0.24
    },
    {
     "cnpj8": "20443996",
     "nome": "BECKER FINANCEIRA SA - CFI",
     "taxa_am": 1.84,
     "taxa_aa": 24.39,
-    "posicao": 23,
-    "vs_mediana": 0.23
-   },
-   {
-    "cnpj8": "62232889",
-    "nome": "BCO DAYCOVAL S.A",
-    "taxa_am": 1.84,
-    "taxa_aa": 24.46,
     "posicao": 24,
-    "vs_mediana": 0.3
+    "vs_mediana": 0.26
    },
    {
     "cnpj8": "60746948",
     "nome": "BCO BRADESCO S.A.",
     "taxa_am": 1.84,
-    "taxa_aa": 24.5,
+    "taxa_aa": 24.52,
     "posicao": 25,
-    "vs_mediana": 0.34
+    "vs_mediana": 0.39
    },
    {
     "cnpj8": "28127603",
     "nome": "BCO BANESTES S.A.",
-    "taxa_am": 1.86,
-    "taxa_aa": 24.67,
+    "taxa_am": 1.85,
+    "taxa_aa": 24.65,
     "posicao": 26,
-    "vs_mediana": 0.51
+    "vs_mediana": 0.52
+   },
+   {
+    "cnpj8": "08357240",
+    "nome": "BCO CSF S.A.",
+    "taxa_am": 1.85,
+    "taxa_aa": 24.67,
+    "posicao": 27,
+    "vs_mediana": 0.54
    },
    {
     "cnpj8": "90400888",
     "nome": "BCO SANTANDER (BRASIL) S.A.",
     "taxa_am": 1.86,
     "taxa_aa": 24.74,
-    "posicao": 27,
-    "vs_mediana": 0.58
-   },
-   {
-    "cnpj8": "08357240",
-    "nome": "BCO CSF S.A.",
-    "taxa_am": 1.86,
-    "taxa_aa": 24.76,
     "posicao": 28,
-    "vs_mediana": 0.6
+    "vs_mediana": 0.61
    },
    {
     "cnpj8": "17184037",
@@ -8958,79 +8958,79 @@
     "taxa_am": 1.86,
     "taxa_aa": 24.76,
     "posicao": 29,
-    "vs_mediana": 0.6
+    "vs_mediana": 0.63
+   },
+   {
+    "cnpj8": "33136888",
+    "nome": "BRB - CFI S/A",
+    "taxa_am": 1.87,
+    "taxa_aa": 24.89,
+    "posicao": 30,
+    "vs_mediana": 0.76
    },
    {
     "cnpj8": "74828799",
     "nome": "NOVO BCO CONTINENTAL S.A. - BM",
     "taxa_am": 1.87,
     "taxa_aa": 24.93,
-    "posicao": 30,
-    "vs_mediana": 0.77
-   },
-   {
-    "cnpj8": "36947229",
-    "nome": "COBUCCIO S.A. SCFI",
-    "taxa_am": 1.88,
-    "taxa_aa": 24.98,
     "posicao": 31,
-    "vs_mediana": 0.82
+    "vs_mediana": 0.8
    },
    {
     "cnpj8": "61348538",
     "nome": "BCO C6 CONSIG",
     "taxa_am": 1.88,
-    "taxa_aa": 24.98,
+    "taxa_aa": 24.99,
     "posicao": 32,
-    "vs_mediana": 0.82
+    "vs_mediana": 0.86
+   },
+   {
+    "cnpj8": "36947229",
+    "nome": "COBUCCIO S.A. SCFI",
+    "taxa_am": 1.88,
+    "taxa_aa": 25.0,
+    "posicao": 33,
+    "vs_mediana": 0.87
    },
    {
     "cnpj8": "27098060",
     "nome": "BANCO DIGIO",
     "taxa_am": 1.88,
-    "taxa_aa": 25.0,
-    "posicao": 33,
-    "vs_mediana": 0.84
+    "taxa_aa": 25.01,
+    "posicao": 34,
+    "vs_mediana": 0.88
    },
    {
     "cnpj8": "00795423",
     "nome": "BANCO SEMEAR",
     "taxa_am": 1.88,
-    "taxa_aa": 25.05,
-    "posicao": 34,
-    "vs_mediana": 0.89
+    "taxa_aa": 25.03,
+    "posicao": 35,
+    "vs_mediana": 0.9
    },
    {
     "cnpj8": "11760553",
     "nome": "GAZINCRED S.A. SCFI",
     "taxa_am": 1.89,
     "taxa_aa": 25.14,
-    "posicao": 35,
-    "vs_mediana": 0.98
-   },
-   {
-    "cnpj8": "33136888",
-    "nome": "BRB - CFI S/A",
-    "taxa_am": 1.89,
-    "taxa_aa": 25.15,
     "posicao": 36,
-    "vs_mediana": 0.99
+    "vs_mediana": 1.01
    },
    {
     "cnpj8": "14388334",
     "nome": "PARANA BCO S.A.",
-    "taxa_am": 1.91,
-    "taxa_aa": 25.42,
+    "taxa_am": 1.9,
+    "taxa_aa": 25.36,
     "posicao": 37,
-    "vs_mediana": 1.26
+    "vs_mediana": 1.23
    },
    {
     "cnpj8": "04862600",
     "nome": "PORTOSEG S.A. CFI",
-    "taxa_am": 2.18,
-    "taxa_aa": 29.55,
+    "taxa_am": 2.19,
+    "taxa_aa": 29.63,
     "posicao": 38,
-    "vs_mediana": 5.39
+    "vs_mediana": 5.5
    }
   ],
   "serie_mensal": [
@@ -9276,10 +9276,10 @@
    },
    {
     "ref": "2026-11-01",
-    "mediana": 24.16,
-    "p25": 23.09,
+    "mediana": 24.13,
+    "p25": 23.07,
     "p75": 24.76,
-    "min": 19.72,
+    "min": 19.75,
     "n": 38
    }
   ],
@@ -9288,19 +9288,19 @@
  "totais": {
   "municipios": 5570,
   "selos": {
-   "alta": 3163,
-   "media": 955,
-   "baixa": 1452,
+   "alta": 3170,
+   "media": 963,
+   "baixa": 1437,
    "sem_dado": 0
   },
-  "incoerentes": 834,
+  "incoerentes": 819,
   "saturacao": {
-   "baixa_penetracao": 390,
-   "penetracao_elevada": 3304,
-   "possivel_saturacao": 424
+   "baixa_penetracao": 393,
+   "penetracao_elevada": 3315,
+   "possivel_saturacao": 425
   },
-  "dependencia_acima_50": 157,
-  "dependencia_35_50": 597
+  "dependencia_acima_50": 155,
+  "dependencia_35_50": 593
  },
  "municipios_arquivo": "consignado_mun.json"
 }

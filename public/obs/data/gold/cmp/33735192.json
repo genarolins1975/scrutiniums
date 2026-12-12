@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO JOHN F. KENNEDY LTDA",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": "P1",
+ "porte_quartil": null,
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -202,7 +203,8 @@
    "202509": 8458414.17,
    "202512": 7661241.48,
    "202603": 7325535.62,
-   "202606": 7711546.32
+   "202606": 7711546.32,
+   "202609": 7335005.57
   },
   "captacoes": {
    "201503": 1315525.83,
@@ -303,28 +305,32 @@
    "202506": 69.8231926056436,
    "202509": 71.9307430997504,
    "202512": 75.94936426300009,
-   "202603": 74.027168805328
+   "202603": 74.027168805328,
+   "202609": 75.6821563164504
   },
   "patrimonio_referencia": {
    "202503": 7566688.99,
    "202506": 7642536.11,
    "202509": 7722575.55,
    "202512": 7696226.22,
-   "202603": 7695049.23
+   "202603": 7695049.23,
+   "202609": 7628661.04
   },
   "rwa": {
    "202503": 10240291.57,
    "202506": 10367403.06,
    "202509": 10160358.8,
    "202512": 9557597.23,
-   "202603": 9826426.48
+   "202603": 9826426.48,
+   "202609": 9527245.82
   },
   "provisao_credito": {
    "202503": 172883.72,
    "202506": 308410.57,
    "202509": 354524.08,
    "202512": 384396.93,
-   "202606": 512020.3
+   "202606": 512020.3,
+   "202609": 402223.44
   },
   "roe_periodo": {
    "201503": 1.0880595675319218,
@@ -378,20 +384,23 @@
    "202506": 2.1419953182600815,
    "202509": 3.633016471218742,
    "202603": 4.759125449450752,
-   "202606": 5.040579332213619
+   "202606": 5.040579332213619,
+   "202609": 2.8059400642009327
   },
   "ativos_problematicos_pct": {
    "202503": 1.579244449538473,
    "202506": 2.9433530976966247,
    "202509": 4.020647170555849,
    "202603": 5.13144593787396,
-   "202606": 5.355935409851756
+   "202606": 5.355935409851756,
+   "202609": 3.1248405718661236
   },
   "cobertura_pct": {
    "202503": 172.1201605437956,
    "202506": 175.5470687945612,
    "202509": 115.36907885235446,
-   "202606": 131.72410420291024
+   "202606": 131.72410420291024,
+   "202609": 195.4287876551399
   },
   "cart_ativo_pct": {
    "201503": 80.6428085782191,
@@ -446,7 +455,8 @@
    "202509": 1.3687650946352208,
    "202512": 2.0270244232133656,
    "202603": 1.9021606146119518,
-   "202606": 2.5307517241944
+   "202606": 2.5307517241944,
+   "202609": 1.315224216925617
   },
   "atraso15_credito_pessoal_pf": {
    "202503": 19.20541705723394,
@@ -454,61 +464,9 @@
    "202509": 7.482945021682287,
    "202512": 48.468672998650064,
    "202603": 72.43189469719755,
-   "202606": 18.74583124346167
+   "202606": 18.74583124346167,
+   "202609": 6.356503554365315
   }
  },
- "gerado_em": "2026-12-11T02:51:24+00:00",
- "semelhantes": {
-  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
-  "lista": [
-   {
-    "cod": "02475222",
-    "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS SERVIDORES ESTATUTARIOS DA ADMINISTRAÇÃO DIRETA DO ESTADO DO ESPIRITO SANTO - COOPSERVIDOR ES",
-    "sr": "S5",
-    "ativo_brl": 11776035.78
-   },
-   {
-    "cod": "40820176",
-    "nome": "PAY BROKERS IP INSTITUICAO DE PAGAMENTO LTDA.",
-    "sr": null,
-    "ativo_brl": 11642251.84
-   },
-   {
-    "cod": "59396084",
-    "nome": "BFC SOCIEDADE DE CRÉDITO DIRETO S.A.",
-    "sr": "S5",
-    "ativo_brl": 11851039.84
-   },
-   {
-    "cod": "06132348",
-    "nome": "LABOR SOCIEDADE CORRETORA DE CÂMBIO LTDA.",
-    "sr": "S5",
-    "ativo_brl": 11970206.1
-   },
-   {
-    "cod": "34846868",
-    "nome": "DAUX SOCIEDADE DE CRÉDITO DIRETO S.A.",
-    "sr": "S5",
-    "ativo_brl": 11985306.06
-   },
-   {
-    "cod": "47196084",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS FUNCIONÁRIOS DO GRUPO COMOLATTI - SÃO PAULO",
-    "sr": "S5",
-    "ativo_brl": 11988241.65
-   },
-   {
-    "cod": "17312661",
-    "nome": "AMARIL FRANKLIN CORRETORA DE TÍTULOS E VALORES LTDA",
-    "sr": "S4",
-    "ativo_brl": 11443143.87
-   },
-   {
-    "cod": "48584954",
-    "nome": "DGBK CREDIT S.A. - SOCIEDADE DE CRÉDITO DIRETO.",
-    "sr": "S5",
-    "ativo_brl": 11427164.31
-   }
-  ]
- }
+ "gerado_em": "2026-12-12T02:56:53+00:00"
 }

@@ -1,723 +1,723 @@
 {
  "ok": true,
  "tipo": "DADO OBSERVADO",
- "anomes": "202606",
+ "anomes": "202609",
  "setores": {
   "comercio_reparacao_de_veiculos_automotores_e_mot": {
-   "total_brl": 574405495369.5298,
+   "total_brl": 571250836505.2404,
    "top_volume": [
     {
-     "cod_inst": "C0010045",
-     "nome": "BRADESCO",
-     "volume_brl": 86731413998.63,
-     "share_da_propria_carteira_pj_pct": 21.6
+     "cod_inst": "C0010069",
+     "nome": "ITAU",
+     "volume_brl": 84141959899.68,
+     "share_da_propria_carteira_pj_pct": 13.8
+    },
+    {
+     "cod_inst": "60241809",
+     "nome": "KIRTON ADMINISTRADORA DE CONSÓRCIO LTDA.",
+     "volume_brl": 83181360882.92,
+     "share_da_propria_carteira_pj_pct": 20.4
     },
     {
      "cod_inst": "C0049906",
      "nome": "BB",
-     "volume_brl": 82028031675.89,
-     "share_da_propria_carteira_pj_pct": 21.3
+     "volume_brl": 81030539083.31,
+     "share_da_propria_carteira_pj_pct": 20.7
     },
     {
-     "cod_inst": "C0010069",
-     "nome": "ITAU",
-     "volume_brl": 81901912934.28,
-     "share_da_propria_carteira_pj_pct": 13.8
+     "cod_inst": "10977742",
+     "nome": "SANTANDER BRASIL ASSET MANAGEMENT DISTRIBUIDORA DE TITULOS E VALORES MOBILIÁRIOS S.A.",
+     "volume_brl": 43120785516.92,
+     "share_da_propria_carteira_pj_pct": 18.6
     },
     {
-     "cod_inst": "C0030379",
-     "nome": "SANTANDER",
-     "volume_brl": 42781194838.28,
-     "share_da_propria_carteira_pj_pct": 19.0
-    },
-    {
-     "cod_inst": "C0051626",
-     "nome": "CAIXA ECONÔMICA FEDERAL",
-     "volume_brl": 41369002994.8,
-     "share_da_propria_carteira_pj_pct": 15.7
+     "cod_inst": "05349595",
+     "nome": "CAIXA CONSÓRCIOS S.A ADMINISTRADORA DE CONSÓRCIOS",
+     "volume_brl": 40003289235.54,
+     "share_da_propria_carteira_pj_pct": 15.4
     }
    ],
    "top_exposicao_relativa": [
     {
-     "cod_inst": "17351180",
-     "nome": "BANCO TRIANGULO S.A.",
-     "volume_brl": 932024146.57,
-     "share_da_propria_carteira_pj_pct": 90.6
-    },
-    {
-     "cod_inst": "10573521",
-     "nome": "MERCADO PAGO INSTITUIÇÃO DE PAGAMENTO LTDA.",
-     "volume_brl": 872570686.3,
-     "share_da_propria_carteira_pj_pct": 71.0
-    },
-    {
-     "cod_inst": "C0052508",
-     "nome": "STELLANTIS",
-     "volume_brl": 7328806597.57,
-     "share_da_propria_carteira_pj_pct": 68.6
+     "cod_inst": "C0084820",
+     "nome": "MERCADO PAGO IP - PRUDENCIAL",
+     "volume_brl": 1061543230.26,
+     "share_da_propria_carteira_pj_pct": 71.5
     },
     {
      "cod_inst": "C0051420",
      "nome": "BMW",
-     "volume_brl": 1329858208.15,
-     "share_da_propria_carteira_pj_pct": 67.1
+     "volume_brl": 1242933572.56,
+     "share_da_propria_carteira_pj_pct": 66.1
     },
     {
-     "cod_inst": "03215790",
-     "nome": "BANCO TOYOTA DO BRASIL S.A.",
-     "volume_brl": 2071564536.57,
-     "share_da_propria_carteira_pj_pct": 58.1
+     "cod_inst": "C0052508",
+     "nome": "STELLANTIS",
+     "volume_brl": 7883943490.54,
+     "share_da_propria_carteira_pj_pct": 65.7
+    },
+    {
+     "cod_inst": "C0081562",
+     "nome": "BCO TOYOTA DO BRASIL S.A. - PRUDENCIAL",
+     "volume_brl": 2175527334.8,
+     "share_da_propria_carteira_pj_pct": 59.8
+    },
+    {
+     "cod_inst": "C0080848",
+     "nome": "GM - PRUDENCIAL",
+     "volume_brl": 1927950059.0,
+     "share_da_propria_carteira_pj_pct": 58.7
     }
    ]
   },
   "outros": {
-   "total_brl": 572342318208.3202,
+   "total_brl": 559743866691.92,
    "top_volume": [
     {
-     "cod_inst": "C0010045",
-     "nome": "BRADESCO",
-     "volume_brl": 78427280635.85,
-     "share_da_propria_carteira_pj_pct": 19.6
+     "cod_inst": "60241809",
+     "nome": "KIRTON ADMINISTRADORA DE CONSÓRCIO LTDA.",
+     "volume_brl": 75827649760.76,
+     "share_da_propria_carteira_pj_pct": 18.6
     },
     {
      "cod_inst": "C0010069",
      "nome": "ITAU",
-     "volume_brl": 71688177973.03,
-     "share_da_propria_carteira_pj_pct": 12.0
+     "volume_brl": 72641873569.93,
+     "share_da_propria_carteira_pj_pct": 11.9
     },
     {
      "cod_inst": "C0049906",
      "nome": "BB",
-     "volume_brl": 44911021861.91,
-     "share_da_propria_carteira_pj_pct": 11.6
+     "volume_brl": 43511112439.64,
+     "share_da_propria_carteira_pj_pct": 11.1
     },
     {
-     "cod_inst": "08561701",
-     "nome": "PAGSEGURO INTERNET INSTITUIÇÃO DE PAGAMENTO S.A.",
-     "volume_brl": 44327961888.72,
-     "share_da_propria_carteira_pj_pct": 99.8
+     "cod_inst": "05349595",
+     "nome": "CAIXA CONSÓRCIOS S.A ADMINISTRADORA DE CONSÓRCIOS",
+     "volume_brl": 40792298705.05,
+     "share_da_propria_carteira_pj_pct": 15.7
     },
     {
-     "cod_inst": "C0051626",
-     "nome": "CAIXA ECONÔMICA FEDERAL",
-     "volume_brl": 41023051376.45,
-     "share_da_propria_carteira_pj_pct": 15.5
+     "cod_inst": "C0052182",
+     "nome": "PAGBANK-PAGSEGURO",
+     "volume_brl": 39901530253.36,
+     "share_da_propria_carteira_pj_pct": 98.6
     }
    ],
    "top_exposicao_relativa": [
     {
-     "cod_inst": "08561701",
-     "nome": "PAGSEGURO INTERNET INSTITUIÇÃO DE PAGAMENTO S.A.",
-     "volume_brl": 44327961888.72,
-     "share_da_propria_carteira_pj_pct": 99.8
+     "cod_inst": "C0052182",
+     "nome": "PAGBANK-PAGSEGURO",
+     "volume_brl": 39901530253.36,
+     "share_da_propria_carteira_pj_pct": 98.6
     },
     {
-     "cod_inst": "16501555",
-     "nome": "STONE PAGAMENTOS S.A.",
-     "volume_brl": 30455055106.06,
-     "share_da_propria_carteira_pj_pct": 98.3
+     "cod_inst": "C0084686",
+     "nome": "STONE IP - PRUDENCIAL",
+     "volume_brl": 24687132623.65,
+     "share_da_propria_carteira_pj_pct": 97.2
     },
     {
-     "cod_inst": "33959738",
-     "nome": "MOVA SOCIEDADE DE EMPRÉSTIMO ENTRE PESSOAS S.A.",
-     "volume_brl": 836863791.6,
-     "share_da_propria_carteira_pj_pct": 81.5
+     "cod_inst": "94433109",
+     "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS MEDICOS DE PORTO ALEGRE LTDA-UNICRED PORTO ALEGRE",
+     "volume_brl": 901748935.53,
+     "share_da_propria_carteira_pj_pct": 84.2
     },
     {
      "cod_inst": "C0052632",
      "nome": "PICPAY - FINANCEIRO",
-     "volume_brl": 3747844432.46,
-     "share_da_propria_carteira_pj_pct": 80.8
+     "volume_brl": 3946698202.79,
+     "share_da_propria_carteira_pj_pct": 79.1
     },
     {
      "cod_inst": "C0051444",
      "nome": "PORTO SEGURO",
-     "volume_brl": 931225633.1,
-     "share_da_propria_carteira_pj_pct": 78.3
+     "volume_brl": 961078329.4,
+     "share_da_propria_carteira_pj_pct": 77.2
     }
    ]
   },
   "industrias_de_transformacao": {
-   "total_brl": 506106292785.6403,
+   "total_brl": 515260422047.58,
    "top_volume": [
     {
      "cod_inst": "C0010069",
      "nome": "ITAU",
-     "volume_brl": 86322317821.39,
-     "share_da_propria_carteira_pj_pct": 14.5
+     "volume_brl": 85815259477.65,
+     "share_da_propria_carteira_pj_pct": 14.1
     },
     {
      "cod_inst": "C0049906",
      "nome": "BB",
-     "volume_brl": 65280422216.28,
-     "share_da_propria_carteira_pj_pct": 16.9
+     "volume_brl": 68398296669.09,
+     "share_da_propria_carteira_pj_pct": 17.4
     },
     {
-     "cod_inst": "C0010045",
-     "nome": "BRADESCO",
-     "volume_brl": 64679607501.62,
-     "share_da_propria_carteira_pj_pct": 16.1
+     "cod_inst": "60241809",
+     "nome": "KIRTON ADMINISTRADORA DE CONSÓRCIO LTDA.",
+     "volume_brl": 66968545443.96,
+     "share_da_propria_carteira_pj_pct": 16.4
     },
     {
-     "cod_inst": "33657248",
-     "nome": "BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO E SOCIAL",
-     "volume_brl": 47992874061.2,
-     "share_da_propria_carteira_pj_pct": 13.0
+     "cod_inst": "C0081847",
+     "nome": "BNDES - PRUDENCIAL",
+     "volume_brl": 49669187522.14,
+     "share_da_propria_carteira_pj_pct": 13.3
     },
     {
-     "cod_inst": "C0030379",
-     "nome": "SANTANDER",
-     "volume_brl": 35019953242.47,
-     "share_da_propria_carteira_pj_pct": 15.6
+     "cod_inst": "10977742",
+     "nome": "SANTANDER BRASIL ASSET MANAGEMENT DISTRIBUIDORA DE TITULOS E VALORES MOBILIÁRIOS S.A.",
+     "volume_brl": 35349924323.2,
+     "share_da_propria_carteira_pj_pct": 15.2
     }
    ],
    "top_exposicao_relativa": [
     {
      "cod_inst": "C0052230",
      "nome": "SCOTIABANK",
-     "volume_brl": 2436168753.2,
-     "share_da_propria_carteira_pj_pct": 95.3
+     "volume_brl": 2529899856.43,
+     "share_da_propria_carteira_pj_pct": 92.8
     },
     {
-     "cod_inst": "45283173",
-     "nome": "BBVA BRASIL BANCO DE INVESTIMENTO S.A.",
-     "volume_brl": 683451891.18,
-     "share_da_propria_carteira_pj_pct": 68.3
+     "cod_inst": "C0051066",
+     "nome": "CREDIT AGRICOLE",
+     "volume_brl": 5279703263.58,
+     "share_da_propria_carteira_pj_pct": 68.8
     },
     {
-     "cod_inst": "55230916",
-     "nome": "INTESA SANPAOLO BRASIL S.A. - BANCO MÚLTIPLO",
-     "volume_brl": 671841785.39,
-     "share_da_propria_carteira_pj_pct": 63.9
-    },
-    {
-     "cod_inst": "75647891",
-     "nome": "BANCO CRÉDIT AGRICOLE BRASIL S.A.",
-     "volume_brl": 5542422849.77,
-     "share_da_propria_carteira_pj_pct": 63.3
+     "cod_inst": "C0081366",
+     "nome": "BBVA BRASIL BI S.A. - PRUDENCIAL",
+     "volume_brl": 852006394.96,
+     "share_da_propria_carteira_pj_pct": 67.6
     },
     {
      "cod_inst": "C0030403",
      "nome": "CITIBANK",
-     "volume_brl": 14438455283.75,
-     "share_da_propria_carteira_pj_pct": 53.5
+     "volume_brl": 14227231077.63,
+     "share_da_propria_carteira_pj_pct": 54.1
+    },
+    {
+     "cod_inst": "C0020107",
+     "nome": "JP MORGAN CHASE",
+     "volume_brl": 2103538827.17,
+     "share_da_propria_carteira_pj_pct": 49.8
     }
    ]
   },
   "transporte_armazenagem_e_correio": {
-   "total_brl": 275818777216.5999,
+   "total_brl": 279564183553.0299,
    "top_volume": [
     {
-     "cod_inst": "33657248",
-     "nome": "BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO E SOCIAL",
-     "volume_brl": 59198193126.86,
-     "share_da_propria_carteira_pj_pct": 16.1
+     "cod_inst": "C0081847",
+     "nome": "BNDES - PRUDENCIAL",
+     "volume_brl": 61129581142.08,
+     "share_da_propria_carteira_pj_pct": 16.4
     },
     {
-     "cod_inst": "C0010045",
-     "nome": "BRADESCO",
-     "volume_brl": 35230604089.67,
+     "cod_inst": "60241809",
+     "nome": "KIRTON ADMINISTRADORA DE CONSÓRCIO LTDA.",
+     "volume_brl": 35952446954.32,
      "share_da_propria_carteira_pj_pct": 8.8
     },
     {
      "cod_inst": "C0010069",
      "nome": "ITAU",
-     "volume_brl": 30476462100.96,
-     "share_da_propria_carteira_pj_pct": 5.1
+     "volume_brl": 31525811904.54,
+     "share_da_propria_carteira_pj_pct": 5.2
     },
     {
      "cod_inst": "C0049906",
      "nome": "BB",
-     "volume_brl": 17026314542.58,
-     "share_da_propria_carteira_pj_pct": 4.4
+     "volume_brl": 16990794607.62,
+     "share_da_propria_carteira_pj_pct": 4.3
     },
     {
-     "cod_inst": "C0051626",
-     "nome": "CAIXA ECONÔMICA FEDERAL",
-     "volume_brl": 16228901382.49,
-     "share_da_propria_carteira_pj_pct": 6.1
+     "cod_inst": "05349595",
+     "nome": "CAIXA CONSÓRCIOS S.A ADMINISTRADORA DE CONSÓRCIOS",
+     "volume_brl": 16281389016.07,
+     "share_da_propria_carteira_pj_pct": 6.3
     }
    ],
    "top_exposicao_relativa": [
     {
-     "cod_inst": "07441209",
-     "nome": "BANCO MONEO S.A.",
-     "volume_brl": 1424420671.05,
-     "share_da_propria_carteira_pj_pct": 84.1
+     "cod_inst": "C0081500",
+     "nome": "BANCO MONEO S.A. - PRUDENCIAL",
+     "volume_brl": 1583900385.22,
+     "share_da_propria_carteira_pj_pct": 85.8
     },
     {
      "cod_inst": "08075352",
      "nome": "COOPERATIVA DE CRÉDITO DOS TRANSPORTES, CORREIOS E LOGÍSTICA DO BRASIL - TRANSPOCRED",
-     "volume_brl": 1362330886.78,
-     "share_da_propria_carteira_pj_pct": 79.6
+     "volume_brl": 1378279790.55,
+     "share_da_propria_carteira_pj_pct": 80.7
     },
     {
-     "cod_inst": "11417016",
-     "nome": "SCANIA BANCO S.A.",
-     "volume_brl": 10614522479.59,
-     "share_da_propria_carteira_pj_pct": 73.4
+     "cod_inst": "C0080800",
+     "nome": "RANDON - PRUDENCIAL",
+     "volume_brl": 1285230225.45,
+     "share_da_propria_carteira_pj_pct": 75.1
     },
     {
-     "cod_inst": "11476673",
-     "nome": "BANCO RANDON S.A.",
-     "volume_brl": 1378369233.14,
-     "share_da_propria_carteira_pj_pct": 72.9
+     "cod_inst": "C0080776",
+     "nome": "SCANIA - PRUDENCIAL",
+     "volume_brl": 10374125309.78,
+     "share_da_propria_carteira_pj_pct": 73.0
     },
     {
-     "cod_inst": "58017179",
-     "nome": "BANCO VOLVO BRASIL S.A.",
-     "volume_brl": 9748784388.12,
-     "share_da_propria_carteira_pj_pct": 67.9
+     "cod_inst": "C0080769",
+     "nome": "VOLVO - PRUDENCIAL",
+     "volume_brl": 9840817006.26,
+     "share_da_propria_carteira_pj_pct": 68.7
     }
    ]
   },
   "servicos_industriais_de_utilidade_publica": {
-   "total_brl": 245558639704.77005,
+   "total_brl": 240854207490.41003,
    "top_volume": [
     {
-     "cod_inst": "33657248",
-     "nome": "BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO E SOCIAL",
-     "volume_brl": 154961291422.77,
-     "share_da_propria_carteira_pj_pct": 42.1
+     "cod_inst": "C0081847",
+     "nome": "BNDES - PRUDENCIAL",
+     "volume_brl": 152223511346.19,
+     "share_da_propria_carteira_pj_pct": 40.8
     },
     {
-     "cod_inst": "C0051626",
-     "nome": "CAIXA ECONÔMICA FEDERAL",
-     "volume_brl": 29646402208.61,
-     "share_da_propria_carteira_pj_pct": 11.2
+     "cod_inst": "05349595",
+     "nome": "CAIXA CONSÓRCIOS S.A ADMINISTRADORA DE CONSÓRCIOS",
+     "volume_brl": 28279858689.67,
+     "share_da_propria_carteira_pj_pct": 10.9
     },
     {
      "cod_inst": "C0049906",
      "nome": "BB",
-     "volume_brl": 14847306160.49,
-     "share_da_propria_carteira_pj_pct": 3.8
+     "volume_brl": 14693911488.14,
+     "share_da_propria_carteira_pj_pct": 3.7
     },
     {
-     "cod_inst": "C0010045",
-     "nome": "BRADESCO",
-     "volume_brl": 8123329063.74,
-     "share_da_propria_carteira_pj_pct": 2.0
+     "cod_inst": "60241809",
+     "nome": "KIRTON ADMINISTRADORA DE CONSÓRCIO LTDA.",
+     "volume_brl": 7948805195.9,
+     "share_da_propria_carteira_pj_pct": 1.9
     },
     {
-     "cod_inst": "C0049944",
-     "nome": "BTG PACTUAL",
-     "volume_brl": 7093820267.14,
-     "share_da_propria_carteira_pj_pct": 7.2
+     "cod_inst": "50533876",
+     "nome": "PAN ADMINISTRADORA DE CONSORCIO LTDA",
+     "volume_brl": 7206132194.16,
+     "share_da_propria_carteira_pj_pct": 6.6
     }
    ],
    "top_exposicao_relativa": [
     {
-     "cod_inst": "33657248",
-     "nome": "BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO E SOCIAL",
-     "volume_brl": 154961291422.77,
-     "share_da_propria_carteira_pj_pct": 42.1
+     "cod_inst": "C0081847",
+     "nome": "BNDES - PRUDENCIAL",
+     "volume_brl": 152223511346.19,
+     "share_da_propria_carteira_pj_pct": 40.8
     },
     {
-     "cod_inst": "07237373",
-     "nome": "BANCO DO NORDESTE DO BRASIL S.A.",
-     "volume_brl": 4777046428.33,
-     "share_da_propria_carteira_pj_pct": 30.7
+     "cod_inst": "C0081593",
+     "nome": "BCO DO NORDESTE DO BRASIL S.A. - PRUDENCIAL",
+     "volume_brl": 5004245001.71,
+     "share_da_propria_carteira_pj_pct": 31.8
     },
     {
-     "cod_inst": "04902979",
-     "nome": "BANCO DA AMAZONIA S.A.",
-     "volume_brl": 5353543646.46,
-     "share_da_propria_carteira_pj_pct": 27.2
+     "cod_inst": "C0081249",
+     "nome": "BCO DA AMAZONIA S.A. - PRUDENCIAL",
+     "volume_brl": 5705009470.95,
+     "share_da_propria_carteira_pj_pct": 28.5
     },
     {
-     "cod_inst": "92816560",
-     "nome": "BANCO REGIONAL DE DESENVOLVIMENTO DO EXTREMO SUL",
-     "volume_brl": 3142113641.67,
-     "share_da_propria_carteira_pj_pct": 16.0
+     "cod_inst": "C0081311",
+     "nome": "BD REGIONAL DO EXTREMO SUL - PRUDENCIAL",
+     "volume_brl": 2988657086.84,
+     "share_da_propria_carteira_pj_pct": 15.1
     },
     {
-     "cod_inst": "C0052632",
-     "nome": "PICPAY - FINANCEIRO",
-     "volume_brl": 643064758.42,
-     "share_da_propria_carteira_pj_pct": 13.9
+     "cod_inst": "C0051781",
+     "nome": "ORIGINAL",
+     "volume_brl": 1880818853.2,
+     "share_da_propria_carteira_pj_pct": 14.6
     }
    ]
   },
   "administracao_publica_defesa_e_seguridade_social": {
-   "total_brl": 229547428753.09003,
+   "total_brl": 232345512560.87006,
    "top_volume": [
     {
      "cod_inst": "C0049906",
      "nome": "BB",
-     "volume_brl": 88314266454.71,
-     "share_da_propria_carteira_pj_pct": 22.9
+     "volume_brl": 90426038767.31,
+     "share_da_propria_carteira_pj_pct": 23.0
     },
     {
-     "cod_inst": "C0051626",
-     "nome": "CAIXA ECONÔMICA FEDERAL",
-     "volume_brl": 72958750255.37,
-     "share_da_propria_carteira_pj_pct": 27.6
+     "cod_inst": "05349595",
+     "nome": "CAIXA CONSÓRCIOS S.A ADMINISTRADORA DE CONSÓRCIOS",
+     "volume_brl": 72378923491.59,
+     "share_da_propria_carteira_pj_pct": 27.8
     },
     {
-     "cod_inst": "33657248",
-     "nome": "BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO E SOCIAL",
-     "volume_brl": 45982134806.13,
-     "share_da_propria_carteira_pj_pct": 12.5
+     "cod_inst": "C0081847",
+     "nome": "BNDES - PRUDENCIAL",
+     "volume_brl": 46375109673.63,
+     "share_da_propria_carteira_pj_pct": 12.4
     },
     {
      "cod_inst": "C0010069",
      "nome": "ITAU",
-     "volume_brl": 4051903532.87,
-     "share_da_propria_carteira_pj_pct": 0.7
+     "volume_brl": 4622167670.89,
+     "share_da_propria_carteira_pj_pct": 0.8
     },
     {
-     "cod_inst": "C0030379",
-     "nome": "SANTANDER",
-     "volume_brl": 3542878349.47,
-     "share_da_propria_carteira_pj_pct": 1.6
+     "cod_inst": "10977742",
+     "nome": "SANTANDER BRASIL ASSET MANAGEMENT DISTRIBUIDORA DE TITULOS E VALORES MOBILIÁRIOS S.A.",
+     "volume_brl": 4135845309.59,
+     "share_da_propria_carteira_pj_pct": 1.8
     }
    ],
    "top_exposicao_relativa": [
     {
      "cod_inst": "C0030771",
      "nome": "UBS (BRASIL)",
-     "volume_brl": 1262814306.93,
-     "share_da_propria_carteira_pj_pct": 78.7
+     "volume_brl": 1210570813.16,
+     "share_da_propria_carteira_pj_pct": 83.4
     },
     {
-     "cod_inst": "03584906",
-     "nome": "AGÊNCIA DE FOMENTO DO PARANÁ S.A.",
-     "volume_brl": 1086984917.49,
-     "share_da_propria_carteira_pj_pct": 61.1
+     "cod_inst": "C0081115",
+     "nome": "AF PARANÁ - PRUDENCIAL",
+     "volume_brl": 1079771096.47,
+     "share_da_propria_carteira_pj_pct": 61.7
     },
     {
-     "cod_inst": "10663610",
-     "nome": "DESENVOLVE SP - AGÊNCIA DE FOMENTO DO ESTADO DE SÃO PAULO S.A.",
-     "volume_brl": 1355421272.64,
-     "share_da_propria_carteira_pj_pct": 53.3
+     "cod_inst": "C0081153",
+     "nome": "AF DESENVOLVE SP S.A. - PRUDENCIAL",
+     "volume_brl": 1347109342.01,
+     "share_da_propria_carteira_pj_pct": 53.9
     },
     {
-     "cod_inst": "C0051626",
-     "nome": "CAIXA ECONÔMICA FEDERAL",
-     "volume_brl": 72958750255.37,
-     "share_da_propria_carteira_pj_pct": 27.6
+     "cod_inst": "05349595",
+     "nome": "CAIXA CONSÓRCIOS S.A ADMINISTRADORA DE CONSÓRCIOS",
+     "volume_brl": 72378923491.59,
+     "share_da_propria_carteira_pj_pct": 27.8
     },
     {
      "cod_inst": "C0049906",
      "nome": "BB",
-     "volume_brl": 88314266454.71,
-     "share_da_propria_carteira_pj_pct": 22.9
+     "volume_brl": 90426038767.31,
+     "share_da_propria_carteira_pj_pct": 23.0
     }
    ]
   },
   "construcao": {
-   "total_brl": 167591971688.33008,
+   "total_brl": 166065867004.15985,
    "top_volume": [
     {
-     "cod_inst": "C0051626",
-     "nome": "CAIXA ECONÔMICA FEDERAL",
-     "volume_brl": 36328003295.57,
-     "share_da_propria_carteira_pj_pct": 13.8
+     "cod_inst": "05349595",
+     "nome": "CAIXA CONSÓRCIOS S.A ADMINISTRADORA DE CONSÓRCIOS",
+     "volume_brl": 37289822845.61,
+     "share_da_propria_carteira_pj_pct": 14.3
     },
     {
-     "cod_inst": "C0010045",
-     "nome": "BRADESCO",
-     "volume_brl": 29460202755.64,
+     "cod_inst": "60241809",
+     "nome": "KIRTON ADMINISTRADORA DE CONSÓRCIO LTDA.",
+     "volume_brl": 29936364581.73,
      "share_da_propria_carteira_pj_pct": 7.3
     },
     {
      "cod_inst": "C0010069",
      "nome": "ITAU",
-     "volume_brl": 19076964254.47,
+     "volume_brl": 19683967224.64,
      "share_da_propria_carteira_pj_pct": 3.2
     },
     {
      "cod_inst": "C0049906",
      "nome": "BB",
-     "volume_brl": 12466721806.41,
+     "volume_brl": 12483606466.58,
      "share_da_propria_carteira_pj_pct": 3.2
     },
     {
-     "cod_inst": "C0030379",
-     "nome": "SANTANDER",
-     "volume_brl": 7316240240.28,
-     "share_da_propria_carteira_pj_pct": 3.3
+     "cod_inst": "10977742",
+     "nome": "SANTANDER BRASIL ASSET MANAGEMENT DISTRIBUIDORA DE TITULOS E VALORES MOBILIÁRIOS S.A.",
+     "volume_brl": 7276179382.26,
+     "share_da_propria_carteira_pj_pct": 3.1
     }
    ],
    "top_exposicao_relativa": [
     {
-     "cod_inst": "C0031976",
-     "nome": "BRB",
-     "volume_brl": 4428218635.16,
-     "share_da_propria_carteira_pj_pct": 43.8
-    },
-    {
      "cod_inst": "01984199",
      "nome": "CARTAO BRB S/A",
-     "volume_brl": 4428218635.16,
-     "share_da_propria_carteira_pj_pct": 43.8
+     "volume_brl": 4386281699.68,
+     "share_da_propria_carteira_pj_pct": 45.3
     },
     {
-     "cod_inst": "02658435",
-     "nome": "BANCO CATERPILLAR S.A.",
-     "volume_brl": 2418106897.91,
-     "share_da_propria_carteira_pj_pct": 41.9
+     "cod_inst": "C0081397",
+     "nome": "BCO CATERPILLAR S.A. - PRUDENCIAL",
+     "volume_brl": 2484989851.07,
+     "share_da_propria_carteira_pj_pct": 42.5
     },
     {
-     "cod_inst": "23903068",
-     "nome": "BANCO KOMATSU DO BRASIL S.A.",
-     "volume_brl": 497194884.19,
-     "share_da_propria_carteira_pj_pct": 41.0
+     "cod_inst": "C0084576",
+     "nome": "BANCO KOMATSU DO BRASIL - PRUDENCIAL",
+     "volume_brl": 507206441.75,
+     "share_da_propria_carteira_pj_pct": 40.6
     },
     {
-     "cod_inst": "04913711",
-     "nome": "BANCO DO ESTADO DO PARÁ S.A.",
-     "volume_brl": 380191569.63,
-     "share_da_propria_carteira_pj_pct": 37.3
+     "cod_inst": "04388688",
+     "nome": "COOPERATIVA DE CRÉDITO SICOOB ENGECRED LTDA.",
+     "volume_brl": 381794325.84,
+     "share_da_propria_carteira_pj_pct": 36.1
+    },
+    {
+     "cod_inst": "09072268",
+     "nome": "I",
+     "volume_brl": 2957825263.71,
+     "share_da_propria_carteira_pj_pct": 29.7
     }
    ]
   },
   "industrias_extrativas": {
-   "total_brl": 57004890743.02002,
+   "total_brl": 59807135872.52997,
    "top_volume": [
     {
      "cod_inst": "C0049906",
      "nome": "BB",
-     "volume_brl": 18907252372.53,
-     "share_da_propria_carteira_pj_pct": 4.9
+     "volume_brl": 20724728289.09,
+     "share_da_propria_carteira_pj_pct": 5.3
     },
     {
-     "cod_inst": "C0030379",
-     "nome": "SANTANDER",
-     "volume_brl": 7948746970.94,
-     "share_da_propria_carteira_pj_pct": 3.5
+     "cod_inst": "10977742",
+     "nome": "SANTANDER BRASIL ASSET MANAGEMENT DISTRIBUIDORA DE TITULOS E VALORES MOBILIÁRIOS S.A.",
+     "volume_brl": 8469748995.27,
+     "share_da_propria_carteira_pj_pct": 3.6
     },
     {
-     "cod_inst": "C0010045",
-     "nome": "BRADESCO",
-     "volume_brl": 5568810975.18,
-     "share_da_propria_carteira_pj_pct": 1.4
+     "cod_inst": "60241809",
+     "nome": "KIRTON ADMINISTRADORA DE CONSÓRCIO LTDA.",
+     "volume_brl": 5971642361.87,
+     "share_da_propria_carteira_pj_pct": 1.5
     },
     {
-     "cod_inst": "C0049944",
-     "nome": "BTG PACTUAL",
-     "volume_brl": 4607868394.65,
-     "share_da_propria_carteira_pj_pct": 4.7
+     "cod_inst": "50533876",
+     "nome": "PAN ADMINISTRADORA DE CONSORCIO LTDA",
+     "volume_brl": 5703450652.7,
+     "share_da_propria_carteira_pj_pct": 5.3
     },
     {
      "cod_inst": "C0010069",
      "nome": "ITAU",
-     "volume_brl": 3700725034.18,
+     "volume_brl": 3674781059.97,
      "share_da_propria_carteira_pj_pct": 0.6
     }
    ],
    "top_exposicao_relativa": [
     {
-     "cod_inst": "60498557",
-     "nome": "BANCO MUFG BRASIL S.A.",
-     "volume_brl": 1553453028.82,
-     "share_da_propria_carteira_pj_pct": 44.7
+     "cod_inst": "C0081713",
+     "nome": "BCO MUFG BRASIL S.A. - PRUDENCIAL",
+     "volume_brl": 1555749559.2,
+     "share_da_propria_carteira_pj_pct": 45.2
     },
     {
-     "cod_inst": "03609817",
-     "nome": "BANCO CARGILL S.A.",
-     "volume_brl": 479173876.79,
-     "share_da_propria_carteira_pj_pct": 21.3
+     "cod_inst": "C0081414",
+     "nome": "BCO CARGILL S.A. - PRUDENCIAL",
+     "volume_brl": 463184735.42,
+     "share_da_propria_carteira_pj_pct": 20.4
     },
     {
      "cod_inst": "C0020107",
      "nome": "JP MORGAN CHASE",
-     "volume_brl": 594067078.35,
-     "share_da_propria_carteira_pj_pct": 15.8
+     "volume_brl": 607385742.06,
+     "share_da_propria_carteira_pj_pct": 14.4
     },
     {
-     "cod_inst": "C0052120",
-     "nome": "XP",
-     "volume_brl": 1201484613.0,
-     "share_da_propria_carteira_pj_pct": 11.4
+     "cod_inst": "C0051994",
+     "nome": "XP INVESTIMENTOS",
+     "volume_brl": 962198152.56,
+     "share_da_propria_carteira_pj_pct": 11.7
     },
     {
-     "cod_inst": "58616418",
-     "nome": "BANCO FIBRA S.A.",
-     "volume_brl": 896026157.74,
-     "share_da_propria_carteira_pj_pct": 10.4
+     "cod_inst": "C0030290",
+     "nome": "BMG",
+     "volume_brl": 260384330.34,
+     "share_da_propria_carteira_pj_pct": 10.7
     }
    ]
   },
   "agricultura_pecuaria_producao_florestal_pesca_e_": {
-   "total_brl": 54073892959.630066,
+   "total_brl": 54061210543.41998,
    "top_volume": [
     {
      "cod_inst": "C0049906",
      "nome": "BB",
-     "volume_brl": 9137964432.4,
-     "share_da_propria_carteira_pj_pct": 2.4
+     "volume_brl": 9181898474.31,
+     "share_da_propria_carteira_pj_pct": 2.3
     },
     {
      "cod_inst": "C0010069",
      "nome": "ITAU",
-     "volume_brl": 6007778757.8,
+     "volume_brl": 5939070806.7,
      "share_da_propria_carteira_pj_pct": 1.0
     },
     {
-     "cod_inst": "C0010045",
-     "nome": "BRADESCO",
-     "volume_brl": 5233224969.48,
+     "cod_inst": "60241809",
+     "nome": "KIRTON ADMINISTRADORA DE CONSÓRCIO LTDA.",
+     "volume_brl": 5150106081.87,
      "share_da_propria_carteira_pj_pct": 1.3
     },
     {
-     "cod_inst": "C0051626",
-     "nome": "CAIXA ECONÔMICA FEDERAL",
-     "volume_brl": 3622663204.97,
-     "share_da_propria_carteira_pj_pct": 1.4
+     "cod_inst": "05349595",
+     "nome": "CAIXA CONSÓRCIOS S.A ADMINISTRADORA DE CONSÓRCIOS",
+     "volume_brl": 3368582526.13,
+     "share_da_propria_carteira_pj_pct": 1.3
     },
     {
-     "cod_inst": "C0030379",
-     "nome": "SANTANDER",
-     "volume_brl": 3040655676.53,
-     "share_da_propria_carteira_pj_pct": 1.4
+     "cod_inst": "10977742",
+     "nome": "SANTANDER BRASIL ASSET MANAGEMENT DISTRIBUIDORA DE TITULOS E VALORES MOBILIÁRIOS S.A.",
+     "volume_brl": 2893974781.15,
+     "share_da_propria_carteira_pj_pct": 1.2
     }
    ],
    "top_exposicao_relativa": [
     {
-     "cod_inst": "01023570",
-     "nome": "BANCO RABOBANK INTERNATIONAL BRASIL S.A.",
-     "volume_brl": 2352606276.47,
-     "share_da_propria_carteira_pj_pct": 27.9
+     "cod_inst": "C0081414",
+     "nome": "BCO CARGILL S.A. - PRUDENCIAL",
+     "volume_brl": 646052112.32,
+     "share_da_propria_carteira_pj_pct": 28.4
     },
     {
-     "cod_inst": "03609817",
-     "nome": "BANCO CARGILL S.A.",
-     "volume_brl": 606930366.89,
-     "share_da_propria_carteira_pj_pct": 27.0
+     "cod_inst": "C0081555",
+     "nome": "BCO RABOBANK INTL BRASIL S.A. - PRUDENCIAL",
+     "volume_brl": 2494583811.59,
+     "share_da_propria_carteira_pj_pct": 26.6
     },
     {
      "cod_inst": "54037916",
      "nome": "COOPERATIVA DE CREDITO CREDICITRUS",
-     "volume_brl": 258933977.76,
-     "share_da_propria_carteira_pj_pct": 14.6
-    },
-    {
-     "cod_inst": "C0052003",
-     "nome": "BOCOM",
-     "volume_brl": 1422191599.91,
-     "share_da_propria_carteira_pj_pct": 14.2
+     "volume_brl": 314487657.05,
+     "share_da_propria_carteira_pj_pct": 17.7
     },
     {
      "cod_inst": "71328769",
      "nome": "SICOOB COCRED COOPERATIVA DE CRÉDITO",
-     "volume_brl": 334448345.4,
+     "volume_brl": 325887604.85,
      "share_da_propria_carteira_pj_pct": 10.7
+    },
+    {
+     "cod_inst": "C0052003",
+     "nome": "BOCOM",
+     "volume_brl": 1388616844.52,
+     "share_da_propria_carteira_pj_pct": 9.8
     }
    ]
   }
  },
  "portes_sistema": {
   "micro": {
-   "total_brl": 181785180036.59995,
-   "share_pct": 7.0
+   "total_brl": 127388520790.34998,
+   "share_pct": 4.9
   },
   "pequena": {
-   "total_brl": 412571378663.1395,
-   "share_pct": 15.9
+   "total_brl": 438820895413.2601,
+   "share_pct": 17.0
   },
   "media": {
-   "total_brl": 712007518606.2806,
-   "share_pct": 27.4
+   "total_brl": 704077773648.6996,
+   "share_pct": 27.2
   },
   "grande": {
-   "total_brl": 1294822412053.55,
-   "share_pct": 49.8
+   "total_brl": 1315313031330.2,
+   "share_pct": 50.9
   }
  },
- "pme_share_sistema_pct": 22.8,
+ "pme_share_sistema_pct": 21.9,
  "ranking_pme": [
   {
-   "cod_inst": "08561701",
-   "nome": "PAGSEGURO INTERNET INSTITUIÇÃO DE PAGAMENTO S.A.",
-   "pme_share_pct": 100.0,
-   "carteira_pj_brl": 44402574769.4
+   "cod_inst": "C0084686",
+   "nome": "STONE IP - PRUDENCIAL",
+   "pme_share_pct": 99.8,
+   "carteira_pj_brl": 25404750778.38
   },
   {
-   "cod_inst": "C0052058",
-   "nome": "NUBANK",
-   "pme_share_pct": 99.9,
-   "carteira_pj_brl": 10438805603.86
+   "cod_inst": "C0084693",
+   "nome": "NU PAGAMENTOS - PRUDENCIAL",
+   "pme_share_pct": 99.8,
+   "carteira_pj_brl": 10794563857.49
   },
   {
-   "cod_inst": "33959738",
-   "nome": "MOVA SOCIEDADE DE EMPRÉSTIMO ENTRE PESSOAS S.A.",
-   "pme_share_pct": 93.3,
-   "carteira_pj_brl": 1026370637.67
-  },
-  {
-   "cod_inst": "C0031976",
-   "nome": "BRB",
-   "pme_share_pct": 82.3,
-   "carteira_pj_brl": 10119156347.53
-  },
-  {
-   "cod_inst": "01984199",
-   "nome": "CARTAO BRB S/A",
-   "pme_share_pct": 82.3,
-   "carteira_pj_brl": 10119156347.53
-  },
-  {
-   "cod_inst": "82639451",
-   "nome": "COOPERATIVA DE CREDITO VALE DO ITAJAI - VIACREDI",
-   "pme_share_pct": 74.3,
-   "carteira_pj_brl": 4227452965.48
+   "cod_inst": "C0086581",
+   "nome": "CLOUDWALK IP - PRUDENCIAL",
+   "pme_share_pct": 95.6,
+   "carteira_pj_brl": 1106022722.06
   },
   {
    "cod_inst": "C0051444",
    "nome": "PORTO SEGURO",
-   "pme_share_pct": 70.6,
-   "carteira_pj_brl": 1188721084.52
+   "pme_share_pct": 88.9,
+   "carteira_pj_brl": 1244671844.93
+  },
+  {
+   "cod_inst": "C0031873",
+   "nome": "SOFISA",
+   "pme_share_pct": 85.2,
+   "carteira_pj_brl": 5301704458.75
+  },
+  {
+   "cod_inst": "82639451",
+   "nome": "COOPERATIVA DE CREDITO VALE DO ITAJAI - VIACREDI",
+   "pme_share_pct": 74.0,
+   "carteira_pj_brl": 4408917667.13
   },
   {
    "cod_inst": "37442605",
    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO NORTE MATO-GROSSENSE E OESTE PARAENSE - SICREDI GRANDES RIOS MT/PA/AM",
-   "pme_share_pct": 70.5,
-   "carteira_pj_brl": 1112994124.3
+   "pme_share_pct": 72.8,
+   "carteira_pj_brl": 1149732679.35
   },
   {
    "cod_inst": "82527557",
    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO FRONTEIRAS DO PARANÁ, SANTA CATARINA E SÃO PAULO - SICREDI FRONTEIRAS PR/SC/SP",
-   "pme_share_pct": 64.8,
-   "carteira_pj_brl": 1636752086.86
+   "pme_share_pct": 64.7,
+   "carteira_pj_brl": 1661055648.87
   },
   {
-   "cod_inst": "07206072",
-   "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO NOVOS HORIZONTES - SICREDI NOVOS HORIZONTES PR/SP/RJ",
-   "pme_share_pct": 61.6,
-   "carteira_pj_brl": 1021157168.35
+   "cod_inst": "26555235",
+   "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO SORRISO - SICREDI CELEIRO MT/RR",
+   "pme_share_pct": 61.3,
+   "carteira_pj_brl": 1375212959.89
   },
   {
-   "cod_inst": "C0030290",
-   "nome": "BMG",
-   "pme_share_pct": 60.0,
-   "carteira_pj_brl": 2481580435.55
-  },
-  {
-   "cod_inst": "26408161",
-   "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DO CENTRO SUL DO MATO GROSSO DO SUL E BAHIA - SICREDI CENTRO-SUL MS/BA",
-   "pme_share_pct": 58.7,
-   "carteira_pj_brl": 1499472810.77
-  },
-  {
-   "cod_inst": "87853206",
-   "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO OURO BRANCO - SICREDI OURO BRANCO RS/MG",
-   "pme_share_pct": 58.3,
-   "carteira_pj_brl": 1519068453.64
+   "cod_inst": "09072268",
+   "nome": "I",
+   "pme_share_pct": 60.3,
+   "carteira_pj_brl": 9972783650.65
   },
   {
    "cod_inst": "78414067",
    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO VANGUARDA - SICREDI VANGUARDA PR/SP/RJ",
-   "pme_share_pct": 58.2,
-   "carteira_pj_brl": 3548244515.69
+   "pme_share_pct": 58.7,
+   "carteira_pj_brl": 3546047748.3
   },
   {
-   "cod_inst": "C0051884",
-   "nome": "INTER",
-   "pme_share_pct": 58.2,
-   "carteira_pj_brl": 9064933655.58
+   "cod_inst": "87853206",
+   "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO OURO BRANCO - SICREDI OURO BRANCO RS/MG",
+   "pme_share_pct": 57.6,
+   "carteira_pj_brl": 1596638070.43
+  },
+  {
+   "cod_inst": "87733770",
+   "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO CONEXÃO - SICREDI CONEXÃO",
+   "pme_share_pct": 57.5,
+   "carteira_pj_brl": 1734278195.85
+  },
+  {
+   "cod_inst": "26408161",
+   "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DO CENTRO SUL DO MATO GROSSO DO SUL E BAHIA - SICREDI CENTRO-SUL MS/BA",
+   "pme_share_pct": 57.2,
+   "carteira_pj_brl": 1572213911.83
+  },
+  {
+   "cod_inst": "07206072",
+   "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO NOVOS HORIZONTES - SICREDI NOVOS HORIZONTES PR/SP/RJ",
+   "pme_share_pct": 56.9,
+   "carteira_pj_brl": 1123903535.13
   }
  ],
- "metodo": "Somas das carteiras PJ por CNAE/porte reportadas por instituição (IF.data UI, 202606, valores em R$). Shares relativas à carteira PJ da própria instituição; rankings de exposição relativa e PME restritos a carteiras PJ >= R$ 1 bi. Setores excluem exterior, atividade não informada e não individualizado.",
+ "metodo": "Somas das carteiras PJ por CNAE/porte reportadas por instituição (IF.data UI, 202609, valores em R$). Shares relativas à carteira PJ da própria instituição; rankings de exposição relativa e PME restritos a carteiras PJ >= R$ 1 bi. Setores excluem exterior, atividade não informada e não individualizado.",
  "limitacoes": "Cobertura: instituições que reportam o detalhamento (grandes cobrem a quase totalidade). CNAE em 9 grupos amplos (abertura por divisão exige SCR agregado, fase futura). Exposição ao setor ≠ risco: não considera garantias nem qualidade das operações."
 }

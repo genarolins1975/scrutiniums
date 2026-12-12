@@ -3,7 +3,7 @@
  "nome": "CREBEL - COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS COLABORADORES DAS EMPRESAS BELGO BEKAERT - CREBEL LTDA.",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": "P2",
+ "porte_quartil": null,
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -205,7 +206,8 @@
    "202509": 9530823.37,
    "202512": 9496700.12,
    "202603": 9335439.78,
-   "202606": 9222343.65
+   "202606": 9222343.65,
+   "202609": 9423695.06
   },
   "captacoes": {
    "201503": 0.0,
@@ -309,7 +311,8 @@
    "202509": 91.37283664743579,
    "202512": 98.8923767995744,
    "202603": 96.1533965052887,
-   "202606": 93.4824228392917
+   "202606": 93.4824228392917,
+   "202609": 90.1518867576242
   },
   "patrimonio_referencia": {
    "202503": 25952273.84,
@@ -317,7 +320,8 @@
    "202509": 24433471.87,
    "202512": 27192779.57,
    "202603": 26207228.58,
-   "202606": 25298934.28
+   "202606": 25298934.28,
+   "202609": 24635141.17
   },
   "rwa": {
    "202503": 25027168.23,
@@ -325,7 +329,8 @@
    "202509": 25596511.96,
    "202512": 26353447.73,
    "202603": 26071578.18,
-   "202606": 25878704.28
+   "202606": 25878704.28,
+   "202609": 26124587.7
   },
   "provisao_credito": {
    "202503": 52247.8,
@@ -333,7 +338,8 @@
    "202509": 48761.9,
    "202512": 47483.42,
    "202603": 46802.38,
-   "202606": 46766.33
+   "202606": 46766.33,
+   "202609": 47757.03
   },
   "roe_periodo": {
    "201503": 2.290679986414393,
@@ -387,19 +393,22 @@
    "202503": 0.023263462770759774,
    "202506": 0.022082777499026165,
    "202509": 0.012554319323200301,
-   "202606": 0.007076509234179318
+   "202606": 0.007076509234179318,
+   "202609": 0.0033436990266957982
   },
   "ativos_problematicos_pct": {
    "202503": 0.027881222205959497,
    "202506": 0.022082777499026165,
    "202509": 0.012554319323200301,
-   "202606": 0.007076509234179318
+   "202606": 0.007076509234179318,
+   "202609": 0.0033436990266957982
   },
   "cobertura_pct": {
    "202503": 2262.3089946265195,
    "202506": 2351.9137713671253,
    "202509": 4075.2760064519903,
-   "202606": 7165.935766602312
+   "202606": 7165.935766602312,
+   "202609": 15156.150428435416
   },
   "cart_ativo_pct": {
    "201503": 60.2272118794378,
@@ -455,61 +464,9 @@
    "202509": 0.012554319323200301,
    "202512": 0.0,
    "202603": 0.003663244668265645,
-   "202606": 0.021136601215245323
+   "202606": 0.021136601215245323,
+   "202609": 0.0182304286064197
   }
  },
- "gerado_em": "2026-12-11T02:51:24+00:00",
- "semelhantes": {
-  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
-  "lista": [
-   {
-    "cod": "20062766",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS COLABORADORES DO GRUPO EMPRESARIAL A COSTA LTDA.",
-    "sr": "S5",
-    "ativo_brl": 28282650.5
-   },
-   {
-    "cod": "04051232",
-    "nome": "COOPER BENEFICIOS INSTITUICAO DE PAGAMENTO LTDA",
-    "sr": null,
-    "ativo_brl": 27879801.91
-   },
-   {
-    "cod": "37663090",
-    "nome": "LINA INSTITUICAO DE PAGAMENTO S.A",
-    "sr": null,
-    "ativo_brl": 27794509.93
-   },
-   {
-    "cod": "35911258",
-    "nome": "FARMTECH SOCIEDADE DE CRÉDITO DIRETO S.A.",
-    "sr": "S5",
-    "ativo_brl": 27482479.07
-   },
-   {
-    "cod": "00250699",
-    "nome": "AGK CORRETORA DE CAMBIO S.A.",
-    "sr": "S4",
-    "ativo_brl": 27382094.28
-   },
-   {
-    "cod": "18394228",
-    "nome": "CDC SOCIEDADE DE CRÉDITO DIRETO S.A.",
-    "sr": "S5",
-    "ativo_brl": 27244109.66
-   },
-   {
-    "cod": "44471172",
-    "nome": "INICIADOR INSTITUICAO DE PAGAMENTO LTDA",
-    "sr": null,
-    "ativo_brl": 26944530.64
-   },
-   {
-    "cod": "38429045",
-    "nome": "FÊNIX DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
-    "sr": "S4",
-    "ativo_brl": 26928327.63
-   }
-  ]
- }
+ "gerado_em": "2026-12-12T02:56:53+00:00"
 }

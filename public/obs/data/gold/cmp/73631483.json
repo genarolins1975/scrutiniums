@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DO GRUPO BAYER E EMPRESAS QUÍMICAS E FARMACÊUTICAS DO ESTADO DO RIO DE JANEIRO LTDA.",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": "P1",
+ "porte_quartil": null,
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -205,7 +206,8 @@
    "202509": 7611186.53,
    "202512": 7885831.5,
    "202603": 7615636.62,
-   "202606": 6645114.73
+   "202606": 6645114.73,
+   "202609": 5685148.95
   },
   "captacoes": {
    "201503": 0.0,
@@ -309,7 +311,8 @@
    "202509": 112.82709543718701,
    "202512": 114.020962087846,
    "202603": 112.693131545388,
-   "202606": 108.20680255522099
+   "202606": 108.20680255522099,
+   "202609": 112.260507353057
   },
   "patrimonio_referencia": {
    "202503": 14910900.36,
@@ -317,7 +320,8 @@
    "202509": 14153433.43,
    "202512": 14315494.27,
    "202603": 14575813.32,
-   "202606": 14199134.34
+   "202606": 14199134.34,
+   "202609": 14397494.69
   },
   "rwa": {
    "202503": 11526385.78,
@@ -325,7 +329,8 @@
    "202509": 11594084.76,
    "202512": 11604870.45,
    "202603": 11986518.75,
-   "202606": 12174664.17
+   "202606": 12174664.17,
+   "202609": 11905396.99
   },
   "provisao_credito": {
    "202503": 278747.96,
@@ -333,7 +338,8 @@
    "202509": 250545.93,
    "202512": 196161.49,
    "202603": 190793.11,
-   "202606": 255226.15
+   "202606": 255226.15,
+   "202609": 360203.41
   },
   "roe_periodo": {
    "201503": 3.8317544682105735,
@@ -389,7 +395,8 @@
    "202509": 1.5835632135006945,
    "202512": 1.3822689465277058,
    "202603": 1.389678306368562,
-   "202606": 2.589695091690313
+   "202606": 2.589695091690313,
+   "202609": 4.876745577615869
   },
   "ativos_problematicos_pct": {
    "202503": 2.16908493015995,
@@ -397,7 +404,8 @@
    "202509": 1.8354268345595257,
    "202512": 1.6371953927750043,
    "202603": 1.8098234839361331,
-   "202606": 3.834335904686479
+   "202606": 3.834335904686479,
+   "202609": 8.281969815408265
   },
   "cobertura_pct": {
    "202503": 306.8572839535529,
@@ -405,7 +413,8 @@
    "202509": 207.87371725811315,
    "202512": 179.95905632301378,
    "202603": 180.27777764654357,
-   "202606": 148.3112352670761
+   "202606": 148.3112352670761,
+   "202609": 129.91995859336464
   },
   "cart_ativo_pct": {
    "201503": 49.5407937502858,
@@ -461,68 +470,17 @@
    "202509": 0.6940398851982933,
    "202512": 0.4050464389157394,
    "202603": 0.46025611326621735,
-   "202606": 1.4162923263779374
+   "202606": 1.4162923263779374,
+   "202609": 1.9190200234579655
   },
   "atraso15_credito_pessoal_pf": {
    "202503": 3.291650396137928,
    "202506": 2.5337750285211356,
    "202509": 2.4874451180557644,
    "202512": 1.6806802546203328,
-   "202603": 0.0951564762711547
+   "202603": 0.0951564762711547,
+   "202609": 0.8570170207507478
   }
  },
- "gerado_em": "2026-12-11T02:51:24+00:00",
- "semelhantes": {
-  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
-  "lista": [
-   {
-    "cod": "32708748",
-    "nome": "WE PAY OUT INSTITUICAO DE PAGAMENTO LTDA.",
-    "sr": null,
-    "ativo_brl": 15104946.22
-   },
-   {
-    "cod": "33851064",
-    "nome": "DILLON S/A DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS",
-    "sr": "S4",
-    "ativo_brl": 15665968.91
-   },
-   {
-    "cod": "57545436",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DA NOVELIS",
-    "sr": "S5",
-    "ativo_brl": 14928642.45
-   },
-   {
-    "cod": "42066258",
-    "nome": "RJI CORRETORA DE TITULOS E VALORES MOBILIARIOS LTDA",
-    "sr": "S4",
-    "ativo_brl": 15795739.06
-   },
-   {
-    "cod": "72600026",
-    "nome": "RIO BRAVO INVESTIMENTOS - DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
-    "sr": "S4",
-    "ativo_brl": 14730889.19
-   },
-   {
-    "cod": "43215815",
-    "nome": "BELVO INSTITUICAO DE PAGAMENTO LTDA",
-    "sr": null,
-    "ativo_brl": 14724205.76
-   },
-   {
-    "cod": "32074986",
-    "nome": "BEETELLER INSTITUIÇÃO DE PAGAMENTO LTDA.",
-    "sr": null,
-    "ativo_brl": 16403464.23
-   },
-   {
-    "cod": "31531997",
-    "nome": "CONPAY INSTITUIÇÃO DE PAGAMENTO E TECNOLOGIA S.A",
-    "sr": null,
-    "ativo_brl": 14202951.51
-   }
-  ]
- }
+ "gerado_em": "2026-12-12T02:56:53+00:00"
 }

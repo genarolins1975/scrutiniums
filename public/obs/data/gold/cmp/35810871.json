@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -170,5 +171,5 @@
    "202512": 0.0
   }
  },
- "gerado_em": "2026-12-11T02:51:24+00:00"
+ "gerado_em": "2026-12-12T02:56:53+00:00"
 }

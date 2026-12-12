@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO RURAL DOS FORNECEDORES DE CANA DA REGIÃO DE CATANDUVA-COFOCRED",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": "P2",
+ "porte_quartil": null,
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -205,7 +206,8 @@
    "202509": 55007590.88,
    "202512": 58859119.5,
    "202603": 60592417.26,
-   "202606": 62539656.55
+   "202606": 62539656.55,
+   "202609": 58324745.3
   },
   "carteira_pj": {
    "202503": 5694268.62,
@@ -213,7 +215,8 @@
    "202509": 7945614.29,
    "202512": 6674026.37,
    "202603": 8688127.81,
-   "202606": 10700886.42
+   "202606": 10700886.42,
+   "202609": 8260423.58
   },
   "captacoes": {
    "201503": 0.0,
@@ -317,7 +320,8 @@
    "202509": 99.8149424118174,
    "202512": 98.377378573247,
    "202603": 98.4354234408943,
-   "202606": 100.16973654405801
+   "202606": 100.16973654405801,
+   "202609": 100.40399557735999
   },
   "patrimonio_referencia": {
    "202503": 140574357.14,
@@ -325,7 +329,8 @@
    "202509": 149155397.23,
    "202512": 153664668.15,
    "202603": 149922490.79,
-   "202606": 156537072.39
+   "202606": 156537072.39,
+   "202609": 165159707.86
   },
   "rwa": {
    "202503": 136795325.21,
@@ -333,7 +338,8 @@
    "202509": 143676581.87,
    "202512": 150443839.18,
    "202603": 146192036.35,
-   "202606": 150158432.57
+   "202606": 150158432.57,
+   "202609": 158014237.97
   },
   "provisao_credito": {
    "202503": 2350549.51,
@@ -341,7 +347,8 @@
    "202509": 2297849.86,
    "202512": 2808617.0,
    "202603": 3163179.48,
-   "202606": 3690907.09
+   "202606": 3690907.09,
+   "202609": 2987801.09
   },
   "roe_periodo": {
    "201503": -0.7030788783802036,
@@ -469,68 +476,17 @@
    "202509": 0.4629718971101112,
    "202512": 0.4341775056473803,
    "202603": 0.42994728918225184,
-   "202606": 0.4303607110739232
+   "202606": 0.4303607110739232,
+   "202609": 0.12119115216614822
   },
   "atraso15_capital_de_giro_pj": {
    "202503": 0.0,
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   }
  },
- "gerado_em": "2026-12-11T02:51:24+00:00",
- "semelhantes": {
-  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
-  "lista": [
-   {
-    "cod": "17079937",
-    "nome": "PINBANK BRASIL INSTITUIÇÃO DE PAGAMENTO S.A.",
-    "sr": "S4",
-    "ativo_brl": 167871717.19
-   },
-   {
-    "cod": "20757199",
-    "nome": "PAY4FUN INSTITUICAO DE PAGAMENTO S.A.",
-    "sr": null,
-    "ativo_brl": 171605740.53
-   },
-   {
-    "cod": "04572960",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS MILITARES ESTADUAIS DE SANTA CATARINA - CREDPOM",
-    "sr": "S5",
-    "ativo_brl": 177348235.63
-   },
-   {
-    "cod": "07314204",
-    "nome": "VOX INSTITUICAO DE PAGAMENTO S.A.",
-    "sr": null,
-    "ativo_brl": 177465015.64
-   },
-   {
-    "cod": "45691128",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO E BENEFÍCIOS SOCIAIS BECOOPER",
-    "sr": "S5",
-    "ativo_brl": 159468832.17
-   },
-   {
-    "cod": "37122487",
-    "nome": "CALCRED S.A. - CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
-    "sr": "S4",
-    "ativo_brl": 179977246.48
-   },
-   {
-    "cod": "02794761",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DE LIVRE ADMISSÃO DOS SERVIDORES DA UNIVERSIDADE FEDERAL DE VIÇOSA LTDA. - SICOOB UFVCREDI",
-    "sr": "S5",
-    "ativo_brl": 155133453.11
-   },
-   {
-    "cod": "03212823",
-    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DOS MILITARES ESTADUAIS E SERVIDORES DA SEGURANÇA DO ESTADO DO RIO GRANDE DO SUL - SICREDI TRADIÇÃO RS",
-    "sr": "S4",
-    "ativo_brl": 151248018.07
-   }
-  ]
- }
+ "gerado_em": "2026-12-12T02:56:53+00:00"
 }

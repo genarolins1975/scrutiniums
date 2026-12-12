@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS SERVIDORES DA ASCAR/EMATER-RS LTDA-CRESAL",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": "P1",
+ "porte_quartil": null,
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -205,7 +206,8 @@
    "202509": 1655373.85,
    "202512": 1696410.25,
    "202603": 1659273.74,
-   "202606": 1785085.5
+   "202606": 1785085.5,
+   "202609": 1806404.19
   },
   "captacoes": {
    "201503": 2274264.99,
@@ -309,7 +311,8 @@
    "202509": 90.8360155932471,
    "202512": 86.6490604951733,
    "202603": 88.95360285875799,
-   "202606": 99.5342670195587
+   "202606": 99.5342670195587,
+   "202609": 97.1421501281396
   },
   "patrimonio_referencia": {
    "202503": 3216405.9,
@@ -317,7 +320,8 @@
    "202509": 3180597.77,
    "202512": 3136948.26,
    "202603": 3436997.66,
-   "202606": 3291412.35
+   "202606": 3291412.35,
+   "202609": 3326553.77
   },
   "rwa": {
    "202503": 3258979.82,
@@ -325,7 +329,8 @@
    "202509": 3281634.82,
    "202512": 3400453.83,
    "202603": 3631943.84,
-   "202606": 3074947.72
+   "202606": 3074947.72,
+   "202609": 3197537.95
   },
   "provisao_credito": {
    "202503": 52482.78,
@@ -333,7 +338,8 @@
    "202509": 92061.77,
    "202512": 89987.8,
    "202603": 84855.45,
-   "202606": 68991.43
+   "202606": 68991.43,
+   "202609": 78975.14
   },
   "roe_periodo": {
    "201503": 0.6306172293667537,
@@ -389,7 +395,8 @@
    "202509": 3.840041329636806,
    "202512": 3.5920833418685136,
    "202603": 3.989596074726043,
-   "202606": 1.7696087946487717
+   "202606": 1.7696087946487717,
+   "202609": 2.665905020957685
   },
   "ativos_problematicos_pct": {
    "202503": 4.731318939361888,
@@ -397,7 +404,8 @@
    "202509": 8.308234420883235,
    "202512": 7.807179896490251,
    "202603": 6.880591022913435,
-   "202606": 5.094690422391532
+   "202606": 5.094690422391532,
+   "202609": 5.673739053937868
   },
   "cobertura_pct": {
    "202503": 146.44425507407487,
@@ -405,7 +413,8 @@
    "202509": 144.82626530982094,
    "202512": 147.6747832619776,
    "202603": 128.1836910664802,
-   "202606": 218.40312918756922
+   "202606": 218.40312918756922,
+   "202609": 163.99507278481934
   },
   "cart_ativo_pct": {
    "201503": 28.847889948293336,
@@ -461,7 +470,8 @@
    "202509": 0.8557322497166358,
    "202512": 0.808901472290456,
    "202603": 0.9499993012911687,
-   "202606": 0.5935241959639171
+   "202606": 0.5935241959639171,
+   "202609": 0.6616607594823442
   },
   "atraso15_credito_pessoal_pf": {
    "202503": 4.76018392578488,
@@ -469,61 +479,9 @@
    "202509": 5.149628182941533,
    "202512": 6.945837593088877,
    "202603": 8.911982447411187,
-   "202606": 6.815438133788632
+   "202606": 6.815438133788632,
+   "202609": 8.671967319813158
   }
  },
- "gerado_em": "2026-12-11T02:51:24+00:00",
- "semelhantes": {
-  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
-  "lista": [
-   {
-    "cod": "53800488",
-    "nome": "COOPERATIVA DE CRÉDITO MÚTUO DOS SERVIDORES DE ÓRGAOS GESTORES DE RECURSOS HÍDRICOS DO ESTADO DE SÃO PAULO - COOPERHIDRO",
-    "sr": "S5",
-    "ativo_brl": 3561779.26
-   },
-   {
-    "cod": "28885036",
-    "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS SERVIDORES DA UERJ LTDA. - COOPUERJ",
-    "sr": "S5",
-    "ativo_brl": 3545776.54
-   },
-   {
-    "cod": "76641497",
-    "nome": "DOURADA CORRETORA DE CÂMBIO LTDA.",
-    "sr": "S4",
-    "ativo_brl": 3537476.25
-   },
-   {
-    "cod": "46297307",
-    "nome": "MUEVY INSTITUICAO DE PAGAMENTO SA",
-    "sr": null,
-    "ativo_brl": 3526033.74
-   },
-   {
-    "cod": "17772370",
-    "nome": "VIPS CORRETORA DE CÂMBIO S.A.",
-    "sr": "S5",
-    "ativo_brl": 3469446.01
-   },
-   {
-    "cod": "58367961",
-    "nome": "BIT SOCIEDADE DE CRÉDITO DIRETO S.A.",
-    "sr": "S5",
-    "ativo_brl": 3399545.36
-   },
-   {
-    "cod": "02723075",
-    "nome": "COOPSERJ - COOPERATIVA DE CRÉDITO MÚTUO DOS SERVIDORES PÚBLICOS DO PODER EXECUTIVO DO ESTADO DO RIO DE JANEIRO LTDA.",
-    "sr": "S5",
-    "ativo_brl": 3388330.67
-   },
-   {
-    "cod": "21597133",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DA BECTON DICKINSON INDÚSTRIAS CIRÚRGICAS LTDA., LTDA.",
-    "sr": "S5",
-    "ativo_brl": 3372547.14
-   }
-  ]
- }
+ "gerado_em": "2026-12-12T02:56:53+00:00"
 }

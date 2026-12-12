@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO DE CAPITAL E EMPRÉSTIMO DOS TRABALHADORES NAS EMPRESAS DE TECNOLOGIA E INFORMÁTICA DE BELO HORIZONTE E CIDADES LIMÍTROFES LTDA - COOPERINFOR",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": "P1",
+ "porte_quartil": null,
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -172,7 +173,8 @@
    "202509": 1102092.29,
    "202512": 1151963.55,
    "202603": 1146793.38,
-   "202606": 1087847.97
+   "202606": 1087847.97,
+   "202609": 1046421.58
   },
   "captacoes": {
    "201712": 0.0,
@@ -254,7 +256,8 @@
    "202509": 130.09621442578,
    "202512": 127.846045880742,
    "202603": 126.883056729921,
-   "202606": 130.635217704093
+   "202606": 130.635217704093,
+   "202609": 131.705758576159
   },
   "patrimonio_referencia": {
    "202503": 957667.26,
@@ -262,7 +265,8 @@
    "202509": 1096022.02,
    "202512": 1102870.55,
    "202603": 1104413.32,
-   "202606": 1122233.83
+   "202606": 1122233.83,
+   "202609": 1122763.42
   },
   "rwa": {
    "202503": 735592.68,
@@ -270,7 +274,8 @@
    "202509": 802029.16,
    "202512": 822214.01,
    "202603": 819140.92,
-   "202606": 807781.82
+   "202606": 807781.82,
+   "202609": 793580.53
   },
   "provisao_credito": {
    "202503": 31390.13,
@@ -278,7 +283,8 @@
    "202509": 63624.5,
    "202512": 76686.86,
    "202603": 94715.67,
-   "202606": 91233.82
+   "202606": 91233.82,
+   "202609": 88870.76
   },
   "roe_periodo": {
    "201712": 1.2915179339746932,
@@ -323,7 +329,8 @@
    "202509": 5.371043835176454,
    "202512": 6.633222900151658,
    "202603": 7.526416833693268,
-   "202606": 8.02625756611928
+   "202606": 8.02625756611928,
+   "202609": 4.757554789724424
   },
   "ativos_problematicos_pct": {
    "202503": 2.386757007798954,
@@ -331,7 +338,8 @@
    "202509": 6.1349118048906774,
    "202512": 6.697097317011462,
    "202603": 7.988736384229914,
-   "202606": 8.02625756611928
+   "202606": 8.02625756611928,
+   "202609": 7.481839202895644
   },
   "cobertura_pct": {
    "202503": 130.05005601368194,
@@ -339,7 +347,8 @@
    "202509": 107.48496550148951,
    "202512": 100.35930074617558,
    "202603": 109.7358144740417,
-   "202606": 104.48995962593635
+   "202606": 104.48995962593635,
+   "202609": 178.5124079826322
   },
   "cart_ativo_pct": {
    "201712": 100.38299122518255,
@@ -384,7 +393,8 @@
    "202509": 2.8761844144363873,
    "202512": 4.167220079062356,
    "202603": 4.777661815613664,
-   "202606": 3.6738312694985584
+   "202606": 3.6738312694985584,
+   "202609": 2.195526870303494
   },
   "atraso15_credito_pessoal_pf": {
    "202503": 12.510773678498166,
@@ -392,61 +402,9 @@
    "202509": 40.51469888688041,
    "202512": 8.433149054349322,
    "202603": 10.479363905276308,
-   "202606": 10.4749177965613
+   "202606": 10.4749177965613,
+   "202609": 6.961203416133106
   }
  },
- "gerado_em": "2026-12-11T02:51:24+00:00",
- "semelhantes": {
-  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
-  "lista": [
-   {
-    "cod": "45056494",
-    "nome": "MARMARIS CORRETORA DE CÂMBIO LTDA.",
-    "sr": "S5",
-    "ativo_brl": 1179339.12
-   },
-   {
-    "cod": "30138226",
-    "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS EMPREGADOS DA CIA DE ELETRICIDADE DO ESTADO DO RJ CREDICERJ LTDA",
-    "sr": "S5",
-    "ativo_brl": 1193680.78
-   },
-   {
-    "cod": "43438662",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS FUNCIONÁRIOS DA EDUCAÇÃO E COMUNICAÇÃO",
-    "sr": "S5",
-    "ativo_brl": 1247499.52
-   },
-   {
-    "cod": "15122605",
-    "nome": "LÚMINA CORRETORA DE CÂMBIO LTDA.",
-    "sr": "S5",
-    "ativo_brl": 1249394.65
-   },
-   {
-    "cod": "41560568",
-    "nome": "PRONANCE SOCIEDADE CORRETORA DE CÂMBIO LTDA",
-    "sr": "S5",
-    "ativo_brl": 1087088.12
-   },
-   {
-    "cod": "41349521",
-    "nome": "CF GROUP SOCIEDADE DE EMPRÉSTIMO ENTRE PESSOAS S.A.",
-    "sr": "S5",
-    "ativo_brl": 1073827.61
-   },
-   {
-    "cod": "10280601",
-    "nome": "FIDUCIAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
-    "sr": "S5",
-    "ativo_brl": 1070394.39
-   },
-   {
-    "cod": "80202872",
-    "nome": "CORREPARTI CORRETORA DE CAMBIO LTDA",
-    "sr": "S5",
-    "ativo_brl": 1021515.45
-   }
-  ]
- }
+ "gerado_em": "2026-12-12T02:56:53+00:00"
 }

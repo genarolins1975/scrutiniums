@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES MUNICIPAIS DE POÇOS DE CALDAS LTDA. - COOPOÇOS",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": "P1",
+ "porte_quartil": null,
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -205,7 +206,8 @@
    "202509": 11980259.03,
    "202512": 12186932.27,
    "202603": 13276374.52,
-   "202606": 13431736.97
+   "202606": 13431736.97,
+   "202609": 14302621.87
   },
   "captacoes": {
    "201503": 663722.67,
@@ -309,7 +311,8 @@
    "202509": 83.2493243017632,
    "202512": 92.67940898207,
    "202603": 85.4389989404036,
-   "202606": 88.9654929375017
+   "202606": 88.9654929375017,
+   "202609": 90.1398880926169
   },
   "patrimonio_referencia": {
    "202503": 11572544.39,
@@ -317,7 +320,8 @@
    "202509": 11095021.97,
    "202512": 11933954.46,
    "202603": 11636628.04,
-   "202606": 13639956.51
+   "202606": 13639956.51,
+   "202609": 13729448.39
   },
   "rwa": {
    "202503": 10677764.33,
@@ -325,7 +329,8 @@
    "202509": 11630354.48,
    "202512": 11179490.09,
    "202603": 11786239.73,
-   "202606": 13498169.48
+   "202606": 13498169.48,
+   "202609": 13963005.02
   },
   "provisao_credito": {
    "202503": 251988.27,
@@ -333,7 +338,8 @@
    "202509": 280283.96,
    "202512": 296845.34,
    "202603": 331760.12,
-   "202606": 168898.0
+   "202606": 168898.0,
+   "202609": 326991.16
   },
   "roe_periodo": {
    "201503": 2.883386200986919,
@@ -389,7 +395,8 @@
    "202509": 0.6884875343133545,
    "202512": 1.1588986208421752,
    "202603": 0.9094178521260938,
-   "202606": 0.7628993943886023
+   "202606": 0.7628993943886023,
+   "202609": 2.256200736711499
   },
   "ativos_problematicos_pct": {
    "202503": 4.548422067704015,
@@ -397,7 +404,8 @@
    "202509": 5.767442242023043,
    "202512": 5.673999204067128,
    "202603": 4.413724237119518,
-   "202606": 0.7628993943886023
+   "202606": 0.7628993943886023,
+   "202609": 2.535268381530665
   },
   "cobertura_pct": {
    "202503": 301.5724865007119,
@@ -405,7 +413,8 @@
    "202509": 339.80984350758143,
    "202512": 210.17951814642052,
    "202603": 274.77752602914813,
-   "202606": 164.82574911213592
+   "202606": 164.82574911213592,
+   "202609": 101.33106758791388
   },
   "cart_ativo_pct": {
    "201503": 77.46574282311028,
@@ -461,61 +470,12 @@
    "202509": 0.12102347685938808,
    "202512": 0.17747034600973577,
    "202603": 0.315116728633285,
-   "202606": 0.3259317845322577
+   "202606": 0.3259317845322577,
+   "202609": 0.5082207085137416
+  },
+  "atraso15_credito_pessoal_pf": {
+   "202609": 0.5526275615118699
   }
  },
- "gerado_em": "2026-12-11T02:51:24+00:00",
- "semelhantes": {
-  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
-  "lista": [
-   {
-    "cod": "21995256",
-    "nome": "MAG INSTITUICAO DE PAGAMENTO LTDA",
-    "sr": null,
-    "ativo_brl": 17137574.6
-   },
-   {
-    "cod": "39321657",
-    "nome": "FACEBOOK INSTITUIÇÃO DE PAGAMENTO DO BRASIL LTDA.",
-    "sr": null,
-    "ativo_brl": 17033883.86
-   },
-   {
-    "cod": "28979546",
-    "nome": "PARTNERBANK INSTITUICAO DE PAGAMENTO S.A.",
-    "sr": null,
-    "ativo_brl": 17014789.28
-   },
-   {
-    "cod": "04062902",
-    "nome": "OZ CORRETORA DE CÂMBIO S.A.",
-    "sr": "S4",
-    "ativo_brl": 16963297.31
-   },
-   {
-    "cod": "02814832",
-    "nome": "COOPERATIVA DE CRÉDITO COOPHARMA",
-    "sr": "S5",
-    "ativo_brl": 17467231.99
-   },
-   {
-    "cod": "30944783",
-    "nome": "PAGPRIME INSTITUICAO DE PAGAMENTO LTDA",
-    "sr": null,
-    "ativo_brl": 17489753.81
-   },
-   {
-    "cod": "37678915",
-    "nome": "FIDD DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
-    "sr": "S4",
-    "ativo_brl": 17512728.17
-   },
-   {
-    "cod": "45860531",
-    "nome": "IDEA MAKER INSTITUICAO DE PAGAMENTO LTDA",
-    "sr": null,
-    "ativo_brl": 17607639.33
-   }
-  ]
- }
+ "gerado_em": "2026-12-12T02:56:53+00:00"
 }

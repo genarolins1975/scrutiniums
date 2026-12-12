@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS FUNCIONÁRIOS DAS EMPRESAS DO GRUPO DANA - COOPDANA",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": "P1",
+ "porte_quartil": null,
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -205,7 +206,8 @@
    "202509": 5304260.52,
    "202512": 5626383.32,
    "202603": 6406074.09,
-   "202606": 6708934.66
+   "202606": 6708934.66,
+   "202609": 7002709.09
   },
   "captacoes": {
    "201503": 0.0,
@@ -309,7 +311,8 @@
    "202509": 134.722191114132,
    "202512": 128.70358956169198,
    "202603": 126.99535157120701,
-   "202606": 126.177497967714
+   "202606": 126.177497967714,
+   "202609": 126.404052376177
   },
   "patrimonio_referencia": {
    "202503": 6564253.87,
@@ -317,7 +320,8 @@
    "202509": 6956911.44,
    "202512": 6874444.16,
    "202603": 7452636.32,
-   "202606": 7697358.23
+   "202606": 7697358.23,
+   "202609": 8029063.92
   },
   "rwa": {
    "202503": 4698892.48,
@@ -325,7 +329,8 @@
    "202509": 4903184.79,
    "202512": 5080590.05,
    "202603": 5582440.72,
-   "202606": 5814429.07
+   "202606": 5814429.07,
+   "202609": 6045590.37
   },
   "provisao_credito": {
    "202503": 46407.08,
@@ -333,7 +338,8 @@
    "202509": 45328.07,
    "202512": 56681.89,
    "202603": 62083.99,
-   "202606": 80907.25
+   "202606": 80907.25,
+   "202609": 74849.46
   },
   "roe_periodo": {
    "201503": 1.9874799624716806,
@@ -389,7 +395,8 @@
    "202509": 0.3121649085214993,
    "202512": 0.41826531648398246,
    "202603": 0.4449116510296246,
-   "202606": 0.7908097587583303
+   "202606": 0.7908097587583303,
+   "202609": 0.7375549853092641
   },
   "ativos_problematicos_pct": {
    "202503": 0.38788632044714033,
@@ -397,7 +404,8 @@
    "202509": 0.3121649085214993,
    "202512": 0.41826531648398246,
    "202603": 0.4449116510296246,
-   "202606": 0.7908097587583303
+   "202606": 0.7908097587583303,
+   "202609": 0.8974075488833422
   },
   "cobertura_pct": {
    "202503": 314.48973354449726,
@@ -405,7 +413,8 @@
    "202509": 273.7526301422149,
    "202512": 240.85915181141883,
    "202603": 217.82809036898928,
-   "202606": 152.4971958297545
+   "202606": 152.4971958297545,
+   "202609": 144.91995268818286
   },
   "cart_ativo_pct": {
    "201503": 81.69756036486581,
@@ -461,7 +470,8 @@
    "202509": 0.18708151351529617,
    "202512": 0.26584040136106474,
    "202603": 0.2930723206793258,
-   "202606": 0.3126447202572696
+   "202606": 0.3126447202572696,
+   "202609": 0.218691792036159
   },
   "atraso15_credito_pessoal_pf": {
    "202503": 36.587867079794776,
@@ -469,58 +479,5 @@
    "202509": 66.18004942484038
   }
  },
- "gerado_em": "2026-12-11T02:51:24+00:00",
- "semelhantes": {
-  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
-  "lista": [
-   {
-    "cod": "56198117",
-    "nome": "SQUID SOCIEDADE DE CRÉDITO DIRETO S.A.",
-    "sr": "S5",
-    "ativo_brl": 8047226.99
-   },
-   {
-    "cod": "38129006",
-    "nome": "NUMBRS SOCIEDADE DE CRÉDITO DIRETO S.A.",
-    "sr": "S5",
-    "ativo_brl": 7879700.11
-   },
-   {
-    "cod": "15489568",
-    "nome": "INTRA INVESTIMENTOS DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA",
-    "sr": "S4",
-    "ativo_brl": 7844462.47
-   },
-   {
-    "cod": "52833288",
-    "nome": "LB PAY INSTITUIÇÃO DE PAGAMENTO LTDA",
-    "sr": null,
-    "ativo_brl": 8192693.49
-   },
-   {
-    "cod": "48529228",
-    "nome": "DAPPER - SOCIEDADE DE CRÉDITO DIRETO S/A",
-    "sr": "S5",
-    "ativo_brl": 8221927.09
-   },
-   {
-    "cod": "17343682",
-    "nome": "PENTAGONO S/A DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS",
-    "sr": "S5",
-    "ativo_brl": 8224323.31
-   },
-   {
-    "cod": "54541468",
-    "nome": "BCP SECURITIES DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
-    "sr": "S4",
-    "ativo_brl": 7667071.67
-   },
-   {
-    "cod": "17352220",
-    "nome": "SENSO CORRETORA DE CAMBIO E VALORES MOBILIARIOS S.A",
-    "sr": "S4",
-    "ativo_brl": 7643894.49
-   }
-  ]
- }
+ "gerado_em": "2026-12-12T02:56:53+00:00"
 }
