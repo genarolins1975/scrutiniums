@@ -1,9 +1,9 @@
 {
  "dominio": "energia",
  "gold": "modelos.json",
- "gerado_em": "2026-12-05T17:34:16Z",
+ "gerado_em": "2026-12-13T00:50:56Z",
  "versao_pipeline": "energia-0.1.0",
- "versao_codigo": "fa9e30f2d440",
+ "versao_codigo": "dcc1dac3ecf7",
  "disponivel": true,
  "fonte": {
   "artefato": "PLD_PREVISOES_EXPLICADAS v1-previa-r4",
