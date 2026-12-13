@@ -1,10 +1,10 @@
 {
- "capturado_em": "2026-11-22T18:37:05Z",
+ "capturado_em": "2026-12-13T03:01:25Z",
  "cadastro": {
   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
-  "sha256": "bfa32041402a430b8cc1e5237d377554035369f511d0c9c2169a0182b4105d8c",
-  "bytes": 1495351,
-  "last_modified": "Sat, 21 Nov 2026 04:13:27 GMT"
+  "sha256": "dbabc94cb6b2e749f9dcd6b9b8d0a2d138f1d6ca540750a7c0ebd26c783e50c8",
+  "bytes": 1496621,
+  "last_modified": "Sat, 12 Dec 2026 04:18:49 GMT"
  },
  "originais": [
   {
@@ -563,45 +563,45 @@
    "fonte": "DFP",
    "ano": 2022,
    "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_2022.zip",
-   "sha256": "9eb49d92587a031b72017678630cecd438e85ac59fdb38fae62a35fe4960899d",
-   "bytes": 13449826,
-   "last_modified": "Sun, 22 Nov 2026 10:40:33 GMT",
+   "sha256": "3c6b78563339129c968c6e8dcf926813dfa6b3dd56819fdb270edee9a7f96626",
+   "bytes": 13449811,
+   "last_modified": "Sun, 06 Dec 2026 10:37:06 GMT",
    "membros": {
     "dfp_cia_aberta_2022.csv": {
-     "sha256": "9384678e17a49933bdf566f7a182f1ac7e1b7a3c45e9b2cbef49d6eb885b0a76",
-     "bytes": 195756
+     "sha256": "57c7145eaa0a18ad4f351b7bbd1b2072d3b0ea0f72d6a59b8837ad22337dd95f",
+     "bytes": 195759
     },
     "dfp_cia_aberta_BPA_con_2022.csv": {
      "sha256": "ad841b752161adb6095a58e039c9c37416c679c2cb5c4a0749e7c0f5debff3b5",
      "bytes": 12475738
     },
     "dfp_cia_aberta_BPA_ind_2022.csv": {
-     "sha256": "9dc78287c5f9f240a77c8aa2a0fa0efac76f7dbb9ad9b563abfc3dc3c03b17ef",
-     "bytes": 19089740
+     "sha256": "2e4a705efe81c4bf463eddb95583c7a6e7a94bd6af18a0e70eb4efed631c58e2",
+     "bytes": 19090112
     },
     "dfp_cia_aberta_BPP_con_2022.csv": {
      "sha256": "27219e9e3186e85d9254aa24081038c37eeaca9fd2ed74f75b3a315fef34080d",
      "bytes": 21659408
     },
     "dfp_cia_aberta_BPP_ind_2022.csv": {
-     "sha256": "f0aba436f8be95b2a7ef25831df04ac5b4583e1e51573bac6929d6e0cb5f6315",
-     "bytes": 32680677
+     "sha256": "e2f49e75ee94a0e9fcf4179b959f45db3f4d4b8bf43fd2e107ecd8b40171f587",
+     "bytes": 32681361
     },
     "dfp_cia_aberta_DRE_con_2022.csv": {
      "sha256": "2061e47937cec3b079de794ad258d7cb9ab6903ff9441cf1dba7acc8b4fd2c32",
      "bytes": 7024861
     },
     "dfp_cia_aberta_DRE_ind_2022.csv": {
-     "sha256": "b72d87234fa44fffa50e12a74431ac23e3874e9b74b02e81fc8331dbe0339125",
-     "bytes": 10008089
+     "sha256": "9faf64d7e1a15b208e1c6eed0195875d8a854f6ffe93f2b6c79b69fa63e02b4c",
+     "bytes": 10008269
     },
     "dfp_cia_aberta_DVA_con_2022.csv": {
      "sha256": "9e289abda26b5f2064a6d662e0c7444085e3c21e76ea2bfaf78a69e512cb0eb9",
      "bytes": 8789245
     },
     "dfp_cia_aberta_DVA_ind_2022.csv": {
-     "sha256": "7db271b71b776cd4715d83a5111795c20ef96f1f819ab98c62bc85fa8f349a0f",
-     "bytes": 12928859
+     "sha256": "340ae6d79f62b3cca23a856226238330cc84d035ee5ad0a0e9ad5b380dcc5259",
+     "bytes": 12929129
     }
    }
   },
@@ -609,45 +609,45 @@
    "fonte": "DFP",
    "ano": 2023,
    "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_2023.zip",
-   "sha256": "504b124cb4073ff9e156ffca977565f10cd62589dbf9b1a716d433cddfc6651d",
-   "bytes": 13563506,
-   "last_modified": "Sun, 22 Nov 2026 10:34:56 GMT",
+   "sha256": "8a1d3fcbe713bb6ea7dbb028605f9a83ee2a94e4157d3b198e04732ad22705ec",
+   "bytes": 13563575,
+   "last_modified": "Sun, 06 Dec 2026 10:31:54 GMT",
    "membros": {
     "dfp_cia_aberta_2023.csv": {
-     "sha256": "a4987e6f61fc67860a59703165c624dfa0da5f401aef545ae9d68f6bd95f700b",
-     "bytes": 187234
+     "sha256": "87975e706b94295c7b65454e3d1437dc61de5ab9b65200304debfccf4ee97ecc",
+     "bytes": 187237
     },
     "dfp_cia_aberta_BPA_con_2023.csv": {
      "sha256": "3965818a8374e2045c927bcc409793a33d33c020b73c68e51ae91f51f9d6a4b3",
      "bytes": 12661346
     },
     "dfp_cia_aberta_BPA_ind_2023.csv": {
-     "sha256": "029fe335047b19c784bbe82a60891d2c2496382192c02c81ea18ae2fe8aab87d",
-     "bytes": 19562326
+     "sha256": "b9e838149a1314f07a9e833815d6bd5d010333989bc10c839963ac911f31ae08",
+     "bytes": 19562704
     },
     "dfp_cia_aberta_BPP_con_2023.csv": {
-     "sha256": "db46a1536f1be626cb7ccb3c60c38483860097f927abb31d4d9d1372f8b98f29",
+     "sha256": "cf88cdcc0c092d90b5ec830eccdbe89e99275b4d5989a5abe553408244dc43c1",
      "bytes": 21959525
     },
     "dfp_cia_aberta_BPP_ind_2023.csv": {
-     "sha256": "2bb8f5224c5bc2b156ad7e8e1b263a60336a902be99392670afc39a3d6365c65",
-     "bytes": 33357527
+     "sha256": "c457ad26f83c7e553c914908d5e589ea38cd41b43e325a3ca3cb519aeb406fc5",
+     "bytes": 33358223
     },
     "dfp_cia_aberta_DRE_con_2023.csv": {
      "sha256": "6cfdd302dfd944ab4f8320852ccc641919650f07fe3c8d619e64520ae35e1ac4",
      "bytes": 7068904
     },
     "dfp_cia_aberta_DRE_ind_2023.csv": {
-     "sha256": "d408f933892ebc481cb7f21800ec1e45531636ef2a1c186ab83c25c4d39731fb",
-     "bytes": 10170000
+     "sha256": "42fea65b8c282cb9ff95a0117fb42ebaeff5d663add600f5aada3eb054da36c1",
+     "bytes": 10170180
     },
     "dfp_cia_aberta_DVA_con_2023.csv": {
-     "sha256": "64889375bbc251af794c5a56d655b2bda4f8af122013a622e01556031bc7b93a",
+     "sha256": "a396c45f5ab582433ee5b10d810eaef7583da1b62ccf9c8df8d6a6bad8fa2e75",
      "bytes": 8854766
     },
     "dfp_cia_aberta_DVA_ind_2023.csv": {
-     "sha256": "f25e5ed557954c8fa75a73893c157b2b136ac2b72c73dd517b93eac93480d6de",
-     "bytes": 13188262
+     "sha256": "aa132a0a219870856f9e0c50fc80d09182912c88834a93a7bfbb8cf5260494eb",
+     "bytes": 13188532
     }
    }
   },
@@ -655,45 +655,45 @@
    "fonte": "DFP",
    "ano": 2024,
    "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_2024.zip",
-   "sha256": "bbe832918cc3bf3bbfeea1feb1acc9126e398f8e69ada5193bf70b17a0352d2a",
-   "bytes": 13397597,
-   "last_modified": "Sun, 22 Nov 2026 10:28:52 GMT",
+   "sha256": "ddf81280f2d6e9b1090121ba41b695cd2dd1f87ce5d1a28d58969fd36d2e8c76",
+   "bytes": 13397584,
+   "last_modified": "Sun, 06 Dec 2026 10:26:21 GMT",
    "membros": {
     "dfp_cia_aberta_2024.csv": {
-     "sha256": "21303867fca077b50a199c8772b065d9544ec2b5bd1bf2501974df4e84307460",
-     "bytes": 183011
+     "sha256": "af588b204ebfc798feda328f8bdf691f57f0e7a517f5db28ffecca23bf76b18b",
+     "bytes": 183014
     },
     "dfp_cia_aberta_BPA_con_2024.csv": {
      "sha256": "75dca9ab3680d9a23b178e42eea63a64f28974de084238d86f364936922102eb",
      "bytes": 12279613
     },
     "dfp_cia_aberta_BPA_ind_2024.csv": {
-     "sha256": "d8769187ab48161ec36e7a59d17f385b111adced222ea34a452764e070b37c1d",
-     "bytes": 18586505
+     "sha256": "bba41a2f97216ffea8edede61d71534ea10d76a139062c3ead11c8df4c6496fd",
+     "bytes": 18586883
     },
     "dfp_cia_aberta_BPP_con_2024.csv": {
      "sha256": "f3c821194dc106bd49a98b1ae10b5138749dd8605d16e3742a52320d745555fb",
      "bytes": 21291665
     },
     "dfp_cia_aberta_BPP_ind_2024.csv": {
-     "sha256": "3a9ff36ed33eb3452934896f877a47028fd156ec8d71e7f4f069b43f984be601",
-     "bytes": 31734189
+     "sha256": "faf5065e186efdd58431a72240043fb0d17fa2e792d05db9338ef61b85f4505e",
+     "bytes": 31734885
     },
     "dfp_cia_aberta_DRE_con_2024.csv": {
      "sha256": "bc0e2004b5901dd5c28ca66c52f4f7bb2d4c734f3c9d0fcd7c779ff5959c1a28",
      "bytes": 6821623
     },
     "dfp_cia_aberta_DRE_ind_2024.csv": {
-     "sha256": "76ec35b7db06b917477fdecf650221a546a034df119e128b25ae7771233fbbad",
-     "bytes": 9603414
+     "sha256": "11f4a7b2b7786123c4219ab5ae9f9cfa889a97db222b88268a75f0c9e33dc990",
+     "bytes": 9603594
     },
     "dfp_cia_aberta_DVA_con_2024.csv": {
      "sha256": "a14e66a2ddd6ce4906fd37da25fa6947d84bc8ebea2bd907261b8b162070a75b",
      "bytes": 8543503
     },
     "dfp_cia_aberta_DVA_ind_2024.csv": {
-     "sha256": "2c522f97f9eb56d28abc87bce088d5d08f1055f68349c0961b3a077fb07937c6",
-     "bytes": 12470538
+     "sha256": "f5ee425b021586bb72529050782787e4d3d5cfb87041059dc02e40489a479bf7",
+     "bytes": 12470808
     }
    }
   },
@@ -701,45 +701,45 @@
    "fonte": "DFP",
    "ano": 2025,
    "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_2025.zip",
-   "sha256": "d0364bf186449b89b4f91ad4fb2947dcfc6403926cbbbfc80dbc2d45b544ff6b",
-   "bytes": 12898422,
-   "last_modified": "Sun, 22 Nov 2026 10:22:30 GMT",
+   "sha256": "d8624b54b2ab2f4963b3b3f3ddc8b159b4e5c9216d9788f711148c8570da31f8",
+   "bytes": 12941222,
+   "last_modified": "Sun, 06 Dec 2026 10:21:06 GMT",
    "membros": {
     "dfp_cia_aberta_2025.csv": {
-     "sha256": "ff55100434320a6a53b3c73c00ff52c51dc1ca4f72164b5ea4a4306735962849",
-     "bytes": 159886
+     "sha256": "a00d1a9461015483ae19dd788b3ac6c765a28ffd4de8ab3111a2d1140dffd1d0",
+     "bytes": 160301
     },
     "dfp_cia_aberta_BPA_con_2025.csv": {
-     "sha256": "4c85c4f5181183a461bc4b34a00c31cdbeafd178cab28e6c009c9bc983626821",
-     "bytes": 11819735
+     "sha256": "77b6c01ed86293497d40784571a2e0c2a20c8a0e1362432172b0597a3669943e",
+     "bytes": 11878209
     },
     "dfp_cia_aberta_BPA_ind_2025.csv": {
-     "sha256": "0e1692a914d920e4d2588a11c14966a4223e8e2ee5a61ed9b4bad2cb0d3503ab",
-     "bytes": 17703097
+     "sha256": "b00f2753d7750d82fefc23ae94008dc48b099b448cc0358f5c1d2e2a9dcd38bb",
+     "bytes": 17781928
     },
     "dfp_cia_aberta_BPP_con_2025.csv": {
-     "sha256": "5b7bd958e7b14db61c9f67760a2ef8b28befcd075a53400b7b87d1c6b76dbfab",
-     "bytes": 20504460
+     "sha256": "b34a27d2c6015c95612e0ecb529145f3b71d87a80b364a2792d0a5233fc67a5a",
+     "bytes": 20598796
     },
     "dfp_cia_aberta_BPP_ind_2025.csv": {
-     "sha256": "0ba94db399000a70e112e0c8c132ad1655d18ad326f0eb2839e4f339641eba01",
-     "bytes": 30228781
+     "sha256": "897ba570e4175eca81e5edccef384b140a4824ea4ef5e0a8d53721f8a8661507",
+     "bytes": 30363526
     },
     "dfp_cia_aberta_DRE_con_2025.csv": {
-     "sha256": "e091c693644b1d0a3094b819f6d3cf1c949d71c5dcd821debe76390a60fc3efc",
-     "bytes": 6537771
+     "sha256": "98ae8c8a6e3abb3820b4db2e4f06890f11e777651f868eefbe8bbdb74e567a30",
+     "bytes": 6565761
     },
     "dfp_cia_aberta_DRE_ind_2025.csv": {
-     "sha256": "6718eb4919cc66a9ecbed832ad0031a947bd0e6f03958bbfa466d7bc422bf674",
-     "bytes": 9123927
+     "sha256": "45fd13f537e60a62402cbeec93909f46a90d51f066b4ff7256692b6ca67458f5",
+     "bytes": 9161424
     },
     "dfp_cia_aberta_DVA_con_2025.csv": {
-     "sha256": "b651528b3b656d56b279365bda3f8b94ea7c0936c7644ed3e6103fafe2bd0432",
-     "bytes": 8240692
+     "sha256": "2d0312d574b6e8c8102a224d07474566f527b326ae0fc5d614e6221cb681e6ea",
+     "bytes": 8272070
     },
     "dfp_cia_aberta_DVA_ind_2025.csv": {
-     "sha256": "8ef2dcf395962173fa1dca0661c69ba1f3e2380b553dfb851f55adaaf95c78cf",
-     "bytes": 11877161
+     "sha256": "ee123b0871617ec7c4e981be3ec309a2449c7e827456fe74053772668c8694ea",
+     "bytes": 11924445
     }
    }
   },
@@ -747,9 +747,9 @@
    "fonte": "DFP",
    "ano": 2026,
    "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_2026.zip",
-   "sha256": "83fd5169daa0acc930c0a75cd49bdff1a615a66fec26d373be2be42862b6ae52",
+   "sha256": "d5a2905d4527f2b7c381501492be5788db3badd770efca3c7b1e4e01e079a0f6",
    "bytes": 243348,
-   "last_modified": "Sun, 22 Nov 2026 10:17:02 GMT",
+   "last_modified": "Sun, 06 Dec 2026 10:15:50 GMT",
    "membros": {
     "dfp_cia_aberta_2026.csv": {
      "sha256": "484b040e54ea3c8a9f85457a884e7c1598e02f986088532fb5c22c044d20edea",
@@ -1115,45 +1115,45 @@
    "fonte": "ITR",
    "ano": 2022,
    "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/ITR/DADOS/itr_cia_aberta_2022.zip",
-   "sha256": "7c6311c2a0a832e97e089843600cf4972b4ebe9a21efddc450705547f8c74f73",
-   "bytes": 32329024,
-   "last_modified": "Sun, 22 Nov 2026 11:57:36 GMT",
+   "sha256": "0a929545062110edd1e94e4e887a898626bba76efa25cafb41e80b128eef5743",
+   "bytes": 32329035,
+   "last_modified": "Sun, 06 Dec 2026 11:53:24 GMT",
    "membros": {
     "itr_cia_aberta_2022.csv": {
-     "sha256": "33090121e3bca629b76e2967ca3d4a542d38231381a39e6320bcc8ec24ea5630",
-     "bytes": 524663
+     "sha256": "8d3e4fc44b73884fddde60ebb2af80604334fdc81d480b3d3b5c0f031ed51c38",
+     "bytes": 524675
     },
     "itr_cia_aberta_BPA_con_2022.csv": {
      "sha256": "b2cba7e87925747729448dda44c97d185cecc90dc7aee063228b50cafc41d2c0",
      "bytes": 35880189
     },
     "itr_cia_aberta_BPA_ind_2022.csv": {
-     "sha256": "e61990df7327e5ee63d6de60ad1b393a4aaa2058b55f37d6e0e68d0e8c91854a",
-     "bytes": 56883028
+     "sha256": "a24089bca293f4d8fd295a754726cb13597ce9a559a6669de8916e20feaf1759",
+     "bytes": 56884144
     },
     "itr_cia_aberta_BPP_con_2022.csv": {
      "sha256": "ff1e15ec7728b1c21e4a9cfef21cb340833255c2dea4046412d45827fc37a3f4",
      "bytes": 62339085
     },
     "itr_cia_aberta_BPP_ind_2022.csv": {
-     "sha256": "ee0ff8fc305938690bfb14921bef18db88d5e31489c97d55bc43a7e671dc1ad9",
-     "bytes": 97402230
+     "sha256": "de1f8a15690a67050b202fc87e025866ff25aec8d2a5924f7c837816af10f3ed",
+     "bytes": 97404282
     },
     "itr_cia_aberta_DRE_con_2022.csv": {
      "sha256": "62d89a4ce86c200ebcb77e7e2444455bec3cc9ed189e722ff61f4d207d4f54ae",
      "bytes": 33582415
     },
     "itr_cia_aberta_DRE_ind_2022.csv": {
-     "sha256": "945c8a221fe83a68671a2a675691d48de0af95a71ea8cde69cc0cf81afafbe0d",
-     "bytes": 49581179
+     "sha256": "c2aeb7ea1886cf7e293a547728fc0896d3da2c7411f5fa56411354764bb3abb7",
+     "bytes": 49582019
     },
     "itr_cia_aberta_DVA_con_2022.csv": {
      "sha256": "af85802d52fd645824c96b2ffb21f97a18af65b37148b7e16033c838999007ac",
      "bytes": 24887441
     },
     "itr_cia_aberta_DVA_ind_2022.csv": {
-     "sha256": "5e3ffb18ac845686c951ce4202f4ee56061b83d029e42f008255d84ec1b1cb20",
-     "bytes": 38186199
+     "sha256": "35cc3035e27943413c09bab2f43ef11da64bb237efbaaa5ab7b35bff1cfcaa29",
+     "bytes": 38186961
     }
    }
   },
@@ -1161,45 +1161,45 @@
    "fonte": "ITR",
    "ano": 2023,
    "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/ITR/DADOS/itr_cia_aberta_2023.zip",
-   "sha256": "8edfee11a299f60cf9cf900f03ee4a0b263a3b64893c85d63cbc50a6665bb18b",
-   "bytes": 32355974,
-   "last_modified": "Sun, 22 Nov 2026 11:42:48 GMT",
+   "sha256": "796960808c11cee1741a2a881a139777f13ce53f71710706cf6c31f8cd4b6b8a",
+   "bytes": 32356026,
+   "last_modified": "Sun, 06 Dec 2026 11:37:59 GMT",
    "membros": {
     "itr_cia_aberta_2023.csv": {
-     "sha256": "f5ee0037adc8c2fe52c0d95aceb071c699b9924cd6ec274920f5970a7f34663c",
-     "bytes": 505746
+     "sha256": "1c244497a875aca38850a72a1bc4911a513c8831392afa58ad255688a1b11d5b",
+     "bytes": 505755
     },
     "itr_cia_aberta_BPA_con_2023.csv": {
      "sha256": "2902dd43df5249ce0cbf1a01740c72c3a46f929f68843978df3e3d9c05359822",
      "bytes": 36488652
     },
     "itr_cia_aberta_BPA_ind_2023.csv": {
-     "sha256": "cdfbe840dd7270076a410d694c59323b7e5c3913c9549678a796fd6948f339b2",
-     "bytes": 56147650
+     "sha256": "18d78763780ce8f6ec3e1cbd4bd77ff3db50825287b5e7e104d3403cd42b2d32",
+     "bytes": 56148766
     },
     "itr_cia_aberta_BPP_con_2023.csv": {
-     "sha256": "e8ac253d2e06a5a2430ba1ceffb9597a63725d1bc4a171cd84b2e701779c3a74",
+     "sha256": "cdda223cc24aca1917084e9dfaea285093d7824d87fb44c114a080e68e0042b5",
      "bytes": 63295111
     },
     "itr_cia_aberta_BPP_ind_2023.csv": {
-     "sha256": "b2801d0661f830d134d88bcefa683f67b50a4f32712fff707e3492ca78c4db37",
-     "bytes": 95974392
+     "sha256": "794ea54d09297e83ebde6a0f5f2f8701a4b3f35fb432ffcaa8cd7cbfbda3cf80",
+     "bytes": 95976444
     },
     "itr_cia_aberta_DRE_con_2023.csv": {
      "sha256": "03fdce9e433e5f6ff36321d2a52b678203bbf760678474ac37b63b39b179384c",
      "bytes": 33937957
     },
     "itr_cia_aberta_DRE_ind_2023.csv": {
-     "sha256": "ab3f94f0e1a75835eb5bf6f675b4d9c133c616862000dfca2cf54e0fa88d8f72",
-     "bytes": 49115423
+     "sha256": "7976b320814c9c7caeed1f5a6a05474c5078df73f0dbc9df9b90defeba7653ed",
+     "bytes": 49116263
     },
     "itr_cia_aberta_DVA_con_2023.csv": {
      "sha256": "ad601648b33661c96066392df73d6d05738a6ff1ba8bc506696871c1369cf79e",
      "bytes": 25176177
     },
     "itr_cia_aberta_DVA_ind_2023.csv": {
-     "sha256": "dc74f27d8ffadc71c967d88a79c63adbfc1ce8193d115448dd953db79338723b",
-     "bytes": 37489131
+     "sha256": "7ff4be88ddf633ec81464270d9ea61397d76f0e0df246ba76e60492338da4521",
+     "bytes": 37489905
     }
    }
   },
@@ -1207,45 +1207,45 @@
    "fonte": "ITR",
    "ano": 2024,
    "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/ITR/DADOS/itr_cia_aberta_2024.zip",
-   "sha256": "c2fb52cb213cf5fc09e75a47aec60fffe027e0e49ad630744861907842237189",
-   "bytes": 32725987,
-   "last_modified": "Sun, 22 Nov 2026 11:27:23 GMT",
+   "sha256": "49830b15019274f9b279a2e7b42c3e0e513df768f5766d2d15fcb908da811fd6",
+   "bytes": 32726052,
+   "last_modified": "Sun, 06 Dec 2026 11:21:57 GMT",
    "membros": {
     "itr_cia_aberta_2024.csv": {
-     "sha256": "0049059008caac217b291dd069484439ab16793f9dd26ef05716eba99647487e",
-     "bytes": 514035
+     "sha256": "c414052f9595ef0bf0e1a679789503aea224d352ff41daf58174bcb263ddbb67",
+     "bytes": 514044
     },
     "itr_cia_aberta_BPA_con_2024.csv": {
      "sha256": "593c55ffac95bb1d79a532c65374a84e9fedbde9eec46e7046fb2efdbd5bacde",
      "bytes": 37137042
     },
     "itr_cia_aberta_BPA_ind_2024.csv": {
-     "sha256": "408099503e4b5b0b62682541064357c3338ac305255e4d2e1760ffa087f18773",
-     "bytes": 56830986
+     "sha256": "a3ed5c8a9d12dbee3ae7d9b667e5248db2d06a4f666489b35238402d2eb5e784",
+     "bytes": 56832120
     },
     "itr_cia_aberta_BPP_con_2024.csv": {
-     "sha256": "9f5ce32a88f29f15ee9199d4a7b6cc9ae243f552387e1cd3751056e3aeb0b2ef",
+     "sha256": "9eaaea642aa671d30b56c411c40ec4ea7f1411797c0b843f27124796fdf8dec4",
      "bytes": 64510427
     },
     "itr_cia_aberta_BPP_ind_2024.csv": {
-     "sha256": "71b6ec367efb8e0e8a3c765e60aa18c88134d0ee082309e265b5589742cff03a",
-     "bytes": 97070407
+     "sha256": "35d333ed9bdc6f0f0d5d6a0c49da13d6f2bc9ad5c4d0037e5555ec0f7df538f6",
+     "bytes": 97072495
     },
     "itr_cia_aberta_DRE_con_2024.csv": {
      "sha256": "5bc2b7718b99d91abfb7f10a0c5ec80dfd39415c037b8f777c11da3e79cdb2e7",
      "bytes": 34199185
     },
     "itr_cia_aberta_DRE_ind_2024.csv": {
-     "sha256": "c014e5a9f61cc03f3179c8b2255d0caecd92ce7ca35a2cb229064b4c6012d070",
-     "bytes": 49212919
+     "sha256": "69a8a464c22441d5f8ea64dc58955df725e6a9813d00e7f9a45fa7c9d9a0e9c0",
+     "bytes": 49213759
     },
     "itr_cia_aberta_DVA_con_2024.csv": {
      "sha256": "7046b8e45e9c967894be7f5d9156ef090a1a02ea575069479993392f2368905c",
      "bytes": 25545406
     },
     "itr_cia_aberta_DVA_ind_2024.csv": {
-     "sha256": "ddc7a456aa5c88d9923766fa10b4bdbd26102d13c43a4cb223b69b2180f885a8",
-     "bytes": 37869496
+     "sha256": "1748e0ecdfb3d038344efa4d1b5921195660153bf42a9aaf479740ed260080a8",
+     "bytes": 37870282
     }
    }
   },
@@ -1253,45 +1253,45 @@
    "fonte": "ITR",
    "ano": 2025,
    "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/ITR/DADOS/itr_cia_aberta_2025.zip",
-   "sha256": "133fd24d15a60e19a4ada78499148370d561d8506a6daea851f292010f18a5b2",
-   "bytes": 31724828,
-   "last_modified": "Sun, 22 Nov 2026 11:11:34 GMT",
+   "sha256": "6df2922b90783a5e65314c3e48f3acde34564854f050ea7dd0433bffb0a99f1b",
+   "bytes": 31744356,
+   "last_modified": "Sun, 06 Dec 2026 11:05:49 GMT",
    "membros": {
     "itr_cia_aberta_2025.csv": {
-     "sha256": "d5c225c286a98f45641d61eadea3d659190ac2ec5cab933205d6e6860988ee69",
-     "bytes": 474967
+     "sha256": "c81088995da89d8a99fdbea7f07d1d7e13c1ab71c43bb82f42314dd52697d6fc",
+     "bytes": 475198
     },
     "itr_cia_aberta_BPA_con_2025.csv": {
-     "sha256": "75615faa04187ca92921e244b9cc0b63dde368fcd1be5b7f4c27224d585a3e67",
-     "bytes": 35735804
+     "sha256": "7efd339ec7b3c9a6b87d93ed625c2472286ceb50039c8bd1a300263ef9608ee3",
+     "bytes": 35766862
     },
     "itr_cia_aberta_BPA_ind_2025.csv": {
-     "sha256": "a7349c7211bccf58dd14da454ba67ba4ee665bf747f275be9200ad0b73c2395f",
-     "bytes": 54428063
+     "sha256": "b685fc2ba28f239d17d583f4377372ccfe97f9463671114b5edf9604fd8c01cc",
+     "bytes": 54456704
     },
     "itr_cia_aberta_BPP_con_2025.csv": {
-     "sha256": "70bd5199c6e413c8b4b23888009443a6a4b648226d70231fab9aba427651e287",
-     "bytes": 61947073
+     "sha256": "0c2d4f4d34373915dfe4b841b3934826afaf70fda20d950e2fe74914a48d233d",
+     "bytes": 62002984
     },
     "itr_cia_aberta_BPP_ind_2025.csv": {
-     "sha256": "11e9bca4edf862474a12662ce324dda4ff3464cf05c4a4bf286abb30f438d82d",
-     "bytes": 92924776
+     "sha256": "1186ef06c9f61c2b7fdbbcf6314712a4696e8a83f024744ba4e5a82ad6606f68",
+     "bytes": 92981252
     },
     "itr_cia_aberta_DRE_con_2025.csv": {
-     "sha256": "cf8158ea5c9af2a5243b8a1cc16f53e9ca6fe6f88de8e6b786fc5d4b8d3674f2",
-     "bytes": 32724202
+     "sha256": "0819cdbda24a6b334b0bd39d2ee10841fa4cfc967af7f7c6fcf48736106a4e15",
+     "bytes": 32752563
     },
     "itr_cia_aberta_DRE_ind_2025.csv": {
-     "sha256": "1f4aac8bd55e9cb9f257d95609ceb3d422bc82a0b5d71890fad67a227b20cb52",
-     "bytes": 47032213
+     "sha256": "0801f68949598aee71930a686662f02eb4cbdb3db52f4dacffde73b48924d87e",
+     "bytes": 47061087
     },
     "itr_cia_aberta_DVA_con_2025.csv": {
-     "sha256": "91f4e2f02d4ecc22d053a7a4276be90a9581a411173df085809afddbacd07903",
-     "bytes": 24486789
+     "sha256": "078c5053c204d7fd24363b52c86dc16554713dc517c0374f5410937988f5e87f",
+     "bytes": 24508362
     },
     "itr_cia_aberta_DVA_ind_2025.csv": {
-     "sha256": "42419355e34c69c880b4693fc37396c7a89b2331f60b61da70adc32e859e6cb1",
-     "bytes": 36229646
+     "sha256": "676349565621016a042e6f03c7ab41017009b49b35fa0d5ea4370a4a5a58f07f",
+     "bytes": 36250884
     }
    }
   },
@@ -1299,45 +1299,45 @@
    "fonte": "ITR",
    "ano": 2026,
    "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/ITR/DADOS/itr_cia_aberta_2026.zip",
-   "sha256": "bc09a9809f77bb66966d0ceff22dda1abde87e2f84bfdb668adc44146cf8da14",
-   "bytes": 29511192,
-   "last_modified": "Sun, 22 Nov 2026 10:56:43 GMT",
+   "sha256": "0722205f10db5bb9017ac844dcfb09ab1a3811f957ed62d678750f00807bd500",
+   "bytes": 29687048,
+   "last_modified": "Sun, 06 Dec 2026 10:50:53 GMT",
    "membros": {
     "itr_cia_aberta_2026.csv": {
-     "sha256": "93a722d6726531616b5e4acff64e5f5a8d936705234443754acb0372e02d3d11",
-     "bytes": 418137
+     "sha256": "f8a8c468952646b894a910116c53f3a977fae1055134d8c1d6a85df648762eb6",
+     "bytes": 421434
     },
     "itr_cia_aberta_BPA_con_2026.csv": {
-     "sha256": "c8f34163179ca3db133b05631c96464a8d9026f7d9c7b054d8b77943a656f40c",
-     "bytes": 33117542
+     "sha256": "1a258a86893880f03e0967af9aac6938f9b6aedefdb58003b87400ff6f8ac035",
+     "bytes": 33308018
     },
     "itr_cia_aberta_BPA_ind_2026.csv": {
-     "sha256": "3d0de22833e5562d4841264dbf58927349982595329968b3f3b3a4f56841e908",
-     "bytes": 50230075
+     "sha256": "de00272259398429f69250e7a51171db78c6ddfa5a7e6e29a45ef3dd1346772f",
+     "bytes": 50516509
     },
     "itr_cia_aberta_BPP_con_2026.csv": {
-     "sha256": "2a434c1c7234625cb163000b849d552e7e904886559061566c808a97e1a65dcb",
-     "bytes": 57563468
+     "sha256": "7220c15b2094881148e3d80d86d8629c88b616d01bbe7d84747d01141396e448",
+     "bytes": 57883475
     },
     "itr_cia_aberta_BPP_ind_2026.csv": {
-     "sha256": "89638fca6ed08ee532301a6af66828be8f08c20b635f0546ae1cd893fa0dd014",
-     "bytes": 85915519
+     "sha256": "394a8055f33d11a72201a50fde3ec3a04188846ab919febac34f082ec7f1f8b5",
+     "bytes": 86397365
     },
     "itr_cia_aberta_DRE_con_2026.csv": {
-     "sha256": "2872049e1587233c6b623d31d7c8fa926d57a4934268a21af0d7f7a69d856805",
-     "bytes": 30156530
+     "sha256": "afb9ce6fae2c2a81d929ef6ac082391b5d5a97a71b62cacc191b902261a50fbe",
+     "bytes": 30329428
     },
     "itr_cia_aberta_DRE_ind_2026.csv": {
-     "sha256": "0d5afa2ba661c10235b9aa90c61c7dd47ded54615d2ec6a00077bf44aff43d9f",
-     "bytes": 43463436
+     "sha256": "defcd44c53762261031435e90fed26bfbb90028ad3757a886b0867ed26107f7a",
+     "bytes": 43698402
     },
     "itr_cia_aberta_DVA_con_2026.csv": {
-     "sha256": "019327673c052fd85bc2d575bfc36f98e9da6c0317a90d11053dbb8993e5f387",
-     "bytes": 22648065
+     "sha256": "8f261bfe9e0dbf423f6cac77824b3de54d8f79929ccec982c8dcfa5587ad3ef1",
+     "bytes": 22778169
     },
     "itr_cia_aberta_DVA_ind_2026.csv": {
-     "sha256": "d251d43df09b926f87f07aa8bd91604641947af40360cd1d70d65d0da0596dd8",
-     "bytes": 33334258
+     "sha256": "bb62a4fa00055822a6f07b564b4afd20606bc3512b106836c4af1b11bf6049b1",
+     "bytes": 33517728
     }
    }
   }
@@ -1561,14 +1561,14 @@
   },
   "documentos": {
    "arquivo": "documentos.csv.gz",
-   "sha256": "9921bcba9e2594658a3b22bff1d64be20e9e3f49f04c9aee9f86e5f74a254c61",
-   "bytes": 192395,
+   "sha256": "5f8c64f96c29ba84522682596426b479f810c36f87fbcff2775d62f73eb91c8f",
+   "bytes": 192452,
    "linhas": 895
   },
   "cadastro": {
    "arquivo": "cadastro.csv.gz",
-   "sha256": "0a1a2f31f8f07d5a2c2355cdf71c0577c2918cac373846366842c99b6664c6ea",
-   "bytes": 8067,
+   "sha256": "4244694e5b0ced77c6482e076c7aacc1a199ba306a9c60beab595cb1a99d53f9",
+   "bytes": 8130,
    "linhas": 50
   }
  }
