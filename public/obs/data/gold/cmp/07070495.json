@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO EMPREENDEDORES - SICREDI EMPREENDEDORES PR",
  "sr": "S4",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P3",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 272729977.27,
    "202512": 302132772.03,
    "202603": 326572136.79,
-   "202606": 352468189.67
+   "202606": 352468189.67,
+   "202609": 377539562.92
   },
   "patrimonio_liquido": {
    "201503": 2440976.92,
@@ -150,7 +151,8 @@
    "202509": 24853580.37,
    "202512": 28668025.32,
    "202603": 30450238.04,
-   "202606": 32532859.79
+   "202606": 32532859.79,
+   "202609": 34990941.46
   },
   "carteira_credito": {
    "201503": 6624422.42,
@@ -198,7 +200,8 @@
    "202509": 113079411.0,
    "202512": 116263817.66,
    "202603": 117535892.25,
-   "202606": 128231976.96
+   "202606": 128231976.96,
+   "202609": 136063959.82
   },
   "carteira_pf": {
    "202503": 19382516.39,
@@ -264,7 +267,8 @@
    "202509": 216219366.25,
    "202512": 243356632.77,
    "202603": 264201118.39,
-   "202606": 286930437.82
+   "202606": 286930437.82,
+   "202609": 306413870.51
   },
   "lucro_liquido": {
    "201503": 242150.91,
@@ -312,7 +316,8 @@
    "202509": 1784926.46,
    "202512": 5630245.91,
    "202603": 1624510.06,
-   "202606": 3544145.02
+   "202606": 3544145.02,
+   "202609": 2428529.47
   },
   "indice_basileia": {
    "202503": 19.0223450846971,
@@ -423,7 +428,8 @@
    "202509": 7.1817679120169355,
    "202512": 19.639461899289266,
    "202603": 5.334966701626481,
-   "202606": 10.894046950921311
+   "202606": 10.894046950921311,
+   "202609": 6.940451924610777
   },
   "npl_pct": {
    "202503": 6.383542171909058,
@@ -498,7 +504,8 @@
    "202509": 41.462039535189234,
    "202512": 38.48103496977008,
    "202603": 35.99079009167909,
-   "202606": 36.38114891447588
+   "202606": 36.38114891447588,
+   "202609": 36.0396560211179
   },
   "atraso15_cartao_de_credito_pf": {
    "202503": 11.872457193823257,
@@ -573,5 +580,58 @@
    "202609": 1.1757642931213836
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "30723871",
+    "nome": "BANQI INSTITUICAO DE PAGAMENTO LTDA.",
+    "sr": "S5",
+    "ativo_brl": 375653447.17
+   },
+   {
+    "cod": "09343038",
+    "nome": "COOPERATIVA DE CRÉDITO SICREDI ALTO SERTÃO PARAIBANO - SICREDI ALTO SERTÃO PARAIBANO",
+    "sr": "S4",
+    "ativo_brl": 381980116.82
+   },
+   {
+    "cod": "07194313",
+    "nome": "COOPERATIVA DE CRÉDITO HORIZONTE - SICOOB HORIZONTE",
+    "sr": "S5",
+    "ativo_brl": 372683127.5
+   },
+   {
+    "cod": "50489148",
+    "nome": "MONTE BRAVO CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+    "sr": "S4",
+    "ativo_brl": 384191077.4
+   },
+   {
+    "cod": "09437293",
+    "nome": "BRINKS PAY INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 368233688.12
+   },
+   {
+    "cod": "13059145",
+    "nome": "EBURY BANCO DE CÂMBIO S.A.",
+    "sr": "S4",
+    "ativo_brl": 387722481.11
+   },
+   {
+    "cod": "18928397",
+    "nome": "ADIQPLUS INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": "S3",
+    "ativo_brl": 367094702.88
+   },
+   {
+    "cod": "47965438",
+    "nome": "EQI INVESTIMENTOS CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+    "sr": "S4",
+    "ativo_brl": 388927823.61
+   }
+  ]
+ }
 }

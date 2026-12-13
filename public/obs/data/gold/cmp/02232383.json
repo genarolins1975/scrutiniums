@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DA REGIÃO DO CIRCUITO CAMPOS DAS VERTENTES LTDA - SICOOB COPERMEC",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P4",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 1987398118.11,
    "202512": 2132894576.16,
    "202603": 2184283253.07,
-   "202606": 2341529341.23
+   "202606": 2341529341.23,
+   "202609": 2460802521.26
   },
   "patrimonio_liquido": {
    "201503": 33550485.69,
@@ -150,7 +151,8 @@
    "202509": 270840414.63,
    "202512": 296084256.67,
    "202603": 308304089.7,
-   "202606": 314411066.38
+   "202606": 314411066.38,
+   "202609": 334894327.28
   },
   "carteira_credito": {
    "201503": 70949801.29,
@@ -198,7 +200,8 @@
    "202509": 844308608.01,
    "202512": 944209925.75,
    "202603": 1016152351.43,
-   "202606": 1060265509.24
+   "202606": 1060265509.24,
+   "202609": 1137868640.55
   },
   "carteira_pf": {
    "202503": 166939169.41,
@@ -264,7 +267,8 @@
    "202509": 1623546743.81,
    "202512": 1746021002.71,
    "202603": 1777950679.09,
-   "202606": 1931440352.53
+   "202606": 1931440352.53,
+   "202609": 2011973927.71
   },
   "lucro_liquido": {
    "201503": 1188744.09,
@@ -312,7 +316,8 @@
    "202509": 7403311.90000001,
    "202512": 24460983.28,
    "202603": 15468442.95,
-   "202606": 28646873.11
+   "202606": 28646873.11,
+   "202609": 26180168.52
   },
   "indice_basileia": {
    "202503": 27.282458628267097,
@@ -396,7 +401,8 @@
    "202509": 2.733459077779736,
    "202512": 8.26149406088245,
    "202603": 5.017268166974952,
-   "202606": 9.111280159387626
+   "202606": 9.111280159387626,
+   "202609": 7.817441618863602
   },
   "npl_pct": {
    "202503": 6.46556932958215,
@@ -471,7 +477,8 @@
    "202509": 42.48311399292915,
    "202512": 44.268944949446464,
    "202603": 46.521088782867444,
-   "202606": 45.28089785469206
+   "202606": 45.28089785469206,
+   "202609": 46.23973808216756
   },
   "atraso15_consignado_pf": {
    "202503": 0.2512941062126226,
@@ -555,5 +562,58 @@
    "202609": 0.0
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "02335109",
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DA ZONA DA MATA LTDA   SICOOB COOPEMATA",
+    "sr": "S5",
+    "ativo_brl": 2450642200.06
+   },
+   {
+    "cod": "21018182",
+    "nome": "EBANX INSTITUICAO DE PAGAMENTOS LTDA.",
+    "sr": null,
+    "ativo_brl": 2442712389.36
+   },
+   {
+    "cod": "00106180",
+    "nome": "CENTRAL DAS COOPERATIVAS DE CRÉDITO DOS ESTADOS DE MATO GROSSO, MATO GROSSO DO SUL E DO MUNICÍPIO DE CACOAL/RO - SICOOB CENTRAL RONDON",
+    "sr": "S4",
+    "ativo_brl": 2442321904.13
+   },
+   {
+    "cod": "05392810",
+    "nome": "COOPERATIVA DE CRÉDITO DA REGIÃO MERIDIONAL DO BRASIL - SICOOB UNICOOB MERIDIONAL",
+    "sr": "S5",
+    "ativo_brl": 2490410494.99
+   },
+   {
+    "cod": "01039011",
+    "nome": "COOPERATIVA DE CRÉDITO UNICRED DESBRAVADORA LTDA - UNICRED DESBRAVADORA",
+    "sr": "S5",
+    "ativo_brl": 2499895138.51
+   },
+   {
+    "cod": "70038237",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DO RIO GRANDE DO NORTE - SICREDI RIO GRANDE DO NORTE",
+    "sr": "S4",
+    "ativo_brl": 2642092031.19
+   },
+   {
+    "cod": "80230774",
+    "nome": "COOPERATIVA CENTRAL DE CRÉDITO, POUPANÇA E INVESTIMENTO DOS ESTADOS DO PARANÁ, SÃO PAULO E RIO DE JANEIRO - CENTRAL SICREDI PR/SP/RJ",
+    "sr": "S4",
+    "ativo_brl": 2222366394.83
+   },
+   {
+    "cod": "04463602",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DA REGIÃO CENTRO OESTE PAULISTA - SICREDI CENTRO OESTE PAULISTA",
+    "sr": "S4",
+    "ativo_brl": 2743534389.36
+   }
+  ]
+ }
 }

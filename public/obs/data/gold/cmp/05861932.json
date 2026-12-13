@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO MÚTUO DOS ADVOGADOS DE SANTA CATARINA",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P3",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 843626497.83,
    "202512": 862874271.73,
    "202603": 918441782.04,
-   "202606": 981826294.49
+   "202606": 981826294.49,
+   "202609": 1033568469.59
   },
   "patrimonio_liquido": {
    "201503": 13224495.42,
@@ -150,7 +151,8 @@
    "202509": 116283714.99,
    "202512": 121915993.93,
    "202603": 121188532.91,
-   "202606": 125210929.24
+   "202606": 125210929.24,
+   "202609": 132379870.71
   },
   "carteira_credito": {
    "201503": 46639698.86,
@@ -198,7 +200,8 @@
    "202509": 248863818.79,
    "202512": 270974811.49,
    "202603": 277598140.95,
-   "202606": 295790033.02
+   "202606": 295790033.02,
+   "202609": 321939024.13
   },
   "carteira_pf": {
    "202503": 189354041.9,
@@ -264,7 +267,8 @@
    "202509": 715158374.05,
    "202512": 726701617.82,
    "202603": 783749929.33,
-   "202606": 839093925.9
+   "202606": 839093925.9,
+   "202609": 884455679.61
   },
   "lucro_liquido": {
    "201503": 522108.72,
@@ -312,7 +316,8 @@
    "202509": 5306013.84999999,
    "202512": 11554526.12,
    "202603": 5077537.53,
-   "202606": 10140642.03
+   "202606": 10140642.03,
+   "202609": 6982359.96
   },
   "indice_basileia": {
    "202503": 29.685859879307703,
@@ -396,7 +401,8 @@
    "202509": 4.562989624519899,
    "202512": 9.477448977395216,
    "202603": 4.189783808812015,
-   "202606": 8.098847354261517
+   "202606": 8.098847354261517,
+   "202609": 5.2744876713892666
   },
   "npl_pct": {
    "202503": 5.26414371529438,
@@ -471,7 +477,8 @@
    "202509": 29.499289013578228,
    "202512": 31.40374216358488,
    "202603": 30.22490335026048,
-   "202606": 30.12651368984217
+   "202606": 30.12651368984217,
+   "202609": 31.148301598026496
   },
   "atraso15_consignado_pf": {
    "202503": 0.0634586844639774,
@@ -537,5 +544,58 @@
    "202609": 0.17972119625525435
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "02447120",
+    "nome": "COOPERATIVA DE CRÉDITO SICOOB EXTREMO SUL LTDA.",
+    "sr": "S5",
+    "ativo_brl": 1033405721.75
+   },
+   {
+    "cod": "22121209",
+    "nome": "STRIPE BRASIL SOLUCOES DE PAGAMENTO INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 1012827617.08
+   },
+   {
+    "cod": "71238232",
+    "nome": "COOPERATIVA DE CRÉDITO DO CENTRO SUL MINEIRO LTDA. - SICOOB CENTRO SUL MINEIRO",
+    "sr": "S5",
+    "ativo_brl": 991144534.59
+   },
+   {
+    "cod": "41669227",
+    "nome": "COOPERATIVA DE CRÉDITO DE PRODUTORES RURAIS E DE LIVRE ADMISSÃO DO TRIÂNGULO LTDA    SICOOB CREDITRIL",
+    "sr": "S5",
+    "ativo_brl": 1082127234.1
+   },
+   {
+    "cod": "38588174",
+    "nome": "COOPERATIVA DE CRÉDITO CREDICOPE LTDA. - SICOOB CREDICOPE",
+    "sr": "S5",
+    "ativo_brl": 1098266066.97
+   },
+   {
+    "cod": "34270520",
+    "nome": "BANCO IBM S.A.",
+    "sr": "S4",
+    "ativo_brl": 971960243.29
+   },
+   {
+    "cod": "70241658",
+    "nome": "SICREDI RECIFE - COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO SICREDI RECIFE",
+    "sr": "S4",
+    "ativo_brl": 1109860385.0
+   },
+   {
+    "cod": "26178111",
+    "nome": "COOPERATIVA DE CRÉDITO UNIÃO CENTRO OESTE LTDA. - SICOOB UNIÃO CENTRO OESTE",
+    "sr": "S5",
+    "ativo_brl": 958742975.78
+   }
+  ]
+ }
 }

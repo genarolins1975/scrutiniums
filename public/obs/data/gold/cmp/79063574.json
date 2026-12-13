@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO NORTE SUL - SICREDI NORTE SUL",
  "sr": "S4",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P4",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 2753210235.68,
    "202512": 2842628992.5,
    "202603": 2911785708.5,
-   "202606": 2993490093.15
+   "202606": 2993490093.15,
+   "202609": 3061938309.85
   },
   "patrimonio_liquido": {
    "201503": 43508826.07,
@@ -150,7 +151,8 @@
    "202509": 263044441.35,
    "202512": 284175895.94,
    "202603": 284475049.06,
-   "202606": 301187507.39
+   "202606": 301187507.39,
+   "202609": 308500070.98
   },
   "carteira_credito": {
    "201503": 192878501.07,
@@ -198,7 +200,8 @@
    "202509": 1599500786.88,
    "202512": 1640816123.43,
    "202603": 1667871786.61,
-   "202606": 1648007714.45
+   "202606": 1648007714.45,
+   "202609": 1676079939.65
   },
   "carteira_pf": {
    "202503": 1028974254.48,
@@ -264,7 +267,8 @@
    "202509": 1445935361.46,
    "202512": 1489151360.12,
    "202603": 1590881990.29,
-   "202606": 1735557366.05
+   "202606": 1735557366.05,
+   "202609": 1843349811.36
   },
   "lucro_liquido": {
    "201503": 2054695.1,
@@ -312,7 +316,8 @@
    "202509": 8775715.92000001,
    "202512": 29842199.8,
    "202603": -107093.910000043,
-   "202606": 15024900.83
+   "202606": 15024900.83,
+   "202609": 7571346.20999998
   },
   "indice_basileia": {
    "202503": 18.6832312206779,
@@ -423,7 +428,8 @@
    "202509": 3.3362103661879985,
    "202512": 10.501312822921754,
    "202603": -0.03764615222105307,
-   "202606": 4.988553795010044
+   "202606": 4.988553795010044,
+   "202609": 2.454244560122266
   },
   "npl_pct": {
    "202503": 2.879983842388577,
@@ -498,7 +504,8 @@
    "202509": 58.095846301579236,
    "202512": 57.72178246824098,
    "202603": 57.28003203467883,
-   "202606": 55.053053899230676
+   "202606": 55.053053899230676,
+   "202609": 54.739180546459444
   },
   "atraso15_cartao_de_credito_pf": {
    "202503": 6.498473244918299,
@@ -589,5 +596,58 @@
    "202609": 0.0
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "81192106",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO NOSSA TERRA - SICREDI NOSSA TERRA PR/SP",
+    "sr": "S4",
+    "ativo_brl": 3073280734.51
+   },
+   {
+    "cod": "87900411",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO SEMENTES DO SUL - SICREDI SEMENTES DO SUL",
+    "sr": "S4",
+    "ativo_brl": 3034352177.09
+   },
+   {
+    "cod": "87510475",
+    "nome": "COOPERATIVA DE CRÉDITO ROTA DAS TERRAS - SICREDI ROTA DAS TERRAS RS/MG",
+    "sr": "S4",
+    "ativo_brl": 3092953764.66
+   },
+   {
+    "cod": "95424891",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DO VALE DO RIO PARDO - SICREDI VALE DO RIO PARDO RS",
+    "sr": "S4",
+    "ativo_brl": 3095901745.75
+   },
+   {
+    "cod": "26178533",
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DO PONTAL DO TRIANGULO LTDA - SICOOB CREDIPONTAL",
+    "sr": "S5",
+    "ativo_brl": 3027984801.57
+   },
+   {
+    "cod": "14796606",
+    "nome": "ADYEN DO BRASIL INSTITUICAO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 3127984576.82
+   },
+   {
+    "cod": "87437687",
+    "nome": "COOPERATIVA CENTRAL DE CRÉDITO, POUPANÇA E INVESTIMENTO DO SUL E SUDESTE - CENTRAL SICREDI SUL/SUDESTE",
+    "sr": "S4",
+    "ativo_brl": 3157262525.36
+   },
+   {
+    "cod": "85291086",
+    "nome": "COOPERATIVA DE CRÉDITO LITORÂNEA",
+    "sr": "S5",
+    "ativo_brl": 2955025735.41
+   }
+  ]
+ }
 }

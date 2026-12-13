@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS FUNCIONÁRIOS DA BOMBRIL",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P1",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 11885889.58,
    "202512": 12257890.64,
    "202603": 11587348.7,
-   "202606": 11948341.81
+   "202606": 11948341.81,
+   "202609": 12383668.48
   },
   "patrimonio_liquido": {
    "201503": 8382816.27,
@@ -150,7 +151,8 @@
    "202509": 10836588.67,
    "202512": 10168846.92,
    "202603": 10643106.85,
-   "202606": 11063035.63
+   "202606": 11063035.63,
+   "202609": 11514950.15
   },
   "carteira_credito": {
    "201503": 7568696.92,
@@ -198,7 +200,8 @@
    "202509": 9225866.44,
    "202512": 9662160.98,
    "202603": 10422500.51,
-   "202606": 10616978.15
+   "202606": 10616978.15,
+   "202609": 10718850.78
   },
   "carteira_pf": {
    "202503": 9478091.14,
@@ -255,7 +258,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "lucro_liquido": {
    "201503": 210785.3,
@@ -303,7 +307,8 @@
    "202509": 273882.21,
    "202512": 553660.05,
    "202603": 230358.26,
-   "202606": 524006.09
+   "202606": 524006.09,
+   "202609": 406136.29
   },
   "indice_basileia": {
    "202503": 111.389597965904,
@@ -387,7 +392,8 @@
    "202509": 2.5273840166898207,
    "202512": 5.444668941874483,
    "202603": 2.164389245044552,
-   "202606": 4.736548877950238
+   "202606": 4.736548877950238,
+   "202609": 3.5270347219002067
   },
   "npl_pct": {
    "202503": 0.37691745597626736,
@@ -462,7 +468,8 @@
    "202509": 77.62032768270089,
    "202512": 78.82401029480877,
    "202603": 89.9472414254695,
-   "202606": 88.85733534266878
+   "202606": 88.85733534266878,
+   "202609": 86.55634473186413
   },
   "atraso15_consignado_pf": {
    "202503": 0.0720313233333817,
@@ -483,5 +490,58 @@
    "202609": 26.754443390618814
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "50032584",
+    "nome": "LOAN BRASIL SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 12678829.71
+   },
+   {
+    "cod": "38593706",
+    "nome": "MULTICRED SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 12053859.78
+   },
+   {
+    "cod": "33851064",
+    "nome": "DILLON S/A DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS",
+    "sr": "S4",
+    "ativo_brl": 12788226.38
+   },
+   {
+    "cod": "40353377",
+    "nome": "FOURTRADE CORRETORA DE CÂMBIO LTDA.",
+    "sr": "S4",
+    "ativo_brl": 12810555.03
+   },
+   {
+    "cod": "89960090",
+    "nome": "RB INVESTIMENTOS DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LIMITADA",
+    "sr": "S4",
+    "ativo_brl": 11915425.56
+   },
+   {
+    "cod": "49555647",
+    "nome": "QUADRA SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 11895862.45
+   },
+   {
+    "cod": "45548763",
+    "nome": "INSTITUIÇÃO DE PAGAMENTOS MAPS LTDA.",
+    "sr": null,
+    "ativo_brl": 12913597.44
+   },
+   {
+    "cod": "34265629",
+    "nome": "INTERCAM CORRETORA DE CÂMBIO LTDA.",
+    "sr": "S4",
+    "ativo_brl": 11864026.8
+   }
+  ]
+ }
 }

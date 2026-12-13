@@ -3,7 +3,7 @@
  "nome": "CENTRAL DAS COOPERATIVAS DE CREDITO UNICOOB - SICOOB CENTRAL UNICOOB",
  "sr": "S4",
  "tcb": "B3C",
- "porte_quartil": null,
+ "porte_quartil": "P4",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 5952442729.27,
    "202512": 6708972632.23,
    "202603": 7354352549.76,
-   "202606": 9673654997.2
+   "202606": 9673654997.2,
+   "202609": 10329206447.01
   },
   "patrimonio_liquido": {
    "201503": 94881006.7,
@@ -150,7 +151,8 @@
    "202509": 401209278.18,
    "202512": 422209073.85,
    "202603": 458974989.82,
-   "202606": 502903179.48
+   "202606": 502903179.48,
+   "202609": 630482949.3
   },
   "carteira_credito": {
    "201503": 24604297.48,
@@ -198,7 +200,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "carteira_pj": {
    "202503": 1498.69,
@@ -250,7 +253,8 @@
    "202509": 6949619.18,
    "202512": 6686319.32,
    "202603": 12515820.68,
-   "202606": 12357522.0
+   "202606": 12357522.0,
+   "202609": 41991443.23
   },
   "lucro_liquido": {
    "201503": 1406290.48999999,
@@ -298,7 +302,8 @@
    "202509": 17544298.81,
    "202512": 36140396.94,
    "202603": 20670219.03,
-   "202606": 41528226.0699999
+   "202606": 41528226.0699999,
+   "202609": 26153185.2700001
   },
   "indice_basileia": {
    "202503": 15.8386540759719,
@@ -404,7 +409,8 @@
    "202509": 4.372854708043133,
    "202512": 8.559834257100723,
    "202603": 4.5035610846914365,
-   "202606": 8.25769805490988
+   "202606": 8.25769805490988,
+   "202609": 4.14811935818993
   },
   "cart_ativo_pct": {
    "201503": 2.406223572505717,
@@ -452,11 +458,65 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "atraso15_capital_de_giro_pj": {
    "202506": 0.0
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "37395399",
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO CENTRO BRASILEIRA LTDA.",
+    "sr": "S5",
+    "ativo_brl": 10384428000.03
+   },
+   {
+    "cod": "32995755",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DO SUDOESTE MT/PA - SICREDI SUDOESTE MT/PA",
+    "sr": "S4",
+    "ativo_brl": 10388989981.25
+   },
+   {
+    "cod": "26408161",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DO CENTRO SUL DO MATO GROSSO DO SUL E BAHIA - SICREDI CENTRO-SUL MS/BA",
+    "sr": "S4",
+    "ativo_brl": 10428549374.47
+   },
+   {
+    "cod": "42898825",
+    "nome": "SICOOB CREDICOM - COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS MEDICOS E PROFISSIONAIS DA AREA DE SAUDE DO BRASIL LTDA.",
+    "sr": "S5",
+    "ativo_brl": 10693770022.73
+   },
+   {
+    "cod": "00655522",
+    "nome": "ASSOCIACAO DE POUPANCA E EMPRESTIMO - POUPEX",
+    "sr": "S3",
+    "ativo_brl": 10817452603.08
+   },
+   {
+    "cod": "60518222",
+    "nome": "BANCO SUMITOMO MITSUI BRASILEIRO S.A.",
+    "sr": "S3",
+    "ativo_brl": 9853556508.67
+   },
+   {
+    "cod": "33416108",
+    "nome": "COOPERATIVA CENTRAL DE CRÉDITO DE GOIÁS, DISTRITO FEDERAL E TOCANTINS LTDA. - SICOOB NOVA CENTRAL",
+    "sr": "S4",
+    "ativo_brl": 9803669479.72
+   },
+   {
+    "cod": "24654881",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO UNIÃO DOS ESTADOS DE MATO GROSSO DO SUL, TOCANTINS E OESTE DA BAHIA - SICREDI UNIÃO MS/TO",
+    "sr": "S4",
+    "ativo_brl": 9777738895.3
+   }
+  ]
+ }
 }

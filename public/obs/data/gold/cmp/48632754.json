@@ -3,7 +3,7 @@
  "nome": "VIA CAPITAL - SOCIEDADE DE CRÉDITO DIRETO S/A",
  "sr": "S5",
  "tcb": "N1",
- "porte_quartil": null,
+ "porte_quartil": "P2",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -67,7 +67,8 @@
    "202509": 21365321.51,
    "202512": 30559855.41,
    "202603": 95897609.27,
-   "202606": 111955936.26
+   "202606": 111955936.26,
+   "202609": 107980405.6
   },
   "patrimonio_liquido": {
    "202312": 1388477.44,
@@ -80,7 +81,8 @@
    "202509": 12543207.65,
    "202512": 13310103.06,
    "202603": 65713723.46,
-   "202606": 80155272.62
+   "202606": 80155272.62,
+   "202609": 65090668.95
   },
   "carteira_credito": {
    "202312": 0.0,
@@ -93,7 +95,8 @@
    "202509": 1106031.41,
    "202512": 4465441.91,
    "202603": 23762609.7,
-   "202606": 25443347.96
+   "202606": 25443347.96,
+   "202609": 34680119.44
   },
   "carteira_pf": {
    "202503": 1356515.07,
@@ -115,7 +118,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "lucro_liquido": {
    "202312": -37888.1,
@@ -128,7 +132,8 @@
    "202509": 369200.740000005,
    "202512": 1136096.14999999,
    "202603": 2403620.39999999,
-   "202606": 16758013.08
+   "202606": 16758013.08,
+   "202609": 5465512.26000001
   },
   "indice_basileia": {
    "202503": 40.1158736151996,
@@ -168,7 +173,8 @@
    "202509": 2.9434316189448158,
    "202512": 8.535592435901016,
    "202603": 3.6577145129556934,
-   "202606": 20.906937912177483
+   "202606": 20.906937912177483,
+   "202609": 8.396767690616905
   },
   "cart_ativo_pct": {
    "202312": 0.0,
@@ -181,7 +187,8 @@
    "202509": 5.176759963487204,
    "202512": 14.612117269831023,
    "202603": 24.779147135040983,
-   "202606": 22.726216054244624
+   "202606": 22.726216054244624,
+   "202609": 32.11704868795196
   },
   "atraso15_consignado_pf": {
    "202512": 0.0
@@ -196,5 +203,58 @@
    "202509": 0.0
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "19962468",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DA ADVOCACIA E SERVENTUÁRIOS DO PODER JUDICIÁRIO NO ESTADO DO RIO GRANDE DO SUL - SICREDI COOABCRED RS",
+    "sr": "S4",
+    "ativo_brl": 108328474.98
+   },
+   {
+    "cod": "31591399",
+    "nome": "BB ADMINISTRADORA DE CARTOES DE CREDITO S A",
+    "sr": "S1",
+    "ativo_brl": 108697772.71
+   },
+   {
+    "cod": "40710595",
+    "nome": "NG CASH INSTITUIÇÃO DE PAGAMENTO LTDA.",
+    "sr": "S5",
+    "ativo_brl": 106575911.48
+   },
+   {
+    "cod": "37511258",
+    "nome": "INOVANTI INSTITUIÇÃO DE PAGAMENTO S.A.",
+    "sr": null,
+    "ativo_brl": 105883379.85
+   },
+   {
+    "cod": "10789035",
+    "nome": "FACILITA INSTITUICAO DE PAGAMENTO S/A",
+    "sr": null,
+    "ativo_brl": 105591123.67
+   },
+   {
+    "cod": "37753531",
+    "nome": "PAGSMILE INSTITUIÇÃO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 110493543.18
+   },
+   {
+    "cod": "30765018",
+    "nome": "GALAX PAY INSTITUIÇÃO DE PAGAMENTO S.A.",
+    "sr": null,
+    "ativo_brl": 105455225.77
+   },
+   {
+    "cod": "62562012",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS FUNCIONÁRIOS DA  NESTLÉ - NESCRED",
+    "sr": "S5",
+    "ativo_brl": 105448282.71
+   }
+  ]
+ }
 }

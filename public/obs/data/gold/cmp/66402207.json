@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO SAROM",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P4",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 1609666083.37,
    "202512": 1664933118.0,
    "202603": 1712122214.19,
-   "202606": 1829415289.27
+   "202606": 1829415289.27,
+   "202609": 1943211677.64
   },
   "patrimonio_liquido": {
    "201503": 30812533.68,
@@ -150,7 +151,8 @@
    "202509": 175157921.28,
    "202512": 190270724.62,
    "202603": 192886503.54,
-   "202606": 198029909.31
+   "202606": 198029909.31,
+   "202609": 204890236.88
   },
   "carteira_credito": {
    "201503": 119123048.5,
@@ -198,7 +200,8 @@
    "202509": 711068918.45,
    "202512": 758694406.89,
    "202603": 802978668.79,
-   "202606": 815623949.01
+   "202606": 815623949.01,
+   "202609": 816141188.02
   },
   "carteira_pf": {
    "202503": 401674011.68,
@@ -264,7 +267,8 @@
    "202509": 1165524021.48,
    "202512": 1195607050.15,
    "202603": 1229276394.19,
-   "202606": 1343043160.3
+   "202606": 1343043160.3,
+   "202609": 1460632474.21
   },
   "lucro_liquido": {
    "201503": -262772.79,
@@ -312,7 +316,8 @@
    "202509": 6807372.89,
    "202512": 13272412.41,
    "202603": 1533765.90000001,
-   "202606": 6548363.04
+   "202606": 6548363.04,
+   "202609": 6583792.53
   },
   "indice_basileia": {
    "202503": 20.060166068475798,
@@ -396,7 +401,8 @@
    "202509": 3.8864202316708374,
    "202512": 6.97554100164755,
    "202603": 0.7951649658483981,
-   "202606": 3.306754551782913
+   "202606": 3.306754551782913,
+   "202609": 3.2133266231987387
   },
   "npl_pct": {
    "202503": 3.485192930521224,
@@ -471,7 +477,8 @@
    "202509": 44.17493328562312,
    "202512": 45.569062125533385,
    "202603": 46.899611612707616,
-   "202606": 44.583859870082435
+   "202606": 44.583859870082435,
+   "202609": 41.99960289509945
   },
   "atraso15_consignado_pf": {
    "202503": 0.4246183080800483,
@@ -549,5 +556,58 @@
    "202609": 0.0
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "09274232",
+    "nome": "STATE STREET BRASIL S.A. - BANCO COMERCIAL",
+    "sr": "S4",
+    "ativo_brl": 1924206268.15
+   },
+   {
+    "cod": "04836002",
+    "nome": "LEASEPLAN ARRENDAMENTO MERCANTIL S.A.",
+    "sr": "S4",
+    "ativo_brl": 1904904416.64
+   },
+   {
+    "cod": "65229254",
+    "nome": "COOPERATIVA DE CRÉDITO COOPACREDI LTDA. - SICOOB COOPACREDI",
+    "sr": "S5",
+    "ativo_brl": 1898903582.72
+   },
+   {
+    "cod": "67096909",
+    "nome": "COOPERATIVA DE CRÉDITO CREDICOCAPEC",
+    "sr": "S4",
+    "ativo_brl": 1887364862.48
+   },
+   {
+    "cod": "07599206",
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DA REGIÃO METROPOLITANA DE GOIÂNIA LTDA.",
+    "sr": "S5",
+    "ativo_brl": 2023211036.1
+   },
+   {
+    "cod": "07026923",
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO SICOOB ARENITO PARANÁ / SÃO PAULO",
+    "sr": "S5",
+    "ativo_brl": 2040343445.09
+   },
+   {
+    "cod": "08044854",
+    "nome": "COOPERATIVA DE CRÉDITO E INVESTIMENTO SICOOB CENTRO - SICOOB CENTRO",
+    "sr": "S5",
+    "ativo_brl": 1844656763.5
+   },
+   {
+    "cod": "60114865",
+    "nome": "AFINZ INSTITUIÇÃO DE PAGAMENTO S.A.",
+    "sr": "S4",
+    "ativo_brl": 1842518336.16
+   }
+  ]
+ }
 }

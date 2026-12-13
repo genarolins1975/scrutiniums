@@ -3,7 +3,7 @@
  "nome": "GREENCRED - COOPERATIVA DE CREDITO",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P2",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 134174003.86,
    "202512": 131483314.25,
    "202603": 139834512.74,
-   "202606": 149239619.6
+   "202606": 149239619.6,
+   "202609": 150886290.63
   },
   "patrimonio_liquido": {
    "201503": 18757773.08,
@@ -150,7 +151,8 @@
    "202509": 28954521.79,
    "202512": 29641637.62,
    "202603": 29438920.46,
-   "202606": 28985441.59
+   "202606": 28985441.59,
+   "202609": 28255115.81
   },
   "carteira_credito": {
    "201503": 20170994.41,
@@ -198,7 +200,8 @@
    "202509": 43915278.41,
    "202512": 42229883.27,
    "202603": 43782892.94,
-   "202606": 57421605.1
+   "202606": 57421605.1,
+   "202609": 55234934.93
   },
   "carteira_pf": {
    "202503": 22048994.96,
@@ -264,7 +267,8 @@
    "202509": 101487763.66,
    "202512": 99023178.87,
    "202603": 107291028.92,
-   "202606": 116464271.41
+   "202606": 116464271.41,
+   "202609": 118511307.98
   },
   "lucro_liquido": {
    "201503": 576942.39,
@@ -312,7 +316,8 @@
    "202509": 710756.97,
    "202512": 2093249.96,
    "202603": 697121.430000001,
-   "202606": 200655.52
+   "202606": 200655.52,
+   "202609": -380753.550000001
   },
   "indice_basileia": {
    "202503": 26.3704177944731,
@@ -396,7 +401,8 @@
    "202509": 2.4547356546067136,
    "202512": 7.061856658647053,
    "202603": 2.3680264734816334,
-   "202606": 0.692263112076327
+   "202606": 0.692263112076327,
+   "202609": -1.3475561472136859
   },
   "npl_pct": {
    "202503": 15.050709638790346,
@@ -471,7 +477,8 @@
    "202509": 32.73009461342611,
    "202512": 32.11805506340133,
    "202603": 31.310505598433565,
-   "202606": 38.476113282722416
+   "202606": 38.476113282722416,
+   "202609": 36.60699371651059
   },
   "atraso15_cartao_de_credito_pf": {
    "202503": 100.0,
@@ -514,5 +521,58 @@
    "202512": 100.0
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "28650236",
+    "nome": "GALAPAGOS CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+    "sr": "S4",
+    "ativo_brl": 147823557.74
+   },
+   {
+    "cod": "25238191",
+    "nome": "BELLUNO INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 145671135.67
+   },
+   {
+    "cod": "27126513",
+    "nome": "ATLAS BRASIL INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 144781199.77
+   },
+   {
+    "cod": "47377613",
+    "nome": "SOLVER INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 144638671.51
+   },
+   {
+    "cod": "17819084",
+    "nome": "PAGCERTO INSTITUICAO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 143907628.93
+   },
+   {
+    "cod": "43394419",
+    "nome": "GOOGLE PAY BRASIL INSTITUICAO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 141219650.99
+   },
+   {
+    "cod": "34471744",
+    "nome": "PAGME INSTITUIÇÃO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 140895711.42
+   },
+   {
+    "cod": "34006497",
+    "nome": "ASTRO INSTITUICAO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 140843808.96
+   }
+  ]
+ }
 }

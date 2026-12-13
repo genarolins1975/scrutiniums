@@ -3,7 +3,7 @@
  "nome": "UZZIPAY INSTITUIÇÃO DE PAGAMENTO S.A.",
  "sr": null,
  "tcb": "N4",
- "porte_quartil": null,
+ "porte_quartil": "P1",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -70,7 +70,8 @@
    "202509": 12942522.99,
    "202512": 15543660.02,
    "202603": 17128596.25,
-   "202606": 11330578.38
+   "202606": 11330578.38,
+   "202609": 9678279.81
   },
   "patrimonio_liquido": {
    "202303": 2261226.32,
@@ -86,7 +87,8 @@
    "202509": 3320987.48,
    "202512": 3052661.81,
    "202603": 7664978.08,
-   "202606": 6622481.94
+   "202606": 6622481.94,
+   "202609": 5800578.93
   },
   "carteira_credito": {
    "202303": 0.0,
@@ -102,7 +104,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "captacoes": {
    "202303": 2110793.26,
@@ -118,7 +121,8 @@
    "202509": 4071614.88,
    "202512": 8399355.12,
    "202603": 4208093.59,
-   "202606": 4066885.15
+   "202606": 4066885.15,
+   "202609": 2673158.19
   },
   "lucro_liquido": {
    "202303": -2239748.58,
@@ -134,7 +138,8 @@
    "202509": -1039531.07,
    "202512": -1307856.74,
    "202603": -387683.73,
-   "202606": -1562478.45
+   "202606": -1562478.45,
+   "202609": -821903.01
   },
   "indice_basileia": {
    "202503": 64.1648962973798,
@@ -142,7 +147,8 @@
    "202509": 30.4763450284055,
    "202512": 38.628895459875004,
    "202603": 18.469395153189,
-   "202606": 18.5533487521744
+   "202606": 18.5533487521744,
+   "202609": 9.485323151889629
   },
   "patrimonio_referencia": {
    "202503": 4740772.57,
@@ -150,7 +156,8 @@
    "202509": 2597083.93,
    "202512": 3052661.81,
    "202603": 2560323.44,
-   "202606": 1622481.94
+   "202606": 1622481.94,
+   "202609": 800578.93
   },
   "rwa": {
    "202503": 6019114.09,
@@ -158,7 +165,8 @@
    "202509": 6863763.43,
    "202512": 5998931.67,
    "202603": 11491384.77,
-   "202606": 6264970.18
+   "202606": 6264970.18,
+   "202609": 5886663.51
   },
   "roe_periodo": {
    "202303": -99.05017291679145,
@@ -174,7 +182,8 @@
    "202509": -31.301866576142583,
    "202512": -42.843158574450804,
    "202603": -5.0578582998374335,
-   "202606": -23.593547919890586
+   "202606": -23.593547919890586,
+   "202609": -14.169327232997414
   },
   "cart_ativo_pct": {
    "202303": 0.0,
@@ -190,8 +199,62 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "00778858",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES DO DISTRITO FEDERAL LTDA. - COOSERVCRED",
+    "sr": "S5",
+    "ativo_brl": 9488857.66
+   },
+   {
+    "cod": "57259525",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS FUNCIONÁRIOS DA FACULDADE DE CIÊNCIAS AGRÁRIAS E VETERINÁRIAS - CAMPUS DE JABOTICABAL/SP - COOPERFAC",
+    "sr": "S5",
+    "ativo_brl": 9875112.85
+   },
+   {
+    "cod": "43268960",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS FUNCIONÁRIOS DO GRUPO AVIBRAS - COOPER AVIBRAS",
+    "sr": "S5",
+    "ativo_brl": 9901040.17
+   },
+   {
+    "cod": "32982245",
+    "nome": "PAYFACE INSTITUICAO DE PAGAMENTO S.A.",
+    "sr": null,
+    "ativo_brl": 9451544.04
+   },
+   {
+    "cod": "00731320",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS FUNCIONÁRIOS DA MORLAN - CRED MORLAN",
+    "sr": "S5",
+    "ativo_brl": 9437595.52
+   },
+   {
+    "cod": "42100982",
+    "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS SERVIDORES DA EMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS LTDA",
+    "sr": "S5",
+    "ativo_brl": 9402512.86
+   },
+   {
+    "cod": "65505918",
+    "nome": "XTB BRASIL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+    "sr": "S4",
+    "ativo_brl": 9390694.38
+   },
+   {
+    "cod": "05746715",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES DA SECRETARIA DE DEFESA SOCIAL DO ESTADO DE MINAS GERAIS LTDA. - COOPSESP",
+    "sr": "S5",
+    "ativo_brl": 10024751.68
+   }
+  ]
+ }
 }

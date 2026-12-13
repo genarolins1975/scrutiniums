@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS FUNCIONÁRIOS DA  NESTLÉ - NESCRED",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P2",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 97820461.32,
    "202512": 100598550.81,
    "202603": 101504980.92,
-   "202606": 103604807.92
+   "202606": 103604807.92,
+   "202609": 105448282.71
   },
   "patrimonio_liquido": {
    "201503": 42972870.28,
@@ -150,7 +151,8 @@
    "202509": 96012790.45,
    "202512": 97594767.16,
    "202603": 98683627.06,
-   "202606": 100998444.37
+   "202606": 100998444.37,
+   "202609": 103466896.44
   },
   "carteira_credito": {
    "201503": 36521967.02,
@@ -198,7 +200,8 @@
    "202509": 43778081.51,
    "202512": 45528985.06,
    "202603": 45838522.06,
-   "202606": 46725733.04
+   "202606": 46725733.04,
+   "202609": 48730294.12
   },
   "carteira_pf": {
    "202503": 41204796.15,
@@ -255,7 +258,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "lucro_liquido": {
    "201503": 1000378.37,
@@ -303,7 +307,8 @@
    "202509": 2768865.26,
    "202512": 5337356.91,
    "202603": 2120779.65,
-   "202606": 4890528.18
+   "202606": 4890528.18,
+   "202609": 2511128.72
   },
   "indice_basileia": {
    "202503": 116.932785647773,
@@ -387,7 +392,8 @@
    "202509": 2.8838504193271257,
    "202512": 5.468896607181577,
    "202603": 2.1490694182841072,
-   "202606": 4.84218168953566
+   "202606": 4.84218168953566,
+   "202609": 2.4269875741911258
   },
   "npl_pct": {
    "202503": 3.030888237994596,
@@ -462,7 +468,8 @@
    "202509": 44.75350138330344,
    "202512": 45.25809238146022,
    "202603": 45.15888939098182,
-   "202606": 45.099965897412766
+   "202606": 45.099965897412766,
+   "202609": 46.212506138213996
   },
   "atraso15_consignado_pf": {
    "202503": 0.6268856840499946,
@@ -483,5 +490,58 @@
    "202609": 16.781111635674943
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "30765018",
+    "nome": "GALAX PAY INSTITUIÇÃO DE PAGAMENTO S.A.",
+    "sr": null,
+    "ativo_brl": 105455225.77
+   },
+   {
+    "cod": "10789035",
+    "nome": "FACILITA INSTITUICAO DE PAGAMENTO S/A",
+    "sr": null,
+    "ativo_brl": 105591123.67
+   },
+   {
+    "cod": "32270608",
+    "nome": "SAFRAPAY INSTITUICAO DE PAGAMENTO LTDA.",
+    "sr": "S2",
+    "ativo_brl": 105297564.24
+   },
+   {
+    "cod": "37511258",
+    "nome": "INOVANTI INSTITUIÇÃO DE PAGAMENTO S.A.",
+    "sr": null,
+    "ativo_brl": 105883379.85
+   },
+   {
+    "cod": "64739121",
+    "nome": "SICOOB CRED COPERCANA COOPERATIVA DE CRÉDITO",
+    "sr": "S5",
+    "ativo_brl": 104884688.57
+   },
+   {
+    "cod": "40710595",
+    "nome": "NG CASH INSTITUIÇÃO DE PAGAMENTO LTDA.",
+    "sr": "S5",
+    "ativo_brl": 106575911.48
+   },
+   {
+    "cod": "35136120",
+    "nome": "NVIO BRASIL INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": "S5",
+    "ativo_brl": 103230944.75
+   },
+   {
+    "cod": "05545390",
+    "nome": "COOPERATIVA DE CRÉDITO - SICREDI LENÇÓIS",
+    "sr": "S4",
+    "ativo_brl": 103188091.65
+   }
+  ]
+ }
 }

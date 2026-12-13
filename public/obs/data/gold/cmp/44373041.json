@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO UNIPRIME CREDICANA",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P2",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 138146795.98,
    "202512": 134043024.72,
    "202603": 138977677.7,
-   "202606": 145359478.65
+   "202606": 145359478.65,
+   "202609": 152013699.25
   },
   "patrimonio_liquido": {
    "201503": 10323465.61,
@@ -150,7 +151,8 @@
    "202509": 22308749.22,
    "202512": 22883580.76,
    "202603": 23819737.14,
-   "202606": 23960735.6
+   "202606": 23960735.6,
+   "202609": 24573682.95
   },
   "carteira_credito": {
    "201503": 16962810.61,
@@ -198,7 +200,8 @@
    "202509": 49920844.22,
    "202512": 40897660.79,
    "202603": 42129052.65,
-   "202606": 44425980.72
+   "202606": 44425980.72,
+   "202609": 44602820.68
   },
   "carteira_pf": {
    "202503": 32937675.63,
@@ -264,7 +267,8 @@
    "202509": 114205009.22,
    "202512": 106468332.68,
    "202603": 113030099.89,
-   "202606": 119385350.85
+   "202606": 119385350.85,
+   "202609": 125271223.71
   },
   "lucro_liquido": {
    "201503": 281622.72,
@@ -312,7 +316,8 @@
    "202509": 1006589.92,
    "202512": 1977059.66,
    "202603": 920020.82,
-   "202606": 1528283.67
+   "202606": 1528283.67,
+   "202609": 778812.11
   },
   "indice_basileia": {
    "202503": 38.6190782527201,
@@ -396,7 +401,8 @@
    "202509": 4.512085864041104,
    "202512": 8.639642898264666,
    "202603": 3.8624306162263546,
-   "202606": 6.378283603279692
+   "202606": 6.378283603279692,
+   "202609": 3.1692933923850433
   },
   "npl_pct": {
    "202506": 0.2964734732045099,
@@ -469,7 +475,8 @@
    "202509": 36.13608543424143,
    "202512": 30.510845958176763,
    "202603": 30.313539085708875,
-   "202606": 30.5628371349418
+   "202606": 30.5628371349418,
+   "202609": 29.341316539272366
   },
   "atraso15_rural_pf": {
    "202503": 0.0,
@@ -498,5 +505,58 @@
    "202609": 0.0
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "28650236",
+    "nome": "GALAPAGOS CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+    "sr": "S4",
+    "ativo_brl": 147823557.74
+   },
+   {
+    "cod": "25238191",
+    "nome": "BELLUNO INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 145671135.67
+   },
+   {
+    "cod": "27126513",
+    "nome": "ATLAS BRASIL INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 144781199.77
+   },
+   {
+    "cod": "47377613",
+    "nome": "SOLVER INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 144638671.51
+   },
+   {
+    "cod": "17819084",
+    "nome": "PAGCERTO INSTITUICAO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 143907628.93
+   },
+   {
+    "cod": "43394419",
+    "nome": "GOOGLE PAY BRASIL INSTITUICAO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 141219650.99
+   },
+   {
+    "cod": "34471744",
+    "nome": "PAGME INSTITUIÇÃO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 140895711.42
+   },
+   {
+    "cod": "34006497",
+    "nome": "ASTRO INSTITUICAO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 140843808.96
+   }
+  ]
+ }
 }

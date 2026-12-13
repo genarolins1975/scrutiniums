@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO - SICOOB COPESITA",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P2",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 119942672.92,
    "202512": 130068694.02,
    "202603": 126270391.39,
-   "202606": 137176565.04
+   "202606": 137176565.04,
+   "202609": 137788362.08
   },
   "patrimonio_liquido": {
    "201503": 11723272.22,
@@ -150,7 +151,8 @@
    "202509": 33490469.65,
    "202512": 34290421.22,
    "202603": 33222748.26,
-   "202606": 34850893.99
+   "202606": 34850893.99,
+   "202609": 34078853.43
   },
   "carteira_credito": {
    "201503": 15912200.14,
@@ -198,7 +200,8 @@
    "202509": 53583546.38,
    "202512": 52854473.33,
    "202603": 53288618.34,
-   "202606": 48933868.27
+   "202606": 48933868.27,
+   "202609": 49471397.83
   },
   "carteira_pf": {
    "202503": 14506996.37,
@@ -264,7 +267,8 @@
    "202509": 82166469.81,
    "202512": 91149340.91,
    "202603": 88188550.67,
-   "202606": 97153317.6
+   "202606": 97153317.6,
+   "202609": 98692580.16
   },
   "lucro_liquido": {
    "201503": 55454.49,
@@ -312,7 +316,8 @@
    "202509": -749234.38,
    "202512": -159373.449999998,
    "202603": -1275218.36,
-   "202606": 122498.0
+   "202606": 122498.0,
+   "202609": -957365.52
   },
   "indice_basileia": {
    "202503": 44.594880045555904,
@@ -396,7 +401,8 @@
    "202509": -2.237156981762422,
    "202512": -0.4647754222017049,
    "202603": -3.8383891363236664,
-   "202606": 0.35149170071547997
+   "202606": 0.35149170071547997,
+   "202609": -2.8092656402495644
   },
   "npl_pct": {
    "202503": 2.738399848494277,
@@ -471,7 +477,8 @@
    "202509": 44.674297375163086,
    "202512": 40.635814581080396,
    "202603": 42.2019903109449,
-   "202606": 35.67217786487884
+   "202606": 35.67217786487884,
+   "202609": 35.90390152201452
   },
   "atraso15_consignado_pf": {
    "202503": 0.7423494429626547,
@@ -537,5 +544,58 @@
    "202609": 0.37040769434338466
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "04894460",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES DA JUSTIÇA DO ESTADO DE MINAS GERAIS LTDA. - SICOOB CREDJUS",
+    "sr": "S5",
+    "ativo_brl": 138280236.53
+   },
+   {
+    "cod": "34006497",
+    "nome": "ASTRO INSTITUICAO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 140843808.96
+   },
+   {
+    "cod": "34471744",
+    "nome": "PAGME INSTITUIÇÃO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 140895711.42
+   },
+   {
+    "cod": "43394419",
+    "nome": "GOOGLE PAY BRASIL INSTITUICAO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 141219650.99
+   },
+   {
+    "cod": "04715685",
+    "nome": "COOPERATIVA DE CRÉDITO MÚTUO DOS DESPACHANTES DE TRÂNSITO DE SANTA CATARINA E RIO GRANDE DO SUL - SICOOB CREDITRAN",
+    "sr": "S5",
+    "ativo_brl": 133115273.28
+   },
+   {
+    "cod": "17819084",
+    "nome": "PAGCERTO INSTITUICAO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 143907628.93
+   },
+   {
+    "cod": "47377613",
+    "nome": "SOLVER INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 144638671.51
+   },
+   {
+    "cod": "40473435",
+    "nome": "REPASSES FINANCEIROS E SOLUCOES TECNOLOGICAS INSTITUICAO DE PAGAMENTO S.A.",
+    "sr": "S1",
+    "ativo_brl": 131147803.27
+   }
+  ]
+ }
 }

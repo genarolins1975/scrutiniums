@@ -3,7 +3,7 @@
  "nome": "BM4 SOCIEDADE DE CRÉDITO DIRETO S.A.",
  "sr": "S5",
  "tcb": "N1",
- "porte_quartil": null,
+ "porte_quartil": "P1",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -58,39 +58,48 @@
  "metrics": {
   "ativo_total": {
    "202603": 5997803.13,
-   "202606": 9700943.0
+   "202606": 9700943.0,
+   "202609": 12353344.8
   },
   "patrimonio_liquido": {
    "202603": 5942103.89,
-   "202606": 9623132.51
+   "202606": 9623132.51,
+   "202609": 9550859.98
   },
   "carteira_credito": {
    "202603": 187804.82,
-   "202606": 706768.27
+   "202606": 706768.27,
+   "202609": 3497808.63
   },
   "carteira_pf": {
    "202603": 180581.54,
-   "202606": 688857.96
+   "202606": 688857.96,
+   "202609": 3520752.1
   },
   "captacoes": {
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "lucro_liquido": {
    "202603": -576892.98,
-   "202606": -1163379.87
+   "202606": -1163379.87,
+   "202609": -824621.3
   },
   "indice_basileia": {
    "202603": 247.087742215728,
-   "202606": 495.20688972605404
+   "202606": 495.20688972605404,
+   "202609": 89.1575926713586
   },
   "patrimonio_referencia": {
    "202603": 5361003.17,
-   "202606": 8651040.53
+   "202606": 8651040.53,
+   "202609": 3356529.47
   },
   "rwa": {
    "202603": 1972432.63,
-   "202606": 1588140.73
+   "202606": 1588140.73,
+   "202609": 3531326.69
   },
   "provisao_credito": {
    "202603": 2528.14,
@@ -99,16 +108,72 @@
   },
   "roe_periodo": {
    "202603": -9.708564351607121,
-   "202606": -12.089409231256653
+   "202606": -12.089409231256653,
+   "202609": -8.634000516464486
   },
   "cart_ativo_pct": {
    "202603": 3.1312268163760155,
-   "202606": 7.285562547888386
+   "202606": 7.285562547888386,
+   "202609": 28.314668509859775
   },
   "atraso15_veiculos_pf": {
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0015121769010661102
   }
  },
- "gerado_em": "2026-12-12T02:56:54+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "50032584",
+    "nome": "LOAN BRASIL SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 12678829.71
+   },
+   {
+    "cod": "33851064",
+    "nome": "DILLON S/A DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS",
+    "sr": "S4",
+    "ativo_brl": 12788226.38
+   },
+   {
+    "cod": "89960090",
+    "nome": "RB INVESTIMENTOS DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LIMITADA",
+    "sr": "S4",
+    "ativo_brl": 11915425.56
+   },
+   {
+    "cod": "40353377",
+    "nome": "FOURTRADE CORRETORA DE CÂMBIO LTDA.",
+    "sr": "S4",
+    "ativo_brl": 12810555.03
+   },
+   {
+    "cod": "49555647",
+    "nome": "QUADRA SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 11895862.45
+   },
+   {
+    "cod": "34265629",
+    "nome": "INTERCAM CORRETORA DE CÂMBIO LTDA.",
+    "sr": "S4",
+    "ativo_brl": 11864026.8
+   },
+   {
+    "cod": "45548763",
+    "nome": "INSTITUIÇÃO DE PAGAMENTOS MAPS LTDA.",
+    "sr": null,
+    "ativo_brl": 12913597.44
+   },
+   {
+    "cod": "35810871",
+    "nome": "Z1 INSTITUIÇÃO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 11761400.91
+   }
+  ]
+ }
 }

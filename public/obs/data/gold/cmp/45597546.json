@@ -3,7 +3,7 @@
  "nome": "NG CASH SOCIEDADE DE CRÉDITO DIRETO S.A.",
  "sr": "S5",
  "tcb": "N1",
- "porte_quartil": null,
+ "porte_quartil": "P2",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -74,7 +74,8 @@
    "202509": 1470804.82,
    "202512": 1442064.42,
    "202603": 1398111.65,
-   "202606": 1351068.74
+   "202606": 1351068.74,
+   "202609": 24630318.25
   },
   "patrimonio_liquido": {
    "202203": 5500000.0,
@@ -94,7 +95,8 @@
    "202509": 1337362.08,
    "202512": 1304119.38,
    "202603": 1283148.94,
-   "202606": 1102150.51
+   "202606": 1102150.51,
+   "202609": 22322932.13
   },
   "carteira_credito": {
    "202203": 0.0,
@@ -114,7 +116,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 17831.19
+   "202606": 17831.19,
+   "202609": 1828003.55
   },
   "captacoes": {
    "202203": 0.0,
@@ -134,7 +137,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "lucro_liquido": {
    "202203": 0.0,
@@ -154,7 +158,8 @@
    "202509": -103541.12,
    "202512": -136783.82,
    "202603": -20970.44,
-   "202606": -201968.87
+   "202606": -201968.87,
+   "202609": -527040.38
   },
   "indice_basileia": {
    "202503": 74.2966370548033,
@@ -190,7 +195,8 @@
    "202509": -7.742190506852115,
    "202512": -10.488596527106285,
    "202603": -1.6342950803513112,
-   "202606": -18.324980859465374
+   "202606": -18.324980859465374,
+   "202609": -2.3609818680212955
   },
   "cart_ativo_pct": {
    "202203": 0.0,
@@ -210,8 +216,62 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 1.3197840696099592
+   "202606": 1.3197840696099592,
+   "202609": 7.421761795546431
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "00460065",
+    "nome": "COLUNA S/A DISTRIBUIDORA DE TITULOS E VALORES MOBILIÁRIOS",
+    "sr": "S4",
+    "ativo_brl": 24547639.54
+   },
+   {
+    "cod": "48967968",
+    "nome": "VERT DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA",
+    "sr": "S4",
+    "ativo_brl": 24429829.22
+   },
+   {
+    "cod": "00250699",
+    "nome": "AGK CORRETORA DE CAMBIO S.A.",
+    "sr": "S4",
+    "ativo_brl": 24943597.52
+   },
+   {
+    "cod": "42047025",
+    "nome": "UNAVANTI SOCIEDADE DE CRÉDITO DIRETO S/A",
+    "sr": "S5",
+    "ativo_brl": 25044354.51
+   },
+   {
+    "cod": "03058464",
+    "nome": "AGENCIA DE FOMENTO DO ESTADO DE RORAIMA S/A",
+    "sr": "S4",
+    "ativo_brl": 25051844.75
+   },
+   {
+    "cod": "38320462",
+    "nome": "V3 INSTITUICAO DE PAGAMENTO S.A.",
+    "sr": null,
+    "ativo_brl": 25081863.1
+   },
+   {
+    "cod": "35542555",
+    "nome": "UNLIMIT BRASIL INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 23817353.82
+   },
+   {
+    "cod": "33444505",
+    "nome": "MR S.A INSTITUICAO DE PAGAMENTO",
+    "sr": null,
+    "ativo_brl": 25484377.86
+   }
+  ]
+ }
 }

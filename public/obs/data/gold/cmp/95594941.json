@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DAS REGIÕES CENTRO DO RS E MG - SICREDI REGIÃO CENTRO RS/MG",
  "sr": "S4",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P4",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 4637544545.77,
    "202512": 4906953281.33,
    "202603": 5008965013.51,
-   "202606": 5080095136.37
+   "202606": 5080095136.37,
+   "202609": 5479322839.55
   },
   "patrimonio_liquido": {
    "201503": 172997162.58,
@@ -150,7 +151,8 @@
    "202509": 618520946.99,
    "202512": 650308325.13,
    "202603": 677796746.37,
-   "202606": 679882165.93
+   "202606": 679882165.93,
+   "202609": 671757584.28
   },
   "carteira_credito": {
    "201503": 549062966.53,
@@ -198,7 +200,8 @@
    "202509": 2799974610.56,
    "202512": 2866509722.02,
    "202603": 2950581712.15,
-   "202606": 2825842585.45
+   "202606": 2825842585.45,
+   "202609": 2982469422.08
   },
   "carteira_pf": {
    "202503": 1532490708.79,
@@ -264,7 +267,8 @@
    "202509": 2679829226.41,
    "202512": 2835413492.27,
    "202603": 2878675401.38,
-   "202606": 3127441228.23
+   "202606": 3127441228.23,
+   "202609": 3542521831.46
   },
   "lucro_liquido": {
    "201503": 6943266.0,
@@ -312,7 +316,8 @@
    "202509": -2950511.69999996,
    "202512": 34746418.8,
    "202603": 28526096.57,
-   "202606": 39849174.71
+   "202606": 39849174.71,
+   "202609": -6085902.11999999
   },
   "indice_basileia": {
    "202503": 20.734588872933802,
@@ -423,7 +428,8 @@
    "202509": -0.47702696478728357,
    "202512": 5.343068427280861,
    "202603": 4.2086505612152925,
-   "202606": 5.861188409831422
+   "202606": 5.861188409831422,
+   "202609": -0.9059670128656534
   },
   "npl_pct": {
    "202503": 4.062486266472087,
@@ -498,7 +504,8 @@
    "202509": 60.376231062058785,
    "202512": 58.417302095100645,
    "202603": 58.906015597868965,
-   "202606": 55.62578080908177
+   "202606": 55.62578080908177,
+   "202609": 54.431350541209234
   },
   "atraso15_cartao_de_credito_pf": {
    "202503": 9.181349684487849,
@@ -603,5 +610,58 @@
    "202609": 0.0
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "79457883",
+    "nome": "COOPERATIVA DE CRÉDITO E INVESTIMENTO DE LIVRE ADMISSÃO AGROEMPRESARIAL - SICREDI AGROEMPRESARIAL PR/SP",
+    "sr": "S4",
+    "ativo_brl": 5460269723.52
+   },
+   {
+    "cod": "19468242",
+    "nome": "IFOOD PAGO INSTITUIÇÃO DE PAGAMENTO S.A.",
+    "sr": "S5",
+    "ativo_brl": 5449129546.66
+   },
+   {
+    "cod": "89990501",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DE IBIRAIARAS - SICREDI IBIRAIARAS RS/MG",
+    "sr": "S4",
+    "ativo_brl": 5445590823.77
+   },
+   {
+    "cod": "82527557",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO FRONTEIRAS DO PARANÁ, SANTA CATARINA E SÃO PAULO - SICREDI FRONTEIRAS PR/SC/SP",
+    "sr": "S4",
+    "ativo_brl": 5299487861.23
+   },
+   {
+    "cod": "90497256",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO INTERESTADOS - SICREDI INTERESTADOS RS/ES",
+    "sr": "S4",
+    "ativo_brl": 5717764837.53
+   },
+   {
+    "cod": "07206072",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO NOVOS HORIZONTES - SICREDI NOVOS HORIZONTES PR/SP/RJ",
+    "sr": "S4",
+    "ativo_brl": 5193532975.64
+   },
+   {
+    "cod": "20855875",
+    "nome": "NEON PAGAMENTOS S.A. - INSTITUIÇÃO DE PAGAMENTO",
+    "sr": "S4",
+    "ativo_brl": 5818581170.63
+   },
+   {
+    "cod": "92555150",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DA REGIÃO ALTOS DA SERRA - SICREDI ALTOS DA SERRA RS/SC",
+    "sr": "S4",
+    "ativo_brl": 5831058720.59
+   }
+  ]
+ }
 }

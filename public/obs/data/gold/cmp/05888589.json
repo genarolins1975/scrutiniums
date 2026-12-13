@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO SUL - SICOOB SUL",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P4",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 2406313805.28,
    "202512": 2533856272.45,
    "202603": 2717094759.22,
-   "202606": 2820180078.13
+   "202606": 2820180078.13,
+   "202609": 3049578784.2
   },
   "patrimonio_liquido": {
    "201503": 34792268.65,
@@ -150,7 +151,8 @@
    "202509": 305205259.72,
    "202512": 330532939.45,
    "202603": 340483571.29,
-   "202606": 328589587.61
+   "202606": 328589587.61,
+   "202609": 335145685.33
   },
   "carteira_credito": {
    "201503": 206391009.93,
@@ -198,7 +200,8 @@
    "202509": 1619468088.32,
    "202512": 1794592778.47,
    "202603": 1963622256.42,
-   "202606": 1978184629.96
+   "202606": 1978184629.96,
+   "202609": 1839194394.8
   },
   "carteira_pf": {
    "202503": 245043929.34,
@@ -264,7 +267,8 @@
    "202509": 1939222676.96,
    "202512": 2017225961.19,
    "202603": 2066932547.41,
-   "202606": 2191876884.14
+   "202606": 2191876884.14,
+   "202609": 2438098011.87
   },
   "lucro_liquido": {
    "201503": 945165.65,
@@ -312,7 +316,8 @@
    "202509": 16120935.02,
    "202512": 38855884.53,
    "202603": 12621226.63,
-   "202606": 16281550.41
+   "202606": 16281550.41,
+   "202609": 9895724.55
   },
   "indice_basileia": {
    "202503": 21.6740843757707,
@@ -396,7 +401,8 @@
    "202509": 5.281997772512044,
    "202512": 11.755525665507163,
    "202603": 3.7068533386740485,
-   "202606": 4.954980627482458
+   "202606": 4.954980627482458,
+   "202609": 2.952663567861902
   },
   "npl_pct": {
    "202503": 1.9505381293792836,
@@ -471,7 +477,8 @@
    "202509": 67.30078532427974,
    "202512": 70.824568780091,
    "202603": 72.2691856718203,
-   "202606": 70.14391191897545
+   "202606": 70.14391191897545,
+   "202609": 60.309784562017086
   },
   "atraso15_consignado_pf": {
    "202503": 0.6495353087317094,
@@ -555,5 +562,58 @@
    "202609": 0.0
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "14796606",
+    "nome": "ADYEN DO BRASIL INSTITUICAO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 3127984576.82
+   },
+   {
+    "cod": "87437687",
+    "nome": "COOPERATIVA CENTRAL DE CRÉDITO, POUPANÇA E INVESTIMENTO DO SUL E SUDESTE - CENTRAL SICREDI SUL/SUDESTE",
+    "sr": "S4",
+    "ativo_brl": 3157262525.36
+   },
+   {
+    "cod": "16668076",
+    "nome": "SUMUP INSTITUICAO DE PAGAMENTO BRASIL LTDA",
+    "sr": "S4",
+    "ativo_brl": 3189460285.54
+   },
+   {
+    "cod": "10878448",
+    "nome": "PAYPAL DO BRASIL INSTITUIÇÃO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 2910709689.92
+   },
+   {
+    "cod": "22177858",
+    "nome": "INTER PAG INSTITUIÇÃO DE PAGAMENTO S.A.",
+    "sr": "S3",
+    "ativo_brl": 2875361971.89
+   },
+   {
+    "cod": "04247370",
+    "nome": "COOPERATIVA DE CRÉDITO DE EMPRESÁRIOS - SICOOB/TRANSCREDI",
+    "sr": "S5",
+    "ativo_brl": 2874433481.02
+   },
+   {
+    "cod": "39519944",
+    "nome": "OPEA SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 2861835297.49
+   },
+   {
+    "cod": "95213211",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO CAMINHO DAS ÁGUAS RS - SICREDI CAMINHO DAS ÁGUAS RS",
+    "sr": "S4",
+    "ativo_brl": 3336776038.62
+   }
+  ]
+ }
 }

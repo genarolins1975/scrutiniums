@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DO ALTO SÃO FRANCISCO LTDA.",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P3",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 621074704.61,
    "202512": 617971028.08,
    "202603": 614020004.29,
-   "202606": 638704047.86
+   "202606": 638704047.86,
+   "202609": 644141192.65
   },
   "patrimonio_liquido": {
    "201503": 12872336.71,
@@ -150,7 +151,8 @@
    "202509": 80483963.04,
    "202512": 80847253.25,
    "202603": 82037228.38,
-   "202606": 83234963.69
+   "202606": 83234963.69,
+   "202609": 88561349.01
   },
   "carteira_credito": {
    "201503": 53085388.85,
@@ -198,7 +200,8 @@
    "202509": 314449752.78,
    "202512": 310969399.73,
    "202603": 306328782.61,
-   "202606": 273120688.43
+   "202606": 273120688.43,
+   "202609": 279130453.07
   },
   "carteira_pf": {
    "202503": 201696612.01,
@@ -264,7 +267,8 @@
    "202509": 447864174.87,
    "202512": 445483921.03,
    "202603": 439675551.08,
-   "202606": 474639624.66
+   "202606": 474639624.66,
+   "202609": 479828174.06
   },
   "lucro_liquido": {
    "201503": 136677.81,
@@ -312,7 +316,8 @@
    "202509": -76258.7600000027,
    "202512": 186085.55999999,
    "202603": 1233947.18,
-   "202606": 2348059.45
+   "202606": 2348059.45,
+   "202609": 4956023.12000001
   },
   "indice_basileia": {
    "202503": 20.0779825247083,
@@ -396,7 +401,8 @@
    "202509": -0.09475025473348347,
    "202512": 0.2301693038656078,
    "202603": 1.5041307518146556,
-   "202606": 2.821001350760606
+   "202606": 2.821001350760606,
+   "202609": 5.596146824096363
   },
   "npl_pct": {
    "202503": 4.4827034639593135,
@@ -471,7 +477,8 @@
    "202509": 50.62994039943338,
    "202512": 50.32103215197059,
    "202603": 49.88905580758926,
-   "202606": 42.76169680544539
+   "202606": 42.76169680544539,
+   "202609": 43.33373742512196
   },
   "atraso15_consignado_pf": {
    "202503": 0.15306162931625944,
@@ -555,5 +562,58 @@
    "202609": 0.0
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "41753500",
+    "nome": "COOPERATIVA DE CRÉDITO CARLOS CHAGAS LTDA. - SICOOB CARLOS CHAGAS",
+    "sr": "S5",
+    "ativo_brl": 640963892.24
+   },
+   {
+    "cod": "37255049",
+    "nome": "SICOOB CREDIGOIÁS COOPERATIVA DE CRÉDITO LTDA.",
+    "sr": "S5",
+    "ativo_brl": 650986662.59
+   },
+   {
+    "cod": "04237413",
+    "nome": "COOPERATIVA DE CRÉDITO DO VALE DO SÃO FRANCISCO - SICREDI VALE DO SÃO FRANCISCO",
+    "sr": "S4",
+    "ativo_brl": 653574636.49
+   },
+   {
+    "cod": "01705236",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO UNICRED PROSPERAR LTDA. - UNICRED PROSPERAR",
+    "sr": "S5",
+    "ativo_brl": 634709326.88
+   },
+   {
+    "cod": "36588217",
+    "nome": "WISE BRASIL CORRETORA DE CÂMBIO LTDA",
+    "sr": "S4",
+    "ativo_brl": 616100752.02
+   },
+   {
+    "cod": "01187961",
+    "nome": "COOPERATIVA DE CRÉDITO DO DISTRITO FEDERAL E ENTORNO LTDA",
+    "sr": "S5",
+    "ativo_brl": 673763218.87
+   },
+   {
+    "cod": "65239402",
+    "nome": "COOPERATIVA DE CRÉDITO UNIÃO DO CENTRO OESTE DE MINAS LTDA. - SICOOB CENTRO UNIÃO",
+    "sr": "S5",
+    "ativo_brl": 615372552.83
+   },
+   {
+    "cod": "02587492",
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DE ASSOCIADOS URUBICI - SICOOB CREDIARAUCÁRIA/SC",
+    "sr": "S5",
+    "ativo_brl": 615290079.7
+   }
+  ]
+ }
 }

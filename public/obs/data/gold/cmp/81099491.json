@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO VALE DO PIQUIRI ABCD - SICREDI VALE DO PIQUIRI ABCD PR/SP",
  "sr": "S4",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P4",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 12096978300.8,
    "202512": 13081270602.68,
    "202603": 13340414971.26,
-   "202606": 14018360222.09
+   "202606": 14018360222.09,
+   "202609": 14284573942.37
   },
   "patrimonio_liquido": {
    "201503": 158273439.69,
@@ -150,7 +151,8 @@
    "202509": 1146258347.65,
    "202512": 1220004120.37,
    "202603": 1206584783.94,
-   "202606": 1213533716.0
+   "202606": 1213533716.0,
+   "202609": 1348789125.2
   },
   "carteira_credito": {
    "201503": 572098079.97,
@@ -198,7 +200,8 @@
    "202509": 7608343217.68,
    "202512": 7704163676.04,
    "202603": 7616525967.53,
-   "202606": 7916771315.85
+   "202606": 7916771315.85,
+   "202609": 7987670435.27
   },
   "carteira_pf": {
    "202503": 4366481201.3,
@@ -264,7 +267,8 @@
    "202509": 7262828656.96,
    "202512": 8139153766.81,
    "202603": 8382367629.68,
-   "202606": 9042222856.13
+   "202606": 9042222856.13,
+   "202609": 9562783245.32
   },
   "lucro_liquido": {
    "201503": 14140751.24,
@@ -312,7 +316,8 @@
    "202509": 90911397.65,
    "202512": 187113710.91,
    "202603": 613064.450000033,
-   "202606": 15132263.5300002
+   "202606": 15132263.5300002,
+   "202609": 142237422.77
   },
   "indice_basileia": {
    "202503": 16.5198926892095,
@@ -423,7 +428,8 @@
    "202509": 7.931143780665316,
    "202512": 15.337137619933007,
    "202603": 0.05080989402154759,
-   "202606": 1.2469586407437072
+   "202606": 1.2469586407437072,
+   "202609": 10.545564174007474
   },
   "npl_pct": {
    "202503": 3.887245450544848,
@@ -498,7 +504,8 @@
    "202509": 62.894576054392395,
    "202512": 58.89461284029721,
    "202603": 57.09362103007069,
-   "202606": 56.47430363056891
+   "202606": 56.47430363056891,
+   "202609": 55.91815665973402
   },
   "atraso15_cartao_de_credito_pf": {
    "202503": 7.260808076437606,
@@ -612,5 +619,58 @@
    "202609": 0.0
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "78414067",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO VANGUARDA - SICREDI VANGUARDA PR/SP/RJ",
+    "sr": "S4",
+    "ativo_brl": 14100054674.17
+   },
+   {
+    "cod": "90608712",
+    "nome": "COOPERATIVA DE CRÉDITO SICREDI SERRANA RS/ES",
+    "sr": "S4",
+    "ativo_brl": 14739255233.78
+   },
+   {
+    "cod": "26529420",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO OURO VERDE DO MATO GROSSO - SICREDI OURO VERDE MT",
+    "sr": "S3",
+    "ativo_brl": 14977672084.77
+   },
+   {
+    "cod": "22896431",
+    "nome": "PICPAY INSTITUIÇÃO DE PAGAMENTO S.A.",
+    "sr": "S3",
+    "ativo_brl": 13595413864.01
+   },
+   {
+    "cod": "71328769",
+    "nome": "SICOOB COCRED COOPERATIVA DE CRÉDITO",
+    "sr": "S3",
+    "ativo_brl": 13413089405.23
+   },
+   {
+    "cod": "81466286",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO CAMPOS GERAIS E GRANDE CURITIBA - SICREDI CAMPOS GERAIS E GRANDE CURITIBA PR/SP",
+    "sr": "S4",
+    "ativo_brl": 15544409145.22
+   },
+   {
+    "cod": "78825270",
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DE ASSOCIADOS - SICOOB MAXICRÉDITO",
+    "sr": "S4",
+    "ativo_brl": 12594554722.87
+   },
+   {
+    "cod": "91586982",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO SICREDI PIONEIRA RS - SICREDI PIONEIRA RS",
+    "sr": "S4",
+    "ativo_brl": 12550979719.22
+   }
+  ]
+ }
 }

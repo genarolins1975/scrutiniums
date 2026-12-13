@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DO SUDOESTE GOIANO",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P4",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 5538620257.61,
    "202512": 5402041477.22,
    "202603": 5491721118.64,
-   "202606": 5255196506.63
+   "202606": 5255196506.63,
+   "202609": 5508589850.65
   },
   "patrimonio_liquido": {
    "201503": 213485497.07,
@@ -150,7 +151,8 @@
    "202509": 1560032157.06,
    "202512": 1515796938.02,
    "202603": 1528983130.64,
-   "202606": 1543140048.68
+   "202606": 1543140048.68,
+   "202609": 1504631461.0
   },
   "carteira_credito": {
    "201503": 364786486.13,
@@ -198,7 +200,8 @@
    "202509": 3023017600.75,
    "202512": 2961493725.73,
    "202603": 2668296886.0,
-   "202606": 2414286978.12
+   "202606": 2414286978.12,
+   "202609": 2466798641.06
   },
   "carteira_pf": {
    "202503": 2790267486.51,
@@ -264,7 +267,8 @@
    "202509": 3400472449.43,
    "202512": 3288945173.15,
    "202603": 3485377152.05,
-   "202606": 3478935238.05
+   "202606": 3478935238.05,
+   "202609": 3708759504.52
   },
   "lucro_liquido": {
    "201503": 12740261.07,
@@ -312,7 +316,8 @@
    "202509": -14810759.4199999,
    "202512": -39812736.9900001,
    "202603": 26659555.94,
-   "202606": 55905296.75
+   "202606": 55905296.75,
+   "202609": -32263758.0
   },
   "indice_basileia": {
    "202503": 41.6397730549524,
@@ -396,7 +401,8 @@
    "202509": -0.9493880849169103,
    "202512": -2.626521797966239,
    "202603": 1.7436134778570693,
-   "202606": 3.6228271567328783
+   "202606": 3.6228271567328783,
+   "202609": -2.1442963832855813
   },
   "npl_pct": {
    "202503": 8.556130209419873,
@@ -471,7 +477,8 @@
    "202509": 54.58069808263907,
    "202512": 54.82175096615593,
    "202603": 48.58762541570559,
-   "202606": 45.94094578716733
+   "202606": 45.94094578716733,
+   "202609": 44.78094590340437
   },
   "atraso15_consignado_pf": {
    "202503": 0.0,
@@ -555,5 +562,58 @@
    "202609": 3.277043951577985
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "19468242",
+    "nome": "IFOOD PAGO INSTITUIÇÃO DE PAGAMENTO S.A.",
+    "sr": "S5",
+    "ativo_brl": 5449129546.66
+   },
+   {
+    "cod": "89990501",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DE IBIRAIARAS - SICREDI IBIRAIARAS RS/MG",
+    "sr": "S4",
+    "ativo_brl": 5445590823.77
+   },
+   {
+    "cod": "43180355",
+    "nome": "PEFISA S.A. - CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
+    "sr": "S4",
+    "ativo_brl": 5339832374.25
+   },
+   {
+    "cod": "90497256",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO INTERESTADOS - SICREDI INTERESTADOS RS/ES",
+    "sr": "S4",
+    "ativo_brl": 5717764837.53
+   },
+   {
+    "cod": "20855875",
+    "nome": "NEON PAGAMENTOS S.A. - INSTITUIÇÃO DE PAGAMENTO",
+    "sr": "S4",
+    "ativo_brl": 5818581170.63
+   },
+   {
+    "cod": "81723108",
+    "nome": "CREDICOAMO CREDITO RURAL COOPERATIVA",
+    "sr": "S4",
+    "ativo_brl": 5211082964.28
+   },
+   {
+    "cod": "38372267",
+    "nome": "MAREE INSTITUIÇÃO DE PAGAMENTO LTDA.",
+    "sr": "S4",
+    "ativo_brl": 5845643508.05
+   },
+   {
+    "cod": "02015588",
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DO CENTRO SUL RONDONIENSE - SICOOB CREDIP.",
+    "sr": "S5",
+    "ativo_brl": 5924897769.68
+   }
+  ]
+ }
 }

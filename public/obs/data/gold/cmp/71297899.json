@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DO OESTE MINEIRO LTDA. - SICOOB CREDICOPA",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P4",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 2839373639.94,
    "202512": 4512046631.64,
    "202603": 4270338891.6,
-   "202606": 4139220006.43
+   "202606": 4139220006.43,
+   "202609": 4200633213.87
   },
   "patrimonio_liquido": {
    "201503": 48047986.64,
@@ -150,7 +151,8 @@
    "202509": 379849339.08,
    "202512": 558635500.14,
    "202603": 478438211.13,
-   "202606": 372063472.29
+   "202606": 372063472.29,
+   "202609": 361410974.0
   },
   "carteira_credito": {
    "201503": 106191097.83,
@@ -198,7 +200,8 @@
    "202509": 1775928939.88,
    "202512": 2661151085.04,
    "202603": 2450577378.87,
-   "202606": 2205441761.39
+   "202606": 2205441761.39,
+   "202609": 2059200596.98
   },
   "carteira_pf": {
    "202503": 428183448.22,
@@ -264,7 +267,8 @@
    "202509": 2027209605.6,
    "202512": 3116880075.37,
    "202603": 3032857378.09,
-   "202606": 3072792868.44
+   "202606": 3072792868.44,
+   "202609": 3207969669.51
   },
   "lucro_liquido": {
    "201503": 1928904.8,
@@ -312,7 +316,8 @@
    "202509": -30634172.19,
    "202512": -12899479.9599999,
    "202603": -80648270.1199999,
-   "202606": -175223977.66
+   "202606": -175223977.66,
+   "202609": 2267221.49
   },
   "indice_basileia": {
    "202503": 30.8977402068703,
@@ -396,7 +401,8 @@
    "202509": -8.06482176965119,
    "202512": -2.309104945311774,
    "202603": -16.8565696141871,
-   "202606": -47.095184211855106
+   "202606": -47.095184211855106,
+   "202609": 0.6273250269373393
   },
   "npl_pct": {
    "202503": 5.951296406081152,
@@ -471,7 +477,8 @@
    "202509": 62.54650373937852,
    "202512": 58.97880279824918,
    "202603": 57.38601645153797,
-   "202606": 53.28157860572752
+   "202606": 53.28157860572752,
+   "202609": 49.02119495176966
   },
   "atraso15_consignado_pf": {
    "202503": 1.2233412183972432,
@@ -561,5 +568,58 @@
    "202609": 2.2459530310149525
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "90729369",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO REGIÕES DAS CULTURAS - SICREDI DAS CULTURAS RS/MG",
+    "sr": "S4",
+    "ativo_brl": 4217824872.48
+   },
+   {
+    "cod": "78840071",
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DE ASSOCIADOS DO ALTO URUGUAI CATARINENSE - SICOOB CREDIAUC",
+    "sr": "S5",
+    "ativo_brl": 4241617128.26
+   },
+   {
+    "cod": "25021356",
+    "nome": "DLOCAL BRASIL INSTITUIÇÃO DE PAGAMENTO S.A.",
+    "sr": null,
+    "ativo_brl": 4243531276.58
+   },
+   {
+    "cod": "10736214",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DO PLANALTO CENTRAL - SICREDI PLANALTO CENTRAL",
+    "sr": "S4",
+    "ativo_brl": 4354443868.95
+   },
+   {
+    "cod": "87781530",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO INTEGRAÇÃO DE ESTADOS DO RIO GRANDE DO SUL, SANTA CATARINA E MINAS GERAIS - SICREDI INTEGRAÇÃO DE ESTADOS RS/SC/MG",
+    "sr": "S4",
+    "ativo_brl": 4023319865.57
+   },
+   {
+    "cod": "70431630",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO UNIVALES - SICREDI UNIVALES MT/RO",
+    "sr": "S4",
+    "ativo_brl": 4400021387.94
+   },
+   {
+    "cod": "00075847",
+    "nome": "COOPERATIVA DE CRÉDITO UNICRED CENTRO-SUL LTDA - UNICRED CENTRO-SUL",
+    "sr": "S5",
+    "ativo_brl": 3997278119.91
+   },
+   {
+    "cod": "87900601",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO BOTUCARAÍ - SICREDI BOTUCARAÍ RS/MG",
+    "sr": "S4",
+    "ativo_brl": 3990579935.28
+   }
+  ]
+ }
 }

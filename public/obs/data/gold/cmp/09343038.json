@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO SICREDI ALTO SERTÃO PARAIBANO - SICREDI ALTO SERTÃO PARAIBANO",
  "sr": "S4",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P3",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 326206011.64,
    "202512": 346316970.24,
    "202603": 351866222.8,
-   "202606": 383223081.76
+   "202606": 383223081.76,
+   "202609": 381980116.82
   },
   "patrimonio_liquido": {
    "201503": 7633390.03,
@@ -150,7 +151,8 @@
    "202509": 82282002.57,
    "202512": 77020080.02,
    "202603": 76134865.25,
-   "202606": 82637755.02
+   "202606": 82637755.02,
+   "202609": 74179306.48
   },
   "carteira_credito": {
    "201503": 17807712.15,
@@ -198,7 +200,8 @@
    "202509": 147266866.99,
    "202512": 155134608.24,
    "202603": 165558152.5,
-   "202606": 180278299.53
+   "202606": 180278299.53,
+   "202609": 180333757.42
   },
   "carteira_pf": {
    "202503": 25368857.61,
@@ -264,7 +267,8 @@
    "202509": 222261376.1,
    "202512": 246263894.38,
    "202603": 250474814.35,
-   "202606": 273120842.72
+   "202606": 273120842.72,
+   "202609": 276665424.9
   },
   "lucro_liquido": {
    "201503": 470885.06,
@@ -312,7 +316,8 @@
    "202509": 3524113.0,
    "202512": 7224253.82,
    "202603": 3847281.1,
-   "202606": 6840531.78
+   "202606": 6840531.78,
+   "202609": 3389787.4
   },
   "indice_basileia": {
    "202503": 52.5732378097603,
@@ -423,7 +428,8 @@
    "202509": 4.282969409989653,
    "202512": 9.37970178442305,
    "202603": 5.053244774738733,
-   "202606": 8.277731865228494
+   "202606": 8.277731865228494,
+   "202609": 4.569721072970592
   },
   "npl_pct": {
    "202503": 2.1506412183787553,
@@ -498,7 +504,8 @@
    "202509": 45.1453565339327,
    "202512": 44.795554815720024,
    "202603": 47.05144790044337,
-   "202606": 47.04265168529238
+   "202606": 47.04265168529238,
+   "202609": 47.21024720377748
   },
   "atraso15_cartao_de_credito_pf": {
    "202503": 2.9199890065608174,
@@ -573,5 +580,58 @@
    "202609": 0.45028996667554344
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "50489148",
+    "nome": "MONTE BRAVO CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+    "sr": "S4",
+    "ativo_brl": 384191077.4
+   },
+   {
+    "cod": "07070495",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO EMPREENDEDORES - SICREDI EMPREENDEDORES PR",
+    "sr": "S4",
+    "ativo_brl": 377539562.92
+   },
+   {
+    "cod": "13059145",
+    "nome": "EBURY BANCO DE CÂMBIO S.A.",
+    "sr": "S4",
+    "ativo_brl": 387722481.11
+   },
+   {
+    "cod": "30723871",
+    "nome": "BANQI INSTITUICAO DE PAGAMENTO LTDA.",
+    "sr": "S5",
+    "ativo_brl": 375653447.17
+   },
+   {
+    "cod": "47965438",
+    "nome": "EQI INVESTIMENTOS CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+    "sr": "S4",
+    "ativo_brl": 388927823.61
+   },
+   {
+    "cod": "07194313",
+    "nome": "COOPERATIVA DE CRÉDITO HORIZONTE - SICOOB HORIZONTE",
+    "sr": "S5",
+    "ativo_brl": 372683127.5
+   },
+   {
+    "cod": "02282165",
+    "nome": "COOPERATIVA DE CRÉDITO DO SUDOESTE BAIANO LTDA - SICOOB CREDICONQUISTA",
+    "sr": "S5",
+    "ativo_brl": 392870924.15
+   },
+   {
+    "cod": "09437293",
+    "nome": "BRINKS PAY INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 368233688.12
+   }
+  ]
+ }
 }

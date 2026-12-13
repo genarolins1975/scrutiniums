@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DO ESTADO DO RIO DE JANEIRO - SICOOB FLUMINENSE",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P3",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 568327689.81,
    "202512": 557391145.24,
    "202603": 565019145.7,
-   "202606": 597044255.16
+   "202606": 597044255.16,
+   "202609": 606438623.45
   },
   "patrimonio_liquido": {
    "201503": 16281518.77,
@@ -150,7 +151,8 @@
    "202509": 58115401.5,
    "202512": 57579034.36,
    "202603": 54389178.11,
-   "202606": 59687822.22
+   "202606": 59687822.22,
+   "202609": 59369364.6
   },
   "carteira_credito": {
    "201503": 22322438.11,
@@ -198,7 +200,8 @@
    "202509": 360899343.29,
    "202512": 354342130.88,
    "202603": 352701039.01,
-   "202606": 349471231.92
+   "202606": 349471231.92,
+   "202609": 364380088.25
   },
   "carteira_pf": {
    "202503": 115068139.55,
@@ -264,7 +267,8 @@
    "202509": 458778296.87,
    "202512": 453140857.04,
    "202603": 463808999.88,
-   "202606": 493030957.89
+   "202606": 493030957.89,
+   "202609": 504271958.41
   },
   "lucro_liquido": {
    "201503": 403608.51,
@@ -312,7 +316,8 @@
    "202509": -3832806.84999999,
    "202512": -6109517.40000001,
    "202603": -4646812.13,
-   "202606": -1026386.12000001
+   "202606": -1026386.12000001,
+   "202609": -1089842.57
   },
   "indice_basileia": {
    "202503": 21.3209011821548,
@@ -396,7 +401,8 @@
    "202509": -6.595165396904277,
    "202512": -10.610663183063512,
    "202603": -8.543633662935672,
-   "202606": -1.7195904990751898
+   "202606": -1.7195904990751898,
+   "202609": -1.8356985582426129
   },
   "npl_pct": {
    "202503": 6.553857467081365,
@@ -471,7 +477,8 @@
    "202509": 63.50198129720792,
    "202512": 63.57153928726807,
    "202603": 62.42284738387759,
-   "202606": 58.5335557456032
+   "202606": 58.5335557456032,
+   "202609": 60.08523767451672
   },
   "atraso15_consignado_pf": {
    "202503": 0.22629723665043575,
@@ -555,5 +562,58 @@
    "202609": 0.0
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "37374538",
+    "nome": "SWILE INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 598791667.26
+   },
+   {
+    "cod": "02587492",
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DE ASSOCIADOS URUBICI - SICOOB CREDIARAUCÁRIA/SC",
+    "sr": "S5",
+    "ativo_brl": 615290079.7
+   },
+   {
+    "cod": "36588217",
+    "nome": "WISE BRASIL CORRETORA DE CÂMBIO LTDA",
+    "sr": "S4",
+    "ativo_brl": 616100752.02
+   },
+   {
+    "cod": "05247312",
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO BURITIS - SICOOB BURITIS",
+    "sr": "S5",
+    "ativo_brl": 616454949.51
+   },
+   {
+    "cod": "02197569",
+    "nome": "COOPERATIVA DE CRÉDITO CREDSAOPAULO - SICOOB CREDSAOPAULO",
+    "sr": "S5",
+    "ativo_brl": 594741760.24
+   },
+   {
+    "cod": "17361536",
+    "nome": "COOPERATIVA DE CRÉDITO DA REGIÃO E COLAR METROPOLITANO DO VALE DO AÇO LTDA. - SICOOB COSMIPA",
+    "sr": "S5",
+    "ativo_brl": 592861090.62
+   },
+   {
+    "cod": "09033698",
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DE RIO VERDE E REGIÃO LTDA.",
+    "sr": "S5",
+    "ativo_brl": 625662262.62
+   },
+   {
+    "cod": "62895230",
+    "nome": "CREDI-SHOP S/A - INSTITUIÇÃO DE PAGAMENTO",
+    "sr": "S5",
+    "ativo_brl": 628250936.28
+   }
+  ]
+ }
 }

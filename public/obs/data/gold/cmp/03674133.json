@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO MÚTUO DOS EMPREGADOS EM INSTITUIÇÕES DO SISTEMA FINANCEIRO NAS REGIÕES DE SÃO PAULO E CAMPINAS (SP) - CREDISCOOP",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P1",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 2329479.24,
    "202512": 2237009.11,
    "202603": 2339227.24,
-   "202606": 2162956.06
+   "202606": 2162956.06,
+   "202609": 3377127.62
   },
   "patrimonio_liquido": {
    "201503": 3238154.27,
@@ -150,7 +151,8 @@
    "202509": 887313.83,
    "202512": 837994.78,
    "202603": 857911.01,
-   "202606": 754785.34
+   "202606": 754785.34,
+   "202609": 650985.84
   },
   "carteira_credito": {
    "201503": 4256042.71,
@@ -198,7 +200,8 @@
    "202509": 1084391.41,
    "202512": 1043298.11,
    "202603": 1062422.6,
-   "202606": 962427.37
+   "202606": 962427.37,
+   "202609": 916360.33
   },
   "carteira_pf": {
    "202503": 1587643.48,
@@ -258,7 +261,8 @@
    "202509": 1285390.69,
    "202512": 1269245.61,
    "202603": 1354901.45,
-   "202606": 1253384.07
+   "202606": 1253384.07,
+   "202609": 2565754.13
   },
   "lucro_liquido": {
    "201503": 154553.41,
@@ -306,7 +310,8 @@
    "202509": -112397.1,
    "202512": -175726.58,
    "202603": 21492.05,
-   "202606": -60132.4
+   "202606": -60132.4,
+   "202609": -122764.58
   },
   "indice_basileia": {
    "202503": 39.0710910392736,
@@ -390,7 +395,8 @@
    "202509": -12.667119140924472,
    "202512": -20.96988957377515,
    "202603": 2.5051607625364314,
-   "202606": -7.96682140116818
+   "202606": -7.96682140116818,
+   "202609": -18.858256578975666
   },
   "npl_pct": {
    "202503": 10.662960049443846,
@@ -465,7 +471,8 @@
    "202509": 46.5508080681586,
    "202512": 46.63808052171947,
    "202603": 45.41767391525417,
-   "202606": 44.49592794779197
+   "202606": 44.49592794779197,
+   "202609": 27.134311554385377
   },
   "atraso15_credito_pessoal_pf": {
    "202503": 1.164289523540333,
@@ -480,5 +487,58 @@
    "202609": 0.0
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "58367961",
+    "nome": "BIT SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 3364891.6
+   },
+   {
+    "cod": "42627615",
+    "nome": "PROVU SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 3432569.88
+   },
+   {
+    "cod": "97447304",
+    "nome": "MOMENTO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA",
+    "sr": "S4",
+    "ativo_brl": 3317699.31
+   },
+   {
+    "cod": "37800856",
+    "nome": "GREEN ALTERNATIVE INVESTMENTS DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+    "sr": "S4",
+    "ativo_brl": 3437957.58
+   },
+   {
+    "cod": "56047774",
+    "nome": "NAGRO SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 3268891.65
+   },
+   {
+    "cod": "05658367",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DO SEBRAE BAHIA LTDA.",
+    "sr": "S5",
+    "ativo_brl": 3248446.79
+   },
+   {
+    "cod": "73279093",
+    "nome": "PACIFIC INVEST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA",
+    "sr": "S4",
+    "ativo_brl": 3545339.1
+   },
+   {
+    "cod": "19324634",
+    "nome": "LAMARA SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 3181304.92
+   }
+  ]
+ }
 }

@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CREDITO, POUPANCA E INVESTIMENTO DO RIO DE JANEIRO - SICREDI RIO RJ",
  "sr": "S4",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P3",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 357654177.66,
    "202512": 378284829.44,
    "202603": 388287005.74,
-   "202606": 457817853.65
+   "202606": 457817853.65,
+   "202609": 468225704.0
   },
   "patrimonio_liquido": {
    "201503": 68159000.4,
@@ -150,7 +151,8 @@
    "202509": 48499226.5,
    "202512": 48778932.32,
    "202603": 43090104.25,
-   "202606": 46711117.79
+   "202606": 46711117.79,
+   "202609": 46435294.47
   },
   "carteira_credito": {
    "201503": 249670907.91,
@@ -198,7 +200,8 @@
    "202509": 169805542.16,
    "202512": 188464574.25,
    "202603": 182141158.24,
-   "202606": 188112870.4
+   "202606": 188112870.4,
+   "202609": 186489622.33
   },
   "carteira_pf": {
    "202503": 78050276.11,
@@ -264,7 +267,8 @@
    "202509": 285165926.37,
    "202512": 305930461.9,
    "202603": 320399857.56,
-   "202606": 387105967.63
+   "202606": 387105967.63,
+   "202609": 395399880.13
   },
   "lucro_liquido": {
    "201503": 202408.080000002,
@@ -312,7 +316,8 @@
    "202509": -798171.889999999,
    "202512": -218642.969999995,
    "202603": -5757217.64000001,
-   "202606": -866742.000000001
+   "202606": -866742.000000001,
+   "202609": -142022.05
   },
   "indice_basileia": {
    "202503": 26.2054005929248,
@@ -423,7 +428,8 @@
    "202509": -1.645741484145111,
    "202512": -0.4482323814831603,
    "202603": -13.360881205108734,
-   "202606": -1.8555368422066634
+   "202606": -1.8555368422066634,
+   "202609": -0.3058493579528279
   },
   "npl_pct": {
    "202503": 6.389699305522834,
@@ -498,7 +504,8 @@
    "202509": 47.47757827714339,
    "202512": 49.82081214543987,
    "202603": 46.908898713433416,
-   "202606": 41.089020207545595
+   "202606": 41.089020207545595,
+   "202609": 39.82900142748251
   },
   "atraso15_cartao_de_credito_pf": {
    "202503": 9.713916112971944,
@@ -580,5 +587,58 @@
    "202609": 0.9057728416701926
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "32246162",
+    "nome": "AIBR INSTITUIÇÃO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 459329250.69
+   },
+   {
+    "cod": "32343119",
+    "nome": "MÊNTORE INSTITUIÇÃO DE PAGAMENTO S.A.",
+    "sr": null,
+    "ativo_brl": 453124804.09
+   },
+   {
+    "cod": "04853988",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO BANDEIRANTES - SICREDI BANDEIRANTES SP",
+    "sr": "S4",
+    "ativo_brl": 446380805.44
+   },
+   {
+    "cod": "71441406",
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DE PEDRO LEOPOLDO LTDA - SICOOB CREDIPEL",
+    "sr": "S5",
+    "ativo_brl": 442314933.77
+   },
+   {
+    "cod": "13140088",
+    "nome": "ACESSO SOLUÇÕES DE PAGAMENTO S.A. - INSTITUIÇÃO DE PAGAMENTO",
+    "sr": "S2",
+    "ativo_brl": 439124639.68
+   },
+   {
+    "cod": "53842122",
+    "nome": "URBANO S.A. - SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
+    "sr": "S4",
+    "ativo_brl": 499285729.69
+   },
+   {
+    "cod": "03311443",
+    "nome": "PARATI - CREDITO, FINANCIAMENTO E INVESTIMENTO S.A.",
+    "sr": "S5",
+    "ativo_brl": 503361893.89
+   },
+   {
+    "cod": "04181542",
+    "nome": "COOPERATIVA DE CREDITO DE LIVRE ADMISSAO DE PITANGUI E REGIAO LTDA. - SICOOB CREDPIT",
+    "sr": "S5",
+    "ativo_brl": 508246231.26
+   }
+  ]
+ }
 }

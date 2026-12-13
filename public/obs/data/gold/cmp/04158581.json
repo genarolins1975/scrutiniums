@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS BANCÁRIOS DE JUIZ DE FORA LTDA. - COCBAN",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P1",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 526168.5,
    "202512": 515275.86,
    "202603": 488188.04,
-   "202606": 493425.4
+   "202606": 493425.4,
+   "202609": 471518.3
   },
   "patrimonio_liquido": {
    "201503": 324694.73,
@@ -150,7 +151,8 @@
    "202509": 494416.84,
    "202512": 494526.05,
    "202603": 468790.09,
-   "202606": 468861.94
+   "202606": 468861.94,
+   "202609": 453995.09
   },
   "carteira_credito": {
    "201503": 443790.77,
@@ -198,7 +200,8 @@
    "202509": 422183.81,
    "202512": 436845.65,
    "202603": 332558.22,
-   "202606": 251446.17
+   "202606": 251446.17,
+   "202609": 363330.74
   },
   "carteira_pf": {
    "202503": 448590.57,
@@ -255,7 +258,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "lucro_liquido": {
    "201503": -4442.79000000001,
@@ -303,7 +307,8 @@
    "202509": 279.619999999999,
    "202512": -7741.25,
    "202603": -5161.96,
-   "202606": 59.8899999999921
+   "202606": 59.8899999999921,
+   "202609": -16656.62
   },
   "indice_basileia": {
    "202503": 131.222108502885,
@@ -387,7 +392,8 @@
    "202509": 0.05655551700059386,
    "202512": -1.565387708089392,
    "202603": -1.1011239593396693,
-   "202606": 0.01277348295747616
+   "202606": 0.01277348295747616,
+   "202609": -3.668898709895739
   },
   "npl_pct": {
    "202503": 5.436790612874452,
@@ -462,7 +468,8 @@
    "202509": 80.23737833032574,
    "202512": 84.77898615316465,
    "202603": 68.12092733775287,
-   "202606": 50.959308134522466
+   "202606": 50.959308134522466,
+   "202609": 77.05549074129254
   },
   "atraso15_credito_pessoal_pf": {
    "202503": 5.436790612874452,
@@ -474,5 +481,58 @@
    "202609": 7.831883832160612
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "72556996",
+    "nome": "ÍCARO CORRETORA DE CÂMBIO LTDA",
+    "sr": "S5",
+    "ativo_brl": 474296.66
+   },
+   {
+    "cod": "89784367",
+    "nome": "EBADIVAL - E. BAGGIO DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+    "sr": "S5",
+    "ativo_brl": 511512.25
+   },
+   {
+    "cod": "08520517",
+    "nome": "SOL CORRETORA DE CÂMBIO S.A.",
+    "sr": "S4",
+    "ativo_brl": 417591.91
+   },
+   {
+    "cod": "02447184",
+    "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS EMPREGADOS DO COLEGIO SANTO INACIO - COESI",
+    "sr": "S5",
+    "ativo_brl": 533003.74
+   },
+   {
+    "cod": "59855096",
+    "nome": "EURO17 SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 574970.28
+   },
+   {
+    "cod": "07333726",
+    "nome": "ONNIX CORRETORA DE CÂMBIO LTDA.",
+    "sr": "S4",
+    "ativo_brl": 794760.82
+   },
+   {
+    "cod": "71502181",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS BANCÁRIOS DE BELO HORIZONTE E REGIÃO METROPOLITANA LTDA. - COOPEB",
+    "sr": "S5",
+    "ativo_brl": 814581.91
+   },
+   {
+    "cod": "80202872",
+    "nome": "CORREPARTI CORRETORA DE CAMBIO LTDA",
+    "sr": "S5",
+    "ativo_brl": 887723.28
+   }
+  ]
+ }
 }

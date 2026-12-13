@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CREDITO DE LIVRE ADMISSÃO DO VALE DO SÃO PATRICIO LTDA.",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P3",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 631675197.58,
    "202512": 686123894.06,
    "202603": 674066235.37,
-   "202606": 654787250.39
+   "202606": 654787250.39,
+   "202609": 709665700.16
   },
   "patrimonio_liquido": {
    "201503": 85200896.37,
@@ -150,7 +151,8 @@
    "202509": 150040187.16,
    "202512": 148960921.29,
    "202603": 144134574.86,
-   "202606": 151640449.69
+   "202606": 151640449.69,
+   "202609": 152957332.41
   },
   "carteira_credito": {
    "201503": 89551679.49,
@@ -198,7 +200,8 @@
    "202509": 416781278.42,
    "202512": 415036653.21,
    "202603": 421352433.26,
-   "202606": 387009601.21
+   "202606": 387009601.21,
+   "202609": 418952172.94
   },
   "carteira_pf": {
    "202503": 323129559.17,
@@ -264,7 +267,8 @@
    "202509": 381607556.31,
    "202512": 434945108.26,
    "202603": 424293225.37,
-   "202606": 432641355.84
+   "202606": 432641355.84,
+   "202609": 470025568.21
   },
   "lucro_liquido": {
    "201503": 2297491.41,
@@ -312,7 +316,8 @@
    "202509": 2616366.21,
    "202512": 1335172.03,
    "202603": -5095403.05999999,
-   "202606": -1379579.48
+   "202606": -1379579.48,
+   "202609": 2813975.91
   },
   "indice_basileia": {
    "202503": 32.197489755734395,
@@ -396,7 +401,8 @@
    "202509": 1.74377695704282,
    "202512": 0.8963236924405572,
    "202603": -3.5351705619205025,
-   "202606": -0.9097701060767673
+   "202606": -0.9097701060767673,
+   "202609": 1.8397129877090017
   },
   "npl_pct": {
    "202503": 2.7219297227332064,
@@ -471,7 +477,8 @@
    "202509": 65.98031393613736,
    "202512": 60.49004513661581,
    "202603": 62.50905491931612,
-   "202606": 59.10463299025629
+   "202606": 59.10463299025629,
+   "202609": 59.03514469496607
   },
   "atraso15_consignado_pf": {
    "202609": 0.0
@@ -549,5 +556,58 @@
    "202609": 0.0
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "02057584",
+    "nome": "COOPERATIVA DE CRÉDITO SICOOB SERTÃO LTDA",
+    "sr": "S5",
+    "ativo_brl": 729447865.37
+   },
+   {
+    "cod": "04490531",
+    "nome": "COOPERATIVA DE CRÉDITO E INVESTIMENTO COM INTERAÇÃO SOLIDÁRIA DE GOIÁS - CRESOL GOIÁS",
+    "sr": "S5",
+    "ativo_brl": 675706837.16
+   },
+   {
+    "cod": "21661202",
+    "nome": "COOPERATIVA DE CRÉDITO CREDICAMPO LTDA.- SICOOB CREDICAMPO",
+    "sr": "S5",
+    "ativo_brl": 745730122.24
+   },
+   {
+    "cod": "07252614",
+    "nome": "COOPERATIVA DE CRÉDITO E INVESTIMENTO COM INTERAÇÃO SOLIDÁRIA CONFIANÇA - CRESOL CONFIANÇA",
+    "sr": "S5",
+    "ativo_brl": 746916875.23
+   },
+   {
+    "cod": "01187961",
+    "nome": "COOPERATIVA DE CRÉDITO DO DISTRITO FEDERAL E ENTORNO LTDA",
+    "sr": "S5",
+    "ativo_brl": 673763218.87
+   },
+   {
+    "cod": "07412987",
+    "nome": "COOPERATIVA DE CRÉDITO E ECONOMIA COM INTERAÇÃO SOLIDÁRIA - CRESOL ALIANÇA",
+    "sr": "S5",
+    "ativo_brl": 755377447.62
+   },
+   {
+    "cod": "33737818",
+    "nome": "COOPERATIVA CENTRAL DE CRÉDITO, POUPANÇA E INVESTIMENTO DE MATO GROSSO DO SUL, GOIÁS, DISTRITO FEDERAL E TOCANTINS - CENTRAL SICREDI BRASIL CENTRAL",
+    "sr": "S4",
+    "ativo_brl": 765621977.36
+   },
+   {
+    "cod": "07318874",
+    "nome": "COOPERATIVA DE CRÉDITO SICOOB MÉDIO OESTE",
+    "sr": "S5",
+    "ativo_brl": 768483730.46
+   }
+  ]
+ }
 }

@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS FUNCIONÁRIOS DO ATACADÃO",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P2",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -101,7 +101,8 @@
    "202506": 168771551.47,
    "202509": 180440192.53,
    "202603": 184487937.71,
-   "202606": 190193431.74
+   "202606": 190193431.74,
+   "202609": 198808430.67
   },
   "patrimonio_liquido": {
    "201503": 27515234.91,
@@ -148,7 +149,8 @@
    "202506": 153075645.23,
    "202509": 164643562.16,
    "202603": 167746978.07,
-   "202606": 169625255.04
+   "202606": 169625255.04,
+   "202609": 177930957.99
   },
   "carteira_credito": {
    "201503": 24913271.38,
@@ -195,7 +197,8 @@
    "202506": 74012117.36,
    "202509": 78467669.96,
    "202603": 78536226.17,
-   "202606": 79646267.9
+   "202606": 79646267.9,
+   "202609": 87572873.87
   },
   "carteira_pf": {
    "202503": 84286751.31,
@@ -251,7 +254,8 @@
    "202506": 0.0,
    "202509": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "lucro_liquido": {
    "201503": 1216217.21,
@@ -298,7 +302,8 @@
    "202506": 13191428.22,
    "202509": 7458678.29,
    "202603": 7431895.09,
-   "202606": 15315712.03
+   "202606": 15315712.03,
+   "202609": 7995913.52
   },
   "indice_basileia": {
    "202503": 100.191390193435,
@@ -377,7 +382,8 @@
    "202506": 8.617587860027994,
    "202509": 4.530197350049852,
    "202603": 4.430419656739632,
-   "202606": 9.029146058697652
+   "202606": 9.029146058697652,
+   "202609": 4.493829297793913
   },
   "npl_pct": {
    "202503": 4.224673432842977,
@@ -450,7 +456,8 @@
    "202506": 43.85343188194607,
    "202509": 43.48680239129868,
    "202603": 42.569843397269985,
-   "202606": 41.87645554914787
+   "202606": 41.87645554914787,
+   "202609": 44.04887336762961
   },
   "atraso15_consignado_pf": {
    "202503": 1.8942223240590008,
@@ -480,5 +487,58 @@
    "202609": 2.5782060834792646
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "05597773",
+    "nome": "CREDISIS CREDIBRÁS COOPERATIVA DE CRÉDITO E INVESTIMENTO DE LIVRE ADMISSÃO DO OESTE DE RONDÔNIA",
+    "sr": "S5",
+    "ativo_brl": 198986621.52
+   },
+   {
+    "cod": "50871921",
+    "nome": "MT INSTITUICAO DE PAGAMENTO SA",
+    "sr": null,
+    "ativo_brl": 200468846.04
+   },
+   {
+    "cod": "33630661",
+    "nome": "GOWD INSTITUIÇÃO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 200900466.06
+   },
+   {
+    "cod": "07946216",
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO SICOOB UNIÃO SUDESTE",
+    "sr": "S5",
+    "ativo_brl": 201668682.59
+   },
+   {
+    "cod": "68757681",
+    "nome": "SIMPAUL CORRETORA DE CAMBIO E VALORES MOBILIARIOS  S.A.",
+    "sr": "S4",
+    "ativo_brl": 202405261.35
+   },
+   {
+    "cod": "07314204",
+    "nome": "VOX INSTITUICAO DE PAGAMENTO S.A.",
+    "sr": null,
+    "ativo_brl": 202509132.63
+   },
+   {
+    "cod": "28080769",
+    "nome": "BOLT CARD INSTITUIÇÃO DE PAGAMENTOS LTDA.",
+    "sr": "S4",
+    "ativo_brl": 192143022.65
+   },
+   {
+    "cod": "30980539",
+    "nome": "OKTO INSTITUIÇÃO DE PAGAMENTO S.A.",
+    "sr": null,
+    "ativo_brl": 206781654.87
+   }
+  ]
+ }
 }

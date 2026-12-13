@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CREDITO DE LIVRE ADMISSAO DE PARA DE MINAS LTDA - SICOOB ASCICRED",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P3",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 750364943.19,
    "202512": 762787589.33,
    "202603": 799260415.04,
-   "202606": 864128078.06
+   "202606": 864128078.06,
+   "202609": 893089639.39
   },
   "patrimonio_liquido": {
    "201503": 14564481.16,
@@ -150,7 +151,8 @@
    "202509": 84535394.21,
    "202512": 86637357.87,
    "202603": 91666902.86,
-   "202606": 91984273.96
+   "202606": 91984273.96,
+   "202609": 98006944.01
   },
   "carteira_credito": {
    "201503": 35379282.6,
@@ -198,7 +200,8 @@
    "202509": 208313011.34,
    "202512": 218604440.58,
    "202603": 231819380.81,
-   "202606": 254443726.09
+   "202606": 254443726.09,
+   "202609": 262823218.31
   },
   "carteira_pf": {
    "202503": 47993791.35,
@@ -264,7 +267,8 @@
    "202509": 646765652.62,
    "202512": 656050395.92,
    "202603": 686850966.76,
-   "202606": 750266450.88
+   "202606": 750266450.88,
+   "202609": 771614838.57
   },
   "lucro_liquido": {
    "201503": 1172898.73,
@@ -312,7 +316,8 @@
    "202509": 4215340.07999999,
    "202512": 8624594.12,
    "202603": 5017878.30000001,
-   "202606": 12534069.1
+   "202606": 12534069.1,
+   "202609": 6116099.48
   },
   "indice_basileia": {
    "202503": 27.354603282802596,
@@ -396,7 +401,8 @@
    "202509": 4.986479473353354,
    "202512": 9.954821259601736,
    "202603": 5.474034949848431,
-   "202606": 13.626317369695744
+   "202606": 13.626317369695744,
+   "202609": 6.240475653823011
   },
   "npl_pct": {
    "202503": 1.8274846710633987,
@@ -471,7 +477,8 @@
    "202509": 27.761559655813105,
    "202512": 28.658625761335838,
    "202603": 29.004236472589263,
-   "202606": 29.445140431177258
+   "202606": 29.445140431177258,
+   "202609": 29.428537373864742
   },
   "atraso15_credito_pessoal_pf": {
    "202503": 1.0233128358185382,
@@ -535,5 +542,58 @@
    "202609": 0.3280250780210277
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "03795072",
+    "nome": "CONFEDERACAO DAS COOPERATIVAS DO SICREDI - CONFEDERACAO SICREDI",
+    "sr": null,
+    "ativo_brl": 877334921.68
+   },
+   {
+    "cod": "04891850",
+    "nome": "CONFEDERACAO NACIONAL DAS COOPERATIVAS DO SICOOB LTDA",
+    "sr": null,
+    "ativo_brl": 911943821.04
+   },
+   {
+    "cod": "14625224",
+    "nome": "STELO S.A.",
+    "sr": null,
+    "ativo_brl": 857318934.47
+   },
+   {
+    "cod": "01152097",
+    "nome": "COOPERATIVA DE CRÉDITO CREDIMATA LTDA. - SICOOB CREDIMATA",
+    "sr": "S5",
+    "ativo_brl": 934445636.45
+   },
+   {
+    "cod": "12392983",
+    "nome": "MIRAE ASSET (BRASIL) CORRETORA DE CÂMBIO, TÍTULOS  E VALORES MOBILIÁRIOS LTDA.",
+    "sr": "S4",
+    "ativo_brl": 942782032.71
+   },
+   {
+    "cod": "01559914",
+    "nome": "SICOOB AC CREDI - COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DO LESTE E NORDESTE MINEIRO LTDA.",
+    "sr": "S5",
+    "ativo_brl": 950748814.18
+   },
+   {
+    "cod": "71243034",
+    "nome": "COOPERATIVA DE CRÉDITO CREDIJEQUITINHONHA LTDA. - SICOOB CREDIJEQUITINHONHA",
+    "sr": "S5",
+    "ativo_brl": 956688089.41
+   },
+   {
+    "cod": "86389236",
+    "nome": "COOPERATIVA DE CRÉDITO SICOOB UNI SUDESTE",
+    "sr": "S5",
+    "ativo_brl": 968585747.43
+   }
+  ]
+ }
 }

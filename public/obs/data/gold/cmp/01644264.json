@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DO MÉDIO PIRACICABA, CIRCUITO DO OURO, GRANDE BH E RIO GRANDE DO NORTE LTDA. -  SICOOB CREDIMEPI",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P4",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 3585521414.98,
    "202512": 3960750908.74,
    "202603": 3976395964.23,
-   "202606": 4165405376.57
+   "202606": 4165405376.57,
+   "202609": 4290991622.7
   },
   "patrimonio_liquido": {
    "201503": 32729602.23,
@@ -150,7 +151,8 @@
    "202509": 480918943.1,
    "202512": 493585654.85,
    "202603": 517444822.45,
-   "202606": 560244853.34
+   "202606": 560244853.34,
+   "202609": 588620438.56
   },
   "carteira_credito": {
    "201503": 91916202.64,
@@ -198,7 +200,8 @@
    "202509": 1943843646.45,
    "202512": 1956507151.88,
    "202603": 1909483415.52,
-   "202606": 1902039332.46
+   "202606": 1902039332.46,
+   "202609": 1988135972.32
   },
   "carteira_pf": {
    "202503": 274481569.86,
@@ -264,7 +267,8 @@
    "202509": 2954236917.39,
    "202512": 3348717743.98,
    "202603": 3330540362.45,
-   "202606": 3475566761.47
+   "202606": 3475566761.47,
+   "202609": 3568529509.23
   },
   "lucro_liquido": {
    "201503": 1947486.03,
@@ -312,7 +316,8 @@
    "202509": 29220927.5,
    "202512": 43104745.7,
    "202603": 23842389.97,
-   "202606": 69149055.95
+   "202606": 69149055.95,
+   "202609": 29973854.84
   },
   "indice_basileia": {
    "202503": 24.634290495007498,
@@ -396,7 +401,8 @@
    "202509": 6.076060824645857,
    "202512": 8.732981859673266,
    "202603": 4.607716404835389,
-   "202606": 12.342649028858636
+   "202606": 12.342649028858636,
+   "202609": 5.092221213610589
   },
   "npl_pct": {
    "202503": 2.4751663228181795,
@@ -471,7 +477,8 @@
    "202509": 54.21369506618448,
    "202512": 49.397379359622676,
    "202603": 48.02045451954274,
-   "202606": 45.66276653789295
+   "202606": 45.66276653789295,
+   "202609": 46.33278615139814
   },
   "atraso15_consignado_pf": {
    "202503": 0.41492711031905205,
@@ -555,5 +562,58 @@
    "202609": 0.0
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "10663610",
+    "nome": "DESENVOLVE SP - AGÊNCIA DE FOMENTO DO ESTADO DE SÃO PAULO S.A.",
+    "sr": "S4",
+    "ativo_brl": 4255652802.65
+   },
+   {
+    "cod": "25021356",
+    "nome": "DLOCAL BRASIL INSTITUIÇÃO DE PAGAMENTO S.A.",
+    "sr": null,
+    "ativo_brl": 4243531276.58
+   },
+   {
+    "cod": "04388688",
+    "nome": "COOPERATIVA DE CRÉDITO SICOOB ENGECRED LTDA.",
+    "sr": "S4",
+    "ativo_brl": 4204015332.83
+   },
+   {
+    "cod": "78632767",
+    "nome": "OURIBANK S.A. BANCO MÚLTIPLO",
+    "sr": "S4",
+    "ativo_brl": 4164558272.75
+   },
+   {
+    "cod": "03793242",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DO SUL DO ESTADO DE SANTA CATARINA - SICREDI SUL SC",
+    "sr": "S4",
+    "ativo_brl": 4614507723.1
+   },
+   {
+    "cod": "74064502",
+    "nome": "COOPERATIVA DE CRÉDITO UNICRED VALOR CAPITAL LTDA - UNICRED VALOR CAPITAL",
+    "sr": "S5",
+    "ativo_brl": 4712479792.25
+   },
+   {
+    "cod": "05503849",
+    "nome": "CLOUDWALK FINANCEIRA S.A. CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
+    "sr": "S4",
+    "ativo_brl": 4749031593.8
+   },
+   {
+    "cod": "48703388",
+    "nome": "ASA SOCIEDADE DE CRÉDITO FINANCIAMENTO E INVESTIMENTO S.A.",
+    "sr": "S5",
+    "ativo_brl": 4786441422.31
+   }
+  ]
+ }
 }

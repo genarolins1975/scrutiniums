@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DAS EMPRESAS CONTROLADAS E COLIGADAS DA USINA SANTA ADELIA - USAGRO",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P2",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 22870792.82,
    "202512": 24260002.31,
    "202603": 24041110.43,
-   "202606": 24807597.85
+   "202606": 24807597.85,
+   "202609": 25519921.4
   },
   "patrimonio_liquido": {
    "201503": 8044245.43,
@@ -150,7 +151,8 @@
    "202509": 19182246.13,
    "202512": 19947617.8,
    "202603": 20697156.78,
-   "202606": 20729395.42
+   "202606": 20729395.42,
+   "202609": 21486831.65
   },
   "carteira_credito": {
    "201503": 6006750.66,
@@ -198,7 +200,8 @@
    "202509": 13438837.31,
    "202512": 12550859.91,
    "202603": 13139059.62,
-   "202606": 12905559.04
+   "202606": 12905559.04,
+   "202609": 13258125.19
   },
   "carteira_pf": {
    "202503": 14860964.99,
@@ -255,7 +258,8 @@
    "202509": 2037768.0,
    "202512": 2567886.63,
    "202603": 1637389.76,
-   "202606": 2505307.08
+   "202606": 2505307.08,
+   "202609": 2457246.08
   },
   "lucro_liquido": {
    "201503": 116229.63,
@@ -303,7 +307,8 @@
    "202509": 471794.76,
    "202512": 1307280.63,
    "202603": 516020.27,
-   "202606": 1226741.25
+   "202606": 1226741.25,
+   "202609": 468625.98
   },
   "indice_basileia": {
    "202503": 105.290066128056,
@@ -387,7 +392,8 @@
    "202509": 2.4595386630043206,
    "202512": 6.553567664606046,
    "202603": 2.4931939951222617,
-   "202606": 5.9178824328683675
+   "202606": 5.9178824328683675,
+   "202609": 2.180991537670469
   },
   "npl_pct": {
    "202503": 2.7261166436541076,
@@ -462,7 +468,8 @@
    "202509": 58.75982269511897,
    "202512": 51.73478448032349,
    "202603": 54.65246565152106,
-   "202606": 52.02260661444896
+   "202606": 52.02260661444896,
+   "202609": 51.95206122382493
   },
   "atraso15_consignado_pf": {
    "202503": 0.5037563331743675,
@@ -492,5 +499,58 @@
    "202609": 0.1415548905754421
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "33444505",
+    "nome": "MR S.A INSTITUICAO DE PAGAMENTO",
+    "sr": null,
+    "ativo_brl": 25484377.86
+   },
+   {
+    "cod": "47631123",
+    "nome": "WEALTH HIGH GOVERNANCE DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+    "sr": "S5",
+    "ativo_brl": 25587346.68
+   },
+   {
+    "cod": "38320462",
+    "nome": "V3 INSTITUICAO DE PAGAMENTO S.A.",
+    "sr": null,
+    "ativo_brl": 25081863.1
+   },
+   {
+    "cod": "00250699",
+    "nome": "AGK CORRETORA DE CAMBIO S.A.",
+    "sr": "S4",
+    "ativo_brl": 24943597.52
+   },
+   {
+    "cod": "00460065",
+    "nome": "COLUNA S/A DISTRIBUIDORA DE TITULOS E VALORES MOBILIÁRIOS",
+    "sr": "S4",
+    "ativo_brl": 24547639.54
+   },
+   {
+    "cod": "48967968",
+    "nome": "VERT DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA",
+    "sr": "S4",
+    "ativo_brl": 24429829.22
+   },
+   {
+    "cod": "37470405",
+    "nome": "SMART SOLUTIONS GROUP INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 26877616.05
+   },
+   {
+    "cod": "37134759",
+    "nome": "TAMBASA SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 27246633.72
+   }
+  ]
+ }
 }

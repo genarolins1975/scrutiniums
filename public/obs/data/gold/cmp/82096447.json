@@ -3,7 +3,7 @@
  "nome": "CREDI&GENTE - COOPERATIVA DE CRÉDITO E INVESTIMENTOS",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P3",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 443321942.67,
    "202512": 451474270.33,
    "202603": 441919636.43,
-   "202606": 454673438.89
+   "202606": 454673438.89,
+   "202609": 460103744.54
   },
   "patrimonio_liquido": {
    "201503": 112614946.35,
@@ -150,7 +151,8 @@
    "202509": 170449956.59,
    "202512": 171886347.45,
    "202603": 161024483.23,
-   "202606": 161804334.23
+   "202606": 161804334.23,
+   "202609": 162562579.48
   },
   "carteira_credito": {
    "201503": 145752953.81,
@@ -198,7 +200,8 @@
    "202509": 161968687.61,
    "202512": 154139564.42,
    "202603": 147402512.04,
-   "202606": 143145927.68
+   "202606": 143145927.68,
+   "202609": 147357805.12
   },
   "carteira_pf": {
    "202503": 168976634.71,
@@ -264,7 +267,8 @@
    "202509": 251865662.59,
    "202512": 255569442.74,
    "202603": 266602144.17,
-   "202606": 276087436.98
+   "202606": 276087436.98,
+   "202609": 276553145.68
   },
   "lucro_liquido": {
    "201503": 5894646.81,
@@ -312,7 +316,8 @@
    "202509": 5877659.23,
    "202512": 10314153.32,
    "202603": 3887731.88,
-   "202606": 7106654.40999999
+   "202606": 7106654.40999999,
+   "202609": 4228795.69
   },
   "indice_basileia": {
    "202503": 74.1354843427949,
@@ -396,7 +401,8 @@
    "202509": 3.4483195816459555,
    "202512": 6.000565765120051,
    "202603": 2.4143731450123282,
-   "202606": 4.39212858161024
+   "202606": 4.39212858161024,
+   "202609": 2.6013340238122065
   },
   "npl_pct": {
    "202503": 1.9364932379941617,
@@ -471,7 +477,8 @@
    "202509": 36.53522914622935,
    "202512": 34.141384027783786,
    "202603": 33.35504917382156,
-   "202606": 31.483239493704314
+   "202606": 31.483239493704314,
+   "202609": 32.02708234146726
   },
   "atraso15_consignado_pf": {
    "202503": 1.6279565377591085,
@@ -501,5 +508,58 @@
    "202609": 0.5525415033033045
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "32246162",
+    "nome": "AIBR INSTITUIÇÃO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 459329250.69
+   },
+   {
+    "cod": "71207740",
+    "nome": "COOPERATIVA DE CRÉDITO RURAL DE IRAÍ DE MINAS LTDA -SICOOB CREDIMIL",
+    "sr": "S5",
+    "ativo_brl": 458976949.45
+   },
+   {
+    "cod": "32343119",
+    "nome": "MÊNTORE INSTITUIÇÃO DE PAGAMENTO S.A.",
+    "sr": null,
+    "ativo_brl": 453124804.09
+   },
+   {
+    "cod": "13140088",
+    "nome": "ACESSO SOLUÇÕES DE PAGAMENTO S.A. - INSTITUIÇÃO DE PAGAMENTO",
+    "sr": "S2",
+    "ativo_brl": 439124639.68
+   },
+   {
+    "cod": "71146450",
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DE CAMPOS GERAIS E CAMPO DO MEIO LTDA - SICOOB CREDCAM",
+    "sr": "S5",
+    "ativo_brl": 426833012.63
+   },
+   {
+    "cod": "53842122",
+    "nome": "URBANO S.A. - SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
+    "sr": "S4",
+    "ativo_brl": 499285729.69
+   },
+   {
+    "cod": "03311443",
+    "nome": "PARATI - CREDITO, FINANCIAMENTO E INVESTIMENTO S.A.",
+    "sr": "S5",
+    "ativo_brl": 503361893.89
+   },
+   {
+    "cod": "39343350",
+    "nome": "LAR COOPERATIVA DE CRÉDITO - LAR CREDI",
+    "sr": "S5",
+    "ativo_brl": 506591789.37
+   }
+  ]
+ }
 }

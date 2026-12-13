@@ -3,7 +3,7 @@
  "nome": "CREDISIS CREDIARI - COOPERATIVA DE CRÉDITO LTDA.",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P3",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 1225686652.8,
    "202512": 1224679957.87,
    "202603": 1241116319.94,
-   "202606": 1278284176.36
+   "202606": 1278284176.36,
+   "202609": 1260665335.58
   },
   "patrimonio_liquido": {
    "201503": 43268516.55,
@@ -150,7 +151,8 @@
    "202509": 395717019.19,
    "202512": 393264481.06,
    "202603": 368855502.03,
-   "202606": 360394274.16
+   "202606": 360394274.16,
+   "202609": 352059627.04
   },
   "carteira_credito": {
    "201503": 68744291.94,
@@ -198,7 +200,8 @@
    "202509": 779394723.71,
    "202512": 770313693.63,
    "202603": 751905563.68,
-   "202606": 750136123.46
+   "202606": 750136123.46,
+   "202609": 744118953.28
   },
   "carteira_pf": {
    "202503": 578212690.31,
@@ -264,7 +267,8 @@
    "202509": 743736764.24,
    "202512": 769520071.48,
    "202603": 803090371.82,
-   "202606": 848365865.11
+   "202606": 848365865.11,
+   "202609": 841837241.17
   },
   "lucro_liquido": {
    "201503": 2639088.05,
@@ -312,7 +316,8 @@
    "202509": 18643703.74,
    "202512": 27497067.6,
    "202603": 6189491.27,
-   "202606": 10166767.33
+   "202606": 10166767.33,
+   "202609": 733246.460000009
   },
   "indice_basileia": {
    "202503": 46.877153683677506,
@@ -396,7 +401,8 @@
    "202509": 4.711372732505192,
    "202512": 6.9920038356590855,
    "202603": 1.6780260117948822,
-   "202606": 2.8210124463537896
+   "202606": 2.8210124463537896,
+   "202609": 0.2082733729410841
   },
   "npl_pct": {
    "202503": 2.3140621552398786,
@@ -471,7 +477,8 @@
    "202509": 63.588415679449916,
    "202512": 62.89918347073734,
    "202603": 60.58300512206218,
-   "202606": 58.683048521813284
+   "202606": 58.683048521813284,
+   "202609": 59.0258915097122
   },
   "atraso15_credito_pessoal_pf": {
    "202503": 2.5922918721213737,
@@ -543,5 +550,58 @@
    "202609": 0.0
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "07925729",
+    "nome": "COOPERATIVA DE CRÉDITO E INVESTIMENTO COM INTERAÇÃO SOLIDÁRIA NORTE PARANAENSE - CRESOL NORTE PARANAENSE",
+    "sr": "S5",
+    "ativo_brl": 1246686709.61
+   },
+   {
+    "cod": "04484490",
+    "nome": "COOPERATIVA DE CRÉDITO POUPANÇA E INVESTIMENTO DA ALTA NOROESTE DE SÃO PAULO - SICREDI ALTA NOROESTE SP",
+    "sr": "S4",
+    "ativo_brl": 1278852564.78
+   },
+   {
+    "cod": "08742188",
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO UNIÃO E NEGÓCIOS - SICOOB INTEGRAÇÃO",
+    "sr": "S5",
+    "ativo_brl": 1287661865.2
+   },
+   {
+    "cod": "69346856",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS PROFISSIONAIS DA SAÚDE DA REGIÃO DA ALTA MOGIANA - SICOOB CREDIMOGIANA",
+    "sr": "S5",
+    "ativo_brl": 1231542072.69
+   },
+   {
+    "cod": "03645752",
+    "nome": "COOPERATIVA DE CRÉDITO CREDISG LTDA. - SICOOB CREDISG",
+    "sr": "S5",
+    "ativo_brl": 1212411984.75
+   },
+   {
+    "cod": "02309070",
+    "nome": "CREDISIS JICRED - COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO JICRED",
+    "sr": "S5",
+    "ativo_brl": 1312652777.24
+   },
+   {
+    "cod": "20520298",
+    "nome": "BS2 PAYMENTS INSTITUIÇÃO DE PAGAMENTO S.A.",
+    "sr": "S3",
+    "ativo_brl": 1208617746.98
+   },
+   {
+    "cod": "86564051",
+    "nome": "COOPERATIVA DE CRÉDITO NOROESTE DE MINAS LTDA. - SICOOB NOROESTE DE MINAS",
+    "sr": "S5",
+    "ativo_brl": 1196691669.06
+   }
+  ]
+ }
 }

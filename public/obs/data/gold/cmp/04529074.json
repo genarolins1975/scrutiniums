@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO SICOOB CREDICAPITAL",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P4",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 1394260141.23,
    "202512": 1431204800.77,
    "202603": 1611230390.73,
-   "202606": 1670825474.42
+   "202606": 1670825474.42,
+   "202609": 1671554803.2
   },
   "patrimonio_liquido": {
    "201503": 26913216.25,
@@ -150,7 +151,8 @@
    "202509": 169534231.12,
    "202512": 171794695.83,
    "202603": 171891876.64,
-   "202606": 178531848.93
+   "202606": 178531848.93,
+   "202609": 183985552.9
   },
   "carteira_credito": {
    "201503": 157386496.58,
@@ -198,7 +200,8 @@
    "202509": 904022264.19,
    "202512": 978748393.31,
    "202603": 981411615.54,
-   "202606": 983243446.5
+   "202606": 983243446.5,
+   "202609": 1043033656.86
   },
   "carteira_pf": {
    "202503": 392370407.28,
@@ -264,7 +267,8 @@
    "202509": 985224701.85,
    "202512": 1017736499.37,
    "202603": 1183528710.77,
-   "202606": 1222161959.65
+   "202606": 1222161959.65,
+   "202609": 1222840558.26
   },
   "lucro_liquido": {
    "201503": 2140022.02,
@@ -312,7 +316,8 @@
    "202509": 2905874.73000001,
    "202512": 7814499.00000001,
    "202603": 1864574.81999998,
-   "202606": 9143613.81999997
+   "202606": 9143613.81999997,
+   "202609": 6313131.91999999
   },
   "indice_basileia": {
    "202503": 18.8282941503525,
@@ -396,7 +401,8 @@
    "202509": 1.7140342164545925,
    "202512": 4.548742883035732,
    "202603": 1.0847370198331323,
-   "202606": 5.121558912205666
+   "202606": 5.121558912205666,
+   "202609": 3.431319372902778
   },
   "npl_pct": {
    "202503": 5.28173804241189,
@@ -471,7 +477,8 @@
    "202509": 64.83885162151176,
    "202512": 68.38632687533087,
    "202603": 60.91069416182945,
-   "202606": 58.84776486552654
+   "202606": 58.84776486552654,
+   "202609": 62.39901048193165
   },
   "atraso15_consignado_pf": {
    "202503": 0.7058135428222866,
@@ -558,5 +565,58 @@
    "202609": 0.0
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "95163002",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO UNICRED ELEVA LTDA.",
+    "sr": "S5",
+    "ativo_brl": 1712016923.54
+   },
+   {
+    "cod": "24048910",
+    "nome": "COOPERATIVA DE CRÉDITO CREDINTER LTDA. - SICOOB CREDINTER",
+    "sr": "S5",
+    "ativo_brl": 1625391219.99
+   },
+   {
+    "cod": "40571694",
+    "nome": "WISE BRASIL INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": "S4",
+    "ativo_brl": 1733008252.57
+   },
+   {
+    "cod": "04876393",
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO TRÊS FRONTEIRAS - SICOOB TRÊS FRONTEIRAS",
+    "sr": "S5",
+    "ativo_brl": 1588438269.0
+   },
+   {
+    "cod": "73443863",
+    "nome": "COOPERATIVA DE CRÉDITO UNICRED VALE LTDA - UNICRED VALE",
+    "sr": "S5",
+    "ativo_brl": 1777482721.67
+   },
+   {
+    "cod": "02090126",
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DE ASSOCIADOS VALE DO CHAPECOZINHO - SICOOB VALCREDI SUL",
+    "sr": "S5",
+    "ativo_brl": 1563858280.78
+   },
+   {
+    "cod": "23623636",
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DO NORTE DE MATO GROSSO - SICOOB NORTE MT",
+    "sr": "S5",
+    "ativo_brl": 1543636790.52
+   },
+   {
+    "cod": "07122321",
+    "nome": "COOPERATIVA DE CRÉDITO INTEGRADO - SICOOB INTEGRADO",
+    "sr": "S5",
+    "ativo_brl": 1843076731.8
+   }
+  ]
+ }
 }

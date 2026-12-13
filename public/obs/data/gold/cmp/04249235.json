@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS  EMPREGADOS DA TUPY MINAS GERAIS LTDA. E NEMAK ALUMÍNIO DO BRASIL LTDA.",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P1",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 16165500.59,
    "202512": 16080946.5,
    "202603": 14729678.47,
-   "202606": 13282360.18
+   "202606": 13282360.18,
+   "202609": 13137682.67
   },
   "patrimonio_liquido": {
    "201503": 13174077.65,
@@ -150,7 +151,8 @@
    "202509": 14853382.64,
    "202512": 15815531.47,
    "202603": 14198238.13,
-   "202606": 12454755.04
+   "202606": 12454755.04,
+   "202609": 12041793.0
   },
   "carteira_credito": {
    "201503": 6057248.64,
@@ -198,7 +200,8 @@
    "202509": 5588057.88,
    "202512": 5284295.75,
    "202603": 4895067.68,
-   "202606": 4429093.22
+   "202606": 4429093.22,
+   "202609": 4444451.12
   },
   "carteira_pf": {
    "202503": 7303640.06,
@@ -255,7 +258,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "lucro_liquido": {
    "201503": 349230.52,
@@ -303,7 +307,8 @@
    "202509": 432930.71,
    "202512": 844111.09,
    "202603": 315177.45,
-   "202606": 609604.11
+   "202606": 609604.11,
+   "202609": 296379.9
   },
   "indice_basileia": {
    "202503": 103.95005689159899,
@@ -387,7 +392,8 @@
    "202509": 2.9146943864094785,
    "202512": 5.337228733673405,
    "202603": 2.219834933843302,
-   "202606": 4.89454917452957
+   "202606": 4.89454917452957,
+   "202609": 2.4612605448374674
   },
   "npl_pct": {
    "202503": 0.5470750156326845,
@@ -462,7 +468,8 @@
    "202509": 34.56779979617074,
    "202512": 32.86060151994163,
    "202603": 33.232685220996544,
-   "202606": 33.34567923153549
+   "202606": 33.34567923153549,
+   "202609": 33.829795037970726
   },
   "atraso15_consignado_pf": {
    "202503": 0.0,
@@ -474,5 +481,58 @@
    "202609": 0.005087092324120519
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "51212088",
+    "nome": "G5 SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 12979076.52
+   },
+   {
+    "cod": "45548763",
+    "nome": "INSTITUIÇÃO DE PAGAMENTOS MAPS LTDA.",
+    "sr": null,
+    "ativo_brl": 12913597.44
+   },
+   {
+    "cod": "43050917",
+    "nome": "ACTIVTRADES CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+    "sr": "S4",
+    "ativo_brl": 13388201.7
+   },
+   {
+    "cod": "40353377",
+    "nome": "FOURTRADE CORRETORA DE CÂMBIO LTDA.",
+    "sr": "S4",
+    "ativo_brl": 12810555.03
+   },
+   {
+    "cod": "33851064",
+    "nome": "DILLON S/A DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS",
+    "sr": "S4",
+    "ativo_brl": 12788226.38
+   },
+   {
+    "cod": "50579044",
+    "nome": "LEVYCAM - CORRETORA DE CAMBIO E VALORES LTDA.",
+    "sr": "S4",
+    "ativo_brl": 13571084.15
+   },
+   {
+    "cod": "04062902",
+    "nome": "OZ CORRETORA DE CÂMBIO S.A.",
+    "sr": "S4",
+    "ativo_brl": 13586336.89
+   },
+   {
+    "cod": "50032584",
+    "nome": "LOAN BRASIL SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 12678829.71
+   }
+  ]
+ }
 }

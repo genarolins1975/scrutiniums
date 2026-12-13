@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO DO VALE DO ITAJAÍ E LITORAL CATARINENSE - SICREDI VALE LITORAL SC",
  "sr": "S4",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P4",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 5126114483.71,
    "202512": 5314409410.11,
    "202603": 5540827651.24,
-   "202606": 5719662393.79
+   "202606": 5719662393.79,
+   "202609": 6005211954.41
   },
   "patrimonio_liquido": {
    "201503": 23880483.38,
@@ -150,7 +151,8 @@
    "202509": 648743439.36,
    "202512": 657585765.17,
    "202603": 722337079.28,
-   "202606": 770448949.32
+   "202606": 770448949.32,
+   "202609": 867034756.2
   },
   "carteira_credito": {
    "201503": 131936864.01,
@@ -198,7 +200,8 @@
    "202509": 2872963802.16,
    "202512": 3114949550.2,
    "202603": 3204752852.24,
-   "202606": 3339909871.75
+   "202606": 3339909871.75,
+   "202609": 3610183110.23
   },
   "carteira_pf": {
    "202503": 594289847.39,
@@ -264,7 +267,8 @@
    "202509": 3736283576.05,
    "202512": 3892245233.15,
    "202603": 4060907994.27,
-   "202606": 4208550415.21
+   "202606": 4208550415.21,
+   "202609": 4349338194.35
   },
   "lucro_liquido": {
    "201503": 1079298.9,
@@ -312,7 +316,8 @@
    "202509": 39263912.83,
    "202512": 71298344.3500001,
    "202603": 57183810.93,
-   "202606": 97940130.18
+   "202606": 97940130.18,
+   "202609": 87129898.98
   },
   "indice_basileia": {
    "202503": 18.6718882736746,
@@ -423,7 +428,8 @@
    "202509": 6.052302104008132,
    "202512": 10.84244035172628,
    "202603": 7.916499452997594,
-   "202606": 12.712085630909378
+   "202606": 12.712085630909378,
+   "202609": 10.049181806951882
   },
   "npl_pct": {
    "202503": 3.3955300476947885,
@@ -498,7 +504,8 @@
    "202509": 56.04564258737948,
    "202512": 58.61327778537719,
    "202603": 57.838883537963824,
-   "202606": 58.39347922661021
+   "202606": 58.39347922661021,
+   "202609": 60.11749689499
   },
   "atraso15_cartao_de_credito_pf": {
    "202503": 6.145524524389549,
@@ -609,5 +616,58 @@
    "202609": 0.0
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "20855875",
+    "nome": "NEON PAGAMENTOS S.A. - INSTITUIÇÃO DE PAGAMENTO",
+    "sr": "S4",
+    "ativo_brl": 5818581170.63
+   },
+   {
+    "cod": "31804966",
+    "nome": "COOPERATIVA DE CRÉDITO COOPERMAIS - SICOOB COOPERMAIS",
+    "sr": "S5",
+    "ativo_brl": 5523908018.06
+   },
+   {
+    "cod": "02843443",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DO NORTE E NORDESTE DE SANTA CATARINA - SICREDI NORTE SC",
+    "sr": "S4",
+    "ativo_brl": 5491866644.09
+   },
+   {
+    "cod": "19468242",
+    "nome": "IFOOD PAGO INSTITUIÇÃO DE PAGAMENTO S.A.",
+    "sr": "S5",
+    "ativo_brl": 5449129546.66
+   },
+   {
+    "cod": "03502131",
+    "nome": "COOPERATIVA CENTRAL DE CRÉDITO DO NORTE DO BRASIL - SICOOB NORTE",
+    "sr": "S4",
+    "ativo_brl": 6754488196.96
+   },
+   {
+    "cod": "04962772",
+    "nome": "FISERV DO BRASIL  INSTITUIÇÃO DE PAGAMENTO LTDA",
+    "sr": "S4",
+    "ativo_brl": 7020004824.31
+   },
+   {
+    "cod": "48703388",
+    "nome": "ASA SOCIEDADE DE CRÉDITO FINANCIAMENTO E INVESTIMENTO S.A.",
+    "sr": "S5",
+    "ativo_brl": 4786441422.31
+   },
+   {
+    "cod": "03793242",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DO SUL DO ESTADO DE SANTA CATARINA - SICREDI SUL SC",
+    "sr": "S4",
+    "ativo_brl": 4614507723.1
+   }
+  ]
+ }
 }

@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO DA AMAZÔNIA - SICOOB AMAZÔNIA",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P4",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 1669256459.24,
    "202512": 1725723721.19,
    "202603": 1841827602.79,
-   "202606": 1909870853.91
+   "202606": 1909870853.91,
+   "202609": 1959520207.74
   },
   "patrimonio_liquido": {
    "201503": 24733795.25,
@@ -150,7 +151,8 @@
    "202509": 243523059.14,
    "202512": 252253786.86,
    "202603": 257561100.35,
-   "202606": 264417988.09
+   "202606": 264417988.09,
+   "202609": 269942089.8
   },
   "carteira_credito": {
    "201503": 74298371.79,
@@ -198,7 +200,8 @@
    "202509": 1221987094.13,
    "202512": 1248122061.78,
    "202603": 1297941770.21,
-   "202606": 1323118294.2
+   "202606": 1323118294.2,
+   "202609": 1383339377.85
   },
   "carteira_pf": {
    "202503": 914680948.67,
@@ -264,7 +267,8 @@
    "202509": 1078356954.96,
    "202512": 1138487065.68,
    "202603": 1261524243.88,
-   "202606": 1348266194.87
+   "202606": 1348266194.87,
+   "202609": 1393925044.7
   },
   "lucro_liquido": {
    "201503": 1546220.83,
@@ -312,7 +316,8 @@
    "202509": 1698330.49000001,
    "202512": 8414044.17000001,
    "202603": 5916024.33,
-   "202606": 14542034.34
+   "202606": 14542034.34,
+   "202609": 7310132.44999999
   },
   "indice_basileia": {
    "202503": 19.3204095293532,
@@ -396,7 +401,8 @@
    "202509": 0.6974002774101362,
    "202512": 3.335547218036324,
    "202603": 2.296940152049634,
-   "202606": 5.499638827540857
+   "202606": 5.499638827540857,
+   "202609": 2.7080372888185256
   },
   "npl_pct": {
    "202503": 3.6134640820906587,
@@ -471,7 +477,8 @@
    "202509": 73.20547345291459,
    "202512": 72.32455847100124,
    "202603": 70.47031808209836,
-   "202606": 69.27789339741138
+   "202606": 69.27789339741138,
+   "202609": 70.59582097627182
   },
   "atraso15_consignado_pf": {
    "202503": 0.28676586092145084,
@@ -552,5 +559,58 @@
    "202609": 100.0
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "02446089",
+    "nome": "COOPERATIVA DE CRÉDITO E INVESTIMENTO COM INTERAÇÃO SOLIDÁRIA UNIÃO - CRESOL UNIÃO",
+    "sr": "S5",
+    "ativo_brl": 1980038022.25
+   },
+   {
+    "cod": "09274232",
+    "nome": "STATE STREET BRASIL S.A. - BANCO COMERCIAL",
+    "sr": "S4",
+    "ativo_brl": 1924206268.15
+   },
+   {
+    "cod": "04836002",
+    "nome": "LEASEPLAN ARRENDAMENTO MERCANTIL S.A.",
+    "sr": "S4",
+    "ativo_brl": 1904904416.64
+   },
+   {
+    "cod": "13935893",
+    "nome": "CELCOIN INSTITUICAO DE PAGAMENTO S.A.",
+    "sr": null,
+    "ativo_brl": 1873228303.66
+   },
+   {
+    "cod": "03816413",
+    "nome": "PAGUEVELOZ INSTITUIÇÃO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 2140951393.35
+   },
+   {
+    "cod": "07268499",
+    "nome": "COOPERATIVA DE CRÉDITO E INVESTIMENTO COM INTERAÇÃO SOLIDÁRIA INTEGRAÇÃO - CRESOL INTEGRAÇÃO",
+    "sr": "S5",
+    "ativo_brl": 1788842673.48
+   },
+   {
+    "cod": "26563270",
+    "nome": "CREDISIS PRIMACREDI COOPERATIVA DE CRÉDITO",
+    "sr": "S5",
+    "ativo_brl": 1781876612.54
+   },
+   {
+    "cod": "62318407",
+    "nome": "S3 CACEIS BRASIL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+    "sr": "S4",
+    "ativo_brl": 2163838817.67
+   }
+  ]
+ }
 }

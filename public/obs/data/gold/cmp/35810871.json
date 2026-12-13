@@ -3,7 +3,7 @@
  "nome": "Z1 INSTITUIÇÃO DE PAGAMENTO LTDA.",
  "sr": null,
  "tcb": "N4",
- "porte_quartil": null,
+ "porte_quartil": "P1",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -66,7 +66,8 @@
    "202503": 27062707.2,
    "202506": 15941842.93,
    "202509": 6189976.05,
-   "202512": 13883320.51
+   "202512": 13883320.51,
+   "202609": 11761400.91
   },
   "patrimonio_liquido": {
    "202309": 30581519.06,
@@ -78,7 +79,8 @@
    "202503": 1411064.71,
    "202506": -1597811.14,
    "202509": 5064851.95,
-   "202512": 5624516.53
+   "202512": 5624516.53,
+   "202609": 7352311.96
   },
   "carteira_credito": {
    "202309": 0.0,
@@ -90,13 +92,15 @@
    "202503": 3111278.52,
    "202506": 0.0,
    "202509": 0.0,
-   "202512": 0.0
+   "202512": 0.0,
+   "202609": 0.0
   },
   "carteira_pf": {
    "202503": 3111278.52,
    "202506": 1.0,
    "202509": 1.0,
-   "202512": 1.0
+   "202512": 1.0,
+   "202609": 1.0
   },
   "captacoes": {
    "202309": 7254863.68,
@@ -108,7 +112,8 @@
    "202503": 18898618.55,
    "202506": 13217387.34,
    "202509": 0.0,
-   "202512": 38645.66
+   "202512": 38645.66,
+   "202609": 0.0
   },
   "lucro_liquido": {
    "202309": -8263442.53,
@@ -120,25 +125,29 @@
    "202503": -4528915.05,
    "202506": -7537790.9,
    "202509": 6662663.09,
-   "202512": 7222327.67
+   "202512": 7222327.67,
+   "202609": 294511.210000005
   },
   "indice_basileia": {
    "202503": 5.01315714521456,
    "202506": -7.974908706399191,
    "202509": 57.807599516035005,
-   "202512": 16.223280441641
+   "202512": 16.223280441641,
+   "202609": 11.035345915771199
   },
   "patrimonio_referencia": {
    "202503": 1411064.71,
    "202506": -1597811.14,
    "202509": 5064851.95,
-   "202512": 5624516.53
+   "202512": 5624516.53,
+   "202609": 7352311.96
   },
   "rwa": {
    "202503": 21776401.52,
    "202506": 15514856.51,
    "202509": 6116442.67,
-   "202512": 6145351.53
+   "202512": 6145351.53,
+   "202609": 10683922.23
   },
   "roe_periodo": {
    "202309": -27.021033565361417,
@@ -150,7 +159,8 @@
    "202503": -320.9572897617147,
    "202506": 471.75731294500804,
    "202509": 131.5470453188666,
-   "202512": 128.40797304937425
+   "202512": 128.40797304937425,
+   "202609": 4.005695237121101
   },
   "cart_ativo_pct": {
    "202309": 0.0,
@@ -162,14 +172,69 @@
    "202503": 11.496553160801296,
    "202506": 0.0,
    "202509": 0.0,
-   "202512": 0.0
+   "202512": 0.0,
+   "202609": 0.0
   },
   "atraso15_cartao_de_credito_pf": {
    "202503": 0.0,
    "202506": 0.0,
    "202509": 0.0,
-   "202512": 0.0
+   "202512": 0.0,
+   "202609": 0.0
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "02475222",
+    "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS SERVIDORES ESTATUTARIOS DA ADMINISTRAÇÃO DIRETA DO ESTADO DO ESPIRITO SANTO - COOPSERVIDOR ES",
+    "sr": "S5",
+    "ativo_brl": 11791673.24
+   },
+   {
+    "cod": "44077014",
+    "nome": "BR-CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+    "sr": "S4",
+    "ativo_brl": 11681331.86
+   },
+   {
+    "cod": "34669130",
+    "nome": "LP DO BRASIL INSTITUIÇÃO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 11668074.27
+   },
+   {
+    "cod": "08430732",
+    "nome": "SCB CRÉDITO SOCIEDADE DE CRÉDITO AO MICROEMPREENDEDOR E À EMPRESA DE PEQUENO PORTE LTDA.",
+    "sr": "S5",
+    "ativo_brl": 11665941.61
+   },
+   {
+    "cod": "34265629",
+    "nome": "INTERCAM CORRETORA DE CÂMBIO LTDA.",
+    "sr": "S4",
+    "ativo_brl": 11864026.8
+   },
+   {
+    "cod": "67093727",
+    "nome": "NINE - SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 11634526.43
+   },
+   {
+    "cod": "49555647",
+    "nome": "QUADRA SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 11895862.45
+   },
+   {
+    "cod": "33735192",
+    "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO JOHN F. KENNEDY LTDA",
+    "sr": "S5",
+    "ativo_brl": 11626328.56
+   }
+  ]
+ }
 }

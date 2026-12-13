@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO UNIVALES - SICREDI UNIVALES MT/RO",
  "sr": "S4",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P4",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 3891871663.48,
    "202512": 3912530739.48,
    "202603": 4019280387.5,
-   "202606": 4353921376.89
+   "202606": 4353921376.89,
+   "202609": 4400021387.94
   },
   "patrimonio_liquido": {
    "201503": 165315317.22,
@@ -150,7 +151,8 @@
    "202509": 575581397.06,
    "202512": 611731454.16,
    "202603": 628239246.19,
-   "202606": 625919409.43
+   "202606": 625919409.43,
+   "202609": 637736524.88
   },
   "carteira_credito": {
    "201503": 405228577.6,
@@ -198,7 +200,8 @@
    "202509": 2407470873.61,
    "202512": 2349079075.18,
    "202603": 2251624990.93,
-   "202606": 2093168692.26
+   "202606": 2093168692.26,
+   "202609": 2128523943.79
   },
   "carteira_pf": {
    "202503": 1638511934.21,
@@ -264,7 +267,8 @@
    "202509": 2104114750.17,
    "202512": 2121024505.88,
    "202603": 2251949776.23,
-   "202606": 2693904125.24
+   "202606": 2693904125.24,
+   "202609": 2769471493.72
   },
   "lucro_liquido": {
    "201503": 10650200.26,
@@ -312,7 +316,8 @@
    "202509": 7447892.70999997,
    "202512": 44713584.3299999,
    "202603": 13668121.14,
-   "202606": 11184135.78
+   "202606": 11184135.78,
+   "202609": 10963978.82
   },
   "indice_basileia": {
    "202503": 20.3776045966871,
@@ -423,7 +428,8 @@
    "202509": 1.2939773154662233,
    "202512": 7.309348575413443,
    "202603": 2.1756235738042884,
-   "202606": 1.7868331947374743
+   "202606": 1.7868331947374743,
+   "202609": 1.7192019575894675
   },
   "npl_pct": {
    "202503": 5.126084568333359,
@@ -498,7 +504,8 @@
    "202509": 61.85894813030163,
    "202512": 60.039888031453714,
    "202603": 56.020600053994116,
-   "202606": 48.07548210149692
+   "202606": 48.07548210149692,
+   "202609": 48.375309029725685
   },
   "atraso15_cartao_de_credito_pf": {
    "202503": 8.57509647004098,
@@ -604,5 +611,58 @@
    "202512": 0.0
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "10736214",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DO PLANALTO CENTRAL - SICREDI PLANALTO CENTRAL",
+    "sr": "S4",
+    "ativo_brl": 4354443868.95
+   },
+   {
+    "cod": "25021356",
+    "nome": "DLOCAL BRASIL INSTITUIÇÃO DE PAGAMENTO S.A.",
+    "sr": null,
+    "ativo_brl": 4243531276.58
+   },
+   {
+    "cod": "78840071",
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DE ASSOCIADOS DO ALTO URUGUAI CATARINENSE - SICOOB CREDIAUC",
+    "sr": "S5",
+    "ativo_brl": 4241617128.26
+   },
+   {
+    "cod": "90729369",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO REGIÕES DAS CULTURAS - SICREDI DAS CULTURAS RS/MG",
+    "sr": "S4",
+    "ativo_brl": 4217824872.48
+   },
+   {
+    "cod": "71297899",
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DO OESTE MINEIRO LTDA. - SICOOB CREDICOPA",
+    "sr": "S5",
+    "ativo_brl": 4200633213.87
+   },
+   {
+    "cod": "87733077",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO ESSÊNCIA RS/ES - SICREDI ESSÊNCIA",
+    "sr": "S4",
+    "ativo_brl": 4718569320.81
+   },
+   {
+    "cod": "89468565",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DA REGIÃO DA PRODUÇÃO - SICREDI REGIÃO DA PRODUÇÃO RS/SC/MG",
+    "sr": "S4",
+    "ativo_brl": 4763527313.33
+   },
+   {
+    "cod": "87781530",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO INTEGRAÇÃO DE ESTADOS DO RIO GRANDE DO SUL, SANTA CATARINA E MINAS GERAIS - SICREDI INTEGRAÇÃO DE ESTADOS RS/SC/MG",
+    "sr": "S4",
+    "ativo_brl": 4023319865.57
+   }
+  ]
+ }
 }

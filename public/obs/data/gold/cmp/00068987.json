@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO ARACREDI LTDA. - SICOOB ARACREDI",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P3",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 695748747.73,
    "202512": 673079742.88,
    "202603": 697923939.32,
-   "202606": 740376593.43
+   "202606": 740376593.43,
+   "202609": 831877146.3
   },
   "patrimonio_liquido": {
    "201503": 18858028.38,
@@ -150,7 +151,8 @@
    "202509": 80065755.17,
    "202512": 88624027.15,
    "202603": 86556678.41,
-   "202606": 90819529.92
+   "202606": 90819529.92,
+   "202609": 93294281.15
   },
   "carteira_credito": {
    "201503": 74728638.82,
@@ -198,7 +200,8 @@
    "202509": 376503660.19,
    "202512": 407852458.95,
    "202603": 424843406.9,
-   "202606": 437383600.15
+   "202606": 437383600.15,
+   "202609": 429403793.87
   },
   "carteira_pf": {
    "202503": 257601824.55,
@@ -264,7 +267,8 @@
    "202509": 424487740.38,
    "202512": 368135513.34,
    "202603": 397129194.25,
-   "202606": 431097061.87
+   "202606": 431097061.87,
+   "202609": 503597082.5
   },
   "lucro_liquido": {
    "201503": 845146.730000001,
@@ -312,7 +316,8 @@
    "202509": -3189182.96,
    "202512": 4560450.81999999,
    "202603": -2844500.55,
-   "202606": -1252985.11999999
+   "202606": -1252985.11999999,
+   "202609": -154030.339999996
   },
   "indice_basileia": {
    "202503": 19.027002030190403,
@@ -396,7 +401,8 @@
    "202509": -3.9832047461846223,
    "202512": 5.14584020457706,
    "202603": -3.286286630046297,
-   "202606": -1.3796428159270415
+   "202606": -1.3796428159270415,
+   "202609": -0.16510158833031105
   },
   "npl_pct": {
    "202503": 6.204278270955781,
@@ -471,7 +477,8 @@
    "202509": 54.11488866036884,
    "202512": 60.59496861469413,
    "202603": 60.87245084527873,
-   "202606": 59.07582763032785
+   "202606": 59.07582763032785,
+   "202609": 51.61865496364341
   },
   "atraso15_consignado_pf": {
    "202509": 0.0,
@@ -553,5 +560,58 @@
    "202609": 0.0
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "41538335",
+    "nome": "CLARA INSTITUICAO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 827718789.71
+   },
+   {
+    "cod": "66398496",
+    "nome": "COOPERATIVA DE CRÉDITO CREDIARA LTDA - SICOOB CREDIARA",
+    "sr": "S5",
+    "ativo_brl": 821724330.09
+   },
+   {
+    "cod": "14625224",
+    "nome": "STELO S.A.",
+    "sr": null,
+    "ativo_brl": 857318934.47
+   },
+   {
+    "cod": "03046391",
+    "nome": "UNIPRIME CENTRAL NACIONAL - CENTRAL NACIONAL DE COOPERATIVA DE CREDITO",
+    "sr": "S4",
+    "ativo_brl": 793825007.27
+   },
+   {
+    "cod": "03877288",
+    "nome": "SENFFNET INSTITUIÇÃO DE PAGAMENTO LTDA.",
+    "sr": "S4",
+    "ativo_brl": 790351357.51
+   },
+   {
+    "cod": "03795072",
+    "nome": "CONFEDERACAO DAS COOPERATIVAS DO SICREDI - CONFEDERACAO SICREDI",
+    "sr": null,
+    "ativo_brl": 877334921.68
+   },
+   {
+    "cod": "15011719",
+    "nome": "BITZ INSTITUICAO DE PAGAMENTO S.A.",
+    "sr": "S1",
+    "ativo_brl": 781769000.87
+   },
+   {
+    "cod": "13203354",
+    "nome": "FITS INSTITUIÇÃO DE PAGAMENTO S.A.",
+    "sr": "S5",
+    "ativo_brl": 781645139.9
+   }
+  ]
+ }
 }

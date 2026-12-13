@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DE CARMO DO RIO CLARO LTDA - SICOOB CREDICARMO",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P3",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 354251320.48,
    "202512": 363731706.19,
    "202603": 371215260.26,
-   "202606": 389364264.55
+   "202606": 389364264.55,
+   "202609": 400383615.81
   },
   "patrimonio_liquido": {
    "201503": 14203359.85,
@@ -150,7 +151,8 @@
    "202509": 72888076.82,
    "202512": 79236542.38,
    "202603": 79926563.02,
-   "202606": 79907557.84
+   "202606": 79907557.84,
+   "202609": 78980329.96
   },
   "carteira_credito": {
    "201503": 29896406.36,
@@ -198,7 +200,8 @@
    "202509": 157719179.65,
    "202512": 163599171.94,
    "202603": 166312001.49,
-   "202606": 165047488.77
+   "202606": 165047488.77,
+   "202609": 150943342.23
   },
   "carteira_pf": {
    "202503": 107314125.99,
@@ -264,7 +267,8 @@
    "202509": 224201678.71,
    "202512": 225040322.89,
    "202603": 229436363.06,
-   "202606": 242858152.7
+   "202606": 242858152.7,
+   "202609": 255088286.18
   },
   "lucro_liquido": {
    "201503": 791630.23,
@@ -312,7 +316,8 @@
    "202509": 983168.69,
    "202512": 5716583.29,
    "202603": 1449885.63000001,
-   "202606": 1849650.91
+   "202606": 1849650.91,
+   "202609": -1143248.56
   },
   "indice_basileia": {
    "202503": 32.7208939264004,
@@ -396,7 +401,8 @@
    "202509": 1.348874511297608,
    "202512": 7.214579433040627,
    "202603": 1.8140222414383134,
-   "202606": 2.314738380196253
+   "202606": 2.314738380196253,
+   "202609": -1.4475104884709957
   },
   "npl_pct": {
    "202503": 3.1129591556925322,
@@ -471,7 +477,8 @@
    "202509": 44.521832532986814,
    "202512": 44.97797941610892,
    "202603": 44.80203787245026,
-   "202606": 42.388966784291405
+   "202606": 42.388966784291405,
+   "202609": 37.69968007422896
   },
   "atraso15_consignado_pf": {
    "202503": 0.7933312316227147,
@@ -554,5 +561,58 @@
    "202606": 0.0
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "08611734",
+    "nome": "CALCARD S.A. - INSTITUIÇÃO DE PAGAMENTOS",
+    "sr": "S4",
+    "ativo_brl": 397230660.12
+   },
+   {
+    "cod": "41255225",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO SICREDI CENTRO PERNAMBUCANA",
+    "sr": "S4",
+    "ativo_brl": 403694922.4
+   },
+   {
+    "cod": "04694278",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS INTEGRANTES DO MINISTÉRIO PÚBLICO E DA DEFENSORIA PÚBLICA NO ESTADO DO RIO DE JANEIRO LIMITADA. - SICOOB COMPERJ",
+    "sr": "S5",
+    "ativo_brl": 409736789.43
+   },
+   {
+    "cod": "25404542",
+    "nome": "COOPERATIVA DE CRÉDITO CREDIVAG LTDA - SICOOB CREDIVAG",
+    "sr": "S5",
+    "ativo_brl": 410555814.52
+   },
+   {
+    "cod": "47965438",
+    "nome": "EQI INVESTIMENTOS CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+    "sr": "S4",
+    "ativo_brl": 388927823.61
+   },
+   {
+    "cod": "13059145",
+    "nome": "EBURY BANCO DE CÂMBIO S.A.",
+    "sr": "S4",
+    "ativo_brl": 387722481.11
+   },
+   {
+    "cod": "50489148",
+    "nome": "MONTE BRAVO CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+    "sr": "S4",
+    "ativo_brl": 384191077.4
+   },
+   {
+    "cod": "66259110",
+    "nome": "COOPERATIVA DE CRÉDITO CREDIBAM LTDA. - SICOOB CREDIBAM",
+    "sr": "S5",
+    "ativo_brl": 378812569.69
+   }
+  ]
+ }
 }

@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DA MOSAIC FERTILIZANTES DE UBERABA - COPERURA LTDA.",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P1",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 7153520.53,
    "202512": 7337253.74,
    "202603": 7429528.45,
-   "202606": 7203012.55
+   "202606": 7203012.55,
+   "202609": 7039663.21
   },
   "patrimonio_liquido": {
    "201503": 4053163.4,
@@ -150,7 +151,8 @@
    "202509": 6776570.83,
    "202512": 6817883.77,
    "202603": 7226947.8,
-   "202606": 6871576.94
+   "202606": 6871576.94,
+   "202609": 6691071.63
   },
   "carteira_credito": {
    "201503": 2872585.33,
@@ -198,7 +200,8 @@
    "202509": 3479334.6,
    "202512": 3212115.56,
    "202603": 3312158.66,
-   "202606": 2950786.69
+   "202606": 2950786.69,
+   "202609": 2760611.64
   },
   "carteira_pf": {
    "202503": 3606298.96,
@@ -255,7 +258,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "lucro_liquido": {
    "201503": 147708.22,
@@ -303,7 +307,8 @@
    "202509": 209084.43,
    "202512": 416629.37,
    "202603": 181730.35,
-   "202606": 334599.8
+   "202606": 334599.8,
+   "202609": 178425.78
   },
   "indice_basileia": {
    "202503": 117.13250189750299,
@@ -387,7 +392,8 @@
    "202509": 3.085401676529071,
    "202512": 6.1108312205797555,
    "202603": 2.5146210409877323,
-   "202606": 4.869330619763096
+   "202606": 4.869330619763096,
+   "202609": 2.66662486768207
   },
   "npl_pct": {
    "202503": 0.017140564519365305,
@@ -462,7 +468,8 @@
    "202509": 48.63807387437525,
    "202512": 43.77817196764958,
    "202603": 44.581007829642274,
-   "202606": 40.966007896237805
+   "202606": 40.966007896237805,
+   "202609": 39.215109553515134
   },
   "atraso15_consignado_pf": {
    "202503": 0.028355823815048527,
@@ -483,5 +490,58 @@
    "202609": 4.45007646151653
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "73077398",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DA EATON",
+    "sr": "S5",
+    "ativo_brl": 7040062.87
+   },
+   {
+    "cod": "19086249",
+    "nome": "EXECUTIVE CORRETORA DE CÂMBIO LTDA.",
+    "sr": "S5",
+    "ativo_brl": 7094006.27
+   },
+   {
+    "cod": "38129006",
+    "nome": "NUMBRS SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 6974954.52
+   },
+   {
+    "cod": "00141155",
+    "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS EMPREGADOS DAS EMPRESAS DE TRANSPORTES COLETIVOS RODOVIÁRIOS DE PASSAGEIROS DO GRANDE RIO LTDA",
+    "sr": "S5",
+    "ativo_brl": 7105868.88
+   },
+   {
+    "cod": "40269467",
+    "nome": "RAPIDIUM SOCIEDADE DE CRÉDITO AO MICROEMPREENDEDOR E À EMPRESA DE PEQUENO PORTE S.A.",
+    "sr": "S5",
+    "ativo_brl": 7153992.48
+   },
+   {
+    "cod": "57824223",
+    "nome": "WX INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 6896574.39
+   },
+   {
+    "cod": "53272365",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DAS INDÚSTRIAS UNILEVER DO BRASIL",
+    "sr": "S5",
+    "ativo_brl": 6881916.52
+   },
+   {
+    "cod": "47133056",
+    "nome": "TRANSFERO INSTITUICAO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 6762609.04
+   }
+  ]
+ }
 }

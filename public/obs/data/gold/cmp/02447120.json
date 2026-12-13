@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO SICOOB EXTREMO SUL LTDA.",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P3",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 851325768.84,
    "202512": 889979718.98,
    "202603": 937303399.42,
-   "202606": 973474119.53
+   "202606": 973474119.53,
+   "202609": 1033405721.75
   },
   "patrimonio_liquido": {
    "201503": 73921480.87,
@@ -150,7 +151,8 @@
    "202509": 194253117.87,
    "202512": 212794421.61,
    "202603": 215522942.05,
-   "202606": 222115632.86
+   "202606": 222115632.86,
+   "202609": 227352301.15
   },
   "carteira_credito": {
    "201503": 83430249.51,
@@ -198,7 +200,8 @@
    "202509": 345606449.34,
    "202512": 337245182.49,
    "202603": 341295076.01,
-   "202606": 348737596.9
+   "202606": 348737596.9,
+   "202609": 361482573.49
   },
   "carteira_pf": {
    "202503": 186871154.37,
@@ -264,7 +267,8 @@
    "202509": 567335337.61,
    "202512": 603711389.86,
    "202603": 645553929.36,
-   "202606": 668221273.01
+   "202606": 668221273.01,
+   "202609": 717825636.06
   },
   "lucro_liquido": {
    "201503": 2694564.71,
@@ -312,7 +316,8 @@
    "202509": 8587730.85,
    "202512": 18169816.5,
    "202603": 9644228.27999999,
-   "202606": 22671041.61
+   "202606": 22671041.61,
+   "202609": 12002115.2
   },
   "indice_basileia": {
    "202503": 37.188082743476194,
@@ -396,7 +401,8 @@
    "202509": 4.420897303562029,
    "202512": 8.538671438154905,
    "202603": 4.474803558389894,
-   "202606": 10.206864468783072
+   "202606": 10.206864468783072,
+   "202609": 5.27908234897582
   },
   "npl_pct": {
    "202503": 4.063163006688823,
@@ -471,7 +477,8 @@
    "202509": 40.59626314506098,
    "202512": 37.89358063985037,
    "202603": 36.41244406253004,
-   "202606": 35.824023454097876
+   "202606": 35.824023454097876,
+   "202609": 34.979734085258855
   },
   "atraso15_consignado_pf": {
    "202503": 0.7488336530450751,
@@ -555,5 +562,58 @@
    "202609": 0.0
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "05861932",
+    "nome": "COOPERATIVA DE CRÉDITO MÚTUO DOS ADVOGADOS DE SANTA CATARINA",
+    "sr": "S5",
+    "ativo_brl": 1033568469.59
+   },
+   {
+    "cod": "02935307",
+    "nome": "COOPERATIVA DE CRÉDITO SICOOB CREDSEGURO LTDA.",
+    "sr": "S5",
+    "ativo_brl": 1015269381.92
+   },
+   {
+    "cod": "22121209",
+    "nome": "STRIPE BRASIL SOLUCOES DE PAGAMENTO INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 1012827617.08
+   },
+   {
+    "cod": "25536764",
+    "nome": "COOPERATIVA DE CRÉDITO CREDPLUS LTDA. - SICOOB CREDPLUS",
+    "sr": "S5",
+    "ativo_brl": 1007916731.77
+   },
+   {
+    "cod": "76461557",
+    "nome": "COOPERATIVA DE CRÉDITO RURAL COOPAVEL",
+    "sr": "S5",
+    "ativo_brl": 1001309059.98
+   },
+   {
+    "cod": "71238232",
+    "nome": "COOPERATIVA DE CRÉDITO DO CENTRO SUL MINEIRO LTDA. - SICOOB CENTRO SUL MINEIRO",
+    "sr": "S5",
+    "ativo_brl": 991144534.59
+   },
+   {
+    "cod": "25387713",
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DA REGIÃO DE  PARÁ DE MINAS LTDA - SICOOB CREDIRURAL",
+    "sr": "S5",
+    "ativo_brl": 1080015435.33
+   },
+   {
+    "cod": "41669227",
+    "nome": "COOPERATIVA DE CRÉDITO DE PRODUTORES RURAIS E DE LIVRE ADMISSÃO DO TRIÂNGULO LTDA    SICOOB CREDITRIL",
+    "sr": "S5",
+    "ativo_brl": 1082127234.1
+   }
+  ]
+ }
 }

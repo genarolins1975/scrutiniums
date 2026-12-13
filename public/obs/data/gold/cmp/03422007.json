@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO DOS BANCÁRIOS DE SÃO PAULO E MUNICÍPIOS LIMÍTROFES",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P1",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 5677844.05,
    "202512": 5589112.42,
    "202603": 5671033.75,
-   "202606": 5429735.62
+   "202606": 5429735.62,
+   "202609": 5021529.8
   },
   "patrimonio_liquido": {
    "201503": 3556015.89,
@@ -150,7 +151,8 @@
    "202509": 2253748.78,
    "202512": 2239969.07,
    "202603": 2174260.12,
-   "202606": 1911722.59
+   "202606": 1911722.59,
+   "202609": 1570068.57
   },
   "carteira_credito": {
    "201503": 5260903.68,
@@ -198,7 +200,8 @@
    "202509": 2707485.52,
    "202512": 2764879.8,
    "202603": 2219290.62,
-   "202606": 2427988.65
+   "202606": 2427988.65,
+   "202609": 2694204.17
   },
   "carteira_pf": {
    "202503": 2775218.59,
@@ -255,7 +258,8 @@
    "202509": 3059633.64,
    "202512": 3094768.4,
    "202603": 3100703.69,
-   "202606": 3124381.21
+   "202606": 3124381.21,
+   "202609": 3065788.62
   },
   "lucro_liquido": {
    "201503": 68552.6899999999,
@@ -303,7 +307,8 @@
    "202509": -30395.2100000001,
    "202512": -43835.6599999997,
    "202603": -60575.3799999999,
-   "202606": -225202.25
+   "202606": -225202.25,
+   "202609": -325611.1
   },
   "indice_basileia": {
    "202503": 38.097811494328596,
@@ -387,7 +392,8 @@
    "202509": -1.3486512014883978,
    "202512": -1.956976129139127,
    "202603": -2.7860226769922956,
-   "202606": -11.780069513119056
+   "202606": -11.780069513119056,
+   "202609": -20.738654745505794
   },
   "npl_pct": {
    "202503": 9.569058846640258,
@@ -462,7 +468,8 @@
    "202509": 47.68509836053,
    "202512": 49.46903179306599,
    "202603": 39.133793199520284,
-   "202606": 44.71651697104176
+   "202606": 44.71651697104176,
+   "202609": 53.65305548918579
   },
   "atraso15_consignado_pf": {
    "202503": 0.0,
@@ -483,5 +490,58 @@
    "202609": 6.92243748588206
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "34666362",
+    "nome": "MONOPÓLIO CORRETORA DE CÂMBIO LTDA.",
+    "sr": "S4",
+    "ativo_brl": 5054099.88
+   },
+   {
+    "cod": "72952138",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS FUNCIONÁRIOS DA SELENE",
+    "sr": "S5",
+    "ativo_brl": 5093724.5
+   },
+   {
+    "cod": "08323197",
+    "nome": "IUPI INSTITUICAO DE PAGAMENTO S.A.",
+    "sr": null,
+    "ativo_brl": 5142593.75
+   },
+   {
+    "cod": "42622791",
+    "nome": "MOTTU SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 4896281.44
+   },
+   {
+    "cod": "57996878",
+    "nome": "COOPERATIVA DE CRÉDITO DOS EMPREGADOS DO GRUPO AKZO NOBEL BRASIL - COOP AKZONOBEL",
+    "sr": "S5",
+    "ativo_brl": 4881975.78
+   },
+   {
+    "cod": "69136075",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES DA UNESP - COOPUNESP",
+    "sr": "S5",
+    "ativo_brl": 5178003.05
+   },
+   {
+    "cod": "53058329",
+    "nome": "LA FINTECA INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 4826336.72
+   },
+   {
+    "cod": "55428859",
+    "nome": "FREEX CORRETORA DE CAMBIO S.A.",
+    "sr": "S5",
+    "ativo_brl": 5271268.69
+   }
+  ]
+ }
 }

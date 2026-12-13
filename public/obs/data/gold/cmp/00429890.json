@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CREDITO CREDIAGRO LTDA. - SICOOB CREDIAGRO",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P3",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 553152104.02,
    "202512": 527123672.48,
    "202603": 501529527.84,
-   "202606": 515900362.91
+   "202606": 515900362.91,
+   "202609": 514978525.29
   },
   "patrimonio_liquido": {
    "201503": 22501689.58,
@@ -150,7 +151,8 @@
    "202509": 62653916.99,
    "202512": 69750159.95,
    "202603": 67899107.42,
-   "202606": 69237233.4
+   "202606": 69237233.4,
+   "202609": 67848355.34
   },
   "carteira_credito": {
    "201503": 59881354.74,
@@ -198,7 +200,8 @@
    "202509": 325201065.5,
    "202512": 303132905.55,
    "202603": 301471395.74,
-   "202606": 322202019.24
+   "202606": 322202019.24,
+   "202609": 282389120.28
   },
   "carteira_pf": {
    "202503": 226116940.95,
@@ -264,7 +267,8 @@
    "202509": 292020034.86,
    "202512": 272259869.42,
    "202603": 259145180.87,
-   "202606": 266681193.41
+   "202606": 266681193.41,
+   "202609": 296950900.39
   },
   "lucro_liquido": {
    "201503": 1317669.93,
@@ -312,7 +316,8 @@
    "202509": 2537909.44,
    "202512": 5931950.52,
    "202603": -1196702.26,
-   "202606": -1819108.53999999
+   "202606": -1819108.53999999,
+   "202609": -1553462.7
   },
   "indice_basileia": {
    "202503": 19.1633051838561,
@@ -396,7 +401,8 @@
    "202509": 4.050679609393085,
    "202512": 8.504569056547375,
    "202603": -1.7624712687276147,
-   "202606": -2.627355904720465
+   "202606": -2.627355904720465,
+   "202609": -2.289609957699529
   },
   "npl_pct": {
    "202503": 3.499041596556593,
@@ -471,7 +477,8 @@
    "202509": 58.7905321405488,
    "202512": 57.50698012172872,
    "202603": 60.110398093285674,
-   "202606": 62.45431141443273
+   "202606": 62.45431141443273,
+   "202609": 54.83512542993479
   },
   "atraso15_consignado_pf": {
    "202506": 0.0,
@@ -545,5 +552,58 @@
    "202609": 1.4068497049535664
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "34786340",
+    "nome": "STONE CARTOES INSTITUICAO DE PAGAMENTO S.A.",
+    "sr": "S3",
+    "ativo_brl": 519143589.94
+   },
+   {
+    "cod": "05269976",
+    "nome": "COOPERATIVA DE CRÉDITO E ECONOMIA COM INTERAÇÃO SOLIDÁRIA - CRESOL MAIS",
+    "sr": "S5",
+    "ativo_brl": 509345232.39
+   },
+   {
+    "cod": "53842122",
+    "nome": "URBANO S.A. - SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
+    "sr": "S4",
+    "ativo_brl": 499285729.69
+   },
+   {
+    "cod": "03419786",
+    "nome": "COOPERATIVA DE CRÉDITO NOSSA SENHORA DO DESTERRO - SICOOB CREDISC",
+    "sr": "S5",
+    "ativo_brl": 536001039.58
+   },
+   {
+    "cod": "02904125",
+    "nome": "COOPERATIVA DE CRÉDITO E ECONOMIA COM INTERAÇÃO SOLIDÁRIA DE JACUTINGA - CRESOL JACUTINGA",
+    "sr": "S5",
+    "ativo_brl": 536611011.85
+   },
+   {
+    "cod": "03485130",
+    "nome": "COOPERATIVA DE CRÉDITO E ECONOMIA COM INTERAÇÃO SOLIDÁRIA - CRESOL ENCOSTAS DA SERRA GERAL",
+    "sr": "S5",
+    "ativo_brl": 489244013.16
+   },
+   {
+    "cod": "03269540",
+    "nome": "COOPERATIVA DE CRÉDITO DOS SERVIDORES MILITARES, POLÍCIA CIVIL E DA SECRETARIA DE EDUCAÇÃO DO ESTADO DE MINAS GERAIS LTDA - SICOOB COOPEMG",
+    "sr": "S5",
+    "ativo_brl": 545432646.87
+   },
+   {
+    "cod": "71154256",
+    "nome": "COOPERATIVA DE CRÉDITO SACRAMENTO LTDA - SICOOB SACRAMENTO",
+    "sr": "S5",
+    "ativo_brl": 480560633.36
+   }
+  ]
+ }
 }

@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO BANDEIRANTES - SICREDI BANDEIRANTES SP",
  "sr": "S4",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P3",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 317129286.53,
    "202512": 344743506.26,
    "202603": 362990296.37,
-   "202606": 401988399.74
+   "202606": 401988399.74,
+   "202609": 446380805.44
   },
   "patrimonio_liquido": {
    "201503": 2812707.32,
@@ -150,7 +151,8 @@
    "202509": 23314714.94,
    "202512": 29609205.76,
    "202603": 32933412.2,
-   "202606": 34315144.53
+   "202606": 34315144.53,
+   "202609": 42291204.93
   },
   "carteira_credito": {
    "201503": 9575475.83,
@@ -198,7 +200,8 @@
    "202509": 153377358.06,
    "202512": 166308269.59,
    "202603": 167438289.52,
-   "202606": 168485341.25
+   "202606": 168485341.25,
+   "202609": 183729102.29
   },
   "carteira_pf": {
    "202503": 34407063.91,
@@ -264,7 +267,8 @@
    "202509": 268317686.16,
    "202512": 285627755.13,
    "202603": 295945289.53,
-   "202606": 330871536.46
+   "202606": 330871536.46,
+   "202609": 360237047.39
   },
   "lucro_liquido": {
    "201503": 189148.78,
@@ -312,7 +316,8 @@
    "202509": 2491002.54,
    "202512": 6976654.98,
    "202603": 1479150.39,
-   "202606": 1217858.47
+   "202606": 1217858.47,
+   "202609": 6988553.4
   },
   "indice_basileia": {
    "202503": 23.6064192560232,
@@ -423,7 +428,8 @@
    "202509": 10.684250467614767,
    "202512": 23.562452287811723,
    "202603": 4.491336582487496,
-   "202606": 3.5490407710079372
+   "202606": 3.5490407710079372,
+   "202609": 16.524838702437982
   },
   "npl_pct": {
    "202503": 8.540135297338567,
@@ -498,7 +504,8 @@
    "202509": 48.364299537971156,
    "202512": 48.241160912418465,
    "202603": 46.12748362543783,
-   "202606": 41.91298588689966
+   "202606": 41.91298588689966,
+   "202609": 41.15972283102478
   },
   "atraso15_cartao_de_credito_pf": {
    "202503": 7.214539576088772,
@@ -580,5 +587,58 @@
    "202609": 2.914058097054345
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "71441406",
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DE PEDRO LEOPOLDO LTDA - SICOOB CREDIPEL",
+    "sr": "S5",
+    "ativo_brl": 442314933.77
+   },
+   {
+    "cod": "32343119",
+    "nome": "MÊNTORE INSTITUIÇÃO DE PAGAMENTO S.A.",
+    "sr": null,
+    "ativo_brl": 453124804.09
+   },
+   {
+    "cod": "13140088",
+    "nome": "ACESSO SOLUÇÕES DE PAGAMENTO S.A. - INSTITUIÇÃO DE PAGAMENTO",
+    "sr": "S2",
+    "ativo_brl": 439124639.68
+   },
+   {
+    "cod": "32246162",
+    "nome": "AIBR INSTITUIÇÃO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 459329250.69
+   },
+   {
+    "cod": "62109566",
+    "nome": "CREDISAN COOPERATIVA DE CRÉDITO",
+    "sr": "S5",
+    "ativo_brl": 430932042.67
+   },
+   {
+    "cod": "01526924",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO UNICRED HORIZONTES LTDA - UNICRED HORIZONTES",
+    "sr": "S5",
+    "ativo_brl": 426009806.59
+   },
+   {
+    "cod": "72128440",
+    "nome": "COOPERATIVA DE CREDITO, POUPANCA E INVESTIMENTO DO RIO DE JANEIRO - SICREDI RIO RJ",
+    "sr": "S4",
+    "ativo_brl": 468225704.0
+   },
+   {
+    "cod": "53842122",
+    "nome": "URBANO S.A. - SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
+    "sr": "S4",
+    "ativo_brl": 499285729.69
+   }
+  ]
+ }
 }

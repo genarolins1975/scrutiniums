@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES DA PREFEITURA MUNICIPAL DE VOTORANTIM",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P1",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -101,7 +101,8 @@
    "202509": 1782020.89,
    "202512": 1803166.0,
    "202603": 1802864.37,
-   "202606": 1869003.32
+   "202606": 1869003.32,
+   "202609": 1939074.48
   },
   "patrimonio_liquido": {
    "201503": 515252.44,
@@ -148,7 +149,8 @@
    "202509": 1730572.06,
    "202512": 1746385.82,
    "202603": 1753476.49,
-   "202606": 1818937.96
+   "202606": 1818937.96,
+   "202609": 1804200.31
   },
   "carteira_credito": {
    "201503": 227913.7,
@@ -195,7 +197,8 @@
    "202509": 1332498.15,
    "202512": 1432809.82,
    "202603": 1435160.48,
-   "202606": 1502405.9
+   "202606": 1502405.9,
+   "202609": 1527390.22
   },
   "carteira_pf": {
    "202503": 1653324.47,
@@ -251,7 +254,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "lucro_liquido": {
    "201503": -15877.02,
@@ -298,7 +302,8 @@
    "202509": 91422.86,
    "202512": 100418.18,
    "202603": 25637.01,
-   "202606": 57338.78
+   "202606": 57338.78,
+   "202609": 42593.04
   },
   "indice_basileia": {
    "202503": 116.323898842918,
@@ -381,7 +386,8 @@
    "202509": 5.282811511472108,
    "202512": 5.750056994851229,
    "202603": 1.4620675068189821,
-   "202606": 3.1523219186651095
+   "202606": 3.1523219186651095,
+   "202609": 2.3607711274586802
   },
   "npl_pct": {
    "202503": 8.788649937540693,
@@ -455,7 +461,8 @@
    "202509": 74.77455272704464,
    "202512": 79.46078286746756,
    "202603": 79.60446187086164,
-   "202606": 80.38540562892096
+   "202606": 80.38540562892096,
+   "202609": 78.76903315235214
   },
   "atraso15_consignado_pf": {
    "202503": 3.580197801536623,
@@ -476,5 +483,58 @@
    "202609": 6.88104591728974
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "77162881",
+    "nome": "DEBONI DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA",
+    "sr": "S4",
+    "ativo_brl": 1941639.18
+   },
+   {
+    "cod": "18340695",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DA INDÚSTRIA DE PAPÉIS SUDESTE LTDA . - CREDESTE",
+    "sr": "S5",
+    "ativo_brl": 1981727.55
+   },
+   {
+    "cod": "51982600",
+    "nome": "DELEND INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 1999950.53
+   },
+   {
+    "cod": "57487320",
+    "nome": "PAPEL INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 2000000.0
+   },
+   {
+    "cod": "47593544",
+    "nome": "RED SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 1876811.4
+   },
+   {
+    "cod": "34139916",
+    "nome": "EMCASH SERVIÇOS FINANCEIROS SOCIEDADE DE EMPRÉSTIMO ENTRE PESSOAS S.A.",
+    "sr": "S5",
+    "ativo_brl": 2024056.52
+   },
+   {
+    "cod": "88043187",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DA PROLEC GE BRASIL TRANSMISSÃO DE ENERGIA S.A.",
+    "sr": "S5",
+    "ativo_brl": 1849198.63
+   },
+   {
+    "cod": "10548608",
+    "nome": "COOPERATIVA DE CRÉDITO DE SERVIDORES DA UESC - UESCOOP",
+    "sr": "S5",
+    "ativo_brl": 1780569.82
+   }
+  ]
+ }
 }

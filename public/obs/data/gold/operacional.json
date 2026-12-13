@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-12T02:56:31+00:00",
+ "gerado_em": "2026-12-13T01:34:06+00:00",
  "versao": 1,
  "disponivel": true,
  "titulo": "Indicadores operacionais",
@@ -37,9 +37,9 @@
    "cnpj8_rede": "60701190",
    "correspondentes": {
     "nome": "ITAÚ UNIBANCO S.A.",
-    "pontos": 8839,
-    "correspondentes": 8557,
-    "municipios": 1112
+    "pontos": 8882,
+    "correspondentes": 8600,
+    "municipios": 1114
    },
    "empregados": {
     "serie": [
@@ -384,10 +384,10 @@
     "escopo": "banco operacional (CNPJ-raiz no ESTBAN); pode diferir da holding listada"
    },
    "pontos": {
-    "agencia": 1096,
-    "posto": 2273,
+    "agencia": 1094,
+    "posto": 2274,
     "pae": 519,
-    "total": 3888,
+    "total": 3887,
     "municipios": 835,
     "nome": "ITAÚ UNIBANCO S.A."
    },
@@ -403,8 +403,8 @@
    "cnpj8_rede": "00000000",
    "correspondentes": {
     "nome": "BANCO DO BRASIL S.A.",
-    "pontos": 45491,
-    "correspondentes": 41986,
+    "pontos": 45549,
+    "correspondentes": 42041,
     "municipios": 5402
    },
    "empregados": {
@@ -801,8 +801,8 @@
    "cnpj8_rede": "60746948",
    "correspondentes": {
     "nome": "BANCO BRADESCO S.A.",
-    "pontos": 30515,
-    "correspondentes": 28693,
+    "pontos": 30586,
+    "correspondentes": 28764,
     "municipios": 5307
    },
    "empregados": {
@@ -1154,9 +1154,9 @@
    },
    "pontos": {
     "agencia": 1854,
-    "posto": 2402,
+    "posto": 2398,
     "pae": 9013,
-    "total": 13269,
+    "total": 13265,
     "municipios": 4109,
     "nome": "BANCO BRADESCO S.A."
    },
@@ -1236,9 +1236,9 @@
    "cnpj8_rede": "90400888",
    "correspondentes": {
     "nome": "BANCO SANTANDER (BRASIL) S.A.",
-    "pontos": 267,
-    "correspondentes": 265,
-    "municipios": 124
+    "pontos": 264,
+    "correspondentes": 262,
+    "municipios": 123
    },
    "empregados": {
     "serie": [
@@ -1584,9 +1584,9 @@
    },
    "pontos": {
     "agencia": 1067,
-    "posto": 2594,
-    "pae": 561,
-    "total": 4222,
+    "posto": 2593,
+    "pae": 559,
+    "total": 4219,
     "municipios": 653,
     "nome": "BANCO SANTANDER (BRASIL) S.A."
    },
@@ -2483,8 +2483,8 @@
    "cnpj8_rede": "92702067",
    "correspondentes": {
     "nome": "BANCO DO ESTADO DO RIO GRANDE DO SUL S.A.",
-    "pontos": 968,
-    "correspondentes": 940,
+    "pontos": 969,
+    "correspondentes": 941,
     "municipios": 368
    },
    "empregados": {
@@ -2859,9 +2859,9 @@
    "cnpj8_rede": "61186680",
    "correspondentes": {
     "nome": "BANCO BMG S.A.",
-    "pontos": 1084,
-    "correspondentes": 1007,
-    "municipios": 419
+    "pontos": 1095,
+    "correspondentes": 1017,
+    "municipios": 424
    },
    "empregados": {
     "serie": [
@@ -4387,8 +4387,8 @@
    "cnpj8_rede": "28127603",
    "correspondentes": {
     "nome": "BANESTES S.A. BANCO DO ESTADO DO ESPIRITO SANTO",
-    "pontos": 281,
-    "correspondentes": 276,
+    "pontos": 278,
+    "correspondentes": 273,
     "municipios": 75
    },
    "empregados": {
@@ -5895,10 +5895,10 @@
     "escopo": "banco operacional (CNPJ-raiz no ESTBAN); pode diferir da holding listada"
    },
    "pontos": {
-    "agencia": 64,
+    "agencia": 63,
     "posto": 8,
     "pae": 46,
-    "total": 118,
+    "total": 117,
     "municipios": 51,
     "nome": "BANCO DO ESTADO DE SERGIPE S.A."
    },
@@ -6878,8 +6878,8 @@
    "cnpj8_rede": "62232889",
    "correspondentes": {
     "nome": "BANCO DAYCOVAL S.A.",
-    "pontos": 568,
-    "correspondentes": 562,
+    "pontos": 573,
+    "correspondentes": 567,
     "municipios": 226
    },
    "empregados": {
@@ -7249,9 +7249,9 @@
    "cnpj8_rede": "14388334",
    "correspondentes": {
     "nome": "PARANÁ BANCO S.A.",
-    "pontos": 231,
-    "correspondentes": 225,
-    "municipios": 129
+    "pontos": 238,
+    "correspondentes": 232,
+    "municipios": 132
    },
    "empregados": {
     "serie": [
@@ -7868,9 +7868,9 @@
    "cnpj8_rede": "59285411",
    "correspondentes": {
     "nome": "BANCO PAN S.A.",
-    "pontos": 7984,
-    "correspondentes": 7958,
-    "municipios": 1131
+    "pontos": 7983,
+    "correspondentes": 7957,
+    "municipios": 1130
    },
    "empregados": {
     "serie": [
@@ -8899,8 +8899,8 @@
     "escopo": "banco operacional (CNPJ-raiz no ESTBAN); pode diferir da holding listada"
    },
    "pontos": {
-    "agencia": 2986,
-    "posto": 877,
+    "agencia": 2984,
+    "posto": 879,
     "pae": 3534,
     "total": 7397,
     "municipios": 1752,
@@ -35692,18 +35692,18 @@
   }
  },
  "dependencias": {
-  "posicao": "03/12/2026",
+  "posicao": "10/12/2026",
   "fonte": {
    "nome": "BCB — cadastro de agências, postos e postos eletrônicos (Unicad)",
    "url": "https://www.bcb.gov.br/fis/info/agencias.asp",
    "nivel": "A"
   },
   "totais": {
-   "agencia": 13443,
-   "posto": 23089,
-   "pae": 22180
+   "agencia": 13437,
+   "posto": 23082,
+   "pae": 22178
   },
-  "instituicoes_com_ponto": 1164,
+  "instituicoes_com_ponto": 1163,
   "municipios": {
    "com_agencia": 2881,
    "com_posto_ou_pae": 5167,
@@ -35725,8 +35725,8 @@
     "nome": "BANCO DO ESTADO DO RIO GRANDE DO SUL S.A."
    },
    "00360305": {
-    "agencia": 2986,
-    "posto": 877,
+    "agencia": 2984,
+    "posto": 879,
     "pae": 3534,
     "total": 7397,
     "municipios": 1752,
@@ -35757,10 +35757,10 @@
     "nome": "BANCO ABC BRASIL S.A."
    },
    "60701190": {
-    "agencia": 1096,
-    "posto": 2273,
+    "agencia": 1094,
+    "posto": 2274,
     "pae": 519,
-    "total": 3888,
+    "total": 3887,
     "municipios": 835,
     "nome": "ITAÚ UNIBANCO S.A."
    },
@@ -35774,9 +35774,9 @@
    },
    "60746948": {
     "agencia": 1854,
-    "posto": 2402,
+    "posto": 2398,
     "pae": 9013,
-    "total": 13269,
+    "total": 13265,
     "municipios": 4109,
     "nome": "BANCO BRADESCO S.A."
    },
@@ -35798,9 +35798,9 @@
    },
    "90400888": {
     "agencia": 1067,
-    "posto": 2594,
-    "pae": 561,
-    "total": 4222,
+    "posto": 2593,
+    "pae": 559,
+    "total": 4219,
     "municipios": 653,
     "nome": "BANCO SANTANDER (BRASIL) S.A."
    },
@@ -35883,14 +35883,6 @@
     "total": 1,
     "municipios": 1,
     "nome": "JV BTG SENIOR SOCIEDADE DE CRÉDITO DIRETO S.A."
-   },
-   "34337707": {
-    "agencia": 1,
-    "posto": 0,
-    "pae": 0,
-    "total": 1,
-    "municipios": 1,
-    "nome": "BMP SOCIEDADE DE CRÉDITO DIRETO S.A"
    },
    "47965438": {
     "agencia": 14,
@@ -36420,13 +36412,13 @@
     "municipios": 1,
     "nome": "BANCO BRADESCO BERJ S.A."
    },
-   "02682287": {
-    "agencia": 2,
+   "02992317": {
+    "agencia": 1,
     "posto": 0,
     "pae": 0,
-    "total": 2,
+    "total": 1,
     "municipios": 1,
-    "nome": "PAN FINANCEIRA S.A. - SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTOS"
+    "nome": "INTEX BANK BANCO DE CÂMBIO S.A."
    },
    "00655522": {
     "agencia": 60,
@@ -36635,6 +36627,14 @@
     "total": 127,
     "municipios": 63,
     "nome": "CONFIDENCE SOCIEDADE CORRETORA DE CAMBIO S.A."
+   },
+   "13009717": {
+    "agencia": 63,
+    "posto": 8,
+    "pae": 46,
+    "total": 117,
+    "municipios": 51,
+    "nome": "BANCO DO ESTADO DE SERGIPE S.A."
    },
    "05040481": {
     "agencia": 2,
@@ -36939,14 +36939,6 @@
     "total": 2,
     "municipios": 2,
     "nome": "BANCO SENFF S.A."
-   },
-   "13009717": {
-    "agencia": 64,
-    "posto": 8,
-    "pae": 46,
-    "total": 118,
-    "municipios": 51,
-    "nome": "BANCO DO ESTADO DE SERGIPE S.A."
    },
    "14388334": {
     "agencia": 1,
@@ -37506,7 +37498,7 @@
     "pae": 0,
     "total": 1,
     "municipios": 1,
-    "nome": "BANCO PORTO REAL DE INVESTIMENTOS S.A"
+    "nome": "NUBANK S.A. - BANCO DE INVESTIMENTO"
    },
    "42272526": {
     "agencia": 2,
@@ -37940,13 +37932,13 @@
     "municipios": 1,
     "nome": "99PAY SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO S.A."
    },
-   "01638542": {
-    "agencia": 1,
+   "02682287": {
+    "agencia": 2,
     "posto": 0,
     "pae": 0,
-    "total": 1,
+    "total": 2,
     "municipios": 1,
-    "nome": "SAFRA DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA."
+    "nome": "PAN FINANCEIRA S.A. - SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTOS"
    },
    "12392983": {
     "agencia": 1,
@@ -37963,6 +37955,14 @@
     "total": 1,
     "municipios": 1,
     "nome": "SANTANDER DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A."
+   },
+   "01638542": {
+    "agencia": 1,
+    "posto": 0,
+    "pae": 0,
+    "total": 1,
+    "municipios": 1,
+    "nome": "SAFRA DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA."
    },
    "37555231": {
     "agencia": 1,
@@ -38484,14 +38484,6 @@
     "municipios": 1,
     "nome": "SEDONA SOCIEDADE DE CRÉDITO DIRETO S.A."
    },
-   "33709114": {
-    "agencia": 1,
-    "posto": 0,
-    "pae": 0,
-    "total": 1,
-    "municipios": 1,
-    "nome": "CITIGROUP GLOBAL MARKETS BRASIL, CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS S.A."
-   },
    "37880206": {
     "agencia": 1,
     "posto": 0,
@@ -38500,13 +38492,13 @@
     "municipios": 1,
     "nome": "CORA SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO S.A."
    },
-   "11581339": {
+   "33709114": {
     "agencia": 1,
     "posto": 0,
     "pae": 0,
     "total": 1,
     "municipios": 1,
-    "nome": "BMP SOCIEDADE DE CRÉDITO AO MICROEMPREENDEDOR E A EMPRESA DE PEQUENO PORTE LTDA."
+    "nome": "CITIGROUP GLOBAL MARKETS BRASIL, CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS S.A."
    },
    "05389174": {
     "agencia": 2,
@@ -38836,14 +38828,6 @@
     "municipios": 1,
     "nome": "UNAVANTI SOCIEDADE DE CRÉDITO DIRETO S/A"
    },
-   "59109165": {
-    "agencia": 1,
-    "posto": 0,
-    "pae": 0,
-    "total": 1,
-    "municipios": 1,
-    "nome": "BANCO VOLKSWAGEN S.A."
-   },
    "56392166": {
     "agencia": 1,
     "posto": 0,
@@ -38923,6 +38907,14 @@
     "total": 1,
     "municipios": 1,
     "nome": "BANCO SANY BRASIL S.A."
+   },
+   "59109165": {
+    "agencia": 1,
+    "posto": 0,
+    "pae": 0,
+    "total": 1,
+    "municipios": 1,
+    "nome": "BANCO VOLKSWAGEN S.A."
    },
    "03502961": {
     "agencia": 1,
@@ -39018,7 +39010,7 @@
     "pae": 0,
     "total": 1,
     "municipios": 1,
-    "nome": "MAREE SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO S.A."
+    "nome": "MONEE SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO S.A."
    },
    "10280601": {
     "agencia": 1,
@@ -39108,14 +39100,6 @@
     "municipios": 1,
     "nome": "BR-CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A."
    },
-   "02992317": {
-    "agencia": 1,
-    "posto": 0,
-    "pae": 0,
-    "total": 1,
-    "municipios": 1,
-    "nome": "INTEX BANK BANCO DE CÂMBIO S.A."
-   },
    "44705774": {
     "agencia": 1,
     "posto": 0,
@@ -39147,6 +39131,14 @@
     "total": 1,
     "municipios": 1,
     "nome": "EBURY BANCO DE CÂMBIO S.A."
+   },
+   "74014747": {
+    "agencia": 1,
+    "posto": 0,
+    "pae": 0,
+    "total": 1,
+    "municipios": 1,
+    "nome": "ÁGORA CORRETORA DE TITULOS E VALORES MOBILIARIOS S.A."
    },
    "03584906": {
     "agencia": 1,
@@ -39266,7 +39258,7 @@
     "pae": 0,
     "total": 1,
     "municipios": 1,
-    "nome": "MAREE SOCIEDADE DE CRÉDITO DIRETO S.A."
+    "nome": "MONEE SOCIEDADE DE CRÉDITO DIRETO S.A."
    },
    "51212088": {
     "agencia": 1,
@@ -39674,7 +39666,7 @@
     "pae": 0,
     "total": 2,
     "municipios": 2,
-    "nome": "JM CORRETORA DE CÂMBIO LTDA."
+    "nome": "JM SOCIEDADE CORRETORA DE CÂMBIO LTDA."
    },
    "36452762": {
     "agencia": 1,
@@ -39716,11 +39708,19 @@
     "municipios": 1,
     "nome": "REALIZE SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO S.A."
    },
+   "10690848": {
+    "agencia": 1,
+    "posto": 1,
+    "pae": 0,
+    "total": 2,
+    "municipios": 2,
+    "nome": "BANCO DA CHINA BRASIL S.A."
+   },
    "10664513": {
     "agencia": 1,
-    "posto": 921,
+    "posto": 916,
     "pae": 0,
-    "total": 922,
+    "total": 917,
     "municipios": 678,
     "nome": "BANCO AGIBANK S.A."
    },
@@ -39844,22 +39844,6 @@
     "municipios": 1,
     "nome": "BANCO YAMAHA MOTOR DO BRASIL S.A."
    },
-   "78632767": {
-    "agencia": 1,
-    "posto": 1,
-    "pae": 0,
-    "total": 2,
-    "municipios": 2,
-    "nome": "OURIBANK S.A. BANCO MÚLTIPLO"
-   },
-   "65913436": {
-    "agencia": 1,
-    "posto": 0,
-    "pae": 0,
-    "total": 1,
-    "municipios": 1,
-    "nome": "SAFRA ASSET CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A."
-   },
    "35274306": {
     "agencia": 1,
     "posto": 0,
@@ -39892,22 +39876,6 @@
     "municipios": 1,
     "nome": "PICPAY BANK - BANCO MÚLTIPLO S.A"
    },
-   "43818780": {
-    "agencia": 1,
-    "posto": 0,
-    "pae": 0,
-    "total": 1,
-    "municipios": 1,
-    "nome": "DAYCOVAL LEASING - BANCO MÚLTIPLO S.A."
-   },
-   "10690848": {
-    "agencia": 1,
-    "posto": 1,
-    "pae": 0,
-    "total": 2,
-    "municipios": 2,
-    "nome": "BANCO DA CHINA BRASIL S.A."
-   },
    "17635177": {
     "agencia": 1,
     "posto": 0,
@@ -39915,6 +39883,14 @@
     "total": 1,
     "municipios": 1,
     "nome": "REMITLY CORRETORA DE CÂMBIO LTDA."
+   },
+   "43818780": {
+    "agencia": 1,
+    "posto": 0,
+    "pae": 0,
+    "total": 1,
+    "municipios": 1,
+    "nome": "DAYCOVAL LEASING - BANCO MÚLTIPLO S.A."
    },
    "37526080": {
     "agencia": 1,
@@ -39939,6 +39915,14 @@
     "total": 1,
     "municipios": 1,
     "nome": "CAIXA DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A."
+   },
+   "65913436": {
+    "agencia": 1,
+    "posto": 0,
+    "pae": 0,
+    "total": 1,
+    "municipios": 1,
+    "nome": "SAFRA ASSET CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A."
    },
    "62063177": {
     "agencia": 1,
@@ -40340,13 +40324,13 @@
     "municipios": 1,
     "nome": "J17 - SOCIEDADE DE CRÉDITO DIRETO S/A"
    },
-   "74014747": {
+   "78632767": {
     "agencia": 1,
-    "posto": 0,
+    "posto": 1,
     "pae": 0,
-    "total": 1,
-    "municipios": 1,
-    "nome": "ÁGORA CORRETORA DE TITULOS E VALORES MOBILIARIOS S.A."
+    "total": 2,
+    "municipios": 2,
+    "nome": "OURIBANK S.A. BANCO MÚLTIPLO"
    },
    "42963742": {
     "agencia": 1,
@@ -40716,6 +40700,14 @@
     "municipios": 1,
     "nome": "MOTTU SOCIEDADE DE CRÉDITO DIRETO S.A."
    },
+   "68909750": {
+    "agencia": 1,
+    "posto": 0,
+    "pae": 0,
+    "total": 1,
+    "municipios": 1,
+    "nome": "TRINDADE CAPITAL SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO S.A."
+   },
    "11406965": {
     "agencia": 1,
     "posto": 0,
@@ -40812,53 +40804,149 @@
     "municipios": 1,
     "nome": "FATURACRED SOCIEDADE DE CRÉDITO DIRETO S.A."
    },
-   "02904125": {
+   "00694389": {
     "agencia": 0,
     "posto": 16,
     "pae": 0,
     "total": 16,
-    "municipios": 15,
-    "nome": "COOPERATIVA DE CRÉDITO E ECONOMIA COM INTERAÇÃO SOLIDÁRIA DE JACUTINGA - CRESOL JACUTINGA"
+    "municipios": 16,
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DE ASSOCIADOS - SICOOB CREDICARU SC/RS"
    },
-   "04355489": {
+   "33416108": {
+    "agencia": 0,
+    "posto": 1,
+    "pae": 0,
+    "total": 1,
+    "municipios": 1,
+    "nome": "COOPERATIVA CENTRAL DE CRÉDITO DE GOIÁS, DISTRITO FEDERAL E TOCANTINS LTDA. - SICOOB NOVA CENTRAL"
+   },
+   "03535065": {
     "agencia": 0,
     "posto": 2,
     "pae": 0,
     "total": 2,
     "municipios": 2,
-    "nome": "COOPERATIVA DE CRÉDITO UNICRED COOMARCA LTDA. - COOMARCA"
+    "nome": "COOPERATIVA DE CRÉDITO SICOOB CREDMETAL"
    },
-   "03793242": {
+   "05463934": {
     "agencia": 0,
-    "posto": 32,
+    "posto": 3,
     "pae": 0,
-    "total": 32,
-    "municipios": 22,
-    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DO SUL DO ESTADO DE SANTA CATARINA - SICREDI SUL SC"
+    "total": 3,
+    "municipios": 3,
+    "nome": "COOPERATIVA DE CREDITO CREDLIDER - SICOOB CREDLIDER"
    },
-   "05410056": {
+   "09004796": {
+    "agencia": 0,
+    "posto": 2,
+    "pae": 0,
+    "total": 2,
+    "municipios": 2,
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO SICOOB CRED-ACILPA"
+   },
+   "00259231": {
+    "agencia": 0,
+    "posto": 21,
+    "pae": 0,
+    "total": 21,
+    "municipios": 16,
+    "nome": "SICOOB UNIMAIS METROPOLITANA - COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO"
+   },
+   "01187961": {
     "agencia": 0,
     "posto": 7,
     "pae": 0,
     "total": 7,
-    "municipios": 6,
-    "nome": "COOPERATIVA DE CREDITO E ECONOMIA COM INTERAÇÃO SOLIDARIA - CRESOL LITORAL"
+    "municipios": 4,
+    "nome": "COOPERATIVA DE CRÉDITO DO DISTRITO FEDERAL E ENTORNO LTDA"
    },
-   "05203605": {
+   "04572960": {
     "agencia": 0,
-    "posto": 29,
+    "posto": 6,
     "pae": 0,
-    "total": 29,
-    "municipios": 18,
-    "nome": "COOPERATIVA DE CRÉDITO DA AMAZÔNIA - SICOOB AMAZÔNIA"
+    "total": 6,
+    "municipios": 5,
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS MILITARES ESTADUAIS DE SANTA CATARINA - CREDPOM"
    },
-   "54190525": {
+   "73647935": {
     "agencia": 0,
-    "posto": 22,
+    "posto": 14,
     "pae": 0,
-    "total": 22,
-    "municipios": 16,
-    "nome": "SICOOB CRESSEM - COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES MUNICIPAIS"
+    "total": 14,
+    "municipios": 9,
+    "nome": "COOPERATIVA DE CRÉDITO UNIQUE BR"
+   },
+   "39343350": {
+    "agencia": 0,
+    "posto": 38,
+    "pae": 0,
+    "total": 38,
+    "municipios": 34,
+    "nome": "LAR COOPERATIVA DE CRÉDITO - LAR CREDI"
+   },
+   "09552111": {
+    "agencia": 0,
+    "posto": 2,
+    "pae": 0,
+    "total": 2,
+    "municipios": 1,
+    "nome": "COOPERATIVA DE CRÉDITO DOS PROFISSIONAIS DA JUSTIÇA, SERVIÇO PÚBLICO E ENERGIA LTDA - SICOOB JURISCRED"
+   },
+   "09512539": {
+    "agencia": 0,
+    "posto": 25,
+    "pae": 0,
+    "total": 25,
+    "municipios": 11,
+    "nome": "COOPERATIVA DE CRÉDITO DA FOZ DO RIO ITAJAÍ AÇU - CREDIFOZ"
+   },
+   "02090126": {
+    "agencia": 0,
+    "posto": 19,
+    "pae": 0,
+    "total": 19,
+    "municipios": 17,
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DE ASSOCIADOS VALE DO CHAPECOZINHO - SICOOB VALCREDI SUL"
+   },
+   "26529420": {
+    "agencia": 0,
+    "posto": 52,
+    "pae": 0,
+    "total": 52,
+    "municipios": 19,
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO OURO VERDE - SICREDI OURO VERDE MT/PA"
+   },
+   "44373041": {
+    "agencia": 0,
+    "posto": 1,
+    "pae": 0,
+    "total": 1,
+    "municipios": 1,
+    "nome": "COOPERATIVA DE CRÉDITO UNIPRIME CREDICANA"
+   },
+   "06910457": {
+    "agencia": 0,
+    "posto": 3,
+    "pae": 0,
+    "total": 3,
+    "municipios": 3,
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DE SANTA CRUZ DAS PALMEIRAS E REGIÃO"
+   },
+   "10319386": {
+    "agencia": 0,
+    "posto": 7,
+    "pae": 0,
+    "total": 7,
+    "municipios": 5,
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DO CENTRO SUL DE MATO GROSSO DO SUL - SICOOB CENTRO SUL MS"
+   },
+   "01205736": {
+    "agencia": 0,
+    "posto": 11,
+    "pae": 0,
+    "total": 11,
+    "municipios": 10,
+    "nome": "COOPERATIVA DE CRÉDITO SICOOB COSTA DO DESCOBRIMENTO LTDA."
    },
    "92825397": {
     "agencia": 0,
@@ -40900,6 +40988,22 @@
     "municipios": 1,
     "nome": "COOPERATIVA DE CRÉDITO MÚTUO DOS EMPREGADOS DA MAXION - CREDMAXION"
    },
+   "59869560": {
+    "agencia": 0,
+    "posto": 19,
+    "pae": 0,
+    "total": 19,
+    "municipios": 18,
+    "nome": "COOPERATIVA DE CREDITO NOSSO - SICOOB NOSSO"
+   },
+   "26549311": {
+    "agencia": 0,
+    "posto": 23,
+    "pae": 0,
+    "total": 23,
+    "municipios": 15,
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO INTEGRAÇÃO DO SUL DE MATO GROSSO, AMAPÁ E PARÁ - SICREDI INTEGRAÇÃO MT/AP/PA"
+   },
    "42445122": {
     "agencia": 0,
     "posto": 1,
@@ -40915,6 +41019,30 @@
     "total": 1,
     "municipios": 1,
     "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES DA EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFOS E EMPRESAS DE LOGÍSTICA DE ENTREGAS DE ENCOMENDAS LTDA."
+   },
+   "26408161": {
+    "agencia": 0,
+    "posto": 64,
+    "pae": 0,
+    "total": 64,
+    "municipios": 49,
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DO CENTRO SUL DO MATO GROSSO DO SUL E BAHIA - SICREDI CENTRO-SUL MS/BA"
+   },
+   "05667301": {
+    "agencia": 0,
+    "posto": 5,
+    "pae": 0,
+    "total": 5,
+    "municipios": 5,
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO - COOPERSERV"
+   },
+   "01039011": {
+    "agencia": 0,
+    "posto": 23,
+    "pae": 0,
+    "total": 23,
+    "municipios": 18,
+    "nome": "COOPERATIVA DE CRÉDITO UNICRED DESBRAVADORA LTDA - UNICRED DESBRAVADORA"
    },
    "44401800": {
     "agencia": 0,
@@ -41028,13 +41156,13 @@
     "municipios": 1,
     "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DO GRUPO BASF"
    },
-   "02794761": {
+   "24431221": {
     "agencia": 0,
-    "posto": 2,
+    "posto": 19,
     "pae": 0,
-    "total": 2,
-    "municipios": 2,
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DE LIVRE ADMISSÃO DOS SERVIDORES DA UNIVERSIDADE FEDERAL DE VIÇOSA LTDA. - SICOOB UFVCREDI"
+    "total": 19,
+    "municipios": 15,
+    "nome": "COOPERATIVA DE CRÉDITO E INVESTIMENTO COM INTERAÇÃO SOLIDÁRIA TRANSAMAZÔNICA - CRESOL TRANSAMAZÔNICA"
    },
    "64276058": {
     "agencia": 0,
@@ -41188,190 +41316,6 @@
     "municipios": 6,
     "nome": "COOPERATIVA DE CRÉDITO CREDIBOM LTDA. - SICOOB CREDIBOM"
    },
-   "00694389": {
-    "agencia": 0,
-    "posto": 16,
-    "pae": 0,
-    "total": 16,
-    "municipios": 16,
-    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DE ASSOCIADOS - SICOOB CREDICARU SC/RS"
-   },
-   "33416108": {
-    "agencia": 0,
-    "posto": 1,
-    "pae": 0,
-    "total": 1,
-    "municipios": 1,
-    "nome": "COOPERATIVA CENTRAL DE CRÉDITO DE GOIÁS, DISTRITO FEDERAL E TOCANTINS LTDA. - SICOOB NOVA CENTRAL"
-   },
-   "03535065": {
-    "agencia": 0,
-    "posto": 2,
-    "pae": 0,
-    "total": 2,
-    "municipios": 2,
-    "nome": "COOPERATIVA DE CRÉDITO SICOOB CREDMETAL"
-   },
-   "05463934": {
-    "agencia": 0,
-    "posto": 3,
-    "pae": 0,
-    "total": 3,
-    "municipios": 3,
-    "nome": "COOPERATIVA DE CREDITO CREDLIDER - SICOOB CREDLIDER"
-   },
-   "09004796": {
-    "agencia": 0,
-    "posto": 2,
-    "pae": 0,
-    "total": 2,
-    "municipios": 2,
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO SICOOB CRED-ACILPA"
-   },
-   "00259231": {
-    "agencia": 0,
-    "posto": 23,
-    "pae": 0,
-    "total": 23,
-    "municipios": 16,
-    "nome": "SICOOB UNIMAIS METROPOLITANA - COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO"
-   },
-   "01187961": {
-    "agencia": 0,
-    "posto": 7,
-    "pae": 0,
-    "total": 7,
-    "municipios": 4,
-    "nome": "COOPERATIVA DE CRÉDITO DO DISTRITO FEDERAL E ENTORNO LTDA"
-   },
-   "04572960": {
-    "agencia": 0,
-    "posto": 6,
-    "pae": 0,
-    "total": 6,
-    "municipios": 5,
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS MILITARES ESTADUAIS DE SANTA CATARINA - CREDPOM"
-   },
-   "73647935": {
-    "agencia": 0,
-    "posto": 14,
-    "pae": 0,
-    "total": 14,
-    "municipios": 9,
-    "nome": "COOPERATIVA DE CRÉDITO UNIQUE BR"
-   },
-   "39343350": {
-    "agencia": 0,
-    "posto": 38,
-    "pae": 0,
-    "total": 38,
-    "municipios": 34,
-    "nome": "LAR COOPERATIVA DE CRÉDITO - LAR CREDI"
-   },
-   "09552111": {
-    "agencia": 0,
-    "posto": 2,
-    "pae": 0,
-    "total": 2,
-    "municipios": 1,
-    "nome": "COOPERATIVA DE CRÉDITO DOS PROFISSIONAIS DA JUSTIÇA, SERVIÇO PÚBLICO E ENERGIA LTDA - SICOOB JURISCRED"
-   },
-   "09512539": {
-    "agencia": 0,
-    "posto": 25,
-    "pae": 0,
-    "total": 25,
-    "municipios": 11,
-    "nome": "COOPERATIVA DE CRÉDITO DA FOZ DO RIO ITAJAÍ AÇU - CREDIFOZ"
-   },
-   "02090126": {
-    "agencia": 0,
-    "posto": 19,
-    "pae": 0,
-    "total": 19,
-    "municipios": 17,
-    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DE ASSOCIADOS VALE DO CHAPECOZINHO - SICOOB VALCREDI SUL"
-   },
-   "26529420": {
-    "agencia": 0,
-    "posto": 52,
-    "pae": 0,
-    "total": 52,
-    "municipios": 19,
-    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO OURO VERDE - SICREDI OURO VERDE MT/PA"
-   },
-   "44373041": {
-    "agencia": 0,
-    "posto": 1,
-    "pae": 0,
-    "total": 1,
-    "municipios": 1,
-    "nome": "COOPERATIVA DE CRÉDITO UNIPRIME CREDICANA"
-   },
-   "06910457": {
-    "agencia": 0,
-    "posto": 3,
-    "pae": 0,
-    "total": 3,
-    "municipios": 3,
-    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DE SANTA CRUZ DAS PALMEIRAS E REGIÃO"
-   },
-   "10319386": {
-    "agencia": 0,
-    "posto": 7,
-    "pae": 0,
-    "total": 7,
-    "municipios": 5,
-    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DO CENTRO SUL DE MATO GROSSO DO SUL - SICOOB CENTRO SUL MS"
-   },
-   "01205736": {
-    "agencia": 0,
-    "posto": 11,
-    "pae": 0,
-    "total": 11,
-    "municipios": 10,
-    "nome": "COOPERATIVA DE CRÉDITO SICOOB COSTA DO DESCOBRIMENTO LTDA."
-   },
-   "26549311": {
-    "agencia": 0,
-    "posto": 23,
-    "pae": 0,
-    "total": 23,
-    "municipios": 15,
-    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO INTEGRAÇÃO DO SUL DE MATO GROSSO, AMAPÁ E PARÁ - SICREDI INTEGRAÇÃO MT/AP/PA"
-   },
-   "59869560": {
-    "agencia": 0,
-    "posto": 19,
-    "pae": 0,
-    "total": 19,
-    "municipios": 18,
-    "nome": "COOPERATIVA DE CREDITO NOSSO - SICOOB NOSSO"
-   },
-   "26408161": {
-    "agencia": 0,
-    "posto": 64,
-    "pae": 0,
-    "total": 64,
-    "municipios": 49,
-    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DO CENTRO SUL DO MATO GROSSO DO SUL E BAHIA - SICREDI CENTRO-SUL MS/BA"
-   },
-   "05667301": {
-    "agencia": 0,
-    "posto": 5,
-    "pae": 0,
-    "total": 5,
-    "municipios": 5,
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO - COOPERSERV"
-   },
-   "01039011": {
-    "agencia": 0,
-    "posto": 23,
-    "pae": 0,
-    "total": 23,
-    "municipios": 18,
-    "nome": "COOPERATIVA DE CRÉDITO UNICRED DESBRAVADORA LTDA - UNICRED DESBRAVADORA"
-   },
    "26555235": {
     "agencia": 0,
     "posto": 48,
@@ -41460,13 +41404,13 @@
     "municipios": 1,
     "nome": "COOPERATIVA DE CRÉDITO E INVESTIMENTOS DE RONDÔNIA - SICOOB CREDJURD"
    },
-   "01009908": {
+   "02794761": {
     "agencia": 0,
-    "posto": 4,
+    "posto": 2,
     "pae": 0,
-    "total": 4,
+    "total": 2,
     "municipios": 2,
-    "nome": "COOPERATIVA DE CREDITO DE LIVRE ADMISSAO DE PARA DE MINAS LTDA - SICOOB ASCICRED"
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DE LIVRE ADMISSÃO DOS SERVIDORES DA UNIVERSIDADE FEDERAL DE VIÇOSA LTDA. - SICOOB UFVCREDI"
    },
    "88894548": {
     "agencia": 0,
@@ -41491,14 +41435,6 @@
     "total": 24,
     "municipios": 12,
     "nome": "COOPERATIVA DE CREDITO DE LIVRE ADMISSAO DO VALE DO AÇO LTDA - SICOOB VALE DO AÇO"
-   },
-   "24431221": {
-    "agencia": 0,
-    "posto": 19,
-    "pae": 0,
-    "total": 19,
-    "municipios": 15,
-    "nome": "COOPERATIVA DE CRÉDITO E INVESTIMENTO COM INTERAÇÃO SOLIDÁRIA TRANSAMAZÔNICA - CRESOL TRANSAMAZÔNICA"
    },
    "20062766": {
     "agencia": 0,
@@ -42084,13 +42020,13 @@
     "municipios": 16,
     "nome": "COOPERATIVA DE CRÉDITO SICOOB COOPMIL"
    },
-   "80959612": {
+   "01009908": {
     "agencia": 0,
-    "posto": 29,
+    "posto": 4,
     "pae": 0,
-    "total": 29,
-    "municipios": 24,
-    "nome": "COOPERATIVA DE CRÉDITO ALTO VALE DO ITAJAÍ - SICOOB ALTO VALE"
+    "total": 4,
+    "municipios": 2,
+    "nome": "COOPERATIVA DE CREDITO DE LIVRE ADMISSAO DE PARA DE MINAS LTDA - SICOOB ASCICRED"
    },
    "02493000": {
     "agencia": 0,
@@ -42131,6 +42067,14 @@
     "total": 46,
     "municipios": 39,
     "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO UNIVALES - SICREDI UNIVALES MT/RO"
+   },
+   "05276770": {
+    "agencia": 0,
+    "posto": 48,
+    "pae": 0,
+    "total": 48,
+    "municipios": 43,
+    "nome": "COOPERATIVA DE CRÉDITO E INVESTIMENTO COM INTERAÇÃO SOLIDÁRIA FRONTEIRAS PR/SC/SP/ES - CRESOL FRONTEIRAS PR/SC/SP/ES"
    },
    "70937271": {
     "agencia": 0,
@@ -42844,13 +42788,13 @@
     "municipios": 12,
     "nome": "COOPERATIVA DE CRÉDITO E ECONOMIA COM INTERAÇÃO SOLIDÁRIA - CRESOL MAIS"
    },
-   "95594941": {
+   "80959612": {
     "agencia": 0,
-    "posto": 52,
+    "posto": 29,
     "pae": 0,
-    "total": 52,
-    "municipios": 33,
-    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DAS REGIÕES CENTRO DO RS E MG - SICREDI REGIÃO CENTRO RS/MG"
+    "total": 29,
+    "municipios": 24,
+    "nome": "COOPERATIVA DE CRÉDITO ALTO VALE DO ITAJAÍ - SICOOB ALTO VALE"
    },
    "81115149": {
     "agencia": 0,
@@ -42884,13 +42828,13 @@
     "municipios": 21,
     "nome": "COOPERATIVA DE CRÉDITO E INVESTIMENTO COM INTERAÇÃO SOLIDÁRIA HORIZONTE - CRESOL HORIZONTE"
    },
-   "05276770": {
+   "09590601": {
     "agencia": 0,
-    "posto": 48,
+    "posto": 12,
     "pae": 0,
-    "total": 48,
-    "municipios": 43,
-    "nome": "COOPERATIVA DE CRÉDITO E INVESTIMENTO COM INTERAÇÃO SOLIDÁRIA FRONTEIRAS PR/SC/SP/ES - CRESOL FRONTEIRAS PR/SC/SP/ES"
+    "total": 12,
+    "municipios": 7,
+    "nome": "COOPERATIVA DE CRÉDITO - CREDICOMIN"
    },
    "07465539": {
     "agencia": 0,
@@ -43198,10 +43142,10 @@
    },
    "03065046": {
     "agencia": 0,
-    "posto": 23,
+    "posto": 24,
     "pae": 0,
-    "total": 23,
-    "municipios": 17,
+    "total": 24,
+    "municipios": 18,
     "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DO NOROESTE DO ESTADO DE SÃO PAULO - SICREDI NOROESTE SP"
    },
    "03459850": {
@@ -43286,10 +43230,10 @@
    },
    "07194313": {
     "agencia": 0,
-    "posto": 7,
+    "posto": 6,
     "pae": 0,
-    "total": 7,
-    "municipios": 5,
+    "total": 6,
+    "municipios": 4,
     "nome": "COOPERATIVA DE CRÉDITO HORIZONTE - SICOOB HORIZONTE"
    },
    "37395399": {
@@ -43572,6 +43516,14 @@
     "municipios": 5,
     "nome": "COOPERATIVA DE CREDITO E ECONOMIA COM INTERAÇÃO SOLIDÁRIA - CRESOL SERRA MAR"
    },
+   "95594941": {
+    "agencia": 0,
+    "posto": 52,
+    "pae": 0,
+    "total": 52,
+    "municipios": 33,
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DAS REGIÕES CENTRO DO RS E MG - SICREDI REGIÃO CENTRO RS/MG"
+   },
    "95424891": {
     "agencia": 0,
     "posto": 16,
@@ -43636,13 +43588,13 @@
     "municipios": 3,
     "nome": "COOPERATIVA DE CRÉDITO MÚTUO DO CEARÁ - SICOOB CEARÁ"
    },
-   "09590601": {
+   "07669921": {
     "agencia": 0,
-    "posto": 12,
+    "posto": 4,
     "pae": 0,
-    "total": 12,
-    "municipios": 7,
-    "nome": "COOPERATIVA DE CRÉDITO - CREDICOMIN"
+    "total": 4,
+    "municipios": 3,
+    "nome": "COOPERATIVA DE CRÉDITO MÚTUO - SICOOB CREDIACISC"
    },
    "87067757": {
     "agencia": 0,
@@ -43766,9 +43718,9 @@
    },
    "03042597": {
     "agencia": 0,
-    "posto": 27,
+    "posto": 30,
     "pae": 0,
-    "total": 27,
+    "total": 30,
     "municipios": 10,
     "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DE CAMPO GRANDE E REGIÃO - SICREDI CAMPO GRANDE MS/GO"
    },
@@ -43942,9 +43894,9 @@
    },
    "79342069": {
     "agencia": 0,
-    "posto": 114,
+    "posto": 115,
     "pae": 0,
-    "total": 114,
+    "total": 115,
     "municipios": 83,
     "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DEXIS - SICREDI DEXIS"
    },
@@ -44067,6 +44019,54 @@
     "total": 19,
     "municipios": 10,
     "nome": "CREDISIS CREDIARI - COOPERATIVA DE CRÉDITO LTDA."
+   },
+   "02904125": {
+    "agencia": 0,
+    "posto": 16,
+    "pae": 0,
+    "total": 16,
+    "municipios": 15,
+    "nome": "COOPERATIVA DE CRÉDITO E ECONOMIA COM INTERAÇÃO SOLIDÁRIA DE JACUTINGA - CRESOL JACUTINGA"
+   },
+   "04355489": {
+    "agencia": 0,
+    "posto": 2,
+    "pae": 0,
+    "total": 2,
+    "municipios": 2,
+    "nome": "COOPERATIVA DE CRÉDITO UNICRED COOMARCA LTDA. - COOMARCA"
+   },
+   "03793242": {
+    "agencia": 0,
+    "posto": 32,
+    "pae": 0,
+    "total": 32,
+    "municipios": 22,
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DO SUL DO ESTADO DE SANTA CATARINA - SICREDI SUL SC"
+   },
+   "05410056": {
+    "agencia": 0,
+    "posto": 7,
+    "pae": 0,
+    "total": 7,
+    "municipios": 6,
+    "nome": "COOPERATIVA DE CREDITO E ECONOMIA COM INTERAÇÃO SOLIDARIA - CRESOL LITORAL"
+   },
+   "05203605": {
+    "agencia": 0,
+    "posto": 29,
+    "pae": 0,
+    "total": 29,
+    "municipios": 18,
+    "nome": "COOPERATIVA DE CRÉDITO DA AMAZÔNIA - SICOOB AMAZÔNIA"
+   },
+   "54190525": {
+    "agencia": 0,
+    "posto": 22,
+    "pae": 0,
+    "total": 22,
+    "municipios": 16,
+    "nome": "SICOOB CRESSEM - COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES MUNICIPAIS"
    },
    "06078926": {
     "agencia": 0,
@@ -44238,9 +44238,9 @@
    },
    "07206072": {
     "agencia": 0,
-    "posto": 34,
+    "posto": 33,
     "pae": 0,
-    "total": 34,
+    "total": 33,
     "municipios": 29,
     "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO NOVOS HORIZONTES - SICREDI NOVOS HORIZONTES PR/SP/RJ"
    },
@@ -44414,9 +44414,9 @@
    },
    "03965737": {
     "agencia": 0,
-    "posto": 25,
+    "posto": 24,
     "pae": 0,
-    "total": 25,
+    "total": 24,
     "municipios": 24,
     "nome": "COOPERATIVA DE CRÉDITO E INVESTIMENTO COM INTERAÇÃO SOLIDÁRIA VANGUARDA - CRESOL VANGUARDA"
    },
@@ -44475,14 +44475,6 @@
     "total": 12,
     "municipios": 9,
     "nome": "COOPERATIVA DE CRÉDITO SICOOB UNIMAIS CENTRO LESTE PAULISTA - SICOOB UNIMAIS CLP"
-   },
-   "07669921": {
-    "agencia": 0,
-    "posto": 4,
-    "pae": 0,
-    "total": 4,
-    "municipios": 3,
-    "nome": "COOPERATIVA DE CRÉDITO MÚTUO - SICOOB CREDIACISC"
    },
    "86791837": {
     "agencia": 0,
@@ -45046,58 +45038,58 @@
   ]
  },
  "correspondentes": {
-  "posicao": "03/12/2026",
+  "posicao": "10/12/2026",
   "fonte": {
    "nome": "BCB — Correspondentes no País (cadastro por contratante e município)",
    "url": "https://www.bcb.gov.br/fis/info/correspondentes.asp",
    "nivel": "A"
   },
   "totais": {
-   "pontos": 216616,
-   "contratantes": 271,
+   "pontos": 217229,
+   "contratantes": 270,
    "municipios": 5570
   },
   "por_cnpj8": {
    "59285411": {
     "nome": "BANCO PAN S.A.",
-    "pontos": 7984,
-    "correspondentes": 7958,
-    "municipios": 1131
+    "pontos": 7983,
+    "correspondentes": 7957,
+    "municipios": 1130
    },
    "07707650": {
     "nome": "SANTANDER SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO S.A.",
-    "pontos": 30125,
-    "correspondentes": 29851,
-    "municipios": 1766
+    "pontos": 30086,
+    "correspondentes": 29812,
+    "municipios": 1764
    },
    "00000000": {
     "nome": "BANCO DO BRASIL S.A.",
-    "pontos": 45491,
-    "correspondentes": 41986,
+    "pontos": 45549,
+    "correspondentes": 42041,
     "municipios": 5402
    },
    "61348538": {
     "nome": "BANCO C6 CONSIGNADO S.A.",
-    "pontos": 725,
-    "correspondentes": 725,
-    "municipios": 340
+    "pontos": 720,
+    "correspondentes": 720,
+    "municipios": 336
    },
    "60746948": {
     "nome": "BANCO BRADESCO S.A.",
-    "pontos": 30515,
-    "correspondentes": 28693,
+    "pontos": 30586,
+    "correspondentes": 28764,
     "municipios": 5307
    },
    "31872495": {
     "nome": "BANCO C6 S.A.",
-    "pontos": 3028,
-    "correspondentes": 2938,
+    "pontos": 3037,
+    "correspondentes": 2947,
     "municipios": 757
    },
    "62232889": {
     "nome": "BANCO DAYCOVAL S.A.",
-    "pontos": 568,
-    "correspondentes": 562,
+    "pontos": 573,
+    "correspondentes": 567,
     "municipios": 226
    },
    "27351731": {
@@ -45108,33 +45100,33 @@
    },
    "45437547": {
     "nome": "SAFRA SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO S.A.",
-    "pontos": 6666,
-    "correspondentes": 6436,
-    "municipios": 927
+    "pontos": 6682,
+    "correspondentes": 6452,
+    "municipios": 929
    },
    "62063177": {
     "nome": "SAFRA LEASING S.A. ARRENDAMENTO MERCANTIL",
-    "pontos": 2379,
-    "correspondentes": 2310,
-    "municipios": 528
+    "pontos": 2380,
+    "correspondentes": 2311,
+    "municipios": 527
    },
    "90400888": {
     "nome": "BANCO SANTANDER (BRASIL) S.A.",
-    "pontos": 267,
-    "correspondentes": 265,
-    "municipios": 124
+    "pontos": 264,
+    "correspondentes": 262,
+    "municipios": 123
    },
    "59588111": {
     "nome": "BANCO VOTORANTIM S.A.",
-    "pontos": 14840,
-    "correspondentes": 14730,
-    "municipios": 1781
+    "pontos": 15215,
+    "correspondentes": 15105,
+    "municipios": 1795
    },
    "10371492": {
     "nome": "BANCO YAMAHA MOTOR DO BRASIL S.A.",
-    "pontos": 234,
-    "correspondentes": 222,
-    "municipios": 171
+    "pontos": 235,
+    "correspondentes": 223,
+    "municipios": 172
    },
    "00360305": {
     "nome": "CAIXA ECONOMICA FEDERAL",
@@ -45168,27 +45160,27 @@
    },
    "88894548": {
     "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO UNIÃO - SICREDI UNIAO RS/ES",
-    "pontos": 759,
-    "correspondentes": 756,
+    "pontos": 762,
+    "correspondentes": 759,
     "municipios": 67
    },
    "60701190": {
     "nome": "ITAÚ UNIBANCO S.A.",
-    "pontos": 8839,
-    "correspondentes": 8557,
-    "municipios": 1112
+    "pontos": 8882,
+    "correspondentes": 8600,
+    "municipios": 1114
    },
    "04379829": {
     "nome": "NEGRESCO S.A. - CREDITO, FINANCIAMENTO E INVESTIMENTOS",
-    "pontos": 6051,
-    "correspondentes": 5149,
-    "municipios": 1573
+    "pontos": 6067,
+    "correspondentes": 5164,
+    "municipios": 1574
    },
    "59109165": {
     "nome": "BANCO VOLKSWAGEN S.A.",
-    "pontos": 424,
-    "correspondentes": 409,
-    "municipios": 214
+    "pontos": 420,
+    "correspondentes": 405,
+    "municipios": 213
    },
    "06881898": {
     "nome": "FINANCEIRA ITAÚ CBD S.A. CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
@@ -45216,15 +45208,15 @@
    },
    "02843443": {
     "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DO NORTE E NORDESTE DE SANTA CATARINA - SICREDI NORTE SC",
-    "pontos": 43,
-    "correspondentes": 43,
+    "pontos": 44,
+    "correspondentes": 44,
     "municipios": 11
    },
    "47658539": {
     "nome": "CONSÓRCIO NACIONAL VOLKSWAGEN - ADMINISTRADORA DE CONSÓRCIO LTDA.",
-    "pontos": 537,
-    "correspondentes": 534,
-    "municipios": 178
+    "pontos": 567,
+    "correspondentes": 564,
+    "municipios": 186
    },
    "17167412": {
     "nome": "FINANCEIRA ALFA S.A. - SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
@@ -45234,8 +45226,8 @@
    },
    "95594941": {
     "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DAS REGIÕES CENTRO DO RS E MG - SICREDI REGIÃO CENTRO RS/MG",
-    "pontos": 156,
-    "correspondentes": 156,
+    "pontos": 154,
+    "correspondentes": 154,
     "municipios": 34
    },
    "00000208": {
@@ -45246,8 +45238,8 @@
    },
    "03502961": {
     "nome": "STELLANTIS FINANCIAMENTOS SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO S.A",
-    "pontos": 1383,
-    "correspondentes": 1191,
+    "pontos": 1390,
+    "correspondentes": 1198,
     "municipios": 351
    },
    "87780268": {
@@ -45258,8 +45250,8 @@
    },
    "91586982": {
     "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO SICREDI PIONEIRA RS - SICREDI PIONEIRA RS",
-    "pontos": 420,
-    "correspondentes": 420,
+    "pontos": 421,
+    "correspondentes": 421,
     "municipios": 32
    },
    "89990501": {
@@ -45270,14 +45262,14 @@
    },
    "05040481": {
     "nome": "BANCO DE LAGE LANDEN BRASIL S.A.",
-    "pontos": 1204,
-    "correspondentes": 1138,
-    "municipios": 467
+    "pontos": 1194,
+    "correspondentes": 1129,
+    "municipios": 462
    },
    "07799277": {
     "nome": "VALOR S/A SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
-    "pontos": 109,
-    "correspondentes": 107,
+    "pontos": 110,
+    "correspondentes": 108,
     "municipios": 60
    },
    "30306294": {
@@ -45306,9 +45298,9 @@
    },
    "32997490": {
     "nome": "CREDITAS SOCIEDADE DE CRÉDITO DIRETO S.A.",
-    "pontos": 343,
-    "correspondentes": 331,
-    "municipios": 144
+    "pontos": 347,
+    "correspondentes": 335,
+    "municipios": 145
    },
    "06040559": {
     "nome": "KREDILIG S.A. - CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
@@ -45318,8 +45310,8 @@
    },
    "81099491": {
     "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO VALE DO PIQUIRI ABCD - SICREDI VALE DO PIQUIRI ABCD PR/SP",
-    "pontos": 598,
-    "correspondentes": 594,
+    "pontos": 600,
+    "correspondentes": 596,
     "municipios": 63
    },
    "27098060": {
@@ -45348,14 +45340,14 @@
    },
    "28127603": {
     "nome": "BANESTES S.A. BANCO DO ESTADO DO ESPIRITO SANTO",
-    "pontos": 281,
-    "correspondentes": 276,
+    "pontos": 278,
+    "correspondentes": 273,
     "municipios": 75
    },
    "68900810": {
     "nome": "BANCO RENDIMENTO S.A.",
-    "pontos": 100,
-    "correspondentes": 96,
+    "pontos": 101,
+    "correspondentes": 97,
     "municipios": 44
    },
    "77984870": {
@@ -45366,9 +45358,9 @@
    },
    "07207996": {
     "nome": "BANCO BRADESCO FINANCIAMENTOS S.A.",
-    "pontos": 497,
-    "correspondentes": 495,
-    "municipios": 260
+    "pontos": 494,
+    "correspondentes": 492,
+    "municipios": 256
    },
    "39431423": {
     "nome": "BRCARD SOCIEDADE DE CRÉDITO DIRETO S/A",
@@ -45384,20 +45376,20 @@
    },
    "92702067": {
     "nome": "BANCO DO ESTADO DO RIO GRANDE DO SUL S.A.",
-    "pontos": 968,
-    "correspondentes": 940,
+    "pontos": 969,
+    "correspondentes": 941,
     "municipios": 368
    },
    "59274605": {
     "nome": "BANCO GM S.A.",
-    "pontos": 136,
-    "correspondentes": 108,
-    "municipios": 86
+    "pontos": 137,
+    "correspondentes": 109,
+    "municipios": 87
    },
    "89049738": {
     "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO CONFIANÇA - SICREDI CONFIANÇA",
-    "pontos": 37,
-    "correspondentes": 37,
+    "pontos": 38,
+    "correspondentes": 38,
     "municipios": 10
    },
    "79052122": {
@@ -45408,14 +45400,14 @@
    },
    "61186680": {
     "nome": "BANCO BMG S.A.",
-    "pontos": 1084,
-    "correspondentes": 1007,
-    "municipios": 419
+    "pontos": 1095,
+    "correspondentes": 1017,
+    "municipios": 424
    },
    "78907607": {
     "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO CENTRO SUL - SICREDI CENTRO SUL PR/SC/RJ",
-    "pontos": 99,
-    "correspondentes": 99,
+    "pontos": 100,
+    "correspondentes": 100,
     "municipios": 26
    },
    "03215790": {
@@ -45456,14 +45448,14 @@
    },
    "24654881": {
     "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO UNIÃO DOS ESTADOS DE MATO GROSSO DO SUL, TOCANTINS E OESTE DA BAHIA - SICREDI UNIÃO MS/TO E OESTE DA BA",
-    "pontos": 59,
-    "correspondentes": 59,
+    "pontos": 60,
+    "correspondentes": 60,
     "municipios": 34
    },
    "82065285": {
     "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO SOMA PR/SC/SP - SICREDI SOMA",
-    "pontos": 35,
-    "correspondentes": 35,
+    "pontos": 34,
+    "correspondentes": 34,
     "municipios": 16
    },
    "58160789": {
@@ -45486,9 +45478,9 @@
    },
    "14388334": {
     "nome": "PARANÁ BANCO S.A.",
-    "pontos": 231,
-    "correspondentes": 225,
-    "municipios": 129
+    "pontos": 238,
+    "correspondentes": 232,
+    "municipios": 132
    },
    "05351887": {
     "nome": "ZEMA CRÉDITO, FINANCIAMENTO E INVESTIMENTO S/A",
@@ -45504,9 +45496,9 @@
    },
    "92555150": {
     "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DA REGIÃO ALTOS DA SERRA - SICREDI ALTOS DA SERRA RS/SC",
-    "pontos": 146,
-    "correspondentes": 144,
-    "municipios": 33
+    "pontos": 147,
+    "correspondentes": 145,
+    "municipios": 34
    },
    "87510475": {
     "nome": "COOPERATIVA DE CRÉDITO ROTA DAS TERRAS - SICREDI   ROTA DAS TERRAS",
@@ -45516,14 +45508,14 @@
    },
    "87067757": {
     "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO CENTRO SERRA - SICREDI CENTRO SERRA RS",
-    "pontos": 163,
-    "correspondentes": 162,
+    "pontos": 162,
+    "correspondentes": 161,
     "municipios": 15
    },
    "87779625": {
     "nome": "COOPERATIVA DE CRÉDITO COOPERAÇÃO - SICREDI COOPERAÇÃO",
-    "pontos": 62,
-    "correspondentes": 62,
+    "pontos": 63,
+    "correspondentes": 63,
     "municipios": 15
    },
    "45716916": {
@@ -45584,7 +45576,7 @@
     "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO CELEIRO CENTRO NORTE - SICREDI CELEIRO CENTRO NORTE",
     "pontos": 78,
     "correspondentes": 78,
-    "municipios": 21
+    "municipios": 20
    },
    "37442605": {
     "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO GRANDES RIOS E BIOMAS - SICREDI GRANDES RIOS E BIOMAS",
@@ -45606,20 +45598,20 @@
    },
    "87733770": {
     "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO CONEXÃO - SICREDI CONEXÃO",
-    "pontos": 456,
-    "correspondentes": 454,
-    "municipios": 50
+    "pontos": 458,
+    "correspondentes": 456,
+    "municipios": 51
    },
    "82527557": {
     "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO FRONTEIRAS DO PARANÁ, SANTA CATARINA E SÃO PAULO - SICREDI FRONTEIRAS PR/SC/SP",
-    "pontos": 246,
-    "correspondentes": 246,
+    "pontos": 247,
+    "correspondentes": 247,
     "municipios": 30
    },
    "87733077": {
     "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO ESSÊNCIA RS/ES - SICREDI ESSÊNCIA",
-    "pontos": 124,
-    "correspondentes": 124,
+    "pontos": 125,
+    "correspondentes": 125,
     "municipios": 22
    },
    "90608712": {
@@ -45630,20 +45622,20 @@
    },
    "22639377": {
     "nome": "SINOSSERRA FINANCEIRA S/A - SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
-    "pontos": 763,
-    "correspondentes": 750,
-    "municipios": 166
+    "pontos": 762,
+    "correspondentes": 749,
+    "municipios": 165
    },
    "90497256": {
     "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO INTERESTADOS - SICREDI INTERESTADOS",
-    "pontos": 60,
-    "correspondentes": 60,
-    "municipios": 18
+    "pontos": 59,
+    "correspondentes": 59,
+    "municipios": 17
    },
    "03634220": {
     "nome": "BANCO HONDA S.A.",
-    "pontos": 197,
-    "correspondentes": 185,
+    "pontos": 198,
+    "correspondentes": 186,
     "municipios": 159
    },
    "60850229": {
@@ -45684,8 +45676,8 @@
    },
    "04230630": {
     "nome": "JBCRED S.A. SOCIEDADE DE CREDITO, FINANCIAMENTO E INVESTIMENTO",
-    "pontos": 76,
-    "correspondentes": 76,
+    "pontos": 75,
+    "correspondentes": 75,
     "municipios": 44
    },
    "22656789": {
@@ -45696,7 +45688,7 @@
    },
    "09464032": {
     "nome": "MIDWAY S.A. - SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
-    "pontos": 350,
+    "pontos": 351,
     "correspondentes": 165,
     "municipios": 165
    },
@@ -45714,7 +45706,7 @@
    },
    "43180355": {
     "nome": "PEFISA S.A. - CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
-    "pontos": 567,
+    "pontos": 566,
     "correspondentes": 384,
     "municipios": 344
    },
@@ -45762,8 +45754,8 @@
    },
    "01852137": {
     "nome": "BANCO BRASILEIRO DE CRÉDITO SOCIEDADE ANÔNIMA",
-    "pontos": 232,
-    "correspondentes": 170,
+    "pontos": 239,
+    "correspondentes": 174,
     "municipios": 98
    },
    "87795639": {
@@ -45774,8 +45766,8 @@
    },
    "26529420": {
     "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO OURO VERDE - SICREDI OURO VERDE MT/PA",
-    "pontos": 60,
-    "correspondentes": 60,
+    "pontos": 61,
+    "correspondentes": 61,
     "municipios": 14
    },
    "81706616": {
@@ -45786,8 +45778,8 @@
    },
    "88530142": {
     "nome": "COOPERATIVA DE CRÉDITO E INVESTIMENTO LIBERDADE - SICREDI LIBERDADE",
-    "pontos": 46,
-    "correspondentes": 46,
+    "pontos": 47,
+    "correspondentes": 47,
     "municipios": 15
    },
    "03017677": {
@@ -45804,9 +45796,9 @@
    },
    "91159764": {
     "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DE LAJEADO - SICREDI INTEGRAÇÃO RS/MG",
-    "pontos": 39,
-    "correspondentes": 39,
-    "municipios": 13
+    "pontos": 40,
+    "correspondentes": 40,
+    "municipios": 14
    },
    "91884981": {
     "nome": "BANCO JOHN DEERE S.A.",
@@ -45816,8 +45808,8 @@
    },
    "78414067": {
     "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO VANGUARDA - SICREDI VANGUARDA PR/SP/RJ",
-    "pontos": 182,
-    "correspondentes": 182,
+    "pontos": 183,
+    "correspondentes": 183,
     "municipios": 33
    },
    "60935819": {
@@ -45858,8 +45850,8 @@
    },
    "70431630": {
     "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO UNIVALES - SICREDI UNIVALES MT/RO",
-    "pontos": 127,
-    "correspondentes": 125,
+    "pontos": 128,
+    "correspondentes": 126,
     "municipios": 31
    },
    "79086997": {
@@ -45870,9 +45862,9 @@
    },
    "89126130": {
     "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DA REGIÃO DOS VALES - SICREDI REGIÃO DOS VALES RS",
-    "pontos": 20,
-    "correspondentes": 20,
-    "municipios": 11
+    "pontos": 19,
+    "correspondentes": 19,
+    "municipios": 10
    },
    "06339468": {
     "nome": "GRAZZIOTIN FINANCEIRA S/A - CRÉDITO, FINANCIAMENTO E INVESTIMENTOS",
@@ -45882,8 +45874,8 @@
    },
    "04862600": {
     "nome": "PORTOSEG S.A. - CREDITO, FINANCIAMENTO E INVESTIMENTO",
-    "pontos": 68,
-    "correspondentes": 68,
+    "pontos": 69,
+    "correspondentes": 69,
     "municipios": 31
    },
    "08357240": {
@@ -45900,9 +45892,9 @@
    },
    "10664513": {
     "nome": "BANCO AGIBANK S.A.",
-    "pontos": 197,
-    "correspondentes": 157,
-    "municipios": 146
+    "pontos": 200,
+    "correspondentes": 159,
+    "municipios": 148
    },
    "33959738": {
     "nome": "MOVA SOCIEDADE DE EMPRÉSTIMO ENTRE PESSOAS S.A.",
@@ -46176,8 +46168,8 @@
    },
    "03793242": {
     "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DO SUL DO ESTADO DE SANTA CATARINA - SICREDI SUL SC",
-    "pontos": 25,
-    "correspondentes": 25,
+    "pontos": 26,
+    "correspondentes": 26,
     "municipios": 12
    },
    "37880206": {
@@ -46288,12 +46280,6 @@
     "correspondentes": 2,
     "municipios": 1
    },
-   "00694389": {
-    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DE ASSOCIADOS - SICOOB CREDICARU SC/RS",
-    "pontos": 7,
-    "correspondentes": 6,
-    "municipios": 5
-   },
    "03311443": {
     "nome": "MEUTUDO S.A - SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
     "pontos": 1,
@@ -46305,6 +46291,12 @@
     "pontos": 6,
     "correspondentes": 4,
     "municipios": 3
+   },
+   "00694389": {
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DE ASSOCIADOS - SICOOB CREDICARU SC/RS",
+    "pontos": 6,
+    "correspondentes": 5,
+    "municipios": 5
    },
    "62237425": {
     "nome": "BANCO STELLANTIS S.A.",
@@ -46356,8 +46348,8 @@
    },
    "36321990": {
     "nome": "AGORACRED S/A SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
-    "pontos": 1361,
-    "correspondentes": 1313,
+    "pontos": 1360,
+    "correspondentes": 1312,
     "municipios": 162
    },
    "39664698": {
@@ -46650,12 +46642,6 @@
    },
    "05676026": {
     "nome": "CREDIARE S.A. - CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
-    "pontos": 1,
-    "correspondentes": 1,
-    "municipios": 1
-   },
-   "34337707": {
-    "nome": "BMP SOCIEDADE DE CRÉDITO DIRETO S.A",
     "pontos": 1,
     "correspondentes": 1,
     "municipios": 1
@@ -48578,9 +48564,9 @@
    "rotulo": "Municípios sem agência, posto ou posto eletrônico",
    "valor": 380,
    "exibir": "380 de 5.571",
-   "unidade": "municípios · posição 03/12/2026",
+   "unidade": "municípios · posição 10/12/2026",
    "conceito": "Municípios sem nenhuma dependência própria de instituição financeira no cadastro do BCB. NÃO é ausência de atendimento: praticamente todos são atendidos por correspondentes (lotéricas, mercados, farmácias), que são terceiros contratados e prestam serviço de escopo variável",
-   "data_ref": "03/12/2026",
+   "data_ref": "10/12/2026",
    "nivel": "A",
    "status": "calculado",
    "fonte": "BCB — cadastro de dependências (Unicad), contra a lista de municípios do IBGE",
@@ -48591,9 +48577,9 @@
    "rotulo": "Municípios atendidos só por posto ou terminal, sem agência",
    "valor": 2310,
    "exibir": "2.310",
-   "unidade": "municípios · posição 03/12/2026",
+   "unidade": "municípios · posição 10/12/2026",
    "conceito": "Municípios com posto de atendimento ou posto eletrônico, mas nenhuma agência cadastrada — a presença física existe em formato reduzido",
-   "data_ref": "03/12/2026",
+   "data_ref": "10/12/2026",
    "nivel": "A",
    "status": "calculado",
    "fonte": "BCB — cadastro de dependências (derivação por diferença de conjuntos)",
@@ -48604,9 +48590,9 @@
    "rotulo": "Municípios sem dependência e sem correspondente",
    "valor": 0,
    "exibir": "0",
-   "unidade": "municípios · posição 03/12/2026",
+   "unidade": "municípios · posição 10/12/2026",
    "conceito": "Municípios sem agência, posto, posto eletrônico E sem correspondente contratado por qualquer instituição. É a lacuna de presença física de fato — e ela é praticamente inexistente, o que desloca a discussão de cobertura para o TIPO de ponto disponível",
-   "data_ref": "03/12/2026",
+   "data_ref": "10/12/2026",
    "nivel": "A",
    "status": "calculado",
    "fonte": "BCB — cadastros de dependências e de correspondentes, contra a lista do IBGE",
@@ -48615,11 +48601,11 @@
   {
    "id": "postos_atendimento",
    "rotulo": "Postos de atendimento e postos eletrônicos no país",
-   "valor": 45269,
-   "exibir": "45.269",
-   "unidade": "pontos · posição 03/12/2026",
+   "valor": 45260,
+   "exibir": "45.260",
+   "unidade": "pontos · posição 10/12/2026",
    "conceito": "Soma dos postos de atendimento (PAB, PAC, PAA, câmbio, microcrédito) e dos postos de atendimento eletrônico cadastrados no BCB. Conceito distinto de agência, e distinto das agências processadas do ESTBAN — os três nunca se somam entre si",
-   "data_ref": "03/12/2026",
+   "data_ref": "10/12/2026",
    "nivel": "A",
    "status": "calculado",
    "fonte": "BCB — cadastro de dependências (soma de dois cadastros)",
@@ -48630,9 +48616,9 @@
    "rotulo": "Municípios sem dependência, mas com correspondente",
    "valor": 380,
    "exibir": "380",
-   "unidade": "municípios · posição 03/12/2026",
+   "unidade": "municípios · posição 10/12/2026",
    "conceito": "Municípios em que a presença bancária existe apenas por correspondente — lotérica, mercado, farmácia — sem nenhuma dependência própria de instituição financeira. O serviço prestado varia por contrato e não equivale ao de uma agência",
-   "data_ref": "03/12/2026",
+   "data_ref": "10/12/2026",
    "nivel": "A",
    "status": "calculado",
    "fonte": "BCB — cadastros de dependências e de correspondentes",

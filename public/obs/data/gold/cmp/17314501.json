@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO COOPAÇO LTDA.",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P2",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 23871495.61,
    "202512": 24111386.64,
    "202603": 24651298.16,
-   "202606": 25082782.17
+   "202606": 25082782.17,
+   "202609": 25671299.63
   },
   "patrimonio_liquido": {
    "201503": 12984394.88,
@@ -150,7 +151,8 @@
    "202509": 20230912.1,
    "202512": 19254141.61,
    "202603": 20752343.88,
-   "202606": 21336957.44
+   "202606": 21336957.44,
+   "202609": 21730876.73
   },
   "carteira_credito": {
    "201503": 3242798.24,
@@ -198,7 +200,8 @@
    "202509": 6333787.0,
    "202512": 7269392.4,
    "202603": 6535066.36,
-   "202606": 7048233.91
+   "202606": 7048233.91,
+   "202609": 7232573.66
   },
   "carteira_pf": {
    "202503": 6722824.56,
@@ -258,7 +261,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "lucro_liquido": {
    "201503": 513683.14,
@@ -306,7 +310,8 @@
    "202509": 671561.47,
    "202512": 955761.73,
    "202603": 531316.41,
-   "202606": 1163207.02
+   "202606": 1163207.02,
+   "202609": 704192.7
   },
   "indice_basileia": {
    "202503": 87.38533447310381,
@@ -390,7 +395,8 @@
    "202509": 3.319481922913401,
    "202512": 4.963928017978258,
    "202603": 2.5602718086801484,
-   "202606": 5.451606787288974
+   "202606": 5.451606787288974,
+   "202609": 3.2405167483548643
   },
   "npl_pct": {
    "202503": 2.710956509030187,
@@ -465,7 +471,8 @@
    "202509": 26.532845295820994,
    "202512": 30.149209203672743,
    "202603": 26.51002927952903,
-   "202606": 28.099888848972927
+   "202606": 28.099888848972927,
+   "202609": 28.173772906876394
   },
   "atraso15_consignado_pf": {
    "202503": 0.19025028760099832,
@@ -489,5 +496,58 @@
    "202512": 0.0
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "47631123",
+    "nome": "WEALTH HIGH GOVERNANCE DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+    "sr": "S5",
+    "ativo_brl": 25587346.68
+   },
+   {
+    "cod": "33444505",
+    "nome": "MR S.A INSTITUICAO DE PAGAMENTO",
+    "sr": null,
+    "ativo_brl": 25484377.86
+   },
+   {
+    "cod": "50626276",
+    "nome": "KONECT SOCIEDADE DE CRÉDITO DIRETO S/A",
+    "sr": "S5",
+    "ativo_brl": 25462043.71
+   },
+   {
+    "cod": "38320462",
+    "nome": "V3 INSTITUICAO DE PAGAMENTO S.A.",
+    "sr": null,
+    "ativo_brl": 25081863.1
+   },
+   {
+    "cod": "03058464",
+    "nome": "AGENCIA DE FOMENTO DO ESTADO DE RORAIMA S/A",
+    "sr": "S4",
+    "ativo_brl": 25051844.75
+   },
+   {
+    "cod": "00250699",
+    "nome": "AGK CORRETORA DE CAMBIO S.A.",
+    "sr": "S4",
+    "ativo_brl": 24943597.52
+   },
+   {
+    "cod": "00460065",
+    "nome": "COLUNA S/A DISTRIBUIDORA DE TITULOS E VALORES MOBILIÁRIOS",
+    "sr": "S4",
+    "ativo_brl": 24547639.54
+   },
+   {
+    "cod": "37470405",
+    "nome": "SMART SOLUTIONS GROUP INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 26877616.05
+   }
+  ]
+ }
 }

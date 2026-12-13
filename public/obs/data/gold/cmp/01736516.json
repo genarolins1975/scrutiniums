@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DA REGIÃO CENTRAL E OESTE MINEIRO LTDA. - SICOOB DIVICRED",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P4",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 2355032097.53,
    "202512": 2449805354.94,
    "202603": 2435894504.71,
-   "202606": 2581413434.64
+   "202606": 2581413434.64,
+   "202609": 2680750489.08
   },
   "patrimonio_liquido": {
    "201503": 32498993.31,
@@ -150,7 +151,8 @@
    "202509": 263540331.13,
    "202512": 294835071.66,
    "202603": 286512859.26,
-   "202606": 306013053.87
+   "202606": 306013053.87,
+   "202609": 317181512.04
   },
   "carteira_credito": {
    "201503": 86123782.96,
@@ -198,7 +200,8 @@
    "202509": 927640703.63,
    "202512": 968314443.37,
    "202603": 919127202.6,
-   "202606": 1006062105.68
+   "202606": 1006062105.68,
+   "202609": 1078872522.53
   },
   "carteira_pf": {
    "202503": 29541158.11,
@@ -264,7 +267,8 @@
    "202509": 2032742609.7,
    "202512": 2124101079.5,
    "202603": 2101948141.52,
-   "202606": 2218641069.81
+   "202606": 2218641069.81,
+   "202609": 2299218444.3
   },
   "lucro_liquido": {
    "201503": 1418247.95,
@@ -312,7 +316,8 @@
    "202509": 11538664.22,
    "202512": 26998878.05,
    "202603": 8597049.02,
-   "202606": 28714002.43
+   "202606": 28714002.43,
+   "202609": 13003312.83
   },
   "indice_basileia": {
    "202503": 23.6578326625267,
@@ -396,7 +401,8 @@
    "202509": 4.378329559853277,
    "202512": 9.157281695827136,
    "202603": 3.0005805122340043,
-   "202606": 9.38326063769758
+   "202606": 9.38326063769758,
+   "202609": 4.099644000801705
   },
   "npl_pct": {
    "202503": 4.505679781949545,
@@ -471,7 +477,8 @@
    "202509": 39.38972656053929,
    "202512": 39.52617873976831,
    "202603": 37.732635827323094,
-   "202606": 38.97330401165685
+   "202606": 38.97330401165685,
+   "202609": 40.245167423256
   },
   "atraso15_consignado_pf": {
    "202503": 0.08246688253584614,
@@ -544,5 +551,58 @@
    "202609": 0.0
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "70038237",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DO RIO GRANDE DO NORTE - SICREDI RIO GRANDE DO NORTE",
+    "sr": "S4",
+    "ativo_brl": 2642092031.19
+   },
+   {
+    "cod": "39519944",
+    "nome": "OPEA SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 2861835297.49
+   },
+   {
+    "cod": "04247370",
+    "nome": "COOPERATIVA DE CRÉDITO DE EMPRESÁRIOS - SICOOB/TRANSCREDI",
+    "sr": "S5",
+    "ativo_brl": 2874433481.02
+   },
+   {
+    "cod": "22177858",
+    "nome": "INTER PAG INSTITUIÇÃO DE PAGAMENTO S.A.",
+    "sr": "S3",
+    "ativo_brl": 2875361971.89
+   },
+   {
+    "cod": "10878448",
+    "nome": "PAYPAL DO BRASIL INSTITUIÇÃO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 2910709689.92
+   },
+   {
+    "cod": "21018182",
+    "nome": "EBANX INSTITUICAO DE PAGAMENTOS LTDA.",
+    "sr": null,
+    "ativo_brl": 2442712389.36
+   },
+   {
+    "cod": "00106180",
+    "nome": "CENTRAL DAS COOPERATIVAS DE CRÉDITO DOS ESTADOS DE MATO GROSSO, MATO GROSSO DO SUL E DO MUNICÍPIO DE CACOAL/RO - SICOOB CENTRAL RONDON",
+    "sr": "S4",
+    "ativo_brl": 2442321904.13
+   },
+   {
+    "cod": "31880826",
+    "nome": "BANCO GUANABARA S.A.",
+    "sr": "S4",
+    "ativo_brl": 2378138339.53
+   }
+  ]
+ }
 }

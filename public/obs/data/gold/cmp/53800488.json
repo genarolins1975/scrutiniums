@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO MÚTUO DOS SERVIDORES DE ÓRGAOS GESTORES DE RECURSOS HÍDRICOS DO ESTADO DE SÃO PAULO - COOPERHIDRO",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P1",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 4530225.04,
    "202512": 3972160.15,
    "202603": 3851549.74,
-   "202606": 3561779.26
+   "202606": 3561779.26,
+   "202609": 3051807.87
   },
   "patrimonio_liquido": {
    "201503": 4444268.42,
@@ -150,7 +151,8 @@
    "202509": 3761415.75,
    "202512": 3673861.13,
    "202603": 3446770.73,
-   "202606": 2787336.34
+   "202606": 2787336.34,
+   "202609": 2395120.04
   },
   "carteira_credito": {
    "201503": 4554079.01,
@@ -198,7 +200,8 @@
    "202509": 2134075.11,
    "202512": 1940428.36,
    "202603": 1986034.55,
-   "202606": 1981635.28
+   "202606": 1981635.28,
+   "202609": 2075468.39
   },
   "carteira_pf": {
    "202503": 2848307.52,
@@ -255,7 +258,8 @@
    "202509": 357678.27,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "lucro_liquido": {
    "201503": 81906.08,
@@ -303,7 +307,8 @@
    "202509": -107988.25,
    "202512": -212384.94,
    "202603": -99266.4600000001,
-   "202606": -179950.12
+   "202606": -179950.12,
+   "202609": -138074.03
   },
   "indice_basileia": {
    "202503": 104.43206851266899,
@@ -387,7 +392,8 @@
    "202509": -2.870946930022293,
    "202512": -5.780973544854702,
    "202603": -2.879984419503298,
-   "202606": -6.455988730803833
+   "202606": -6.455988730803833,
+   "202609": -5.764806259981858
   },
   "npl_pct": {
    "202503": 13.523612787428235,
@@ -462,7 +468,8 @@
    "202509": 47.1074856360778,
    "202512": 48.85070809644974,
    "202603": 51.56455671269612,
-   "202606": 55.63610587142338
+   "202606": 55.63610587142338,
+   "202609": 68.00783268181296
   },
   "atraso15_consignado_pf": {
    "202503": 0.7880851594960951,
@@ -483,5 +490,58 @@
    "202609": 7.340919220352172
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "25280945",
+    "nome": "AVS CORRETORA DE CÂMBIO LTDA.",
+    "sr": "S5",
+    "ativo_brl": 3098117.73
+   },
+   {
+    "cod": "37943755",
+    "nome": "PLUGGY BRASIL INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 3101082.74
+   },
+   {
+    "cod": "32820711",
+    "nome": "EFEX INSTITUIÇÃO DE PAGAMENTO S.A.",
+    "sr": null,
+    "ativo_brl": 3132536.12
+   },
+   {
+    "cod": "51982465",
+    "nome": "INFINIA BRASIL INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 3143956.52
+   },
+   {
+    "cod": "46297307",
+    "nome": "MUEVY INSTITUICAO DE PAGAMENTO SA",
+    "sr": null,
+    "ativo_brl": 3174125.68
+   },
+   {
+    "cod": "56047774",
+    "nome": "NAGRO SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 3268891.65
+   },
+   {
+    "cod": "97447304",
+    "nome": "MOMENTO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA",
+    "sr": "S4",
+    "ativo_brl": 3317699.31
+   },
+   {
+    "cod": "58367961",
+    "nome": "BIT SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 3364891.6
+   }
+  ]
+ }
 }

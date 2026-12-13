@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO DO VALE DO SÃO FRANCISCO - SICREDI VALE DO SÃO FRANCISCO",
  "sr": "S4",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P3",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 510970989.87,
    "202512": 539526785.47,
    "202603": 561650787.1,
-   "202606": 601039015.06
+   "202606": 601039015.06,
+   "202609": 653574636.49
   },
   "patrimonio_liquido": {
    "201503": 17663445.55,
@@ -150,7 +151,8 @@
    "202509": 60562373.77,
    "202512": 62075550.48,
    "202603": 64774806.66,
-   "202606": 66644324.28
+   "202606": 66644324.28,
+   "202609": 69497548.19
   },
   "carteira_credito": {
    "201503": 41244136.98,
@@ -198,7 +200,8 @@
    "202509": 214382844.89,
    "202512": 233438021.33,
    "202603": 248342503.34,
-   "202606": 256475396.74
+   "202606": 256475396.74,
+   "202609": 268139487.28
   },
   "carteira_pf": {
    "202503": 81446539.76,
@@ -264,7 +267,8 @@
    "202509": 379517394.8,
    "202512": 398340214.67,
    "202603": 409796994.33,
-   "202606": 434471436.66
+   "202606": 434471436.66,
+   "202609": 476646579.52
   },
   "lucro_liquido": {
    "201503": 904030.61,
@@ -312,7 +316,8 @@
    "202509": 4495390.92,
    "202512": 8476588.71999999,
    "202603": 3494205.41,
-   "202606": 6068241.40999999
+   "202606": 6068241.40999999,
+   "202609": 2759922.72
   },
   "indice_basileia": {
    "202503": 26.553085073756797,
@@ -423,7 +428,8 @@
    "202509": 7.422745576440438,
    "202512": 13.65527756814826,
    "202603": 5.394389563122781,
-   "202606": 9.105413665092966
+   "202606": 9.105413665092966,
+   "202609": 3.9712519245349807
   },
   "npl_pct": {
    "202503": 4.3209130614810265,
@@ -498,7 +504,8 @@
    "202509": 41.95597189275711,
    "202512": 43.267179242388174,
    "202603": 44.216532593549715,
-   "202606": 42.672004697464914
+   "202606": 42.672004697464914,
+   "202609": 41.0266054264336
   },
   "atraso15_cartao_de_credito_pf": {
    "202503": 7.21386586765176,
@@ -591,5 +598,58 @@
    "202609": 0.0
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "41805003",
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DO ALTO SÃO FRANCISCO LTDA.",
+    "sr": "S5",
+    "ativo_brl": 644141192.65
+   },
+   {
+    "cod": "01705236",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO UNICRED PROSPERAR LTDA. - UNICRED PROSPERAR",
+    "sr": "S5",
+    "ativo_brl": 634709326.88
+   },
+   {
+    "cod": "36588217",
+    "nome": "WISE BRASIL CORRETORA DE CÂMBIO LTDA",
+    "sr": "S4",
+    "ativo_brl": 616100752.02
+   },
+   {
+    "cod": "65239402",
+    "nome": "COOPERATIVA DE CRÉDITO UNIÃO DO CENTRO OESTE DE MINAS LTDA. - SICOOB CENTRO UNIÃO",
+    "sr": "S5",
+    "ativo_brl": 615372552.83
+   },
+   {
+    "cod": "02587492",
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DE ASSOCIADOS URUBICI - SICOOB CREDIARAUCÁRIA/SC",
+    "sr": "S5",
+    "ativo_brl": 615290079.7
+   },
+   {
+    "cod": "37374538",
+    "nome": "SWILE INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 598791667.26
+   },
+   {
+    "cod": "02197569",
+    "nome": "COOPERATIVA DE CRÉDITO CREDSAOPAULO - SICOOB CREDSAOPAULO",
+    "sr": "S5",
+    "ativo_brl": 594741760.24
+   },
+   {
+    "cod": "17361536",
+    "nome": "COOPERATIVA DE CRÉDITO DA REGIÃO E COLAR METROPOLITANO DO VALE DO AÇO LTDA. - SICOOB COSMIPA",
+    "sr": "S5",
+    "ativo_brl": 592861090.62
+   }
+  ]
+ }
 }

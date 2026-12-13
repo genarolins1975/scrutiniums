@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO E INVESTIMENTO COM INTERAÇÃO SOLIDÁRIA TRANSAMAZÔNICA - CRESOL TRANSAMAZÔNICA",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P3",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -97,7 +97,8 @@
    "202509": 258514191.98,
    "202512": 300566300.29,
    "202603": 314822179.67,
-   "202606": 316584028.99
+   "202606": 316584028.99,
+   "202609": 384107405.95
   },
   "patrimonio_liquido": {
    "201606": 903620.48,
@@ -140,7 +141,8 @@
    "202509": 31780771.74,
    "202512": 29434302.55,
    "202603": 30503437.97,
-   "202606": 31428802.6
+   "202606": 31428802.6,
+   "202609": 37185975.0
   },
   "carteira_credito": {
    "201606": 804371.21,
@@ -183,7 +185,8 @@
    "202509": 171236712.27,
    "202512": 177284445.0,
    "202603": 182085532.07,
-   "202606": 187565754.76
+   "202606": 187565754.76,
+   "202609": 226076015.75
   },
   "carteira_pf": {
    "202503": 135036878.36,
@@ -244,7 +247,8 @@
    "202509": 178034113.44,
    "202512": 222278852.6,
    "202603": 235640983.38,
-   "202606": 241810873.86
+   "202606": 241810873.86,
+   "202609": 296667782.51
   },
   "lucro_liquido": {
    "201606": -273196.97,
@@ -287,7 +291,8 @@
    "202509": 1706190.81,
    "202512": 1568740.52,
    "202603": 663369.419999999,
-   "202606": 559307.049999994
+   "202606": 559307.049999994,
+   "202609": -1213417.73000001
   },
   "indice_basileia": {
    "202503": 18.7691015891981,
@@ -366,7 +371,8 @@
    "202509": 5.3686261112802045,
    "202512": 5.329633740548746,
    "202603": 2.1747365678990676,
-   "202606": 1.7796002511403155
+   "202606": 1.7796002511403155,
+   "202609": -3.263105861820242
   },
   "npl_pct": {
    "202503": 6.440594672103156,
@@ -436,7 +442,8 @@
    "202509": 66.23880528897531,
    "202512": 58.98347380559561,
    "202603": 57.83758064976997,
-   "202606": 59.24675207349915
+   "202606": 59.24675207349915,
+   "202609": 58.85749981593137
   },
   "atraso15_consignado_pf": {
    "202503": 2.1467332279750426,
@@ -520,5 +527,58 @@
    "202609": 0.36813151266974636
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "50489148",
+    "nome": "MONTE BRAVO CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+    "sr": "S4",
+    "ativo_brl": 384191077.4
+   },
+   {
+    "cod": "13059145",
+    "nome": "EBURY BANCO DE CÂMBIO S.A.",
+    "sr": "S4",
+    "ativo_brl": 387722481.11
+   },
+   {
+    "cod": "01073966",
+    "nome": "COOPERATIVA DE CRÉDITO RURAL DE ABELARDO LUZ - SULCREDI/CREDILUZ",
+    "sr": "S5",
+    "ativo_brl": 388591534.27
+   },
+   {
+    "cod": "47965438",
+    "nome": "EQI INVESTIMENTOS CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+    "sr": "S4",
+    "ativo_brl": 388927823.61
+   },
+   {
+    "cod": "30723871",
+    "nome": "BANQI INSTITUICAO DE PAGAMENTO LTDA.",
+    "sr": "S5",
+    "ativo_brl": 375653447.17
+   },
+   {
+    "cod": "08611734",
+    "nome": "CALCARD S.A. - INSTITUIÇÃO DE PAGAMENTOS",
+    "sr": "S4",
+    "ativo_brl": 397230660.12
+   },
+   {
+    "cod": "37631058",
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DE PALMEIRAS E REGIÃO LTDA.",
+    "sr": "S5",
+    "ativo_brl": 368925760.64
+   },
+   {
+    "cod": "05425526",
+    "nome": "COOPERATIVA DE CRÉDITO E ECONOMIA COM INTERAÇÃO SOLIDÁRIA - CRESOL DESENVOLVIMENTO",
+    "sr": "S5",
+    "ativo_brl": 368540754.6
+   }
+  ]
+ }
 }

@@ -14,13 +14,13 @@
   "licenca": "dados abertos do Tesouro Nacional",
   "nivel": "A — registro administrativo da STN, atualizado continuamente"
  },
- "gerado_em": "2026-12-12T02:57:16+00:00",
+ "gerado_em": "2026-12-13T01:34:51+00:00",
  "coleta": {
-  "linhas": 26858,
+  "linhas": 26861,
   "paginas": 6,
   "mb": 13.9,
-  "data_status_max": "2026-12-10",
-  "coletado_em": "2026-12-12T02:37:50+00:00"
+  "data_status_max": "2026-12-11",
+  "coletado_em": "2026-12-13T01:26:03+00:00"
  },
  "kpis": {
   "mes": "2026-11",
@@ -41,7 +41,7 @@
   "taxa_deferimento_12m_pct": 94.66,
   "concluidos_12m_n": 1292,
   "em_tramitacao_n": 292,
-  "em_tramitacao_valor": 23898650886.94,
+  "em_tramitacao_valor": 23883370886.94,
   "em_tramitacao_desde": "2023-12",
   "renegociacao_uniao_12m_n": 0,
   "renegociacao_uniao_12m_valor": 0,
@@ -284,9 +284,9 @@
   },
   {
    "ano": "2026",
-   "deferidos_n": 1161,
-   "deferidos_valor": 63079672446.15,
-   "municipios_valor": 29889579371.18,
+   "deferidos_n": 1164,
+   "deferidos_valor": 63113752446.15,
+   "municipios_valor": 29923659371.18,
    "estados_valor": 33190093074.97,
    "garantia_uniao_valor": 49446433280.78,
    "externas_n": 42,
@@ -551,9 +551,9 @@
   },
   {
    "mes": "2026-12",
-   "n": 28,
-   "valor": 516167942.72,
-   "municipios_valor": 516167942.72,
+   "n": 31,
+   "valor": 550247942.72,
+   "municipios_valor": 550247942.72,
    "parcial": true
   }
  ],
@@ -922,21 +922,21 @@
    "nome": "Deferido: limites verificados, operação liberada",
    "n": 974,
    "valor": 14097591980.93,
-   "share_n_pct": 67.03
+   "share_n_pct": 67.22
   },
   {
    "id": "pgfn",
    "nome": "Manifestação técnica favorável, encaminhado à PGFN (garantia da União)",
    "n": 249,
    "valor": 55470767280.78,
-   "share_n_pct": 17.14
+   "share_n_pct": 17.18
   },
   {
    "id": "arquivado",
    "nome": "Arquivado, indeferido ou cancelado",
    "n": 69,
    "valor": 4131114702.82,
-   "share_n_pct": 4.75
+   "share_n_pct": 4.76
   },
   {
    "id": "regularizado",
@@ -948,9 +948,9 @@
   {
    "id": "tramitacao",
    "nome": "Em análise ou em retificação",
-   "n": 158,
-   "valor": 9236640717.62,
-   "share_n_pct": 10.87
+   "n": 154,
+   "valor": 9179290717.62,
+   "share_n_pct": 10.63
   }
  ],
  "moedas_12m": [

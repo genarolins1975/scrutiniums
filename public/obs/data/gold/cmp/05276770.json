@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO E INVESTIMENTO COM INTERAÇÃO SOLIDÁRIA FRONTEIRAS PR/SC/SP/ES - CRESOL FRONTEIRAS PR/SC/SP/ES",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P4",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 2339229055.88,
    "202512": 2573074297.01,
    "202603": 2824962669.61,
-   "202606": 2993218487.57
+   "202606": 2993218487.57,
+   "202609": 3266273309.83
   },
   "patrimonio_liquido": {
    "201503": 3774815.45,
@@ -150,7 +151,8 @@
    "202509": 305117936.51,
    "202512": 335982320.85,
    "202603": 357444451.74,
-   "202606": 378461754.88
+   "202606": 378461754.88,
+   "202609": 397000860.06
   },
   "carteira_credito": {
    "201503": 11447898.62,
@@ -198,7 +200,8 @@
    "202509": 1772205316.76,
    "202512": 2001447920.2,
    "202603": 2196718575.97,
-   "202606": 2281185083.36
+   "202606": 2281185083.36,
+   "202609": 2531033825.0
   },
   "carteira_pf": {
    "202503": 960976629.21,
@@ -264,7 +267,8 @@
    "202509": 1090550600.87,
    "202512": 1200384886.08,
    "202603": 1309666198.69,
-   "202606": 1502416590.3
+   "202606": 1502416590.3,
+   "202609": 1585061262.93
   },
   "lucro_liquido": {
    "201503": 138279.32,
@@ -312,7 +316,8 @@
    "202509": 11569063.47,
    "202512": 32103139.72,
    "202603": 9137554.32999999,
-   "202606": 25737820.15
+   "202606": 25737820.15,
+   "202609": 12392556.14
   },
   "indice_basileia": {
    "202503": 19.6970194920067,
@@ -396,7 +401,8 @@
    "202509": 3.7916694122703056,
    "202512": 9.555008620329316,
    "202603": 2.556356459169918,
-   "202606": 6.800639646709023
+   "202606": 6.800639646709023,
+   "202609": 3.1215439024809855
   },
   "npl_pct": {
    "202503": 2.0307841631603996,
@@ -471,7 +477,8 @@
    "202509": 75.76023016238184,
    "202512": 77.78430348963302,
    "202603": 77.76097714853229,
-   "202606": 76.21177982272674
+   "202606": 76.21177982272674,
+   "202609": 77.48995827699835
   },
   "atraso15_consignado_pf": {
    "202503": 0.14476285409889827,
@@ -564,5 +571,58 @@
    "202609": 0.0
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "17343510",
+    "nome": "COOPERATIVA DE CRÉDITO E INVESTIMENTO COM INTERAÇÃO SOLIDÁRIA RAIZ - CRESOL RAIZ",
+    "sr": "S5",
+    "ativo_brl": 3335326107.63
+   },
+   {
+    "cod": "16668076",
+    "nome": "SUMUP INSTITUICAO DE PAGAMENTO BRASIL LTDA",
+    "sr": "S4",
+    "ativo_brl": 3189460285.54
+   },
+   {
+    "cod": "87437687",
+    "nome": "COOPERATIVA CENTRAL DE CRÉDITO, POUPANÇA E INVESTIMENTO DO SUL E SUDESTE - CENTRAL SICREDI SUL/SUDESTE",
+    "sr": "S4",
+    "ativo_brl": 3157262525.36
+   },
+   {
+    "cod": "14796606",
+    "nome": "ADYEN DO BRASIL INSTITUICAO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 3127984576.82
+   },
+   {
+    "cod": "04670195",
+    "nome": "CRED-SYSTEM ADMINISTRADORA DE CARTÕES DE CRÉDITO LTDA.",
+    "sr": "S4",
+    "ativo_brl": 3446982757.64
+   },
+   {
+    "cod": "87510475",
+    "nome": "COOPERATIVA DE CRÉDITO ROTA DAS TERRAS - SICREDI ROTA DAS TERRAS RS/MG",
+    "sr": "S4",
+    "ativo_brl": 3092953764.66
+   },
+   {
+    "cod": "26178533",
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DO PONTAL DO TRIANGULO LTDA - SICOOB CREDIPONTAL",
+    "sr": "S5",
+    "ativo_brl": 3027984801.57
+   },
+   {
+    "cod": "02466552",
+    "nome": "COOPERATIVA DE CRÉDITO SICOOB VALE SUL",
+    "sr": "S5",
+    "ativo_brl": 3586663313.94
+   }
+  ]
+ }
 }

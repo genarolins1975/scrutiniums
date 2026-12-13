@@ -3,7 +3,7 @@
  "nome": "RED SOCIEDADE DE CRÉDITO DIRETO S.A.",
  "sr": "S5",
  "tcb": "N1",
- "porte_quartil": null,
+ "porte_quartil": "P1",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -71,7 +71,8 @@
    "202509": 4683140.16,
    "202512": 3759680.23,
    "202603": 3089925.08,
-   "202606": 2514341.58
+   "202606": 2514341.58,
+   "202609": 1876811.4
   },
   "patrimonio_liquido": {
    "202212": 3423891.26,
@@ -88,7 +89,8 @@
    "202509": 4527169.64,
    "202512": 3588397.0,
    "202603": 3017900.53,
-   "202606": 2427382.44
+   "202606": 2427382.44,
+   "202609": 1776094.52
   },
   "carteira_credito": {
    "202212": 0.0,
@@ -105,7 +107,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "captacoes": {
    "202212": 0.0,
@@ -122,7 +125,8 @@
    "202509": 7585.09,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "lucro_liquido": {
    "202212": -76108.74,
@@ -139,7 +143,8 @@
    "202509": -66422.6999999997,
    "202512": -1005195.34,
    "202603": -570496.47,
-   "202606": -1161014.56
+   "202606": -1161014.56,
+   "202609": -651287.92
   },
   "indice_basileia": {
    "202503": 320.498878231974,
@@ -147,7 +152,8 @@
    "202509": 184.629293085588,
    "202512": 158.344005932868,
    "202603": 148.128178009784,
-   "202606": 128.350145440678
+   "202606": 128.350145440678,
+   "202609": 100.208167486268
   },
   "patrimonio_referencia": {
    "202503": 5377666.19,
@@ -155,7 +161,8 @@
    "202509": 4415497.52,
    "202512": 3490125.52,
    "202603": 2933029.69,
-   "202606": 2355912.24
+   "202606": 2355912.24,
+   "202609": 1718024.96
   },
   "rwa": {
    "202503": 184284.51,
@@ -163,7 +170,8 @@
    "202509": 173551.55,
    "202512": 183171.83,
    "202603": 183966.54,
-   "202606": 229414.31
+   "202606": 229414.31,
+   "202609": 193718.27
   },
   "roe_periodo": {
    "202212": -2.2228725803634317,
@@ -180,7 +188,8 @@
    "202509": -1.467201480879336,
    "202512": -28.012378229053255,
    "202603": -18.903753265850682,
-   "202606": -47.829898612927266
+   "202606": -47.829898612927266,
+   "202609": -36.66966553108897
   },
   "cart_ativo_pct": {
    "202212": 0.0,
@@ -197,8 +206,62 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "88043187",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DA PROLEC GE BRASIL TRANSMISSÃO DE ENERGIA S.A.",
+    "sr": "S5",
+    "ativo_brl": 1849198.63
+   },
+   {
+    "cod": "62605290",
+    "nome": "COOPERATIVA DE CRÉDITO DOS EMPREGADOS DAS EMPRESAS DO GRUPO INDORAMA NO BRASIL",
+    "sr": "S5",
+    "ativo_brl": 1821326.13
+   },
+   {
+    "cod": "52137361",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES DA PREFEITURA MUNICIPAL DE VOTORANTIM",
+    "sr": "S5",
+    "ativo_brl": 1939074.48
+   },
+   {
+    "cod": "77162881",
+    "nome": "DEBONI DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA",
+    "sr": "S4",
+    "ativo_brl": 1941639.18
+   },
+   {
+    "cod": "10548608",
+    "nome": "COOPERATIVA DE CRÉDITO DE SERVIDORES DA UESC - UESCOOP",
+    "sr": "S5",
+    "ativo_brl": 1780569.82
+   },
+   {
+    "cod": "18340695",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DA INDÚSTRIA DE PAPÉIS SUDESTE LTDA . - CREDESTE",
+    "sr": "S5",
+    "ativo_brl": 1981727.55
+   },
+   {
+    "cod": "04152107",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES DA POLÍCIA MILITAR DO ESTADO DE SÃO PAULO DA REGIÃO CENTRO-OESTE PAULISTA - CREDMIL",
+    "sr": "S5",
+    "ativo_brl": 1767002.97
+   },
+   {
+    "cod": "51982600",
+    "nome": "DELEND INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 1999950.53
+   }
+  ]
+ }
 }

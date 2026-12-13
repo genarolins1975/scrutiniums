@@ -3,7 +3,7 @@
  "nome": "NINE - SOCIEDADE DE CRÉDITO DIRETO S.A.",
  "sr": "S5",
  "tcb": "N1",
- "porte_quartil": null,
+ "porte_quartil": "P1",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -56,18 +56,101 @@
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
+  "ativo_total": {
+   "202609": 11634526.43
+  },
+  "patrimonio_liquido": {
+   "202609": 11554108.54
+  },
+  "carteira_credito": {
+   "202609": 49396.57
+  },
+  "carteira_pj": {
+   "202609": 50353.28
+  },
+  "captacoes": {
+   "202609": 0.0
+  },
+  "lucro_liquido": {
+   "202609": 18111.77
+  },
   "indice_basileia": {
-   "202606": 240144.88049981
+   "202606": 240144.88049981,
+   "202609": 95.644024368252
   },
   "patrimonio_referencia": {
-   "202606": 3985996.77
+   "202606": 3985996.77,
+   "202609": 4004108.54
   },
   "rwa": {
-   "202606": 1508.94
+   "202606": 1508.94,
+   "202609": 3805881.96
   },
   "provisao_credito": {
    "202609": 956.71
+  },
+  "roe_periodo": {
+   "202609": 0.15675610054464661
+  },
+  "cart_ativo_pct": {
+   "202609": 0.42456880645033696
+  },
+  "atraso15_capital_de_giro_pj": {
+   "202609": 0.0
   }
  },
- "gerado_em": "2026-12-12T02:56:54+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "34669130",
+    "nome": "LP DO BRASIL INSTITUIÇÃO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 11668074.27
+   },
+   {
+    "cod": "44077014",
+    "nome": "BR-CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+    "sr": "S4",
+    "ativo_brl": 11681331.86
+   },
+   {
+    "cod": "35810871",
+    "nome": "Z1 INSTITUIÇÃO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 11761400.91
+   },
+   {
+    "cod": "45457891",
+    "nome": "LEV DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+    "sr": "S4",
+    "ativo_brl": 11423465.28
+   },
+   {
+    "cod": "34265629",
+    "nome": "INTERCAM CORRETORA DE CÂMBIO LTDA.",
+    "sr": "S4",
+    "ativo_brl": 11864026.8
+   },
+   {
+    "cod": "49555647",
+    "nome": "QUADRA SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 11895862.45
+   },
+   {
+    "cod": "89960090",
+    "nome": "RB INVESTIMENTOS DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LIMITADA",
+    "sr": "S4",
+    "ativo_brl": 11915425.56
+   },
+   {
+    "cod": "35479592",
+    "nome": "DUFRIO FINANCEIRA, CRÉDITO, FINANCIAMENTO E INVESTIMENTOS S.A.",
+    "sr": "S5",
+    "ativo_brl": 11286920.42
+   }
+  ]
+ }
 }

@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS TRABALHADORES PORTUARIOS DA GRANDE VITORIA - CREDESTIVA.",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P1",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -99,7 +99,8 @@
    "202503": 15257467.57,
    "202506": 15153580.39,
    "202509": 15385756.66,
-   "202512": 15608569.45
+   "202512": 15608569.45,
+   "202609": 16601072.05
   },
   "patrimonio_liquido": {
    "201503": 8475483.18,
@@ -144,7 +145,8 @@
    "202503": 11097275.82,
    "202506": 11281114.36,
    "202509": 11475594.52,
-   "202512": 11674487.49
+   "202512": 11674487.49,
+   "202609": 12053428.6
   },
   "carteira_credito": {
    "201503": 9285482.77,
@@ -189,7 +191,8 @@
    "202503": 10470830.72,
    "202506": 10050835.88,
    "202509": 10099061.69,
-   "202512": 10049022.93
+   "202512": 10049022.93,
+   "202609": 9584377.29
   },
   "carteira_pf": {
    "202503": 10777978.4,
@@ -243,7 +246,8 @@
    "202503": 2837414.25,
    "202506": 2646709.51,
    "202509": 2829106.72,
-   "202512": 2990734.69
+   "202512": 2990734.69,
+   "202609": 3601482.46
   },
   "lucro_liquido": {
    "201503": 148244.06,
@@ -288,7 +292,8 @@
    "202503": -65179.87,
    "202506": 60786.5800000005,
    "202509": 80332.1099999998,
-   "202512": 245643.38
+   "202512": 245643.38,
+   "202609": -11417.1800000002
   },
   "indice_basileia": {
    "202503": 85.0832571514643,
@@ -364,7 +369,8 @@
    "202503": -0.5873501844707686,
    "202506": 0.538834888648363,
    "202509": 0.7000256924379357,
-   "202512": 2.104104186247237
+   "202512": 2.104104186247237,
+   "202609": -0.094721430547987
   },
   "npl_pct": {
    "202503": 2.4836277274409824,
@@ -431,7 +437,8 @@
    "202503": 68.62757972095103,
    "202506": 66.3264761285897,
    "202509": 65.63903169127595,
-   "202512": 64.38144739779467
+   "202512": 64.38144739779467,
+   "202609": 57.73348408544494
   },
   "atraso15_consignado_pf": {
    "202503": 1.3895000936425177,
@@ -443,5 +450,58 @@
    "202609": 2.115968819626312
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "42107706",
+    "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS EMPREGADOS DE ELEVADORES ATLAS SCHINDLER LTDA.",
+    "sr": "S5",
+    "ativo_brl": 16510056.87
+   },
+   {
+    "cod": "01288797",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS FUNCIONÁRIOS DA ASTRAZENECA DO BRASIL",
+    "sr": "S5",
+    "ativo_brl": 16504817.17
+   },
+   {
+    "cod": "02929977",
+    "nome": "AGENCIA DE FOMENTO DO AMAPA S.A.",
+    "sr": "S4",
+    "ativo_brl": 16425165.88
+   },
+   {
+    "cod": "32074986",
+    "nome": "BEETELLER INSTITUIÇÃO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 16348554.89
+   },
+   {
+    "cod": "39321657",
+    "nome": "FACEBOOK INSTITUIÇÃO DE PAGAMENTO DO BRASIL LTDA.",
+    "sr": null,
+    "ativo_brl": 16196648.89
+   },
+   {
+    "cod": "21995256",
+    "nome": "MAG INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 17059260.71
+   },
+   {
+    "cod": "20251847",
+    "nome": "SUDACRED SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 17136192.39
+   },
+   {
+    "cod": "28979546",
+    "nome": "PARTNERBANK INSTITUICAO DE PAGAMENTO S.A.",
+    "sr": null,
+    "ativo_brl": 16053359.07
+   }
+  ]
+ }
 }

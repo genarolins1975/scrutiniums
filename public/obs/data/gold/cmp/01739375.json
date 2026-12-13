@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DE  LAGOA DA PRATA E REGIÃO LTDA.   SICOOB LAGOACRED GERAIS",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P3",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 911904485.53,
    "202512": 957133940.57,
    "202603": 1024584926.65,
-   "202606": 1085259753.98
+   "202606": 1085259753.98,
+   "202609": 1130425258.54
   },
   "patrimonio_liquido": {
    "201503": 16792379.8,
@@ -150,7 +151,8 @@
    "202509": 164060965.39,
    "202512": 181339196.7,
    "202603": 189982611.37,
-   "202606": 198954224.61
+   "202606": 198954224.61,
+   "202609": 205746689.0
   },
   "carteira_credito": {
    "201503": 62646596.38,
@@ -198,7 +200,8 @@
    "202509": 442384638.58,
    "202512": 447582063.52,
    "202603": 477213892.65,
-   "202606": 477658374.49
+   "202606": 477658374.49,
+   "202609": 483228638.77
   },
   "carteira_pf": {
    "202503": 270635242.38,
@@ -264,7 +267,8 @@
    "202509": 650239678.31,
    "202512": 683868602.04,
    "202603": 733660769.04,
-   "202606": 785713292.96
+   "202606": 785713292.96,
+   "202609": 820608666.8
   },
   "lucro_liquido": {
    "201503": 1112663.76,
@@ -312,7 +316,8 @@
    "202509": 10440783.85,
    "202512": 20691948.45,
    "202603": 8646094.63000001,
-   "202606": 19757601.54
+   "202606": 19757601.54,
+   "202609": 8717293.76
   },
   "indice_basileia": {
    "202503": 29.930663011793502,
@@ -396,7 +401,8 @@
    "202509": 6.363965874015512,
    "202512": 11.410632023605958,
    "202603": 4.550992623825629,
-   "202606": 9.930727321186486
+   "202606": 9.930727321186486,
+   "202609": 4.236905975191659
   },
   "npl_pct": {
    "202503": 1.833803470784958,
@@ -471,7 +477,8 @@
    "202509": 48.51216828074768,
    "202512": 46.76274077726805,
    "202603": 46.57631400164225,
-   "202606": 44.01327633668083
+   "202606": 44.01327633668083,
+   "202609": 42.74750896791829
   },
   "atraso15_cartao_de_credito_pf": {
    "202503": 66.89788268565519
@@ -549,5 +556,58 @@
    "202609": 0.7355935328050792
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "15111975",
+    "nome": "IUGU INSTITUIÇÃO DE PAGAMENTO S.A.",
+    "sr": null,
+    "ativo_brl": 1128705339.62
+   },
+   {
+    "cod": "70241658",
+    "nome": "SICREDI RECIFE - COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO SICREDI RECIFE",
+    "sr": "S4",
+    "ativo_brl": 1109860385.0
+   },
+   {
+    "cod": "38588174",
+    "nome": "COOPERATIVA DE CRÉDITO CREDICOPE LTDA. - SICOOB CREDICOPE",
+    "sr": "S5",
+    "ativo_brl": 1098266066.97
+   },
+   {
+    "cod": "81292278",
+    "nome": "COOPERATIVA DE CRÉDITO ORIGINAL - SICOOB ORIGINAL",
+    "sr": "S5",
+    "ativo_brl": 1163556084.95
+   },
+   {
+    "cod": "03847413",
+    "nome": "MULVI INSTITUICAO DE PAGAMENTO S.A.",
+    "sr": "S4",
+    "ativo_brl": 1085124669.13
+   },
+   {
+    "cod": "59869560",
+    "nome": "COOPERATIVA DE CREDITO NOSSO - SICOOB NOSSO",
+    "sr": "S5",
+    "ativo_brl": 1191258600.86
+   },
+   {
+    "cod": "86564051",
+    "nome": "COOPERATIVA DE CRÉDITO NOROESTE DE MINAS LTDA. - SICOOB NOROESTE DE MINAS",
+    "sr": "S5",
+    "ativo_brl": 1196691669.06
+   },
+   {
+    "cod": "01637949",
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DO VALE DO PARANAPANEMA",
+    "sr": "S5",
+    "ativo_brl": 1199785662.77
+   }
+  ]
+ }
 }

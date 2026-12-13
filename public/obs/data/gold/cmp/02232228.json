@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DO GRUPO SBF LTDA. - COOPER ATIVA SBF",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P2",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 16373987.58,
    "202512": 17249929.91,
    "202603": 18345071.52,
-   "202606": 18914127.59
+   "202606": 18914127.59,
+   "202609": 19889087.92
   },
   "patrimonio_liquido": {
    "201503": 5527020.15,
@@ -150,7 +151,8 @@
    "202509": 14398957.7,
    "202512": 15813972.14,
    "202603": 16821874.69,
-   "202606": 16518699.52
+   "202606": 16518699.52,
+   "202609": 17392440.26
   },
   "carteira_credito": {
    "201503": 4183434.08,
@@ -198,7 +200,8 @@
    "202509": 12390822.87,
    "202512": 12959703.69,
    "202603": 12921671.99,
-   "202606": 13049691.76
+   "202606": 13049691.76,
+   "202609": 14422684.13
   },
   "carteira_pf": {
    "202503": 12885785.1,
@@ -255,7 +258,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "lucro_liquido": {
    "201503": 57684.06,
@@ -303,7 +307,8 @@
    "202509": 546949.24,
    "202512": 738560.17,
    "202603": 632148.98,
-   "202606": 1198138.37
+   "202606": 1198138.37,
+   "202609": 449694.61
   },
   "indice_basileia": {
    "202503": 108.807979606933,
@@ -387,7 +392,8 @@
    "202509": 3.7985335563559577,
    "202512": 4.670301449007106,
    "202603": 3.7578985199300634,
-   "202606": 7.253224556505525
+   "202606": 7.253224556505525,
+   "202609": 2.5855751307896107
   },
   "npl_pct": {
    "202503": 3.331312346657093,
@@ -462,7 +468,8 @@
    "202509": 75.67382599663605,
    "202512": 75.12902230685063,
    "202603": 70.4367490522599,
-   "202606": 68.99441540671134
+   "202606": 68.99441540671134,
+   "202609": 72.51556324760818
   },
   "atraso15_consignado_pf": {
    "202503": 0.6281604986296271,
@@ -483,5 +490,58 @@
    "202609": 70.74327938751404
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "57164291",
+    "nome": "VISA CONECTA INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 19975174.4
+   },
+   {
+    "cod": "45854066",
+    "nome": "WNT CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+    "sr": "S4",
+    "ativo_brl": 19742460.7
+   },
+   {
+    "cod": "60717928",
+    "nome": "TORRA SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 20039267.61
+   },
+   {
+    "cod": "18310649",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES PÚBLICOS MUNICIPAIS EM JOÃO MONLEVADE LTDA. - COPREMON",
+    "sr": "S5",
+    "ativo_brl": 19688664.38
+   },
+   {
+    "cod": "01235921",
+    "nome": "COOPERATIVA DE CRÉDITO DOS SERVIDORES PÚBLICOS MUNICIPAIS DA GRANDE VITÓRIA/ES",
+    "sr": "S5",
+    "ativo_brl": 20222757.34
+   },
+   {
+    "cod": "02115870",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS FUNCIONÁRIOS PÚBLICOS MUNICIPAIS DE ITAPIRA - CREDITA",
+    "sr": "S5",
+    "ativo_brl": 19227724.8
+   },
+   {
+    "cod": "35534511",
+    "nome": "A27 INSTITUICAO DE PAGAMENTOS S/A",
+    "sr": null,
+    "ativo_brl": 20714715.43
+   },
+   {
+    "cod": "43730498",
+    "nome": "COOPERATIVA DE CRÉDITO DOS EMPREGADOS DE ELEVADORES ATLAS",
+    "sr": "S5",
+    "ativo_brl": 20771078.66
+   }
+  ]
+ }
 }

@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS FUNCIONÁRIOS DA TETRA PAK",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P2",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 29504993.33,
    "202512": 30752532.72,
    "202603": 28527858.49,
-   "202606": 29271304.52
+   "202606": 29271304.52,
+   "202609": 30489898.79
   },
   "patrimonio_liquido": {
    "201503": 14678289.23,
@@ -150,7 +151,8 @@
    "202509": 29281416.54,
    "202512": 29963802.46,
    "202603": 28029914.63,
-   "202606": 28974715.78
+   "202606": 28974715.78,
+   "202609": 30183875.42
   },
   "carteira_credito": {
    "201503": 10720166.42,
@@ -198,7 +200,8 @@
    "202509": 16584087.64,
    "202512": 16978024.96,
    "202603": 17631403.1,
-   "202606": 16997845.05
+   "202606": 16997845.05,
+   "202609": 16985306.15
   },
   "carteira_pf": {
    "202503": 16413516.98,
@@ -255,7 +258,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "lucro_liquido": {
    "201503": 623094.14,
@@ -303,7 +307,8 @@
    "202509": 1214609.91,
    "202512": 2342489.3,
    "202603": 1197680.09,
-   "202606": 2332868.87
+   "202606": 2332868.87,
+   "202609": 1211649.67
   },
   "indice_basileia": {
    "202503": 109.94297945851702,
@@ -387,7 +392,8 @@
    "202509": 4.14805721007649,
    "202512": 7.817730420319958,
    "202603": 4.272863852100858,
-   "202606": 8.05139518093316
+   "202606": 8.05139518093316,
+   "202609": 4.014228302828053
   },
   "npl_pct": {
    "202503": 0.007745689126523814,
@@ -462,7 +468,8 @@
    "202509": 56.2077322116785,
    "202512": 55.20854205597933,
    "202603": 61.80415927883413,
-   "202606": 58.069994927578314
+   "202606": 58.069994927578314,
+   "202609": 55.70797813068109
   },
   "atraso15_consignado_pf": {
    "202503": 0.001901939177928134,
@@ -483,5 +490,58 @@
    "202609": 6.600187464496936
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "53263331",
+    "nome": "COBANSA COMPANHIA HIPOTECARIA",
+    "sr": "S5",
+    "ativo_brl": 30374129.79
+   },
+   {
+    "cod": "18684408",
+    "nome": "AZIMUT BRASIL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA",
+    "sr": "S4",
+    "ativo_brl": 30145414.67
+   },
+   {
+    "cod": "27842177",
+    "nome": "BPY CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+    "sr": "S4",
+    "ativo_brl": 30977417.74
+   },
+   {
+    "cod": "44663846",
+    "nome": "FEATBANK INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 30981568.66
+   },
+   {
+    "cod": "57487987",
+    "nome": "VIVO PAY SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 31112827.34
+   },
+   {
+    "cod": "52076716",
+    "nome": "AWX BRASIL  INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 31426191.79
+   },
+   {
+    "cod": "20110153",
+    "nome": "PAGHIPER INSTITUIÇAO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 31466475.1
+   },
+   {
+    "cod": "04831810",
+    "nome": "CRESERV CREDISIS - COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES PÚBLICOS DE PINHÃO",
+    "sr": "S5",
+    "ativo_brl": 31572178.75
+   }
+  ]
+ }
 }

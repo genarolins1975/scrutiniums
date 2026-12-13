@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DO GRUPO COLORADO",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P2",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 47985680.32,
    "202512": 48547874.18,
    "202603": 49770484.51,
-   "202606": 52453702.25
+   "202606": 52453702.25,
+   "202609": 54198622.83
   },
   "patrimonio_liquido": {
    "201503": 12099165.56,
@@ -150,7 +151,8 @@
    "202509": 46523354.38,
    "202512": 47691172.45,
    "202603": 49402741.83,
-   "202606": 50342433.11
+   "202606": 50342433.11,
+   "202609": 52634329.6
   },
   "carteira_credito": {
    "201503": 10654578.63,
@@ -198,7 +200,8 @@
    "202509": 40869119.28,
    "202512": 43038531.66,
    "202603": 43059138.0,
-   "202606": 44438421.93
+   "202606": 44438421.93,
+   "202609": 47803937.22
   },
   "carteira_pf": {
    "202503": 40052068.37,
@@ -255,7 +258,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "lucro_liquido": {
    "201503": 328897.57,
@@ -303,7 +307,8 @@
    "202509": 2161737.75,
    "202512": 4162262.51,
    "202603": 2234942.7,
-   "202606": 4543389.55
+   "202606": 4543389.55,
+   "202609": 2104237.89
   },
   "indice_basileia": {
    "202503": 127.804871132694,
@@ -387,7 +392,8 @@
    "202509": 4.6465646744709215,
    "202512": 8.72753236327701,
    "202603": 4.523924416362703,
-   "202606": 9.024970128226686
+   "202606": 9.024970128226686,
+   "202609": 3.997843054127168
   },
   "npl_pct": {
    "202503": 2.204708210928284,
@@ -462,7 +468,8 @@
    "202509": 85.16940680523419,
    "202512": 88.65173272145115,
    "202603": 86.51540852761532,
-   "202606": 84.71932394438375
+   "202606": 84.71932394438375,
+   "202609": 88.20138727499102
   },
   "atraso15_consignado_pf": {
    "202503": 0.31357157397566027,
@@ -492,5 +499,58 @@
    "202609": 0.0031632124582689257
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "23114447",
+    "nome": "FLAGSHIP INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 54455268.01
+   },
+   {
+    "cod": "36266751",
+    "nome": "FINVEST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+    "sr": "S4",
+    "ativo_brl": 53096752.95
+   },
+   {
+    "cod": "39993186",
+    "nome": "FORIS GFS BR INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 52934760.46
+   },
+   {
+    "cod": "05607266",
+    "nome": "FINNET S/A - TECNOLOGIA E INSTITUICAO DE PAGAMENTO",
+    "sr": null,
+    "ativo_brl": 56197820.07
+   },
+   {
+    "cod": "44921281",
+    "nome": "NIXFIN SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 56547381.61
+   },
+   {
+    "cod": "35340796",
+    "nome": "INCO SOCIEDADE DE EMPRÉSTIMO ENTRE PESSOAS S.A.",
+    "sr": "S5",
+    "ativo_brl": 51503592.38
+   },
+   {
+    "cod": "52833288",
+    "nome": "LB PAY INSTITUIÇÃO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 51266513.42
+   },
+   {
+    "cod": "36690516",
+    "nome": "PAY INSTITUICAO DE PAGAMENTO S.A.",
+    "sr": null,
+    "ativo_brl": 50793666.79
+   }
+  ]
+ }
 }

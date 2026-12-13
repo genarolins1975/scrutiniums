@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DE PIRACANJUBA LTDA. - SICOOB CERRADO",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P3",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 401151879.08,
    "202512": 411918109.38,
    "202603": 461024096.59,
-   "202606": 444694475.99
+   "202606": 444694475.99,
+   "202609": 433308656.31
   },
   "patrimonio_liquido": {
    "201503": 8175076.72,
@@ -150,7 +151,8 @@
    "202509": 56604556.05,
    "202512": 55196213.9,
    "202603": 45791313.29,
-   "202606": 47566328.65
+   "202606": 47566328.65,
+   "202609": 38236954.22
   },
   "carteira_credito": {
    "201503": 12052102.39,
@@ -198,7 +200,8 @@
    "202509": 317706504.88,
    "202512": 340350139.1,
    "202603": 328265109.92,
-   "202606": 294449433.43
+   "202606": 294449433.43,
+   "202609": 318876221.93
   },
   "carteira_pf": {
    "202503": 291993176.66,
@@ -264,7 +267,8 @@
    "202509": 266931047.55,
    "202512": 267340687.54,
    "202603": 319258024.88,
-   "202606": 329151212.6
+   "202606": 329151212.6,
+   "202609": 306724349.55
   },
   "lucro_liquido": {
    "201503": 180043.96,
@@ -312,7 +316,8 @@
    "202509": 3179381.62,
    "202512": 1351129.19,
    "202603": -10046425.9,
-   "202606": -8840960.41
+   "202606": -8840960.41,
+   "202609": -10519380.03
   },
   "indice_basileia": {
    "202503": 17.079576682570398,
@@ -396,7 +401,8 @@
    "202509": 5.616829884137922,
    "202512": 2.4478657040641694,
    "202603": -21.939588926780047,
-   "202606": -18.58659404860333
+   "202606": -18.58659404860333,
+   "202609": -27.51103021824315
   },
   "npl_pct": {
    "202503": 2.0117202736406505,
@@ -471,7 +477,8 @@
    "202509": 79.19855831378048,
    "202512": 82.62568004409403,
    "202603": 71.20346037181962,
-   "202606": 66.21387251876307
+   "202606": 66.21387251876307,
+   "202609": 73.59101123100294
   },
   "atraso15_consignado_pf": {
    "202503": 1.7030904482042561,
@@ -555,5 +562,58 @@
    "202609": 0.0
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "05676026",
+    "nome": "CREDIARE S.A. - CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
+    "sr": "S4",
+    "ativo_brl": 438764692.9
+   },
+   {
+    "cod": "36321990",
+    "nome": "AGORACRED S/A SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
+    "sr": "S5",
+    "ativo_brl": 439401869.75
+   },
+   {
+    "cod": "01155801",
+    "nome": "COOPERATIVA DE CRÉDITO E INVESTIMENTO COM INTERAÇÃO SOLIDÁRIA CENTRO SERRA - CRESOL CENTRO SERRA",
+    "sr": "S5",
+    "ativo_brl": 448194556.64
+   },
+   {
+    "cod": "04355489",
+    "nome": "COOPERATIVA DE CRÉDITO UNICRED COOMARCA LTDA. - COOMARCA",
+    "sr": "S5",
+    "ativo_brl": 450655683.16
+   },
+   {
+    "cod": "04565791",
+    "nome": "COOPERATIVA DE CRÉDITO E ECONOMIA COM INTERAÇÃO SOLIDÁRIA DE ARATIBA - CRESOL ARATIBA",
+    "sr": "S5",
+    "ativo_brl": 414751045.19
+   },
+   {
+    "cod": "32343119",
+    "nome": "MÊNTORE INSTITUIÇÃO DE PAGAMENTO S.A.",
+    "sr": null,
+    "ativo_brl": 453124804.09
+   },
+   {
+    "cod": "32246162",
+    "nome": "AIBR INSTITUIÇÃO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 459329250.69
+   },
+   {
+    "cod": "42880617",
+    "nome": "COOPERATIVA DE CRÉDITO DE TIROS E MATUTINA LTDA.- SICOOB CREDITIROS",
+    "sr": "S5",
+    "ativo_brl": 406883828.71
+   }
+  ]
+ }
 }

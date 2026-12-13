@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE CRÉDITO MÚTUO DOS SERVIDORES FEDERAIS NA PARAÍBA - SICOOB COOPERCRET",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P2",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 38557326.14,
    "202512": 39287475.08,
    "202603": 41171115.37,
-   "202606": 41310550.15
+   "202606": 41310550.15,
+   "202609": 42259621.26
   },
   "patrimonio_liquido": {
    "201503": 4997320.93,
@@ -150,7 +151,8 @@
    "202509": 11463109.26,
    "202512": 12039875.89,
    "202603": 12186925.02,
-   "202606": 11866070.7
+   "202606": 11866070.7,
+   "202609": 12025943.46
   },
   "carteira_credito": {
    "201503": 10120844.1,
@@ -198,7 +200,8 @@
    "202509": 25851845.03,
    "202512": 25484581.95,
    "202603": 25011413.57,
-   "202606": 24438317.15
+   "202606": 24438317.15,
+   "202609": 24348931.9
   },
   "carteira_pf": {
    "202503": 25666279.16,
@@ -264,7 +267,8 @@
    "202509": 25395518.86,
    "202512": 25759947.75,
    "202603": 27477108.13,
-   "202606": 28144459.78
+   "202606": 28144459.78,
+   "202609": 28741014.1
   },
   "lucro_liquido": {
    "201503": 202212.68,
@@ -312,7 +316,8 @@
    "202509": 52556.7100000001,
    "202512": 538634.72,
    "202603": 60940.86,
-   "202606": 19182.7300000002
+   "202606": 19182.7300000002,
+   "202609": 55098.4900000003
   },
   "indice_basileia": {
    "202503": 40.159107034021005,
@@ -396,7 +401,8 @@
    "202509": 0.4584856412683281,
    "202512": 4.473756415108694,
    "202603": 0.5000511605674915,
-   "202606": 0.16166033799208865
+   "202606": 0.16166033799208865,
+   "202609": 0.4581635543461993
   },
   "npl_pct": {
    "202503": 1.157586922347399,
@@ -471,7 +477,8 @@
    "202509": 67.04781585769993,
    "202512": 64.86693761333974,
    "202603": 60.74990523143556,
-   "202606": 59.15756885653579
+   "202606": 59.15756885653579,
+   "202609": 57.61748727040059
   },
   "atraso15_consignado_pf": {
    "202503": 0.06920624407220295,
@@ -519,5 +526,58 @@
    "202609": 0.0
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "62284385",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DO GRUPO SCHAEFFLER",
+    "sr": "S5",
+    "ativo_brl": 41202874.47
+   },
+   {
+    "cod": "36452762",
+    "nome": "BIGCASH SOCIEDADE DE CREDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 43380960.69
+   },
+   {
+    "cod": "34088029",
+    "nome": "LISTO SOCIEDADE DE CREDITO DIRETO S.A.",
+    "sr": null,
+    "ativo_brl": 41005050.02
+   },
+   {
+    "cod": "54024532",
+    "nome": "MAX INSTITUIÇÃO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 40765462.04
+   },
+   {
+    "cod": "35713491",
+    "nome": "PROTOTYPE INSTITUICAO DE PAGAMENTO S.A.",
+    "sr": null,
+    "ativo_brl": 39834005.9
+   },
+   {
+    "cod": "40434681",
+    "nome": "AZUMI DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+    "sr": "S4",
+    "ativo_brl": 45017978.26
+   },
+   {
+    "cod": "01062439",
+    "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS FUNCIONARIOS DA COMIGO",
+    "sr": "S5",
+    "ativo_brl": 45225587.13
+   },
+   {
+    "cod": "01997612",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS FUNCIONÁRIOS DA FUNDAÇÃO ZERBINI E DA FUNDAÇÃO FACULDADE DE MEDICINA (FFM) - COOPINCOR",
+    "sr": "S5",
+    "ativo_brl": 39389729.09
+   }
+  ]
+ }
 }

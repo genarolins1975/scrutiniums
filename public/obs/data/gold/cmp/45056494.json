@@ -3,7 +3,7 @@
  "nome": "MARMARIS CORRETORA DE CÂMBIO LTDA.",
  "sr": "S5",
  "tcb": "N2",
- "porte_quartil": null,
+ "porte_quartil": "P1",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -71,7 +71,8 @@
    "202509": 1538567.76,
    "202512": 991931.83,
    "202603": 1630311.57,
-   "202606": 1179339.12
+   "202606": 1179339.12,
+   "202609": 894134.88
   },
   "patrimonio_liquido": {
    "202212": 1022198.78,
@@ -88,7 +89,8 @@
    "202509": 520048.12,
    "202512": 530911.56,
    "202603": 669136.31,
-   "202606": 797531.85
+   "202606": 797531.85,
+   "202609": 639449.76
   },
   "carteira_credito": {
    "202212": 0.0,
@@ -105,7 +107,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "captacoes": {
    "202212": 0.0,
@@ -122,7 +125,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "lucro_liquido": {
    "202212": 22198.78,
@@ -139,7 +143,8 @@
    "202509": -235224.76,
    "202512": -224361.32,
    "202603": 138224.74,
-   "202606": 266620.28
+   "202606": 266620.28,
+   "202609": -158082.09
   },
   "indice_basileia": {
    "202503": 24.684992231516702,
@@ -147,7 +152,8 @@
    "202509": 15.8025359744946,
    "202512": 24.6605959073286,
    "202603": 25.210091027338798,
-   "202606": 30.045066817578903
+   "202606": 30.045066817578903,
+   "202609": 22.1256029203108
   },
   "patrimonio_referencia": {
    "202503": 503567.3,
@@ -155,7 +161,8 @@
    "202509": 520048.12,
    "202512": 530911.56,
    "202603": 669136.31,
-   "202606": 797531.85
+   "202606": 797531.85,
+   "202609": 639449.76
   },
   "rwa": {
    "202503": 462242.99,
@@ -163,7 +170,8 @@
    "202509": 708955.3,
    "202512": 625665.74,
    "202603": 760363.14,
-   "202606": 565335.47
+   "202606": 565335.47,
+   "202609": 454401.95
   },
   "roe_periodo": {
    "202212": 2.1716695846574967,
@@ -180,7 +188,8 @@
    "202509": -45.23134513013911,
    "202512": -42.25964113495664,
    "202603": 20.65718717311873,
-   "202606": 33.43067490031903
+   "202606": 33.43067490031903,
+   "202609": -24.721580941714638
   },
   "cart_ativo_pct": {
    "202212": 0.0,
@@ -197,8 +206,62 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "80202872",
+    "nome": "CORREPARTI CORRETORA DE CAMBIO LTDA",
+    "sr": "S5",
+    "ativo_brl": 887723.28
+   },
+   {
+    "cod": "05669150",
+    "nome": "FATORI SOCIEDADE DE CRÉDITO AO MICROEMPREENDEDOR E À EMPRESA DE PEQUENO PORTE LTDA.",
+    "sr": "S5",
+    "ativo_brl": 908529.94
+   },
+   {
+    "cod": "90560434",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS TRABALHADORES DAS INDÚSTRIAS METALÚRGICAS DE PORTO ALEGRE E GRANDE PORTO ALEGRE",
+    "sr": "S5",
+    "ativo_brl": 944365.19
+   },
+   {
+    "cod": "55841657",
+    "nome": "ÓPERA SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 947585.31
+   },
+   {
+    "cod": "15122605",
+    "nome": "LÚMINA CORRETORA DE CÂMBIO LTDA.",
+    "sr": "S5",
+    "ativo_brl": 951728.39
+   },
+   {
+    "cod": "05424088",
+    "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS EMPREGADOS NAS INDUSTRIAS QUIMICAS, FARMACEUTICAS E SIMILARES DA REGIAO METROPOLITANA DO RIO DE JANEIRO LTDA",
+    "sr": "S5",
+    "ativo_brl": 823883.94
+   },
+   {
+    "cod": "71502181",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS BANCÁRIOS DE BELO HORIZONTE E REGIÃO METROPOLITANA LTDA. - COOPEB",
+    "sr": "S5",
+    "ativo_brl": 814581.91
+   },
+   {
+    "cod": "41146382",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS FUNCIONÁRIOS DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA LTDA. -  COOPERLEGIS",
+    "sr": "S5",
+    "ativo_brl": 987338.71
+   }
+  ]
+ }
 }

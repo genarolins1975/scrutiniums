@@ -3,7 +3,7 @@
  "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES DA POLÍCIA MILITAR DO ESTADO DE SÃO PAULO DA REGIÃO CENTRO-OESTE PAULISTA - CREDMIL",
  "sr": "S5",
  "tcb": "B3S",
- "porte_quartil": null,
+ "porte_quartil": "P1",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -102,7 +102,8 @@
    "202509": 1718999.41,
    "202512": 1696197.58,
    "202603": 1783500.73,
-   "202606": 1780831.9
+   "202606": 1780831.9,
+   "202609": 1767002.97
   },
   "patrimonio_liquido": {
    "201503": 1599603.48,
@@ -150,7 +151,8 @@
    "202509": 1034597.77,
    "202512": 1063657.56,
    "202603": 1051164.12,
-   "202606": 1127372.72
+   "202606": 1127372.72,
+   "202609": 1097663.03
   },
   "carteira_credito": {
    "201503": 1522485.84,
@@ -198,7 +200,8 @@
    "202509": 1109137.45,
    "202512": 1062707.69,
    "202603": 1093022.9,
-   "202606": 1088060.98
+   "202606": 1088060.98,
+   "202609": 1116910.55
   },
   "carteira_pf": {
    "202503": 1103256.66,
@@ -255,7 +258,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "lucro_liquido": {
    "201503": 10226.51,
@@ -303,7 +307,8 @@
    "202509": -23822.3099999999,
    "202512": -46553.1599999999,
    "202603": -17504.89,
-   "202606": 58991.44
+   "202606": 58991.44,
+   "202609": -9324.06
   },
   "indice_basileia": {
    "202503": 63.4096816237848,
@@ -387,7 +392,8 @@
    "202509": -2.3025673059395726,
    "202512": -4.376705600625816,
    "202603": -1.6652861020408496,
-   "202606": 5.2326474601939985
+   "202606": 5.2326474601939985,
+   "202609": -0.8494464826787507
   },
   "npl_pct": {
    "202503": 6.457355988224898,
@@ -462,7 +468,8 @@
    "202509": 64.5222705457473,
    "202512": 62.65235268169642,
    "202603": 61.28525105790116,
-   "202606": 61.09846639651951
+   "202606": 61.09846639651951,
+   "202609": 63.20931933691091
   },
   "atraso15_consignado_pf": {
    "202503": 3.0428385410545813,
@@ -483,5 +490,58 @@
    "202609": 0.18258503891492447
   }
  },
- "gerado_em": "2026-12-12T02:56:53+00:00"
+ "gerado_em": "2026-12-13T01:34:25+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "10548608",
+    "nome": "COOPERATIVA DE CRÉDITO DE SERVIDORES DA UESC - UESCOOP",
+    "sr": "S5",
+    "ativo_brl": 1780569.82
+   },
+   {
+    "cod": "88043187",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DA PROLEC GE BRASIL TRANSMISSÃO DE ENERGIA S.A.",
+    "sr": "S5",
+    "ativo_brl": 1849198.63
+   },
+   {
+    "cod": "47593544",
+    "nome": "RED SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 1876811.4
+   },
+   {
+    "cod": "77162881",
+    "nome": "DEBONI DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA",
+    "sr": "S4",
+    "ativo_brl": 1941639.18
+   },
+   {
+    "cod": "18340695",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DA INDÚSTRIA DE PAPÉIS SUDESTE LTDA . - CREDESTE",
+    "sr": "S5",
+    "ativo_brl": 1981727.55
+   },
+   {
+    "cod": "51982600",
+    "nome": "DELEND INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 1999950.53
+   },
+   {
+    "cod": "57487320",
+    "nome": "PAPEL INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 2000000.0
+   },
+   {
+    "cod": "42258376",
+    "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS FUNCIONARIOS DA FMC LTDA",
+    "sr": "S5",
+    "ativo_brl": 1547684.03
+   }
+  ]
+ }
 }
