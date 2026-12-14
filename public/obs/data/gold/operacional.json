@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-13T01:34:06+00:00",
+ "gerado_em": "2026-12-14T01:20:00+00:00",
  "versao": 1,
  "disponivel": true,
  "titulo": "Indicadores operacionais",
@@ -109,7 +109,7 @@
       },
       "var_aa_pct": -4.4,
       "fre_ano": 2026,
-      "versao": 5
+      "versao": 6
      }
     ],
     "fonte": "CVM/FRE, tabela de empregados (item 10.1)",
@@ -873,7 +873,7 @@
       },
       "var_aa_pct": -2.4,
       "fre_ano": 2026,
-      "versao": 11
+      "versao": 12
      }
     ],
     "fonte": "CVM/FRE, tabela de empregados (item 10.1)",
@@ -1308,7 +1308,7 @@
       },
       "var_aa_pct": -10.3,
       "fre_ano": 2026,
-      "versao": 8
+      "versao": 9
      }
     ],
     "fonte": "CVM/FRE, tabela de empregados (item 10.1)",
@@ -2146,7 +2146,7 @@
       },
       "var_aa_pct": -5.7,
       "fre_ano": 2026,
-      "versao": 8
+      "versao": 9
      }
     ],
     "fonte": "CVM/FRE, tabela de empregados (item 10.1)",
@@ -2931,7 +2931,7 @@
       },
       "var_aa_pct": 4.6,
       "fre_ano": 2026,
-      "versao": 9
+      "versao": 10
      }
     ],
     "fonte": "CVM/FRE, tabela de empregados (item 10.1)",
@@ -3348,20 +3348,20 @@
      },
      {
       "ref": "2026-12-31",
-      "total": 436,
-      "lideranca": 101,
-      "nao_lideranca": 335,
+      "total": 475,
+      "lideranca": 118,
+      "nao_lideranca": 357,
       "regioes": {
        "Norte": 0,
        "Nordeste": 2,
        "Centro_Oeste": 4,
-       "Sudeste": 426,
-       "Sul": 4,
+       "Sudeste": 463,
+       "Sul": 6,
        "Exterior": 0
       },
-      "var_aa_pct": 19.1,
+      "var_aa_pct": 29.8,
       "fre_ano": 2026,
-      "versao": 22
+      "versao": 23
      }
     ],
     "fonte": "CVM/FRE, tabela de empregados (item 10.1)",
@@ -3722,7 +3722,7 @@
       },
       "var_aa_pct": -2.1,
       "fre_ano": 2026,
-      "versao": 4
+      "versao": 5
      }
     ],
     "fonte": "CVM/FRE, tabela de empregados (item 10.1)",
@@ -4873,7 +4873,7 @@
       },
       "var_aa_pct": 13.7,
       "fre_ano": 2026,
-      "versao": 7
+      "versao": 8
      }
     ],
     "fonte": "CVM/FRE, tabela de empregados (item 10.1)",
@@ -46953,40 +46953,6 @@
     "nome": "ITAU UNIBANCO HOLDING S.A.",
     "fre_ano": 2026,
     "orgaos": {
-     "Diretoria Estatutária": {
-      "realizado": {
-       "exercicio": "2025",
-       "total_brl": 812935024.0,
-       "membros": 45.5,
-       "media_por_membro_brl": 17866704,
-       "composicao": {
-        "salario": 75942489.0,
-        "beneficios": 3740938.0,
-        "bonus": 0.0,
-        "participacao_resultados": 113542548.0,
-        "baseada_acoes": 609278997.0,
-        "pos_emprego": 8783052.0,
-        "cessacao_cargo": 1647000.0
-       },
-       "maior": 87001376.0,
-       "media_individual": 17866704.0
-      },
-      "previsto": {
-       "exercicio": "2026",
-       "total_brl": 881000000.0,
-       "membros": 49.25,
-       "media_por_membro_brl": 17888325,
-       "composicao": {
-        "salario": 91664094.0,
-        "beneficios": 4594092.0,
-        "bonus": 0.0,
-        "participacao_resultados": 0.0,
-        "baseada_acoes": 774541884.0,
-        "pos_emprego": 10199930.0,
-        "cessacao_cargo": 0.0
-       }
-      }
-     },
      "Conselho de Administração": {
       "realizado": {
        "exercicio": "2025",
@@ -47020,6 +46986,40 @@
         "cessacao_cargo": 0.0
        }
       }
+     },
+     "Diretoria Estatutária": {
+      "realizado": {
+       "exercicio": "2025",
+       "total_brl": 812935024.0,
+       "membros": 45.5,
+       "media_por_membro_brl": 17866704,
+       "composicao": {
+        "salario": 75942489.0,
+        "beneficios": 3740938.0,
+        "bonus": 0.0,
+        "participacao_resultados": 113542548.0,
+        "baseada_acoes": 609278997.0,
+        "pos_emprego": 8783052.0,
+        "cessacao_cargo": 1647000.0
+       },
+       "maior": 87001376.0,
+       "media_individual": 17866704.0
+      },
+      "previsto": {
+       "exercicio": "2026",
+       "total_brl": 881000000.0,
+       "membros": 49.25,
+       "media_por_membro_brl": 17888325,
+       "composicao": {
+        "salario": 91664094.0,
+        "beneficios": 4594092.0,
+        "bonus": 0.0,
+        "participacao_resultados": 0.0,
+        "baseada_acoes": 774541884.0,
+        "pos_emprego": 10199930.0,
+        "cessacao_cargo": 0.0
+       }
+      }
      }
     }
    },
@@ -47028,40 +47028,6 @@
     "nome": "BCO BRADESCO S.A.",
     "fre_ano": 2026,
     "orgaos": {
-     "Diretoria Estatutária": {
-      "realizado": {
-       "exercicio": "2025",
-       "total_brl": 719456000.04,
-       "membros": 92.5,
-       "media_por_membro_brl": 7777903,
-       "composicao": {
-        "salario": 175832122.89,
-        "beneficios": 0.0,
-        "bonus": 166643640.0,
-        "participacao_resultados": 0.0,
-        "baseada_acoes": 0.0,
-        "pos_emprego": 33171817.15,
-        "cessacao_cargo": 0.0
-       },
-       "maior": 33087174.12,
-       "media_individual": 7777902.7
-      },
-      "previsto": {
-       "exercicio": "2026",
-       "total_brl": 845448000.0,
-       "membros": 97.0,
-       "media_por_membro_brl": 8715959,
-       "composicao": {
-        "salario": 186300000.0,
-        "beneficios": 0.0,
-        "bonus": 250548000.0,
-        "participacao_resultados": 0.0,
-        "baseada_acoes": 0.0,
-        "pos_emprego": 36000000.0,
-        "cessacao_cargo": 0.0
-       }
-      }
-     },
      "Conselho de Administração": {
       "realizado": {
        "exercicio": "2025",
@@ -47092,6 +47058,40 @@
         "participacao_resultados": 0.0,
         "baseada_acoes": 0.0,
         "pos_emprego": 952000.0,
+        "cessacao_cargo": 0.0
+       }
+      }
+     },
+     "Diretoria Estatutária": {
+      "realizado": {
+       "exercicio": "2025",
+       "total_brl": 719456000.04,
+       "membros": 92.5,
+       "media_por_membro_brl": 7777903,
+       "composicao": {
+        "salario": 175832122.89,
+        "beneficios": 0.0,
+        "bonus": 166643640.0,
+        "participacao_resultados": 0.0,
+        "baseada_acoes": 0.0,
+        "pos_emprego": 33171817.15,
+        "cessacao_cargo": 0.0
+       },
+       "maior": 33087174.12,
+       "media_individual": 7777902.7
+      },
+      "previsto": {
+       "exercicio": "2026",
+       "total_brl": 845448000.0,
+       "membros": 97.0,
+       "media_por_membro_brl": 8715959,
+       "composicao": {
+        "salario": 186300000.0,
+        "beneficios": 0.0,
+        "bonus": 250548000.0,
+        "participacao_resultados": 0.0,
+        "baseada_acoes": 0.0,
+        "pos_emprego": 36000000.0,
         "cessacao_cargo": 0.0
        }
       }
@@ -47521,40 +47521,6 @@
     "nome": "BANCO BMG S/A",
     "fre_ano": 2026,
     "orgaos": {
-     "Conselho de Administração": {
-      "realizado": {
-       "exercicio": "2025",
-       "total_brl": 18157789.16,
-       "membros": 9.0,
-       "media_por_membro_brl": 2017532,
-       "composicao": {
-        "salario": 16860000.0,
-        "beneficios": 1297789.16,
-        "bonus": 0.0,
-        "participacao_resultados": 0.0,
-        "baseada_acoes": 0.0,
-        "pos_emprego": 0.0,
-        "cessacao_cargo": 0.0
-       },
-       "maior": 4010473.54,
-       "media_individual": 2017532.13
-      },
-      "previsto": {
-       "exercicio": "2026",
-       "total_brl": 20381354.87,
-       "membros": 9.0,
-       "media_por_membro_brl": 2264595,
-       "composicao": {
-        "salario": 17878212.63,
-        "beneficios": 2503142.24,
-        "bonus": 0.0,
-        "participacao_resultados": 0.0,
-        "baseada_acoes": 0.0,
-        "pos_emprego": 0.0,
-        "cessacao_cargo": 0.0
-       }
-      }
-     },
      "Diretoria Estatutária": {
       "realizado": {
        "exercicio": "2025",
@@ -47588,6 +47554,40 @@
         "cessacao_cargo": 0.0
        }
       }
+     },
+     "Conselho de Administração": {
+      "realizado": {
+       "exercicio": "2025",
+       "total_brl": 18157789.16,
+       "membros": 9.0,
+       "media_por_membro_brl": 2017532,
+       "composicao": {
+        "salario": 16860000.0,
+        "beneficios": 1297789.16,
+        "bonus": 0.0,
+        "participacao_resultados": 0.0,
+        "baseada_acoes": 0.0,
+        "pos_emprego": 0.0,
+        "cessacao_cargo": 0.0
+       },
+       "maior": 4010473.54,
+       "media_individual": 2017532.13
+      },
+      "previsto": {
+       "exercicio": "2026",
+       "total_brl": 20381354.87,
+       "membros": 9.0,
+       "media_por_membro_brl": 2264595,
+       "composicao": {
+        "salario": 17878212.63,
+        "beneficios": 2503142.24,
+        "bonus": 0.0,
+        "participacao_resultados": 0.0,
+        "baseada_acoes": 0.0,
+        "pos_emprego": 0.0,
+        "cessacao_cargo": 0.0
+       }
+      }
      }
     }
    },
@@ -47596,40 +47596,6 @@
     "nome": "BCO PINE S.A",
     "fre_ano": 2026,
     "orgaos": {
-     "Diretoria Estatutária": {
-      "realizado": {
-       "exercicio": "2025",
-       "total_brl": 50901021.76,
-       "membros": 11.0,
-       "media_por_membro_brl": 4627366,
-       "composicao": {
-        "salario": 10544507.6,
-        "beneficios": 3073255.24,
-        "bonus": 0.0,
-        "participacao_resultados": 13877780.4,
-        "baseada_acoes": 159808.68,
-        "pos_emprego": 0.0,
-        "cessacao_cargo": 0.0
-       },
-       "maior": 14805210.01,
-       "media_individual": 5030745.04
-      },
-      "previsto": {
-       "exercicio": "2026",
-       "total_brl": 74253989.59,
-       "membros": 11.0,
-       "media_por_membro_brl": 6750363,
-       "composicao": {
-        "salario": 13488962.26,
-        "beneficios": 6218760.82,
-        "bonus": 0.0,
-        "participacao_resultados": 25230000.0,
-        "baseada_acoes": 0.0,
-        "pos_emprego": 0.0,
-        "cessacao_cargo": 0.0
-       }
-      }
-     },
      "Conselho de Administração": {
       "realizado": {
        "exercicio": "2025",
@@ -47658,6 +47624,40 @@
         "beneficios": 286183.56,
         "bonus": 0.0,
         "participacao_resultados": 0.0,
+        "baseada_acoes": 0.0,
+        "pos_emprego": 0.0,
+        "cessacao_cargo": 0.0
+       }
+      }
+     },
+     "Diretoria Estatutária": {
+      "realizado": {
+       "exercicio": "2025",
+       "total_brl": 50901021.76,
+       "membros": 11.0,
+       "media_por_membro_brl": 4627366,
+       "composicao": {
+        "salario": 10544507.6,
+        "beneficios": 3073255.24,
+        "bonus": 0.0,
+        "participacao_resultados": 13877780.4,
+        "baseada_acoes": 159808.68,
+        "pos_emprego": 0.0,
+        "cessacao_cargo": 0.0
+       },
+       "maior": 14805210.01,
+       "media_individual": 5030745.04
+      },
+      "previsto": {
+       "exercicio": "2026",
+       "total_brl": 74253989.59,
+       "membros": 11.0,
+       "media_por_membro_brl": 6750363,
+       "composicao": {
+        "salario": 13488962.26,
+        "beneficios": 6218760.82,
+        "bonus": 0.0,
+        "participacao_resultados": 25230000.0,
         "baseada_acoes": 0.0,
         "pos_emprego": 0.0,
         "cessacao_cargo": 0.0
@@ -48121,26 +48121,6 @@
     "nome": "BCO AMAZONIA S.A.",
     "fre_ano": 2026,
     "orgaos": {
-     "Diretoria Estatutária": {
-      "realizado": {
-       "exercicio": "2025",
-       "total_brl": 8457452.6,
-       "membros": 6.0,
-       "media_por_membro_brl": 1409575,
-       "composicao": {
-        "salario": 3045581.61,
-        "beneficios": 3981440.8,
-        "bonus": 0.0,
-        "participacao_resultados": 0.0,
-        "baseada_acoes": 693761.66,
-        "pos_emprego": 0.0,
-        "cessacao_cargo": 225411.93
-       },
-       "maior": 564111.51,
-       "media_individual": 530202.77
-      },
-      "previsto": null
-     },
      "Conselho de Administração": {
       "realizado": {
        "exercicio": "2025",
@@ -48158,6 +48138,26 @@
        },
        "maior": 54989.7,
        "media_individual": 54989.7
+      },
+      "previsto": null
+     },
+     "Diretoria Estatutária": {
+      "realizado": {
+       "exercicio": "2025",
+       "total_brl": 8457452.6,
+       "membros": 6.0,
+       "media_por_membro_brl": 1409575,
+       "composicao": {
+        "salario": 3045581.61,
+        "beneficios": 3981440.8,
+        "bonus": 0.0,
+        "participacao_resultados": 0.0,
+        "baseada_acoes": 693761.66,
+        "pos_emprego": 0.0,
+        "cessacao_cargo": 225411.93
+       },
+       "maior": 564111.51,
+       "media_individual": 530202.77
       },
       "previsto": null
      }

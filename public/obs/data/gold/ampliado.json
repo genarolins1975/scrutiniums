@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-13T01:34:45+00:00",
+ "gerado_em": "2026-12-14T01:20:43+00:00",
  "fontes": {
   "sgs": {
    "nome": "BCB — Estatísticas de crédito ampliado ao setor não financeiro (SGS)",
@@ -24,7 +24,7 @@
    "nivel": "A — informe regulatório por certificado, mensal"
   }
  },
- "sintese": "Em 2026-10, empresas e famílias deviam R$ 12.4 tri (92% do PIB); 57% desse saldo está no SFN e 22% em títulos e securitização. Nas empresas, o SFN responde por 32% e os títulos privados por 21%. O mercado de capitais registrou R$ 873 bi em ofertas encerradas entre 2025-12 e 2026-11 (-13% sobre os 12 meses anteriores), dos quais R$ 341 bi em debêntures e notas comerciais. Securitização — CRI: R$ 265 bi de créditos vinculados em 2026-10, 1.0% vencidos; CRA: R$ 186 bi de créditos vinculados em 2026-10, 1.9% vencidos.",
+ "sintese": "Em 2026-10, empresas e famílias deviam R$ 12.4 tri (92% do PIB); 57% desse saldo está no SFN e 22% em títulos e securitização. Nas empresas, o SFN responde por 32% e os títulos privados por 21%. O mercado de capitais registrou R$ 873 bi em ofertas encerradas entre 2025-12 e 2026-11 (-13% sobre os 12 meses anteriores), dos quais R$ 341 bi em debêntures e notas comerciais. Securitização — CRI: R$ 266 bi de créditos vinculados em 2026-10, 1.0% vencidos; CRA: R$ 186 bi de créditos vinculados em 2026-10, 1.9% vencidos.",
  "saldo": {
   "disponivel": true,
   "mes": "2026-10",
@@ -10534,12 +10534,12 @@
      "2026-11"
     ],
     "kpis": {
-     "n_cert": 2448,
-     "creditos": 265483815205.24973,
+     "n_cert": 2450,
+     "creditos": 265517723760.6697,
      "vencidos_pct": 0.97,
      "atraso_pct": 2.64,
      "pdd_pct": 2.32,
-     "var_12m_pct": 8.6,
+     "var_12m_pct": 8.7,
      "vencidos_pct_12m_atras": 2.03
     },
     "serie": [
@@ -11553,37 +11553,37 @@
      },
      {
       "mes": "2026-09",
-      "n_cert": 2489,
-      "n_com_credito": 2475,
-      "creditos": 264068484556.18045,
+      "n_cert": 2491,
+      "n_com_credito": 2477,
+      "creditos": 264102393111.60043,
       "vencidos_pct": 1.51,
       "atraso_pct": 2.84,
       "pdd_pct": 1.98,
-      "ativo": 268195787726.04037,
+      "ativo": 268232574308.89038,
       "excluidos_unidade": 14,
       "parcial": false
      },
      {
       "mes": "2026-10",
-      "n_cert": 2448,
-      "n_com_credito": 2426,
-      "creditos": 265483815205.24973,
+      "n_cert": 2450,
+      "n_com_credito": 2428,
+      "creditos": 265517723760.6697,
       "vencidos_pct": 0.97,
       "atraso_pct": 2.64,
       "pdd_pct": 2.32,
-      "ativo": 271569459836.02994,
+      "ativo": 271606246418.87994,
       "excluidos_unidade": 22,
       "parcial": false
      },
      {
       "mes": "2026-11",
-      "n_cert": 1,
-      "n_com_credito": 1,
-      "creditos": 2317364.22,
-      "vencidos_pct": 5.16,
-      "atraso_pct": 0.43,
-      "pdd_pct": 0.03,
-      "ativo": 2318659.13,
+      "n_cert": 5,
+      "n_com_credito": 5,
+      "creditos": 1791404139.22,
+      "vencidos_pct": 0.01,
+      "atraso_pct": 99.87,
+      "pdd_pct": 0.0,
+      "ativo": 1795700290.13,
       "excluidos_unidade": 0,
       "parcial": true
      }
@@ -11597,7 +11597,7 @@
      {
       "segmento": "Aquisição de imóveis",
       "valor": 41803087831.8,
-      "share": 28.17
+      "share": 28.16
      },
      {
       "segmento": "Incorporação imobiliária",
@@ -11611,8 +11611,8 @@
      },
      {
       "segmento": "Aluguéis",
-      "valor": 10560134384.27,
-      "share": 7.12
+      "valor": 10594042939.69,
+      "share": 7.14
      },
      {
       "segmento": "Home equity",
@@ -11628,17 +11628,17 @@
     "series_situacao": [
      {
       "situacao": "Adimplente",
-      "n": 2186,
-      "valor": 82570865784.75984,
-      "share_n": 87.86,
-      "share_valor": 79.58
+      "n": 2189,
+      "valor": 82609600242.98984,
+      "share_n": 87.88,
+      "share_valor": 79.59
      },
      {
       "situacao": "Em atraso",
       "n": 302,
       "valor": 21189348570.01001,
-      "share_n": 12.14,
-      "share_valor": 20.42
+      "share_n": 12.12,
+      "share_valor": 20.41
      }
     ],
     "excluidos_unidade_ultimo_mes": 22

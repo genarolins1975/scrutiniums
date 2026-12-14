@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-13T01:34:06+00:00",
+ "gerado_em": "2026-12-14T01:20:01+00:00",
  "titulo": "Quem banca a folha dos servidores",
  "leiloes": [
   {
@@ -132,7 +132,7 @@
  "pncp": {
   "disponivel": true,
   "total_contratos_if": 332,
-  "total_editais": 1242,
+  "total_editais": 1246,
   "backfill_completo": false,
   "ranking": [
    {
@@ -1153,6 +1153,42 @@
   ],
   "editais_recentes": [
    {
+    "ente": "MUNICIPIO DE BIGUACU",
+    "municipio": "Biguaçu",
+    "uf": "SC",
+    "modalidade": "Dispensa",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-11",
+    "url": "https://pncp.gov.br/compras/82892308000153/2026/271"
+   },
+   {
+    "ente": "MUNICIPIO DE MARTINHO CAMPOS",
+    "municipio": "Martinho Campos",
+    "uf": "MG",
+    "modalidade": "Pregão - Eletrônico",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-11",
+    "url": "https://pncp.gov.br/compras/18315234000193/2026/170"
+   },
+   {
+    "ente": "MUNICIPIO DE VICENTE DUTRA",
+    "municipio": "Vicente Dutra",
+    "uf": "RS",
+    "modalidade": "Pregão - Eletrônico",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-11",
+    "url": "https://pncp.gov.br/compras/87612883000179/2026/101"
+   },
+   {
+    "ente": "MUNICIPIO DE SAO JOSE DE MIPIBU",
+    "municipio": "São José de Mipibu",
+    "uf": "RN",
+    "modalidade": "Dispensa",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-11",
+    "url": "https://pncp.gov.br/compras/08365850000103/2026/155"
+   },
+   {
     "ente": "MUNICIPIO DE SIDROLANDIA",
     "municipio": "Sidrolândia",
     "uf": "MS",
@@ -1223,42 +1259,6 @@
     "situacao": "Divulgada no PNCP",
     "publicacao": "2026-12-08",
     "url": "https://pncp.gov.br/compras/72887078000180/2026/58"
-   },
-   {
-    "ente": "MUNICIPIO DE VERA CRUZ",
-    "municipio": "Vera Cruz",
-    "uf": "SP",
-    "modalidade": "Pregão - Eletrônico",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-08",
-    "url": "https://pncp.gov.br/compras/72887078000180/2026/7"
-   },
-   {
-    "ente": "MUNICIPIO DE CAMPO NOVO",
-    "municipio": "Campo Novo",
-    "uf": "RS",
-    "modalidade": "Pregão - Eletrônico",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-07",
-    "url": "https://pncp.gov.br/compras/87613162000183/2026/120"
-   },
-   {
-    "ente": "MUNICIPIO DE AFONSO CLAUDIO",
-    "municipio": "Afonso Cláudio",
-    "uf": "ES",
-    "modalidade": "Pregão - Eletrônico",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-07",
-    "url": "https://pncp.gov.br/compras/27165562000141/2026/125"
-   },
-   {
-    "ente": "MUNICIPIO DE SANTANA DO MANHUACU",
-    "municipio": "Santana do Manhuaçu",
-    "uf": "MG",
-    "modalidade": "Dispensa",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-07",
-    "url": "https://pncp.gov.br/compras/18385146000168/2026/92"
    }
   ],
   "criterio_if": "Heurística declarada sobre a razão social do fornecedor (denominações do sistema financeiro + marcas bancárias); contratos de software/assessoria de folha ficam fora pelo objeto. Contagem por CNPJ-raiz do fornecedor, como registrado pelo próprio ente no PNCP.",
