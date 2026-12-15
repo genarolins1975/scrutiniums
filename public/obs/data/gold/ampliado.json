@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-14T01:20:43+00:00",
+ "gerado_em": "2026-12-15T06:57:21+00:00",
  "fontes": {
   "sgs": {
    "nome": "BCB — Estatísticas de crédito ampliado ao setor não financeiro (SGS)",
@@ -24,18 +24,18 @@
    "nivel": "A — informe regulatório por certificado, mensal"
   }
  },
- "sintese": "Em 2026-10, empresas e famílias deviam R$ 12.4 tri (92% do PIB); 57% desse saldo está no SFN e 22% em títulos e securitização. Nas empresas, o SFN responde por 32% e os títulos privados por 21%. O mercado de capitais registrou R$ 873 bi em ofertas encerradas entre 2025-12 e 2026-11 (-13% sobre os 12 meses anteriores), dos quais R$ 341 bi em debêntures e notas comerciais. Securitização — CRI: R$ 266 bi de créditos vinculados em 2026-10, 1.0% vencidos; CRA: R$ 186 bi de créditos vinculados em 2026-10, 1.9% vencidos.",
+ "sintese": "Em 2026-10, empresas e famílias deviam R$ 12.4 tri (92% do PIB); 57% desse saldo está no SFN e 22% em títulos e securitização. Nas empresas, o SFN responde por 32% e os títulos privados por 21%. O mercado de capitais registrou R$ 875 bi em ofertas encerradas entre 2025-12 e 2026-11 (-13% sobre os 12 meses anteriores), dos quais R$ 341 bi em debêntures e notas comerciais. Securitização — CRI: R$ 266 bi de créditos vinculados em 2026-10, 1.0% vencidos; CRA: R$ 186 bi de créditos vinculados em 2026-10, 1.9% vencidos.",
  "saldo": {
   "disponivel": true,
   "mes": "2026-10",
   "unidade": "R$ milhões (saldo de fim de mês, nominal)",
   "total_setor_nao_financeiro": 22300471.0,
   "governo_geral": 9868276.0,
-  "total_pib_pct": 165.65,
+  "total_pib_pct": 164.81,
   "kpis": {
    "ef": {
     "saldo": 12432195.0,
-    "pib_pct": 92.35,
+    "pib_pct": 91.88,
     "var_12m_pct": 8.1,
     "sfn_share": 56.99,
     "mercado_share": 21.89,
@@ -93,7 +93,7 @@
    },
    "pj": {
     "saldo": 7328814.0,
-    "pib_pct": 54.44,
+    "pib_pct": 54.16,
     "var_12m_pct": 7.1,
     "sfn_share": 32.28,
     "mercado_share": 35.44,
@@ -151,7 +151,7 @@
    },
    "pf": {
     "saldo": 5103381.0,
-    "pib_pct": 37.91,
+    "pib_pct": 37.72,
     "var_12m_pct": 9.4,
     "sfn_share": 92.46,
     "mercado_share": 2.43,
@@ -889,7 +889,7 @@
     {
      "mes": "2017-10",
      "total": 4680228.0,
-     "pib_pct": 71.71,
+     "pib_pct": 71.7,
      "sfn": 2909551.0,
      "osf": 82848.0,
      "fg": 105394.0,
@@ -1369,7 +1369,7 @@
     {
      "mes": "2021-02",
      "total": 6725245.0,
-     "pib_pct": 86.62,
+     "pib_pct": 86.63,
      "sfn": 3833336.0,
      "osf": 111895.0,
      "fg": 154864.0,
@@ -1657,7 +1657,7 @@
     {
      "mes": "2023-02",
      "total": 8758081.0,
-     "pib_pct": 85.49,
+     "pib_pct": 85.5,
      "sfn": 5147777.0,
      "osf": 147602.0,
      "fg": 179643.0,
@@ -1897,7 +1897,7 @@
     {
      "mes": "2024-10",
      "total": 10500507.0,
-     "pib_pct": 89.96,
+     "pib_pct": 89.97,
      "sfn": 5978899.0,
      "osf": 185298.0,
      "fg": 207670.0,
@@ -1909,7 +1909,7 @@
     {
      "mes": "2024-11",
      "total": 10715693.0,
-     "pib_pct": 91.35,
+     "pib_pct": 91.37,
      "sfn": 6055583.0,
      "osf": 188625.0,
      "fg": 207970.0,
@@ -1933,7 +1933,7 @@
     {
      "mes": "2025-01",
      "total": 10867547.0,
-     "pib_pct": 91.75,
+     "pib_pct": 91.7,
      "sfn": 6144501.0,
      "osf": 195741.0,
      "fg": 213094.0,
@@ -1945,7 +1945,7 @@
     {
      "mes": "2025-02",
      "total": 10954549.0,
-     "pib_pct": 91.78,
+     "pib_pct": 91.66,
      "sfn": 6184585.0,
      "osf": 198319.0,
      "fg": 213454.0,
@@ -1957,7 +1957,7 @@
     {
      "mes": "2025-03",
      "total": 10999514.0,
-     "pib_pct": 91.36,
+     "pib_pct": 91.18,
      "sfn": 6241426.0,
      "osf": 199975.0,
      "fg": 213645.0,
@@ -1969,7 +1969,7 @@
     {
      "mes": "2025-04",
      "total": 11038932.0,
-     "pib_pct": 90.98,
+     "pib_pct": 90.77,
      "sfn": 6290663.0,
      "osf": 199841.0,
      "fg": 213858.0,
@@ -1981,7 +1981,7 @@
     {
      "mes": "2025-05",
      "total": 11146438.0,
-     "pib_pct": 91.14,
+     "pib_pct": 90.92,
      "sfn": 6332174.0,
      "osf": 201913.0,
      "fg": 214834.0,
@@ -1993,7 +1993,7 @@
     {
      "mes": "2025-06",
      "total": 11141549.0,
-     "pib_pct": 90.55,
+     "pib_pct": 90.32,
      "sfn": 6360626.0,
      "osf": 206605.0,
      "fg": 216565.0,
@@ -2005,7 +2005,7 @@
     {
      "mes": "2025-07",
      "total": 11243099.0,
-     "pib_pct": 90.81,
+     "pib_pct": 90.53,
      "sfn": 6385445.0,
      "osf": 209284.0,
      "fg": 220199.0,
@@ -2017,7 +2017,7 @@
     {
      "mes": "2025-08",
      "total": 11259923.0,
-     "pib_pct": 90.49,
+     "pib_pct": 90.16,
      "sfn": 6425671.0,
      "osf": 212507.0,
      "fg": 222399.0,
@@ -2029,7 +2029,7 @@
     {
      "mes": "2025-09",
      "total": 11347257.0,
-     "pib_pct": 90.6,
+     "pib_pct": 90.2,
      "sfn": 6510905.0,
      "osf": 216728.0,
      "fg": 225154.0,
@@ -2041,7 +2041,7 @@
     {
      "mes": "2025-10",
      "total": 11503963.0,
-     "pib_pct": 91.38,
+     "pib_pct": 90.91,
      "sfn": 6583457.0,
      "osf": 216862.0,
      "fg": 227111.0,
@@ -2053,7 +2053,7 @@
     {
      "mes": "2025-11",
      "total": 11587971.0,
-     "pib_pct": 91.58,
+     "pib_pct": 91.05,
      "sfn": 6661805.0,
      "osf": 219230.0,
      "fg": 228591.0,
@@ -2065,7 +2065,7 @@
     {
      "mes": "2025-12",
      "total": 11855683.0,
-     "pib_pct": 93.07,
+     "pib_pct": 92.5,
      "sfn": 6786536.0,
      "osf": 222626.0,
      "fg": 230827.0,
@@ -2077,7 +2077,7 @@
     {
      "mes": "2026-01",
      "total": 11803112.0,
-     "pib_pct": 92.15,
+     "pib_pct": 91.57,
      "sfn": 6785192.0,
      "osf": 223503.0,
      "fg": 231383.0,
@@ -2089,7 +2089,7 @@
     {
      "mes": "2026-02",
      "total": 11846368.0,
-     "pib_pct": 92.09,
+     "pib_pct": 91.5,
      "sfn": 6810597.0,
      "osf": 224857.0,
      "fg": 232518.0,
@@ -2101,7 +2101,7 @@
     {
      "mes": "2026-03",
      "total": 11999101.0,
-     "pib_pct": 92.55,
+     "pib_pct": 91.96,
      "sfn": 6877324.0,
      "osf": 227974.0,
      "fg": 232842.0,
@@ -2113,7 +2113,7 @@
     {
      "mes": "2026-04",
      "total": 12002029.0,
-     "pib_pct": 92.05,
+     "pib_pct": 91.44,
      "sfn": 6891387.0,
      "osf": 228553.0,
      "fg": 233388.0,
@@ -2125,7 +2125,7 @@
     {
      "mes": "2026-05",
      "total": 12107252.0,
-     "pib_pct": 92.37,
+     "pib_pct": 91.74,
      "sfn": 6932261.0,
      "osf": 232892.0,
      "fg": 233524.0,
@@ -2137,7 +2137,7 @@
     {
      "mes": "2026-06",
      "total": 12255600.0,
-     "pib_pct": 92.91,
+     "pib_pct": 92.26,
      "sfn": 6966053.0,
      "osf": 236891.0,
      "fg": 233406.0,
@@ -2149,7 +2149,7 @@
     {
      "mes": "2026-07",
      "total": 12210650.0,
-     "pib_pct": 92.08,
+     "pib_pct": 91.44,
      "sfn": 6983734.0,
      "osf": 234423.0,
      "fg": 235183.0,
@@ -2161,7 +2161,7 @@
     {
      "mes": "2026-08",
      "total": 12299415.0,
-     "pib_pct": 92.27,
+     "pib_pct": 91.66,
      "sfn": 7036083.0,
      "osf": 233619.0,
      "fg": 237076.0,
@@ -2173,7 +2173,7 @@
     {
      "mes": "2026-09",
      "total": 12350277.0,
-     "pib_pct": 92.18,
+     "pib_pct": 91.64,
      "sfn": 7058840.0,
      "osf": 233302.0,
      "fg": 237784.0,
@@ -2185,7 +2185,7 @@
     {
      "mes": "2026-10",
      "total": 12432195.0,
-     "pib_pct": 92.35,
+     "pib_pct": 91.88,
      "sfn": 7084622.0,
      "osf": 231797.0,
      "fg": 239446.0,
@@ -2883,7 +2883,7 @@
     {
      "mes": "2017-10",
      "total": 2876155.0,
-     "pib_pct": 44.07,
+     "pib_pct": 44.06,
      "sfn": 1274492.0,
      "osf": 25852.0,
      "fg": 45055.0,
@@ -3615,7 +3615,7 @@
     {
      "mes": "2022-11",
      "total": 5202871.0,
-     "pib_pct": 52.05,
+     "pib_pct": 52.06,
      "sfn": 1906153.0,
      "osf": 62104.0,
      "fg": 93102.0,
@@ -3867,7 +3867,7 @@
     {
      "mes": "2024-08",
      "total": 6202975.0,
-     "pib_pct": 53.93,
+     "pib_pct": 53.92,
      "sfn": 2051639.0,
      "osf": 77444.0,
      "fg": 115335.0,
@@ -3891,7 +3891,7 @@
     {
      "mes": "2024-10",
      "total": 6334583.0,
-     "pib_pct": 54.27,
+     "pib_pct": 54.28,
      "sfn": 2101315.0,
      "osf": 79863.0,
      "fg": 117904.0,
@@ -3903,7 +3903,7 @@
     {
      "mes": "2024-11",
      "total": 6489534.0,
-     "pib_pct": 55.32,
+     "pib_pct": 55.33,
      "sfn": 2125915.0,
      "osf": 81803.0,
      "fg": 119037.0,
@@ -3927,7 +3927,7 @@
     {
      "mes": "2025-01",
      "total": 6551063.0,
-     "pib_pct": 55.31,
+     "pib_pct": 55.28,
      "sfn": 2131442.0,
      "osf": 84299.0,
      "fg": 123281.0,
@@ -3939,7 +3939,7 @@
     {
      "mes": "2025-02",
      "total": 6612665.0,
-     "pib_pct": 55.4,
+     "pib_pct": 55.33,
      "sfn": 2150292.0,
      "osf": 85606.0,
      "fg": 123721.0,
@@ -3951,7 +3951,7 @@
     {
      "mes": "2025-03",
      "total": 6610890.0,
-     "pib_pct": 54.91,
+     "pib_pct": 54.8,
      "sfn": 2163224.0,
      "osf": 85899.0,
      "fg": 123946.0,
@@ -3963,7 +3963,7 @@
     {
      "mes": "2025-04",
      "total": 6618401.0,
-     "pib_pct": 54.54,
+     "pib_pct": 54.42,
      "sfn": 2179141.0,
      "osf": 85844.0,
      "fg": 124059.0,
@@ -3975,7 +3975,7 @@
     {
      "mes": "2025-05",
      "total": 6701830.0,
-     "pib_pct": 54.8,
+     "pib_pct": 54.67,
      "sfn": 2198595.0,
      "osf": 86604.0,
      "fg": 124960.0,
@@ -3987,7 +3987,7 @@
     {
      "mes": "2025-06",
      "total": 6669271.0,
-     "pib_pct": 54.2,
+     "pib_pct": 54.06,
      "sfn": 2204656.0,
      "osf": 87819.0,
      "fg": 125889.0,
@@ -3999,7 +3999,7 @@
     {
      "mes": "2025-07",
      "total": 6732576.0,
-     "pib_pct": 54.38,
+     "pib_pct": 54.21,
      "sfn": 2196637.0,
      "osf": 89020.0,
      "fg": 128174.0,
@@ -4011,7 +4011,7 @@
     {
      "mes": "2025-08",
      "total": 6705669.0,
-     "pib_pct": 53.89,
+     "pib_pct": 53.69,
      "sfn": 2197500.0,
      "osf": 90324.0,
      "fg": 129580.0,
@@ -4023,7 +4023,7 @@
     {
      "mes": "2025-09",
      "total": 6749887.0,
-     "pib_pct": 53.89,
+     "pib_pct": 53.66,
      "sfn": 2248017.0,
      "osf": 91953.0,
      "fg": 131680.0,
@@ -4035,7 +4035,7 @@
     {
      "mes": "2025-10",
      "total": 6840961.0,
-     "pib_pct": 54.34,
+     "pib_pct": 54.06,
      "sfn": 2257201.0,
      "osf": 91794.0,
      "fg": 132703.0,
@@ -4047,7 +4047,7 @@
     {
      "mes": "2025-11",
      "total": 6856287.0,
-     "pib_pct": 54.18,
+     "pib_pct": 53.87,
      "sfn": 2274484.0,
      "osf": 92504.0,
      "fg": 133471.0,
@@ -4059,7 +4059,7 @@
     {
      "mes": "2025-12",
      "total": 7065678.0,
-     "pib_pct": 55.47,
+     "pib_pct": 55.13,
      "sfn": 2351019.0,
      "osf": 94178.0,
      "fg": 134870.0,
@@ -4071,7 +4071,7 @@
     {
      "mes": "2026-01",
      "total": 6975224.0,
-     "pib_pct": 54.46,
+     "pib_pct": 54.11,
      "sfn": 2308650.0,
      "osf": 93592.0,
      "fg": 135275.0,
@@ -4083,7 +4083,7 @@
     {
      "mes": "2026-02",
      "total": 6987569.0,
-     "pib_pct": 54.32,
+     "pib_pct": 53.97,
      "sfn": 2309298.0,
      "osf": 93368.0,
      "fg": 136296.0,
@@ -4095,7 +4095,7 @@
     {
      "mes": "2026-03",
      "total": 7074398.0,
-     "pib_pct": 54.57,
+     "pib_pct": 54.21,
      "sfn": 2324302.0,
      "osf": 94627.0,
      "fg": 136589.0,
@@ -4107,7 +4107,7 @@
     {
      "mes": "2026-04",
      "total": 7047615.0,
-     "pib_pct": 54.05,
+     "pib_pct": 53.69,
      "sfn": 2317019.0,
      "osf": 94210.0,
      "fg": 136786.0,
@@ -4119,7 +4119,7 @@
     {
      "mes": "2026-05",
      "total": 7129724.0,
-     "pib_pct": 54.4,
+     "pib_pct": 54.02,
      "sfn": 2335093.0,
      "osf": 95819.0,
      "fg": 137010.0,
@@ -4131,7 +4131,7 @@
     {
      "mes": "2026-06",
      "total": 7263806.0,
-     "pib_pct": 55.07,
+     "pib_pct": 54.68,
      "sfn": 2363086.0,
      "osf": 97904.0,
      "fg": 137557.0,
@@ -4143,7 +4143,7 @@
     {
      "mes": "2026-07",
      "total": 7200742.0,
-     "pib_pct": 54.3,
+     "pib_pct": 53.92,
      "sfn": 2350543.0,
      "osf": 97486.0,
      "fg": 139119.0,
@@ -4155,7 +4155,7 @@
     {
      "mes": "2026-08",
      "total": 7237779.0,
-     "pib_pct": 54.3,
+     "pib_pct": 53.94,
      "sfn": 2355605.0,
      "osf": 98695.0,
      "fg": 140247.0,
@@ -4167,7 +4167,7 @@
     {
      "mes": "2026-09",
      "total": 7280996.0,
-     "pib_pct": 54.34,
+     "pib_pct": 54.02,
      "sfn": 2370991.0,
      "osf": 99408.0,
      "fg": 140809.0,
@@ -4179,7 +4179,7 @@
     {
      "mes": "2026-10",
      "total": 7328814.0,
-     "pib_pct": 54.44,
+     "pib_pct": 54.16,
      "sfn": 2365849.0,
      "osf": 99920.0,
      "fg": 142175.0,
@@ -5921,7 +5921,7 @@
     {
      "mes": "2025-01",
      "total": 4316484.0,
-     "pib_pct": 36.44,
+     "pib_pct": 36.42,
      "sfn": 4013059.0,
      "osf": 111442.0,
      "fg": 89813.0,
@@ -5933,7 +5933,7 @@
     {
      "mes": "2025-02",
      "total": 4341884.0,
-     "pib_pct": 36.38,
+     "pib_pct": 36.33,
      "sfn": 4034293.0,
      "osf": 112713.0,
      "fg": 89733.0,
@@ -5945,7 +5945,7 @@
     {
      "mes": "2025-03",
      "total": 4388624.0,
-     "pib_pct": 36.45,
+     "pib_pct": 36.38,
      "sfn": 4078202.0,
      "osf": 114076.0,
      "fg": 89699.0,
@@ -5957,7 +5957,7 @@
     {
      "mes": "2025-04",
      "total": 4420531.0,
-     "pib_pct": 36.43,
+     "pib_pct": 36.35,
      "sfn": 4111522.0,
      "osf": 113997.0,
      "fg": 89799.0,
@@ -5969,7 +5969,7 @@
     {
      "mes": "2025-05",
      "total": 4444608.0,
-     "pib_pct": 36.34,
+     "pib_pct": 36.26,
      "sfn": 4133579.0,
      "osf": 115309.0,
      "fg": 89874.0,
@@ -5981,7 +5981,7 @@
     {
      "mes": "2025-06",
      "total": 4472278.0,
-     "pib_pct": 36.35,
+     "pib_pct": 36.25,
      "sfn": 4155970.0,
      "osf": 118786.0,
      "fg": 90676.0,
@@ -5993,7 +5993,7 @@
     {
      "mes": "2025-07",
      "total": 4510523.0,
-     "pib_pct": 36.43,
+     "pib_pct": 36.32,
      "sfn": 4188808.0,
      "osf": 120264.0,
      "fg": 92025.0,
@@ -6005,7 +6005,7 @@
     {
      "mes": "2025-08",
      "total": 4554254.0,
-     "pib_pct": 36.6,
+     "pib_pct": 36.47,
      "sfn": 4228171.0,
      "osf": 122183.0,
      "fg": 92819.0,
@@ -6017,7 +6017,7 @@
     {
      "mes": "2025-09",
      "total": 4597370.0,
-     "pib_pct": 36.71,
+     "pib_pct": 36.54,
      "sfn": 4262888.0,
      "osf": 124775.0,
      "fg": 93474.0,
@@ -6029,7 +6029,7 @@
     {
      "mes": "2025-10",
      "total": 4663002.0,
-     "pib_pct": 37.04,
+     "pib_pct": 36.85,
      "sfn": 4326256.0,
      "osf": 125068.0,
      "fg": 94408.0,
@@ -6041,7 +6041,7 @@
     {
      "mes": "2025-11",
      "total": 4731684.0,
-     "pib_pct": 37.39,
+     "pib_pct": 37.18,
      "sfn": 4387321.0,
      "osf": 126726.0,
      "fg": 95120.0,
@@ -6053,7 +6053,7 @@
     {
      "mes": "2025-12",
      "total": 4790005.0,
-     "pib_pct": 37.6,
+     "pib_pct": 37.37,
      "sfn": 4435517.0,
      "osf": 128448.0,
      "fg": 95957.0,
@@ -6065,7 +6065,7 @@
     {
      "mes": "2026-01",
      "total": 4827888.0,
-     "pib_pct": 37.69,
+     "pib_pct": 37.45,
      "sfn": 4476542.0,
      "osf": 129911.0,
      "fg": 96108.0,
@@ -6077,7 +6077,7 @@
     {
      "mes": "2026-02",
      "total": 4858799.0,
-     "pib_pct": 37.77,
+     "pib_pct": 37.53,
      "sfn": 4501299.0,
      "osf": 131489.0,
      "fg": 96222.0,
@@ -6089,7 +6089,7 @@
     {
      "mes": "2026-03",
      "total": 4924703.0,
-     "pib_pct": 37.99,
+     "pib_pct": 37.74,
      "sfn": 4553022.0,
      "osf": 133347.0,
      "fg": 96253.0,
@@ -6101,7 +6101,7 @@
     {
      "mes": "2026-04",
      "total": 4954414.0,
-     "pib_pct": 38.0,
+     "pib_pct": 37.75,
      "sfn": 4574368.0,
      "osf": 134343.0,
      "fg": 96602.0,
@@ -6113,7 +6113,7 @@
     {
      "mes": "2026-05",
      "total": 4977528.0,
-     "pib_pct": 37.98,
+     "pib_pct": 37.71,
      "sfn": 4597168.0,
      "osf": 137073.0,
      "fg": 96514.0,
@@ -6125,7 +6125,7 @@
     {
      "mes": "2026-06",
      "total": 4991794.0,
-     "pib_pct": 37.84,
+     "pib_pct": 37.58,
      "sfn": 4602967.0,
      "osf": 138987.0,
      "fg": 95849.0,
@@ -6137,7 +6137,7 @@
     {
      "mes": "2026-07",
      "total": 5009908.0,
-     "pib_pct": 37.78,
+     "pib_pct": 37.52,
      "sfn": 4633191.0,
      "osf": 136937.0,
      "fg": 96064.0,
@@ -6149,7 +6149,7 @@
     {
      "mes": "2026-08",
      "total": 5061636.0,
-     "pib_pct": 37.97,
+     "pib_pct": 37.72,
      "sfn": 4680478.0,
      "osf": 134924.0,
      "fg": 96829.0,
@@ -6161,7 +6161,7 @@
     {
      "mes": "2026-09",
      "total": 5069281.0,
-     "pib_pct": 37.83,
+     "pib_pct": 37.61,
      "sfn": 4687849.0,
      "osf": 133894.0,
      "fg": 96975.0,
@@ -6173,7 +6173,7 @@
     {
      "mes": "2026-10",
      "total": 5103381.0,
-     "pib_pct": 37.91,
+     "pib_pct": 37.72,
      "sfn": 4718773.0,
      "osf": 131877.0,
      "fg": 97271.0,
@@ -6346,17 +6346,17 @@
   "ultimo_mes_com_oferta": "2026-11",
   "unidade": "R$ (valor total da oferta no regime anterior; valor registrado da oferta encerrada na Res. 160)",
   "kpis": {
-   "valor_12m": 873094419339.21,
-   "n_12m": 3214,
-   "var_12m_pct": -12.8,
-   "divida_corporativa_12m": 340938251802.41,
-   "securitizacao_12m": 254564870529.37,
+   "valor_12m": 874799919984.45,
+   "n_12m": 3237,
+   "var_12m_pct": -12.6,
+   "divida_corporativa_12m": 341073251802.41,
+   "securitizacao_12m": 255455371174.61,
    "divida_corporativa_var_12m_pct": -34.8,
-   "profissional_share": 83.14,
-   "incentivadas_share_debentures": 20.89,
-   "hhi_lideres": 1638,
-   "top5_lideres_share": 76.85,
-   "emissores_distintos_divida": 592
+   "profissional_share": 83.17,
+   "incentivadas_share_debentures": 20.88,
+   "hhi_lideres": 1636,
+   "top5_lideres_share": 76.82,
+   "emissores_distintos_divida": 593
   },
   "familias": [
    "Ações",
@@ -6375,43 +6375,43 @@
   "por_familia": [
    {
     "familia": "Debêntures",
-    "valor": 285733087284.41,
-    "n": 464,
-    "share": 32.73,
+    "valor": 285868087284.41,
+    "n": 465,
+    "share": 32.68,
     "var_12m_pct": -39.8
    },
    {
     "familia": "Cotas de FII e FIAGRO",
-    "valor": 184481081603.93,
-    "n": 460,
-    "share": 21.13,
-    "var_12m_pct": 74.1
+    "valor": 185011081603.93,
+    "n": 462,
+    "share": 21.15,
+    "var_12m_pct": 74.6
    },
    {
     "familia": "Cotas de FIDC",
-    "valor": 124317381130.58,
-    "n": 1037,
-    "share": 14.24,
-    "var_12m_pct": 5.6
+    "valor": 125182881775.81999,
+    "n": 1055,
+    "share": 14.31,
+    "var_12m_pct": 6.4
    },
    {
     "familia": "Outros títulos de securitização",
     "valor": 69617673825.66,
     "n": 117,
-    "share": 7.97,
+    "share": 7.96,
     "var_12m_pct": 55.4
    },
    {
     "familia": "Notas comerciais e promissórias",
     "valor": 55205164518.0,
     "n": 276,
-    "share": 6.32,
+    "share": 6.31,
     "var_12m_pct": 14.9
    },
    {
     "familia": "CRI",
-    "valor": 42446788573.13,
-    "n": 422,
+    "valor": 42471788573.13,
+    "n": 423,
     "share": 4.86,
     "var_12m_pct": -10.8
    },
@@ -6419,21 +6419,21 @@
     "familia": "Ações",
     "valor": 38337609626.03,
     "n": 14,
-    "share": 4.39,
+    "share": 4.38,
     "var_12m_pct": 156.3
    },
    {
     "familia": "Cotas de FIP",
-    "valor": 29094207594.33,
-    "n": 162,
-    "share": 3.33,
-    "var_12m_pct": -14.3
+    "valor": 29244207594.33,
+    "n": 163,
+    "share": 3.34,
+    "var_12m_pct": -13.8
    },
    {
     "familia": "Cotas de outros fundos",
     "valor": 25490013578.12,
     "n": 156,
-    "share": 2.92,
+    "share": 2.91,
     "var_12m_pct": -60.3
    },
    {
@@ -9064,9 +9064,9 @@
    },
    {
     "mes": "2023-05",
-    "total": 37701491046.100006,
-    "n": 240,
-    "Cotas de FII e FIAGRO": 5684632968.24,
+    "total": 37734541046.100006,
+    "n": 241,
+    "Cotas de FII e FIAGRO": 5717682968.24,
     "Cotas de FIP": 2640053697.92,
     "Outros": 99117179.0,
     "CRA": 4318500000.0,
@@ -9691,13 +9691,13 @@
    },
    {
     "mes": "2026-02",
-    "total": 64060384432.52998,
-    "n": 291,
+    "total": 64097884432.52998,
+    "n": 292,
     "Outros": 35178000.0,
     "CRI": 2252674250.88,
     "Debêntures": 20959068000.0,
     "CRA": 1410000000.0,
-    "Cotas de FIDC": 6829284921.51,
+    "Cotas de FIDC": 6866784921.51,
     "Notas comerciais e promissórias": 732710000.0,
     "Cotas de FII e FIAGRO": 12472716097.7,
     "Cotas de FIP": 3038918858.64,
@@ -9706,17 +9706,17 @@
     "Ações": 4987045576.68,
     "Letras financeiras": 0.0,
     "divida_corporativa": 21691778000.0,
-    "securitizacao": 14155570172.39
+    "securitizacao": 14193070172.39
    },
    {
     "mes": "2026-03",
-    "total": 88039813411.65,
-    "n": 376,
+    "total": 88084813411.65,
+    "n": 379,
     "Outros títulos de securitização": 7392818107.0,
     "Debêntures": 37616245370.0,
     "CRI": 4786390598.18,
     "CRA": 1221950000.0,
-    "Cotas de FIDC": 17301738028.109993,
+    "Cotas de FIDC": 17346738028.109993,
     "Cotas de FII e FIAGRO": 7446407385.31,
     "Ações": 704426068.75,
     "Notas comerciais e promissórias": 4004670000.0,
@@ -9725,7 +9725,7 @@
     "Letras financeiras": 0.0,
     "Outros": 0.0,
     "divida_corporativa": 41620915370.0,
-    "securitizacao": 30702896733.289993
+    "securitizacao": 30747896733.289993
    },
    {
     "mes": "2026-04",
@@ -9748,13 +9748,13 @@
    },
    {
     "mes": "2026-05",
-    "total": 70820686209.02998,
-    "n": 334,
+    "total": 70860686854.26999,
+    "n": 336,
     "Outros títulos de securitização": 8501568000.0,
-    "Cotas de FIDC": 8578152870.910003,
+    "Cotas de FIDC": 8593153516.150002,
     "CRA": 1903500000.0,
     "Debêntures": 13690500000.0,
-    "CRI": 3194983288.16,
+    "CRI": 3219983288.16,
     "Cotas de FII e FIAGRO": 14075250053.64,
     "Ações": 5870546483.0,
     "Cotas de outros fundos": 3728465521.62,
@@ -9763,26 +9763,26 @@
     "Letras financeiras": 0.0,
     "Outros": 0.0,
     "divida_corporativa": 16790199000.0,
-    "securitizacao": 22178204159.070004
+    "securitizacao": 22218204804.31
    },
    {
     "mes": "2026-06",
-    "total": 84810805909.12001,
-    "n": 259,
+    "total": 86254805909.12001,
+    "n": 274,
     "Outros": 35830947.24,
     "CRA": 1297995000.0,
     "Debêntures": 22171053441.0,
     "CRI": 3661401000.0,
     "Ações": 8428184894.530001,
     "Notas comerciais e promissórias": 10373499460.0,
-    "Cotas de FIDC": 10350781933.43,
+    "Cotas de FIDC": 11114781933.43,
     "Outros títulos de securitização": 10915626111.6,
-    "Cotas de FII e FIAGRO": 12909491924.730001,
+    "Cotas de FII e FIAGRO": 13439491924.730001,
     "Cotas de outros fundos": 2235960000.0,
-    "Cotas de FIP": 2430981196.59,
+    "Cotas de FIP": 2580981196.59,
     "Letras financeiras": 0.0,
     "divida_corporativa": 32544552901.0,
-    "securitizacao": 26225804045.03
+    "securitizacao": 26989804045.03
    },
    {
     "mes": "2026-07",
@@ -9843,11 +9843,11 @@
    },
    {
     "mes": "2026-10",
-    "total": 37561210143.23999,
-    "n": 130,
+    "total": 37700210143.23999,
+    "n": 132,
     "CRI": 3318060000.0,
-    "Cotas de FIDC": 6927248000.05,
-    "Debêntures": 10736306500.0,
+    "Cotas de FIDC": 6931248000.05,
+    "Debêntures": 10871306500.0,
     "Cotas de FII e FIAGRO": 5692078021.8,
     "Outros títulos de securitização": 4941388671.389999,
     "Notas comerciais e promissórias": 4565211000.0,
@@ -9857,8 +9857,8 @@
     "Ações": 0.0,
     "Letras financeiras": 0.0,
     "Outros": 0.0,
-    "divida_corporativa": 15301517500.0,
-    "securitizacao": 15684696671.439999
+    "divida_corporativa": 15436517500.0,
+    "securitizacao": 15688696671.439999
    },
    {
     "mes": "2026-11",
@@ -10156,8 +10156,8 @@
    },
    {
     "ano": "2023",
-    "total": 564849275982.76,
-    "n": 2808,
+    "total": 564882325982.76,
+    "n": 2809,
     "divida_corporativa": 258451887818.4,
     "securitizacao": 147642775144.29,
     "meses": 12,
@@ -10165,7 +10165,7 @@
     "CRA": 45136240621.7,
     "CRI": 50033093794.51,
     "Cotas de FIDC": 52323683728.08,
-    "Cotas de FII e FIAGRO": 62314435639.299995,
+    "Cotas de FII e FIAGRO": 62347485639.299995,
     "Cotas de FIP": 39214576476.229996,
     "Cotas de outros fundos": 23868415636.68,
     "Debêntures": 231649519813.4,
@@ -10219,19 +10219,19 @@
    },
    {
     "ano": "2026",
-    "total": 739326134733.9698,
-    "n": 2598,
-    "divida_corporativa": 282750028326.36,
-    "securitizacao": 205722265718.61,
+    "total": 741031635379.2098,
+    "n": 2621,
+    "divida_corporativa": 282885028326.36,
+    "securitizacao": 206612766363.84998,
     "meses": 11,
     "Ações": 37763485663.03,
     "CRA": 10961104000.0,
-    "CRI": 32385355754.130005,
-    "Cotas de FIDC": 103977808539.82,
-    "Cotas de FII e FIAGRO": 165214585794.43997,
-    "Cotas de FIP": 25644576697.23,
+    "CRI": 32410355754.130005,
+    "Cotas de FIDC": 104843309185.06001,
+    "Cotas de FII e FIAGRO": 165744585794.43997,
+    "Cotas de FIP": 25794576697.23,
     "Cotas de outros fundos": 22076267098.780003,
-    "Debêntures": 236941191166.36002,
+    "Debêntures": 237076191166.36002,
     "Letras financeiras": 0.0,
     "Notas comerciais e promissórias": 45808837160.0,
     "Outros": 154925435.52,
@@ -10244,52 +10244,52 @@
     "ini": "2025-12",
     "fim": "2026-11"
    },
-   "valor": 872906034734.19,
-   "n": 3209,
+   "valor": 874611535379.43,
+   "n": 3232,
    "publico_alvo": [
     {
      "publico": "Profissional",
-     "n": 2843,
-     "valor": 725704775123.78,
-     "share": 83.14
+     "n": 2866,
+     "valor": 727410275769.02,
+     "share": 83.17
     },
     {
      "publico": "Qualificado",
      "n": 280,
      "valor": 87194284203.29,
-     "share": 9.99
+     "share": 9.97
     },
     {
      "publico": "Público Geral",
      "n": 86,
      "valor": 60006975407.12,
-     "share": 6.87
+     "share": 6.86
     }
    ],
    "regime_distribuicao": [
     {
      "regime": "Melhores Esforços",
-     "n": 2313,
-     "valor": 447787388790.68,
-     "share": 51.3
+     "n": 2336,
+     "valor": 449492889435.92,
+     "share": 51.39
     },
     {
      "regime": "Garantia Firme de Colocação",
      "n": 755,
      "valor": 320328156523.63,
-     "share": 36.7
+     "share": 36.63
     },
     {
      "regime": "Misto",
      "n": 125,
      "valor": 63098805862.6,
-     "share": 7.23
+     "share": 7.21
     },
     {
      "regime": "Garantia Firme de Liquidação",
      "n": 14,
      "valor": 38935092560.48,
-     "share": 4.46
+     "share": 4.45
     },
     {
      "regime": "não informado",
@@ -10299,16 +10299,16 @@
     }
    ],
    "debentures": {
-    "valor": 285733087284.41,
-    "n": 464,
-    "incentivadas_share": 20.89,
+    "valor": 285868087284.41,
+    "n": 465,
+    "incentivadas_share": 20.88,
     "incentivadas_n": 70,
     "sustentaveis_share": 5.02,
     "sustentaveis_n": 20
    },
    "em_andamento": {
-    "n": 1531,
-    "valor_registrado": 151141293560.17
+    "n": 1544,
+    "valor_registrado": 151879595402.01
    }
   },
   "divida_corporativa": {
@@ -10316,9 +10316,9 @@
     "ini": "2025-12",
     "fim": "2026-11"
    },
-   "valor": 340938251802.41,
-   "n": 740,
-   "emissores_distintos": 592,
+   "valor": 341073251802.41,
+   "n": 741,
+   "emissores_distintos": 593,
    "top_emissores": [
     {
      "nome": "CENTRAIS ELETRICAS BRASILEIRAS SA",
@@ -10381,7 +10381,7 @@
      "cnpj": "21.314.559/0001-66",
      "n": 5,
      "valor": 5063391700.0,
-     "share": 1.49
+     "share": 1.48
     },
     {
      "nome": "ENEVA S.A.",
@@ -10432,21 +10432,21 @@
      "cnpj": "06.271.464/0001-19",
      "n": 186,
      "valor": 90200908806.05,
-     "share": 26.46
+     "share": 26.45
     },
     {
      "nome": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
      "cnpj": "04.845.753/0001-59",
      "n": 202,
      "valor": 85039062198.0,
-     "share": 24.94
+     "share": 24.93
     },
     {
      "nome": "BTG PACTUAL INVESTMENT BANKING LTDA.",
      "cnpj": "46.482.072/0001-13",
      "n": 27,
      "valor": 32952465000.0,
-     "share": 9.67
+     "share": 9.66
     },
     {
      "nome": "XP INVESTIMENTOS CCTVM S.A.",
@@ -10474,7 +10474,7 @@
      "cnpj": "02.819.125/0001-73",
      "n": 50,
      "valor": 20920752000.0,
-     "share": 6.14
+     "share": 6.13
     },
     {
      "nome": "CAIXA ECONOMICA FEDERAL",
@@ -10512,14 +10512,14 @@
      "share": 0.73
     }
    ],
-   "hhi_lideres": 1638,
-   "top5_lideres_share": 76.85,
-   "n_lideres": 34
+   "hhi_lideres": 1636,
+   "top5_lideres_share": 76.82,
+   "n_lideres": 35
   },
   "coleta": {
-   "em": "2026-12-13T01:16:05+00:00",
+   "em": "2026-12-15T06:43:52+00:00",
    "ofertas_regime_anterior": 45702,
-   "ofertas_res160": 15486
+   "ofertas_res160": 15536
   },
   "nota": "Fluxo pela data do registro (ou do início, nas dispensadas do regime anterior). Regime anterior: valor total da oferta. Res. 160 (rito automático): valor registrado das ofertas encerradas; as em andamento aparecem à parte e não entram nos totais. Fundos abertos com registro automático (ICVM 555) ficam fora: o valor lá é teto cadastral."
  },

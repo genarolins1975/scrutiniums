@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-14T01:20:36+00:00",
+ "gerado_em": "2026-12-15T06:57:15+00:00",
  "fonte": "BCB IF.data — carteiras por modalidade (relatórios 123/128), conglomerados prudenciais e instituições individuais",
  "frequencia": "trimestral",
  "anomes_list": [
@@ -234,7 +234,7 @@
     "npl_inst_pct": 4.11,
     "basileia_pct": 15.09,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 24.65
+     "Aquisição de veículos - Prefixado": 24.61
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -261,7 +261,7 @@
     "npl_inst_pct": 8.49,
     "basileia_pct": 15.62,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 31.07
+     "Aquisição de veículos - Prefixado": 31.32
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -338,7 +338,7 @@
     "npl_inst_pct": 2.35,
     "basileia_pct": 15.45,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 27.73
+     "Aquisição de veículos - Prefixado": 27.5
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -365,7 +365,7 @@
     "npl_inst_pct": 6.43,
     "basileia_pct": 12.46,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 21.19
+     "Aquisição de veículos - Prefixado": 20.67
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -392,7 +392,7 @@
     "npl_inst_pct": 6.43,
     "basileia_pct": 12.46,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 21.19
+     "Aquisição de veículos - Prefixado": 20.67
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -469,7 +469,7 @@
     "npl_inst_pct": 2.08,
     "basileia_pct": 20.05,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.27
+     "Aquisição de veículos - Prefixado": 22.11
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -546,7 +546,7 @@
     "npl_inst_pct": 0.95,
     "basileia_pct": 15.54,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 21.02
+     "Aquisição de veículos - Prefixado": 20.92
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -598,7 +598,7 @@
     "npl_inst_pct": 2.37,
     "basileia_pct": 19.33,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 16.03
+     "Aquisição de veículos - Prefixado": 15.95
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -625,7 +625,7 @@
     "npl_inst_pct": 5.96,
     "basileia_pct": 19.56,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 33.21
+     "Aquisição de veículos - Prefixado": 32.44
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -702,7 +702,7 @@
     "npl_inst_pct": 0.55,
     "basileia_pct": 13.44,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 23.95
+     "Aquisição de veículos - Prefixado": 24.2
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -729,7 +729,7 @@
     "npl_inst_pct": 2.55,
     "basileia_pct": 14.33,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 46.64
+     "Aquisição de veículos - Prefixado": 46.7
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -756,7 +756,7 @@
     "npl_inst_pct": 2.55,
     "basileia_pct": 14.33,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 46.64
+     "Aquisição de veículos - Prefixado": 46.7
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -833,7 +833,7 @@
     "npl_inst_pct": 8.75,
     "basileia_pct": 15.86,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 36.5
+     "Aquisição de veículos - Prefixado": 36.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -860,7 +860,7 @@
     "npl_inst_pct": 8.75,
     "basileia_pct": 15.86,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 36.5
+     "Aquisição de veículos - Prefixado": 36.38
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -912,7 +912,7 @@
     "npl_inst_pct": 4.36,
     "basileia_pct": 11.25,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 27.74
+     "Aquisição de veículos - Prefixado": 27.55
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -1064,7 +1064,7 @@
     "npl_inst_pct": 13.8,
     "basileia_pct": 13.63,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 27.37
+     "Aquisição de veículos - Prefixado": 26.45
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1116,7 +1116,7 @@
     "npl_inst_pct": 4.13,
     "basileia_pct": 16.74,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 24.69
+     "Aquisição de veículos - Prefixado": 23.77
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -1143,7 +1143,7 @@
     "npl_inst_pct": 2.55,
     "basileia_pct": 13.15,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 7.11
+     "Aquisição de veículos - Prefixado": 7.91
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1295,7 +1295,7 @@
     "npl_inst_pct": 2.07,
     "basileia_pct": 24.11,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 17.84
+     "Aquisição de veículos - Prefixado": 17.52
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1322,7 +1322,7 @@
     "npl_inst_pct": 2.07,
     "basileia_pct": 24.11,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 17.84
+     "Aquisição de veículos - Prefixado": 17.52
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -1528,7 +1528,7 @@
     "npl_inst_pct": 3.44,
     "basileia_pct": 25.26,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 19.41
+     "Aquisição de veículos - Prefixado": 20.21
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -1580,7 +1580,7 @@
     "npl_inst_pct": 12.61,
     "basileia_pct": 15.25,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 20.04
+     "Aquisição de veículos - Prefixado": 23.16
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1607,7 +1607,7 @@
     "npl_inst_pct": 12.61,
     "basileia_pct": 15.25,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 20.04
+     "Aquisição de veículos - Prefixado": 23.16
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -1633,8 +1633,10 @@
     "pct_carteira_inst": 3.0,
     "npl_inst_pct": 7.84,
     "basileia_pct": 36.85,
-    "taxas_novas": null,
-    "taxa_casamento": null,
+    "taxas_novas": {
+     "Aquisição de veículos - Prefixado": 14.01
+    },
+    "taxa_casamento": "nome",
     "npl_prod_est": {
      "pct": 16.85,
      "m_produto": 1.17,
@@ -1658,8 +1660,10 @@
     "pct_carteira_inst": 3.0,
     "npl_inst_pct": 7.84,
     "basileia_pct": 36.85,
-    "taxas_novas": null,
-    "taxa_casamento": null,
+    "taxas_novas": {
+     "Aquisição de veículos - Prefixado": 14.01
+    },
+    "taxa_casamento": "cnpj8",
     "npl_prod_est": {
      "pct": 16.85,
      "m_produto": 1.17,
@@ -1834,7 +1838,7 @@
     "npl_inst_pct": 8.79,
     "basileia_pct": 12.82,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 14.28
+     "Aquisição de veículos - Prefixado": 14.49
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -2290,7 +2294,7 @@
     "npl_inst_pct": 8.52,
     "basileia_pct": 14.62,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 24.33
+     "Aquisição de veículos - Prefixado": 24.52
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -2592,7 +2596,7 @@
     "npl_inst_pct": 21.1,
     "basileia_pct": 18.26,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 39.97
+     "Aquisição de veículos - Prefixado": 39.85
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -2619,7 +2623,7 @@
     "npl_inst_pct": 21.1,
     "basileia_pct": 18.26,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 39.97
+     "Aquisição de veículos - Prefixado": 39.85
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -2721,7 +2725,7 @@
     "npl_inst_pct": 5.17,
     "basileia_pct": 21.44,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3123,7 +3127,7 @@
     "npl_inst_pct": 3.2,
     "basileia_pct": 24.61,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 14.28
+     "Aquisição de veículos - Prefixado": 14.49
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3400,7 +3404,7 @@
     "npl_inst_pct": 9.26,
     "basileia_pct": 17.25,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3602,7 +3606,7 @@
     "npl_inst_pct": 4.42,
     "basileia_pct": 24.49,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3654,7 +3658,7 @@
     "npl_inst_pct": 5.65,
     "basileia_pct": 15.5,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3856,7 +3860,7 @@
     "npl_inst_pct": 5.35,
     "basileia_pct": 15.64,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3883,7 +3887,7 @@
     "npl_inst_pct": 3.75,
     "basileia_pct": 14.45,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4085,7 +4089,7 @@
     "npl_inst_pct": 5.75,
     "basileia_pct": 15.8,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4414,7 +4418,7 @@
     "npl_inst_pct": 5.63,
     "basileia_pct": 18.63,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4616,7 +4620,7 @@
     "npl_inst_pct": 4.62,
     "basileia_pct": 22.36,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 14.28
+     "Aquisição de veículos - Prefixado": 14.49
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4818,7 +4822,7 @@
     "npl_inst_pct": 5.87,
     "basileia_pct": 17.42,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4920,7 +4924,7 @@
     "npl_inst_pct": 5.15,
     "basileia_pct": 14.75,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -5072,7 +5076,7 @@
     "npl_inst_pct": 8.77,
     "basileia_pct": 18.07,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -5628,7 +5632,7 @@
     "npl_inst_pct": 2.4,
     "basileia_pct": 21.63,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -5880,7 +5884,7 @@
     "npl_inst_pct": 5.82,
     "basileia_pct": 13.9,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6007,7 +6011,7 @@
     "npl_inst_pct": 3.02,
     "basileia_pct": 15.32,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6084,7 +6088,7 @@
     "npl_inst_pct": 4.26,
     "basileia_pct": 16.87,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6136,7 +6140,7 @@
     "npl_inst_pct": 6.66,
     "basileia_pct": 23.01,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6463,7 +6467,7 @@
     "npl_inst_pct": 8.22,
     "basileia_pct": 14.99,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6590,7 +6594,7 @@
     "npl_inst_pct": 6.26,
     "basileia_pct": 19.2,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6717,7 +6721,7 @@
     "npl_inst_pct": 6.68,
     "basileia_pct": 14.68,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6994,7 +6998,7 @@
     "npl_inst_pct": 7.0,
     "basileia_pct": 17.38,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7021,7 +7025,7 @@
     "npl_inst_pct": 4.23,
     "basileia_pct": 12.47,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7048,7 +7052,7 @@
     "npl_inst_pct": 7.55,
     "basileia_pct": 15.22,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7125,7 +7129,7 @@
     "npl_inst_pct": 3.97,
     "basileia_pct": 15.53,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7202,7 +7206,7 @@
     "npl_inst_pct": 34.49,
     "basileia_pct": 17.9,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 38.43
+     "Aquisição de veículos - Prefixado": 39.48
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7229,7 +7233,7 @@
     "npl_inst_pct": 34.49,
     "basileia_pct": 17.9,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 38.43
+     "Aquisição de veículos - Prefixado": 39.48
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -7356,7 +7360,7 @@
     "npl_inst_pct": 7.47,
     "basileia_pct": 18.59,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7433,7 +7437,7 @@
     "npl_inst_pct": 4.9,
     "basileia_pct": 14.17,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7460,7 +7464,7 @@
     "npl_inst_pct": 5.33,
     "basileia_pct": 16.31,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7512,7 +7516,7 @@
     "npl_inst_pct": 5.36,
     "basileia_pct": 12.69,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7564,7 +7568,7 @@
     "npl_inst_pct": 8.43,
     "basileia_pct": 15.6,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7716,7 +7720,7 @@
     "npl_inst_pct": 5.72,
     "basileia_pct": 18.02,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7818,7 +7822,7 @@
     "npl_inst_pct": 4.59,
     "basileia_pct": 17.58,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7870,7 +7874,7 @@
     "npl_inst_pct": 6.9,
     "basileia_pct": 13.58,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8022,7 +8026,7 @@
     "npl_inst_pct": 6.06,
     "basileia_pct": 16.65,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8099,7 +8103,7 @@
     "npl_inst_pct": 4.64,
     "basileia_pct": 13.44,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8326,7 +8330,7 @@
     "npl_inst_pct": 9.71,
     "basileia_pct": 18.7,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8353,7 +8357,7 @@
     "npl_inst_pct": 6.8,
     "basileia_pct": 18.69,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8405,7 +8409,7 @@
     "npl_inst_pct": 6.34,
     "basileia_pct": 15.79,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8457,7 +8461,7 @@
     "npl_inst_pct": 5.85,
     "basileia_pct": 14.73,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8609,7 +8613,7 @@
     "npl_inst_pct": 10.04,
     "basileia_pct": 13.18,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8661,7 +8665,7 @@
     "npl_inst_pct": 6.65,
     "basileia_pct": 15.56,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8713,7 +8717,7 @@
     "npl_inst_pct": 5.51,
     "basileia_pct": 14.32,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8940,7 +8944,7 @@
     "npl_inst_pct": 6.98,
     "basileia_pct": 21.16,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 14.28
+     "Aquisição de veículos - Prefixado": 14.49
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9092,7 +9096,7 @@
     "npl_inst_pct": 3.67,
     "basileia_pct": 16.72,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 18.04
+     "Aquisição de veículos - Prefixado": 16.36
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9119,7 +9123,7 @@
     "npl_inst_pct": 3.67,
     "basileia_pct": 16.72,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 18.04
+     "Aquisição de veículos - Prefixado": 16.36
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -9171,7 +9175,7 @@
     "npl_inst_pct": 6.25,
     "basileia_pct": 17.32,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9223,7 +9227,7 @@
     "npl_inst_pct": 3.65,
     "basileia_pct": 18.68,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 14.28
+     "Aquisição de veículos - Prefixado": 14.49
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9500,7 +9504,7 @@
     "npl_inst_pct": 7.11,
     "basileia_pct": 14.9,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9777,7 +9781,7 @@
     "npl_inst_pct": 8.08,
     "basileia_pct": 14.57,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9804,7 +9808,7 @@
     "npl_inst_pct": 4.15,
     "basileia_pct": 16.9,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9831,7 +9835,7 @@
     "npl_inst_pct": 5.74,
     "basileia_pct": 19.93,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9908,7 +9912,7 @@
     "npl_inst_pct": 9.37,
     "basileia_pct": 12.23,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10010,7 +10014,7 @@
     "npl_inst_pct": 4.69,
     "basileia_pct": 12.06,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10237,7 +10241,7 @@
     "npl_inst_pct": 5.75,
     "basileia_pct": 14.32,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10264,7 +10268,7 @@
     "npl_inst_pct": 5.5,
     "basileia_pct": 15.2,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10366,7 +10370,7 @@
     "npl_inst_pct": 8.86,
     "basileia_pct": 14.87,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10393,7 +10397,7 @@
     "npl_inst_pct": 9.04,
     "basileia_pct": 14.91,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10620,7 +10624,7 @@
     "npl_inst_pct": 4.09,
     "basileia_pct": 18.79,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10997,7 +11001,7 @@
     "npl_inst_pct": 3.44,
     "basileia_pct": 16.83,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11249,7 +11253,7 @@
     "npl_inst_pct": 5.17,
     "basileia_pct": 13.33,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11401,7 +11405,7 @@
     "npl_inst_pct": 6.42,
     "basileia_pct": 14.56,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 14.28
+     "Aquisição de veículos - Prefixado": 14.49
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11428,7 +11432,7 @@
     "npl_inst_pct": 6.42,
     "basileia_pct": 14.56,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 14.28
+     "Aquisição de veículos - Prefixado": 14.49
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11637,7 +11641,7 @@
     "npl_inst_pct": 5.91,
     "basileia_pct": 12.81,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11914,7 +11918,7 @@
     "npl_inst_pct": 5.36,
     "basileia_pct": 19.07,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 14.28
+     "Aquisição de veículos - Prefixado": 14.49
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -12241,7 +12245,7 @@
     "npl_inst_pct": 7.33,
     "basileia_pct": 22.69,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -12718,7 +12722,7 @@
     "npl_inst_pct": 22.6,
     "basileia_pct": 13.45,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 22.02
+     "Aquisição de veículos - Prefixado": 21.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -16513,7 +16517,7 @@
     "npl_inst_pct": 4.1,
     "basileia_pct": 18.45,
     "taxas_novas": {
-     "Aquisição de veículos - Prefixado": 14.28
+     "Aquisição de veículos - Prefixado": 14.49
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -16897,14 +16901,14 @@
     {
      "segmento": "PESSOA FÍSICA",
      "modalidade": "Aquisição de veículos - Prefixado",
-     "inicio": "2026-11-23",
-     "fim": "2026-11-27",
-     "n_inst": 41,
-     "mediana_aa": 24.65,
-     "p25_aa": 19.41,
-     "p75_aa": 31.07,
-     "min_aa": 7.11,
-     "max_aa": 50.35,
+     "inicio": "2026-11-24",
+     "fim": "2026-11-30",
+     "n_inst": 42,
+     "mediana_aa": 24.2,
+     "p25_aa": 17.52,
+     "p75_aa": 29.79,
+     "min_aa": 7.91,
+     "max_aa": 49.61,
      "moeda_estrangeira": false,
      "serie": [
       {
@@ -17767,14 +17771,21 @@
        "p25_aa": 19.41,
        "p75_aa": 31.07,
        "n": 41
+      },
+      {
+       "inicio": "2026-11-24",
+       "mediana_aa": 24.2,
+       "p25_aa": 17.52,
+       "p75_aa": 29.79,
+       "n": 42
       }
      ],
      "por_segmento": {
       "S1": {
        "n": 9,
-       "mediana_aa": 23.86,
-       "p25_aa": 13.36,
-       "p75_aa": 26.54,
+       "mediana_aa": 23.98,
+       "p25_aa": 13.27,
+       "p75_aa": 25.5,
        "serie": [
         {
          "inicio": "2024-07-26",
@@ -18636,14 +18647,21 @@
          "p25_aa": 13.36,
          "p75_aa": 26.54,
          "n": 9
+        },
+        {
+         "inicio": "2026-11-24",
+         "mediana_aa": 23.98,
+         "p25_aa": 13.27,
+         "p75_aa": 25.5,
+         "n": 9
         }
        ]
       },
       "S3": {
        "n": 16,
-       "mediana_aa": 21.19,
-       "p25_aa": 19.41,
-       "p75_aa": 25.91,
+       "mediana_aa": 21.38,
+       "p25_aa": 20.12,
+       "p75_aa": 26.25,
        "serie": [
         {
          "inicio": "2024-07-26",
@@ -19505,14 +19523,21 @@
          "p25_aa": 19.41,
          "p75_aa": 25.91,
          "n": 16
+        },
+        {
+         "inicio": "2026-11-24",
+         "mediana_aa": 21.38,
+         "p25_aa": 20.12,
+         "p75_aa": 26.25,
+         "n": 16
         }
        ]
       },
       "S4": {
-       "n": 11,
-       "mediana_aa": 27.74,
-       "p25_aa": 24.33,
-       "p75_aa": 34.73,
+       "n": 12,
+       "mediana_aa": 27.55,
+       "p25_aa": 23.77,
+       "p75_aa": 32.44,
        "serie": [
         {
          "inicio": "2024-07-26",
@@ -20374,6 +20399,13 @@
          "p25_aa": 24.33,
          "p75_aa": 34.73,
          "n": 11
+        },
+        {
+         "inicio": "2026-11-24",
+         "mediana_aa": 27.55,
+         "p25_aa": 23.77,
+         "p75_aa": 32.44,
+         "n": 12
         }
        ]
       }
@@ -20382,8 +20414,8 @@
       {
        "cnpj8": "60814191",
        "nome": "BCO MERCEDES-BENZ S.A.",
-       "taxa_am": 0.57,
-       "taxa_aa": 7.11,
+       "taxa_am": 0.64,
+       "taxa_aa": 7.91,
        "posicao": 1,
        "cod_congl": "C0080563",
        "sr": "S3"
@@ -20391,8 +20423,8 @@
       {
        "cnpj8": "30172491",
        "nome": "BANCO HYUNDAI CAPITAL BRASIL",
-       "taxa_am": 0.97,
-       "taxa_aa": 12.26,
+       "taxa_am": 0.98,
+       "taxa_aa": 12.38,
        "posicao": 2,
        "cod_congl": "C0080185",
        "sr": "S1"
@@ -20401,7 +20433,7 @@
        "cnpj8": "00360305",
        "nome": "CAIXA ECONOMICA FEDERAL",
        "taxa_am": 1.03,
-       "taxa_aa": 13.03,
+       "taxa_aa": 13.02,
        "posicao": 3,
        "cod_congl": "C0080738",
        "sr": "S1"
@@ -20409,8 +20441,8 @@
       {
        "cnpj8": "62307848",
        "nome": "BCO RCI BRASIL S.A.",
-       "taxa_am": 1.05,
-       "taxa_aa": 13.36,
+       "taxa_am": 1.04,
+       "taxa_aa": 13.27,
        "posicao": 4,
        "cod_congl": "C0080185",
        "sr": "S1"
@@ -20419,9 +20451,18 @@
        "cnpj8": "04452473",
        "nome": "BMW SA CFI",
        "taxa_am": 1.07,
-       "taxa_aa": 13.65,
+       "taxa_aa": 13.62,
        "posicao": 5,
        "cod_congl": "C0080635",
+       "sr": "S4"
+      },
+      {
+       "cnpj8": "28517628",
+       "nome": "BCO PACCAR S.A.",
+       "taxa_am": 1.1,
+       "taxa_aa": 14.01,
+       "posicao": 6,
+       "cod_congl": "C0084899",
        "sr": "S4"
       },
       {
@@ -20429,96 +20470,87 @@
        "nome": "BCO DA AMAZONIA S.A.",
        "taxa_am": 1.11,
        "taxa_aa": 14.2,
-       "posicao": 6,
+       "posicao": 7,
        "cod_congl": "C0081249",
        "sr": "S3"
       },
       {
        "cnpj8": "00000000",
        "nome": "BCO DO BRASIL S.A.",
-       "taxa_am": 1.12,
-       "taxa_aa": 14.28,
-       "posicao": 7,
+       "taxa_am": 1.13,
+       "taxa_aa": 14.49,
+       "posicao": 8,
        "cod_congl": "C0080329",
        "sr": "S1"
       },
       {
        "cnpj8": "59274605",
        "nome": "BCO GM S.A.",
-       "taxa_am": 1.25,
-       "taxa_aa": 16.03,
-       "posicao": 8,
+       "taxa_am": 1.24,
+       "taxa_aa": 15.95,
+       "posicao": 9,
        "cod_congl": "C0080848",
        "sr": "S3"
       },
       {
-       "cnpj8": "52067630",
-       "nome": "BANCO TRATON BRASIL S.A.",
-       "taxa_am": 1.38,
-       "taxa_aa": 17.84,
-       "posicao": 9,
-       "cod_congl": "C0088534",
-       "sr": "S4"
-      },
-      {
        "cnpj8": "04913711",
        "nome": "BCO DO EST. DO PA S.A.",
-       "taxa_am": 1.39,
-       "taxa_aa": 18.04,
+       "taxa_am": 1.27,
+       "taxa_aa": 16.36,
        "posicao": 10,
        "cod_congl": "C0081586",
        "sr": "S3"
       },
       {
-       "cnpj8": "58017179",
-       "nome": "BCO VOLVO BRASIL S.A.",
-       "taxa_am": 1.49,
-       "taxa_aa": 19.41,
+       "cnpj8": "52067630",
+       "nome": "BANCO TRATON BRASIL S.A.",
+       "taxa_am": 1.36,
+       "taxa_aa": 17.52,
        "posicao": 11,
-       "cod_congl": "C0080769",
-       "sr": "S3"
-      },
-      {
-       "cnpj8": "02992446",
-       "nome": "BANCO CNH INDUSTRIAL CAPITAL S.A",
-       "taxa_am": 1.53,
-       "taxa_aa": 20.04,
-       "posicao": 12,
-       "cod_congl": "C0081407",
-       "sr": "S3"
+       "cod_congl": "C0088534",
+       "sr": "S4"
       },
       {
        "cnpj8": "11417016",
        "nome": "SCANIA BCO S.A.",
        "taxa_am": 1.54,
        "taxa_aa": 20.12,
-       "posicao": 13,
+       "posicao": 12,
        "cod_congl": "C0080776",
+       "sr": "S3"
+      },
+      {
+       "cnpj8": "58017179",
+       "nome": "BCO VOLVO BRASIL S.A.",
+       "taxa_am": 1.55,
+       "taxa_aa": 20.21,
+       "posicao": 13,
+       "cod_congl": "C0080769",
+       "sr": "S3"
+      },
+      {
+       "cnpj8": "59109165",
+       "nome": "BCO VOLKSWAGEN S.A",
+       "taxa_am": 1.58,
+       "taxa_aa": 20.67,
+       "posicao": 14,
+       "cod_congl": "C0080202",
        "sr": "S3"
       },
       {
        "cnpj8": "03502961",
        "nome": "STELLANTIS FINANCIAMENTOS CFI",
        "taxa_am": 1.6,
-       "taxa_aa": 21.02,
-       "posicao": 14,
-       "cod_congl": "C0087298",
-       "sr": "S3"
-      },
-      {
-       "cnpj8": "59109165",
-       "nome": "BCO VOLKSWAGEN S.A",
-       "taxa_am": 1.62,
-       "taxa_aa": 21.19,
+       "taxa_aa": 20.92,
        "posicao": 15,
-       "cod_congl": "C0080202",
+       "cod_congl": "C0087298",
        "sr": "S3"
       },
       {
        "cnpj8": "00416968",
        "nome": "BANCO INTER",
-       "taxa_am": 1.67,
-       "taxa_aa": 22.02,
+       "taxa_am": 1.63,
+       "taxa_aa": 21.38,
        "posicao": 16,
        "cod_congl": "C0080996",
        "sr": "S3"
@@ -20526,36 +20558,54 @@
       {
        "cnpj8": "45437547",
        "nome": "SAFRA SCFI S.A.",
-       "taxa_am": 1.69,
-       "taxa_aa": 22.27,
+       "taxa_am": 1.68,
+       "taxa_aa": 22.11,
        "posicao": 17,
        "cod_congl": "C0080109",
        "sr": "S2"
       },
       {
+       "cnpj8": "02992446",
+       "nome": "BANCO CNH INDUSTRIAL CAPITAL S.A",
+       "taxa_am": 1.75,
+       "taxa_aa": 23.16,
+       "posicao": 18,
+       "cod_congl": "C0081407",
+       "sr": "S3"
+      },
+      {
+       "cnpj8": "33603457",
+       "nome": "BCO RODOBENS S.A.",
+       "taxa_am": 1.79,
+       "taxa_aa": 23.77,
+       "posicao": 19,
+       "cod_congl": "C0080855",
+       "sr": "S4"
+      },
+      {
        "cnpj8": "60746948",
        "nome": "BCO BRADESCO S.A.",
-       "taxa_am": 1.8,
-       "taxa_aa": 23.86,
-       "posicao": 18,
+       "taxa_am": 1.81,
+       "taxa_aa": 23.98,
+       "posicao": 20,
        "cod_congl": "C0080075",
        "sr": "S1"
       },
       {
        "cnpj8": "03215790",
        "nome": "BCO TOYOTA DO BRASIL S.A.",
-       "taxa_am": 1.81,
-       "taxa_aa": 23.95,
-       "posicao": 19,
+       "taxa_am": 1.82,
+       "taxa_aa": 24.2,
+       "posicao": 21,
        "cod_congl": "C0081562",
        "sr": "S3"
       },
       {
        "cnpj8": "22639377",
        "nome": "SINOSSERRA S/A - SCFI",
-       "taxa_am": 1.83,
-       "taxa_aa": 24.33,
-       "posicao": 20,
+       "taxa_am": 1.84,
+       "taxa_aa": 24.52,
+       "posicao": 22,
        "cod_congl": "C0084552",
        "sr": "S4"
       },
@@ -20563,98 +20613,98 @@
        "cnpj8": "07707650",
        "nome": "SANTANDER SCFI S.A.",
        "taxa_am": 1.85,
-       "taxa_aa": 24.65,
-       "posicao": 21,
+       "taxa_aa": 24.61,
+       "posicao": 23,
        "cod_congl": "C0080185",
        "sr": "S1"
-      },
-      {
-       "cnpj8": "33603457",
-       "nome": "BCO RODOBENS S.A.",
-       "taxa_am": 1.86,
-       "taxa_aa": 24.69,
-       "posicao": 22,
-       "cod_congl": "C0080855",
-       "sr": "S4"
       },
       {
        "cnpj8": "07441209",
        "nome": "BANCO MONEO S.A.",
        "taxa_am": 1.86,
        "taxa_aa": 24.8,
-       "posicao": 23,
+       "posicao": 24,
        "cod_congl": "C0081500",
        "sr": "S4"
       },
       {
-       "cnpj8": "33136888",
-       "nome": "BRB - CFI S/A",
-       "taxa_am": 1.94,
-       "taxa_aa": 25.91,
-       "posicao": 24,
-       "cod_congl": "C0080288",
-       "sr": "S3"
-      },
-      {
        "cnpj8": "07207996",
        "nome": "BCO BRADESCO FINANC. S.A.",
-       "taxa_am": 1.98,
-       "taxa_aa": 26.54,
+       "taxa_am": 1.91,
+       "taxa_aa": 25.5,
        "posicao": 25,
        "cod_congl": "C0080075",
        "sr": "S1"
       },
       {
-       "cnpj8": "31872495",
-       "nome": "BCO C6 S.A.",
-       "taxa_am": 2.0,
-       "taxa_aa": 26.79,
+       "cnpj8": "33136888",
+       "nome": "BRB - CFI S/A",
+       "taxa_am": 1.96,
+       "taxa_aa": 26.25,
        "posicao": 26,
-       "cod_congl": "C0084844",
+       "cod_congl": "C0080288",
        "sr": "S3"
       },
       {
        "cnpj8": "04862600",
        "nome": "PORTOSEG S.A. CFI",
-       "taxa_am": 2.04,
-       "taxa_aa": 27.37,
+       "taxa_am": 1.97,
+       "taxa_aa": 26.45,
        "posicao": 27,
        "cod_congl": "C0080642",
        "sr": "S3"
       },
       {
+       "cnpj8": "31872495",
+       "nome": "BCO C6 S.A.",
+       "taxa_am": 1.98,
+       "taxa_aa": 26.53,
+       "posicao": 28,
+       "cod_congl": "C0084844",
+       "sr": "S3"
+      },
+      {
        "cnpj8": "60872504",
        "nome": "ITAÚ UNIBANCO HOLDING S.A.",
-       "taxa_am": 2.06,
-       "taxa_aa": 27.73,
-       "posicao": 28,
+       "taxa_am": 2.05,
+       "taxa_aa": 27.5,
+       "posicao": 29,
        "cod_congl": "C0080099",
        "sr": "S1"
       },
       {
        "cnpj8": "01852137",
        "nome": "BCO BRASILEIRO DE CRÉDITO S.A.",
-       "taxa_am": 2.06,
-       "taxa_aa": 27.74,
-       "posicao": 29,
+       "taxa_am": 2.05,
+       "taxa_aa": 27.55,
+       "posicao": 30,
        "cod_congl": "C0084480",
        "sr": "S4"
+      },
+      {
+       "cnpj8": "92702067",
+       "nome": "BCO DO ESTADO DO RS S.A.",
+       "taxa_am": 2.06,
+       "taxa_aa": 27.77,
+       "posicao": 31,
+       "cod_congl": "C0080154",
+       "sr": "S2"
       },
       {
        "cnpj8": "11760553",
        "nome": "GAZINCRED S.A. SCFI",
        "taxa_am": 2.2,
        "taxa_aa": 29.79,
-       "posicao": 30,
+       "posicao": 32,
        "cod_congl": "C0080824",
        "sr": "S4"
       },
       {
        "cnpj8": "59588111",
        "nome": "BCO VOTORANTIM S.A.",
-       "taxa_am": 2.28,
-       "taxa_aa": 31.07,
-       "posicao": 31,
+       "taxa_am": 2.3,
+       "taxa_aa": 31.32,
+       "posicao": 33,
        "cod_congl": "C0080484",
        "sr": "S2"
       },
@@ -20663,88 +20713,79 @@
        "nome": "BCO BANESTES S.A.",
        "taxa_am": 2.35,
        "taxa_aa": 32.11,
-       "posicao": 32,
+       "posicao": 34,
        "cod_congl": "C0080147",
        "sr": "S3"
       },
       {
        "cnpj8": "03634220",
        "nome": "BCO HONDA S.A.",
-       "taxa_am": 2.42,
-       "taxa_aa": 33.21,
-       "posicao": 33,
+       "taxa_am": 2.37,
+       "taxa_aa": 32.44,
+       "posicao": 35,
        "cod_congl": "C0080611",
        "sr": "S4"
       },
       {
        "cnpj8": "60850229",
        "nome": "OMNI BANCO S.A.",
-       "taxa_am": 2.52,
-       "taxa_aa": 34.73,
-       "posicao": 34,
+       "taxa_am": 2.51,
+       "taxa_aa": 34.69,
+       "posicao": 36,
        "cod_congl": "C0080460",
        "sr": "S4"
       },
       {
-       "cnpj8": "92702067",
-       "nome": "BCO DO ESTADO DO RS S.A.",
-       "taxa_am": 2.54,
-       "taxa_aa": 35.12,
-       "posicao": 35,
-       "cod_congl": "C0080154",
-       "sr": "S2"
-      },
-      {
        "cnpj8": "10371492",
        "nome": "BCO YAMAHA MOTOR S.A.",
-       "taxa_am": 2.63,
-       "taxa_aa": 36.5,
-       "posicao": 36,
+       "taxa_am": 2.62,
+       "taxa_aa": 36.38,
+       "posicao": 37,
        "cod_congl": "C0080721",
        "sr": "S4"
       },
       {
        "cnpj8": "36321990",
        "nome": "AGORACRED S/A SCFI",
-       "taxa_am": 2.75,
-       "taxa_aa": 38.43,
-       "posicao": 37,
+       "taxa_am": 2.81,
+       "taxa_aa": 39.48,
+       "posicao": 38,
        "cod_congl": "C0083618",
        "sr": "S5"
       },
       {
        "cnpj8": "00411939",
        "nome": "FINAMAX S.A. CFI",
-       "taxa_am": 2.84,
-       "taxa_aa": 39.97,
-       "posicao": 38,
+       "taxa_am": 2.83,
+       "taxa_aa": 39.85,
+       "posicao": 39,
        "cod_congl": "C0083436",
        "sr": "S5"
       },
       {
        "cnpj8": "59285411",
        "nome": "BANCO PAN",
-       "taxa_am": 2.93,
-       "taxa_aa": 41.49,
-       "posicao": 39,
+       "taxa_am": 2.89,
+       "taxa_aa": 40.75,
+       "posicao": 40,
        "cod_congl": "C0080336",
        "sr": "S1"
       },
       {
        "cnpj8": "62232889",
        "nome": "BCO DAYCOVAL S.A",
-       "taxa_am": 3.24,
-       "taxa_aa": 46.64,
-       "posicao": 40,
+       "taxa_am": 3.25,
+       "taxa_aa": 46.7,
+       "posicao": 41,
        "cod_congl": "C0081744",
        "sr": "S3"
       },
       {
        "cnpj8": "92228410",
        "nome": "OMNI SA CFI",
-       "taxa_am": 3.46,
-       "taxa_aa": 50.35,
-       "posicao": 41,
+       "taxa_am": 3.41,
+       "taxa_aa": 49.61,
+       "posicao": 42,
        "cod_congl": "C0080460",
        "sr": "S4"
       }

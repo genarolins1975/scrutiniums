@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-14T01:20:43+00:00",
+ "gerado_em": "2026-12-15T06:57:20+00:00",
  "fontes": {
   "sgs": {
    "nome": "BCB — Estatísticas de crédito com recursos direcionados (SGS)",
@@ -17,7 +17,7 @@
    "nivel": "A — registro administrativo do próprio banco"
   }
  },
- "sintese": "Em 2026-10, o crédito com recursos direcionados somava R$ 3287 bi, 44% da carteira do SFN; nas empresas, 42% do saldo é direcionado e os repasses do BNDES respondem por 18% de todo o crédito PJ. O Sistema BNDES desembolsou R$ 181 bi entre 2025-04 e 2026-03 (+33% sobre os 12 meses anteriores), 41% para micro, pequenas e médias empresas e 33% para infraestrutura; 58% passou por agentes financeiros em 2025. Nas operações não automáticas, 1407 contratos somaram R$ 77.6 bi entre 2025-09 e 2026-08, com juros médio ponderado de 3.0% a.a. sobre o custo financeiro e amortização média de 185 meses.",
+ "sintese": "Em 2026-10, o crédito com recursos direcionados somava R$ 3287 bi, 44% da carteira do SFN; nas empresas, 42% do saldo é direcionado e os repasses do BNDES respondem por 18% de todo o crédito PJ. O Sistema BNDES desembolsou R$ 181 bi entre 2025-04 e 2026-03 (+33% sobre os 12 meses anteriores), 41% para micro, pequenas e médias empresas e 33% para infraestrutura; 58% passou por agentes financeiros em 2025. Nas operações não automáticas, 1343 contratos somaram R$ 80.5 bi entre 2025-10 e 2026-09, com juros médio ponderado de 2.9% a.a. sobre o custo financeiro e amortização média de 186 meses.",
  "saldo": {
   "disponivel": true,
   "mes": "2026-10",
@@ -8437,59 +8437,59 @@
  "operacoes": {
   "disponivel": true,
   "janela": {
-   "ini": "2025-09",
-   "fim": "2026-08"
+   "ini": "2025-10",
+   "fim": "2026-09"
   },
-  "ultimo_mes": "2026-09",
-  "n_total": 24031,
+  "ultimo_mes": "2026-10",
+  "n_total": 24119,
   "kpis": {
-   "n_12m": 1407,
-   "contratado_12m": 77572691985.48,
-   "desembolsado_12m": 13613224116.34,
+   "n_12m": 1343,
+   "contratado_12m": 80506006844.07,
+   "desembolsado_12m": 11341494621.17,
    "clientes_12m": 363,
-   "var_12m_pct": -7.4,
-   "juros_medio": 2.97,
-   "amortizacao_media_meses": 185.0,
-   "carencia_media_meses": 29.0,
-   "hhi_clientes": 311,
-   "sem_municipio_share": 60.26
+   "var_12m_pct": -0.9,
+   "juros_medio": 2.89,
+   "amortizacao_media_meses": 186.0,
+   "carencia_media_meses": 30.0,
+   "hhi_clientes": 302,
+   "sem_municipio_share": 60.22
   },
   "por_produto": [
    {
     "nome": "BNDES FINEM",
-    "n": 555,
-    "valor": 44180851630.79,
-    "share": 56.95
+    "n": 507,
+    "valor": 44546765493.06,
+    "share": 55.33
    },
    {
     "nome": "BNDES DEBENTURES SIMPLES",
-    "n": 35,
-    "valor": 25784400000.0,
-    "share": 33.24
+    "n": 40,
+    "valor": 28990400000.0,
+    "share": 36.01
    },
    {
     "nome": "BNDES MÁQUINAS E SERVIÇOS",
-    "n": 643,
-    "valor": 4647685251.73,
-    "share": 5.99
+    "n": 618,
+    "valor": 4517657111.97,
+    "share": 5.61
    },
    {
     "nome": "BNDES NÃO REEMBOLSÁVEL",
-    "n": 59,
-    "valor": 1739401818.12,
-    "share": 2.24
+    "n": 55,
+    "valor": 1416688211.13,
+    "share": 1.76
    },
    {
     "nome": "BNDES FINAME",
-    "n": 98,
-    "valor": 560733599.02,
-    "share": 0.72
+    "n": 109,
+    "valor": 595443342.08,
+    "share": 0.74
    },
    {
     "nome": "BNDES GARANTIA",
-    "n": 6,
-    "valor": 558446685.81,
-    "share": 0.72
+    "n": 5,
+    "valor": 344462685.83,
+    "share": 0.43
    },
    {
     "nome": "BNDES MICROCRÉDITO",
@@ -8499,223 +8499,223 @@
    },
    {
     "nome": "BNDES CADEIAS PRODUTIVAS",
-    "n": 7,
-    "valor": 21173000.009999998,
-    "share": 0.03
+    "n": 5,
+    "valor": 14590000.0,
+    "share": 0.02
    }
   ],
   "por_natureza": [
    {
     "nome": "PRIVADA",
-    "n": 1365,
-    "valor": 67302612320.11,
-    "share": 86.76
+    "n": 1305,
+    "valor": 70436748908.97,
+    "share": 87.49
    },
    {
     "nome": "ADMINISTRAÇÃO PÚBLICA DIRETA - GOVERNO ESTADUAL",
-    "n": 17,
-    "valor": 8219851063.0,
-    "share": 10.6
+    "n": 15,
+    "valor": 8069851063.0,
+    "share": 10.02
    },
    {
     "nome": "PÚBLICA INDIRETA",
     "n": 16,
     "valor": 1343194872.1,
-    "share": 1.73
+    "share": 1.67
    },
    {
     "nome": "ADMINISTRAÇÃO PÚBLICA DIRETA - GOVERNO MUNICIPAL",
-    "n": 9,
-    "valor": 707033730.27,
-    "share": 0.91
+    "n": 7,
+    "valor": 656212000.0,
+    "share": 0.82
    }
   ],
   "por_porte": [
    {
     "nome": "GRANDE",
-    "n": 1197,
-    "valor": 72092429678.73,
-    "share": 92.94
+    "n": 1162,
+    "valor": 75282944499.87,
+    "share": 93.51
    },
    {
     "nome": "MÉDIA",
-    "n": 178,
-    "valor": 4256249762.33,
-    "share": 5.49
+    "n": 149,
+    "valor": 3853057277.11,
+    "share": 4.79
    },
    {
     "nome": "PEQUENA",
-    "n": 19,
-    "valor": 771694367.84,
-    "share": 0.99
+    "n": 20,
+    "valor": 967686890.51,
+    "share": 1.2
    },
    {
     "nome": "MICRO",
-    "n": 13,
-    "valor": 452318176.58,
-    "share": 0.58
+    "n": 12,
+    "valor": 402318176.58,
+    "share": 0.5
    }
   ],
   "por_setor_bndes": [
    {
     "nome": "ATV. AUX. TRANSPORTES",
-    "n": 42,
-    "valor": 15720986652.81,
-    "share": 20.27
+    "n": 53,
+    "valor": 18460986652.83,
+    "share": 22.93
    },
    {
     "nome": "ENERGIA ELÉTRICA",
-    "n": 98,
-    "valor": 12874222493.05,
-    "share": 16.6
+    "n": 71,
+    "valor": 12519725861.47,
+    "share": 15.55
    },
    {
     "nome": "QUÍMICA E PETROQUÍMICA",
-    "n": 122,
-    "valor": 8362156151.26,
-    "share": 10.78
+    "n": 127,
+    "valor": 8352007354.86,
+    "share": 10.37
    },
    {
     "nome": "OUTROS TRANSPORTES",
-    "n": 211,
-    "valor": 8187388807.32,
-    "share": 10.55
+    "n": 173,
+    "valor": 7765581502.32,
+    "share": 9.65
    },
    {
     "nome": "CONSTRUÇÃO",
-    "n": 21,
-    "valor": 7468037730.26,
-    "share": 9.63
+    "n": 19,
+    "valor": 7417215999.99,
+    "share": 9.21
    },
    {
     "nome": "COMÉRCIO E SERVIÇOS",
-    "n": 216,
-    "valor": 6650446358.01,
-    "share": 8.57
+    "n": 228,
+    "valor": 6755927532.49,
+    "share": 8.39
    },
    {
     "nome": "AGROPECUÁRIA",
-    "n": 40,
-    "valor": 3054574288.6,
-    "share": 3.94
+    "n": 39,
+    "valor": 3026052033.6,
+    "share": 3.76
    },
    {
     "nome": "SERV. UTILIDADE PÚBLICA",
-    "n": 16,
-    "valor": 2895616096.42,
-    "share": 3.73
+    "n": 11,
+    "valor": 2395632096.42,
+    "share": 2.98
    },
    {
     "nome": "TRANSPORTE FERROVIÁRIO",
     "n": 5,
     "valor": 2350000000.0,
-    "share": 3.03
+    "share": 2.92
+   },
+   {
+    "nome": "ALIMENTO E BEBIDA",
+    "n": 112,
+    "valor": 2126231892.7,
+    "share": 2.64
    },
    {
     "nome": "MECÂNICA",
-    "n": 355,
-    "valor": 1970190326.98,
-    "share": 2.54
-   },
-   {
-    "nome": "METALURGIA E PRODUTOS",
-    "n": 15,
-    "valor": 1755073568.27,
-    "share": 2.26
+    "n": 342,
+    "valor": 1979264624.71,
+    "share": 2.46
    },
    {
     "nome": "TRANSPORTE RODOVIÁRIO",
-    "n": 30,
-    "valor": 1643752587.05,
-    "share": 2.12
+    "n": 35,
+    "valor": 1863980989.57,
+    "share": 2.32
    }
   ],
   "por_custo": [
    {
     "nome": "TLP",
-    "n": 332,
-    "valor": 36854221026.22,
-    "share": 47.51
+    "n": 350,
+    "valor": 39358239315.3,
+    "share": 48.89
    },
    {
     "nome": "TAXA FIXA",
-    "n": 270,
-    "valor": 14768216418.7,
-    "share": 19.04
+    "n": 294,
+    "valor": 14925073963.51,
+    "share": 18.54
    },
    {
     "nome": "US$ / CESTA",
-    "n": 262,
-    "valor": 10984241337.14,
-    "share": 14.16
+    "n": 216,
+    "valor": 10604185032.14,
+    "share": 13.17
    },
    {
     "nome": "TAXA REFERENCIAL (TR)",
-    "n": 277,
-    "valor": 5871100273.16,
-    "share": 7.57
+    "n": 247,
+    "valor": 6602192027.47,
+    "share": 8.2
    },
    {
     "nome": "SELIC",
-    "n": 196,
-    "valor": 4292064426.33,
-    "share": 5.53
+    "n": 171,
+    "valor": 3960165608.69,
+    "share": 4.92
    },
    {
     "nome": "IPCA",
     "n": 5,
-    "valor": 2505000000.0,
-    "share": 3.23
+    "valor": 3295000000.0,
+    "share": 4.09
    },
    {
     "nome": "SEM CUSTO",
-    "n": 65,
-    "valor": 2297848503.93,
-    "share": 2.96
+    "n": 60,
+    "valor": 1761150896.96,
+    "share": 2.19
    }
   ],
   "por_garantia": [
    {
     "nome": "PESSOAL",
-    "n": 519,
-    "valor": 33296062256.36,
-    "share": 42.92
+    "n": 455,
+    "valor": 33095925505.33,
+    "share": 41.11
    },
    {
     "nome": "REAL / PESSOAL",
-    "n": 417,
-    "valor": 25130779164.67,
-    "share": 32.4
+    "n": 427,
+    "valor": 28414482807.76,
+    "share": 35.29
    },
    {
     "nome": "REAL",
-    "n": 329,
-    "valor": 12378420606.48,
-    "share": 15.96
+    "n": 330,
+    "valor": 13048057712.3,
+    "share": 16.21
    },
    {
     "nome": "SEM REGISTRO DE GARANTIA",
-    "n": 56,
-    "valor": 3518110292.44,
-    "share": 4.54
+    "n": 51,
+    "valor": 3177956654.55,
+    "share": 3.95
    },
    {
     "nome": "NÃO SE APLICA",
-    "n": 59,
-    "valor": 1739401818.12,
-    "share": 2.24
+    "n": 55,
+    "valor": 1416688211.13,
+    "share": 1.76
    },
    {
     "nome": "OUTRA, DE NATUREZA ESPECÍFICA OU MISTA",
-    "n": 17,
-    "valor": 1112970171.41,
-    "share": 1.43
+    "n": 14,
+    "valor": 935750000.0,
+    "share": 1.16
    },
    {
     "nome": "REAL / PESSOAL / OUTRA, DE NATUREZA ESPECÍFICA OU MISTA",
     "n": 2,
     "valor": 331090945.0,
-    "share": 0.43
+    "share": 0.41
    },
    {
     "nome": "PESSOAL / OUTRA, DE NATUREZA ESPECÍFICA OU MISTA",
@@ -8727,181 +8727,187 @@
   "por_forma": [
    {
     "nome": "DIRETA",
-    "n": 1407,
-    "valor": 77572691985.48,
-    "share": 100.0
+    "n": 1342,
+    "valor": 80485808567.07,
+    "share": 99.97
+   },
+   {
+    "nome": "INDIRETA",
+    "n": 1,
+    "valor": 20198277.0,
+    "share": 0.03
    }
   ],
   "por_modalidade": [
    {
     "nome": "REEMBOLSÁVEL",
-    "n": 1348,
-    "valor": 75833290167.36,
-    "share": 97.76
+    "n": 1288,
+    "valor": 79089318632.94,
+    "share": 98.24
    },
    {
     "nome": "NÃO REEMBOLSÁVEL",
-    "n": 59,
-    "valor": 1739401818.12,
-    "share": 2.24
+    "n": 55,
+    "valor": 1416688211.13,
+    "share": 1.76
    }
   ],
   "por_uf": [
    {
     "nome": "SP",
-    "n": 467,
-    "valor": 14088988333.31,
-    "share": 18.16
+    "n": 478,
+    "valor": 14947051791.72,
+    "share": 18.57
    },
    {
     "nome": "IE",
-    "n": 104,
-    "valor": 13360858288.35,
-    "share": 17.22
+    "n": 100,
+    "valor": 12977681608.96,
+    "share": 16.12
    },
    {
     "nome": "PR",
-    "n": 99,
-    "valor": 12011045786.75,
-    "share": 15.48
+    "n": 104,
+    "valor": 12080641651.31,
+    "share": 15.01
    },
    {
     "nome": "SC",
-    "n": 202,
-    "valor": 6752183160.62,
-    "share": 8.7
-   },
-   {
-    "nome": "RS",
-    "n": 53,
-    "valor": 4993301993.4,
-    "share": 6.44
-   },
-   {
-    "nome": "MT",
-    "n": 38,
-    "valor": 4838118996.79,
-    "share": 6.24
+    "n": 183,
+    "valor": 6740340512.14,
+    "share": 8.37
    },
    {
     "nome": "BA",
-    "n": 26,
-    "valor": 4503911084.21,
-    "share": 5.81
+    "n": 28,
+    "valor": 5698911084.21,
+    "share": 7.08
    },
    {
-    "nome": "RJ",
-    "n": 124,
-    "valor": 3046515531.89,
-    "share": 3.93
+    "nome": "RS",
+    "n": 51,
+    "valor": 5104197575.92,
+    "share": 6.34
    },
    {
-    "nome": "MS",
-    "n": 73,
-    "valor": 2353767215.07,
-    "share": 3.03
+    "nome": "MT",
+    "n": 37,
+    "valor": 5010970737.52,
+    "share": 6.22
    },
    {
     "nome": "MG",
-    "n": 94,
-    "valor": 2342674909.42,
-    "share": 3.02
+    "n": 96,
+    "valor": 4688183579.68,
+    "share": 5.82
+   },
+   {
+    "nome": "RJ",
+    "n": 98,
+    "valor": 2541115215.36,
+    "share": 3.16
+   },
+   {
+    "nome": "MS",
+    "n": 49,
+    "valor": 2071393302.57,
+    "share": 2.57
    },
    {
     "nome": "CE",
     "n": 25,
     "valor": 1848316048.67,
-    "share": 2.38
+    "share": 2.3
    },
    {
     "nome": "ES",
     "n": 4,
     "valor": 1719853000.0,
-    "share": 2.22
-   },
-   {
-    "nome": "PA",
-    "n": 11,
-    "valor": 961241007.27,
-    "share": 1.24
+    "share": 2.14
    },
    {
     "nome": "GO",
-    "n": 27,
-    "valor": 918270887.45,
-    "share": 1.18
+    "n": 28,
+    "valor": 924281331.35,
+    "share": 1.15
    },
    {
-    "nome": "RN",
-    "n": 8,
-    "valor": 832800000.0,
-    "share": 1.07
+    "nome": "PA",
+    "n": 10,
+    "valor": 747257007.27,
+    "share": 0.93
    },
    {
     "nome": "TO",
+    "n": 8,
+    "valor": 745709051.76,
+    "share": 0.93
+   },
+   {
+    "nome": "RN",
     "n": 4,
-    "valor": 716002063.0,
-    "share": 0.92
+    "valor": 632900000.0,
+    "share": 0.79
    },
    {
     "nome": "PI",
     "n": 10,
-    "valor": 491628557.99,
-    "share": 0.63
+    "valor": 491628558.01,
+    "share": 0.61
    },
    {
     "nome": "AC",
     "n": 5,
     "valor": 409000000.0,
-    "share": 0.53
+    "share": 0.51
    },
    {
     "nome": "AM",
-    "n": 7,
-    "valor": 344020346.98,
-    "share": 0.44
-   },
-   {
-    "nome": "PB",
-    "n": 3,
-    "valor": 301000000.0,
-    "share": 0.39
+    "n": 6,
+    "valor": 283423239.98,
+    "share": 0.35
    },
    {
     "nome": "PE",
     "n": 6,
     "valor": 182644147.12,
-    "share": 0.24
+    "share": 0.23
+   },
+   {
+    "nome": "PB",
+    "n": 1,
+    "valor": 151000000.0,
+    "share": 0.19
    },
    {
     "nome": "RR",
     "n": 2,
     "valor": 140000000.0,
-    "share": 0.18
-   },
-   {
-    "nome": "AP",
-    "n": 3,
-    "valor": 124846131.28999999,
-    "share": 0.16
+    "share": 0.17
    },
    {
     "nome": "MA",
     "n": 3,
     "valor": 116327689.0,
-    "share": 0.15
-   },
-   {
-    "nome": "DF",
-    "n": 3,
-    "valor": 107200922.8,
     "share": 0.14
    },
    {
+    "nome": "AP",
+    "n": 2,
+    "valor": 102499800.0,
+    "share": 0.13
+   },
+   {
+    "nome": "DF",
+    "n": 1,
+    "valor": 89890922.8,
+    "share": 0.11
+   },
+   {
     "nome": "AL",
-    "n": 6,
-    "valor": 68175884.1,
-    "share": 0.09
+    "n": 4,
+    "valor": 60788988.72,
+    "share": 0.08
    }
   ],
   "top_clientes": [
@@ -8911,7 +8917,7 @@
     "uf": "PR",
     "n": 16,
     "valor": 9200000000.0,
-    "share": 11.86,
+    "share": 11.43,
     "setor": "ATV. AUX. TRANSPORTES",
     "natureza": "PRIVADA"
    },
@@ -8921,7 +8927,7 @@
     "uf": "SP",
     "n": 2,
     "valor": 5600000000.0,
-    "share": 7.22,
+    "share": 6.96,
     "setor": "OUTROS TRANSPORTES",
     "natureza": "ADMINISTRAÇÃO PÚBLICA DIRETA - GOVERNO ESTADUAL"
    },
@@ -8931,7 +8937,7 @@
     "uf": "IE",
     "n": 3,
     "valor": 4640000000.0,
-    "share": 5.98,
+    "share": 5.76,
     "setor": "ATV. AUX. TRANSPORTES",
     "natureza": "PRIVADA"
    },
@@ -8941,8 +8947,18 @@
     "uf": "IE",
     "n": 2,
     "valor": 2761000000.0,
-    "share": 3.56,
+    "share": 3.43,
     "setor": "ENERGIA ELÉTRICA",
+    "natureza": "PRIVADA"
+   },
+   {
+    "cliente": "CONCESSIONARIA DA RODOVIA BR 262 MG S.A.",
+    "cnpj": "58.492.120/0001-33",
+    "uf": "MG",
+    "n": 11,
+    "valor": 2740000000.0,
+    "share": 3.4,
+    "setor": "ATV. AUX. TRANSPORTES",
     "natureza": "PRIVADA"
    },
    {
@@ -8951,7 +8967,7 @@
     "uf": "SC",
     "n": 52,
     "valor": 2535030748.0,
-    "share": 3.27,
+    "share": 3.15,
     "setor": "OUTROS TRANSPORTES",
     "natureza": "PRIVADA"
    },
@@ -8959,9 +8975,9 @@
     "cliente": "BRAM OFFSHORE TRANSPORTES MARITIMOS LTDA",
     "cnpj": "07.864.634/0001-31",
     "uf": "SC",
-    "n": 64,
-    "valor": 2303470470.0,
-    "share": 2.97,
+    "n": 44,
+    "valor": 2117401470.0,
+    "share": 2.63,
     "setor": "OUTROS TRANSPORTES",
     "natureza": "PRIVADA"
    },
@@ -8971,7 +8987,7 @@
     "uf": "RS",
     "n": 3,
     "valor": 2015000000.0,
-    "share": 2.6,
+    "share": 2.5,
     "setor": "SERV. UTILIDADE PÚBLICA",
     "natureza": "PRIVADA"
    },
@@ -8981,7 +8997,7 @@
     "uf": "MT",
     "n": 4,
     "valor": 2000000000.0,
-    "share": 2.58,
+    "share": 2.48,
     "setor": "TRANSPORTE FERROVIÁRIO",
     "natureza": "PRIVADA"
    },
@@ -8991,8 +9007,18 @@
     "uf": "RS",
     "n": 2,
     "valor": 1900000000.0,
-    "share": 2.45,
+    "share": 2.36,
     "setor": "ENERGIA ELÉTRICA",
+    "natureza": "PRIVADA"
+   },
+   {
+    "cliente": "SEM NOME",
+    "cnpj": "00.000.000/0000-00",
+    "uf": "SP",
+    "n": 5,
+    "valor": 1672851168.0,
+    "share": 2.08,
+    "setor": "SEM SETOR",
     "natureza": "PRIVADA"
    },
    {
@@ -9001,7 +9027,7 @@
     "uf": "ES",
     "n": 3,
     "valor": 1240000000.0,
-    "share": 1.6,
+    "share": 1.54,
     "setor": "CONSTRUÇÃO",
     "natureza": "ADMINISTRAÇÃO PÚBLICA DIRETA - GOVERNO ESTADUAL"
    },
@@ -9011,7 +9037,7 @@
     "uf": "MS",
     "n": 2,
     "valor": 1050000000.0,
-    "share": 1.35,
+    "share": 1.3,
     "setor": "CONSTRUÇÃO",
     "natureza": "PRIVADA"
    },
@@ -9021,7 +9047,7 @@
     "uf": "MT",
     "n": 3,
     "valor": 1000000000.0,
-    "share": 1.29,
+    "share": 1.24,
     "setor": "QUÍMICA E PETROQUÍMICA",
     "natureza": "PRIVADA"
    },
@@ -9031,47 +9057,27 @@
     "uf": "BA",
     "n": 2,
     "valor": 950000000.0,
-    "share": 1.22,
+    "share": 1.18,
     "setor": "QUÍMICA E PETROQUÍMICA",
-    "natureza": "PRIVADA"
-   },
-   {
-    "cliente": "ELETROPAULO METROPOLITANA ELETRICIDADE DE SAO PAULO S.A",
-    "cnpj": "61.695.227/0001-93",
-    "uf": "SP",
-    "n": 4,
-    "valor": 931052168.0,
-    "share": 1.2,
-    "setor": "ENERGIA ELÉTRICA",
-    "natureza": "PRIVADA"
-   },
-   {
-    "cliente": "GRANDE SERTAO III TRANSMISSORA DE ENERGIA S/A.",
-    "cnpj": "48.400.777/0001-70",
-    "uf": "BA",
-    "n": 3,
-    "valor": 893000000.0,
-    "share": 1.15,
-    "setor": "ENERGIA ELÉTRICA",
     "natureza": "PRIVADA"
    }
   ],
   "top_municipios": [
+   {
+    "cod": "3550308",
+    "nome": "SAO PAULO",
+    "uf": "SP",
+    "n": 55,
+    "valor": 3138839211.63,
+    "share": 3.9
+   },
    {
     "cod": "4208203",
     "nome": "ITAJAI",
     "uf": "SC",
     "n": 62,
     "valor": 2876783294.58,
-    "share": 3.71
-   },
-   {
-    "cod": "3550308",
-    "nome": "SAO PAULO",
-    "uf": "SP",
-    "n": 47,
-    "valor": 2776024049.49,
-    "share": 3.58
+    "share": 3.57
    },
    {
     "cod": "4317103",
@@ -9079,15 +9085,15 @@
     "uf": "RS",
     "n": 2,
     "valor": 1900000000.0,
-    "share": 2.45
+    "share": 2.36
    },
    {
     "cod": "4106902",
     "nome": "CURITIBA",
     "uf": "PR",
     "n": 29,
-    "valor": 1101625875.98,
-    "share": 1.42
+    "valor": 1071764361.31,
+    "share": 1.33
    },
    {
     "cod": "2927408",
@@ -9095,7 +9101,7 @@
     "uf": "BA",
     "n": 8,
     "valor": 1030398163.0,
-    "share": 1.33
+    "share": 1.28
    },
    {
     "cod": "5108006",
@@ -9103,7 +9109,7 @@
     "uf": "MT",
     "n": 3,
     "valor": 1000000000.0,
-    "share": 1.29
+    "share": 1.24
    },
    {
     "cod": "2919553",
@@ -9111,7 +9117,15 @@
     "uf": "BA",
     "n": 2,
     "valor": 950000000.0,
-    "share": 1.22
+    "share": 1.18
+   },
+   {
+    "cod": "3303302",
+    "nome": "NITEROI",
+    "uf": "RJ",
+    "n": 34,
+    "valor": 887797000.0,
+    "share": 1.1
    },
    {
     "cod": "3549904",
@@ -9119,7 +9133,7 @@
     "uf": "SP",
     "n": 1,
     "valor": 879403366.08,
-    "share": 1.13
+    "share": 1.09
    },
    {
     "cod": "2304400",
@@ -9127,7 +9141,7 @@
     "uf": "CE",
     "n": 6,
     "valor": 788461141.91,
-    "share": 1.02
+    "share": 0.98
    },
    {
     "cod": "3306305",
@@ -9135,7 +9149,7 @@
     "uf": "RJ",
     "n": 1,
     "valor": 625822000.0,
-    "share": 0.81
+    "share": 0.78
    },
    {
     "cod": "2402105",
@@ -9143,15 +9157,15 @@
     "uf": "RN",
     "n": 1,
     "valor": 600000000.0,
-    "share": 0.77
+    "share": 0.75
    },
    {
     "cod": "3536505",
     "nome": "PAULINIA",
     "uf": "SP",
-    "n": 5,
-    "valor": 560093353.08,
-    "share": 0.72
+    "n": 6,
+    "valor": 589543353.08,
+    "share": 0.73
    },
    {
     "cod": "3509007",
@@ -9159,7 +9173,7 @@
     "uf": "SP",
     "n": 2,
     "valor": 559446000.0,
-    "share": 0.72
+    "share": 0.69
    },
    {
     "cod": "2929206",
@@ -9167,7 +9181,7 @@
     "uf": "BA",
     "n": 2,
     "valor": 504260195.40000004,
-    "share": 0.65
+    "share": 0.63
    },
    {
     "cod": "5102637",
@@ -9175,7 +9189,7 @@
     "uf": "MT",
     "n": 2,
     "valor": 500000000.0,
-    "share": 0.64
+    "share": 0.62
    },
    {
     "cod": "3548906",
@@ -9183,7 +9197,7 @@
     "uf": "SP",
     "n": 2,
     "valor": 500000000.0,
-    "share": 0.64
+    "share": 0.62
    },
    {
     "cod": "3205200",
@@ -9191,23 +9205,7 @@
     "uf": "ES",
     "n": 1,
     "valor": 479853000.0,
-    "share": 0.62
-   },
-   {
-    "cod": "1501303",
-    "nome": "BARCARENA",
-    "uf": "PA",
-    "n": 2,
-    "valor": 435836755.0,
-    "share": 0.56
-   },
-   {
-    "cod": "3305000",
-    "nome": "SAO JOAO DA BARRA",
-    "uf": "RJ",
-    "n": 3,
-    "valor": 428213573.0,
-    "share": 0.55
+    "share": 0.6
    },
    {
     "cod": "3169604",
@@ -9215,7 +9213,15 @@
     "uf": "MG",
     "n": 3,
     "valor": 415500000.0,
-    "share": 0.54
+    "share": 0.52
+   },
+   {
+    "cod": "3526803",
+    "nome": "LENCOIS PAULISTA",
+    "uf": "SP",
+    "n": 2,
+    "valor": 400000000.0,
+    "share": 0.5
    }
   ],
   "anual": [
@@ -9230,28 +9236,28 @@
     "ano": "2016",
     "n": 556,
     "contratado": 24098162890.37,
-    "desembolsado": 19422671600.06,
+    "desembolsado": 19482963670.82,
     "n_publico": 43
    },
    {
     "ano": "2017",
     "n": 771,
     "contratado": 31461881473.38,
-    "desembolsado": 25134417781.63,
+    "desembolsado": 25186906256.98,
     "n_publico": 12
    },
    {
     "ano": "2018",
     "n": 603,
     "contratado": 51238290183.81,
-    "desembolsado": 40009193823.8,
+    "desembolsado": 40011693823.8,
     "n_publico": 39
    },
    {
     "ano": "2019",
     "n": 291,
     "contratado": 29480360152.42,
-    "desembolsado": 26905098786.28,
+    "desembolsado": 26990098786.28,
     "n_publico": 11
    },
    {
@@ -9265,12 +9271,12 @@
     "ano": "2021",
     "n": 611,
     "contratado": 34828932708.06,
-    "desembolsado": 29654637838.61,
+    "desembolsado": 29659637838.61,
     "n_publico": 20
    },
    {
     "ano": "2022",
-    "n": 549,
+    "n": 550,
     "contratado": 47232284662.82,
     "desembolsado": 26086910937.43,
     "n_publico": 19
@@ -9284,24 +9290,24 @@
    },
    {
     "ano": "2024",
-    "n": 978,
-    "contratado": 94472614027.5,
-    "desembolsado": 39673890575.24,
+    "n": 976,
+    "contratado": 93982349027.5,
+    "desembolsado": 39707359995.68,
     "n_publico": 58
    },
    {
     "ano": "2025",
-    "n": 1330,
-    "contratado": 70715796793.78,
+    "n": 1329,
+    "contratado": 70675796793.78,
     "desembolsado": 21126619808.31,
     "n_publico": 44
    },
    {
     "ano": "2026",
-    "n": 853,
-    "contratado": 40471345237.24,
+    "n": 943,
+    "contratado": 47864097904.73,
     "desembolsado": 3649117894.5,
-    "n_publico": 19
+    "n_publico": 27
    }
   ],
   "custo_anual": [
@@ -9415,39 +9421,39 @@
    },
    {
     "ano": "2024",
-    "total": 92957168919.72,
+    "total": 92466903919.72,
     "TJLP": 0.0,
-    "TLP": 64.34,
-    "SELIC": 7.27,
-    "TAXA FIXA": 12.6,
-    "US$ / CESTA": 6.84,
+    "TLP": 64.68,
+    "SELIC": 7.31,
+    "TAXA FIXA": 12.14,
+    "US$ / CESTA": 6.88,
     "IPCA": 0.0,
-    "TAXA REFERENCIAL (TR)": 8.95,
+    "TAXA REFERENCIAL (TR)": 9.0,
     "outros": 0.0
    },
    {
     "ano": "2025",
-    "total": 68098894617.26,
+    "total": 68058894617.26,
     "TJLP": 0.0,
-    "TLP": 52.65,
-    "SELIC": 6.32,
-    "TAXA FIXA": 15.45,
-    "US$ / CESTA": 13.24,
+    "TLP": 52.68,
+    "SELIC": 6.33,
+    "TAXA FIXA": 15.46,
+    "US$ / CESTA": 13.25,
     "IPCA": 3.9,
-    "TAXA REFERENCIAL (TR)": 7.77,
+    "TAXA REFERENCIAL (TR)": 7.71,
     "outros": 0.67
    },
    {
     "ano": "2026",
-    "total": 39519966551.2,
+    "total": 46666266641.770004,
     "TJLP": 0.0,
-    "TLP": 46.83,
-    "SELIC": 6.32,
-    "TAXA FIXA": 24.77,
-    "US$ / CESTA": 8.31,
-    "IPCA": 0.0,
-    "TAXA REFERENCIAL (TR)": 13.1,
-    "outros": 0.67
+    "TLP": 46.75,
+    "SELIC": 6.47,
+    "TAXA FIXA": 23.03,
+    "US$ / CESTA": 7.55,
+    "IPCA": 3.4,
+    "TAXA REFERENCIAL (TR)": 12.24,
+    "outros": 0.57
    }
   ],
   "nota": "Contratações diretas e indiretas NÃO automáticas, pela data da contratação; as operações indiretas automáticas (Finame, BNDES Automático, cartão), que respondem pela maior parte do número de operações, não estão nesta base. 'IE' e 'SEM MUNICÍPIO' marcam operações sem localização única (multi-UF, exportação). Valor contratado não é desembolso: a liberação segue o cronograma do projeto."

@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-14T01:20:01+00:00",
+ "gerado_em": "2026-12-15T06:56:44+00:00",
  "titulo": "Quem banca a folha dos servidores",
  "leiloes": [
   {
@@ -132,7 +132,7 @@
  "pncp": {
   "disponivel": true,
   "total_contratos_if": 332,
-  "total_editais": 1246,
+  "total_editais": 1247,
   "backfill_completo": false,
   "ranking": [
    {
@@ -1153,6 +1153,15 @@
   ],
   "editais_recentes": [
    {
+    "ente": "MUNICIPIO DE TELEMACO BORBA",
+    "municipio": "Telêmaco Borba",
+    "uf": "PR",
+    "modalidade": "Dispensa",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-14",
+    "url": "https://pncp.gov.br/compras/76170240000104/2026/343"
+   },
+   {
     "ente": "MUNICIPIO DE BIGUACU",
     "municipio": "Biguaçu",
     "uf": "SC",
@@ -1250,15 +1259,6 @@
     "situacao": "Divulgada no PNCP",
     "publicacao": "2026-12-08",
     "url": "https://pncp.gov.br/compras/82821190000172/2026/1292"
-   },
-   {
-    "ente": "MUNICIPIO DE VERA CRUZ",
-    "municipio": "Vera Cruz",
-    "uf": "SP",
-    "modalidade": "Pregão - Eletrônico",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-08",
-    "url": "https://pncp.gov.br/compras/72887078000180/2026/58"
    }
   ],
   "criterio_if": "Heurística declarada sobre a razão social do fornecedor (denominações do sistema financeiro + marcas bancárias); contratos de software/assessoria de folha ficam fora pelo objeto. Contagem por CNPJ-raiz do fornecedor, como registrado pelo próprio ente no PNCP.",

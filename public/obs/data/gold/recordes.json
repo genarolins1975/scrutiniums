@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-14T01:20:01+00:00",
+ "gerado_em": "2026-12-15T06:56:44+00:00",
  "titulo": "Recordes nas séries",
  "recordes": [
   {
@@ -86,6 +86,18 @@
    "meses": 176,
    "anos": 14.7,
    "rotulo": "máximo de toda a série (desde 2012-01)"
+  },
+  {
+   "serie": "amp_pib",
+   "nome": "Crédito ampliado total em relação ao PIB",
+   "unidade": "% do PIB",
+   "tipo": "maximo_historico",
+   "valor": 164.81,
+   "ref": "2026-10-01",
+   "desde": "2013-01-01",
+   "meses": 165,
+   "anos": 13.8,
+   "rotulo": "máximo de toda a série (desde 2013-01)"
   },
   {
    "serie": "spread_total",
