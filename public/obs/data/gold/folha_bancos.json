@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-15T06:56:44+00:00",
+ "gerado_em": "2026-12-16T20:19:30+00:00",
  "titulo": "Quem banca a folha dos servidores",
  "leiloes": [
   {
@@ -132,7 +132,7 @@
  "pncp": {
   "disponivel": true,
   "total_contratos_if": 332,
-  "total_editais": 1247,
+  "total_editais": 1253,
   "backfill_completo": false,
   "ranking": [
    {
@@ -1153,6 +1153,60 @@
   ],
   "editais_recentes": [
    {
+    "ente": "SERVICO AUTONOMO DE AGUA E ESGOTO",
+    "municipio": "Cruzeiro",
+    "uf": "SP",
+    "modalidade": "Pregão - Eletrônico",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-16",
+    "url": "https://pncp.gov.br/compras/48971139000109/2026/140"
+   },
+   {
+    "ente": "MUNICIPIO DE BARRA DO GUARITA",
+    "municipio": "Barra do Guarita",
+    "uf": "RS",
+    "modalidade": "Pregão - Eletrônico",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-15",
+    "url": "https://pncp.gov.br/compras/94726312000120/2026/152"
+   },
+   {
+    "ente": "MUNICIPIO DE JEQUIA DA PRAIA",
+    "municipio": "Jequiá da Praia",
+    "uf": "AL",
+    "modalidade": "Pregão - Eletrônico",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-15",
+    "url": "https://pncp.gov.br/compras/02917132000108/2026/50"
+   },
+   {
+    "ente": "MUNICIPIO DE ESPERANCA DO SUL",
+    "municipio": "Esperança do Sul",
+    "uf": "RS",
+    "modalidade": "Pregão - Eletrônico",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-15",
+    "url": "https://pncp.gov.br/compras/01613464000136/2026/162"
+   },
+   {
+    "ente": "DEFENSORIA PUBLICA DO ESTADO DE MATO GROSSO",
+    "municipio": "Cuiabá",
+    "uf": "MT",
+    "modalidade": "Pregão - Eletrônico",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-15",
+    "url": "https://pncp.gov.br/compras/02528193000183/2026/126"
+   },
+   {
+    "ente": "MUNICIPIO DE ESPERANCA DO SUL",
+    "municipio": "Esperança do Sul",
+    "uf": "RS",
+    "modalidade": "Pregão - Eletrônico",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-15",
+    "url": "https://pncp.gov.br/compras/01613464000136/2026/163"
+   },
+   {
     "ente": "MUNICIPIO DE TELEMACO BORBA",
     "municipio": "Telêmaco Borba",
     "uf": "PR",
@@ -1205,60 +1259,6 @@
     "situacao": "Divulgada no PNCP",
     "publicacao": "2026-12-10",
     "url": "https://pncp.gov.br/compras/03501574000131/2026/128"
-   },
-   {
-    "ente": "MUNICIPIO DE MORRO DO CHAPEU",
-    "municipio": "Morro do Chapéu",
-    "uf": "BA",
-    "modalidade": "Dispensa",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-10",
-    "url": "https://pncp.gov.br/compras/13717517000148/2026/125"
-   },
-   {
-    "ente": "MUNICIPIO DE FONTOURA XAVIER",
-    "municipio": "Fontoura Xavier",
-    "uf": "RS",
-    "modalidade": "Concorrência - Eletrônica",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-09",
-    "url": "https://pncp.gov.br/compras/87612768000102/2026/89"
-   },
-   {
-    "ente": "MUNICIPIO DE MONTE ALEGRE DE MINAS",
-    "municipio": "Monte Alegre de Minas",
-    "uf": "MG",
-    "modalidade": "Pregão - Eletrônico",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-09",
-    "url": "https://pncp.gov.br/compras/18431155000148/2026/117"
-   },
-   {
-    "ente": "MUNICIPIO DE MILAGRES DO MARANHAO",
-    "municipio": "Milagres do Maranhão",
-    "uf": "MA",
-    "modalidade": "Pregão - Eletrônico",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-08",
-    "url": "https://pncp.gov.br/compras/01612319000130/2026/27"
-   },
-   {
-    "ente": "MUNICIPIO DE SAO JOSE DOS AUSENTES",
-    "municipio": "São José dos Ausentes",
-    "uf": "RS",
-    "modalidade": "Pregão - Eletrônico",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-08",
-    "url": "https://pncp.gov.br/compras/92868850000124/2026/106"
-   },
-   {
-    "ente": "MUNICIPIO DE MARAVILHA",
-    "municipio": "Maravilha",
-    "uf": "SC",
-    "modalidade": "Dispensa",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-08",
-    "url": "https://pncp.gov.br/compras/82821190000172/2026/1292"
    }
   ],
   "criterio_if": "Heurística declarada sobre a razão social do fornecedor (denominações do sistema financeiro + marcas bancárias); contratos de software/assessoria de folha ficam fora pelo objeto. Contagem por CNPJ-raiz do fornecedor, como registrado pelo próprio ente no PNCP.",
