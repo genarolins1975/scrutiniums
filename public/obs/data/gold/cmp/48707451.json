@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -70,7 +71,8 @@
    "202509": 5554466.14,
    "202512": 6401158.65,
    "202603": 6998887.59,
-   "202606": 5934068.34
+   "202606": 5934068.34,
+   "202609": 5592847.25
   },
   "patrimonio_liquido": {
    "202212": 1068920.32,
@@ -87,7 +89,8 @@
    "202509": 3419002.78,
    "202512": 1223985.51,
    "202603": 1353297.87,
-   "202606": 2824915.68
+   "202606": 2824915.68,
+   "202609": 2503416.68
   },
   "carteira_credito": {
    "202212": 0.0,
@@ -104,14 +107,16 @@
    "202509": 289138.71,
    "202512": 223853.17,
    "202603": 230125.82,
-   "202606": 503790.95
+   "202606": 503790.95,
+   "202609": 689684.08
   },
   "carteira_pf": {
    "202503": 169490.51,
    "202506": 421828.34,
    "202509": 273223.8,
    "202512": 225743.44,
-   "202606": 537139.98
+   "202606": 537139.98,
+   "202609": 694165.64
   },
   "captacoes": {
    "202212": 0.0,
@@ -128,7 +133,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "lucro_liquido": {
    "202212": 90387.3,
@@ -145,28 +151,32 @@
    "202509": 1600936.45,
    "202512": 1782398.07,
    "202603": 129312.36,
-   "202606": -399069.83
+   "202606": -399069.83,
+   "202609": -181456.12
   },
   "indice_basileia": {
    "202503": 128.952740566904,
    "202506": 59.03974190724121,
    "202509": 61.5228152329712,
    "202512": 8.05586028663064,
-   "202606": 47.1862159694162
+   "202606": 47.1862159694162,
+   "202609": 38.2255652657774
   },
   "patrimonio_referencia": {
    "202503": 1856731.09,
    "202506": 1187320.92,
    "202509": 2550885.42,
    "202512": 356345.07,
-   "202606": 1957275.24
+   "202606": 1957275.24,
+   "202609": 1635776.24
   },
   "rwa": {
    "202503": 1260518.27,
    "202506": 1831718.06,
    "202509": 2120624.13,
    "202512": 2397807.77,
-   "202606": 2632115.08
+   "202606": 2632115.08,
+   "202609": 2768764.3
   },
   "provisao_credito": {
    "202503": 646.89,
@@ -174,7 +184,8 @@
    "202509": 1402.7,
    "202512": 1124.89,
    "202603": 1150.31,
-   "202606": 2531.61
+   "202606": 2531.61,
+   "202609": 3465.75
   },
   "roe_periodo": {
    "202212": 8.455943657240981,
@@ -191,7 +202,8 @@
    "202509": 46.82466066903871,
    "202512": 145.62248126613852,
    "202603": 9.555350885167654,
-   "202606": -14.126787317064274
+   "202606": -14.126787317064274,
+   "202609": -7.2483386984543055
   },
   "cart_ativo_pct": {
    "202212": 0.0,
@@ -208,67 +220,69 @@
    "202509": 5.20551755492383,
    "202512": 3.4970726744915157,
    "202603": 3.2880342345947007,
-   "202606": 8.489807011558618
+   "202606": 8.489807011558618,
+   "202609": 12.33153792998727
   },
   "atraso15_consignado_pf": {
    "202503": 0.0,
    "202506": 0.0,
    "202509": 0.0,
    "202512": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   }
  },
- "gerado_em": "2026-11-10T18:14:35+00:00",
+ "gerado_em": "2026-12-15T06:57:03+00:00",
  "semelhantes": {
   "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
   "lista": [
    {
-    "cod": "71590442",
-    "nome": "LASTRO RDV DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
-    "sr": "S4",
-    "ativo_brl": 5934621.85
-   },
-   {
-    "cod": "47215387",
-    "nome": "CATÁLISE DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA",
-    "sr": "S4",
-    "ativo_brl": 5932256.45
-   },
-   {
-    "cod": "04684647",
-    "nome": "ARC CORRETORA DE CAMBIO, ASSOCIADOS GOUVEIA, CAMPEDELLI S.A.",
-    "sr": "S4",
-    "ativo_brl": 5966562.86
-   },
-   {
-    "cod": "46026562",
-    "nome": "MONETARIE SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "cod": "49933388",
+    "nome": "BRCONDOS SOCIEDADE DE CRÉDITO DIRETO S.A.",
     "sr": "S5",
-    "ativo_brl": 6003151.13
+    "ativo_brl": 5572314.56
    },
    {
-    "cod": "56106523",
-    "nome": "VUE INSTITUIÇÃO DE PAGAMENTO S.A.",
+    "cod": "05740092",
+    "nome": "COOPERATIVA DE CRÉDITO DOS METALÚRGICOS DO ABC - CREDABC",
+    "sr": "S5",
+    "ativo_brl": 5529357.92
+   },
+   {
+    "cod": "57654096",
+    "nome": "APUSDIGITAL INSTITUICAO DE PAGAMENTO LTDA",
     "sr": null,
-    "ativo_brl": 6017369.14
+    "ativo_brl": 5698263.33
    },
    {
-    "cod": "59394633",
-    "nome": "SRM DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+    "cod": "56198117",
+    "nome": "SQUID SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 5404185.36
+   },
+   {
+    "cod": "47227569",
+    "nome": "GLOBAL INVESTMENT SERVICES DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
     "sr": "S4",
-    "ativo_brl": 5849873.75
+    "ativo_brl": 5814639.4
    },
    {
-    "cod": "44323831",
-    "nome": "ATUAL CORRETORA DE CÂMBIO LTDA.",
+    "cod": "57707777",
+    "nome": "GURU CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
     "sr": "S4",
-    "ativo_brl": 6020097.64
+    "ativo_brl": 5325967.83
    },
    {
-    "cod": "46505612",
-    "nome": "MONERY INSTITUICAO DE PAGAMENTO S.A.",
-    "sr": null,
-    "ativo_brl": 6034379.93
+    "cod": "65645137",
+    "nome": "DASCAM CORRETORA DE CÂMBIO LTDA.",
+    "sr": "S5",
+    "ativo_brl": 5875045.44
+   },
+   {
+    "cod": "55428859",
+    "nome": "FREEX CORRETORA DE CAMBIO S.A.",
+    "sr": "S5",
+    "ativo_brl": 5271268.69
    }
   ]
  }

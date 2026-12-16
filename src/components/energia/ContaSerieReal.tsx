@@ -8,9 +8,19 @@ import type { LinhaEvolucao } from "@/lib/energia/conta";
  * época (nominal) e em reais do último mês com IPCA publicado (real), as duas na mesma unidade (R$/MWh) e visíveis desde o início. A
  * série em reais é a que a gold publica (`mediana × IPCA do mês-base ÷ IPCA do mês`); o gráfico só a desenha, com a data-base na legenda.
  * Sem IPCA publicado, só a série em valores da época. As linhas são as mesmas da evolução que o histórico por distribuidora (Analisar)
- * usa: o conjunto de distribuidoras muda ao longo do tempo, e o texto da seção diz isso.
+ * usa: o conjunto de distribuidoras muda ao longo do tempo, e o texto da seção diz isso. Com a série das resoluções (2000 a 2010, só
+ * concessionárias), as linhas chegam já emendadas (`linhasSerieLonga`) e os marcos apontam as quebras que a nota da seção explica.
  */
-export function ContaSerieReal({ evolucao, ultimoIpca }: { evolucao: LinhaEvolucao[]; ultimoIpca: string | null }) {
+export function ContaSerieReal({
+  evolucao,
+  ultimoIpca,
+  marcos,
+}: {
+  evolucao: LinhaEvolucao[];
+  ultimoIpca: string | null;
+  /** Quebras da série (saída do PIS/COFINS da tarifa, emenda com os dados abertos), como linhas verticais rotuladas. */
+  marcos?: { x: string; rotulo: string }[];
+}) {
   const base = ultimoIpca ? mesAno(`${ultimoIpca}-01`) : null;
   return (
     <GraficoLinhas
@@ -28,6 +38,7 @@ export function ContaSerieReal({ evolucao, ultimoIpca }: { evolucao: LinhaEvoluc
       unidade="R$/MWh"
       casas={2}
       legendaInterativa
+      marcos={marcos?.length ? marcos : undefined}
       altura={300}
     />
   );

@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -62,7 +63,8 @@
    "202509": 3700939.96,
    "202512": 5594811.32,
    "202603": 5799023.76,
-   "202606": 9417805.87
+   "202606": 9417805.87,
+   "202609": 9216123.03
   },
   "patrimonio_liquido": {
    "202412": 3510717.24,
@@ -71,7 +73,8 @@
    "202509": 3255865.19,
    "202512": 5276143.94,
    "202603": 5439830.48,
-   "202606": 9065009.28
+   "202606": 9065009.28,
+   "202609": 9072929.09
   },
   "carteira_credito": {
    "202412": 2857.97,
@@ -80,14 +83,16 @@
    "202509": 532.7,
    "202512": 2003.8,
    "202603": 0.0,
-   "202606": 1700.17
+   "202606": 1700.17,
+   "202609": 1393.99
   },
   "carteira_pf": {
    "202503": 2108.6,
    "202506": 1064.41,
    "202509": 543.02,
    "202512": 2052.7,
-   "202606": 1830.7
+   "202606": 1830.7,
+   "202609": 1464.56
   },
   "captacoes": {
    "202412": 0.0,
@@ -96,7 +101,8 @@
    "202509": 263301.67,
    "202512": 200288.71,
    "202603": 221250.62,
-   "202606": 201464.57
+   "202606": 201464.57,
+   "202609": 14323.05
   },
   "lucro_liquido": {
    "202412": -141749.26,
@@ -105,7 +111,8 @@
    "202509": -339447.46,
    "202512": -319168.71,
    "202603": 163686.54,
-   "202606": 238865.34
+   "202606": 238865.34,
+   "202609": 7919.80999999994
   },
   "indice_basileia": {
    "202503": 1203.04898705743,
@@ -113,7 +120,8 @@
    "202509": 807.241802124877,
    "202512": 1340.71402356487,
    "202603": 1314.38970066258,
-   "202606": 331.708947426909
+   "202606": 331.708947426909,
+   "202609": 538.896351840379
   },
   "patrimonio_referencia": {
    "202503": 3096631.25,
@@ -121,7 +129,8 @@
    "202509": 3255861.68,
    "202512": 5276143.94,
    "202603": 5439830.48,
-   "202606": 5515009.28
+   "202606": 5515009.28,
+   "202609": 9072929.09
   },
   "rwa": {
    "202503": 228999.21,
@@ -129,14 +138,16 @@
    "202509": 168692.65,
    "202512": 158283.68,
    "202603": 98260.07,
-   "202606": 1346623.01
+   "202606": 1346623.01,
+   "202609": 1345252.46
   },
   "provisao_credito": {
    "202503": 40.06,
    "202506": 25.41,
    "202509": 10.32,
    "202512": 38.81,
-   "202606": 32.93
+   "202606": 32.93,
+   "202609": 27.0
   },
   "roe_periodo": {
    "202412": -4.03761540191713,
@@ -145,7 +156,8 @@
    "202509": -10.425722202582964,
    "202512": -6.049279807934884,
    "202603": 3.0090375169190935,
-   "202606": 2.635025873906221
+   "202606": 2.635025873906221,
+   "202609": 0.08729055326497587
   },
   "cart_ativo_pct": {
    "202412": 0.07971236976039067,
@@ -154,67 +166,69 @@
    "202509": 0.0143936406901343,
    "202512": 0.03581532754888327,
    "202603": 0.0,
-   "202606": 0.018052718684888332
+   "202606": 0.018052718684888332,
+   "202609": 0.015125557628325195
   },
   "atraso15_credito_pessoal_pf": {
    "202503": 0.0,
    "202506": 0.0,
    "202509": 0.0,
    "202512": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   }
  },
- "gerado_em": "2026-11-10T18:14:35+00:00",
+ "gerado_em": "2026-12-15T06:57:03+00:00",
  "semelhantes": {
   "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
   "lista": [
    {
-    "cod": "32982245",
-    "nome": "PAYFACE INSTITUICAO DE PAGAMENTO S.A.",
-    "sr": null,
-    "ativo_brl": 9443648.27
-   },
-   {
-    "cod": "42100982",
-    "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS SERVIDORES DA EMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS LTDA",
+    "cod": "10853017",
+    "nome": "GET MONEY CORRETORA DE CÂMBIO S.A.",
     "sr": "S5",
-    "ativo_brl": 9217176.06
+    "ativo_brl": 9197994.93
    },
    {
     "cod": "62280490",
     "nome": "TRADERS DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
     "sr": "S4",
-    "ativo_brl": 9209610.78
-   },
-   {
-    "cod": "60236532",
-    "nome": "BM4 SOCIEDADE DE CRÉDITO DIRETO S.A.",
-    "sr": "S5",
-    "ativo_brl": 9700943.0
-   },
-   {
-    "cod": "57030391",
-    "nome": "NDD INSTITUICAO DE PAGAMENTO LTDA",
-    "sr": null,
-    "ativo_brl": 9120931.08
+    "ativo_brl": 9159750.52
    },
    {
     "cod": "53899051",
     "nome": "UNICRED DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA",
     "sr": "S4",
-    "ativo_brl": 9060137.65
+    "ativo_brl": 9157823.42
    },
    {
-    "cod": "47133056",
-    "nome": "TRANSFERO INSTITUICAO DE PAGAMENTO LTDA.",
+    "cod": "56106523",
+    "nome": "VUE INSTITUIÇÃO DE PAGAMENTO S.A.",
     "sr": null,
-    "ativo_brl": 8963043.68
+    "ativo_brl": 9133087.45
    },
    {
-    "cod": "44683140",
-    "nome": "MAGNUM SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "cod": "32708748",
+    "nome": "WE PAY OUT INSTITUICAO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 9336163.23
+   },
+   {
+    "cod": "65505918",
+    "nome": "XTB BRASIL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+    "sr": "S4",
+    "ativo_brl": 9390694.38
+   },
+   {
+    "cod": "42100982",
+    "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS SERVIDORES DA EMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS LTDA",
     "sr": "S5",
-    "ativo_brl": 9918046.41
+    "ativo_brl": 9402512.86
+   },
+   {
+    "cod": "32982245",
+    "nome": "PAYFACE INSTITUICAO DE PAGAMENTO S.A.",
+    "sr": null,
+    "ativo_brl": 9451544.04
    }
   ]
  }

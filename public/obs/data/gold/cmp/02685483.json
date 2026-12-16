@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -62,7 +63,8 @@
    "202509": 112780151.54,
    "202512": 129585851.37,
    "202603": 115606536.23,
-   "202606": 109462724.81
+   "202606": 109462724.81,
+   "202609": 101311064.1
   },
   "patrimonio_liquido": {
    "202412": 18086164.97,
@@ -71,7 +73,8 @@
    "202509": 31507478.86,
    "202512": 26609029.1,
    "202603": 40572614.19,
-   "202606": 38392380.05
+   "202606": 38392380.05,
+   "202609": 37289168.28
   },
   "carteira_credito": {
    "202412": 0.0,
@@ -80,7 +83,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "captacoes": {
    "202412": 49792872.15,
@@ -89,7 +93,8 @@
    "202509": 46812377.63,
    "202512": 47143213.74,
    "202603": 45419248.48,
-   "202606": 39835029.04
+   "202606": 39835029.04,
+   "202609": 39269154.22
   },
   "lucro_liquido": {
    "202412": -11708927.49,
@@ -98,7 +103,8 @@
    "202509": -6617389.82,
    "202512": -11515737.18,
    "202603": -473395.309999997,
-   "202606": -2653955.68999999
+   "202606": -2653955.68999999,
+   "202609": -1101536.9
   },
   "indice_basileia": {
    "202503": 6.5780266867439,
@@ -106,7 +112,8 @@
    "202509": 15.5162369943905,
    "202512": 13.1958395542929,
    "202603": 13.111728299053798,
-   "202606": 19.3715653583841
+   "202606": 19.3715653583841,
+   "202609": 18.9478004392975
   },
   "indice_capital_principal": {
    "202503": 6.5780266867439,
@@ -114,7 +121,8 @@
    "202509": 15.5162369943905,
    "202512": 13.1958395542929,
    "202603": 13.111728299053798,
-   "202606": 19.3715653583841
+   "202606": 19.3715653583841,
+   "202609": 18.9478004392975
   },
   "indice_capital_nivel1": {
    "202503": 6.5780266867439,
@@ -122,7 +130,8 @@
    "202509": 15.5162369943905,
    "202512": 13.1958395542929,
    "202603": 13.111728299053798,
-   "202606": 19.3715653583841
+   "202606": 19.3715653583841,
+   "202609": 18.9478004392975
   },
   "patrimonio_referencia": {
    "202503": 13249163.85,
@@ -130,7 +139,8 @@
    "202509": 31447436.4,
    "202512": 26581240.97,
    "202603": 26117680.81,
-   "202606": 38375281.54
+   "202606": 38375281.54,
+   "202609": 37273924.81
   },
   "rwa": {
    "202503": 21705330.24,
@@ -138,7 +148,11 @@
    "202509": 19115709.03,
    "202512": 17879262.07,
    "202603": 18556803.84,
-   "202606": 17469044.58
+   "202606": 17469044.58,
+   "202609": 17577426.74
+  },
+  "razao_alavancagem": {
+   "202609": 36.8366488861468
   },
   "roe_periodo": {
    "202412": -64.73969196577555,
@@ -147,7 +161,8 @@
    "202509": -21.002600206140393,
    "202512": -43.27755491086294,
    "202603": -1.1667853290968753,
-   "202606": -6.912714675525803
+   "202606": -6.912714675525803,
+   "202609": -2.954039874873819
   },
   "cart_ativo_pct": {
    "202412": 0.0,
@@ -156,60 +171,61 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   }
  },
- "gerado_em": "2026-11-10T18:14:35+00:00",
+ "gerado_em": "2026-12-15T06:57:03+00:00",
  "semelhantes": {
   "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
   "lista": [
    {
-    "cod": "04230630",
-    "nome": "JBCRED S.A. SOCIEDADE DE CREDITO, FINANCIAMENTO E INVESTIMENTO",
+    "cod": "11414839",
+    "nome": "EAGLE INSTITUICAO DE PAGAMENTO LTDA.",
     "sr": "S5",
-    "ativo_brl": 109621572.56
+    "ativo_brl": 101212415.79
    },
    {
-    "cod": "40710595",
-    "nome": "NG CASH INSTITUIÇÃO DE PAGAMENTO LTDA.",
-    "sr": "S5",
-    "ativo_brl": 110323231.2
-   },
-   {
-    "cod": "19962468",
-    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DA ADVOCACIA E SERVENTUÁRIOS DO PODER JUDICIÁRIO NO ESTADO DO RIO GRANDE DO SUL - SICREDI COOABCRED RS",
+    "cod": "07652226",
+    "nome": "LECCA CRÉDITO, FINANCIAMENTO E INVESTIMENTO S/A",
     "sr": "S4",
-    "ativo_brl": 110618823.31
+    "ativo_brl": 101107306.53
    },
    {
-    "cod": "01374196",
-    "nome": "COOPERATIVA DE CRÉDITO DE SÃO FRANCISCO DE SALES LTDA. - SICOOB CREDISALES",
+    "cod": "49686505",
+    "nome": "WASU - WALLET SUPPORT INSTITUIÇÃO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 100722479.96
+   },
+   {
+    "cod": "07669921",
+    "nome": "COOPERATIVA DE CRÉDITO MÚTUO - SICOOB CREDIACISC",
     "sr": "S5",
-    "ativo_brl": 108214101.74
+    "ativo_brl": 100592932.31
+   },
+   {
+    "cod": "71336432",
+    "nome": "SICOOB CREDIMED - COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DA CIDADE DE UBERABA LTDA.",
+    "sr": "S5",
+    "ativo_brl": 102371858.33
+   },
+   {
+    "cod": "44815065",
+    "nome": "PAY2ALL INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 99931820.66
    },
    {
     "cod": "20308187",
     "nome": "PROVER PROMOCAO DE VENDAS INSTITUICAO DE PAGAMENTO LTDA",
     "sr": "S5",
-    "ativo_brl": 110960335.28
+    "ativo_brl": 102715054.19
    },
    {
-    "cod": "44401800",
-    "nome": "COOPERATIVA DE CRÉDITO COGEM",
+    "cod": "18188384",
+    "nome": "CREFAZ SOCIEDADE DE CRÉDITO AO MICROEMPREENDEDOR E A EMPRESA DE PEQUENO PORTE S.A.",
     "sr": "S5",
-    "ativo_brl": 107864549.43
-   },
-   {
-    "cod": "51489318",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS MAGISTRADOS DE SÃO PAULO - MAGISCRED",
-    "sr": "S5",
-    "ativo_brl": 111364833.47
-   },
-   {
-    "cod": "62448932",
-    "nome": "MULTIPLIKE FINANCEIRA S.A. SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
-    "sr": "S4",
-    "ativo_brl": 107172960.1
+    "ativo_brl": 99866811.49
    }
   ]
  }

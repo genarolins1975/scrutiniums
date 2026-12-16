@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -62,7 +63,8 @@
    "202509": 9799039.32,
    "202512": 12157619.27,
    "202603": 12064965.39,
-   "202606": 11642251.84
+   "202606": 11642251.84,
+   "202609": 14219053.86
   },
   "patrimonio_liquido": {
    "202412": 2382609.49,
@@ -71,7 +73,8 @@
    "202509": 5978311.09,
    "202512": 5473942.03,
    "202603": 5266377.77,
-   "202606": 7886466.39
+   "202606": 7886466.39,
+   "202609": 9138084.08
   },
   "carteira_credito": {
    "202412": 0.0,
@@ -80,7 +83,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "captacoes": {
    "202412": 1990769.45,
@@ -89,7 +93,8 @@
    "202509": 1184631.5,
    "202512": 1439672.36,
    "202603": 598146.12,
-   "202606": 1351452.66
+   "202606": 1351452.66,
+   "202609": 2412647.4
   },
   "lucro_liquido": {
    "202412": -1025380.96,
@@ -98,7 +103,8 @@
    "202509": 452809.73,
    "202512": -51559.3299999999,
    "202603": -207564.26,
-   "202606": 2399266.69
+   "202606": 2399266.69,
+   "202609": 1256934.67
   },
   "indice_basileia": {
    "202503": 5.785985669593971,
@@ -106,7 +112,8 @@
    "202509": 60.2180302875701,
    "202512": 65.1789459163527,
    "202603": 63.29252724388,
-   "202606": 34.1439700406599
+   "202606": 34.1439700406599,
+   "202609": 37.7569736130107
   },
   "patrimonio_referencia": {
    "202503": 2783593.72,
@@ -114,7 +121,8 @@
    "202509": 3978311.09,
    "202512": 5473942.03,
    "202603": 5266377.77,
-   "202606": 9297411.8
+   "202606": 9297411.8,
+   "202609": 10623459.75
   },
   "rwa": {
    "202503": 48012429.66,
@@ -122,7 +130,8 @@
    "202509": 6604043.49,
    "202512": 8395329.18,
    "202603": 8319448.27,
-   "202606": 26518935.02
+   "202606": 26518935.02,
+   "202609": 27427230.17
   },
   "roe_periodo": {
    "202412": -43.036047841813975,
@@ -131,7 +140,8 @@
    "202509": 7.574208220067718,
    "202512": -0.9419049328149333,
    "202603": -3.9413097401100416,
-   "202606": 30.422581817406314
+   "202606": 30.422581817406314,
+   "202609": 13.75490375220973
   },
   "cart_ativo_pct": {
    "202412": 0.0,
@@ -140,60 +150,61 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   }
  },
- "gerado_em": "2026-11-10T18:14:35+00:00",
+ "gerado_em": "2026-12-15T06:57:03+00:00",
  "semelhantes": {
   "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
   "lista": [
    {
-    "cod": "33735192",
-    "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO JOHN F. KENNEDY LTDA",
-    "sr": "S5",
-    "ativo_brl": 11718330.92
-   },
-   {
-    "cod": "37763847",
-    "nome": "GERU SOCIEDADE DE CRÉDITO DIRETO S.A.",
-    "sr": "S5",
-    "ativo_brl": 11538652.33
-   },
-   {
-    "cod": "02475222",
-    "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS SERVIDORES ESTATUTARIOS DA ADMINISTRAÇÃO DIRETA DO ESTADO DO ESPIRITO SANTO - COOPSERVIDOR ES",
-    "sr": "S5",
-    "ativo_brl": 11776035.78
-   },
-   {
-    "cod": "04608925",
-    "nome": "CREDJUST - COOPERATIVA DE CRÉDITO MÚTUO DOS INTEGRANTES DA JUSTIÇA DO TRABALHO DA 13ª REGIÃO LTDA.",
-    "sr": "S5",
-    "ativo_brl": 11500688.11
-   },
-   {
-    "cod": "26758433",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS PETROLEIROS NO ESTADO DE MINAS GERAIS LTDA. - COPETRO",
-    "sr": "S5",
-    "ativo_brl": 11788002.61
-   },
-   {
-    "cod": "17312661",
-    "nome": "AMARIL FRANKLIN CORRETORA DE TÍTULOS E VALORES LTDA",
+    "cod": "72600026",
+    "nome": "RIO BRAVO INVESTIMENTOS - DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
     "sr": "S4",
-    "ativo_brl": 11443143.87
+    "ativo_brl": 14247023.21
    },
    {
-    "cod": "59396084",
-    "nome": "BFC SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "cod": "44478623",
+    "nome": "ATICCA - SOCIEDADE DE CRÉDITO DIRETO S.A.",
     "sr": "S5",
-    "ativo_brl": 11851039.84
+    "ativo_brl": 14182131.11
    },
    {
-    "cod": "48584954",
-    "nome": "DGBK CREDIT S.A. - SOCIEDADE DE CRÉDITO DIRETO.",
+    "cod": "44459799",
+    "nome": "KLAVI INSTITUIÇÃO DE PAGAMENTOS E GESTÃO DE DADOS LTDA.",
+    "sr": null,
+    "ativo_brl": 14279328.25
+   },
+   {
+    "cod": "06132348",
+    "nome": "LABOR SOCIEDADE CORRETORA DE CÂMBIO LTDA.",
     "sr": "S5",
-    "ativo_brl": 11427164.31
+    "ativo_brl": 14296271.47
+   },
+   {
+    "cod": "27302181",
+    "nome": "COOPERATIVA DE CRÉDITO DOS SERVIDORES DA UNIVERSIDADE FEDERAL DO ESPIRITO SANTO",
+    "sr": "S5",
+    "ativo_brl": 14373446.94
+   },
+   {
+    "cod": "73302408",
+    "nome": "EXIM CORRETORA DE CAMBIO LTDA",
+    "sr": "S4",
+    "ativo_brl": 14376615.48
+   },
+   {
+    "cod": "34978626",
+    "nome": "INTEGRAL ACCESS DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+    "sr": "S4",
+    "ativo_brl": 14384373.06
+   },
+   {
+    "cod": "34878543",
+    "nome": "CLARO PAY S.A. - INSTITUIÇÃO DE PAGAMENTO",
+    "sr": null,
+    "ativo_brl": 13962922.53
    }
   ]
  }

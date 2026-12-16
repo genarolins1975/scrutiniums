@@ -51,90 +51,98 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
   "ativo_total": {
    "202603": 1819276.36,
-   "202606": 5849873.75
+   "202606": 5849873.75,
+   "202609": 6750531.1
   },
   "patrimonio_liquido": {
    "202603": 1442430.46,
-   "202606": 5652115.05
+   "202606": 5652115.05,
+   "202609": 5736553.32
   },
   "carteira_credito": {
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "captacoes": {
    "202603": 222739.23,
-   "202606": 149243.86
+   "202606": 149243.86,
+   "202609": 955000.0
   },
   "lucro_liquido": {
    "202603": -21168.56,
-   "202606": -107451.97
+   "202606": -107451.97,
+   "202609": 84438.27
   },
   "roe_periodo": {
    "202603": -1.467561909362341,
-   "202606": -1.9010931138070164
+   "202606": -1.9010931138070164,
+   "202609": 1.4719338475529067
   },
   "cart_ativo_pct": {
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   }
  },
- "gerado_em": "2026-11-10T18:14:36+00:00",
+ "gerado_em": "2026-12-15T06:57:04+00:00",
  "semelhantes": {
   "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
   "lista": [
    {
-    "cod": "01504952",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS FUNCIONÁRIOS DAS EMPRESAS MELHORAMENTOS DE SÃO PAULO - COOPERMEL",
+    "cod": "40112555",
+    "nome": "GIRO - SOCIEDADE DE CRÉDITO DIRETO S/A",
     "sr": "S5",
-    "ativo_brl": 5869558.36
+    "ativo_brl": 6750981.72
    },
    {
-    "cod": "30304919",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DA CNC, SESC E SENAC ADMINISTRAÇÕES NACIONAIS LTDA.",
-    "sr": "S5",
-    "ativo_brl": 5894706.0
-   },
-   {
-    "cod": "01819799",
-    "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS SERVIDORES MUNICIPAIS DO SUL FLUMINENSE LTDA.",
-    "sr": "S5",
-    "ativo_brl": 5924930.7
-   },
-   {
-    "cod": "30586895",
-    "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS EMPREGADOS DOS LABORATORIOS B.BRAUN LTDA",
-    "sr": "S5",
-    "ativo_brl": 5775022.0
-   },
-   {
-    "cod": "53932869",
-    "nome": "COOPERATIVA DE CRÉDITO MÚTUO DOS FUNCIONÁRIOS DAS EMPRESAS FERROVIÁRIAS NO ESTADO DE SÃO PAULO",
-    "sr": "S5",
-    "ativo_brl": 5926420.6
-   },
-   {
-    "cod": "47215387",
-    "nome": "CATÁLISE DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA",
+    "cod": "06373777",
+    "nome": "BOA VIAGEM SOCIEDADE CORRETORA DE CÂMBIO LTDA.",
     "sr": "S4",
-    "ativo_brl": 5932256.45
+    "ativo_brl": 6753369.84
    },
    {
-    "cod": "48707451",
-    "nome": "PERCAPITAL SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "cod": "00913314",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DA MAGNESITA REFRATÁRIOS S.A. LTDA. - CECREM",
     "sr": "S5",
-    "ativo_brl": 5934068.34
+    "ativo_brl": 6741889.37
    },
    {
-    "cod": "71590442",
-    "nome": "LASTRO RDV DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
-    "sr": "S4",
-    "ativo_brl": 5934621.85
+    "cod": "47133056",
+    "nome": "TRANSFERO INSTITUICAO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 6762609.04
+   },
+   {
+    "cod": "19495266",
+    "nome": "COOPERATIVA DE CRÉDITO DOS EMPREGADOS DA COMPANHIA INDUSTRIAL CATAGUASES E DA BAUMINAS LTDA. - COOPECIC",
+    "sr": "S5",
+    "ativo_brl": 6718606.17
+   },
+   {
+    "cod": "49889190",
+    "nome": "PALMA SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 6681098.09
+   },
+   {
+    "cod": "45716916",
+    "nome": "FIDEM SOCIEDADE DE CRÉDITO DIRETO S/A",
+    "sr": "S5",
+    "ativo_brl": 6654531.31
+   },
+   {
+    "cod": "62198637",
+    "nome": "FIRST SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 6856749.34
    }
   ]
  }

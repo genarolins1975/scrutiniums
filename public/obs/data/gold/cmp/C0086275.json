@@ -51,84 +51,128 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
   "ativo_total": {
    "202603": 61108032.86,
-   "202606": 123609159.79
+   "202606": 123609159.79,
+   "202609": 279338907.76
   },
   "patrimonio_liquido": {
    "202603": 53584438.66,
-   "202606": 110786759.83
+   "202606": 110786759.83,
+   "202609": 171965220.85
   },
   "carteira_credito": {
    "202603": 23543861.2,
-   "202606": 20025066.3
+   "202606": 20025066.3,
+   "202609": 26088107.86
+  },
+  "carteira_pf": {
+   "202609": 27753545.72
+  },
+  "carteira_pj": {
+   "202609": 1002901.53
   },
   "captacoes": {
    "202603": 0.0,
-   "202606": 85588.94
+   "202606": 85588.94,
+   "202609": 3071988.12
   },
   "lucro_liquido": {
    "202603": -197866.94,
-   "202606": 6504454.23
+   "202606": 6504454.23,
+   "202609": 8678461.02
+  },
+  "indice_basileia": {
+   "202609": 28.941251122629602
+  },
+  "indice_capital_principal": {
+   "202609": 28.941251122629602
+  },
+  "indice_capital_nivel1": {
+   "202609": 28.941251122629602
+  },
+  "patrimonio_referencia": {
+   "202609": 634225094.7
+  },
+  "rwa": {
+   "202609": 1742823445.26
+  },
+  "razao_alavancagem": {
+   "202609": 10.6508932118884
+  },
+  "provisao_credito": {
+   "202609": 2669204.84
   },
   "roe_periodo": {
    "202603": -0.36926194422879116,
-   "202606": 5.871147635313959
+   "202606": 5.871147635313959,
+   "202609": 5.046637324165656
+  },
+  "npl_pct": {
+   "202609": 0.13578662781439388
+  },
+  "ativos_problematicos_pct": {
+   "202609": 4.17107123690323
+  },
+  "cobertura_pct": {
+   "202609": 6835.805089249196
   },
   "cart_ativo_pct": {
    "202603": 38.52825904892007,
-   "202606": 16.200309373529155
+   "202606": 16.200309373529155,
+   "202609": 9.339231712903437
+  },
+  "atraso15_credito_pessoal_pf": {
+   "202609": 0.38203316819296845
+  },
+  "atraso15_capital_de_giro_pj": {
+   "202609": 0.45211816557902745
   }
  },
- "gerado_em": "2026-11-10T18:14:36+00:00",
+ "gerado_em": "2026-12-15T06:57:04+00:00",
  "semelhantes": {
   "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
   "lista": [
    {
-    "cod": "C0052027",
-    "nome": "TULLETT PREBON BRASIL",
+    "cod": "C0052560",
+    "nome": "BRL TRUST",
     "sr": "S4",
-    "ativo_brl": 220941039.4
-   },
-   {
-    "cod": "C0051688",
-    "nome": "FINAXIS",
-    "sr": "S4",
-    "ativo_brl": 65132121.08
+    "ativo_brl": 279927209.88
    },
    {
     "cod": "C0051767",
     "nome": "WESTERN UNION",
     "sr": "S4",
-    "ativo_brl": 254945916.7
-   },
-   {
-    "cod": "C0052089",
-    "nome": "CODEPE",
-    "sr": "S4",
-    "ativo_brl": 58227368.73
+    "ativo_brl": 253406193.15
    },
    {
     "cod": "C0051341",
     "nome": "PLANNER",
     "sr": "S4",
-    "ativo_brl": 307149875.22
+    "ativo_brl": 222564797.16
    },
    {
-    "cod": "C0052560",
-    "nome": "BRL TRUST",
+    "cod": "C0052027",
+    "nome": "TULLETT PREBON BRASIL",
     "sr": "S4",
-    "ativo_brl": 313564360.78
+    "ativo_brl": 214603747.91
    },
    {
     "cod": "C0052041",
     "nome": "INTL FCSTONE",
     "sr": "S4",
-    "ativo_brl": 345614215.38
+    "ativo_brl": 432813030.32
+   },
+   {
+    "cod": "C0051688",
+    "nome": "FINAXIS",
+    "sr": "S4",
+    "ativo_brl": 94856710.77
    }
   ]
  }

@@ -1095,6 +1095,16 @@
    "colunas": "dataset; serie; ref; valor_anterior; valor_novo; diferenca (na unidade da série; em p.p. quando a série é percentual); diferenca_relativa_pct; unidade (unidade da série: % ou % da MLT, MWmês para a EAR, MWmed para ENA, carga, balanço e intercâmbio, R$/MWh para PLD e CMO); material (1 quando |diferença| ≥ 1% do valor anterior e ≥ o piso da unidade: 0,1 p.p., 10 MWmed ou MWmês, R$ 0,01/MWh); usada_na_pagina (1 quando a série entra em algum número da Visão geral; só essas contam na regra revisao_material e na qualidade das frases); capturado_anterior; capturado_novo (UTC); dia_captura (Brasília)",
    "modulo": "visao",
    "gold": "sintese.json"
+  },
+  "/energia/series/conta_b1_resolucoes_mensal.csv": {
+   "colunas": "mes; n (distribuidoras com tarifa no dia 1º); n_concessionarias; mediana e mediana_concessionarias (R$/MWh, sem RTE); p25; p75; com_pis_cofins_embutidos; com_prorrogacao_presumida (quantas distribuidoras estão em cada condição no mês). Mediana mensal da tarifa B1 residencial de 1998 a 2010 lida das resoluções da ANEEL; o gráfico usa só concessionárias, do primeiro mês com 80% de cobertura até a emenda com os dados abertos.",
+   "modulo": "conta",
+   "gold": "conta.json"
+  },
+  "/energia/series/conta_b1_resolucoes_linha_do_tempo.csv": {
+   "colunas": "chave (distribuidora, nome da época); tipo (concessionaria, permissionaria); inicio; ate_exclusivo (início da tarifa seguinte); fim_declarado; valor_sem_rte_rs_mwh; total_publicado_rs_mwh; rte_pct; pis_cofins_embutidos; ato; anexo; arquivo (PDF do CEDOC); pagina_pdf; linha_na_pagina (texto do pdftotext -layout); teto_sem_sucessora. Uma linha por tarifa B1 em vigor lida das resoluções de 1998 a 2010.",
+   "modulo": "conta",
+   "gold": "conta.json"
   }
  }
 }

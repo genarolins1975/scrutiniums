@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -101,7 +102,8 @@
    "202509": 13127965.02,
    "202512": 24590829.12,
    "202603": 16107405.13,
-   "202606": 16963297.31
+   "202606": 16963297.31,
+   "202609": 13586336.89
   },
   "patrimonio_liquido": {
    "201503": 1096565.32,
@@ -149,7 +151,8 @@
    "202509": 4080212.34,
    "202512": 4185501.83,
    "202603": 4524216.93,
-   "202606": 5036367.07
+   "202606": 5036367.07,
+   "202609": 5392163.52
   },
   "carteira_credito": {
    "201503": 0.0,
@@ -197,7 +200,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "captacoes": {
    "201503": 0.0,
@@ -245,7 +249,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "lucro_liquido": {
    "201503": -113928.349999999,
@@ -293,7 +298,8 @@
    "202509": 99041.2299999993,
    "202512": 514330.719999997,
    "202603": 338715.1,
-   "202606": 850865.240000001
+   "202606": 850865.240000001,
+   "202609": 92296.4499999977
   },
   "indice_basileia": {
    "202503": 12.165185623314601,
@@ -301,7 +307,8 @@
    "202509": 11.8080758664202,
    "202512": 11.9619047032336,
    "202603": 11.3675772599229,
-   "202606": 12.790505664285101
+   "202606": 12.790505664285101,
+   "202609": 12.400344802579099
   },
   "indice_capital_principal": {
    "202503": 12.165185623314601,
@@ -309,7 +316,8 @@
    "202509": 11.8080758664202,
    "202512": 11.9619047032336,
    "202603": 11.3675772599229,
-   "202606": 12.790505664285101
+   "202606": 12.790505664285101,
+   "202609": 12.400344802579099
   },
   "indice_capital_nivel1": {
    "202503": 12.165185623314601,
@@ -317,7 +325,8 @@
    "202509": 11.8080758664202,
    "202512": 11.9619047032336,
    "202603": 11.3675772599229,
-   "202606": 12.790505664285101
+   "202606": 12.790505664285101,
+   "202609": 12.400344802579099
   },
   "patrimonio_referencia": {
    "202503": 3646673.51,
@@ -325,7 +334,8 @@
    "202509": 3893263.01,
    "202512": 4017802.27,
    "202603": 4375751.99,
-   "202606": 4907082.81
+   "202606": 4907082.81,
+   "202609": 5296048.39
   },
   "rwa": {
    "202503": 1557892.22,
@@ -333,7 +343,8 @@
    "202509": 3481294.23,
    "202512": 1656469.55,
    "202603": 5872367.2,
-   "202606": 5499570.91
+   "202606": 5499570.91,
+   "202609": 6495327.33
   },
   "roe_periodo": {
    "201503": -10.389563478078898,
@@ -381,7 +392,8 @@
    "202509": 2.42735479791229,
    "202512": 12.288388367518573,
    "202603": 7.486712181150872,
-   "202606": 16.89442465519101
+   "202606": 16.89442465519101,
+   "202609": 1.7116775049136068
   },
   "cart_ativo_pct": {
    "201503": 0.0,
@@ -429,60 +441,61 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   }
  },
- "gerado_em": "2026-11-10T18:14:35+00:00",
+ "gerado_em": "2026-12-15T06:57:03+00:00",
  "semelhantes": {
   "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
   "lista": [
    {
-    "cod": "28979546",
-    "nome": "PARTNERBANK INSTITUICAO DE PAGAMENTO S.A.",
-    "sr": null,
-    "ativo_brl": 17014789.28
-   },
-   {
-    "cod": "39321657",
-    "nome": "FACEBOOK INSTITUIÇÃO DE PAGAMENTO DO BRASIL LTDA.",
-    "sr": null,
-    "ativo_brl": 17033883.86
-   },
-   {
-    "cod": "41791005",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES MUNICIPAIS DE POÇOS DE CALDAS LTDA. - COOPOÇOS",
-    "sr": "S5",
-    "ativo_brl": 17091264.33
-   },
-   {
-    "cod": "21995256",
-    "nome": "MAG INSTITUICAO DE PAGAMENTO LTDA",
-    "sr": null,
-    "ativo_brl": 17137574.6
-   },
-   {
-    "cod": "92675578",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DO SISTEMA FIERGS - CRESUL",
-    "sr": "S5",
-    "ativo_brl": 17380728.82
-   },
-   {
-    "cod": "02929977",
-    "nome": "AGENCIA DE FOMENTO DO AMAPA S.A.",
+    "cod": "50579044",
+    "nome": "LEVYCAM - CORRETORA DE CAMBIO E VALORES LTDA.",
     "sr": "S4",
-    "ativo_brl": 16550242.76
+    "ativo_brl": 13571084.15
    },
    {
-    "cod": "02814832",
-    "nome": "COOPERATIVA DE CRÉDITO COOPHARMA",
+    "cod": "17508380",
+    "nome": "INVEST CORRETORA DE CÂMBIO LTDA.",
     "sr": "S5",
-    "ativo_brl": 17467231.99
+    "ativo_brl": 13657721.58
    },
    {
-    "cod": "30944783",
-    "nome": "PAGPRIME INSTITUICAO DE PAGAMENTO LTDA",
-    "sr": null,
-    "ativo_brl": 17489753.81
+    "cod": "37414009",
+    "nome": "ZIPDIN SOLUÇÕES DIGITAIS SOCIEDADE DE CRÉDITO DIRETO S/A",
+    "sr": "S5",
+    "ativo_brl": 13463382.46
+   },
+   {
+    "cod": "37763847",
+    "nome": "GERU SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 13751896.08
+   },
+   {
+    "cod": "43050917",
+    "nome": "ACTIVTRADES CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+    "sr": "S4",
+    "ativo_brl": 13388201.7
+   },
+   {
+    "cod": "16651002",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES MUNICIPAIS DE ITABIRA LTDA. - SICOOB COSEMI",
+    "sr": "S5",
+    "ativo_brl": 13824318.13
+   },
+   {
+    "cod": "59396084",
+    "nome": "BFC SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 13847784.39
+   },
+   {
+    "cod": "04478231",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS MEMBROS DO MINISTÉRIO PÚBLICO DE SÃO PAULO - PROMOCRED",
+    "sr": "S5",
+    "ativo_brl": 13902998.37
    }
   ]
  }

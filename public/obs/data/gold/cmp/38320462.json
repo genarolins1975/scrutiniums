@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -59,114 +60,124 @@
    "202509": 13446695.14,
    "202512": 17198030.91,
    "202603": 16891220.2,
-   "202606": 24713669.75
+   "202606": 24713669.75,
+   "202609": 25081863.1
   },
   "patrimonio_liquido": {
    "202509": 5595489.3,
    "202512": 5483124.64,
    "202603": 6300514.32,
-   "202606": 14047047.5
+   "202606": 14047047.5,
+   "202609": 12005708.98
   },
   "carteira_credito": {
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "captacoes": {
    "202509": 4277581.21,
    "202512": 8412241.33,
    "202603": 6754664.85,
-   "202606": 5558232.49
+   "202606": 5558232.49,
+   "202609": 8582100.52
   },
   "lucro_liquido": {
    "202509": 461032.88,
    "202512": -7701331.78,
    "202603": 817389.68,
-   "202606": 2265922.86
+   "202606": 2265922.86,
+   "202609": 1118394.58
   },
   "indice_basileia": {
    "202509": 46.3666416513924,
    "202512": 29.6852390452289,
    "202603": 43.5192206934541,
-   "202606": 41.6577269909367
+   "202606": 41.6577269909367,
+   "202609": 25.778075550270202
   },
   "patrimonio_referencia": {
    "202509": 5595489.3,
    "202512": 3866424.64,
    "202603": 6300514.32,
-   "202606": 8682347.5
+   "202606": 8682347.5,
+   "202609": 4233673.9
   },
   "rwa": {
    "202509": 10134235.29,
    "202512": 10955198.35,
    "202603": 12293592.11,
-   "202606": 18508931.22
+   "202606": 18508931.22,
+   "202609": 13932111.86
   },
   "roe_periodo": {
    "202509": 8.23936666271527,
    "202512": -140.4551653598741,
    "202603": 12.973380243027524,
-   "202606": 16.130954636552627
+   "202606": 16.130954636552627,
+   "202609": 9.315522988797285
   },
   "cart_ativo_pct": {
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   }
  },
- "gerado_em": "2026-11-10T18:14:36+00:00",
+ "gerado_em": "2026-12-15T06:57:04+00:00",
  "semelhantes": {
   "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
   "lista": [
    {
+    "cod": "03058464",
+    "nome": "AGENCIA DE FOMENTO DO ESTADO DE RORAIMA S/A",
+    "sr": "S4",
+    "ativo_brl": 25051844.75
+   },
+   {
+    "cod": "42047025",
+    "nome": "UNAVANTI SOCIEDADE DE CRÉDITO DIRETO S/A",
+    "sr": "S5",
+    "ativo_brl": 25044354.51
+   },
+   {
+    "cod": "00250699",
+    "nome": "AGK CORRETORA DE CAMBIO S.A.",
+    "sr": "S4",
+    "ativo_brl": 24943597.52
+   },
+   {
+    "cod": "50626276",
+    "nome": "KONECT SOCIEDADE DE CRÉDITO DIRETO S/A",
+    "sr": "S5",
+    "ativo_brl": 25462043.71
+   },
+   {
+    "cod": "33444505",
+    "nome": "MR S.A INSTITUICAO DE PAGAMENTO",
+    "sr": null,
+    "ativo_brl": 25484377.86
+   },
+   {
     "cod": "68969625",
     "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DAS EMPRESAS CONTROLADAS E COLIGADAS DA USINA SANTA ADELIA - USAGRO",
     "sr": "S5",
-    "ativo_brl": 24807597.85
+    "ativo_brl": 25519921.4
    },
    {
-    "cod": "43167610",
-    "nome": "BNQI SOCIEDADE DE CREDITO DIRETO S.A.",
+    "cod": "45597546",
+    "nome": "NG CASH SOCIEDADE DE CRÉDITO DIRETO S.A.",
     "sr": "S5",
-    "ativo_brl": 24812238.62
+    "ativo_brl": 24630318.25
    },
    {
     "cod": "47631123",
     "nome": "WEALTH HIGH GOVERNANCE DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
     "sr": "S5",
-    "ativo_brl": 25012896.03
-   },
-   {
-    "cod": "17314501",
-    "nome": "COOPERATIVA DE CRÉDITO COOPAÇO LTDA.",
-    "sr": "S5",
-    "ativo_brl": 25082782.17
-   },
-   {
-    "cod": "54335401",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DA COMPANHIA BRASILEIRA DE ALUMÍNIO",
-    "sr": "S5",
-    "ativo_brl": 24299069.2
-   },
-   {
-    "cod": "53505681",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DAS EMPRESAS METALÚRGICAS DE MATÃO - METALCOOPERCRED",
-    "sr": "S5",
-    "ativo_brl": 25177981.04
-   },
-   {
-    "cod": "24361690",
-    "nome": "LIMINE TRUST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
-    "sr": "S4",
-    "ativo_brl": 24254694.72
-   },
-   {
-    "cod": "00460065",
-    "nome": "COLUNA S/A DISTRIBUIDORA DE TITULOS E VALORES MOBILIÁRIOS",
-    "sr": "S4",
-    "ativo_brl": 24099190.98
+    "ativo_brl": 25587346.68
    }
   ]
  }

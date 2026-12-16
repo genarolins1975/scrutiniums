@@ -17,7 +17,7 @@
   "data_base": "2026-T2",
   "data_base_universo": "2026-T2",
   "sem_balanco_na_data_base": null,
-  "atualizado_em": "2026-11-10T18:14:26+00:00",
+  "atualizado_em": "2026-11-26T20:21:57+00:00",
   "aviso_pares": null,
   "cnpj": "raiz 04.379.829"
  },
@@ -115,7 +115,7 @@
    },
    {
     "cod": "19468242",
-    "nome": "ZOOP TECNOLOGIA & INSTITUICAO DE PAGAMEN"
+    "nome": "IFOOD PAGO INSTITUIÇÃO DE PAGAMENTO S.A."
    },
    {
     "cod": "24795049",
@@ -2085,7 +2085,7 @@
     "atraso15_pct": 27.86,
     "mediana_produto_pct": 3.68,
     "percentil_no_produto": 91.7,
-    "n_universo": 882,
+    "n_universo": 883,
     "serie": [
      {
       "p": "2025-T2",
@@ -2149,7 +2149,7 @@
     "atraso15_pct": 100.0,
     "mediana_produto_pct": 1.12,
     "percentil_no_produto": 99.8,
-    "n_universo": 621,
+    "n_universo": 622,
     "serie": [
      {
       "p": "2025-T2",

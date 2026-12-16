@@ -15,6 +15,10 @@ export const NO_MOLDE_PAINEL: string[] = [
   "/divida-das-familias/clientes-contra-bancos", "/divida-das-familias/bancos-cobrando-na-justica",
   "/divida-das-familias/sancoes-e-reclamacoes", "/credito-imobiliario", "/emprego-formal",
   "/educacao-municipal/mapa",
+  // coleção Varejo (Economia), 23/11/2026: os painéis nascem no molde; a ficha de grupo, de endereço dinâmico, entra por três
+  // endereços concretos (companhia aberta, grupo fechado e operador digital fora do ranking)
+  "/varejo/brasil", "/varejo/segmentos", "/varejo/grupos", "/varejo/comparador",
+  "/varejo/grupos/assai", "/varejo/grupos/supermercados-bh", "/varejo/grupos/mercado-livre",
   "/setor-eletrico/pld",
   "/setor-eletrico/qualidade",
   "/setor-eletrico/conta-de-luz",
@@ -49,6 +53,7 @@ export const NO_MOLDE_PAINEL: string[] = [
   "/setor-eletrico/inclusao-energetica/tarifa-social",
   "/territorio/desastres",
   "/territorio/queimadas",
+  "/territorio/emissoes",
   // PR 1: capítulos servidos pelo mesmo corpo genérico de uma rota do Grupo 1 (Grupo 2 no plano), migrados junto com ela
   "/eficiencia-estatal/meio-ambiente-clima/prevencao",
   "/eficiencia-estatal/meio-ambiente-clima/residuos",
@@ -194,7 +199,8 @@ export const A_MIGRAR: Record<string, keyof typeof GRUPOS> = {
   "/saneamento/saude-ambiente": 3,
   // Grupo 4, painéis próprios dos observatórios
   "/custo-de-vida/na-minha-cidade": 4,
-  "/territorio/emissoes": 4,
+  "/territorio/desastres/municipio": 4,
+  "/territorio/desastres/municipio/[ibge]": 4,
   "/territorio/queimadas/municipio": 4,
   "/territorio/queimadas/municipio/[ibge]": 4,
   // Grupo 5, resto do Setor Elétrico
@@ -276,6 +282,9 @@ export const FORA_DO_MOLDE: Record<string, string> = {
   "/agronegocio/metodologia": "página de método",
   "/combustiveis": "entrada no molde EntradaColecao (entradas-molde.ts)",
   "/conectividade": "entrada no molde EntradaColecao (entradas-molde.ts)",
+  "/varejo": "entrada no molde EntradaColecao (entradas-molde.ts)",
+  "/varejo/metodo": "página de método",
+  "/varejo/grupos/[slug]": "padrão dinâmico da ficha de grupo: a ficha segue o molde e é conferida pelos endereços concretos de NO_MOLDE_PAINEL e por varejo-grupos.test.ts",
   "/contas-publicas": "entrada no molde EntradaColecao (entradas-molde.ts)",
   "/contas-publicas-estaduais": "entrada no molde EntradaColecao (entradas-molde.ts)",
   "/contas-publicas/dados": "página de dados (catálogo, arquivos e reprodução)",

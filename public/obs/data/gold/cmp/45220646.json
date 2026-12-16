@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -70,7 +71,8 @@
    "202509": 297326175.09,
    "202512": 355258754.31,
    "202603": 331271210.18,
-   "202606": 329953100.75
+   "202606": 329953100.75,
+   "202609": 331438689.24
   },
   "patrimonio_liquido": {
    "202212": 8449165.89,
@@ -87,7 +89,8 @@
    "202509": 51495692.08,
    "202512": 53401668.8,
    "202603": 61982614.02,
-   "202606": 70160448.5
+   "202606": 70160448.5,
+   "202609": 78212848.67
   },
   "carteira_credito": {
    "202212": 0.0,
@@ -104,7 +107,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "captacoes": {
    "202212": 258343439.7,
@@ -121,7 +125,8 @@
    "202509": 224932304.31,
    "202512": 263328275.3,
    "202603": 246774836.25,
-   "202606": 234954685.96
+   "202606": 234954685.96,
+   "202609": 234336740.98
   },
   "lucro_liquido": {
    "202212": 6341658.58,
@@ -138,7 +143,8 @@
    "202509": 7792124.32,
    "202512": 16590019.49,
    "202603": 8580945.22,
-   "202606": 16758779.7
+   "202606": 16758779.7,
+   "202609": 8052400.17
   },
   "indice_basileia": {
    "202503": 122.462619274109,
@@ -146,7 +152,8 @@
    "202509": 163.010676081756,
    "202512": 143.899893203693,
    "202603": 167.486858620054,
-   "202606": 180.963797133387
+   "202606": 180.963797133387,
+   "202609": 199.49410614306998
   },
   "patrimonio_referencia": {
    "202503": 36582797.98,
@@ -154,7 +161,8 @@
    "202509": 51495692.08,
    "202512": 53401668.8,
    "202603": 61982614.02,
-   "202606": 70160448.5
+   "202606": 70160448.5,
+   "202609": 78212848.67
   },
   "rwa": {
    "202503": 9402579.16,
@@ -162,7 +170,8 @@
    "202509": 8511887.31,
    "202512": 13648083.52,
    "202603": 12197149.3,
-   "202606": 13693674.35
+   "202606": 13693674.35,
+   "202609": 13499538.04
   },
   "roe_periodo": {
    "202212": 75.05662289700882,
@@ -179,7 +188,8 @@
    "202509": 15.1316042279706,
    "202512": 31.06648137183309,
    "202603": 13.844116379524065,
-   "202606": 23.886363411716218
+   "202606": 23.886363411716218,
+   "202609": 10.295495314299488
   },
   "cart_ativo_pct": {
    "202212": 0.0,
@@ -196,60 +206,61 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   }
  },
- "gerado_em": "2026-11-10T18:14:35+00:00",
+ "gerado_em": "2026-12-15T06:57:03+00:00",
  "semelhantes": {
   "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
   "lista": [
    {
-    "cod": "05425526",
-    "nome": "COOPERATIVA DE CRÉDITO E ECONOMIA COM INTERAÇÃO SOLIDÁRIA - CRESOL DESENVOLVIMENTO",
+    "cod": "01609345",
+    "nome": "COOPERATIVA DE CRÉDITO CREDICAMPINA LTDA. - SICOOB CREDICAMPINA",
     "sr": "S5",
-    "ativo_brl": 333262460.89
+    "ativo_brl": 337994289.26
    },
    {
-    "cod": "01667352",
-    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO SICOOB CREDMISSÃO LTDA. - SICOOB CREDMISSÃO",
+    "cod": "04120633",
+    "nome": "COOPERATIVA DE CREDITO CLASSICA DO ESTADO DO RIO DE JANEIRO - SICOOB EMPRESAS RJ",
     "sr": "S5",
-    "ativo_brl": 335236248.07
+    "ativo_brl": 324874485.79
+   },
+   {
+    "cod": "71432926",
+    "nome": "COOPERATIVA DE CRÉDITO DOS PROFISSIONAIS DE SAÚDE E DE LIVRE ADMISSÃO DO TRIÂNGULO MINEIRO E SUL DE MINAS LTDA. - UNICRED PROGRESSO",
+    "sr": "S5",
+    "ativo_brl": 338226181.77
+   },
+   {
+    "cod": "09552111",
+    "nome": "COOPERATIVA DE CRÉDITO DOS MAGISTRADOS, SERVIDORES DA JUSTIÇA DO ESTADO DE GOIÁS E EMPREGADOS DA CELG LTDA. - SICOOB JURISCRED",
+    "sr": "S5",
+    "ativo_brl": 324020828.34
+   },
+   {
+    "cod": "42563672",
+    "nome": "PAGALEVE INSTITUICAO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 323571555.44
    },
    {
     "cod": "14388516",
     "nome": "VIC-DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S/A",
     "sr": "S4",
-    "ativo_brl": 324282126.46
-   },
-   {
-    "cod": "52586293",
-    "nome": "Z-ON SOCIEDADE DE CRÉDITO DIRETO S.A.",
-    "sr": "S5",
-    "ativo_brl": 323831397.91
+    "ativo_brl": 339507848.01
    },
    {
     "cod": "03918382",
     "nome": "AGENCIA DE FOMENTO DE GOIAS S/A",
     "sr": "S4",
-    "ativo_brl": 336748762.49
+    "ativo_brl": 340260940.38
    },
    {
-    "cod": "03311443",
-    "nome": "PARATI - CREDITO, FINANCIAMENTO E INVESTIMENTO S.A.",
+    "cod": "00803287",
+    "nome": "COOPERATIVA DE CRÉDITO CREDIVAZ LTDA. - SICOOB CREDIVAZ",
     "sr": "S5",
-    "ativo_brl": 336902922.3
-   },
-   {
-    "cod": "08071414",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO - SICOOB COOPERAC",
-    "sr": "S5",
-    "ativo_brl": 337262241.47
-   },
-   {
-    "cod": "01439107",
-    "nome": "BARRACRED - COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO",
-    "sr": "S5",
-    "ativo_brl": 337721649.14
+    "ativo_brl": 320203276.63
    }
   ]
  }

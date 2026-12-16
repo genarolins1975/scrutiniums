@@ -3,7 +3,7 @@
  "nome": "MULTIPLIKE FINANCEIRA S.A. SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
  "sr": "S4",
  "tcb": "N1",
- "porte_quartil": "P2",
+ "porte_quartil": "P3",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -51,126 +51,148 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
   "ativo_total": {
    "202603": 43795817.88,
-   "202606": 107172960.1
+   "202606": 107172960.1,
+   "202609": 562060520.16
   },
   "patrimonio_liquido": {
    "202603": 13410238.86,
-   "202606": 62118937.86
+   "202606": 62118937.86,
+   "202609": 91303313.03
   },
   "carteira_credito": {
    "202603": 276.63,
-   "202606": 78117684.0
+   "202606": 78117684.0,
+   "202609": 462741734.59
   },
   "carteira_pj": {
    "202603": 276.63,
-   "202606": 79290074.01
+   "202606": 79290074.01,
+   "202609": 470783443.14
   },
   "captacoes": {
    "202603": 0.0,
-   "202606": 42526314.24
+   "202606": 42526314.24,
+   "202609": 455171313.45
   },
   "lucro_liquido": {
    "202603": -1159395.66,
-   "202606": -2450696.66
+   "202606": -2450696.66,
+   "202609": -815624.830000001
   },
   "indice_basileia": {
    "202603": 52496.078953322794,
-   "202606": 105.344369908559
+   "202606": 105.344369908559,
+   "202609": 23.931780903834802
   },
   "indice_capital_principal": {
    "202603": 52496.078953322794,
-   "202606": 105.344369908559
+   "202606": 105.344369908559,
+   "202609": 23.931780903834802
   },
   "indice_capital_nivel1": {
    "202603": 52496.078953322794,
-   "202606": 105.344369908559
+   "202606": 105.344369908559,
+   "202609": 23.931780903834802
   },
   "patrimonio_referencia": {
    "202509": 15000000.0,
    "202512": 14569634.52,
    "202603": 13410238.86,
-   "202606": 62118937.86
+   "202606": 62118937.86,
+   "202609": 91303313.03
   },
   "rwa": {
    "202603": 25545.22,
-   "202606": 58967496.71
+   "202606": 58967496.71,
+   "202609": 381514912.73
   },
   "provisao_credito": {
-   "202606": 1172390.01
+   "202606": 1172390.01,
+   "202609": 8041708.55
   },
   "roe_periodo": {
    "202603": -8.645600366286093,
-   "202606": -3.945168324550616
+   "202606": -3.945168324550616,
+   "202609": -0.8933135095897419
+  },
+  "ativos_problematicos_pct": {
+   "202609": 0.510656337862137
   },
   "cart_ativo_pct": {
    "202603": 0.0006316356524222536,
-   "202606": 72.88935933757045
+   "202606": 72.88935933757045,
+   "202609": 82.32952110891418
   },
   "atraso15_capital_de_giro_pj": {
    "202603": 0.0,
-   "202606": 0.036401290275450957
+   "202606": 0.036401290275450957,
+   "202609": 0.0
   },
   "atraso15_recebiveis_pj": {
    "202603": 0.0
+  },
+  "atraso15_investimento_pj": {
+   "202609": 0.0
   }
  },
- "gerado_em": "2026-11-10T18:14:36+00:00",
+ "gerado_em": "2026-12-15T06:57:04+00:00",
  "semelhantes": {
   "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
   "lista": [
    {
-    "cod": "44401800",
-    "nome": "COOPERATIVA DE CRÉDITO COGEM",
+    "cod": "09473806",
+    "nome": "TODESCREDI S/A - CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
     "sr": "S5",
-    "ativo_brl": 107864549.43
+    "ativo_brl": 548774682.53
    },
    {
-    "cod": "01374196",
-    "nome": "COOPERATIVA DE CRÉDITO DE SÃO FRANCISCO DE SALES LTDA. - SICOOB CREDISALES",
+    "cod": "03412878",
+    "nome": "COOPERATIVA DE CRÉDITO CREDIRAMA LTDA - SICOOB CREDIRAMA",
     "sr": "S5",
-    "ativo_brl": 108214101.74
+    "ativo_brl": 548214157.92
    },
    {
-    "cod": "03000142",
-    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DOS POLICIAIS FEDERAIS DO RIO GRANDE DO SUL E SANTA CATARINA - SICREDI POL RS/SC",
+    "cod": "10506341",
+    "nome": "BLU INSTITUIÇÃO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 578643630.74
+   },
+   {
+    "cod": "36113876",
+    "nome": "OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIARIOS S.A.",
     "sr": "S4",
-    "ativo_brl": 105322138.25
+    "ativo_brl": 579266160.99
    },
    {
-    "cod": "02685483",
-    "nome": "CM CAPITAL MARKETS CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS LTDA",
-    "sr": "S4",
-    "ativo_brl": 109462724.81
-   },
-   {
-    "cod": "03848103",
-    "nome": "AGENCIA DE FOMENTO DO RIO GRANDE DO NORTE S.A.",
-    "sr": "S4",
-    "ativo_brl": 104507897.63
-   },
-   {
-    "cod": "40710595",
-    "nome": "NG CASH INSTITUIÇÃO DE PAGAMENTO LTDA.",
+    "cod": "01692448",
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DE ASSOCIADOS DO PLANALTO SERRANO - SICOOB CREDISERRA SC",
     "sr": "S5",
-    "ativo_brl": 110323231.2
+    "ativo_brl": 543212424.12
    },
    {
-    "cod": "07652226",
-    "nome": "LECCA CRÉDITO, FINANCIAMENTO E INVESTIMENTO S/A",
+    "cod": "05192316",
+    "nome": "VIA CERTA FINANCIADORA S.A. - CRÉDITO, FINANCIAMENTO E INVESTIMENTOS",
     "sr": "S4",
-    "ativo_brl": 103832464.66
+    "ativo_brl": 542958968.22
    },
    {
-    "cod": "20308187",
-    "nome": "PROVER PROMOCAO DE VENDAS INSTITUICAO DE PAGAMENTO LTDA",
+    "cod": "02904125",
+    "nome": "COOPERATIVA DE CRÉDITO E ECONOMIA COM INTERAÇÃO SOLIDÁRIA DE JACUTINGA - CRESOL JACUTINGA",
     "sr": "S5",
-    "ativo_brl": 110960335.28
+    "ativo_brl": 536611011.85
+   },
+   {
+    "cod": "41498340",
+    "nome": "TENTOS S.A. CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
+    "sr": "S4",
+    "ativo_brl": 598208620.65
    }
   ]
  }

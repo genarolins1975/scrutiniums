@@ -51,34 +51,40 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
   "ativo_total": {
    "202512": 37644234.96,
    "202603": 24836562.83,
-   "202606": 42677304.19
+   "202606": 42677304.19,
+   "202609": 61475922.63
   },
   "patrimonio_liquido": {
    "202512": 5778928.03,
    "202603": 9088110.41,
-   "202606": 18889082.75
+   "202606": 18889082.75,
+   "202609": 27684400.96
   },
   "carteira_credito": {
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "captacoes": {
    "202512": 20540644.61,
    "202603": 11459691.91,
-   "202606": 16656292.16
+   "202606": 16656292.16,
+   "202609": 26729510.97
   },
   "lucro_liquido": {
    "202512": 6162895.0,
    "202603": 3309182.38,
-   "202606": 10610154.72
+   "202606": 10610154.72,
+   "202609": 6483818.21
   },
   "indice_basileia": {
    "202503": 374.658674088981,
@@ -86,7 +92,8 @@
    "202509": 126.888405621816,
    "202512": 2.08613113891507,
    "202603": 6.09859421781551,
-   "202606": 10.3513866635916
+   "202606": 10.3513866635916,
+   "202609": 15.253656485464
   },
   "patrimonio_referencia": {
    "202503": 1872426.71,
@@ -94,7 +101,8 @@
    "202509": 1451779.05,
    "202512": 2758928.03,
    "202603": 9068110.41,
-   "202606": 18869082.75
+   "202606": 18869082.75,
+   "202609": 27664400.96
   },
   "rwa": {
    "202503": 499768.55,
@@ -102,70 +110,73 @@
    "202509": 1144138.33,
    "202512": 1439412.98,
    "202603": 1145805.26,
-   "202606": 1266337.66
+   "202606": 1266337.66,
+   "202609": 3006671.62
   },
   "roe_periodo": {
    "202512": 106.64425941985644,
    "202603": 36.41221585907207,
-   "202606": 56.17083084672283
+   "202606": 56.17083084672283,
+   "202609": 23.420475015400154
   },
   "cart_ativo_pct": {
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   }
  },
- "gerado_em": "2026-11-10T18:14:36+00:00",
+ "gerado_em": "2026-12-15T06:57:04+00:00",
  "semelhantes": {
   "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
   "lista": [
    {
-    "cod": "37134759",
-    "nome": "TAMBASA SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "cod": "51010858",
+    "nome": "COOPERATIVA DE CAPITAL E EMPRÉSTIMO COOPERMULTICRED - COOPERMC",
     "sr": "S5",
-    "ativo_brl": 42735969.85
+    "ativo_brl": 61752615.25
    },
    {
-    "cod": "34088029",
-    "nome": "LISTO SOCIEDADE DE CREDITO DIRETO S.A.",
-    "sr": null,
-    "ativo_brl": 41968148.9
+    "cod": "74244344",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DO GRUPO BASF",
+    "sr": "S5",
+    "ativo_brl": 60222627.13
    },
    {
-    "cod": "92858380",
-    "nome": "CORRETORA GERAL DE VALORES E CÂMBIO LTDA",
+    "cod": "11495073",
+    "nome": "OM DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA",
     "sr": "S4",
-    "ativo_brl": 41820319.08
+    "ativo_brl": 59760232.57
    },
    {
-    "cod": "07631026",
-    "nome": "GOLCRED S/A - CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
-    "sr": "S5",
-    "ativo_brl": 43821891.02
+    "cod": "53908413",
+    "nome": "KIWIFY INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 59608080.07
    },
    {
-    "cod": "02275781",
-    "nome": "COOPERATIVA DE CRÉDITO MÚTUO DOS SERVIDORES FEDERAIS NA PARAÍBA - SICOOB COOPERCRET",
+    "cod": "03612679",
+    "nome": "COOPERATIVA DE CRÉDITO MÚTUO DOS SERVIDORES PÚBLICOS - CREDI-SP",
     "sr": "S5",
-    "ativo_brl": 41310550.15
+    "ativo_brl": 63790460.41
    },
    {
-    "cod": "04306351",
-    "nome": "INDEPENDÊNCIA COOPERATIVA DE CRÉDITO E INVESTIMENTO - INDEPENDÊNCIA COOPERATIVA DE CRÉDITO",
+    "cod": "08844074",
+    "nome": "COOPERATIVA DE CRÉDITO DE ITAPETININGA - SICOOB CRED-ACI",
     "sr": "S5",
-    "ativo_brl": 44097900.28
+    "ativo_brl": 64212762.32
    },
    {
-    "cod": "53776852",
-    "nome": "COOPERATIVA DE CREDITO DOS FORNECEDORES DE CANA E DEMAIS PRODUTORES RURAIS DO CENTRO DO ESTADO DE SAO PAULO - CREDICENTRO",
+    "cod": "08850613",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DA CENTRAIS ELÉTRICAS DE SANTA CATARINA - CREDELESC",
     "sr": "S5",
-    "ativo_brl": 41076495.2
+    "ativo_brl": 64217304.2
    },
    {
-    "cod": "01062439",
-    "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS FUNCIONARIOS DA COMIGO",
-    "sr": "S5",
-    "ativo_brl": 44405157.88
+    "cod": "17312083",
+    "nome": "H H PICCHIONI S/A CORRETORA DE CAMBIO E VALORES MOBILIARIOS",
+    "sr": "S4",
+    "ativo_brl": 64482948.61
    }
   ]
  }

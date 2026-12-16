@@ -1,9 +1,9 @@
 {
  "disponivel": true,
- "gerado_em": "2026-11-10T18:14:39+00:00",
+ "gerado_em": "2026-12-15T06:57:11+00:00",
  "fonte": "BCB SCR.data v2 (dados abertos) — agregados públicos protegidos pelo BCB",
- "data_base": "2026-09",
- "data_base_anterior": "2026-08",
+ "data_base": "2026-10",
+ "data_base_anterior": "2026-09",
  "datas": [
   "2024-01",
   "2024-02",
@@ -37,7 +37,8 @@
   "2026-06",
   "2026-07",
   "2026-08",
-  "2026-09"
+  "2026-09",
+  "2026-10"
  ],
  "conceitos": {
   "inad": "carteira_inadimplencia/carteira: operações com parcela vencida >90d contadas por inteiro (arrastada). Não comparável ao SGS 21082.",
@@ -49,38 +50,38 @@
   "cartao_submodalidades": "o ciclo de cobrança do cartão migra saldos entre as submodalidades (à vista → rotativo → parcelamento) entre datas-base: taxas por submodalidade têm base que se recompõe e NÃO são comparáveis às séries SGS por modalidade (ex.: SGS 21127).",
   "alertas_grupo": "cartões de 'O que mudou?' exigem carteira ≥ R$ 20 bi e base estável (variação ≤ 30% na janela); grupos suprimidos por essas guardas são publicados em alertas_suprimidos."
  },
- "sintese": "O crédito segue concentrado em Sudeste e Sul (68% da carteira de R$ 7.76 tri). Em 12 meses a carteira cresceu 8.3% (nominal) e a inadimplência arrastada está em 5.0%. A deterioração recente é maior em MA, TO, AC, na faixa de renda 'Até 1 salário mínimo' e em Cartão — parcelado/financiado.",
+ "sintese": "O crédito segue concentrado em Sudeste e Sul (68% da carteira de R$ 7.80 tri). Em 12 meses a carteira cresceu 8.1% (nominal) e a inadimplência arrastada está em 5.1%. A deterioração recente é maior em TO, MA, AC, na faixa de renda 'Até 1 salário mínimo' e em Cartão — parcelado/financiado.",
  "kpis": {
   "saldo": {
-   "v": 7755141146730,
-   "cresc12": 8.29,
-   "cresc3": 1.48,
-   "cresc6": 2.84,
+   "v": 7803977452263,
+   "cresc12": 8.07,
+   "cresc3": 2.02,
+   "cresc6": 3.29,
    "status": "observado"
   },
   "saldo_medio_op": {
-   "v": 7517,
+   "v": 7566,
    "parcial": true,
    "conceito": "saldo por OPERAÇÃO (nº de clientes não é público); denominador é piso — células suprimidas pela fonte ficam de fora",
    "status": "calculado"
   },
   "inad": {
-   "v": 5.0,
-   "d12m_pp": 1.01,
+   "v": 5.1,
+   "d12m_pp": 0.93,
    "conceito": "inadimplência arrastada (>90d, operação inteira) — difere do conceito SGS",
    "status": "calculado"
   },
   "atraso15_90": {
-   "v": 1.02,
+   "v": 1.04,
    "status": "calculado"
   },
   "ap": {
-   "v": 8.42,
+   "v": 8.61,
    "conceito": "ativo problemático (Res. 4.557): inclui reestruturados e risco E–H",
    "status": "calculado"
   },
   "grupo_deterioracao": {
-   "v": "Até 1 salário mínimo (PF): +2.96 p.p. em 12m",
+   "v": "Até 1 salário mínimo (PF): +3.36 p.p. em 12m",
    "status": "calculado"
   }
  },
@@ -339,48 +340,57 @@
   },
   {
    "p": "2026-05",
-   "saldo": 7594444779097,
+   "saldo": 7594406001101,
    "inad": 4.84,
    "atraso15_90": 1.04,
    "ap": 8.33,
-   "pf": 4693089153913,
-   "pj": 2901355625184
+   "pf": 4693093232028,
+   "pj": 2901312769074
   },
   {
    "p": "2026-06",
-   "saldo": 7642270139771,
-   "inad": 4.63,
-   "atraso15_90": 1.03,
-   "ap": 8.21,
-   "pf": 4690382188973,
-   "pj": 2951887950798
+   "saldo": 7641941570240,
+   "inad": 4.62,
+   "atraso15_90": 1.02,
+   "ap": 8.2,
+   "pf": 4690044609172,
+   "pj": 2951896961067
   },
   {
    "p": "2026-07",
-   "saldo": 7649766994339,
+   "saldo": 7649491208500,
    "inad": 4.84,
    "atraso15_90": 1.02,
-   "ap": 8.48,
-   "pf": 4728389748286,
-   "pj": 2921377246053
+   "ap": 8.47,
+   "pf": 4728111974742,
+   "pj": 2921379233758
   },
   {
    "p": "2026-08",
-   "saldo": 7720897424370,
-   "inad": 5.02,
+   "saldo": 7721021042453,
+   "inad": 5.01,
    "atraso15_90": 0.99,
-   "ap": 8.59,
-   "pf": 4776626219700,
-   "pj": 2944271204670
+   "ap": 8.58,
+   "pf": 4778835504353,
+   "pj": 2942185538100
   },
   {
    "p": "2026-09",
-   "saldo": 7755141146730,
+   "saldo": 7756117837983,
    "inad": 5.0,
    "atraso15_90": 1.02,
    "ap": 8.42,
-   "pf": 4785228356861,
-   "pj": 2969912789869
+   "pf": 4785396574711,
+   "pj": 2970721263272
+  },
+  {
+   "p": "2026-10",
+   "saldo": 7803977452263,
+   "inad": 5.1,
+   "atraso15_90": 1.04,
+   "ap": 8.61,
+   "pf": 4819447858307,
+   "pj": 2984529593956
   }
  ],
  "mapa": [
@@ -389,22 +399,22 @@
    "nome": "Acre",
    "regiao": "Norte",
    "cod": "12",
-   "saldo": 20105672367,
-   "n_op": 3068262,
+   "saldo": 20204540004,
+   "n_op": 3063460,
    "n_op_parcial": true,
-   "atraso15_90": 1.4,
-   "atraso90": 3.76,
-   "inad": 6.85,
-   "ap": 9.66,
-   "saldo_inad": 1376428752,
-   "saldo_medio_op": 5691,
+   "atraso15_90": 1.34,
+   "atraso90": 3.98,
+   "inad": 7.3,
+   "ap": 10.23,
+   "saldo_inad": 1474718901,
+   "saldo_medio_op": 5744,
    "part_br": 0.26,
-   "per_capita": 22734,
-   "cresc3": 1.43,
-   "cresc12": 8.67,
-   "d_inad_3m": 0.57,
-   "d_inad_12m": 1.93,
-   "z_inad": 1.88,
+   "per_capita": 22846,
+   "cresc3": 1.09,
+   "cresc12": 7.98,
+   "d_inad_3m": 0.79,
+   "d_inad_12m": 2.15,
+   "z_inad": 2.09,
    "prod_dominante": "Consignado",
    "renda_dominante": "Mais de 5 a 10 salários mínimos"
   },
@@ -413,22 +423,22 @@
    "nome": "Alagoas",
    "regiao": "Nordeste",
    "cod": "27",
-   "saldo": 61449484394,
-   "n_op": 12750335,
+   "saldo": 61211226703,
+   "n_op": 12667995,
    "n_op_parcial": true,
    "atraso15_90": 1.17,
-   "atraso90": 3.59,
-   "inad": 6.21,
-   "ap": 9.18,
-   "saldo_inad": 3818768082,
-   "saldo_medio_op": 4045,
-   "part_br": 0.79,
-   "per_capita": 19079,
-   "cresc3": 2.13,
-   "cresc12": 9.19,
-   "d_inad_3m": 0.49,
-   "d_inad_12m": 1.3,
-   "z_inad": 2.01,
+   "atraso90": 3.7,
+   "inad": 6.28,
+   "ap": 9.33,
+   "saldo_inad": 3847125358,
+   "saldo_medio_op": 4087,
+   "part_br": 0.78,
+   "per_capita": 19005,
+   "cresc3": 0.74,
+   "cresc12": 6.89,
+   "d_inad_3m": 0.41,
+   "d_inad_12m": 1.22,
+   "z_inad": 1.97,
    "prod_dominante": "Imobiliário",
    "renda_dominante": "Mais de 1 a 2 salários mínimos"
   },
@@ -437,22 +447,22 @@
    "nome": "Amazonas",
    "regiao": "Norte",
    "cod": "13",
-   "saldo": 82098549615,
-   "n_op": 14048025,
+   "saldo": 84576510535,
+   "n_op": 14027233,
    "n_op_parcial": true,
-   "atraso15_90": 1.06,
-   "atraso90": 3.01,
-   "inad": 6.02,
-   "ap": 8.83,
-   "saldo_inad": 4943327364,
-   "saldo_medio_op": 4896,
-   "part_br": 1.06,
-   "per_capita": 18997,
-   "cresc3": 2.39,
-   "cresc12": 11.38,
-   "d_inad_3m": 0.2,
-   "d_inad_12m": 1.05,
-   "z_inad": 1.62,
+   "atraso15_90": 1.11,
+   "atraso90": 2.95,
+   "inad": 5.96,
+   "ap": 8.67,
+   "saldo_inad": 5037786447,
+   "saldo_medio_op": 4901,
+   "part_br": 1.08,
+   "per_capita": 19571,
+   "cresc3": 5.4,
+   "cresc12": 13.8,
+   "d_inad_3m": 0.0,
+   "d_inad_12m": 0.85,
+   "z_inad": 1.47,
    "prod_dominante": "Outros",
    "renda_dominante": "Mais de 5 a 10 salários mínimos"
   },
@@ -461,22 +471,22 @@
    "nome": "Amapá",
    "regiao": "Norte",
    "cod": "16",
-   "saldo": 20025715238,
-   "n_op": 2869592,
+   "saldo": 20096007788,
+   "n_op": 2871848,
    "n_op_parcial": true,
-   "atraso15_90": 0.96,
-   "atraso90": 2.99,
-   "inad": 6.4,
-   "ap": 9.52,
-   "saldo_inad": 1280721109,
-   "saldo_medio_op": 5610,
+   "atraso15_90": 1.01,
+   "atraso90": 3.0,
+   "inad": 6.35,
+   "ap": 9.44,
+   "saldo_inad": 1275777516,
+   "saldo_medio_op": 5611,
    "part_br": 0.26,
-   "per_capita": 24830,
-   "cresc3": 1.93,
-   "cresc12": 13.45,
-   "d_inad_3m": 0.39,
-   "d_inad_12m": 1.27,
-   "z_inad": 1.58,
+   "per_capita": 24917,
+   "cresc3": 1.63,
+   "cresc12": 12.32,
+   "d_inad_3m": 0.28,
+   "d_inad_12m": 1.07,
+   "z_inad": 1.46,
    "prod_dominante": "Consignado",
    "renda_dominante": "Mais de 5 a 10 salários mínimos"
   },
@@ -485,22 +495,22 @@
    "nome": "Bahia",
    "regiao": "Nordeste",
    "cod": "29",
-   "saldo": 304142289697,
-   "n_op": 56780194,
+   "saldo": 305323250366,
+   "n_op": 56793392,
    "n_op_parcial": true,
-   "atraso15_90": 1.22,
-   "atraso90": 3.49,
-   "inad": 6.14,
-   "ap": 9.32,
-   "saldo_inad": 18676116972,
-   "saldo_medio_op": 4766,
-   "part_br": 3.92,
-   "per_capita": 20452,
-   "cresc3": 1.73,
-   "cresc12": 10.81,
+   "atraso15_90": 1.23,
+   "atraso90": 3.6,
+   "inad": 6.29,
+   "ap": 9.26,
+   "saldo_inad": 19210889338,
+   "saldo_medio_op": 4832,
+   "part_br": 3.91,
+   "per_capita": 20532,
+   "cresc3": 1.93,
+   "cresc12": 10.12,
    "d_inad_3m": 0.45,
-   "d_inad_12m": 1.4,
-   "z_inad": 1.96,
+   "d_inad_12m": 1.37,
+   "z_inad": 2.01,
    "prod_dominante": "Imobiliário",
    "renda_dominante": "Mais de 5 a 10 salários mínimos"
   },
@@ -509,22 +519,22 @@
    "nome": "Ceará",
    "regiao": "Nordeste",
    "cod": "23",
-   "saldo": 180056201459,
-   "n_op": 33677910,
+   "saldo": 181369149213,
+   "n_op": 33710162,
    "n_op_parcial": true,
-   "atraso15_90": 0.99,
-   "atraso90": 3.13,
-   "inad": 5.35,
-   "ap": 8.62,
-   "saldo_inad": 9636984503,
-   "saldo_medio_op": 4986,
+   "atraso15_90": 1.01,
+   "atraso90": 3.17,
+   "inad": 5.38,
+   "ap": 8.56,
+   "saldo_inad": 9764857149,
+   "saldo_medio_op": 5020,
    "part_br": 2.32,
-   "per_capita": 19426,
-   "cresc3": 2.79,
-   "cresc12": 13.73,
-   "d_inad_3m": 0.21,
-   "d_inad_12m": 0.67,
-   "z_inad": 1.56,
+   "per_capita": 19568,
+   "cresc3": 2.74,
+   "cresc12": 12.69,
+   "d_inad_3m": 0.26,
+   "d_inad_12m": 0.57,
+   "z_inad": 1.54,
    "prod_dominante": "Imobiliário",
    "renda_dominante": "Mais de 1 a 2 salários mínimos"
   },
@@ -533,46 +543,46 @@
    "nome": "Distrito Federal",
    "regiao": "Centro-Oeste",
    "cod": "53",
-   "saldo": 182005675035,
-   "n_op": 16657290,
+   "saldo": 182845549461,
+   "n_op": 16650717,
    "n_op_parcial": true,
-   "atraso15_90": 0.69,
-   "atraso90": 1.9,
-   "inad": 3.54,
-   "ap": 6.13,
-   "saldo_inad": 6447204400,
-   "saldo_medio_op": 7846,
-   "part_br": 2.35,
-   "per_capita": 60731,
-   "cresc3": 1.24,
-   "cresc12": 12.92,
-   "d_inad_3m": 0.22,
-   "d_inad_12m": 0.31,
-   "z_inad": 1.56,
+   "atraso15_90": 0.73,
+   "atraso90": 1.93,
+   "inad": 3.57,
+   "ap": 6.2,
+   "saldo_inad": 6533175394,
+   "saldo_medio_op": 7868,
+   "part_br": 2.34,
+   "per_capita": 61012,
+   "cresc3": 1.51,
+   "cresc12": 12.5,
+   "d_inad_3m": 0.2,
+   "d_inad_12m": 0.26,
+   "z_inad": 1.58,
    "prod_dominante": "Imobiliário",
-   "renda_dominante": "Mais de 5 a 10 salários mínimos"
+   "renda_dominante": "Acima de 20 salários mínimos"
   },
   {
    "uf": "ES",
    "nome": "Espírito Santo",
    "regiao": "Sudeste",
    "cod": "32",
-   "saldo": 134807961775,
-   "n_op": 17660368,
+   "saldo": 136232295888,
+   "n_op": 17705878,
    "n_op_parcial": true,
-   "atraso15_90": 1.04,
-   "atraso90": 2.21,
-   "inad": 4.27,
-   "ap": 8.17,
-   "saldo_inad": 5750761548,
-   "saldo_medio_op": 6947,
-   "part_br": 1.74,
-   "per_capita": 32666,
-   "cresc3": 2.09,
-   "cresc12": 12.35,
+   "atraso15_90": 1.11,
+   "atraso90": 2.29,
+   "inad": 4.38,
+   "ap": 8.31,
+   "saldo_inad": 5973137257,
+   "saldo_medio_op": 6987,
+   "part_br": 1.75,
+   "per_capita": 33011,
+   "cresc3": 2.77,
+   "cresc12": 11.45,
    "d_inad_3m": 0.29,
-   "d_inad_12m": 0.24,
-   "z_inad": 1.3,
+   "d_inad_12m": 0.32,
+   "z_inad": 1.42,
    "prod_dominante": "Capital de giro",
    "renda_dominante": "Acima de 20 salários mínimos"
   },
@@ -581,22 +591,22 @@
    "nome": "Goiás",
    "regiao": "Centro-Oeste",
    "cod": "52",
-   "saldo": 349861976561,
-   "n_op": 32474013,
+   "saldo": 352361526655,
+   "n_op": 32559283,
    "n_op_parcial": true,
-   "atraso15_90": 1.42,
-   "atraso90": 3.71,
-   "inad": 7.29,
-   "ap": 11.66,
-   "saldo_inad": 25504731062,
-   "saldo_medio_op": 10312,
-   "part_br": 4.51,
-   "per_capita": 47128,
-   "cresc3": 0.98,
-   "cresc12": 7.63,
-   "d_inad_3m": 0.86,
-   "d_inad_12m": 1.71,
-   "z_inad": 1.7,
+   "atraso15_90": 1.49,
+   "atraso90": 3.86,
+   "inad": 7.54,
+   "ap": 11.9,
+   "saldo_inad": 26569032325,
+   "saldo_medio_op": 10368,
+   "part_br": 4.52,
+   "per_capita": 47465,
+   "cresc3": 1.13,
+   "cresc12": 7.15,
+   "d_inad_3m": 0.45,
+   "d_inad_12m": 1.74,
+   "z_inad": 1.77,
    "prod_dominante": "Imobiliário",
    "renda_dominante": "Acima de 20 salários mínimos"
   },
@@ -605,22 +615,22 @@
    "nome": "Maranhão",
    "regiao": "Nordeste",
    "cod": "21",
-   "saldo": 116073229777,
-   "n_op": 22648041,
+   "saldo": 116581029125,
+   "n_op": 22599975,
    "n_op_parcial": true,
-   "atraso15_90": 1.95,
-   "atraso90": 4.64,
-   "inad": 9.06,
-   "ap": 12.88,
-   "saldo_inad": 10514713188,
-   "saldo_medio_op": 4756,
-   "part_br": 1.5,
-   "per_capita": 16539,
-   "cresc3": 1.44,
-   "cresc12": 7.28,
-   "d_inad_3m": 0.35,
-   "d_inad_12m": 2.42,
-   "z_inad": 1.54,
+   "atraso15_90": 1.73,
+   "atraso90": 5.0,
+   "inad": 9.55,
+   "ap": 13.35,
+   "saldo_inad": 11138403622,
+   "saldo_medio_op": 4787,
+   "part_br": 1.49,
+   "per_capita": 16611,
+   "cresc3": 1.49,
+   "cresc12": 6.32,
+   "d_inad_3m": 0.37,
+   "d_inad_12m": 2.17,
+   "z_inad": 1.7,
    "prod_dominante": "Consignado",
    "renda_dominante": "Acima de 20 salários mínimos"
   },
@@ -629,22 +639,22 @@
    "nome": "Minas Gerais",
    "regiao": "Sudeste",
    "cod": "31",
-   "saldo": 683355954744,
-   "n_op": 91382505,
+   "saldo": 683687587109,
+   "n_op": 91550564,
    "n_op_parcial": true,
-   "atraso15_90": 1.11,
-   "atraso90": 2.57,
-   "inad": 4.93,
-   "ap": 8.16,
-   "saldo_inad": 33686426432,
-   "saldo_medio_op": 7308,
-   "part_br": 8.81,
-   "per_capita": 31942,
-   "cresc3": 1.15,
-   "cresc12": 7.71,
-   "d_inad_3m": 0.38,
+   "atraso15_90": 1.17,
+   "atraso90": 2.68,
+   "inad": 5.08,
+   "ap": 8.32,
+   "saldo_inad": 34740433208,
+   "saldo_medio_op": 7288,
+   "part_br": 8.76,
+   "per_capita": 31958,
+   "cresc3": 1.3,
+   "cresc12": 6.86,
+   "d_inad_3m": 0.35,
    "d_inad_12m": 1.05,
-   "z_inad": 1.73,
+   "z_inad": 1.81,
    "prod_dominante": "Imobiliário",
    "renda_dominante": "Acima de 20 salários mínimos"
   },
@@ -653,22 +663,22 @@
    "nome": "Mato Grosso do Sul",
    "regiao": "Centro-Oeste",
    "cod": "50",
-   "saldo": 143772557725,
-   "n_op": 14147620,
+   "saldo": 143925973238,
+   "n_op": 14158284,
    "n_op_parcial": true,
    "atraso15_90": 1.31,
-   "atraso90": 3.47,
-   "inad": 7.53,
-   "ap": 12.31,
-   "saldo_inad": 10823297759,
-   "saldo_medio_op": 9078,
-   "part_br": 1.85,
-   "per_capita": 49159,
-   "cresc3": 1.27,
-   "cresc12": 6.09,
-   "d_inad_3m": 1.14,
-   "d_inad_12m": 1.87,
-   "z_inad": 1.7,
+   "atraso90": 3.64,
+   "inad": 7.75,
+   "ap": 12.53,
+   "saldo_inad": 11148610591,
+   "saldo_medio_op": 9116,
+   "part_br": 1.84,
+   "per_capita": 49212,
+   "cresc3": 0.66,
+   "cresc12": 5.15,
+   "d_inad_3m": 0.31,
+   "d_inad_12m": 1.88,
+   "z_inad": 1.74,
    "prod_dominante": "Rural",
    "renda_dominante": "Acima de 20 salários mínimos"
   },
@@ -677,22 +687,22 @@
    "nome": "Mato Grosso",
    "regiao": "Centro-Oeste",
    "cod": "51",
-   "saldo": 266096442019,
-   "n_op": 16829568,
+   "saldo": 268359788249,
+   "n_op": 16832325,
    "n_op_parcial": true,
-   "atraso15_90": 1.2,
-   "atraso90": 3.11,
-   "inad": 6.23,
-   "ap": 10.34,
-   "saldo_inad": 16585786506,
-   "saldo_medio_op": 14681,
-   "part_br": 3.43,
-   "per_capita": 68341,
-   "cresc3": 1.19,
-   "cresc12": 5.71,
-   "d_inad_3m": 0.7,
-   "d_inad_12m": 0.98,
-   "z_inad": 1.41,
+   "atraso15_90": 1.33,
+   "atraso90": 3.13,
+   "inad": 6.32,
+   "ap": 10.55,
+   "saldo_inad": 16967701151,
+   "saldo_medio_op": 14807,
+   "part_br": 3.44,
+   "per_capita": 68922,
+   "cresc3": 1.63,
+   "cresc12": 5.93,
+   "d_inad_3m": 0.29,
+   "d_inad_12m": 0.83,
+   "z_inad": 1.4,
    "prod_dominante": "Rural",
    "renda_dominante": "Acima de 20 salários mínimos"
   },
@@ -701,22 +711,22 @@
    "nome": "Pará",
    "regiao": "Norte",
    "cod": "15",
-   "saldo": 170416395866,
-   "n_op": 29565303,
+   "saldo": 171245448300,
+   "n_op": 29485009,
    "n_op_parcial": true,
-   "atraso15_90": 1.55,
-   "atraso90": 3.47,
-   "inad": 6.74,
-   "ap": 10.03,
-   "saldo_inad": 11478822478,
-   "saldo_medio_op": 5150,
-   "part_br": 2.2,
-   "per_capita": 19563,
-   "cresc3": 1.48,
-   "cresc12": 10.37,
-   "d_inad_3m": 0.57,
-   "d_inad_12m": 1.65,
-   "z_inad": 1.9,
+   "atraso15_90": 1.51,
+   "atraso90": 3.69,
+   "inad": 7.08,
+   "ap": 10.38,
+   "saldo_inad": 12120030077,
+   "saldo_medio_op": 5176,
+   "part_br": 2.19,
+   "per_capita": 19658,
+   "cresc3": 1.49,
+   "cresc12": 9.53,
+   "d_inad_3m": 0.66,
+   "d_inad_12m": 1.68,
+   "z_inad": 2.07,
    "prod_dominante": "Consignado",
    "renda_dominante": "Mais de 5 a 10 salários mínimos"
   },
@@ -725,22 +735,22 @@
    "nome": "Paraíba",
    "regiao": "Nordeste",
    "cod": "25",
-   "saldo": 79802447978,
-   "n_op": 15231568,
+   "saldo": 80608800696,
+   "n_op": 15242799,
    "n_op_parcial": true,
    "atraso15_90": 1.0,
-   "atraso90": 3.58,
-   "inad": 5.84,
-   "ap": 9.38,
-   "saldo_inad": 4661209224,
-   "saldo_medio_op": 4899,
+   "atraso90": 3.62,
+   "inad": 5.79,
+   "ap": 9.29,
+   "saldo_inad": 4663868481,
+   "saldo_medio_op": 4945,
    "part_br": 1.03,
-   "per_capita": 19163,
-   "cresc3": 2.08,
-   "cresc12": 12.13,
-   "d_inad_3m": -0.06,
-   "d_inad_12m": 1.08,
-   "z_inad": 1.28,
+   "per_capita": 19356,
+   "cresc3": 2.51,
+   "cresc12": 11.01,
+   "d_inad_3m": 0.12,
+   "d_inad_12m": 0.25,
+   "z_inad": 1.19,
    "prod_dominante": "Imobiliário",
    "renda_dominante": "Mais de 1 a 2 salários mínimos"
   },
@@ -749,22 +759,22 @@
    "nome": "Pernambuco",
    "regiao": "Nordeste",
    "cod": "26",
-   "saldo": 177976889331,
-   "n_op": 35732562,
+   "saldo": 180706893501,
+   "n_op": 35780370,
    "n_op_parcial": true,
-   "atraso15_90": 1.11,
-   "atraso90": 3.37,
-   "inad": 5.68,
-   "ap": 8.75,
-   "saldo_inad": 10106815578,
-   "saldo_medio_op": 4625,
-   "part_br": 2.29,
-   "per_capita": 18613,
-   "cresc3": 2.49,
-   "cresc12": 10.97,
-   "d_inad_3m": 0.22,
-   "d_inad_12m": 0.67,
-   "z_inad": 1.76,
+   "atraso15_90": 1.09,
+   "atraso90": 3.41,
+   "inad": 5.65,
+   "ap": 8.78,
+   "saldo_inad": 10211331920,
+   "saldo_medio_op": 4693,
+   "part_br": 2.32,
+   "per_capita": 18898,
+   "cresc3": 3.45,
+   "cresc12": 10.85,
+   "d_inad_3m": 0.12,
+   "d_inad_12m": 0.58,
+   "z_inad": 1.6,
    "prod_dominante": "Imobiliário",
    "renda_dominante": "Mais de 1 a 2 salários mínimos"
   },
@@ -773,22 +783,22 @@
    "nome": "Piauí",
    "regiao": "Nordeste",
    "cod": "22",
-   "saldo": 68518762488,
-   "n_op": 11700379,
+   "saldo": 68933532773,
+   "n_op": 11672703,
    "n_op_parcial": true,
-   "atraso15_90": 1.0,
-   "atraso90": 2.79,
-   "inad": 5.38,
-   "ap": 7.87,
-   "saldo_inad": 3683226921,
-   "saldo_medio_op": 5378,
+   "atraso15_90": 1.01,
+   "atraso90": 2.89,
+   "inad": 5.46,
+   "ap": 7.92,
+   "saldo_inad": 3764260983,
+   "saldo_medio_op": 5408,
    "part_br": 0.88,
-   "per_capita": 20245,
-   "cresc3": -0.38,
-   "cresc12": 8.83,
-   "d_inad_3m": 0.44,
-   "d_inad_12m": 1.26,
-   "z_inad": 2.07,
+   "per_capita": 20367,
+   "cresc3": -1.22,
+   "cresc12": 7.15,
+   "d_inad_3m": 0.49,
+   "d_inad_12m": 1.21,
+   "z_inad": 2.03,
    "prod_dominante": "Outros",
    "renda_dominante": "Mais de 1 a 2 salários mínimos"
   },
@@ -797,21 +807,21 @@
    "nome": "Paraná",
    "regiao": "Sul",
    "cod": "41",
-   "saldo": 576562778286,
-   "n_op": 58951873,
+   "saldo": 581273638685,
+   "n_op": 59067227,
    "n_op_parcial": true,
-   "atraso15_90": 0.92,
-   "atraso90": 2.34,
-   "inad": 4.67,
-   "ap": 7.76,
-   "saldo_inad": 26925895363,
-   "saldo_medio_op": 9408,
-   "part_br": 7.43,
-   "per_capita": 48489,
-   "cresc3": 2.04,
-   "cresc12": 9.84,
-   "d_inad_3m": 0.35,
-   "d_inad_12m": 0.91,
+   "atraso15_90": 0.94,
+   "atraso90": 2.4,
+   "inad": 4.74,
+   "ap": 7.86,
+   "saldo_inad": 27525123386,
+   "saldo_medio_op": 9480,
+   "part_br": 7.45,
+   "per_capita": 48885,
+   "cresc3": 2.43,
+   "cresc12": 9.03,
+   "d_inad_3m": 0.19,
+   "d_inad_12m": 0.85,
    "z_inad": 1.67,
    "prod_dominante": "Imobiliário",
    "renda_dominante": "Acima de 20 salários mínimos"
@@ -821,22 +831,22 @@
    "nome": "Rio de Janeiro",
    "regiao": "Sudeste",
    "cod": "33",
-   "saldo": 580995724899,
-   "n_op": 81289181,
+   "saldo": 584851748352,
+   "n_op": 81226341,
    "n_op_parcial": true,
-   "atraso15_90": 0.83,
-   "atraso90": 2.61,
-   "inad": 4.58,
-   "ap": 8.29,
-   "saldo_inad": 26607791559,
-   "saldo_medio_op": 6101,
+   "atraso15_90": 0.85,
+   "atraso90": 2.65,
+   "inad": 4.61,
+   "ap": 9.4,
+   "saldo_inad": 26981032116,
+   "saldo_medio_op": 6137,
    "part_br": 7.49,
-   "per_capita": 33733,
-   "cresc3": 0.99,
-   "cresc12": 2.6,
-   "d_inad_3m": 0.23,
-   "d_inad_12m": 0.83,
-   "z_inad": 1.62,
+   "per_capita": 33957,
+   "cresc3": 1.97,
+   "cresc12": 3.6,
+   "d_inad_3m": 0.15,
+   "d_inad_12m": 0.68,
+   "z_inad": 1.6,
    "prod_dominante": "Outros",
    "renda_dominante": "Mais de 5 a 10 salários mínimos"
   },
@@ -845,22 +855,22 @@
    "nome": "Rio Grande do Norte",
    "regiao": "Nordeste",
    "cod": "24",
-   "saldo": 73801868886,
-   "n_op": 14286278,
+   "saldo": 74293283657,
+   "n_op": 14289228,
    "n_op_parcial": true,
-   "atraso15_90": 1.04,
-   "atraso90": 3.33,
-   "inad": 5.67,
+   "atraso15_90": 1.09,
+   "atraso90": 3.38,
+   "inad": 5.66,
    "ap": 8.9,
-   "saldo_inad": 4182379404,
-   "saldo_medio_op": 4843,
+   "saldo_inad": 4208214063,
+   "saldo_medio_op": 4870,
    "part_br": 0.95,
-   "per_capita": 21359,
-   "cresc3": 2.02,
-   "cresc12": 10.43,
-   "d_inad_3m": 0.37,
-   "d_inad_12m": 0.58,
-   "z_inad": 1.86,
+   "per_capita": 21502,
+   "cresc3": 1.96,
+   "cresc12": 9.77,
+   "d_inad_3m": 0.29,
+   "d_inad_12m": 0.45,
+   "z_inad": 1.72,
    "prod_dominante": "Imobiliário",
    "renda_dominante": "Mais de 1 a 2 salários mínimos"
   },
@@ -869,22 +879,22 @@
    "nome": "Rondônia",
    "regiao": "Norte",
    "cod": "11",
-   "saldo": 65212286708,
-   "n_op": 7205024,
+   "saldo": 65344564616,
+   "n_op": 7208945,
    "n_op_parcial": true,
-   "atraso15_90": 1.64,
-   "atraso90": 3.77,
-   "inad": 6.94,
-   "ap": 10.6,
-   "saldo_inad": 4526951928,
-   "saldo_medio_op": 8499,
+   "atraso15_90": 1.7,
+   "atraso90": 3.92,
+   "inad": 7.31,
+   "ap": 11.03,
+   "saldo_inad": 4775200632,
+   "saldo_medio_op": 8543,
    "part_br": 0.84,
-   "per_capita": 37223,
-   "cresc3": 0.88,
-   "cresc12": 5.8,
-   "d_inad_3m": 0.41,
-   "d_inad_12m": 1.73,
-   "z_inad": 1.58,
+   "per_capita": 37298,
+   "cresc3": 1.18,
+   "cresc12": 4.63,
+   "d_inad_3m": 0.39,
+   "d_inad_12m": 1.76,
+   "z_inad": 1.73,
    "prod_dominante": "Rural",
    "renda_dominante": "Acima de 20 salários mínimos"
   },
@@ -893,21 +903,21 @@
    "nome": "Roraima",
    "regiao": "Norte",
    "cod": "14",
-   "saldo": 17120163395,
-   "n_op": 3534678,
+   "saldo": 17232499691,
+   "n_op": 3538410,
    "n_op_parcial": true,
-   "atraso15_90": 1.27,
-   "atraso90": 3.35,
-   "inad": 6.73,
-   "ap": 9.41,
-   "saldo_inad": 1151803187,
-   "saldo_medio_op": 4284,
+   "atraso15_90": 1.32,
+   "atraso90": 3.37,
+   "inad": 6.84,
+   "ap": 9.56,
+   "saldo_inad": 1178562379,
+   "saldo_medio_op": 4311,
    "part_br": 0.22,
-   "per_capita": 23174,
-   "cresc3": 2.05,
-   "cresc12": 17.09,
-   "d_inad_3m": 0.44,
-   "d_inad_12m": 1.33,
+   "per_capita": 23326,
+   "cresc3": 2.02,
+   "cresc12": 16.13,
+   "d_inad_3m": 0.35,
+   "d_inad_12m": 1.22,
    "z_inad": 1.76,
    "prod_dominante": "Consignado",
    "renda_dominante": "Mais de 5 a 10 salários mínimos"
@@ -917,22 +927,22 @@
    "nome": "Rio Grande do Sul",
    "regiao": "Sul",
    "cod": "43",
-   "saldo": 542085242403,
-   "n_op": 58439793,
+   "saldo": 545641440102,
+   "n_op": 58360562,
    "n_op_parcial": true,
-   "atraso15_90": 1.08,
-   "atraso90": 2.31,
-   "inad": 5.12,
-   "ap": 8.32,
-   "saldo_inad": 27757639236,
-   "saldo_medio_op": 9005,
+   "atraso15_90": 1.02,
+   "atraso90": 2.42,
+   "inad": 5.41,
+   "ap": 8.71,
+   "saldo_inad": 29521553422,
+   "saldo_medio_op": 9074,
    "part_br": 6.99,
-   "per_capita": 48257,
-   "cresc3": 1.62,
-   "cresc12": 7.41,
-   "d_inad_3m": 0.4,
-   "d_inad_12m": 1.44,
-   "z_inad": 1.73,
+   "per_capita": 48574,
+   "cresc3": 1.86,
+   "cresc12": 6.73,
+   "d_inad_3m": 0.5,
+   "d_inad_12m": 1.42,
+   "z_inad": 1.89,
    "prod_dominante": "Rural",
    "renda_dominante": "Acima de 20 salários mínimos"
   },
@@ -941,22 +951,22 @@
    "nome": "Santa Catarina",
    "regiao": "Sul",
    "cod": "42",
-   "saldo": 424488471688,
-   "n_op": 39608431,
+   "saldo": 429268790597,
+   "n_op": 39816781,
    "n_op_parcial": true,
    "atraso15_90": 0.82,
-   "atraso90": 1.78,
-   "inad": 3.88,
-   "ap": 6.55,
-   "saldo_inad": 16461733085,
-   "saldo_medio_op": 10283,
-   "part_br": 5.47,
-   "per_capita": 51849,
-   "cresc3": 2.3,
-   "cresc12": 9.92,
-   "d_inad_3m": 0.26,
-   "d_inad_12m": 0.72,
-   "z_inad": 1.76,
+   "atraso90": 1.83,
+   "inad": 3.96,
+   "ap": 6.64,
+   "saldo_inad": 16987577997,
+   "saldo_medio_op": 10351,
+   "part_br": 5.5,
+   "per_capita": 52433,
+   "cresc3": 2.91,
+   "cresc12": 9.67,
+   "d_inad_3m": 0.21,
+   "d_inad_12m": 0.73,
+   "z_inad": 1.79,
    "prod_dominante": "Outros",
    "renda_dominante": "Mais de 5 a 10 salários mínimos"
   },
@@ -965,22 +975,22 @@
    "nome": "Sergipe",
    "regiao": "Nordeste",
    "cod": "28",
-   "saldo": 48394275174,
-   "n_op": 9471509,
+   "saldo": 43752255614,
+   "n_op": 8958859,
    "n_op_parcial": true,
-   "atraso15_90": 1.17,
-   "atraso90": 3.29,
-   "inad": 5.86,
-   "ap": 8.83,
-   "saldo_inad": 2835393136,
-   "saldo_medio_op": 4649,
-   "part_br": 0.62,
-   "per_capita": 21046,
-   "cresc3": 1.15,
-   "cresc12": 11.89,
-   "d_inad_3m": 0.27,
-   "d_inad_12m": 0.71,
-   "z_inad": 1.62,
+   "atraso15_90": 1.25,
+   "atraso90": 3.56,
+   "inad": 6.09,
+   "ap": 9.33,
+   "saldo_inad": 2664944731,
+   "saldo_medio_op": 4405,
+   "part_br": 0.56,
+   "per_capita": 19027,
+   "cresc3": -9.42,
+   "cresc12": -0.47,
+   "d_inad_3m": 0.4,
+   "d_inad_12m": 0.89,
+   "z_inad": 1.89,
    "prod_dominante": "Imobiliário",
    "renda_dominante": "Mais de 1 a 2 salários mínimos"
   },
@@ -989,22 +999,22 @@
    "nome": "São Paulo",
    "regiao": "Sudeste",
    "cod": "35",
-   "saldo": 2325583578993,
-   "n_op": 259024542,
+   "saldo": 2343319057009,
+   "n_op": 258878196,
    "n_op_parcial": true,
-   "atraso15_90": 0.85,
-   "atraso90": 2.16,
-   "inad": 3.99,
-   "ap": 7.52,
-   "saldo_inad": 92782514222,
-   "saldo_medio_op": 8656,
-   "part_br": 29.99,
-   "per_capita": 50466,
-   "cresc3": 1.29,
-   "cresc12": 7.93,
-   "d_inad_3m": 0.27,
-   "d_inad_12m": 0.76,
-   "z_inad": 1.88,
+   "atraso15_90": 0.87,
+   "atraso90": 2.2,
+   "inad": 4.02,
+   "ap": 7.54,
+   "saldo_inad": 94314148569,
+   "saldo_medio_op": 8723,
+   "part_br": 30.03,
+   "per_capita": 50851,
+   "cresc3": 2.49,
+   "cresc12": 8.45,
+   "d_inad_3m": 0.15,
+   "d_inad_12m": 0.68,
+   "z_inad": 1.83,
    "prod_dominante": "Imobiliário",
    "renda_dominante": "Mais de 5 a 10 salários mínimos"
   },
@@ -1013,22 +1023,22 @@
    "nome": "Tocantins",
    "regiao": "Norte",
    "cod": "17",
-   "saldo": 60330550227,
-   "n_op": 6152444,
+   "saldo": 60731064338,
+   "n_op": 6138089,
    "n_op_parcial": true,
-   "atraso15_90": 1.81,
-   "atraso90": 4.68,
-   "inad": 8.99,
-   "ap": 13.03,
-   "saldo_inad": 5423223131,
-   "saldo_medio_op": 8590,
+   "atraso15_90": 1.86,
+   "atraso90": 4.91,
+   "inad": 9.51,
+   "ap": 13.49,
+   "saldo_inad": 5772962815,
+   "saldo_medio_op": 8658,
    "part_br": 0.78,
-   "per_capita": 38019,
-   "cresc3": 0.33,
-   "cresc12": 10.3,
+   "per_capita": 38271,
+   "cresc3": 1.25,
+   "cresc12": 9.46,
    "d_inad_3m": 1.1,
-   "d_inad_12m": 2.09,
-   "z_inad": 1.57,
+   "d_inad_12m": 2.34,
+   "z_inad": 1.69,
    "prod_dominante": "Rural",
    "renda_dominante": "Acima de 20 salários mínimos"
   }
@@ -1069,1002 +1079,1002 @@
  "perfis": {
   "renda_pf": [
    {
-    "saldo": 33446471478,
-    "n_op": 32084328,
+    "saldo": 28996469787,
+    "n_op": 24588721,
     "n_op_parcial": true,
-    "atraso15_90": 2.87,
-    "atraso90": 10.2,
-    "inad": 17.98,
-    "ap": 20.54,
-    "saldo_inad": 6015043677,
-    "saldo_medio_op": 1030,
+    "atraso15_90": 2.78,
+    "atraso90": 11.68,
+    "inad": 20.01,
+    "ap": 22.67,
+    "saldo_inad": 5802386245,
+    "saldo_medio_op": 1163,
     "grupo": "Sem rendimento",
-    "part": 0.7,
-    "contrib_inad": 2.04,
-    "cresc3": 133.41,
-    "cresc12": 10.04,
-    "d_inad_3m": -5.41,
-    "d_inad_12m": 0.26
+    "part": 0.6,
+    "contrib_inad": 1.9,
+    "cresc3": -3.46,
+    "cresc12": 21.24,
+    "d_inad_3m": -0.32,
+    "d_inad_12m": -1.84
    },
    {
-    "saldo": 304305232716,
-    "n_op": 208501340,
+    "saldo": 305889892540,
+    "n_op": 209282321,
     "n_op_parcial": true,
-    "atraso15_90": 1.97,
-    "atraso90": 5.94,
-    "inad": 9.48,
-    "ap": 12.76,
-    "saldo_inad": 28844809525,
-    "saldo_medio_op": 1457,
+    "atraso15_90": 2.02,
+    "atraso90": 6.08,
+    "inad": 9.68,
+    "ap": 12.97,
+    "saldo_inad": 29602604193,
+    "saldo_medio_op": 1459,
     "grupo": "Até 1 salário mínimo",
-    "part": 6.36,
-    "contrib_inad": 9.77,
-    "cresc3": -2.38,
-    "cresc12": -15.29,
-    "d_inad_3m": 0.17,
-    "d_inad_12m": 2.96
+    "part": 6.35,
+    "contrib_inad": 9.69,
+    "cresc3": 2.58,
+    "cresc12": -21.83,
+    "d_inad_3m": 0.41,
+    "d_inad_12m": 3.36
    },
    {
-    "saldo": 637247141335,
-    "n_op": 284377073,
+    "saldo": 645533712481,
+    "n_op": 286676806,
     "n_op_parcial": true,
-    "atraso15_90": 1.63,
-    "atraso90": 4.57,
-    "inad": 8.05,
-    "ap": 12.13,
-    "saldo_inad": 51283113733,
-    "saldo_medio_op": 2240,
+    "atraso15_90": 1.66,
+    "atraso90": 4.63,
+    "inad": 8.1,
+    "ap": 12.16,
+    "saldo_inad": 52257774996,
+    "saldo_medio_op": 2251,
     "grupo": "Mais de 1 a 2 salários mínimos",
-    "part": 13.32,
-    "contrib_inad": 17.36,
-    "cresc3": 3.38,
-    "cresc12": -1.28,
-    "d_inad_3m": 0.48,
-    "d_inad_12m": 1.56
+    "part": 13.39,
+    "contrib_inad": 17.1,
+    "cresc3": 3.45,
+    "cresc12": -2.55,
+    "d_inad_3m": 0.43,
+    "d_inad_12m": 1.5
    },
    {
-    "saldo": 493342731269,
-    "n_op": 116007413,
+    "saldo": 495354316047,
+    "n_op": 116235031,
     "n_op_parcial": true,
-    "atraso15_90": 1.3,
-    "atraso90": 3.36,
-    "inad": 6.13,
-    "ap": 10.27,
-    "saldo_inad": 30264068522,
-    "saldo_medio_op": 4250,
+    "atraso15_90": 1.32,
+    "atraso90": 3.4,
+    "inad": 6.15,
+    "ap": 10.32,
+    "saldo_inad": 30441922276,
+    "saldo_medio_op": 4259,
     "grupo": "Mais de 2 a 3 salários mínimos",
-    "part": 10.31,
-    "contrib_inad": 10.25,
-    "cresc3": 2.29,
-    "cresc12": 16.83,
-    "d_inad_3m": 0.34,
-    "d_inad_12m": 0.48
+    "part": 10.28,
+    "contrib_inad": 9.96,
+    "cresc3": 2.0,
+    "cresc12": 16.12,
+    "d_inad_3m": 0.31,
+    "d_inad_12m": 0.31
    },
    {
-    "saldo": 707801061613,
-    "n_op": 119589152,
+    "saldo": 707998747726,
+    "n_op": 120890639,
     "n_op_parcial": true,
-    "atraso15_90": 1.12,
-    "atraso90": 2.92,
-    "inad": 5.46,
-    "ap": 8.84,
-    "saldo_inad": 38672827748,
-    "saldo_medio_op": 5915,
+    "atraso15_90": 1.14,
+    "atraso90": 2.95,
+    "inad": 5.48,
+    "ap": 8.91,
+    "saldo_inad": 38804559104,
+    "saldo_medio_op": 5853,
     "grupo": "Mais de 3 a 5 salários mínimos",
-    "part": 14.79,
-    "contrib_inad": 13.09,
-    "cresc3": 1.62,
-    "cresc12": 22.29,
-    "d_inad_3m": 0.37,
-    "d_inad_12m": 0.47
+    "part": 14.69,
+    "contrib_inad": 12.7,
+    "cresc3": 1.87,
+    "cresc12": 23.27,
+    "d_inad_3m": 0.35,
+    "d_inad_12m": 0.34
    },
    {
-    "saldo": 871510169570,
-    "n_op": 76666107,
+    "saldo": 877471556483,
+    "n_op": 77208077,
     "n_op_parcial": true,
     "atraso15_90": 0.91,
-    "atraso90": 2.33,
-    "inad": 4.47,
-    "ap": 7.37,
-    "saldo_inad": 38938282910,
-    "saldo_medio_op": 11357,
+    "atraso90": 2.4,
+    "inad": 4.57,
+    "ap": 7.5,
+    "saldo_inad": 40082537454,
+    "saldo_medio_op": 11354,
     "grupo": "Mais de 5 a 10 salários mínimos",
     "part": 18.21,
-    "contrib_inad": 13.18,
-    "cresc3": 2.15,
-    "cresc12": 20.07,
-    "d_inad_3m": 0.26,
-    "d_inad_12m": 0.52
+    "contrib_inad": 13.11,
+    "cresc3": 2.08,
+    "cresc12": 21.22,
+    "d_inad_3m": 0.3,
+    "d_inad_12m": 0.51
    },
    {
-    "saldo": 618169347747,
-    "n_op": 32591511,
+    "saldo": 619934049318,
+    "n_op": 32953719,
     "n_op_parcial": true,
-    "atraso15_90": 0.87,
-    "atraso90": 2.3,
-    "inad": 4.3,
-    "ap": 6.65,
-    "saldo_inad": 26597518740,
-    "saldo_medio_op": 18935,
+    "atraso15_90": 0.88,
+    "atraso90": 2.42,
+    "inad": 4.51,
+    "ap": 6.88,
+    "saldo_inad": 27968276202,
+    "saldo_medio_op": 18780,
     "grupo": "Mais de 10 a 20 salários mínimos",
-    "part": 12.92,
-    "contrib_inad": 9.01,
-    "cresc3": 1.82,
-    "cresc12": 14.37,
-    "d_inad_3m": 0.42,
-    "d_inad_12m": 1.37
+    "part": 12.86,
+    "contrib_inad": 9.15,
+    "cresc3": 1.63,
+    "cresc12": 13.95,
+    "d_inad_3m": 0.4,
+    "d_inad_12m": 1.34
    },
    {
-    "saldo": 972358860768,
-    "n_op": 18402627,
+    "saldo": 1006208411554,
+    "n_op": 20047351,
     "n_op_parcial": true,
-    "atraso15_90": 1.51,
-    "atraso90": 2.9,
-    "inad": 5.68,
-    "ap": 9.17,
-    "saldo_inad": 55264102194,
-    "saldo_medio_op": 52545,
+    "atraso15_90": 1.47,
+    "atraso90": 3.08,
+    "inad": 6.17,
+    "ap": 9.64,
+    "saldo_inad": 62085262774,
+    "saldo_medio_op": 49949,
     "grupo": "Acima de 20 salários mínimos",
-    "part": 20.32,
-    "contrib_inad": 18.71,
-    "cresc3": -1.07,
-    "cresc12": 0.51,
-    "d_inad_3m": 0.84,
-    "d_inad_12m": 1.46
+    "part": 20.88,
+    "contrib_inad": 20.31,
+    "cresc3": 2.01,
+    "cresc12": 1.5,
+    "d_inad_3m": 0.5,
+    "d_inad_12m": 1.54
    },
    {
-    "saldo": 147047340365,
-    "n_op": 43363411,
+    "saldo": 132060702372,
+    "n_op": 43532341,
     "n_op_parcial": true,
-    "atraso15_90": 1.48,
-    "atraso90": 7.34,
-    "inad": 13.24,
-    "ap": 17.09,
-    "saldo_inad": 19475168946,
-    "saldo_medio_op": 3373,
+    "atraso15_90": 1.7,
+    "atraso90": 8.33,
+    "inad": 14.08,
+    "ap": 18.05,
+    "saldo_inad": 18590562079,
+    "saldo_medio_op": 3019,
     "grupo": "Indisponível",
-    "part": 3.07,
-    "contrib_inad": 6.59,
-    "cresc3": 16.78,
-    "cresc12": 79.47,
-    "d_inad_3m": -0.65,
-    "d_inad_12m": 6.82
+    "part": 2.74,
+    "contrib_inad": 6.08,
+    "cresc3": -5.15,
+    "cresc12": 68.75,
+    "d_inad_3m": 1.29,
+    "d_inad_12m": 7.56
    }
   ],
   "porte_pj": [
    {
-    "saldo": 130050966961,
-    "n_op": 11733088,
+    "saldo": 129486271735,
+    "n_op": 11558154,
     "n_op_parcial": true,
-    "atraso15_90": 1.58,
-    "atraso90": 3.86,
-    "inad": 7.88,
-    "ap": 12.23,
-    "saldo_inad": 10250410449,
-    "saldo_medio_op": 10359,
+    "atraso15_90": 1.89,
+    "atraso90": 4.12,
+    "inad": 8.11,
+    "ap": 13.35,
+    "saldo_inad": 10501183534,
+    "saldo_medio_op": 10553,
     "grupo": "Micro",
-    "part": 4.38,
-    "contrib_inad": 11.11,
-    "cresc3": -26.15,
-    "cresc12": -17.55,
-    "d_inad_3m": 2.49,
-    "d_inad_12m": 3.36
+    "part": 4.34,
+    "contrib_inad": 11.32,
+    "cresc3": 0.03,
+    "cresc12": -20.28,
+    "d_inad_3m": 0.43,
+    "d_inad_12m": 3.52
    },
    {
-    "saldo": 445711920118,
-    "n_op": 10673998,
+    "saldo": 444449696282,
+    "n_op": 10691995,
     "n_op_parcial": true,
-    "atraso15_90": 1.22,
-    "atraso90": 3.17,
-    "inad": 7.4,
+    "atraso15_90": 1.36,
+    "atraso90": 3.32,
+    "inad": 7.43,
     "ap": 11.35,
-    "saldo_inad": 32999627498,
-    "saldo_medio_op": 40214,
+    "saldo_inad": 33016473087,
+    "saldo_medio_op": 39982,
     "grupo": "Pequeno",
-    "part": 15.01,
-    "contrib_inad": 35.76,
-    "cresc3": 6.5,
-    "cresc12": 9.31,
-    "d_inad_3m": -0.49,
-    "d_inad_12m": -0.32
+    "part": 14.89,
+    "contrib_inad": 35.6,
+    "cresc3": -0.35,
+    "cresc12": 7.56,
+    "d_inad_3m": -0.01,
+    "d_inad_12m": -0.4
    },
    {
-    "saldo": 720983743155,
-    "n_op": 6209900,
+    "saldo": 722260601994,
+    "n_op": 6283572,
     "n_op_parcial": true,
-    "atraso15_90": 0.89,
-    "atraso90": 1.99,
-    "inad": 4.89,
-    "ap": 8.59,
-    "saldo_inad": 35285810436,
-    "saldo_medio_op": 109174,
+    "atraso15_90": 0.9,
+    "atraso90": 2.03,
+    "inad": 4.93,
+    "ap": 8.65,
+    "saldo_inad": 35571818138,
+    "saldo_medio_op": 108077,
     "grupo": "Médio",
-    "part": 24.28,
-    "contrib_inad": 38.24,
-    "cresc3": -0.91,
-    "cresc12": 1.75,
-    "d_inad_3m": 0.36,
+    "part": 24.2,
+    "contrib_inad": 38.36,
+    "cresc3": 0.44,
+    "cresc12": -0.27,
+    "d_inad_3m": 0.24,
     "d_inad_12m": 1.25
    },
    {
-    "saldo": 1549618231039,
-    "n_op": 2495129,
+    "saldo": 1574190713670,
+    "n_op": 2499320,
     "n_op_parcial": true,
-    "atraso15_90": 0.14,
+    "atraso15_90": 0.15,
     "atraso90": 0.37,
-    "inad": 0.57,
-    "ap": 3.79,
-    "saldo_inad": 8794033244,
-    "saldo_medio_op": 464588,
+    "inad": 0.62,
+    "ap": 4.18,
+    "saldo_inad": 9720651111,
+    "saldo_medio_op": 471261,
     "grupo": "Grande",
-    "part": 52.18,
-    "contrib_inad": 9.53,
-    "cresc3": 1.92,
-    "cresc12": 7.92,
-    "d_inad_3m": 0.04,
-    "d_inad_12m": 0.2
+    "part": 52.75,
+    "contrib_inad": 10.48,
+    "cresc3": 3.78,
+    "cresc12": 12.12,
+    "d_inad_3m": 0.06,
+    "d_inad_12m": 0.13
    },
    {
-    "saldo": 123547928595,
-    "n_op": 2492211,
+    "saldo": 114142310275,
+    "n_op": 2406588,
     "n_op_parcial": true,
-    "atraso15_90": 1.04,
-    "atraso90": 2.28,
-    "inad": 4.0,
-    "ap": 8.08,
-    "saldo_inad": 4945848505,
-    "saldo_medio_op": 37084,
+    "atraso15_90": 0.65,
+    "atraso90": 2.29,
+    "inad": 3.44,
+    "ap": 6.78,
+    "saldo_inad": 3924448637,
+    "saldo_medio_op": 34804,
     "grupo": "Indisponível",
-    "part": 4.16,
-    "contrib_inad": 5.36,
-    "cresc3": 13.14,
-    "cresc12": 23.8,
-    "d_inad_3m": 1.07,
-    "d_inad_12m": 1.76
+    "part": 3.82,
+    "contrib_inad": 4.23,
+    "cresc3": 3.78,
+    "cresc12": 12.37,
+    "d_inad_3m": 0.24,
+    "d_inad_12m": 1.64
    }
   ],
   "ocupacao_pf": [
    {
-    "saldo": 1342572578928,
-    "n_op": 503593285,
+    "saldo": 1356831543555,
+    "n_op": 503725809,
     "n_op_parcial": true,
-    "atraso15_90": 1.72,
-    "atraso90": 4.81,
-    "inad": 8.33,
-    "ap": 11.85,
-    "saldo_inad": 111787058838,
-    "saldo_medio_op": 2662,
+    "atraso15_90": 1.73,
+    "atraso90": 4.93,
+    "inad": 8.53,
+    "ap": 12.08,
+    "saldo_inad": 115721842114,
+    "saldo_medio_op": 2689,
     "grupo": "Outros",
-    "part": 28.06,
-    "contrib_inad": 37.85,
-    "cresc3": 3.3,
-    "cresc12": 14.66,
-    "d_inad_3m": 0.66,
-    "d_inad_12m": 1.64
+    "part": 28.15,
+    "contrib_inad": 37.86,
+    "cresc3": 3.22,
+    "cresc12": 13.79,
+    "d_inad_3m": 0.58,
+    "d_inad_12m": 1.61
    },
    {
-    "saldo": 1072565082885,
-    "n_op": 208793342,
+    "saldo": 1083249557041,
+    "n_op": 209131041,
     "n_op_parcial": true,
-    "atraso15_90": 1.05,
-    "atraso90": 2.66,
-    "inad": 4.8,
-    "ap": 8.06,
-    "saldo_inad": 51535579767,
-    "saldo_medio_op": 5132,
+    "atraso15_90": 1.07,
+    "atraso90": 2.71,
+    "inad": 4.86,
+    "ap": 8.14,
+    "saldo_inad": 52626514654,
+    "saldo_medio_op": 5175,
     "grupo": "Empregado de empresa privada",
-    "part": 22.41,
-    "contrib_inad": 17.45,
-    "cresc3": 2.66,
-    "cresc12": 12.9,
-    "d_inad_3m": 0.36,
-    "d_inad_12m": 0.71
+    "part": 22.48,
+    "contrib_inad": 17.22,
+    "cresc3": 2.59,
+    "cresc12": 12.12,
+    "d_inad_3m": 0.3,
+    "d_inad_12m": 0.68
    },
    {
-    "saldo": 860084005259,
-    "n_op": 46276048,
+    "saldo": 866011856149,
+    "n_op": 46198462,
     "n_op_parcial": true,
-    "atraso15_90": 1.33,
-    "atraso90": 3.06,
-    "inad": 5.8,
-    "ap": 9.72,
-    "saldo_inad": 49882135354,
-    "saldo_medio_op": 18504,
+    "atraso15_90": 1.37,
+    "atraso90": 3.21,
+    "inad": 6.07,
+    "ap": 10.0,
+    "saldo_inad": 52593182857,
+    "saldo_medio_op": 18680,
     "grupo": "Empresário",
     "part": 17.97,
-    "contrib_inad": 16.89,
-    "cresc3": 0.94,
-    "cresc12": 6.82,
-    "d_inad_3m": 0.57,
-    "d_inad_12m": 1.41
+    "contrib_inad": 17.21,
+    "cresc3": 1.25,
+    "cresc12": 6.15,
+    "d_inad_3m": 0.42,
+    "d_inad_12m": 1.45
    },
    {
-    "saldo": 708216838532,
-    "n_op": 74533599,
+    "saldo": 708570725766,
+    "n_op": 74244054,
     "n_op_parcial": true,
-    "atraso15_90": 0.73,
-    "atraso90": 2.01,
+    "atraso15_90": 0.74,
+    "atraso90": 2.04,
     "inad": 4.21,
     "ap": 6.64,
-    "saldo_inad": 29813583897,
-    "saldo_medio_op": 9493,
+    "saldo_inad": 29840383520,
+    "saldo_medio_op": 9535,
     "grupo": "Servidor ou empregado público",
-    "part": 14.8,
-    "contrib_inad": 10.09,
-    "cresc3": 1.35,
-    "cresc12": 6.67,
-    "d_inad_3m": 0.15,
-    "d_inad_12m": 0.77
+    "part": 14.7,
+    "contrib_inad": 9.76,
+    "cresc3": 0.77,
+    "cresc12": 5.72,
+    "d_inad_3m": 0.1,
+    "d_inad_12m": 0.67
    },
    {
-    "saldo": 406344692737,
-    "n_op": 35774449,
+    "saldo": 409263804276,
+    "n_op": 35737229,
     "n_op_parcial": true,
-    "atraso15_90": 1.77,
-    "atraso90": 4.17,
-    "inad": 7.99,
-    "ap": 12.25,
-    "saldo_inad": 32473213488,
-    "saldo_medio_op": 11311,
+    "atraso15_90": 1.71,
+    "atraso90": 4.42,
+    "inad": 8.51,
+    "ap": 12.78,
+    "saldo_inad": 34846669232,
+    "saldo_medio_op": 11404,
     "grupo": "Autônomo",
     "part": 8.49,
-    "contrib_inad": 10.99,
-    "cresc3": 0.92,
-    "cresc12": 6.77,
-    "d_inad_3m": 0.83,
-    "d_inad_12m": 1.98
+    "contrib_inad": 11.4,
+    "cresc3": 1.2,
+    "cresc12": 6.02,
+    "d_inad_3m": 0.7,
+    "d_inad_12m": 2.02
    },
    {
-    "saldo": 310125700007,
-    "n_op": 48225079,
+    "saldo": 309158143190,
+    "n_op": 48012826,
     "n_op_parcial": true,
-    "atraso15_90": 0.78,
-    "atraso90": 2.35,
-    "inad": 4.52,
+    "atraso15_90": 0.8,
+    "atraso90": 2.39,
+    "inad": 4.55,
     "ap": 6.7,
-    "saldo_inad": 14023394889,
-    "saldo_medio_op": 6421,
+    "saldo_inad": 14068401153,
+    "saldo_medio_op": 6428,
     "grupo": "Aposentado/pensionista",
-    "part": 6.48,
-    "contrib_inad": 4.75,
-    "cresc3": -0.13,
-    "cresc12": 0.64,
-    "d_inad_3m": 0.07,
-    "d_inad_12m": 0.86
+    "part": 6.41,
+    "contrib_inad": 4.6,
+    "cresc3": -0.69,
+    "cresc12": -0.51,
+    "d_inad_3m": 0.03,
+    "d_inad_12m": 0.78
    },
    {
-    "saldo": 85319458514,
-    "n_op": 14387160,
+    "saldo": 86362228330,
+    "n_op": 14365585,
     "n_op_parcial": true,
-    "atraso15_90": 1.49,
-    "atraso90": 4.15,
-    "inad": 6.84,
-    "ap": 10.8,
-    "saldo_inad": 5839969762,
-    "saldo_medio_op": 5904,
+    "atraso15_90": 1.52,
+    "atraso90": 4.21,
+    "inad": 6.88,
+    "ap": 10.86,
+    "saldo_inad": 5938891792,
+    "saldo_medio_op": 5985,
     "grupo": "MEI",
-    "part": 1.78,
-    "contrib_inad": 1.98,
-    "cresc3": 4.09,
-    "cresc12": 16.63,
-    "d_inad_3m": 0.32,
-    "d_inad_12m": 0.7
+    "part": 1.79,
+    "contrib_inad": 1.94,
+    "cresc3": 3.6,
+    "cresc12": 15.66,
+    "d_inad_3m": 0.25,
+    "d_inad_12m": 0.65
    }
   ],
   "setor_pj": [
    {
-    "saldo": 601614408658,
-    "n_op": 13641174,
+    "saldo": 601742968730,
+    "n_op": 13622972,
     "n_op_parcial": true,
-    "atraso15_90": 1.12,
-    "atraso90": 2.86,
-    "inad": 6.0,
-    "ap": 9.45,
-    "saldo_inad": 36089591063,
-    "saldo_medio_op": 41954,
+    "atraso15_90": 1.21,
+    "atraso90": 2.93,
+    "inad": 5.98,
+    "ap": 9.49,
+    "saldo_inad": 35987278217,
+    "saldo_medio_op": 42059,
     "grupo": "Comércio; reparação de veículos automotores e motocicletas",
-    "part": 20.26,
-    "contrib_inad": 39.11,
-    "cresc3": -0.03,
-    "cresc12": 2.91,
-    "d_inad_3m": 0.28,
-    "d_inad_12m": 1.08
+    "part": 20.16,
+    "contrib_inad": 38.81,
+    "cresc3": 0.94,
+    "cresc12": 2.71,
+    "d_inad_3m": 0.04,
+    "d_inad_12m": 0.91
    },
    {
-    "saldo": 566247136703,
-    "n_op": 5207978,
+    "saldo": 565429292710,
+    "n_op": 5160303,
     "n_op_parcial": true,
-    "atraso15_90": 0.43,
-    "atraso90": 1.05,
-    "inad": 2.36,
-    "ap": 6.26,
-    "saldo_inad": 13391067066,
-    "saldo_medio_op": 100740,
+    "atraso15_90": 0.44,
+    "atraso90": 1.06,
+    "inad": 2.39,
+    "ap": 6.19,
+    "saldo_inad": 13505280010,
+    "saldo_medio_op": 101582,
     "grupo": "Indústrias de transformação",
-    "part": 19.07,
-    "contrib_inad": 14.51,
-    "cresc3": 1.74,
-    "cresc12": 8.85,
-    "d_inad_3m": 0.09,
-    "d_inad_12m": 0.54
+    "part": 18.95,
+    "contrib_inad": 14.56,
+    "cresc3": 3.16,
+    "cresc12": 8.82,
+    "d_inad_3m": 0.04,
+    "d_inad_12m": 0.49
    },
    {
-    "saldo": 315423850385,
-    "n_op": 861195,
+    "saldo": 321194647304,
+    "n_op": 833449,
     "n_op_parcial": true,
-    "atraso15_90": 0.11,
-    "atraso90": 0.52,
+    "atraso15_90": 0.09,
+    "atraso90": 0.51,
     "inad": 0.66,
-    "ap": 4.47,
-    "saldo_inad": 2074787673,
-    "saldo_medio_op": 290793,
+    "ap": 4.42,
+    "saldo_inad": 2110475310,
+    "saldo_medio_op": 306030,
     "grupo": "Atividades financeiras, de seguros e serviços relacionados",
-    "part": 10.62,
-    "contrib_inad": 2.25,
-    "cresc3": -2.38,
-    "cresc12": -0.6,
+    "part": 10.76,
+    "contrib_inad": 2.28,
+    "cresc3": 4.26,
+    "cresc12": 5.06,
     "d_inad_3m": 0.02,
-    "d_inad_12m": 0.19
+    "d_inad_12m": 0.01
    },
    {
-    "saldo": 287109621585,
-    "n_op": 1938331,
+    "saldo": 288504996818,
+    "n_op": 1924291,
     "n_op_parcial": true,
-    "atraso15_90": 0.57,
-    "atraso90": 1.27,
-    "inad": 3.54,
-    "ap": 10.84,
-    "saldo_inad": 10151282976,
-    "saldo_medio_op": 124042,
+    "atraso15_90": 0.58,
+    "atraso90": 1.31,
+    "inad": 3.53,
+    "ap": 10.92,
+    "saldo_inad": 10192563771,
+    "saldo_medio_op": 125325,
     "grupo": "Transporte, armazenagem e correio",
     "part": 9.67,
-    "contrib_inad": 11.0,
-    "cresc3": 1.88,
-    "cresc12": 10.14,
+    "contrib_inad": 10.99,
+    "cresc3": 2.23,
+    "cresc12": 10.05,
     "d_inad_3m": 0.09,
-    "d_inad_12m": 0.66
+    "d_inad_12m": 0.49
    },
    {
-    "saldo": 232429934779,
-    "n_op": 17694,
-    "n_op_parcial": true,
-    "atraso15_90": 0.02,
-    "atraso90": 0.01,
-    "inad": 0.05,
-    "ap": 0.07,
-    "saldo_inad": 117184679,
-    "saldo_medio_op": 9202268,
-    "grupo": "Administração pública, defesa e seguridade social",
-    "part": 7.83,
-    "contrib_inad": 0.13,
-    "cresc3": 1.69,
-    "cresc12": 11.56,
-    "d_inad_3m": 0.03,
-    "d_inad_12m": 0.03
-   },
-   {
-    "saldo": 212813757720,
-    "n_op": 15289,
+    "saldo": 238202393213,
+    "n_op": 18011,
     "n_op_parcial": true,
     "atraso15_90": 0.03,
-    "atraso90": 0.16,
-    "inad": 0.27,
-    "ap": 2.54,
-    "saldo_inad": 583395964,
-    "saldo_medio_op": 9211743,
+    "atraso90": 0.01,
+    "inad": 0.06,
+    "ap": 2.67,
+    "saldo_inad": 144393253,
+    "saldo_medio_op": 9241187,
+    "grupo": "Administração pública, defesa e seguridade social",
+    "part": 7.98,
+    "contrib_inad": 0.16,
+    "cresc3": 3.67,
+    "cresc12": 13.76,
+    "d_inad_3m": 0.04,
+    "d_inad_12m": 0.04
+   },
+   {
+    "saldo": 208910444475,
+    "n_op": 16532,
+    "n_op_parcial": true,
+    "atraso15_90": 0.02,
+    "atraso90": 0.17,
+    "inad": 0.29,
+    "ap": 2.56,
+    "saldo_inad": 609277383,
+    "saldo_medio_op": 8329506,
     "grupo": "Eletricidade e gás",
-    "part": 7.17,
-    "contrib_inad": 0.63,
-    "cresc3": -0.35,
-    "cresc12": -0.63,
-    "d_inad_3m": 0.0,
-    "d_inad_12m": -0.09
+    "part": 7.0,
+    "contrib_inad": 0.66,
+    "cresc3": -1.65,
+    "cresc12": -2.49,
+    "d_inad_3m": -0.02,
+    "d_inad_12m": -0.07
    },
    {
-    "saldo": 169207246046,
-    "n_op": 1549858,
+    "saldo": 169689337512,
+    "n_op": 1536338,
     "n_op_parcial": true,
-    "atraso15_90": 1.13,
-    "atraso90": 2.05,
-    "inad": 4.88,
-    "ap": 8.9,
-    "saldo_inad": 8255039956,
-    "saldo_medio_op": 101646,
+    "atraso15_90": 1.14,
+    "atraso90": 2.12,
+    "inad": 4.94,
+    "ap": 8.96,
+    "saldo_inad": 8375831739,
+    "saldo_medio_op": 102833,
     "grupo": "Construção",
-    "part": 5.7,
-    "contrib_inad": 8.95,
-    "cresc3": 1.9,
-    "cresc12": 11.66,
-    "d_inad_3m": 0.43,
-    "d_inad_12m": 0.59
+    "part": 5.69,
+    "contrib_inad": 9.03,
+    "cresc3": 1.77,
+    "cresc12": 10.36,
+    "d_inad_3m": 0.33,
+    "d_inad_12m": 0.68
    },
    {
-    "saldo": 147699015801,
-    "n_op": 2102580,
+    "saldo": 149677395952,
+    "n_op": 2043453,
     "n_op_parcial": true,
-    "atraso15_90": 0.77,
-    "atraso90": 1.68,
-    "inad": 3.71,
-    "ap": 6.09,
-    "saldo_inad": 5484449996,
-    "saldo_medio_op": 56609,
+    "atraso15_90": 0.75,
+    "atraso90": 1.67,
+    "inad": 3.82,
+    "ap": 5.97,
+    "saldo_inad": 5718887385,
+    "saldo_medio_op": 58410,
     "grupo": "Atividades administrativas e serviços complementares",
-    "part": 4.97,
-    "contrib_inad": 5.94,
-    "cresc3": 0.33,
-    "cresc12": 5.65,
-    "d_inad_3m": 0.34,
-    "d_inad_12m": 0.48
+    "part": 5.02,
+    "contrib_inad": 6.17,
+    "cresc3": 2.44,
+    "cresc12": 6.78,
+    "d_inad_3m": 0.29,
+    "d_inad_12m": 0.6
    },
    {
-    "saldo": 67826350679,
-    "n_op": 88421,
+    "saldo": 65883033396,
+    "n_op": 83309,
     "n_op_parcial": true,
-    "atraso15_90": 0.04,
+    "atraso15_90": 0.05,
     "atraso90": 0.16,
     "inad": 0.35,
-    "ap": 2.76,
-    "saldo_inad": 238291619,
-    "saldo_medio_op": 197589,
+    "ap": 2.79,
+    "saldo_inad": 231965690,
+    "saldo_medio_op": 187448,
     "grupo": "Indústrias extrativas",
-    "part": 2.28,
-    "contrib_inad": 0.26,
-    "cresc3": 5.11,
-    "cresc12": -0.1,
-    "d_inad_3m": 0.02,
-    "d_inad_12m": -0.94
+    "part": 2.21,
+    "contrib_inad": 0.25,
+    "cresc3": 3.29,
+    "cresc12": 0.31,
+    "d_inad_3m": 0.0,
+    "d_inad_12m": -0.99
    },
    {
-    "saldo": 58957550093,
-    "n_op": 1748045,
+    "saldo": 58754360135,
+    "n_op": 152498,
     "n_op_parcial": true,
-    "atraso15_90": 1.09,
-    "atraso90": 2.79,
-    "inad": 6.19,
-    "ap": 10.55,
-    "saldo_inad": 3647887707,
-    "saldo_medio_op": 29459,
-    "grupo": "Atividades profissionais, científicas e técnicas",
-    "part": 1.99,
-    "contrib_inad": 3.95,
-    "cresc3": 2.87,
-    "cresc12": 13.52,
-    "d_inad_3m": 0.24,
-    "d_inad_12m": 0.95
-   },
-   {
-    "saldo": 57424926791,
-    "n_op": 152100,
-    "n_op_parcial": true,
-    "atraso15_90": 0.73,
-    "atraso90": 1.74,
-    "inad": 3.5,
+    "atraso15_90": 0.8,
+    "atraso90": 1.73,
+    "inad": 3.33,
     "ap": 7.08,
-    "saldo_inad": 2009334639,
-    "saldo_medio_op": 245511,
+    "saldo_inad": 1959164177,
+    "saldo_medio_op": 245596,
     "grupo": "Agricultura, pecuária, produção florestal, pesca e aquicultura",
-    "part": 1.93,
-    "contrib_inad": 2.18,
-    "cresc3": 0.05,
-    "cresc12": 5.28,
-    "d_inad_3m": 0.58,
-    "d_inad_12m": 1.17
+    "part": 1.97,
+    "contrib_inad": 2.11,
+    "cresc3": 2.34,
+    "cresc12": 6.24,
+    "d_inad_3m": 0.22,
+    "d_inad_12m": 0.72
    },
    {
-    "saldo": 46626145971,
-    "n_op": 837184,
+    "saldo": 58657651629,
+    "n_op": 1755822,
     "n_op_parcial": true,
-    "atraso15_90": 0.62,
-    "atraso90": 1.33,
-    "inad": 3.48,
-    "ap": 7.31,
-    "saldo_inad": 1621031375,
-    "saldo_medio_op": 50248,
+    "atraso15_90": 1.18,
+    "atraso90": 2.84,
+    "inad": 6.13,
+    "ap": 10.51,
+    "saldo_inad": 3597961330,
+    "saldo_medio_op": 29127,
+    "grupo": "Atividades profissionais, científicas e técnicas",
+    "part": 1.97,
+    "contrib_inad": 3.88,
+    "cresc3": 1.62,
+    "cresc12": 10.64,
+    "d_inad_3m": -0.06,
+    "d_inad_12m": 0.29
+   },
+   {
+    "saldo": 46804131297,
+    "n_op": 847320,
+    "n_op_parcial": true,
+    "atraso15_90": 0.66,
+    "atraso90": 1.38,
+    "inad": 3.34,
+    "ap": 7.21,
+    "saldo_inad": 1564373350,
+    "saldo_medio_op": 50202,
     "grupo": "Saúde humana e serviços sociais",
     "part": 1.57,
-    "contrib_inad": 1.76,
-    "cresc3": 2.52,
-    "cresc12": 10.55,
-    "d_inad_3m": 0.17,
-    "d_inad_12m": 0.66
-   },
-   {
-    "saldo": 37092953056,
-    "n_op": 1861659,
-    "n_op_parcial": true,
-    "atraso15_90": 1.5,
-    "atraso90": 4.83,
-    "inad": 9.43,
-    "ap": 13.6,
-    "saldo_inad": 3497911752,
-    "saldo_medio_op": 19185,
-    "grupo": "Alojamento e alimentação",
-    "part": 1.25,
-    "contrib_inad": 3.79,
-    "cresc3": 1.47,
-    "cresc12": 8.51,
-    "d_inad_3m": 0.54,
-    "d_inad_12m": 0.96
-   },
-   {
-    "saldo": 34676081489,
-    "n_op": 74485,
-    "n_op_parcial": true,
-    "atraso15_90": 0.23,
-    "atraso90": 0.43,
-    "inad": 1.19,
-    "ap": 2.16,
-    "saldo_inad": 411279608,
-    "saldo_medio_op": 175888,
-    "grupo": "Água, esgoto, atividades de gestão de resíduos e descontaminação",
-    "part": 1.17,
-    "contrib_inad": 0.45,
-    "cresc3": -4.03,
-    "cresc12": 2.87,
-    "d_inad_3m": 0.21,
-    "d_inad_12m": 0.33
-   },
-   {
-    "saldo": 32986109135,
-    "n_op": 244745,
-    "n_op_parcial": true,
-    "atraso15_90": 0.49,
-    "atraso90": 0.9,
-    "inad": 2.74,
-    "ap": 5.49,
-    "saldo_inad": 904073483,
-    "saldo_medio_op": 109613,
-    "grupo": "Atividades imobiliárias",
-    "part": 1.11,
-    "contrib_inad": 0.98,
-    "cresc3": -0.0,
-    "cresc12": 2.39,
-    "d_inad_3m": -0.33,
-    "d_inad_12m": 0.77
-   },
-   {
-    "saldo": 30674850360,
-    "n_op": 720684,
-    "n_op_parcial": true,
-    "atraso15_90": 0.67,
-    "atraso90": 1.52,
-    "inad": 3.38,
-    "ap": 5.9,
-    "saldo_inad": 1037274211,
-    "saldo_medio_op": 35243,
-    "grupo": "Informação e comunicação",
-    "part": 1.03,
-    "contrib_inad": 1.12,
-    "cresc3": 0.05,
-    "cresc12": 1.79,
-    "d_inad_3m": 0.13,
+    "contrib_inad": 1.69,
+    "cresc3": 2.26,
+    "cresc12": 10.66,
+    "d_inad_3m": -0.13,
     "d_inad_12m": 0.36
    },
    {
-    "saldo": 24183974647,
-    "n_op": 18195,
+    "saldo": 37376256358,
+    "n_op": 1867399,
     "n_op_parcial": true,
-    "atraso15_90": 0.62,
-    "atraso90": 0.11,
-    "inad": 0.19,
-    "ap": 1.51,
-    "saldo_inad": 44997252,
-    "saldo_medio_op": 1236555,
-    "grupo": "Não informados",
-    "part": 0.81,
-    "contrib_inad": 0.05,
+    "atraso15_90": 1.65,
+    "atraso90": 4.96,
+    "inad": 9.28,
+    "ap": 13.49,
+    "saldo_inad": 3468568806,
+    "saldo_medio_op": 19258,
+    "grupo": "Alojamento e alimentação",
+    "part": 1.25,
+    "contrib_inad": 3.74,
+    "cresc3": 2.09,
+    "cresc12": 8.12,
+    "d_inad_3m": 0.39,
+    "d_inad_12m": 0.66
+   },
+   {
+    "saldo": 35322812147,
+    "n_op": 77429,
+    "n_op_parcial": true,
+    "atraso15_90": 0.24,
+    "atraso90": 0.46,
+    "inad": 1.26,
+    "ap": 2.15,
+    "saldo_inad": 446108300,
+    "saldo_medio_op": 174134,
+    "grupo": "Água, esgoto, atividades de gestão de resíduos e descontaminação",
+    "part": 1.18,
+    "contrib_inad": 0.48,
+    "cresc3": -2.63,
+    "cresc12": 4.3,
+    "d_inad_3m": 0.29,
+    "d_inad_12m": 0.39
+   },
+   {
+    "saldo": 33603583765,
+    "n_op": 697827,
+    "n_op_parcial": true,
+    "atraso15_90": 0.82,
+    "atraso90": 1.46,
+    "inad": 3.04,
+    "ap": 5.33,
+    "saldo_inad": 1022796461,
+    "saldo_medio_op": 40406,
+    "grupo": "Informação e comunicação",
+    "part": 1.13,
+    "contrib_inad": 1.1,
+    "cresc3": 9.82,
+    "cresc12": 10.18,
+    "d_inad_3m": -0.43,
+    "d_inad_12m": -0.05
+   },
+   {
+    "saldo": 33235700735,
+    "n_op": 247833,
+    "n_op_parcial": true,
+    "atraso15_90": 0.52,
+    "atraso90": 0.95,
+    "inad": 2.8,
+    "ap": 5.43,
+    "saldo_inad": 930120418,
+    "saldo_medio_op": 109497,
+    "grupo": "Atividades imobiliárias",
+    "part": 1.11,
+    "contrib_inad": 1.0,
     "cresc3": 0.37,
-    "cresc12": 5.42,
-    "d_inad_3m": 0.18,
-    "d_inad_12m": 0.18
+    "cresc12": 2.24,
+    "d_inad_3m": -0.26,
+    "d_inad_12m": 0.73
    },
    {
-    "saldo": 19148535063,
-    "n_op": 1519394,
+    "saldo": 25218321950,
+    "n_op": 23033,
     "n_op_parcial": true,
-    "atraso15_90": 1.22,
-    "atraso90": 3.04,
-    "inad": 6.65,
-    "ap": 9.41,
-    "saldo_inad": 1273994003,
-    "saldo_medio_op": 11418,
+    "atraso15_90": 0.36,
+    "atraso90": 0.22,
+    "inad": 0.74,
+    "ap": 2.07,
+    "saldo_inad": 186601725,
+    "saldo_medio_op": 1025035,
+    "grupo": "Não informados",
+    "part": 0.84,
+    "contrib_inad": 0.2,
+    "cresc3": 10.05,
+    "cresc12": 9.2,
+    "d_inad_3m": 0.72,
+    "d_inad_12m": 0.73
+   },
+   {
+    "saldo": 18539786390,
+    "n_op": 1519952,
+    "n_op_parcial": true,
+    "atraso15_90": 1.38,
+    "atraso90": 3.23,
+    "inad": 6.73,
+    "ap": 9.63,
+    "saldo_inad": 1248311904,
+    "saldo_medio_op": 11319,
     "grupo": "Outras atividades de serviços",
-    "part": 0.64,
-    "contrib_inad": 1.38,
-    "cresc3": -4.36,
-    "cresc12": 12.36,
-    "d_inad_3m": 1.18,
-    "d_inad_12m": 1.06
+    "part": 0.62,
+    "contrib_inad": 1.35,
+    "cresc3": -5.21,
+    "cresc12": 8.06,
+    "d_inad_3m": 1.04,
+    "d_inad_12m": 0.99
    },
    {
-    "saldo": 17431390420,
-    "n_op": 686604,
+    "saldo": 17387978911,
+    "n_op": 689475,
     "n_op_parcial": true,
-    "atraso15_90": 1.03,
-    "atraso90": 2.49,
-    "inad": 5.38,
-    "ap": 9.35,
-    "saldo_inad": 938012601,
-    "saldo_medio_op": 21779,
+    "atraso15_90": 1.07,
+    "atraso90": 2.62,
+    "inad": 5.37,
+    "ap": 9.4,
+    "saldo_inad": 933110612,
+    "saldo_medio_op": 21669,
     "grupo": "Educação",
-    "part": 0.59,
-    "contrib_inad": 1.02,
-    "cresc3": -2.2,
-    "cresc12": 3.0,
-    "d_inad_3m": 0.33,
-    "d_inad_12m": 0.87
+    "part": 0.58,
+    "contrib_inad": 1.01,
+    "cresc3": -1.8,
+    "cresc12": 1.59,
+    "d_inad_3m": 0.28,
+    "d_inad_12m": 0.8
    },
    {
-    "saldo": 10241264317,
-    "n_op": 273737,
+    "saldo": 10295843819,
+    "n_op": 276680,
     "n_op_parcial": true,
-    "atraso15_90": 1.0,
-    "atraso90": 1.69,
-    "inad": 4.79,
+    "atraso15_90": 1.11,
+    "atraso90": 1.78,
+    "inad": 4.74,
     "ap": 11.33,
-    "saldo_inad": 490958675,
-    "saldo_medio_op": 29278,
+    "saldo_inad": 487576283,
+    "saldo_medio_op": 28649,
     "grupo": "Artes, cultura, esporte e recreação",
     "part": 0.34,
     "contrib_inad": 0.53,
-    "cresc3": 1.18,
-    "cresc12": 10.32,
-    "d_inad_3m": 0.37,
-    "d_inad_12m": 0.87
+    "cresc3": 0.82,
+    "cresc12": 9.68,
+    "d_inad_3m": 0.0,
+    "d_inad_12m": 0.74
    },
    {
-    "saldo": 97686172,
-    "n_op": 44974,
+    "saldo": 98656710,
+    "n_op": 45703,
     "n_op_parcial": true,
-    "atraso15_90": 3.66,
-    "atraso90": 7.4,
-    "inad": 14.21,
-    "ap": 19.86,
-    "saldo_inad": 13883834,
-    "saldo_medio_op": 1986,
+    "atraso15_90": 3.87,
+    "atraso90": 7.59,
+    "inad": 14.12,
+    "ap": 19.88,
+    "saldo_inad": 13928382,
+    "saldo_medio_op": 1948,
     "grupo": "Outros",
     "part": 0.0,
     "contrib_inad": 0.02,
-    "cresc3": 5.33,
-    "cresc12": 33.44,
-    "d_inad_3m": 0.4,
-    "d_inad_12m": 0.42
+    "cresc3": 2.83,
+    "cresc12": 28.96,
+    "d_inad_3m": -0.06,
+    "d_inad_12m": 0.21
    }
   ],
   "produto_pf": [
    {
-    "saldo": 1450692250768,
-    "n_op": 9591346,
+    "saldo": 1466568056031,
+    "n_op": 9638527,
     "n_op_parcial": true,
-    "atraso15_90": 0.37,
+    "atraso15_90": 0.35,
     "atraso90": 0.14,
-    "inad": 1.46,
-    "ap": 5.07,
-    "saldo_inad": 21202111957,
-    "saldo_medio_op": 151121,
+    "inad": 1.39,
+    "ap": 5.11,
+    "saldo_inad": 20375111989,
+    "saldo_medio_op": 152029,
     "grupo": "Imobiliário",
-    "part": 30.32,
-    "contrib_inad": 7.18,
-    "cresc3": 3.41,
-    "cresc12": 13.51,
-    "d_inad_3m": 0.17,
-    "d_inad_12m": 0.28
+    "part": 30.43,
+    "contrib_inad": 6.67,
+    "cresc3": 3.1,
+    "cresc12": 13.43,
+    "d_inad_3m": 0.08,
+    "d_inad_12m": 0.18
    },
    {
-    "saldo": 817748723210,
-    "n_op": 89867518,
+    "saldo": 820479060425,
+    "n_op": 89854972,
     "n_op_parcial": true,
-    "atraso15_90": 0.46,
-    "atraso90": 1.11,
-    "inad": 3.94,
-    "ap": 5.43,
-    "saldo_inad": 32184703312,
-    "saldo_medio_op": 9099,
+    "atraso15_90": 0.49,
+    "atraso90": 1.15,
+    "inad": 4.01,
+    "ap": 5.49,
+    "saldo_inad": 32888923345,
+    "saldo_medio_op": 9131,
     "grupo": "Consignado",
-    "part": 17.09,
-    "contrib_inad": 10.9,
-    "cresc3": 1.99,
-    "cresc12": 11.24,
-    "d_inad_3m": 0.51,
-    "d_inad_12m": 1.34
+    "part": 17.02,
+    "contrib_inad": 10.76,
+    "cresc3": 1.57,
+    "cresc12": 10.37,
+    "d_inad_3m": 0.28,
+    "d_inad_12m": 1.36
    },
    {
-    "saldo": 677938273888,
-    "n_op": 3303287,
+    "saldo": 681826378054,
+    "n_op": 3305866,
     "n_op_parcial": true,
-    "atraso15_90": 1.9,
-    "atraso90": 3.92,
-    "inad": 7.84,
-    "ap": 10.84,
-    "saldo_inad": 53130611884,
-    "saldo_medio_op": 204308,
+    "atraso15_90": 1.82,
+    "atraso90": 4.35,
+    "inad": 8.75,
+    "ap": 11.69,
+    "saldo_inad": 59632878698,
+    "saldo_medio_op": 205532,
     "grupo": "Rural",
-    "part": 14.17,
-    "contrib_inad": 17.99,
-    "cresc3": -1.2,
-    "cresc12": 2.55,
-    "d_inad_3m": 1.04,
-    "d_inad_12m": 2.81
+    "part": 14.15,
+    "contrib_inad": 19.51,
+    "cresc3": -0.07,
+    "cresc12": 1.94,
+    "d_inad_3m": 0.86,
+    "d_inad_12m": 2.98
    },
    {
-    "saldo": 556030804077,
-    "n_op": 246889750,
+    "saldo": 556693094930,
+    "n_op": 247120114,
     "n_op_parcial": true,
     "atraso15_90": 0.02,
-    "atraso90": 0.21,
-    "inad": 0.27,
-    "ap": 0.62,
-    "saldo_inad": 1515890423,
-    "saldo_medio_op": 2252,
+    "atraso90": 0.24,
+    "inad": 0.3,
+    "ap": 0.65,
+    "saldo_inad": 1666798174,
+    "saldo_medio_op": 2253,
     "grupo": "Cartão — à vista",
-    "part": 11.62,
-    "contrib_inad": 0.51,
-    "cresc3": 1.29,
-    "cresc12": 11.37,
-    "d_inad_3m": -0.03,
-    "d_inad_12m": 0.24
+    "part": 11.55,
+    "contrib_inad": 0.55,
+    "cresc3": -0.27,
+    "cresc12": 8.84,
+    "d_inad_3m": 0.0,
+    "d_inad_12m": 0.27
    },
    {
-    "saldo": 430005026927,
-    "n_op": 12329820,
+    "saldo": 434446313265,
+    "n_op": 12374952,
     "n_op_parcial": true,
-    "atraso15_90": 1.01,
-    "atraso90": 2.03,
-    "inad": 6.84,
-    "ap": 8.71,
-    "saldo_inad": 29404411053,
-    "saldo_medio_op": 34843,
+    "atraso15_90": 1.03,
+    "atraso90": 1.98,
+    "inad": 6.72,
+    "ap": 8.6,
+    "saldo_inad": 29195189231,
+    "saldo_medio_op": 35074,
     "grupo": "Veículos",
-    "part": 8.99,
-    "contrib_inad": 9.96,
-    "cresc3": 2.78,
-    "cresc12": 11.18,
-    "d_inad_3m": 0.22,
-    "d_inad_12m": 1.19
+    "part": 9.01,
+    "contrib_inad": 9.55,
+    "cresc3": 2.92,
+    "cresc12": 10.49,
+    "d_inad_3m": 0.03,
+    "d_inad_12m": 1.1
    },
    {
-    "saldo": 380183690047,
-    "n_op": 256775697,
+    "saldo": 381070693496,
+    "n_op": 256506235,
     "n_op_parcial": true,
-    "atraso15_90": 2.22,
-    "atraso90": 4.94,
-    "inad": 11.81,
-    "ap": 16.12,
-    "saldo_inad": 44885963905,
-    "saldo_medio_op": 1481,
+    "atraso15_90": 2.33,
+    "atraso90": 5.1,
+    "inad": 12.14,
+    "ap": 16.44,
+    "saldo_inad": 46274192915,
+    "saldo_medio_op": 1486,
     "grupo": "Crédito pessoal",
-    "part": 7.94,
-    "contrib_inad": 15.2,
-    "cresc3": 0.99,
-    "cresc12": 5.65,
-    "d_inad_3m": 1.19,
-    "d_inad_12m": 2.6
+    "part": 7.91,
+    "contrib_inad": 15.14,
+    "cresc3": 0.56,
+    "cresc12": 3.6,
+    "d_inad_3m": 0.84,
+    "d_inad_12m": 2.67
    },
    {
-    "saldo": 183908033788,
-    "n_op": 32208203,
+    "saldo": 185617057197,
+    "n_op": 31740664,
     "n_op_parcial": true,
     "atraso15_90": 2.95,
-    "atraso90": 5.95,
-    "inad": 12.89,
-    "ap": 29.32,
-    "saldo_inad": 23711162206,
-    "saldo_medio_op": 5641,
+    "atraso90": 6.09,
+    "inad": 13.54,
+    "ap": 29.72,
+    "saldo_inad": 25124036506,
+    "saldo_medio_op": 5778,
     "grupo": "Outros",
-    "part": 3.84,
-    "contrib_inad": 8.03,
-    "cresc3": 5.12,
-    "cresc12": 3.71,
-    "d_inad_3m": -0.12,
-    "d_inad_12m": -0.14
+    "part": 3.85,
+    "contrib_inad": 8.22,
+    "cresc3": 4.92,
+    "cresc12": 7.49,
+    "d_inad_3m": 0.26,
+    "d_inad_12m": -0.1
    },
    {
-    "saldo": 177001750745,
-    "n_op": 215094261,
+    "saldo": 180391281740,
+    "n_op": 216720286,
     "n_op_parcial": true,
-    "atraso15_90": 7.79,
-    "atraso90": 40.09,
-    "inad": 42.63,
-    "ap": 49.96,
-    "saldo_inad": 75458533191,
-    "saldo_medio_op": 823,
+    "atraso15_90": 7.97,
+    "atraso90": 40.29,
+    "inad": 42.5,
+    "ap": 49.8,
+    "saldo_inad": 76668800238,
+    "saldo_medio_op": 832,
     "grupo": "Cartão — parcelado/financiado",
-    "part": 3.7,
-    "contrib_inad": 25.55,
-    "cresc3": 2.35,
-    "cresc12": 13.95,
-    "d_inad_3m": 2.25,
-    "d_inad_12m": 5.37
+    "part": 3.74,
+    "contrib_inad": 25.09,
+    "cresc3": 5.42,
+    "cresc12": 12.99,
+    "d_inad_3m": 1.99,
+    "d_inad_12m": 4.68
    },
    {
-    "saldo": 40599173579,
-    "n_op": 29353770,
+    "saldo": 40898423875,
+    "n_op": 29492685,
     "n_op_parcial": true,
-    "atraso15_90": 6.04,
-    "atraso90": 15.96,
-    "inad": 16.13,
-    "ap": 19.63,
-    "saldo_inad": 6548018293,
-    "saldo_medio_op": 1383,
+    "atraso15_90": 6.37,
+    "atraso90": 16.3,
+    "inad": 16.46,
+    "ap": 20.03,
+    "saldo_inad": 6733107086,
+    "saldo_medio_op": 1387,
     "grupo": "Cheque especial",
     "part": 0.85,
-    "contrib_inad": 2.22,
-    "cresc3": 4.49,
-    "cresc12": 9.8,
-    "d_inad_3m": -0.07,
-    "d_inad_12m": 1.16
+    "contrib_inad": 2.2,
+    "cresc3": 5.99,
+    "cresc12": 10.01,
+    "d_inad_3m": -0.1,
+    "d_inad_12m": 0.64
    },
    {
-    "saldo": 34633686977,
-    "n_op": 9428,
+    "saldo": 36550553418,
+    "n_op": 9647,
     "n_op_parcial": true,
-    "atraso15_90": 1.04,
-    "atraso90": 2.53,
+    "atraso15_90": 0.87,
+    "atraso90": 2.63,
     "inad": 3.69,
-    "ap": 10.91,
-    "saldo_inad": 1277946000,
-    "saldo_medio_op": 3419947,
+    "ap": 10.7,
+    "saldo_inad": 1347867099,
+    "saldo_medio_op": 3533776,
     "grupo": "Comércio exterior",
-    "part": 0.72,
-    "contrib_inad": 0.43,
-    "cresc3": 5.96,
-    "cresc12": 38.39,
-    "d_inad_3m": 0.68,
-    "d_inad_12m": 0.99
-   },
-   {
-    "saldo": 24973894262,
-    "n_op": 35677981,
-    "n_op_parcial": true,
-    "atraso15_90": 18.37,
-    "atraso90": 21.0,
-    "inad": 21.01,
-    "ap": 28.15,
-    "saldo_inad": 5247395491,
-    "saldo_medio_op": 700,
-    "grupo": "Cartão — rotativo",
-    "part": 0.52,
-    "contrib_inad": 1.78,
-    "cresc3": 4.02,
-    "cresc12": 3.44,
-    "d_inad_3m": 0.93,
-    "d_inad_12m": 6.31
-   },
-   {
-    "saldo": 10027230516,
-    "n_op": 360379,
-    "n_op_parcial": true,
-    "atraso15_90": 3.28,
-    "atraso90": 5.81,
-    "inad": 7.3,
-    "ap": 10.99,
-    "saldo_inad": 731899611,
-    "saldo_medio_op": 26410,
-    "grupo": "Capital de giro",
-    "part": 0.21,
-    "contrib_inad": 0.25,
-    "cresc3": -6.61,
-    "cresc12": -7.32,
-    "d_inad_3m": 0.2,
+    "part": 0.76,
+    "contrib_inad": 0.44,
+    "cresc3": 11.03,
+    "cresc12": 14.52,
+    "d_inad_3m": 0.66,
     "d_inad_12m": 1.12
    },
    {
-    "saldo": 1485764343,
-    "n_op": 121522,
+    "saldo": 23489920475,
+    "n_op": 34164555,
     "n_op_parcial": true,
-    "atraso15_90": 1.83,
-    "atraso90": 3.69,
-    "inad": 3.79,
-    "ap": 5.15,
-    "saldo_inad": 56245308,
-    "saldo_medio_op": 11491,
+    "atraso15_90": 19.93,
+    "atraso90": 20.76,
+    "inad": 20.77,
+    "ap": 28.43,
+    "saldo_inad": 4879482244,
+    "saldo_medio_op": 687,
+    "grupo": "Cartão — rotativo",
+    "part": 0.49,
+    "contrib_inad": 1.6,
+    "cresc3": -3.66,
+    "cresc12": -3.12,
+    "d_inad_3m": 1.73,
+    "d_inad_12m": 6.42
+   },
+   {
+    "saldo": 9927492201,
+    "n_op": 365270,
+    "n_op_parcial": true,
+    "atraso15_90": 3.19,
+    "atraso90": 6.16,
+    "inad": 8.0,
+    "ap": 11.27,
+    "saldo_inad": 794099943,
+    "saldo_medio_op": 25871,
+    "grupo": "Capital de giro",
+    "part": 0.21,
+    "contrib_inad": 0.26,
+    "cresc3": -8.47,
+    "cresc12": -7.2,
+    "d_inad_3m": 0.22,
+    "d_inad_12m": 1.29
+   },
+   {
+    "saldo": 1489477004,
+    "n_op": 121233,
+    "n_op_parcial": true,
+    "atraso15_90": 2.01,
+    "atraso90": 3.62,
+    "inad": 3.72,
+    "ap": 5.14,
+    "saldo_inad": 55354494,
+    "saldo_medio_op": 11521,
     "grupo": "Recebíveis descontados",
     "part": 0.03,
     "contrib_inad": 0.02,
-    "cresc3": -4.53,
-    "cresc12": -28.52,
-    "d_inad_3m": -0.19,
-    "d_inad_12m": 0.85
+    "cresc3": -2.86,
+    "cresc12": -27.81,
+    "d_inad_3m": -0.07,
+    "d_inad_12m": 0.69
    },
    {
     "saldo": 43361,
@@ -2079,13 +2089,13 @@
     "grupo": "Arrendamento",
     "part": 0.0,
     "contrib_inad": 0.0,
-    "cresc3": -62.75,
-    "cresc12": -83.56,
+    "cresc3": -61.68,
+    "cresc12": -82.56,
     "d_inad_3m": null,
     "d_inad_12m": null
    },
    {
-    "saldo": 10373,
+    "saldo": 12835,
     "n_op": null,
     "n_op_parcial": true,
     "atraso15_90": null,
@@ -2097,246 +2107,246 @@
     "grupo": "Infraestrutura",
     "part": 0.0,
     "contrib_inad": 0.0,
-    "cresc3": 31.29,
-    "cresc12": 17.57,
+    "cresc3": 53.4,
+    "cresc12": 45.47,
     "d_inad_3m": null,
     "d_inad_12m": null
    }
   ],
   "produto_pj": [
    {
-    "saldo": 1122760959222,
-    "n_op": 5947543,
+    "saldo": 1134357729359,
+    "n_op": 5712281,
     "n_op_parcial": true,
-    "atraso15_90": 0.31,
-    "atraso90": 0.92,
-    "inad": 1.96,
-    "ap": 6.21,
-    "saldo_inad": 22017107965,
-    "saldo_medio_op": 149475,
+    "atraso15_90": 0.32,
+    "atraso90": 0.89,
+    "inad": 1.97,
+    "ap": 6.72,
+    "saldo_inad": 22373317775,
+    "saldo_medio_op": 156515,
     "grupo": "Outros",
-    "part": 37.8,
-    "contrib_inad": 23.86,
-    "cresc3": 0.63,
-    "cresc12": 6.79,
-    "d_inad_3m": -0.01,
+    "part": 38.01,
+    "contrib_inad": 24.13,
+    "cresc3": 3.52,
+    "cresc12": 8.15,
+    "d_inad_3m": -0.03,
     "d_inad_12m": 0.06
    },
    {
-    "saldo": 848044635781,
-    "n_op": 6638652,
+    "saldo": 846112345447,
+    "n_op": 6570330,
     "n_op_parcial": true,
-    "atraso15_90": 0.94,
-    "atraso90": 2.0,
-    "inad": 5.58,
-    "ap": 9.27,
-    "saldo_inad": 47338742741,
-    "saldo_medio_op": 119858,
+    "atraso15_90": 0.99,
+    "atraso90": 2.1,
+    "inad": 5.56,
+    "ap": 9.3,
+    "saldo_inad": 47016545708,
+    "saldo_medio_op": 120765,
     "grupo": "Capital de giro",
-    "part": 28.55,
-    "contrib_inad": 51.3,
-    "cresc3": -1.27,
-    "cresc12": 6.67,
-    "d_inad_3m": 0.51,
+    "part": 28.35,
+    "contrib_inad": 50.7,
+    "cresc3": -0.03,
+    "cresc12": 5.85,
+    "d_inad_3m": 0.24,
+    "d_inad_12m": 0.99
+   },
+   {
+    "saldo": 320261872119,
+    "n_op": 37959,
+    "n_op_parcial": true,
+    "atraso15_90": 0.19,
+    "atraso90": 0.45,
+    "inad": 0.58,
+    "ap": 2.63,
+    "saldo_inad": 1864490255,
+    "saldo_medio_op": 6254159,
+    "grupo": "Comércio exterior",
+    "part": 10.73,
+    "contrib_inad": 2.01,
+    "cresc3": 4.27,
+    "cresc12": 0.05,
+    "d_inad_3m": 0.09,
+    "d_inad_12m": -0.2
+   },
+   {
+    "saldo": 185194195119,
+    "n_op": 851039,
+    "n_op_parcial": true,
+    "atraso15_90": 0.63,
+    "atraso90": 1.34,
+    "inad": 4.41,
+    "ap": 7.36,
+    "saldo_inad": 8162883164,
+    "saldo_medio_op": 203159,
+    "grupo": "Veículos",
+    "part": 6.21,
+    "contrib_inad": 8.8,
+    "cresc3": -0.65,
+    "cresc12": -1.22,
+    "d_inad_3m": 0.28,
     "d_inad_12m": 1.27
    },
    {
-    "saldo": 316382553563,
-    "n_op": 37523,
+    "saldo": 167666564034,
+    "n_op": 21201,
     "n_op_parcial": true,
-    "atraso15_90": 0.23,
-    "atraso90": 0.41,
-    "inad": 0.53,
-    "ap": 2.76,
-    "saldo_inad": 1681678434,
-    "saldo_medio_op": 6128110,
-    "grupo": "Comércio exterior",
-    "part": 10.65,
-    "contrib_inad": 1.82,
-    "cresc3": 3.97,
-    "cresc12": -1.5,
-    "d_inad_3m": 0.09,
-    "d_inad_12m": -0.17
-   },
-   {
-    "saldo": 185941760518,
-    "n_op": 854015,
-    "n_op_parcial": true,
-    "atraso15_90": 0.61,
-    "atraso90": 1.28,
-    "inad": 4.39,
-    "ap": 7.33,
-    "saldo_inad": 8155564673,
-    "saldo_medio_op": 203247,
-    "grupo": "Veículos",
-    "part": 6.26,
-    "contrib_inad": 8.84,
-    "cresc3": -0.41,
-    "cresc12": -4.85,
-    "d_inad_3m": 0.32,
-    "d_inad_12m": 1.44
-   },
-   {
-    "saldo": 163936506902,
-    "n_op": 21302,
-    "n_op_parcial": true,
-    "atraso15_90": 0.25,
-    "atraso90": 0.56,
-    "inad": 0.85,
-    "ap": 1.34,
-    "saldo_inad": 1388235988,
-    "saldo_medio_op": 6044964,
+    "atraso15_90": 0.26,
+    "atraso90": 0.55,
+    "inad": 0.83,
+    "ap": 1.39,
+    "saldo_inad": 1389690260,
+    "saldo_medio_op": 6150765,
     "grupo": "Rural",
-    "part": 5.52,
+    "part": 5.62,
     "contrib_inad": 1.5,
-    "cresc3": 2.18,
-    "cresc12": 24.42,
-    "d_inad_3m": 0.14,
-    "d_inad_12m": 0.31
-   },
-   {
-    "saldo": 120948016273,
-    "n_op": 6731,
-    "n_op_parcial": true,
-    "atraso15_90": 0.03,
-    "atraso90": 0.02,
-    "inad": 0.08,
-    "ap": 4.98,
-    "saldo_inad": 101355794,
-    "saldo_medio_op": 10773597,
-    "grupo": "Infraestrutura",
-    "part": 4.07,
-    "contrib_inad": 0.11,
-    "cresc3": -1.4,
-    "cresc12": -3.9,
-    "d_inad_3m": 0.05,
-    "d_inad_12m": 0.05
-   },
-   {
-    "saldo": 89046259292,
-    "n_op": 10064,
-    "n_op_parcial": true,
-    "atraso15_90": 0.32,
-    "atraso90": 0.34,
-    "inad": 1.37,
-    "ap": 3.0,
-    "saldo_inad": 1215591839,
-    "saldo_medio_op": 7439747,
-    "grupo": "Imobiliário",
-    "part": 3.0,
-    "contrib_inad": 1.32,
-    "cresc3": 3.43,
-    "cresc12": 16.2,
-    "d_inad_3m": 0.33,
-    "d_inad_12m": 0.6
-   },
-   {
-    "saldo": 48020484677,
-    "n_op": 7562179,
-    "n_op_parcial": true,
-    "atraso15_90": 0.01,
-    "atraso90": 0.08,
-    "inad": 0.08,
-    "ap": 1.23,
-    "saldo_inad": 38560110,
-    "saldo_medio_op": 6333,
-    "grupo": "Cartão — à vista",
-    "part": 1.62,
-    "contrib_inad": 0.04,
-    "cresc3": 4.71,
-    "cresc12": 16.68,
-    "d_inad_3m": 0.0,
-    "d_inad_12m": 0.02
-   },
-   {
-    "saldo": 36479384637,
-    "n_op": 5190169,
-    "n_op_parcial": true,
-    "atraso15_90": 1.44,
-    "atraso90": 3.71,
-    "inad": 3.82,
-    "ap": 9.77,
-    "saldo_inad": 1392373739,
-    "saldo_medio_op": 6165,
-    "grupo": "Recebíveis descontados",
-    "part": 1.23,
-    "contrib_inad": 1.51,
-    "cresc3": -3.9,
-    "cresc12": -4.78,
-    "d_inad_3m": -0.34,
+    "cresc3": 4.45,
+    "cresc12": 23.75,
+    "d_inad_3m": 0.04,
     "d_inad_12m": 0.25
    },
    {
-    "saldo": 20136227947,
-    "n_op": 2406505,
+    "saldo": 120897711617,
+    "n_op": 6769,
     "n_op_parcial": true,
-    "atraso15_90": 6.37,
-    "atraso90": 19.86,
-    "inad": 20.33,
-    "ap": 25.19,
-    "saldo_inad": 4094028375,
-    "saldo_medio_op": 8272,
+    "atraso15_90": 0.04,
+    "atraso90": 0.02,
+    "inad": 0.11,
+    "ap": 5.0,
+    "saldo_inad": 128924085,
+    "saldo_medio_op": 10690569,
+    "grupo": "Infraestrutura",
+    "part": 4.05,
+    "contrib_inad": 0.14,
+    "cresc3": -1.79,
+    "cresc12": -4.18,
+    "d_inad_3m": 0.08,
+    "d_inad_12m": 0.08
+   },
+   {
+    "saldo": 89908153861,
+    "n_op": 9776,
+    "n_op_parcial": true,
+    "atraso15_90": 0.28,
+    "atraso90": 0.38,
+    "inad": 1.43,
+    "ap": 3.12,
+    "saldo_inad": 1286169485,
+    "saldo_medio_op": 7735825,
+    "grupo": "Imobiliário",
+    "part": 3.01,
+    "contrib_inad": 1.39,
+    "cresc3": 3.49,
+    "cresc12": 15.33,
+    "d_inad_3m": 0.18,
+    "d_inad_12m": 0.74
+   },
+   {
+    "saldo": 50717382584,
+    "n_op": 7560913,
+    "n_op_parcial": true,
+    "atraso15_90": 0.01,
+    "atraso90": 0.06,
+    "inad": 0.06,
+    "ap": 1.24,
+    "saldo_inad": 30293399,
+    "saldo_medio_op": 6676,
+    "grupo": "Cartão — à vista",
+    "part": 1.7,
+    "contrib_inad": 0.03,
+    "cresc3": 7.95,
+    "cresc12": 18.82,
+    "d_inad_3m": -0.02,
+    "d_inad_12m": 0.0
+   },
+   {
+    "saldo": 35472816567,
+    "n_op": 5265790,
+    "n_op_parcial": true,
+    "atraso15_90": 1.98,
+    "atraso90": 3.91,
+    "inad": 4.01,
+    "ap": 9.98,
+    "saldo_inad": 1423915197,
+    "saldo_medio_op": 5890,
+    "grupo": "Recebíveis descontados",
+    "part": 1.19,
+    "contrib_inad": 1.54,
+    "cresc3": -2.02,
+    "cresc12": -7.59,
+    "d_inad_3m": -0.42,
+    "d_inad_12m": 0.27
+   },
+   {
+    "saldo": 20646643326,
+    "n_op": 2429415,
+    "n_op_parcial": true,
+    "atraso15_90": 6.84,
+    "atraso90": 19.48,
+    "inad": 19.96,
+    "ap": 24.95,
+    "saldo_inad": 4120502733,
+    "saldo_medio_op": 8400,
     "grupo": "Cheque especial",
-    "part": 0.68,
+    "part": 0.69,
     "contrib_inad": 4.44,
-    "cresc3": -1.68,
-    "cresc12": 13.23,
-    "d_inad_3m": 1.63,
-    "d_inad_12m": 2.66
+    "cresc3": 4.37,
+    "cresc12": 18.07,
+    "d_inad_3m": 0.07,
+    "d_inad_12m": 1.24
    },
    {
-    "saldo": 10698940299,
-    "n_op": 4022939,
+    "saldo": 10321815014,
+    "n_op": 4068949,
     "n_op_parcial": true,
-    "atraso15_90": 9.7,
-    "atraso90": 41.71,
-    "inad": 43.98,
-    "ap": 54.69,
-    "saldo_inad": 4705435899,
-    "saldo_medio_op": 2324,
+    "atraso15_90": 10.74,
+    "atraso90": 44.23,
+    "inad": 46.66,
+    "ap": 57.85,
+    "saldo_inad": 4816495330,
+    "saldo_medio_op": 2346,
     "grupo": "Cartão — parcelado/financiado",
-    "part": 0.36,
-    "contrib_inad": 5.1,
-    "cresc3": 13.26,
-    "cresc12": 18.73,
-    "d_inad_3m": -4.69,
-    "d_inad_12m": 2.04
+    "part": 0.35,
+    "contrib_inad": 5.19,
+    "cresc3": 10.63,
+    "cresc12": 28.8,
+    "d_inad_3m": -3.08,
+    "d_inad_12m": -2.99
    },
    {
-    "saldo": 5832580057,
-    "n_op": 892644,
+    "saldo": 1669777272,
+    "n_op": 13900,
     "n_op_parcial": true,
-    "atraso15_90": 6.67,
-    "atraso90": 1.15,
-    "inad": 1.15,
-    "ap": 3.65,
-    "saldo_inad": 66946709,
-    "saldo_medio_op": 6434,
-    "grupo": "Cartão — rotativo",
-    "part": 0.2,
-    "contrib_inad": 0.07,
-    "cresc3": 328.4,
-    "cresc12": 30.3,
-    "d_inad_3m": -0.34,
-    "d_inad_12m": 0.09
-   },
-   {
-    "saldo": 1684374688,
-    "n_op": 14060,
-    "n_op_parcial": true,
-    "atraso15_90": 1.43,
-    "atraso90": 0.81,
-    "inad": 4.76,
-    "ap": 8.06,
-    "saldo_inad": 80107866,
-    "saldo_medio_op": 77578,
+    "atraso15_90": 1.52,
+    "atraso90": 0.71,
+    "inad": 5.33,
+    "ap": 8.55,
+    "saldo_inad": 89027304,
+    "saldo_medio_op": 87935,
     "grupo": "Arrendamento",
     "part": 0.06,
-    "contrib_inad": 0.09,
-    "cresc3": -10.39,
-    "cresc12": -1.86,
-    "d_inad_3m": 0.76,
-    "d_inad_12m": 3.02
+    "contrib_inad": 0.1,
+    "cresc3": 0.83,
+    "cresc12": -4.27,
+    "d_inad_3m": 0.71,
+    "d_inad_12m": -1.01
+   },
+   {
+    "saldo": 1302481808,
+    "n_op": 891307,
+    "n_op_parcial": true,
+    "atraso15_90": 28.17,
+    "atraso90": 2.48,
+    "inad": 2.48,
+    "ap": 14.09,
+    "saldo_inad": 32319813,
+    "saldo_medio_op": 1443,
+    "grupo": "Cartão — rotativo",
+    "part": 0.04,
+    "contrib_inad": 0.03,
+    "cresc3": 8.24,
+    "cresc12": -20.96,
+    "d_inad_3m": 0.17,
+    "d_inad_12m": 1.64
    },
    {
     "saldo": 100991,
@@ -2351,13 +2361,13 @@
     "grupo": "Crédito pessoal",
     "part": 0.0,
     "contrib_inad": 0.0,
-    "cresc3": -99.14,
-    "cresc12": -97.3,
+    "cresc3": -7.48,
+    "cresc12": -97.28,
     "d_inad_3m": null,
     "d_inad_12m": null
    },
    {
-    "saldo": 5021,
+    "saldo": 4838,
     "n_op": null,
     "n_op_parcial": true,
     "atraso15_90": null,
@@ -2370,7 +2380,7 @@
     "part": 0.0,
     "contrib_inad": 0.0,
     "cresc3": null,
-    "cresc12": -94.25,
+    "cresc12": null,
     "d_inad_3m": null,
     "d_inad_12m": null
    }
@@ -2383,555 +2393,555 @@
     "inad": null
    },
    "Capital de giro": {
-    "saldo": 7708558688,
-    "inad": 6.87
+    "saldo": 7606846135,
+    "inad": 7.82
    },
    "Cartão — parcelado/financiado": {
-    "saldo": 11392451805,
-    "inad": 28.65
+    "saldo": 11983030664,
+    "inad": 29.56
    },
    "Cartão — rotativo": {
-    "saldo": 2166539008,
-    "inad": 6.57
+    "saldo": 2017498496,
+    "inad": 4.66
    },
    "Cartão — à vista": {
-    "saldo": 73098784392,
-    "inad": 0.0
+    "saldo": 76109634722,
+    "inad": 0.01
    },
    "Cheque especial": {
-    "saldo": 6448855993,
-    "inad": 11.69
+    "saldo": 6903498170,
+    "inad": 11.21
    },
    "Comércio exterior": {
-    "saldo": 33500732108,
-    "inad": 3.79
+    "saldo": 35412691770,
+    "inad": 3.78
    },
    "Consignado": {
-    "saldo": 32676633186,
-    "inad": 2.05
+    "saldo": 41291752726,
+    "inad": 1.82
    },
    "Crédito pessoal": {
-    "saldo": 76169542070,
-    "inad": 8.05
+    "saldo": 79410156242,
+    "inad": 8.88
    },
    "Imobiliário": {
-    "saldo": 159027517679,
-    "inad": 0.67
+    "saldo": 167348659531,
+    "inad": 0.65
    },
    "Outros": {
-    "saldo": 52389494056,
-    "inad": 11.86
+    "saldo": 55637462065,
+    "inad": 12.63
    },
    "Recebíveis descontados": {
-    "saldo": 1023668997,
-    "inad": 3.62
+    "saldo": 1050319694,
+    "inad": 3.45
    },
    "Rural": {
-    "saldo": 484151335444,
-    "inad": 6.98
+    "saldo": 488420975423,
+    "inad": 7.84
    },
    "Veículos": {
-    "saldo": 32604703981,
-    "inad": 4.28
+    "saldo": 33015842555,
+    "inad": 4.42
    }
   },
   "Até 1 salário mínimo": {
    "Capital de giro": {
-    "saldo": 78750009,
-    "inad": 19.79
+    "saldo": 73056295,
+    "inad": 17.79
    },
    "Cartão — parcelado/financiado": {
-    "saldo": 21338716625,
-    "inad": 38.84
+    "saldo": 21716616812,
+    "inad": 38.88
    },
    "Cartão — rotativo": {
-    "saldo": 3811163332,
-    "inad": 38.28
+    "saldo": 3708845378,
+    "inad": 38.51
    },
    "Cartão — à vista": {
-    "saldo": 42465940636,
-    "inad": 0.01
+    "saldo": 42431692634,
+    "inad": 0.11
    },
    "Cheque especial": {
-    "saldo": 1393663412,
-    "inad": 25.53
+    "saldo": 1404166592,
+    "inad": 27.06
    },
    "Comércio exterior": {
-    "saldo": 36363037,
+    "saldo": 10505036,
     "inad": null
    },
    "Consignado": {
-    "saldo": 129122278251,
-    "inad": 4.13
+    "saldo": 129233527853,
+    "inad": 4.23
    },
    "Crédito pessoal": {
-    "saldo": 41791510012,
-    "inad": 19.88
+    "saldo": 41731753604,
+    "inad": 20.41
    },
    "Imobiliário": {
-    "saldo": 32601582541,
-    "inad": 3.05
+    "saldo": 33405444421,
+    "inad": 2.9
    },
    "Outros": {
-    "saldo": 8938169850,
-    "inad": 16.85
+    "saldo": 9643484232,
+    "inad": 16.04
    },
    "Recebíveis descontados": {
-    "saldo": 14630673,
+    "saldo": 14610176,
     "inad": null
    },
    "Rural": {
-    "saldo": 8969352952,
-    "inad": 17.35
+    "saldo": 8871510420,
+    "inad": 19.68
    },
    "Veículos": {
-    "saldo": 13743111386,
-    "inad": 7.47
+    "saldo": 13644679087,
+    "inad": 7.65
    }
   },
   "Indisponível": {
    "Capital de giro": {
-    "saldo": 37825048,
+    "saldo": 36642080,
     "inad": null
    },
    "Cartão — parcelado/financiado": {
-    "saldo": 10143852796,
-    "inad": 56.88
+    "saldo": 10153646118,
+    "inad": 51.55
    },
    "Cartão — rotativo": {
-    "saldo": 2411813754,
-    "inad": 63.43
+    "saldo": 2406894969,
+    "inad": 63.13
    },
    "Cartão — à vista": {
-    "saldo": 15813832623,
-    "inad": 9.37
+    "saldo": 14725296124,
+    "inad": 9.99
    },
    "Cheque especial": {
-    "saldo": 658496410,
-    "inad": 30.3
+    "saldo": 455338169,
+    "inad": 44.88
    },
    "Comércio exterior": {
-    "saldo": 6895366,
+    "saldo": 1731104,
     "inad": null
    },
    "Consignado": {
-    "saldo": 34394407102,
-    "inad": 7.98
+    "saldo": 27478305608,
+    "inad": 9.68
    },
    "Crédito pessoal": {
-    "saldo": 9848660794,
-    "inad": 22.29
+    "saldo": 8231237554,
+    "inad": 17.74
    },
    "Imobiliário": {
-    "saldo": 27418118723,
-    "inad": 2.14
+    "saldo": 22740021847,
+    "inad": 2.59
    },
    "Infraestrutura": {
-    "saldo": 3895,
+    "saldo": 4270,
     "inad": null
    },
    "Outros": {
-    "saldo": 11586019619,
-    "inad": 20.18
+    "saldo": 9431323044,
+    "inad": 26.8
    },
    "Recebíveis descontados": {
-    "saldo": 7399519,
+    "saldo": 15305105,
     "inad": null
    },
    "Rural": {
-    "saldo": 10213727229,
-    "inad": 18.0
+    "saldo": 9882177203,
+    "inad": 21.25
    },
    "Veículos": {
-    "saldo": 24506287488,
-    "inad": 3.17
+    "saldo": 26502779177,
+    "inad": 3.08
    }
   },
   "Mais de 1 a 2 salários mínimos": {
    "Capital de giro": {
-    "saldo": 140014782,
-    "inad": 15.14
+    "saldo": 134308695,
+    "inad": 15.69
    },
    "Cartão — parcelado/financiado": {
-    "saldo": 36486469802,
-    "inad": 45.18
+    "saldo": 37240163197,
+    "inad": 45.15
    },
    "Cartão — rotativo": {
-    "saldo": 4679970099,
-    "inad": 17.62
+    "saldo": 4355980525,
+    "inad": 16.61
    },
    "Cartão — à vista": {
-    "saldo": 75762947218,
-    "inad": 0.01
+    "saldo": 75494141656,
+    "inad": 0.05
    },
    "Cheque especial": {
-    "saldo": 5155460260,
-    "inad": 22.97
+    "saldo": 5144907777,
+    "inad": 23.68
    },
    "Consignado": {
-    "saldo": 148708874602,
-    "inad": 5.55
+    "saldo": 151073509178,
+    "inad": 5.75
    },
    "Crédito pessoal": {
-    "saldo": 63505184733,
-    "inad": 13.78
+    "saldo": 63958866248,
+    "inad": 14.06
    },
    "Imobiliário": {
-    "saldo": 223790945711,
-    "inad": 2.58
+    "saldo": 229227394282,
+    "inad": 2.43
    },
    "Infraestrutura": {
-    "saldo": 3337,
+    "saldo": 3970,
     "inad": null
    },
    "Outros": {
-    "saldo": 19520488850,
-    "inad": 16.26
+    "saldo": 19350872579,
+    "inad": 16.78
    },
    "Recebíveis descontados": {
-    "saldo": 25867949,
+    "saldo": 24769247,
     "inad": null
    },
    "Rural": {
-    "saldo": 11115525320,
-    "inad": 8.5
+    "saldo": 11105892141,
+    "inad": 9.81
    },
    "Veículos": {
-    "saldo": 48355388673,
-    "inad": 12.11
+    "saldo": 48422902987,
+    "inad": 12.07
    }
   },
   "Mais de 10 a 20 salários mínimos": {
    "Capital de giro": {
-    "saldo": 976114381,
-    "inad": 6.02
+    "saldo": 973810296,
+    "inad": 6.16
    },
    "Cartão — parcelado/financiado": {
-    "saldo": 19314775071,
-    "inad": 38.09
+    "saldo": 19788066407,
+    "inad": 38.8
    },
    "Cartão — rotativo": {
-    "saldo": 2099987010,
-    "inad": 7.16
+    "saldo": 1901127771,
+    "inad": 6.02
    },
    "Cartão — à vista": {
-    "saldo": 93350453715,
-    "inad": 0.0
+    "saldo": 93332936503,
+    "inad": 0.01
    },
    "Cheque especial": {
-    "saldo": 7499561122,
-    "inad": 12.62
+    "saldo": 7536101040,
+    "inad": 13.26
    },
    "Comércio exterior": {
-    "saldo": 842243361,
-    "inad": 0.61
+    "saldo": 887801746,
+    "inad": 0.75
    },
    "Consignado": {
-    "saldo": 83114838614,
-    "inad": 2.03
+    "saldo": 83651640048,
+    "inad": 2.04
    },
    "Crédito pessoal": {
-    "saldo": 45522858770,
-    "inad": 8.8
+    "saldo": 45332865567,
+    "inad": 9.28
    },
    "Imobiliário": {
-    "saldo": 225372734183,
-    "inad": 0.68
+    "saldo": 226309168195,
+    "inad": 0.67
    },
    "Outros": {
-    "saldo": 24038540681,
-    "inad": 10.5
+    "saldo": 24530231392,
+    "inad": 10.83
    },
    "Recebíveis descontados": {
-    "saldo": 160422185,
-    "inad": 4.03
+    "saldo": 146657124,
+    "inad": 4.33
    },
    "Rural": {
-    "saldo": 64605662426,
-    "inad": 9.79
+    "saldo": 64206323921,
+    "inad": 10.83
    },
    "Veículos": {
-    "saldo": 51271156228,
-    "inad": 3.93
+    "saldo": 51337319308,
+    "inad": 4.03
    }
   },
   "Mais de 2 a 3 salários mínimos": {
    "Capital de giro": {
-    "saldo": 133390004,
-    "inad": 9.99
+    "saldo": 135220683,
+    "inad": 9.68
    },
    "Cartão — parcelado/financiado": {
-    "saldo": 20713952101,
-    "inad": 47.32
+    "saldo": 21090536801,
+    "inad": 47.29
    },
    "Cartão — rotativo": {
-    "saldo": 2750539506,
-    "inad": 11.51
+    "saldo": 2580615904,
+    "inad": 10.55
    },
    "Cartão — à vista": {
-    "saldo": 56673895760,
-    "inad": 0.01
+    "saldo": 56386954093,
+    "inad": 0.02
    },
    "Cheque especial": {
-    "saldo": 4222105922,
-    "inad": 18.54
+    "saldo": 4207730343,
+    "inad": 18.92
    },
    "Comércio exterior": {
-    "saldo": 10779206,
+    "saldo": 12017673,
     "inad": null
    },
    "Consignado": {
-    "saldo": 94174247463,
-    "inad": 4.27
+    "saldo": 94113714138,
+    "inad": 4.38
    },
    "Crédito pessoal": {
-    "saldo": 36649566966,
-    "inad": 12.69
+    "saldo": 36665116091,
+    "inad": 13.14
    },
    "Imobiliário": {
-    "saldo": 208965293119,
-    "inad": 1.91
+    "saldo": 211243226016,
+    "inad": 1.8
+   },
+   "Infraestrutura": {
+    "saldo": 2117,
+    "inad": null
    },
    "Outros": {
-    "saldo": 14813170225,
-    "inad": 12.58
+    "saldo": 14763743814,
+    "inad": 12.93
    },
    "Recebíveis descontados": {
-    "saldo": 27426553,
+    "saldo": 25258129,
     "inad": null
    },
    "Rural": {
-    "saldo": 12115928932,
-    "inad": 7.97
+    "saldo": 12105323022,
+    "inad": 8.76
    },
    "Veículos": {
-    "saldo": 42092435511,
-    "inad": 9.13
+    "saldo": 42024857223,
+    "inad": 8.74
    }
   },
   "Mais de 3 a 5 salários mínimos": {
    "Capital de giro": {
-    "saldo": 241210247,
-    "inad": 8.66
+    "saldo": 241647651,
+    "inad": 8.71
    },
    "Cartão — parcelado/financiado": {
-    "saldo": 26637583975,
-    "inad": 44.42
+    "saldo": 27164467757,
+    "inad": 44.33
    },
    "Cartão — rotativo": {
-    "saldo": 3244308048,
-    "inad": 11.67
+    "saldo": 3062276877,
+    "inad": 11.33
    },
    "Cartão — à vista": {
-    "saldo": 84263471983,
+    "saldo": 84093337577,
     "inad": 0.01
    },
    "Cheque especial": {
-    "saldo": 6385149217,
-    "inad": 15.67
+    "saldo": 6385101708,
+    "inad": 15.96
    },
    "Comércio exterior": {
-    "saldo": 12692237,
+    "saldo": 5448230,
     "inad": null
    },
    "Consignado": {
-    "saldo": 134571633848,
-    "inad": 3.66
+    "saldo": 135173331644,
+    "inad": 3.72
    },
    "Crédito pessoal": {
-    "saldo": 48524341804,
-    "inad": 10.64
+    "saldo": 48533994636,
+    "inad": 11.0
    },
    "Imobiliário": {
-    "saldo": 257311155597,
-    "inad": 1.39
+    "saldo": 259085677685,
+    "inad": 1.3
    },
    "Infraestrutura": {
     "saldo": 2477,
     "inad": null
    },
    "Outros": {
-    "saldo": 22591728196,
-    "inad": 11.69
+    "saldo": 22541449580,
+    "inad": 11.98
    },
    "Recebíveis descontados": {
-    "saldo": 57820822,
-    "inad": 3.06
+    "saldo": 56238045,
+    "inad": 3.28
    },
    "Rural": {
-    "saldo": 25069892719,
-    "inad": 9.87
+    "saldo": 25066113072,
+    "inad": 10.45
    },
    "Veículos": {
-    "saldo": 98890070443,
-    "inad": 6.73
+    "saldo": 96589660786,
+    "inad": 6.53
    }
   },
   "Mais de 5 a 10 salários mínimos": {
    "Capital de giro": {
-    "saldo": 626876438,
-    "inad": 6.45
+    "saldo": 639989916,
+    "inad": 6.8
    },
    "Cartão — parcelado/financiado": {
-    "saldo": 27401781267,
-    "inad": 41.31
+    "saldo": 27978143055,
+    "inad": 41.64
    },
    "Cartão — rotativo": {
-    "saldo": 3098944628,
-    "inad": 9.16
+    "saldo": 2842327188,
+    "inad": 8.35
    },
    "Cartão — à vista": {
-    "saldo": 107924077164,
+    "saldo": 107658097675,
     "inad": 0.01
    },
    "Cheque especial": {
-    "saldo": 8749805433,
-    "inad": 14.43
+    "saldo": 8773514076,
+    "inad": 14.64
    },
    "Comércio exterior": {
-    "saldo": 188089358,
+    "saldo": 199775204,
     "inad": 0.0
    },
    "Consignado": {
-    "saldo": 152241586139,
-    "inad": 2.58
+    "saldo": 152265964319,
+    "inad": 2.61
    },
    "Crédito pessoal": {
-    "saldo": 55283556001,
-    "inad": 9.3
+    "saldo": 55175131350,
+    "inad": 9.73
    },
    "Imobiliário": {
-    "saldo": 316050332353,
-    "inad": 1.16
-   },
-   "Infraestrutura": {
-    "saldo": 664,
-    "inad": null
+    "saldo": 317014314927,
+    "inad": 1.09
    },
    "Outros": {
-    "saldo": 28210272118,
-    "inad": 10.9
+    "saldo": 28444258530,
+    "inad": 11.18
    },
    "Recebíveis descontados": {
-    "saldo": 162792909,
-    "inad": 3.74
+    "saldo": 153963555,
+    "inad": 3.86
    },
    "Rural": {
-    "saldo": 60824810358,
-    "inad": 8.49
+    "saldo": 61228944706,
+    "inad": 9.29
    },
    "Veículos": {
-    "saldo": 110747244741,
-    "inad": 4.55
+    "saldo": 115097131982,
+    "inad": 4.49
    }
   },
   "Sem rendimento": {
    "Capital de giro": {
-    "saldo": 84490918,
-    "inad": 21.13
+    "saldo": 85970451,
+    "inad": 20.86
    },
    "Cartão — parcelado/financiado": {
-    "saldo": 3572167303,
-    "inad": 37.6
+    "saldo": 3276610927,
+    "inad": 39.51
    },
    "Cartão — rotativo": {
-    "saldo": 710628876,
-    "inad": 22.85
+    "saldo": 614353367,
+    "inad": 23.24
    },
    "Cartão — à vista": {
-    "saldo": 6677400586,
-    "inad": 0.0
+    "saldo": 6461003945,
+    "inad": 0.95
    },
    "Cheque especial": {
-    "saldo": 86075812,
-    "inad": 72.96
+    "saldo": 88066000,
+    "inad": 65.58
    },
    "Comércio exterior": {
-    "saldo": 35892304,
+    "saldo": 20582655,
     "inad": null
    },
    "Consignado": {
-    "saldo": 8744224005,
-    "inad": 7.35
+    "saldo": 6197314912,
+    "inad": 7.81
    },
    "Crédito pessoal": {
-    "saldo": 2888468895,
-    "inad": 18.52
+    "saldo": 2031572204,
+    "inad": 25.98
    },
    "Imobiliário": {
-    "saldo": 154570861,
-    "inad": 9.07
+    "saldo": 194149127,
+    "inad": 5.8
    },
    "Outros": {
-    "saldo": 1820150193,
-    "inad": 20.69
+    "saldo": 1274231963,
+    "inad": 25.68
    },
    "Recebíveis descontados": {
-    "saldo": 5734737,
+    "saldo": 2355930,
     "inad": null
    },
    "Rural": {
-    "saldo": 872038509,
-    "inad": 7.29
+    "saldo": 939118146,
+    "inad": 7.26
    },
    "Veículos": {
-    "saldo": 7794628477,
-    "inad": 35.88
+    "saldo": 7811140159,
+    "inad": 35.96
    }
   }
  },
  "matriz_ocup_produto": {
   "Aposentado/pensionista": {
    "Capital de giro": {
-    "saldo": 154538373,
-    "inad": 9.28
+    "saldo": 152608700,
+    "inad": 10.11
    },
    "Cartão — parcelado/financiado": {
-    "saldo": 13756295529,
-    "inad": 28.67
+    "saldo": 13863462542,
+    "inad": 27.71
    },
    "Cartão — rotativo": {
-    "saldo": 2042920879,
-    "inad": 16.06
+    "saldo": 1924001569,
+    "inad": 15.14
    },
    "Cartão — à vista": {
-    "saldo": 39008611576,
-    "inad": 1.14
+    "saldo": 39085750353,
+    "inad": 1.16
    },
    "Cheque especial": {
-    "saldo": 3001084987,
-    "inad": 12.75
+    "saldo": 3022954454,
+    "inad": 13.02
    },
    "Comércio exterior": {
-    "saldo": 37730064,
+    "saldo": 39353107,
     "inad": null
    },
    "Consignado": {
-    "saldo": 159590815530,
-    "inad": 2.2
+    "saldo": 158456675101,
+    "inad": 2.18
    },
    "Crédito pessoal": {
-    "saldo": 25004042805,
-    "inad": 8.97
+    "saldo": 24957956952,
+    "inad": 9.22
    },
    "Imobiliário": {
-    "saldo": 24943177271,
-    "inad": 1.23
+    "saldo": 24887678272,
+    "inad": 1.18
    },
    "Outros": {
-    "saldo": 10225354453,
-    "inad": 9.55
+    "saldo": 10233849129,
+    "inad": 9.98
    },
    "Recebíveis descontados": {
-    "saldo": 25974247,
+    "saldo": 25603404,
     "inad": null
    },
    "Rural": {
-    "saldo": 12551336106,
-    "inad": 6.84
+    "saldo": 12615531409,
+    "inad": 7.74
    },
    "Veículos": {
-    "saldo": 19783818187,
+    "saldo": 19892718199,
     "inad": 5.13
    }
   },
@@ -2941,425 +2951,357 @@
     "inad": null
    },
    "Capital de giro": {
-    "saldo": 2156347299,
-    "inad": 7.42
+    "saldo": 2126089514,
+    "inad": 7.77
    },
    "Cartão — parcelado/financiado": {
-    "saldo": 10064544868,
-    "inad": 45.1
+    "saldo": 10249156958,
+    "inad": 45.25
    },
    "Cartão — rotativo": {
-    "saldo": 1410926761,
-    "inad": 18.38
+    "saldo": 1317305175,
+    "inad": 18.17
    },
    "Cartão — à vista": {
-    "saldo": 38406032304,
-    "inad": 0.04
+    "saldo": 38456583225,
+    "inad": 0.07
    },
    "Cheque especial": {
-    "saldo": 3494261463,
-    "inad": 16.76
+    "saldo": 3505336785,
+    "inad": 16.94
    },
    "Comércio exterior": {
-    "saldo": 5806493330,
-    "inad": 3.15
+    "saldo": 6263380795,
+    "inad": 2.89
    },
    "Consignado": {
-    "saldo": 15988743046,
-    "inad": 4.14
+    "saldo": 16086779353,
+    "inad": 4.22
    },
    "Crédito pessoal": {
-    "saldo": 30692505530,
-    "inad": 14.38
+    "saldo": 30662404554,
+    "inad": 14.71
    },
    "Imobiliário": {
-    "saldo": 89194532592,
-    "inad": 1.93
+    "saldo": 90121453270,
+    "inad": 1.85
    },
    "Infraestrutura": {
     "saldo": 1804,
     "inad": null
    },
    "Outros": {
-    "saldo": 21042818798,
-    "inad": 15.57
+    "saldo": 21270864332,
+    "inad": 16.49
    },
    "Recebíveis descontados": {
-    "saldo": 334934098,
-    "inad": 4.22
+    "saldo": 332213148,
+    "inad": 4.1
    },
    "Rural": {
-    "saldo": 154170994164,
-    "inad": 9.38
+    "saldo": 154950028860,
+    "inad": 10.62
    },
    "Veículos": {
-    "saldo": 33581513319,
-    "inad": 6.48
+    "saldo": 33922163142,
+    "inad": 6.39
    }
   },
   "Empregado de empresa privada": {
    "Capital de giro": {
-    "saldo": 564531805,
-    "inad": 7.27
+    "saldo": 560240652,
+    "inad": 7.23
    },
    "Cartão — parcelado/financiado": {
-    "saldo": 37436069015,
-    "inad": 44.52
+    "saldo": 38360479764,
+    "inad": 44.61
    },
    "Cartão — rotativo": {
-    "saldo": 4623264502,
-    "inad": 17.42
+    "saldo": 4415516346,
+    "inad": 17.0
    },
    "Cartão — à vista": {
-    "saldo": 129726438945,
-    "inad": 0.04
+    "saldo": 129886900640,
+    "inad": 0.05
    },
    "Cheque especial": {
-    "saldo": 10482308833,
-    "inad": 15.38
+    "saldo": 10598618433,
+    "inad": 15.65
    },
    "Comércio exterior": {
-    "saldo": 402007315,
-    "inad": 5.69
+    "saldo": 412895483,
+    "inad": 7.23
    },
    "Consignado": {
-    "saldo": 97369092104,
-    "inad": 6.13
+    "saldo": 99764386568,
+    "inad": 6.3
    },
    "Crédito pessoal": {
-    "saldo": 85926974938,
-    "inad": 8.93
+    "saldo": 85960838942,
+    "inad": 9.29
    },
    "Imobiliário": {
-    "saldo": 530084260128,
-    "inad": 1.22
+    "saldo": 535308091363,
+    "inad": 1.15
    },
    "Infraestrutura": {
-    "saldo": 864,
+    "saldo": 3830,
     "inad": null
    },
    "Outros": {
-    "saldo": 31154124948,
-    "inad": 11.46
+    "saldo": 31469884437,
+    "inad": 11.79
    },
    "Recebíveis descontados": {
-    "saldo": 88649116,
-    "inad": 3.7
+    "saldo": 87464010,
+    "inad": 3.53
    },
    "Rural": {
-    "saldo": 29263100551,
-    "inad": 8.48
+    "saldo": 29611852134,
+    "inad": 9.16
    },
    "Veículos": {
-    "saldo": 115444259819,
-    "inad": 5.35
+    "saldo": 116812384438,
+    "inad": 5.25
    }
   },
   "Empresário": {
    "Capital de giro": {
-    "saldo": 3789731186,
-    "inad": 6.63
+    "saldo": 3727770386,
+    "inad": 8.03
    },
    "Cartão — parcelado/financiado": {
-    "saldo": 19580091355,
-    "inad": 45.93
+    "saldo": 19994339650,
+    "inad": 46.09
    },
    "Cartão — rotativo": {
-    "saldo": 2757927408,
-    "inad": 11.73
+    "saldo": 2608327891,
+    "inad": 11.32
    },
    "Cartão — à vista": {
-    "saldo": 98098678799,
+    "saldo": 98653933177,
     "inad": 0.02
    },
    "Cheque especial": {
-    "saldo": 8698564990,
-    "inad": 14.27
+    "saldo": 8710970452,
+    "inad": 14.46
    },
    "Comércio exterior": {
-    "saldo": 22586516322,
-    "inad": 3.22
+    "saldo": 23814502129,
+    "inad": 3.09
    },
    "Consignado": {
-    "saldo": 17118673814,
-    "inad": 3.07
+    "saldo": 17213087404,
+    "inad": 3.1
    },
    "Crédito pessoal": {
-    "saldo": 67180915623,
-    "inad": 9.44
+    "saldo": 67239946462,
+    "inad": 9.7
    },
    "Imobiliário": {
-    "saldo": 253665387283,
-    "inad": 1.46
+    "saldo": 255949582888,
+    "inad": 1.4
    },
    "Outros": {
-    "saldo": 48717797817,
-    "inad": 10.79
+    "saldo": 49274227353,
+    "inad": 11.46
    },
    "Recebíveis descontados": {
-    "saldo": 527633626,
-    "inad": 3.43
+    "saldo": 542596950,
+    "inad": 3.08
    },
    "Rural": {
-    "saldo": 252903473237,
-    "inad": 7.58
+    "saldo": 253554447803,
+    "inad": 8.33
    },
    "Veículos": {
-    "saldo": 64458613799,
-    "inad": 5.16
+    "saldo": 64728123605,
+    "inad": 5.14
    }
   },
   "MEI": {
    "Capital de giro": {
-    "saldo": 36258203,
+    "saldo": 36601648,
     "inad": null
    },
    "Cartão — parcelado/financiado": {
-    "saldo": 4340886087,
-    "inad": 51.17
+    "saldo": 4434563689,
+    "inad": 51.36
    },
    "Cartão — rotativo": {
-    "saldo": 593023667,
-    "inad": 21.27
+    "saldo": 576023014,
+    "inad": 21.31
    },
    "Cartão — à vista": {
-    "saldo": 14118596670,
-    "inad": 0.02
+    "saldo": 14155392462,
+    "inad": 0.05
    },
    "Cheque especial": {
-    "saldo": 810519887,
-    "inad": 19.7
+    "saldo": 816765958,
+    "inad": 19.96
    },
    "Comércio exterior": {
-    "saldo": 1514058,
+    "saldo": 1584251,
     "inad": null
    },
    "Consignado": {
-    "saldo": 2399944450,
-    "inad": 5.57
+    "saldo": 2449119220,
+    "inad": 5.7
    },
    "Crédito pessoal": {
-    "saldo": 5995193064,
-    "inad": 15.43
+    "saldo": 6068623992,
+    "inad": 15.95
    },
    "Imobiliário": {
-    "saldo": 37254459563,
-    "inad": 1.91
+    "saldo": 37811663061,
+    "inad": 1.8
    },
    "Infraestrutura": {
     "saldo": 2012,
     "inad": null
    },
    "Outros": {
-    "saldo": 3171546592,
-    "inad": 14.41
+    "saldo": 3199018735,
+    "inad": 14.68
    },
    "Recebíveis descontados": {
-    "saldo": 13871811,
+    "saldo": 13764680,
     "inad": null
    },
    "Rural": {
-    "saldo": 1387503196,
-    "inad": 8.63
+    "saldo": 1402563023,
+    "inad": 9.62
    },
    "Veículos": {
-    "saldo": 15196139254,
-    "inad": 6.44
+    "saldo": 15396542585,
+    "inad": 6.3
    }
   },
   "Outros": {
    "Capital de giro": {
-    "saldo": 3058461387,
-    "inad": 7.81
+    "saldo": 3058569874,
+    "inad": 8.0
    },
    "Cartão — parcelado/financiado": {
-    "saldo": 72711693687,
-    "inad": 42.16
+    "saldo": 74012631309,
+    "inad": 42.31
    },
    "Cartão — rotativo": {
-    "saldo": 9871959064,
-    "inad": 29.42
+    "saldo": 9278206889,
+    "inad": 29.45
    },
    "Cartão — à vista": {
-    "saldo": 158911322845,
-    "inad": 0.14
+    "saldo": 159227166363,
+    "inad": 0.19
    },
    "Cheque especial": {
-    "saldo": 9234324794,
-    "inad": 21.08
+    "saldo": 9369637808,
+    "inad": 21.71
    },
    "Comércio exterior": {
-    "saldo": 5725766507,
-    "inad": 5.98
+    "saldo": 5943163196,
+    "inad": 6.71
    },
    "Consignado": {
-    "saldo": 250826758127,
-    "inad": 5.4
+    "saldo": 252703383663,
+    "inad": 5.56
    },
    "Crédito pessoal": {
-    "saldo": 124436828750,
-    "inad": 14.96
+    "saldo": 125310575133,
+    "inad": 15.31
    },
    "Imobiliário": {
-    "saldo": 313604942622,
-    "inad": 2.16
+    "saldo": 319526610181,
+    "inad": 2.06
    },
    "Infraestrutura": {
-    "saldo": 5029,
+    "saldo": 5189,
     "inad": null
    },
    "Outros": {
-    "saldo": 50486966518,
-    "inad": 16.29
+    "saldo": 50898443577,
+    "inad": 17.15
    },
    "Recebíveis descontados": {
-    "saldo": 440082614,
-    "inad": 3.78
+    "saldo": 432023746,
+    "inad": 4.2
    },
    "Rural": {
-    "saldo": 207461939049,
-    "inad": 6.93
+    "saldo": 209450263471,
+    "inad": 7.81
    },
    "Veículos": {
-    "saldo": 135801527935,
-    "inad": 10.25
+    "saldo": 137620863156,
+    "inad": 10.0
    }
   },
   "Servidor ou empregado público": {
    "Capital de giro": {
-    "saldo": 267362263,
-    "inad": 8.42
+    "saldo": 265611427,
+    "inad": 9.27
    },
    "Cartão — parcelado/financiado": {
-    "saldo": 19112170204,
-    "inad": 44.15
+    "saldo": 19476647827,
+    "inad": 42.44
    },
    "Cartão — rotativo": {
-    "saldo": 3673871981,
-    "inad": 13.62
+    "saldo": 3370539590,
+    "inad": 13.28
    },
    "Cartão — à vista": {
-    "saldo": 77761122937,
-    "inad": 0.98
+    "saldo": 77227368709,
+    "inad": 1.01
    },
    "Cheque especial": {
-    "saldo": 4878108626,
-    "inad": 12.69
+    "saldo": 4874139985,
+    "inad": 12.95
    },
    "Comércio exterior": {
-    "saldo": 73659382,
+    "saldo": 75674457,
     "inad": 0.0
    },
    "Consignado": {
-    "saldo": 274454696138,
-    "inad": 2.86
+    "saldo": 273805629116,
+    "inad": 2.83
    },
    "Crédito pessoal": {
-    "saldo": 40947229337,
-    "inad": 11.42
+    "saldo": 40870347462,
+    "inad": 11.74
    },
    "Imobiliário": {
-    "saldo": 201945491309,
-    "inad": 0.76
-   },
-   "Infraestrutura": {
-    "saldo": 664,
-    "inad": null
+    "saldo": 202962976997,
+    "inad": 0.71
    },
    "Outros": {
-    "saldo": 19109424660,
-    "inad": 10.2
+    "saldo": 19270769635,
+    "inad": 10.57
    },
    "Recebíveis descontados": {
-    "saldo": 54618831,
-    "inad": 3.04
+    "saldo": 55811067,
+    "inad": 3.19
    },
    "Rural": {
-    "saldo": 20199927586,
-    "inad": 8.15
+    "saldo": 20241691355,
+    "inad": 9.14
    },
    "Veículos": {
-    "saldo": 45739154614,
-    "inad": 3.97
+    "saldo": 46073518140,
+    "inad": 3.95
    }
   }
  },
  "alertas": [
   {
    "tipo": "produto_pf_deterioracao",
-   "grupo": "Cartão — parcelado/financiado · PF",
-   "indicador": "inadimplência (arrastada)",
-   "atual": 42.63,
-   "anterior": 40.38,
-   "delta_pp": 2.25,
-   "delta_12m_pp": 5.37,
-   "periodo": "2026-06 → 2026-09",
-   "saldo_grupo": 177001750745,
-   "nota": "Inadimplência arrastada por submodalidade do SCR.data: o ciclo do cartão migra saldos entre à vista, rotativo e parcelamento entre datas-base, então o nível por submodalidade não é comparável às séries SGS por modalidade.",
-   "regra": "alta em 2 datas-base consecutivas e (Δ3m ≥ 0,30 p.p. ou Δ12m ≥ 0,75 p.p.), carteira ≥ R$ 20 bi e base estável (±30% em 3 datas)",
-   "link": {
-    "view": "panorama"
-   }
-  },
-  {
-   "tipo": "produto_pf_deterioracao",
    "grupo": "Crédito pessoal · PF",
    "indicador": "inadimplência (arrastada)",
-   "atual": 11.81,
-   "anterior": 10.62,
-   "delta_pp": 1.19,
-   "delta_12m_pp": 2.6,
-   "periodo": "2026-06 → 2026-09",
-   "saldo_grupo": 380183690047,
+   "atual": 12.14,
+   "anterior": 11.3,
+   "delta_pp": 0.84,
+   "delta_12m_pp": 2.67,
+   "periodo": "2026-07 → 2026-10",
+   "saldo_grupo": 381070693496,
    "nota": null,
-   "regra": "alta em 2 datas-base consecutivas e (Δ3m ≥ 0,30 p.p. ou Δ12m ≥ 0,75 p.p.), carteira ≥ R$ 20 bi e base estável (±30% em 3 datas)",
-   "link": {
-    "view": "panorama"
-   }
-  },
-  {
-   "tipo": "produto_pf_deterioracao",
-   "grupo": "Cartão — rotativo · PF",
-   "indicador": "inadimplência (arrastada)",
-   "atual": 21.01,
-   "anterior": 20.08,
-   "delta_pp": 0.93,
-   "delta_12m_pp": 6.31,
-   "periodo": "2026-06 → 2026-09",
-   "saldo_grupo": 24973894262,
-   "nota": "Inadimplência arrastada por submodalidade do SCR.data: o ciclo do cartão migra saldos entre à vista, rotativo e parcelamento entre datas-base, então o nível por submodalidade não é comparável às séries SGS por modalidade.",
-   "regra": "alta em 2 datas-base consecutivas e (Δ3m ≥ 0,30 p.p. ou Δ12m ≥ 0,75 p.p.), carteira ≥ R$ 20 bi e base estável (±30% em 3 datas)",
-   "link": {
-    "view": "panorama"
-   }
-  },
-  {
-   "tipo": "produto_pf_deterioracao",
-   "grupo": "Comércio exterior · PF",
-   "indicador": "inadimplência (arrastada)",
-   "atual": 3.69,
-   "anterior": 3.01,
-   "delta_pp": 0.68,
-   "delta_12m_pp": 0.99,
-   "periodo": "2026-06 → 2026-09",
-   "saldo_grupo": 34633686977,
-   "nota": null,
-   "regra": "alta em 2 datas-base consecutivas e (Δ3m ≥ 0,30 p.p. ou Δ12m ≥ 0,75 p.p.), carteira ≥ R$ 20 bi e base estável (±30% em 3 datas)",
-   "link": {
-    "view": "panorama"
-   }
-  },
-  {
-   "tipo": "ocupacao_deterioracao",
-   "grupo": "Outros · PF",
-   "indicador": "inadimplência (arrastada)",
-   "atual": 8.33,
-   "anterior": 7.67,
-   "delta_pp": 0.66,
-   "delta_12m_pp": 1.64,
-   "periodo": "2026-06 → 2026-09",
-   "saldo_grupo": 1342572578928,
-   "nota": "'Outros' é o agregado residual do SCR (soma do que não cabe nas demais categorias) — a taxa é real, mas não aponta um produto único.",
    "regra": "alta em 2 datas-base consecutivas e (Δ3m ≥ 0,30 p.p. ou Δ12m ≥ 0,75 p.p.), carteira ≥ R$ 20 bi e base estável (±30% em 3 datas)",
    "link": {
     "view": "panorama"
@@ -3369,11 +3311,11 @@
    "tipo": "uf_deterioracao",
    "grupo": "Acre (AC)",
    "indicador": "inadimplência (arrastada)",
-   "atual": 6.85,
-   "anterior": 6.28,
-   "delta_pp": 0.57,
-   "periodo": "2026-06 → 2026-09",
-   "vs_brasil": 1.85,
+   "atual": 7.3,
+   "anterior": 6.51,
+   "delta_pp": 0.79,
+   "periodo": "2026-07 → 2026-10",
+   "vs_brasil": 2.2,
    "regra": "alta em 2 datas-base consecutivas e Δ3m ≥ 0,30 p.p.",
    "link": {
     "view": "panorama",
@@ -3384,11 +3326,11 @@
    "tipo": "uf_deterioracao",
    "grupo": "Pará (PA)",
    "indicador": "inadimplência (arrastada)",
-   "atual": 6.74,
-   "anterior": 6.17,
-   "delta_pp": 0.57,
-   "periodo": "2026-06 → 2026-09",
-   "vs_brasil": 1.74,
+   "atual": 7.08,
+   "anterior": 6.42,
+   "delta_pp": 0.66,
+   "periodo": "2026-07 → 2026-10",
+   "vs_brasil": 1.98,
    "regra": "alta em 2 datas-base consecutivas e Δ3m ≥ 0,30 p.p.",
    "link": {
     "view": "panorama",
@@ -3396,31 +3338,61 @@
    }
   },
   {
-   "tipo": "produto_pf_deterioracao",
-   "grupo": "Consignado · PF",
+   "tipo": "ocupacao_deterioracao",
+   "grupo": "Outros · PF",
    "indicador": "inadimplência (arrastada)",
-   "atual": 3.94,
-   "anterior": 3.43,
-   "delta_pp": 0.51,
-   "delta_12m_pp": 1.34,
-   "periodo": "2026-06 → 2026-09",
-   "saldo_grupo": 817748723210,
-   "nota": null,
+   "atual": 8.53,
+   "anterior": 7.95,
+   "delta_pp": 0.58,
+   "delta_12m_pp": 1.61,
+   "periodo": "2026-07 → 2026-10",
+   "saldo_grupo": 1356831543555,
+   "nota": "'Outros' é o agregado residual do SCR (soma do que não cabe nas demais categorias) — a taxa é real, mas não aponta um produto único.",
    "regra": "alta em 2 datas-base consecutivas e (Δ3m ≥ 0,30 p.p. ou Δ12m ≥ 0,75 p.p.), carteira ≥ R$ 20 bi e base estável (±30% em 3 datas)",
    "link": {
     "view": "panorama"
    }
   },
   {
-   "tipo": "produto_pj_deterioracao",
-   "grupo": "Capital de giro · PJ",
+   "tipo": "uf_deterioracao",
+   "grupo": "Piauí (PI)",
    "indicador": "inadimplência (arrastada)",
-   "atual": 5.58,
-   "anterior": 5.07,
-   "delta_pp": 0.51,
-   "delta_12m_pp": 1.27,
-   "periodo": "2026-06 → 2026-09",
-   "saldo_grupo": 848044635781,
+   "atual": 5.46,
+   "anterior": 4.97,
+   "delta_pp": 0.49,
+   "periodo": "2026-07 → 2026-10",
+   "vs_brasil": 0.36,
+   "regra": "alta em 2 datas-base consecutivas e Δ3m ≥ 0,30 p.p.",
+   "link": {
+    "view": "panorama",
+    "uf": "PI"
+   }
+  },
+  {
+   "tipo": "uf_deterioracao",
+   "grupo": "Bahia (BA)",
+   "indicador": "inadimplência (arrastada)",
+   "atual": 6.29,
+   "anterior": 5.84,
+   "delta_pp": 0.45,
+   "periodo": "2026-07 → 2026-10",
+   "vs_brasil": 1.19,
+   "regra": "alta em 2 datas-base consecutivas e Δ3m ≥ 0,30 p.p.",
+   "link": {
+    "view": "panorama",
+    "uf": "BA"
+   }
+  },
+  {
+   "tipo": "renda_deterioracao",
+   "grupo": "Mais de 1 a 2 salários mínimos · PF",
+   "indicador": "inadimplência (arrastada)",
+   "atual": 8.1,
+   "anterior": 7.67,
+   "delta_pp": 0.43,
+   "delta_12m_pp": 1.5,
+   "periodo": "2026-07 → 2026-10",
+   "saldo_grupo": 645533712481,
    "nota": null,
    "regra": "alta em 2 datas-base consecutivas e (Δ3m ≥ 0,30 p.p. ou Δ12m ≥ 0,75 p.p.), carteira ≥ R$ 20 bi e base estável (±30% em 3 datas)",
    "link": {
@@ -3431,11 +3403,11 @@
    "tipo": "uf_deterioracao",
    "grupo": "Alagoas (AL)",
    "indicador": "inadimplência (arrastada)",
-   "atual": 6.21,
-   "anterior": 5.72,
-   "delta_pp": 0.49,
-   "periodo": "2026-06 → 2026-09",
-   "vs_brasil": 1.21,
+   "atual": 6.28,
+   "anterior": 5.87,
+   "delta_pp": 0.41,
+   "periodo": "2026-07 → 2026-10",
+   "vs_brasil": 1.18,
    "regra": "alta em 2 datas-base consecutivas e Δ3m ≥ 0,30 p.p.",
    "link": {
     "view": "panorama",
@@ -3443,61 +3415,30 @@
    }
   },
   {
-   "tipo": "renda_deterioracao",
-   "grupo": "Mais de 1 a 2 salários mínimos · PF",
-   "indicador": "inadimplência (arrastada)",
-   "atual": 8.05,
-   "anterior": 7.57,
-   "delta_pp": 0.48,
-   "delta_12m_pp": 1.56,
-   "periodo": "2026-06 → 2026-09",
-   "saldo_grupo": 637247141335,
-   "nota": null,
-   "regra": "alta em 2 datas-base consecutivas e (Δ3m ≥ 0,30 p.p. ou Δ12m ≥ 0,75 p.p.), carteira ≥ R$ 20 bi e base estável (±30% em 3 datas)",
-   "link": {
-    "view": "panorama"
-   }
-  },
-  {
    "tipo": "uf_deterioracao",
-   "grupo": "Bahia (BA)",
+   "grupo": "Sergipe (SE)",
    "indicador": "inadimplência (arrastada)",
-   "atual": 6.14,
+   "atual": 6.09,
    "anterior": 5.69,
-   "delta_pp": 0.45,
-   "periodo": "2026-06 → 2026-09",
-   "vs_brasil": 1.14,
+   "delta_pp": 0.4,
+   "periodo": "2026-07 → 2026-10",
+   "vs_brasil": 0.99,
    "regra": "alta em 2 datas-base consecutivas e Δ3m ≥ 0,30 p.p.",
    "link": {
     "view": "panorama",
-    "uf": "BA"
-   }
-  },
-  {
-   "tipo": "uf_deterioracao",
-   "grupo": "Piauí (PI)",
-   "indicador": "inadimplência (arrastada)",
-   "atual": 5.38,
-   "anterior": 4.94,
-   "delta_pp": 0.44,
-   "periodo": "2026-06 → 2026-09",
-   "vs_brasil": 0.38,
-   "regra": "alta em 2 datas-base consecutivas e Δ3m ≥ 0,30 p.p.",
-   "link": {
-    "view": "panorama",
-    "uf": "PI"
+    "uf": "SE"
    }
   },
   {
    "tipo": "renda_deterioracao",
    "grupo": "Mais de 10 a 20 salários mínimos · PF",
    "indicador": "inadimplência (arrastada)",
-   "atual": 4.3,
-   "anterior": 3.88,
-   "delta_pp": 0.42,
-   "delta_12m_pp": 1.37,
-   "periodo": "2026-06 → 2026-09",
-   "saldo_grupo": 618169347747,
+   "atual": 4.51,
+   "anterior": 4.11,
+   "delta_pp": 0.4,
+   "delta_12m_pp": 1.34,
+   "periodo": "2026-07 → 2026-10",
+   "saldo_grupo": 619934049318,
    "nota": null,
    "regra": "alta em 2 datas-base consecutivas e (Δ3m ≥ 0,30 p.p. ou Δ12m ≥ 0,75 p.p.), carteira ≥ R$ 20 bi e base estável (±30% em 3 datas)",
    "link": {
@@ -3506,28 +3447,13 @@
   },
   {
    "tipo": "uf_deterioracao",
-   "grupo": "Amapá (AP)",
-   "indicador": "inadimplência (arrastada)",
-   "atual": 6.4,
-   "anterior": 6.01,
-   "delta_pp": 0.39,
-   "periodo": "2026-06 → 2026-09",
-   "vs_brasil": 1.4,
-   "regra": "alta em 2 datas-base consecutivas e Δ3m ≥ 0,30 p.p.",
-   "link": {
-    "view": "panorama",
-    "uf": "AP"
-   }
-  },
-  {
-   "tipo": "uf_deterioracao",
    "grupo": "Minas Gerais (MG)",
    "indicador": "inadimplência (arrastada)",
-   "atual": 4.93,
-   "anterior": 4.55,
-   "delta_pp": 0.38,
-   "periodo": "2026-06 → 2026-09",
-   "vs_brasil": -0.07,
+   "atual": 5.08,
+   "anterior": 4.73,
+   "delta_pp": 0.35,
+   "periodo": "2026-07 → 2026-10",
+   "vs_brasil": -0.02,
    "regra": "alta em 2 datas-base consecutivas e Δ3m ≥ 0,30 p.p.",
    "link": {
     "view": "panorama",
@@ -3535,46 +3461,15 @@
    }
   },
   {
-   "tipo": "uf_deterioracao",
-   "grupo": "Rio Grande do Norte (RN)",
-   "indicador": "inadimplência (arrastada)",
-   "atual": 5.67,
-   "anterior": 5.3,
-   "delta_pp": 0.37,
-   "periodo": "2026-06 → 2026-09",
-   "vs_brasil": 0.67,
-   "regra": "alta em 2 datas-base consecutivas e Δ3m ≥ 0,30 p.p.",
-   "link": {
-    "view": "panorama",
-    "uf": "RN"
-   }
-  },
-  {
    "tipo": "renda_deterioracao",
    "grupo": "Mais de 3 a 5 salários mínimos · PF",
    "indicador": "inadimplência (arrastada)",
-   "atual": 5.46,
-   "anterior": 5.09,
-   "delta_pp": 0.37,
-   "delta_12m_pp": 0.47,
-   "periodo": "2026-06 → 2026-09",
-   "saldo_grupo": 707801061613,
-   "nota": null,
-   "regra": "alta em 2 datas-base consecutivas e (Δ3m ≥ 0,30 p.p. ou Δ12m ≥ 0,75 p.p.), carteira ≥ R$ 20 bi e base estável (±30% em 3 datas)",
-   "link": {
-    "view": "panorama"
-   }
-  },
-  {
-   "tipo": "ocupacao_deterioracao",
-   "grupo": "Empregado de empresa privada · PF",
-   "indicador": "inadimplência (arrastada)",
-   "atual": 4.8,
-   "anterior": 4.44,
-   "delta_pp": 0.36,
-   "delta_12m_pp": 0.71,
-   "periodo": "2026-06 → 2026-09",
-   "saldo_grupo": 1072565082885,
+   "atual": 5.48,
+   "anterior": 5.13,
+   "delta_pp": 0.35,
+   "delta_12m_pp": 0.34,
+   "periodo": "2026-07 → 2026-10",
+   "saldo_grupo": 707998747726,
    "nota": null,
    "regra": "alta em 2 datas-base consecutivas e (Δ3m ≥ 0,30 p.p. ou Δ12m ≥ 0,75 p.p.), carteira ≥ R$ 20 bi e base estável (±30% em 3 datas)",
    "link": {
@@ -3585,38 +3480,117 @@
    "tipo": "renda_deterioracao",
    "grupo": "Mais de 2 a 3 salários mínimos · PF",
    "indicador": "inadimplência (arrastada)",
-   "atual": 6.13,
-   "anterior": 5.79,
-   "delta_pp": 0.34,
-   "delta_12m_pp": 0.48,
-   "periodo": "2026-06 → 2026-09",
-   "saldo_grupo": 493342731269,
+   "atual": 6.15,
+   "anterior": 5.84,
+   "delta_pp": 0.31,
+   "delta_12m_pp": 0.31,
+   "periodo": "2026-07 → 2026-10",
+   "saldo_grupo": 495354316047,
    "nota": null,
    "regra": "alta em 2 datas-base consecutivas e (Δ3m ≥ 0,30 p.p. ou Δ12m ≥ 0,75 p.p.), carteira ≥ R$ 20 bi e base estável (±30% em 3 datas)",
    "link": {
     "view": "panorama"
+   }
+  },
+  {
+   "tipo": "renda_deterioracao",
+   "grupo": "Mais de 5 a 10 salários mínimos · PF",
+   "indicador": "inadimplência (arrastada)",
+   "atual": 4.57,
+   "anterior": 4.27,
+   "delta_pp": 0.3,
+   "delta_12m_pp": 0.51,
+   "periodo": "2026-07 → 2026-10",
+   "saldo_grupo": 877471556483,
+   "nota": null,
+   "regra": "alta em 2 datas-base consecutivas e (Δ3m ≥ 0,30 p.p. ou Δ12m ≥ 0,75 p.p.), carteira ≥ R$ 20 bi e base estável (±30% em 3 datas)",
+   "link": {
+    "view": "panorama"
+   }
+  },
+  {
+   "tipo": "ocupacao_deterioracao",
+   "grupo": "Empregado de empresa privada · PF",
+   "indicador": "inadimplência (arrastada)",
+   "atual": 4.86,
+   "anterior": 4.56,
+   "delta_pp": 0.3,
+   "delta_12m_pp": 0.68,
+   "periodo": "2026-07 → 2026-10",
+   "saldo_grupo": 1083249557041,
+   "nota": null,
+   "regra": "alta em 2 datas-base consecutivas e (Δ3m ≥ 0,30 p.p. ou Δ12m ≥ 0,75 p.p.), carteira ≥ R$ 20 bi e base estável (±30% em 3 datas)",
+   "link": {
+    "view": "panorama"
+   }
+  },
+  {
+   "tipo": "produto_pf_deterioracao",
+   "grupo": "Consignado · PF",
+   "indicador": "inadimplência (arrastada)",
+   "atual": 4.01,
+   "anterior": 3.73,
+   "delta_pp": 0.28,
+   "delta_12m_pp": 1.36,
+   "periodo": "2026-07 → 2026-10",
+   "saldo_grupo": 820479060425,
+   "nota": null,
+   "regra": "alta em 2 datas-base consecutivas e (Δ3m ≥ 0,30 p.p. ou Δ12m ≥ 0,75 p.p.), carteira ≥ R$ 20 bi e base estável (±30% em 3 datas)",
+   "link": {
+    "view": "panorama"
+   }
+  },
+  {
+   "tipo": "produto_pj_deterioracao",
+   "grupo": "Veículos · PJ",
+   "indicador": "inadimplência (arrastada)",
+   "atual": 4.41,
+   "anterior": 4.13,
+   "delta_pp": 0.28,
+   "delta_12m_pp": 1.27,
+   "periodo": "2026-07 → 2026-10",
+   "saldo_grupo": 185194195119,
+   "nota": null,
+   "regra": "alta em 2 datas-base consecutivas e (Δ3m ≥ 0,30 p.p. ou Δ12m ≥ 0,75 p.p.), carteira ≥ R$ 20 bi e base estável (±30% em 3 datas)",
+   "link": {
+    "view": "panorama"
+   }
+  },
+  {
+   "tipo": "uf_variacao_saldo",
+   "grupo": "Sergipe (SE)",
+   "indicador": "carteira ativa (variação entre datas-base)",
+   "atual": 43752255614,
+   "anterior": 48394622074,
+   "delta_pct": -9.6,
+   "periodo": "2026-09 → 2026-10",
+   "nota": "Variação de carteira acima do usual entre duas datas-base do SCR.data: pode ser revisão ou reclassificação na fonte (UF do cliente, modalidade), não deterioração. Conferir antes de ler como fato econômico.",
+   "regra": "|variação da carteira| ≥ 5% entre datas-base consecutivas, carteira ≥ R$ 20 bi",
+   "link": {
+    "view": "panorama",
+    "uf": "SE"
    }
   }
  ],
  "alertas_suprimidos": [],
  "melhoras": [
   {
-   "uf": "ES",
-   "nome": "Espírito Santo",
-   "d_inad_12m": 0.24,
-   "inad": 4.27
+   "uf": "PB",
+   "nome": "Paraíba",
+   "d_inad_12m": 0.25,
+   "inad": 5.79
   },
   {
    "uf": "DF",
    "nome": "Distrito Federal",
-   "d_inad_12m": 0.31,
-   "inad": 3.54
+   "d_inad_12m": 0.26,
+   "inad": 3.57
   },
   {
-   "uf": "RN",
-   "nome": "Rio Grande do Norte",
-   "d_inad_12m": 0.58,
-   "inad": 5.67
+   "uf": "ES",
+   "nome": "Espírito Santo",
+   "d_inad_12m": 0.32,
+   "inad": 4.38
   }
  ],
  "populacao_fonte": "IBGE SIDRA 6579 (2025)"

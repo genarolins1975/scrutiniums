@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -66,7 +67,8 @@
    "202509": 2077277096.2,
    "202512": 2411155278.2,
    "202603": 2378711642.16,
-   "202606": 2526251833.44
+   "202606": 2526251833.44,
+   "202609": 2747379157.39
   },
   "patrimonio_liquido": {
    "202312": 339481416.51,
@@ -79,7 +81,8 @@
    "202509": 214677251.08,
    "202512": 224282101.2,
    "202603": 224830905.2,
-   "202606": 216917693.0
+   "202606": 216917693.0,
+   "202609": 217163651.64
   },
   "carteira_credito": {
    "202312": 0.0,
@@ -92,7 +95,8 @@
    "202509": 33627191.2,
    "202512": 35574188.1,
    "202603": 41621187.28,
-   "202606": 42895491.74
+   "202606": 42895491.74,
+   "202609": 59223745.6
   },
   "carteira_pj": {
    "202503": 26270326.59,
@@ -100,7 +104,8 @@
    "202509": 34278484.16,
    "202512": 36263190.57,
    "202603": 42427309.5,
-   "202606": 43726293.38
+   "202606": 43726293.38,
+   "202609": 60370792.31
   },
   "captacoes": {
    "202312": 40863917.22,
@@ -113,7 +118,8 @@
    "202509": 558236927.51,
    "202512": 1875291799.19,
    "202603": 1916686131.43,
-   "202606": 2057307164.36
+   "202606": 2057307164.36,
+   "202609": 2202705126.94
   },
   "lucro_liquido": {
    "202312": -131537265.58,
@@ -126,7 +132,8 @@
    "202509": 9313441.45,
    "202512": 20811392.01,
    "202603": -1103161.29999999,
-   "202606": -10480158.56
+   "202606": -10480158.56,
+   "202609": -631399.300000009
   },
   "indice_basileia": {
    "202503": 72.8916281364404,
@@ -134,7 +141,8 @@
    "202509": 51.2320569194348,
    "202512": 59.245809159231,
    "202603": 65.4483155607527,
-   "202606": 31.98313397334
+   "202606": 31.98313397334,
+   "202609": 22.8917725330599
   },
   "patrimonio_referencia": {
    "202503": 177445050.4,
@@ -142,7 +150,8 @@
    "202509": 179169137.48,
    "202512": 151992649.53,
    "202603": 148800681.26,
-   "202606": 137300745.8
+   "202606": 137300745.8,
+   "202609": 133349387.08
   },
   "rwa": {
    "202503": 193403872.78,
@@ -150,7 +159,8 @@
    "202509": 262896926.75,
    "202512": 161951887.02,
    "202603": 118238475.15,
-   "202606": 121095492.47
+   "202606": 121095492.47,
+   "202609": 199070396.6
   },
   "roe_periodo": {
    "202312": -38.74652902425525,
@@ -163,7 +173,8 @@
    "202509": 4.338345774014649,
    "202512": 9.279114070472247,
    "202603": -0.4906626600193887,
-   "202606": -4.83139868171104
+   "202606": -4.83139868171104,
+   "202609": -0.29074815017694694
   },
   "cart_ativo_pct": {
    "202312": 0.0,
@@ -176,60 +187,61 @@
    "202509": 1.6188110513284348,
    "202512": 1.4754001296240533,
    "202603": 1.7497365608471018,
-   "202606": 1.697989534225856
+   "202606": 1.697989534225856,
+   "202609": 2.1556451515145927
   }
  },
- "gerado_em": "2026-11-10T18:14:35+00:00",
+ "gerado_em": "2026-12-15T06:57:03+00:00",
  "semelhantes": {
   "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
   "lista": [
    {
-    "cod": "00106180",
-    "nome": "CENTRAL DAS COOPERATIVAS DE CRÉDITO DOS ESTADOS DE MATO GROSSO, MATO GROSSO DO SUL E DO MUNICÍPIO DE CACOAL/RO - SICOOB CENTRAL RONDON",
+    "cod": "04632856",
+    "nome": "CREDISIS - CENTRAL DE COOPERATIVAS DE CRÉDITO LTDA.",
     "sr": "S4",
-    "ativo_brl": 2547146212.04
+    "ativo_brl": 2655333354.44
    },
    {
-    "cod": "62318407",
-    "nome": "S3 CACEIS BRASIL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-    "sr": "S4",
-    "ativo_brl": 2556126831.17
-   },
-   {
-    "cod": "13370835",
-    "nome": "DOCK INSTITUIÇÃO DE PAGAMENTO S.A.",
-    "sr": null,
-    "ativo_brl": 2609954622.98
-   },
-   {
-    "cod": "13884775",
-    "nome": "MAGALUPAY INSTITUIÇÃO DE PAGAMENTO S.A.",
+    "cod": "39519944",
+    "nome": "OPEA SOCIEDADE DE CRÉDITO DIRETO S.A.",
     "sr": "S5",
-    "ativo_brl": 2308204401.69
+    "ativo_brl": 2861835297.49
+   },
+   {
+    "cod": "22177858",
+    "nome": "INTER PAG INSTITUIÇÃO DE PAGAMENTO S.A.",
+    "sr": "S3",
+    "ativo_brl": 2875361971.89
    },
    {
     "cod": "10878448",
     "nome": "PAYPAL DO BRASIL INSTITUIÇÃO DE PAGAMENTO LTDA.",
     "sr": null,
-    "ativo_brl": 2784825232.69
+    "ativo_brl": 2910709689.92
    },
    {
-    "cod": "62931522",
-    "nome": "CENTRAL DAS COOPERATIVAS DE CRÉDITO DO ESTADO DE SÃO PAULO - SICOOB CENTRAL CECRESP",
+    "cod": "14568725",
+    "nome": "COOPERATIVA CENTRAL DE ECONOMIA E CRÉDITO SICOOB UNIMAIS RIO LTDA.",
     "sr": "S4",
-    "ativo_brl": 2256754857.01
+    "ativo_brl": 2991971405.83
    },
    {
-    "cod": "87437687",
-    "nome": "COOPERATIVA CENTRAL DE CRÉDITO, POUPANÇA E INVESTIMENTO DO SUL E SUDESTE - CENTRAL SICREDI SUL/SUDESTE",
+    "cod": "04814563",
+    "nome": "BANCO AFINZ S.A. - BANCO MÚLTIPLO",
     "sr": "S4",
-    "ativo_brl": 2830095876.88
+    "ativo_brl": 3050204496.3
    },
    {
-    "cod": "16668076",
-    "nome": "SUMUP INSTITUICAO DE PAGAMENTO BRASIL LTDA",
+    "cod": "21018182",
+    "nome": "EBANX INSTITUICAO DE PAGAMENTOS LTDA.",
+    "sr": null,
+    "ativo_brl": 2442712389.36
+   },
+   {
+    "cod": "00106180",
+    "nome": "CENTRAL DAS COOPERATIVAS DE CRÉDITO DOS ESTADOS DE MATO GROSSO, MATO GROSSO DO SUL E DO MUNICÍPIO DE CACOAL/RO - SICOOB CENTRAL RONDON",
     "sr": "S4",
-    "ativo_brl": 2843509822.12
+    "ativo_brl": 2442321904.13
    }
   ]
  }

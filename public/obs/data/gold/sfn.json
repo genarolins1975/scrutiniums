@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-11-10T18:14:47+00:00",
+ "gerado_em": "2026-12-15T06:57:26+00:00",
  "fontes": {
   "cadastro": {
    "nome": "BCB — Relação de instituições em funcionamento (Unicad, API Olinda)",
@@ -24,20 +24,20 @@
    "nivel": "A — lista oficial vigente, diária"
   }
  },
- "sintese": "Em 2026-11-10, 1722 sedes estavam autorizadas e em funcionamento: 166 bancos, 737 cooperativas de crédito, 193 instituições de pagamento e 149 fintechs de crédito (SCD e SEP). No IF.data, 1422 instituições e conglomerados entregaram o resumo de 1T 2026 (39 constavam da lista sem balanço entregue); nos quatro trimestres fechados, 75 códigos apareceram pela primeira vez na lista (59 instituições novas, 14 já existentes que passaram a reportar ou mudaram de código) e 50 deixaram a lista (41 fora do cadastro do BCB hoje, 6 ainda autorizadas). 25 instituições estão sob regime de resolução, 23 decretados nos últimos 12 meses.",
+ "sintese": "Em 2026-12-15, 1719 sedes estavam autorizadas e em funcionamento: 165 bancos, 734 cooperativas de crédito, 193 instituições de pagamento e 147 fintechs de crédito (SCD e SEP). No IF.data, 1406 instituições e conglomerados entregaram o resumo de 2T 2026 (52 constavam da lista sem balanço entregue); nos quatro trimestres fechados, 74 códigos apareceram pela primeira vez na lista (57 instituições novas, 9 já existentes que passaram a reportar ou mudaram de código) e 49 deixaram a lista (37 fora do cadastro do BCB hoje, 9 ainda autorizadas). 30 instituições estão sob regime de resolução, 24 decretados nos últimos 12 meses.",
  "cadastro": {
   "disponivel": true,
-  "data": "2026-11-10",
-  "total": 1722,
+  "data": "2026-12-15",
+  "total": 1719,
   "grupos": [
    {
     "grupo": "Bancos",
     "cor": "#1d4e89",
-    "n": 166,
+    "n": 165,
     "segmentos": [
      {
       "segmento": "Banco Múltiplo",
-      "n": 128
+      "n": 127
      },
      {
       "segmento": "Banco Comercial",
@@ -68,16 +68,16 @@
       "n": 1
      }
     ],
-    "share": 9.64
+    "share": 9.6
    },
    {
     "grupo": "Cooperativas de crédito",
     "cor": "#2f7d4f",
-    "n": 737,
+    "n": 734,
     "segmentos": [
      {
       "segmento": "Cooperativa de crédito (singular)",
-      "n": 703
+      "n": 700
      },
      {
       "segmento": "Cooperativa de crédito (central)",
@@ -92,7 +92,7 @@
       "n": 3
      }
     ],
-    "share": 42.8
+    "share": 42.7
    },
    {
     "grupo": "Instituições de pagamento",
@@ -104,36 +104,36 @@
       "n": 193
      }
     ],
-    "share": 11.21
+    "share": 11.23
    },
    {
     "grupo": "Fintechs de crédito",
     "cor": "#6b46a3",
-    "n": 149,
+    "n": 147,
     "segmentos": [
      {
       "segmento": "Sociedade de Crédito Direto",
-      "n": 138
+      "n": 137
      },
      {
       "segmento": "Sociedade de Empréstimo entre Pessoas",
-      "n": 11
+      "n": 10
      }
     ],
-    "share": 8.65
+    "share": 8.55
    },
    {
     "grupo": "Financeiras e crédito especializado",
     "cor": "#0e7c7b",
-    "n": 123,
+    "n": 125,
     "segmentos": [
      {
       "segmento": "Sociedade de Crédito, Financiamento e Investimento",
-      "n": 80
+      "n": 84
      },
      {
       "segmento": "Sociedade de Crédito ao Microempreendedor",
-      "n": 21
+      "n": 19
      },
      {
       "segmento": "Sociedade de Arrendamento Mercantil",
@@ -148,16 +148,16 @@
       "n": 1
      }
     ],
-    "share": 7.14
+    "share": 7.27
    },
    {
     "grupo": "Mercado de capitais e câmbio",
     "cor": "#8d5a2b",
-    "n": 204,
+    "n": 205,
     "segmentos": [
      {
       "segmento": "Sociedade Distribuidora de TVM",
-      "n": 100
+      "n": 101
      },
      {
       "segmento": "Sociedade Corretora de TVM",
@@ -168,7 +168,7 @@
       "n": 47
      }
     ],
-    "share": 11.85
+    "share": 11.93
    },
    {
     "grupo": "Fomento e desenvolvimento",
@@ -200,18 +200,18 @@
       "n": 130
      }
     ],
-    "share": 7.55
+    "share": 7.56
    }
   ],
   "ufs": [
    {
     "uf": "SP",
     "regiao": "Sudeste",
-    "n": 744,
+    "n": 743,
     "bancos": 116,
     "cooperativas": 150,
     "ips": 137,
-    "fintechs": 80
+    "fintechs": 78
    },
    {
     "uf": "MG",
@@ -220,22 +220,22 @@
     "bancos": 8,
     "cooperativas": 156,
     "ips": 11,
-    "fintechs": 12
+    "fintechs": 13
    },
    {
     "uf": "RS",
     "regiao": "Sul",
-    "n": 156,
+    "n": 155,
     "bancos": 7,
     "cooperativas": 81,
-    "ips": 9,
+    "ips": 8,
     "fintechs": 12
    },
    {
     "uf": "PR",
     "regiao": "Sul",
-    "n": 133,
-    "bancos": 11,
+    "n": 134,
+    "bancos": 10,
     "cooperativas": 72,
     "ips": 9,
     "fintechs": 9
@@ -243,10 +243,10 @@
    {
     "uf": "SC",
     "regiao": "Sul",
-    "n": 126,
+    "n": 127,
     "bancos": 0,
     "cooperativas": 85,
-    "ips": 10,
+    "ips": 11,
     "fintechs": 9
    },
    {
@@ -261,7 +261,7 @@
    {
     "uf": "GO",
     "regiao": "Centro-Oeste",
-    "n": 39,
+    "n": 40,
     "bancos": 0,
     "cooperativas": 31,
     "ips": 1,
@@ -270,11 +270,11 @@
    {
     "uf": "DF",
     "regiao": "Centro-Oeste",
-    "n": 29,
+    "n": 28,
     "bancos": 4,
     "cooperativas": 11,
     "ips": 0,
-    "fintechs": 3
+    "fintechs": 2
    },
    {
     "uf": "ES",
@@ -297,9 +297,9 @@
    {
     "uf": "MT",
     "regiao": "Centro-Oeste",
-    "n": 21,
+    "n": 19,
     "bancos": 0,
-    "cooperativas": 17,
+    "cooperativas": 15,
     "ips": 0,
     "fintechs": 0
    },
@@ -313,6 +313,15 @@
     "fintechs": 0
    },
    {
+    "uf": "CE",
+    "regiao": "Nordeste",
+    "n": 15,
+    "bancos": 1,
+    "cooperativas": 3,
+    "ips": 3,
+    "fintechs": 4
+   },
+   {
     "uf": "PB",
     "regiao": "Nordeste",
     "n": 14,
@@ -322,21 +331,12 @@
     "fintechs": 0
    },
    {
-    "uf": "CE",
-    "regiao": "Nordeste",
-    "n": 14,
-    "bancos": 1,
-    "cooperativas": 3,
-    "ips": 2,
-    "fintechs": 4
-   },
-   {
     "uf": "PE",
     "regiao": "Nordeste",
-    "n": 13,
+    "n": 12,
     "bancos": 0,
     "cooperativas": 6,
-    "ips": 1,
+    "ips": 0,
     "fintechs": 2
    },
    {
@@ -367,28 +367,10 @@
     "fintechs": 0
    },
    {
-    "uf": "AL",
-    "regiao": "Nordeste",
-    "n": 6,
-    "bancos": 0,
-    "cooperativas": 4,
-    "ips": 0,
-    "fintechs": 0
-   },
-   {
     "uf": "SE",
     "regiao": "Nordeste",
     "n": 5,
     "bancos": 1,
-    "cooperativas": 1,
-    "ips": 1,
-    "fintechs": 1
-   },
-   {
-    "uf": "PI",
-    "regiao": "Nordeste",
-    "n": 5,
-    "bancos": 0,
     "cooperativas": 1,
     "ips": 1,
     "fintechs": 1
@@ -412,9 +394,27 @@
     "fintechs": 1
    },
    {
+    "uf": "AL",
+    "regiao": "Nordeste",
+    "n": 5,
+    "bancos": 0,
+    "cooperativas": 3,
+    "ips": 0,
+    "fintechs": 0
+   },
+   {
+    "uf": "PI",
+    "regiao": "Nordeste",
+    "n": 4,
+    "bancos": 0,
+    "cooperativas": 1,
+    "ips": 1,
+    "fintechs": 1
+   },
+   {
     "uf": "TO",
     "regiao": "Norte",
-    "n": 2,
+    "n": 3,
     "bancos": 0,
     "cooperativas": 1,
     "ips": 0,
@@ -451,119 +451,119 @@
   "regioes": [
    {
     "regiao": "Sudeste",
-    "n": 1074,
+    "n": 1073,
     "cooperativas": 357,
     "bancos": 138,
-    "share": 62.37
+    "share": 62.42
    },
    {
     "regiao": "Sul",
-    "n": 415,
+    "n": 416,
     "cooperativas": 238,
-    "bancos": 18,
-    "share": 24.1
+    "bancos": 17,
+    "share": 24.2
    },
    {
     "regiao": "Centro-Oeste",
-    "n": 101,
-    "cooperativas": 67,
+    "n": 99,
+    "cooperativas": 65,
     "bancos": 4,
-    "share": 5.87
+    "share": 5.76
    },
    {
     "regiao": "Nordeste",
-    "n": 93,
-    "cooperativas": 50,
+    "n": 91,
+    "cooperativas": 49,
     "bancos": 4,
-    "share": 5.4
+    "share": 5.29
    },
    {
     "regiao": "Norte",
-    "n": 39,
+    "n": 40,
     "cooperativas": 25,
     "bancos": 2,
-    "share": 2.26
+    "share": 2.33
    }
   ],
   "cooperativas": {
-   "n": 737,
+   "n": 734,
    "por_sistema": [
     {
      "sistema": "Sicoob",
-     "n": 280,
-     "share": 37.99
+     "n": 309,
+     "share": 42.1
     },
     {
      "sistema": "Independente ou outra central",
-     "n": 250,
-     "share": 33.92
+     "n": 205,
+     "share": 27.93
     },
     {
      "sistema": "Sicredi",
-     "n": 104,
-     "share": 14.11
+     "n": 102,
+     "share": 13.9
     },
     {
      "sistema": "Cresol",
      "n": 56,
-     "share": 7.6
+     "share": 7.63
     },
     {
      "sistema": "Unicred",
-     "n": 23,
-     "share": 3.12
+     "n": 25,
+     "share": 3.41
     },
     {
      "sistema": "CrediSIS",
      "n": 14,
-     "share": 1.9
+     "share": 1.91
+    },
+    {
+     "sistema": "Ailos",
+     "n": 14,
+     "share": 1.91
     },
     {
      "sistema": "Uniprime",
      "n": 9,
-     "share": 1.22
-    },
-    {
-     "sistema": "Ailos",
-     "n": 1,
-     "share": 0.14
+     "share": 1.23
     }
    ],
    "por_associacao": [
     {
      "criterio": "Livre Admissão",
-     "n": 396,
-     "share": 53.73
+     "n": 394,
+     "share": 53.68
     },
     {
      "criterio": "Empregados ou Servidores",
      "n": 221,
-     "share": 29.99
+     "share": 30.11
     },
     {
      "criterio": "Atividade Profissional",
      "n": 37,
-     "share": 5.02
+     "share": 5.04
     },
     {
      "criterio": "não informado",
      "n": 34,
-     "share": 4.61
+     "share": 4.63
     },
     {
      "criterio": "Produtor Rural",
-     "n": 19,
-     "share": 2.58
+     "n": 18,
+     "share": 2.45
     },
     {
      "criterio": "Critérios de Associação Mistos Outros",
      "n": 11,
-     "share": 1.49
+     "share": 1.5
     },
     {
      "criterio": "Critérios de Associação Mistos Empresários",
      "n": 9,
-     "share": 1.22
+     "share": 1.23
     },
     {
      "criterio": "Empresários",
@@ -579,39 +579,111 @@
    "por_categoria": [
     {
      "categoria": "Clássica",
-     "n": 492,
-     "share": 66.76
+     "n": 491,
+     "share": 66.89
     },
     {
      "categoria": "Capital e Empréstimo",
      "n": 142,
-     "share": 19.27
+     "share": 19.35
     },
     {
      "categoria": "Plena",
-     "n": 69,
-     "share": 9.36
+     "n": 67,
+     "share": 9.13
     },
     {
      "categoria": "Não Informada",
      "n": 28,
-     "share": 3.8
+     "share": 3.81
     },
     {
      "categoria": "não informada",
      "n": 6,
-     "share": 0.81
+     "share": 0.82
     }
    ]
   },
   "bancos": {
-   "n": 166,
+   "n": 165,
    "com_carteira_comercial": 113,
-   "sem_carteira_comercial": 38
+   "sem_carteira_comercial": 37
   },
   "historico_proprio": {
    "desde": "2026-10-15",
    "entradas": [
+    {
+     "cnpj8": "67753549",
+     "nome": "CANAL SOCIEDADE DE CRÉDITO DIRETO S.A.",
+     "grupo": "Fintechs de crédito",
+     "segmento": "Sociedade de Crédito Direto",
+     "uf": "SP",
+     "data": "2026-12-04"
+    },
+    {
+     "cnpj8": "36000836",
+     "nome": "EXTRATTA INSTITUICAO DE PAGAMENTO LTDA",
+     "grupo": "Instituições de pagamento",
+     "segmento": "Instituição de Pagamento",
+     "uf": "SC",
+     "data": "2026-12-03"
+    },
+    {
+     "cnpj8": "59563889",
+     "nome": "VINCERE ADMINISTRADORA DE CONSÓRCIOS LTDA.",
+     "grupo": "Consórcios",
+     "segmento": "Administradora de consórcio",
+     "uf": "PR",
+     "data": "2026-11-25"
+    },
+    {
+     "cnpj8": "68909750",
+     "nome": "TRINDADE CAPITAL SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO S.A.",
+     "grupo": "Financeiras e crédito especializado",
+     "segmento": "Sociedade de Crédito, Financiamento e Investimento",
+     "uf": "TO",
+     "data": "2026-11-19"
+    },
+    {
+     "cnpj8": "61575702",
+     "nome": "TRINUS FINANCEIRA S.A. - CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
+     "grupo": "Financeiras e crédito especializado",
+     "segmento": "Sociedade de Crédito, Financiamento e Investimento",
+     "uf": "GO",
+     "data": "2026-11-19"
+    },
+    {
+     "cnpj8": "54898266",
+     "nome": "OBSIDIAM SOCIEDADE PRESTADORA DE SERVIÇOS  \nDE ATIVOS VIRTUAIS LTDA.",
+     "grupo": "Instituições de pagamento",
+     "segmento": "Instituição de Pagamento",
+     "uf": "SP",
+     "data": "2026-11-17"
+    },
+    {
+     "cnpj8": "23612423",
+     "nome": "PAG.AI INSTITUICAO DE PAGAMENTO S.A.",
+     "grupo": "Instituições de pagamento",
+     "segmento": "Instituição de Pagamento",
+     "uf": "CE",
+     "data": "2026-11-16"
+    },
+    {
+     "cnpj8": "59971967",
+     "nome": "BNP PARIBAS BRASIL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA",
+     "grupo": "Mercado de capitais e câmbio",
+     "segmento": "Sociedade Distribuidora de TVM",
+     "uf": "SP",
+     "data": "2026-11-13"
+    },
+    {
+     "cnpj8": "53462069",
+     "nome": "TRACE FINANCE SOCIEDADE PRESTADORA DE SERVICOS DE ATIVOS VIRTUAIS LTDA.",
+     "grupo": "Instituições de pagamento",
+     "segmento": "Instituição de Pagamento",
+     "uf": "SP",
+     "data": "2026-11-11"
+    },
     {
      "cnpj8": "64198812",
      "nome": "STONE DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
@@ -654,6 +726,102 @@
     }
    ],
    "saidas": [
+    {
+     "cnpj8": "12473687",
+     "nome": "CONTA PRONTA INSTITUICAO DE PAGAMENTO LTDA",
+     "grupo": "Instituições de pagamento",
+     "segmento": "Instituição de Pagamento",
+     "uf": "SP",
+     "data": "2026-12-06"
+    },
+    {
+     "cnpj8": "34337707",
+     "nome": "BMP SOCIEDADE DE CRÉDITO DIRETO S.A",
+     "grupo": "Fintechs de crédito",
+     "segmento": "Sociedade de Crédito Direto",
+     "uf": "SP",
+     "data": "2026-12-06"
+    },
+    {
+     "cnpj8": "11581339",
+     "nome": "BMP SOCIEDADE DE CRÉDITO AO MICROEMPREENDEDOR E A EMPRESA DE PEQUENO PORTE LTDA.",
+     "grupo": "Financeiras e crédito especializado",
+     "segmento": "Sociedade de Crédito ao Microempreendedor",
+     "uf": "SP",
+     "data": "2026-12-06"
+    },
+    {
+     "cnpj8": "44064068",
+     "nome": "OPPENS SOCIEDADE DE EMPRESTIMO ENTRE PESSOAS S.A",
+     "grupo": "Fintechs de crédito",
+     "segmento": "Sociedade de Empréstimo entre Pessoas",
+     "uf": "DF",
+     "data": "2026-11-29"
+    },
+    {
+     "cnpj8": "11414839",
+     "nome": "EAGLE INSTITUICAO DE PAGAMENTO LTDA.",
+     "grupo": "Instituições de pagamento",
+     "segmento": "Instituição de Pagamento",
+     "uf": "RS",
+     "data": "2026-11-27"
+    },
+    {
+     "cnpj8": "48756121",
+     "nome": "A55 SOCIEDADE DE CRÉDITO DIRETO S.A.",
+     "grupo": "Fintechs de crédito",
+     "segmento": "Sociedade de Crédito Direto",
+     "uf": "SP",
+     "data": "2026-11-24"
+    },
+    {
+     "cnpj8": "33021064",
+     "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DO ARAGUAIA E XINGU - SICREDI ARAXINGU",
+     "grupo": "Cooperativas de crédito",
+     "segmento": "Cooperativa de crédito (singular)",
+     "uf": "MT",
+     "data": "2026-11-23"
+    },
+    {
+     "cnpj8": "54898266",
+     "nome": "OBSIDIAM SOCIEDADE PRESTADORA DE SERVIÇOS  \nDE ATIVOS VIRTUAIS LTDA.",
+     "grupo": "Instituições de pagamento",
+     "segmento": "Instituição de Pagamento",
+     "uf": "SP",
+     "data": "2026-11-18"
+    },
+    {
+     "cnpj8": "53462069",
+     "nome": "TRACE FINANCE SOCIEDADE PRESTADORA DE SERVICOS DE ATIVOS VIRTUAIS LTDA.",
+     "grupo": "Instituições de pagamento",
+     "segmento": "Instituição de Pagamento",
+     "uf": "SP",
+     "data": "2026-11-15"
+    },
+    {
+     "cnpj8": "08482873",
+     "nome": "COOPERATIVA DE CRÉDITO RURAL DO AGRESTE ALAGOANO - COOPERAGRE",
+     "grupo": "Cooperativas de crédito",
+     "segmento": "Cooperativa de crédito (singular)",
+     "uf": "AL",
+     "data": "2026-11-12"
+    },
+    {
+     "cnpj8": "61550836",
+     "nome": "COOPERATIVA ADMINISTRADORA DE CONSÓRCIOS ROMA - PROIBIDA DE CONSTITUIR NOVOS GRUPOS DE CONSÓRCIO ATÉ 21.4.2029",
+     "grupo": "Consórcios",
+     "segmento": "Administradora de consórcio",
+     "uf": "SP",
+     "data": "2026-11-12"
+    },
+    {
+     "cnpj8": "33022690",
+     "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DO NOROESTE DE MATO GROSSO, ACRE E AMAZONAS - SICREDI BIOMAS",
+     "grupo": "Cooperativas de crédito",
+     "segmento": "Cooperativa de crédito (singular)",
+     "uf": "MT",
+     "data": "2026-11-10"
+    },
     {
      "cnpj8": "41586874",
      "nome": "TRKBIT SOCIEDADE PRESTADORA DE SERVICOS DE ATIVOS VIRTUAIS LTDA",
@@ -832,6 +1000,27 @@
     }
    ],
    "conversoes": [
+    {
+     "cnpj8": "80271455",
+     "nome": "RNX S/A SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
+     "de": "Banco Múltiplo",
+     "para": "Sociedade de Crédito, Financiamento e Investimento",
+     "data": "2026-11-19"
+    },
+    {
+     "cnpj8": "04772908",
+     "nome": "ATLANTA SOCIEDADE DE CRÉDITO DIRETO S.A.",
+     "de": "Sociedade de Crédito ao Microempreendedor",
+     "para": "Sociedade de Crédito Direto",
+     "data": "2026-11-19"
+    },
+    {
+     "cnpj8": "35911258",
+     "nome": "FARMTECH FINANCEIRA S.A. - SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
+     "de": "Sociedade de Crédito Direto",
+     "para": "Sociedade de Crédito, Financiamento e Investimento",
+     "data": "2026-11-17"
+    },
     {
      "cnpj8": "62816426",
      "nome": "BANCO BPCE EQUIPMENT SOLUTIONS S.A.",
@@ -1137,6 +1326,369 @@
      "Fomento e desenvolvimento": 20,
      "Instituições de pagamento": 193,
      "Mercado de capitais e câmbio": 204
+    },
+    {
+     "data": "2026-11-11",
+     "Bancos": 166,
+     "Consórcios": 130,
+     "Cooperativas de crédito": 736,
+     "Financeiras e crédito especializado": 123,
+     "Fintechs de crédito": 149,
+     "Fomento e desenvolvimento": 20,
+     "Instituições de pagamento": 194,
+     "Mercado de capitais e câmbio": 204
+    },
+    {
+     "data": "2026-11-12",
+     "Bancos": 166,
+     "Consórcios": 130,
+     "Cooperativas de crédito": 736,
+     "Financeiras e crédito especializado": 123,
+     "Fintechs de crédito": 149,
+     "Fomento e desenvolvimento": 20,
+     "Instituições de pagamento": 194,
+     "Mercado de capitais e câmbio": 204
+    },
+    {
+     "data": "2026-11-13",
+     "Bancos": 166,
+     "Consórcios": 129,
+     "Cooperativas de crédito": 735,
+     "Financeiras e crédito especializado": 123,
+     "Fintechs de crédito": 149,
+     "Fomento e desenvolvimento": 20,
+     "Instituições de pagamento": 194,
+     "Mercado de capitais e câmbio": 205
+    },
+    {
+     "data": "2026-11-14",
+     "Bancos": 166,
+     "Consórcios": 129,
+     "Cooperativas de crédito": 735,
+     "Financeiras e crédito especializado": 123,
+     "Fintechs de crédito": 149,
+     "Fomento e desenvolvimento": 20,
+     "Instituições de pagamento": 194,
+     "Mercado de capitais e câmbio": 205
+    },
+    {
+     "data": "2026-11-15",
+     "Bancos": 166,
+     "Consórcios": 129,
+     "Cooperativas de crédito": 735,
+     "Financeiras e crédito especializado": 123,
+     "Fintechs de crédito": 149,
+     "Fomento e desenvolvimento": 20,
+     "Instituições de pagamento": 194,
+     "Mercado de capitais e câmbio": 205
+    },
+    {
+     "data": "2026-11-16",
+     "Bancos": 166,
+     "Consórcios": 129,
+     "Cooperativas de crédito": 735,
+     "Financeiras e crédito especializado": 123,
+     "Fintechs de crédito": 149,
+     "Fomento e desenvolvimento": 20,
+     "Instituições de pagamento": 194,
+     "Mercado de capitais e câmbio": 205
+    },
+    {
+     "data": "2026-11-17",
+     "Bancos": 166,
+     "Consórcios": 129,
+     "Cooperativas de crédito": 735,
+     "Financeiras e crédito especializado": 124,
+     "Fintechs de crédito": 148,
+     "Fomento e desenvolvimento": 20,
+     "Instituições de pagamento": 195,
+     "Mercado de capitais e câmbio": 205
+    },
+    {
+     "data": "2026-11-18",
+     "Bancos": 165,
+     "Consórcios": 129,
+     "Cooperativas de crédito": 735,
+     "Financeiras e crédito especializado": 124,
+     "Fintechs de crédito": 148,
+     "Fomento e desenvolvimento": 20,
+     "Instituições de pagamento": 195,
+     "Mercado de capitais e câmbio": 205
+    },
+    {
+     "data": "2026-11-19",
+     "Bancos": 165,
+     "Consórcios": 129,
+     "Cooperativas de crédito": 735,
+     "Financeiras e crédito especializado": 126,
+     "Fintechs de crédito": 149,
+     "Fomento e desenvolvimento": 20,
+     "Instituições de pagamento": 194,
+     "Mercado de capitais e câmbio": 205
+    },
+    {
+     "data": "2026-11-20",
+     "Bancos": 165,
+     "Consórcios": 129,
+     "Cooperativas de crédito": 735,
+     "Financeiras e crédito especializado": 126,
+     "Fintechs de crédito": 149,
+     "Fomento e desenvolvimento": 20,
+     "Instituições de pagamento": 194,
+     "Mercado de capitais e câmbio": 205
+    },
+    {
+     "data": "2026-11-21",
+     "Bancos": 165,
+     "Consórcios": 129,
+     "Cooperativas de crédito": 735,
+     "Financeiras e crédito especializado": 126,
+     "Fintechs de crédito": 149,
+     "Fomento e desenvolvimento": 20,
+     "Instituições de pagamento": 194,
+     "Mercado de capitais e câmbio": 205
+    },
+    {
+     "data": "2026-11-22",
+     "Bancos": 165,
+     "Consórcios": 129,
+     "Cooperativas de crédito": 735,
+     "Financeiras e crédito especializado": 126,
+     "Fintechs de crédito": 149,
+     "Fomento e desenvolvimento": 20,
+     "Instituições de pagamento": 194,
+     "Mercado de capitais e câmbio": 205
+    },
+    {
+     "data": "2026-11-23",
+     "Bancos": 165,
+     "Consórcios": 129,
+     "Cooperativas de crédito": 735,
+     "Financeiras e crédito especializado": 126,
+     "Fintechs de crédito": 149,
+     "Fomento e desenvolvimento": 20,
+     "Instituições de pagamento": 194,
+     "Mercado de capitais e câmbio": 205
+    },
+    {
+     "data": "2026-11-24",
+     "Bancos": 165,
+     "Consórcios": 129,
+     "Cooperativas de crédito": 734,
+     "Financeiras e crédito especializado": 126,
+     "Fintechs de crédito": 149,
+     "Fomento e desenvolvimento": 20,
+     "Instituições de pagamento": 194,
+     "Mercado de capitais e câmbio": 205
+    },
+    {
+     "data": "2026-11-25",
+     "Bancos": 165,
+     "Consórcios": 130,
+     "Cooperativas de crédito": 734,
+     "Financeiras e crédito especializado": 126,
+     "Fintechs de crédito": 148,
+     "Fomento e desenvolvimento": 20,
+     "Instituições de pagamento": 194,
+     "Mercado de capitais e câmbio": 205
+    },
+    {
+     "data": "2026-11-26",
+     "Bancos": 165,
+     "Consórcios": 130,
+     "Cooperativas de crédito": 734,
+     "Financeiras e crédito especializado": 126,
+     "Fintechs de crédito": 148,
+     "Fomento e desenvolvimento": 20,
+     "Instituições de pagamento": 194,
+     "Mercado de capitais e câmbio": 205
+    },
+    {
+     "data": "2026-11-27",
+     "Bancos": 165,
+     "Consórcios": 130,
+     "Cooperativas de crédito": 734,
+     "Financeiras e crédito especializado": 126,
+     "Fintechs de crédito": 148,
+     "Fomento e desenvolvimento": 20,
+     "Instituições de pagamento": 194,
+     "Mercado de capitais e câmbio": 205
+    },
+    {
+     "data": "2026-11-28",
+     "Bancos": 165,
+     "Consórcios": 130,
+     "Cooperativas de crédito": 734,
+     "Financeiras e crédito especializado": 126,
+     "Fintechs de crédito": 148,
+     "Fomento e desenvolvimento": 20,
+     "Instituições de pagamento": 193,
+     "Mercado de capitais e câmbio": 205
+    },
+    {
+     "data": "2026-11-29",
+     "Bancos": 165,
+     "Consórcios": 130,
+     "Cooperativas de crédito": 734,
+     "Financeiras e crédito especializado": 126,
+     "Fintechs de crédito": 148,
+     "Fomento e desenvolvimento": 20,
+     "Instituições de pagamento": 193,
+     "Mercado de capitais e câmbio": 205
+    },
+    {
+     "data": "2026-11-30",
+     "Bancos": 165,
+     "Consórcios": 130,
+     "Cooperativas de crédito": 734,
+     "Financeiras e crédito especializado": 126,
+     "Fintechs de crédito": 147,
+     "Fomento e desenvolvimento": 20,
+     "Instituições de pagamento": 193,
+     "Mercado de capitais e câmbio": 205
+    },
+    {
+     "data": "2026-12-02",
+     "Bancos": 165,
+     "Consórcios": 130,
+     "Cooperativas de crédito": 734,
+     "Financeiras e crédito especializado": 126,
+     "Fintechs de crédito": 147,
+     "Fomento e desenvolvimento": 20,
+     "Instituições de pagamento": 193,
+     "Mercado de capitais e câmbio": 205
+    },
+    {
+     "data": "2026-12-03",
+     "Bancos": 165,
+     "Consórcios": 130,
+     "Cooperativas de crédito": 734,
+     "Financeiras e crédito especializado": 126,
+     "Fintechs de crédito": 147,
+     "Fomento e desenvolvimento": 20,
+     "Instituições de pagamento": 194,
+     "Mercado de capitais e câmbio": 205
+    },
+    {
+     "data": "2026-12-04",
+     "Bancos": 165,
+     "Consórcios": 130,
+     "Cooperativas de crédito": 734,
+     "Financeiras e crédito especializado": 126,
+     "Fintechs de crédito": 148,
+     "Fomento e desenvolvimento": 20,
+     "Instituições de pagamento": 194,
+     "Mercado de capitais e câmbio": 205
+    },
+    {
+     "data": "2026-12-05",
+     "Bancos": 165,
+     "Consórcios": 130,
+     "Cooperativas de crédito": 734,
+     "Financeiras e crédito especializado": 126,
+     "Fintechs de crédito": 148,
+     "Fomento e desenvolvimento": 20,
+     "Instituições de pagamento": 194,
+     "Mercado de capitais e câmbio": 205
+    },
+    {
+     "data": "2026-12-06",
+     "Bancos": 165,
+     "Consórcios": 130,
+     "Cooperativas de crédito": 734,
+     "Financeiras e crédito especializado": 126,
+     "Fintechs de crédito": 148,
+     "Fomento e desenvolvimento": 20,
+     "Instituições de pagamento": 194,
+     "Mercado de capitais e câmbio": 205
+    },
+    {
+     "data": "2026-12-07",
+     "Bancos": 165,
+     "Consórcios": 130,
+     "Cooperativas de crédito": 734,
+     "Financeiras e crédito especializado": 125,
+     "Fintechs de crédito": 147,
+     "Fomento e desenvolvimento": 20,
+     "Instituições de pagamento": 193,
+     "Mercado de capitais e câmbio": 205
+    },
+    {
+     "data": "2026-12-08",
+     "Bancos": 165,
+     "Consórcios": 130,
+     "Cooperativas de crédito": 734,
+     "Financeiras e crédito especializado": 125,
+     "Fintechs de crédito": 147,
+     "Fomento e desenvolvimento": 20,
+     "Instituições de pagamento": 193,
+     "Mercado de capitais e câmbio": 205
+    },
+    {
+     "data": "2026-12-10",
+     "Bancos": 165,
+     "Consórcios": 130,
+     "Cooperativas de crédito": 734,
+     "Financeiras e crédito especializado": 125,
+     "Fintechs de crédito": 147,
+     "Fomento e desenvolvimento": 20,
+     "Instituições de pagamento": 193,
+     "Mercado de capitais e câmbio": 205
+    },
+    {
+     "data": "2026-12-11",
+     "Bancos": 165,
+     "Consórcios": 130,
+     "Cooperativas de crédito": 734,
+     "Financeiras e crédito especializado": 125,
+     "Fintechs de crédito": 147,
+     "Fomento e desenvolvimento": 20,
+     "Instituições de pagamento": 193,
+     "Mercado de capitais e câmbio": 205
+    },
+    {
+     "data": "2026-12-12",
+     "Bancos": 165,
+     "Consórcios": 130,
+     "Cooperativas de crédito": 734,
+     "Financeiras e crédito especializado": 125,
+     "Fintechs de crédito": 147,
+     "Fomento e desenvolvimento": 20,
+     "Instituições de pagamento": 193,
+     "Mercado de capitais e câmbio": 205
+    },
+    {
+     "data": "2026-12-13",
+     "Bancos": 165,
+     "Consórcios": 130,
+     "Cooperativas de crédito": 734,
+     "Financeiras e crédito especializado": 125,
+     "Fintechs de crédito": 147,
+     "Fomento e desenvolvimento": 20,
+     "Instituições de pagamento": 193,
+     "Mercado de capitais e câmbio": 205
+    },
+    {
+     "data": "2026-12-14",
+     "Bancos": 165,
+     "Consórcios": 130,
+     "Cooperativas de crédito": 734,
+     "Financeiras e crédito especializado": 125,
+     "Fintechs de crédito": 147,
+     "Fomento e desenvolvimento": 20,
+     "Instituições de pagamento": 193,
+     "Mercado de capitais e câmbio": 205
+    },
+    {
+     "data": "2026-12-15",
+     "Bancos": 165,
+     "Consórcios": 130,
+     "Cooperativas de crédito": 734,
+     "Financeiras e crédito especializado": 125,
+     "Fintechs de crédito": 147,
+     "Fomento e desenvolvimento": 20,
+     "Instituições de pagamento": 193,
+     "Mercado de capitais e câmbio": 205
     }
    ]
   },
@@ -1144,30 +1696,30 @@
  },
  "ifdata": {
   "disponivel": true,
-  "trimestres": 46,
+  "trimestres": 47,
   "primeiro": "201503",
-  "ultimo": "202606",
-  "ultimo_fechado": "202603",
+  "ultimo": "202609",
+  "ultimo_fechado": "202606",
   "regua": "lista",
   "regua_texto": "lista do Resumo (presença na relação do trimestre, com ou sem balanço entregue)",
   "janela_nominal": 8,
   "meses_nova": 12,
   "kpis": {
-   "reportantes": 1422,
-   "universo": 1461,
-   "sem_resumo": 39,
-   "entradas_4t": 75,
-   "saidas_4t": 50,
-   "entradas_4t_novas": 59,
-   "entradas_4t_antigas": 14,
-   "entradas_4t_troca": 2,
-   "saidas_4t_fora_cadastro": 41,
-   "saidas_4t_autorizadas": 6,
-   "saidas_4t_troca": 3,
-   "ausencias_4t": 1,
-   "retornos_4t": 12,
-   "provisorio_entradas": 9,
-   "provisorio_saidas": 12
+   "reportantes": 1406,
+   "universo": 1458,
+   "sem_resumo": 52,
+   "entradas_4t": 74,
+   "saidas_4t": 49,
+   "entradas_4t_novas": 57,
+   "entradas_4t_antigas": 9,
+   "entradas_4t_troca": 0,
+   "saidas_4t_fora_cadastro": 37,
+   "saidas_4t_autorizadas": 9,
+   "saidas_4t_troca": 0,
+   "ausencias_4t": 4,
+   "retornos_4t": 11,
+   "provisorio_entradas": 22,
+   "provisorio_saidas": 21
   },
   "serie": [
    {
@@ -1180,13 +1732,13 @@
     "retornos": null,
     "ausencias": null,
     "por_tcb": {
-     "B3S": 1091,
-     "B1": 105,
-     "N1": 109,
      "N2": 170,
-     "B4": 4,
+     "B3S": 1091,
+     "N1": 109,
+     "B2": 35,
+     "B1": 105,
      "B3C": 37,
-     "B2": 35
+     "B4": 4
     },
     "provisorio": false
    },
@@ -1200,13 +1752,13 @@
     "retornos": 0,
     "ausencias": 1,
     "por_tcb": {
-     "B3S": 1070,
-     "B1": 105,
-     "N1": 106,
      "N2": 170,
-     "B4": 4,
+     "B3S": 1070,
+     "N1": 106,
+     "B2": 35,
+     "B1": 105,
      "B3C": 37,
-     "B2": 35
+     "B4": 4
     },
     "provisorio": false
    },
@@ -1220,13 +1772,13 @@
     "retornos": 0,
     "ausencias": 1,
     "por_tcb": {
-     "B3S": 1064,
-     "B1": 105,
-     "N1": 106,
      "N2": 160,
-     "B4": 4,
+     "B3S": 1064,
+     "N1": 106,
+     "B2": 34,
+     "B1": 105,
      "B3C": 37,
-     "B2": 34
+     "B4": 4
     },
     "provisorio": false
    },
@@ -1240,13 +1792,13 @@
     "retornos": 0,
     "ausencias": 0,
     "por_tcb": {
-     "B3S": 1057,
-     "B1": 104,
-     "N1": 106,
      "N2": 159,
-     "B4": 4,
+     "B3S": 1057,
+     "N1": 106,
+     "B2": 33,
+     "B1": 104,
      "B3C": 37,
-     "B2": 33
+     "B4": 4
     },
     "provisorio": false
    },
@@ -1260,13 +1812,13 @@
     "retornos": 1,
     "ausencias": 0,
     "por_tcb": {
-     "B3S": 1050,
-     "B1": 104,
-     "N1": 105,
      "N2": 156,
-     "B4": 4,
+     "B3S": 1050,
+     "N1": 105,
+     "B2": 33,
+     "B1": 104,
      "B3C": 37,
-     "B2": 33
+     "B4": 4
     },
     "provisorio": false
    },
@@ -1280,13 +1832,13 @@
     "retornos": 0,
     "ausencias": 0,
     "por_tcb": {
+     "N2": 152,
      "B3S": 1043,
      "N1": 104,
-     "N2": 152,
-     "B4": 4,
+     "B2": 34,
      "B1": 104,
      "B3C": 37,
-     "B2": 34
+     "B4": 4
     },
     "provisorio": false
    },
@@ -1300,13 +1852,13 @@
     "retornos": 0,
     "ausencias": 0,
     "por_tcb": {
+     "N2": 150,
      "B3S": 1034,
      "N1": 103,
-     "N2": 150,
-     "B4": 4,
+     "B2": 33,
      "B1": 105,
      "B3C": 37,
-     "B2": 33
+     "B4": 4
     },
     "provisorio": false
    },
@@ -1320,13 +1872,13 @@
     "retornos": 0,
     "ausencias": 0,
     "por_tcb": {
+     "N2": 149,
      "B3S": 1014,
      "N1": 103,
-     "N2": 149,
-     "B4": 4,
+     "B2": 33,
      "B1": 105,
      "B3C": 37,
-     "B2": 33
+     "B4": 4
     },
     "provisorio": false
    },
@@ -1340,13 +1892,13 @@
     "retornos": 0,
     "ausencias": 0,
     "por_tcb": {
+     "N2": 151,
      "B3S": 1000,
      "N1": 102,
-     "N2": 151,
-     "B4": 4,
+     "B2": 34,
      "B1": 104,
      "B3C": 37,
-     "B2": 34
+     "B4": 4
     },
     "provisorio": false
    },
@@ -1360,13 +1912,13 @@
     "retornos": 0,
     "ausencias": 0,
     "por_tcb": {
+     "N2": 148,
      "B3S": 984,
      "N1": 101,
-     "N2": 148,
-     "B4": 4,
+     "B2": 34,
      "B1": 104,
      "B3C": 36,
-     "B2": 34
+     "B4": 4
     },
     "provisorio": false
    },
@@ -1380,13 +1932,13 @@
     "retornos": 0,
     "ausencias": 0,
     "por_tcb": {
+     "N2": 144,
      "B3S": 971,
      "N1": 102,
-     "N2": 144,
-     "B4": 4,
+     "B2": 34,
      "B1": 104,
      "B3C": 36,
-     "B2": 34
+     "B4": 4
     },
     "provisorio": false
    },
@@ -1400,14 +1952,14 @@
     "retornos": 0,
     "ausencias": 1,
     "por_tcb": {
+     "N2": 144,
      "B3S": 967,
      "N1": 103,
-     "N2": 144,
-     "B4": 4,
+     "B2": 34,
+     "N4": 6,
      "B1": 104,
      "B3C": 37,
-     "N4": 6,
-     "B2": 34
+     "B4": 4
     },
     "provisorio": false
    },
@@ -1421,14 +1973,14 @@
     "retornos": 1,
     "ausencias": 0,
     "por_tcb": {
+     "N2": 143,
      "B3S": 964,
      "N1": 103,
-     "N2": 143,
-     "B4": 4,
-     "B1": 105,
-     "B3C": 37,
+     "B2": 35,
      "N4": 6,
-     "B2": 34
+     "B1": 104,
+     "B3C": 37,
+     "B4": 4
     },
     "provisorio": false
    },
@@ -1442,14 +1994,14 @@
     "retornos": 0,
     "ausencias": 1,
     "por_tcb": {
+     "N2": 143,
      "B3S": 952,
      "N1": 102,
-     "N2": 143,
-     "B4": 4,
-     "B1": 103,
-     "B3C": 37,
+     "B2": 35,
      "N4": 7,
-     "B2": 34
+     "B1": 102,
+     "B3C": 37,
+     "B4": 4
     },
     "provisorio": false
    },
@@ -1463,14 +2015,14 @@
     "retornos": 0,
     "ausencias": 0,
     "por_tcb": {
+     "N2": 143,
      "B3S": 933,
      "N1": 101,
-     "N2": 143,
-     "B4": 4,
-     "B1": 103,
-     "B3C": 37,
+     "B2": 35,
      "N4": 8,
-     "B2": 34
+     "B1": 102,
+     "B3C": 37,
+     "B4": 4
     },
     "provisorio": false
    },
@@ -1484,14 +2036,14 @@
     "retornos": 0,
     "ausencias": 1,
     "por_tcb": {
+     "N2": 141,
      "B3S": 921,
      "N1": 102,
-     "N2": 141,
-     "B4": 4,
-     "B1": 103,
-     "B3C": 37,
+     "B2": 35,
      "N4": 10,
-     "B2": 34
+     "B1": 102,
+     "B3C": 37,
+     "B4": 4
     },
     "provisorio": false
    },
@@ -1505,14 +2057,14 @@
     "retornos": 0,
     "ausencias": 0,
     "por_tcb": {
+     "N2": 137,
      "B3S": 908,
      "N1": 104,
-     "N2": 137,
-     "B4": 4,
-     "B1": 105,
-     "B3C": 36,
+     "B2": 35,
      "N4": 11,
-     "B2": 34
+     "B1": 104,
+     "B3C": 36,
+     "B4": 4
     },
     "provisorio": false
    },
@@ -1526,14 +2078,14 @@
     "retornos": 0,
     "ausencias": 0,
     "por_tcb": {
+     "N2": 135,
      "B3S": 893,
      "N1": 106,
-     "N2": 135,
-     "B4": 4,
-     "B1": 105,
-     "B3C": 36,
+     "B2": 36,
      "N4": 13,
-     "B2": 35
+     "B1": 104,
+     "B3C": 36,
+     "B4": 4
     },
     "provisorio": false
    },
@@ -1547,14 +2099,14 @@
     "retornos": 0,
     "ausencias": 3,
     "por_tcb": {
+     "N2": 130,
      "B3S": 883,
      "N1": 107,
-     "N2": 130,
-     "B4": 4,
-     "B1": 105,
-     "B3C": 36,
+     "B2": 36,
      "N4": 18,
-     "B2": 35,
+     "B1": 104,
+     "B3C": 36,
+     "B4": 4,
      "?": 1
     },
     "provisorio": false
@@ -1569,14 +2121,14 @@
     "retornos": 0,
     "ausencias": 1,
     "por_tcb": {
+     "N2": 127,
      "B3S": 872,
      "N1": 108,
-     "N2": 127,
-     "B4": 4,
-     "B1": 104,
-     "B3C": 36,
+     "B2": 35,
      "N4": 18,
-     "B2": 34,
+     "B1": 103,
+     "B3C": 36,
+     "B4": 4,
      "?": 1
     },
     "provisorio": false
@@ -1591,14 +2143,14 @@
     "retornos": 1,
     "ausencias": 0,
     "por_tcb": {
+     "N2": 128,
      "B3S": 862,
      "N1": 109,
-     "N2": 128,
-     "B4": 4,
-     "B1": 105,
-     "B3C": 36,
+     "B2": 35,
      "N4": 20,
-     "B2": 34,
+     "B1": 104,
+     "B3C": 36,
+     "B4": 4,
      "?": 1
     },
     "provisorio": false
@@ -1613,14 +2165,14 @@
     "retornos": 0,
     "ausencias": 0,
     "por_tcb": {
+     "N2": 127,
      "B3S": 857,
      "N1": 113,
-     "N2": 127,
-     "B4": 4,
-     "B1": 105,
-     "B3C": 36,
+     "B2": 35,
      "N4": 22,
-     "B2": 34,
+     "B1": 104,
+     "B3C": 36,
+     "B4": 4,
      "?": 1
     },
     "provisorio": false
@@ -1635,14 +2187,14 @@
     "retornos": 0,
     "ausencias": 1,
     "por_tcb": {
+     "N2": 129,
      "B3S": 851,
      "N1": 123,
-     "N2": 129,
-     "B4": 4,
-     "B1": 103,
-     "B3C": 36,
+     "B2": 36,
      "N4": 24,
-     "B2": 35,
+     "B1": 102,
+     "B3C": 36,
+     "B4": 4,
      "?": 1
     },
     "provisorio": false
@@ -1657,14 +2209,14 @@
     "retornos": 0,
     "ausencias": 0,
     "por_tcb": {
+     "N2": 128,
      "B3S": 841,
      "N1": 131,
-     "N2": 128,
-     "B4": 4,
-     "B1": 103,
-     "B3C": 36,
+     "B2": 35,
      "N4": 26,
-     "B2": 34,
+     "B1": 102,
+     "B3C": 36,
+     "B4": 4,
      "?": 1
     },
     "provisorio": false
@@ -1679,14 +2231,14 @@
     "retornos": 0,
     "ausencias": 0,
     "por_tcb": {
+     "N2": 126,
      "B3S": 834,
      "N1": 134,
-     "N2": 126,
-     "B4": 4,
-     "B1": 103,
-     "B3C": 36,
+     "B2": 36,
      "N4": 28,
-     "B2": 35,
+     "B1": 102,
+     "B3C": 36,
+     "B4": 4,
      "?": 1
     },
     "provisorio": false
@@ -1701,14 +2253,14 @@
     "retornos": 0,
     "ausencias": 0,
     "por_tcb": {
+     "N2": 127,
      "B3S": 828,
      "N1": 141,
-     "N2": 127,
-     "B4": 4,
-     "B1": 101,
-     "B3C": 36,
+     "B2": 36,
      "N4": 31,
-     "B2": 35,
+     "B1": 100,
+     "B3C": 36,
+     "B4": 4,
      "?": 1
     },
     "provisorio": false
@@ -1723,14 +2275,14 @@
     "retornos": 1,
     "ausencias": 0,
     "por_tcb": {
+     "N2": 126,
      "B3S": 821,
      "N1": 145,
-     "N2": 126,
-     "B4": 4,
-     "B1": 103,
-     "B3C": 35,
+     "B2": 36,
      "N4": 33,
-     "B2": 35,
+     "B1": 102,
+     "B3C": 35,
+     "B4": 4,
      "?": 1
     },
     "provisorio": false
@@ -1746,13 +2298,13 @@
     "ausencias": 1,
     "por_tcb": {
      "B3S": 817,
-     "N1": 158,
      "N2": 130,
-     "B4": 4,
-     "B1": 102,
-     "B3C": 35,
+     "N1": 158,
+     "B2": 36,
      "N4": 37,
-     "B2": 35,
+     "B1": 101,
+     "B3C": 35,
+     "B4": 4,
      "?": 1
     },
     "provisorio": false
@@ -1768,13 +2320,13 @@
     "ausencias": 1,
     "por_tcb": {
      "B3S": 815,
-     "N1": 163,
      "N2": 128,
-     "B4": 4,
-     "B1": 104,
-     "B3C": 35,
+     "N1": 163,
+     "B2": 36,
      "N4": 44,
-     "B2": 35,
+     "B1": 103,
+     "B3C": 35,
+     "B4": 4,
      "?": 1
     },
     "provisorio": false
@@ -1790,13 +2342,13 @@
     "ausencias": 0,
     "por_tcb": {
      "B3S": 812,
-     "N1": 165,
      "N2": 127,
-     "B4": 4,
-     "B1": 103,
-     "B3C": 35,
+     "N1": 165,
+     "B2": 35,
      "N4": 47,
-     "B2": 34,
+     "B1": 102,
+     "B3C": 35,
+     "B4": 4,
      "?": 1
     },
     "provisorio": false
@@ -1812,13 +2364,13 @@
     "ausencias": 0,
     "por_tcb": {
      "B3S": 803,
-     "N1": 170,
      "N2": 128,
-     "B4": 4,
-     "B1": 102,
-     "B3C": 35,
+     "N1": 170,
+     "B2": 34,
      "N4": 55,
-     "B2": 33,
+     "B1": 101,
+     "B3C": 35,
+     "B4": 4,
      "?": 1
     },
     "provisorio": false
@@ -1834,13 +2386,13 @@
     "ausencias": 0,
     "por_tcb": {
      "B3S": 796,
-     "N1": 184,
      "N2": 127,
-     "B4": 4,
-     "B1": 103,
-     "B3C": 33,
+     "N1": 184,
+     "B2": 34,
      "N4": 72,
-     "B2": 33,
+     "B1": 102,
+     "B3C": 33,
+     "B4": 4,
      "?": 1
     },
     "provisorio": false
@@ -1856,13 +2408,13 @@
     "ausencias": 0,
     "por_tcb": {
      "B3S": 788,
-     "N1": 190,
      "N2": 128,
-     "B4": 4,
-     "B1": 102,
-     "B3C": 32,
+     "N1": 190,
+     "B2": 34,
      "N4": 83,
-     "B2": 33,
+     "B1": 101,
+     "B3C": 32,
+     "B4": 4,
      "?": 1
     },
     "provisorio": false
@@ -1878,13 +2430,13 @@
     "ausencias": 1,
     "por_tcb": {
      "B3S": 784,
-     "N1": 195,
      "N2": 129,
-     "B4": 4,
-     "B1": 102,
-     "B3C": 32,
+     "N1": 195,
+     "B2": 34,
      "N4": 87,
-     "B2": 33,
+     "B1": 101,
+     "B3C": 32,
+     "B4": 4,
      "?": 1
     },
     "provisorio": false
@@ -1900,13 +2452,13 @@
     "ausencias": 3,
     "por_tcb": {
      "B3S": 777,
-     "N1": 202,
      "N2": 133,
-     "B4": 4,
-     "B1": 101,
-     "B3C": 32,
+     "N1": 202,
+     "B2": 34,
      "N4": 96,
-     "B2": 33,
+     "B1": 100,
+     "B3C": 32,
+     "B4": 4,
      "?": 1
     },
     "provisorio": false
@@ -1922,13 +2474,13 @@
     "ausencias": 2,
     "por_tcb": {
      "B3S": 768,
-     "N1": 212,
      "N2": 131,
-     "B4": 4,
-     "B1": 99,
-     "B3C": 32,
+     "N1": 212,
+     "B2": 33,
      "N4": 103,
-     "B2": 32,
+     "B1": 98,
+     "B3C": 32,
+     "B4": 4,
      "?": 1
     },
     "provisorio": false
@@ -1944,13 +2496,13 @@
     "ausencias": 0,
     "por_tcb": {
      "B3S": 767,
-     "N1": 214,
      "N2": 131,
-     "B4": 4,
-     "B1": 100,
-     "B3C": 32,
+     "N1": 214,
+     "B2": 33,
      "N4": 114,
-     "B2": 32,
+     "B1": 99,
+     "B3C": 32,
+     "B4": 4,
      "?": 1
     },
     "provisorio": false
@@ -1966,13 +2518,13 @@
     "ausencias": 2,
     "por_tcb": {
      "B3S": 760,
-     "N1": 218,
      "N2": 128,
-     "B4": 4,
-     "B1": 97,
-     "B3C": 31,
+     "N1": 218,
      "N4": 125,
-     "B2": 32,
+     "B2": 33,
+     "B1": 96,
+     "B3C": 31,
+     "B4": 4,
      "?": 1
     },
     "provisorio": false
@@ -1988,13 +2540,13 @@
     "ausencias": 1,
     "por_tcb": {
      "B3S": 757,
-     "N1": 223,
      "N2": 130,
-     "B4": 4,
-     "B1": 97,
-     "B3C": 30,
+     "N1": 223,
      "N4": 139,
-     "B2": 31,
+     "B2": 32,
+     "B1": 96,
+     "B3C": 30,
+     "B4": 4,
      "?": 1
     },
     "provisorio": false
@@ -2010,13 +2562,13 @@
     "ausencias": 7,
     "por_tcb": {
      "B3S": 753,
-     "N1": 224,
      "N2": 133,
-     "B4": 4,
-     "B1": 98,
-     "B3C": 27,
+     "N1": 224,
      "N4": 144,
-     "B2": 32
+     "B2": 33,
+     "B1": 97,
+     "B3C": 27,
+     "B4": 4
     },
     "provisorio": false
    },
@@ -2031,13 +2583,13 @@
     "ausencias": 3,
     "por_tcb": {
      "B3S": 752,
-     "N1": 222,
      "N2": 128,
-     "B4": 4,
-     "B1": 97,
-     "B3C": 29,
+     "N1": 222,
      "N4": 152,
-     "B2": 32
+     "B2": 33,
+     "B1": 96,
+     "B3C": 29,
+     "B4": 4
     },
     "provisorio": false
    },
@@ -2052,13 +2604,13 @@
     "ausencias": 1,
     "por_tcb": {
      "B3S": 748,
-     "N1": 224,
      "N2": 128,
-     "B4": 4,
-     "B1": 97,
-     "B3C": 29,
+     "N1": 224,
      "N4": 157,
-     "B2": 31
+     "B2": 32,
+     "B1": 96,
+     "B3C": 29,
+     "B4": 4
     },
     "provisorio": false
    },
@@ -2068,18 +2620,18 @@
     "universo": 1436,
     "sem_resumo": 12,
     "entradas": 14,
-    "saidas": 5,
+    "saidas": 4,
     "retornos": 1,
-    "ausencias": 0,
+    "ausencias": 1,
     "por_tcb": {
      "B3S": 747,
-     "N1": 227,
      "N2": 127,
-     "B4": 4,
-     "B1": 96,
-     "B3C": 29,
+     "N1": 227,
      "N4": 161,
-     "B2": 33
+     "B2": 34,
+     "B1": 95,
+     "B3C": 29,
+     "B4": 4
     },
     "provisorio": false
    },
@@ -2089,18 +2641,18 @@
     "universo": 1466,
     "sem_resumo": 36,
     "entradas": 39,
-    "saidas": 19,
+    "saidas": 18,
     "retornos": 10,
-    "ausencias": 0,
+    "ausencias": 1,
     "por_tcb": {
      "B3S": 734,
-     "N1": 233,
-     "N2": 123,
-     "B4": 4,
-     "B1": 93,
-     "B3C": 29,
+     "N2": 124,
+     "N1": 232,
      "N4": 181,
-     "B2": 33
+     "B2": 34,
+     "B1": 92,
+     "B3C": 29,
+     "B4": 4
     },
     "provisorio": false
    },
@@ -2110,18 +2662,18 @@
     "universo": 1461,
     "sem_resumo": 39,
     "entradas": 12,
-    "saidas": 17,
+    "saidas": 15,
     "retornos": 0,
-    "ausencias": 0,
+    "ausencias": 2,
     "por_tcb": {
      "B3S": 719,
-     "N1": 237,
-     "N2": 124,
-     "B4": 4,
-     "B1": 94,
-     "B3C": 29,
+     "N2": 125,
+     "N1": 236,
      "N4": 182,
-     "B2": 33
+     "B2": 34,
+     "B1": 93,
+     "B3C": 29,
+     "B4": 4
     },
     "provisorio": false
    },
@@ -2136,13 +2688,34 @@
     "ausencias": 0,
     "por_tcb": {
      "B3S": 710,
-     "N1": 234,
-     "B4": 4,
-     "N2": 119,
+     "N2": 120,
+     "N1": 233,
+     "N4": 183,
+     "B2": 34,
+     "B1": 93,
+     "B3C": 29,
+     "B4": 4
+    },
+    "provisorio": false
+   },
+   {
+    "anomes": "202609",
+    "n": 1443,
+    "universo": 1463,
+    "sem_resumo": 20,
+    "entradas": 22,
+    "saidas": 21,
+    "retornos": 4,
+    "ausencias": 0,
+    "por_tcb": {
+     "B3S": 718,
+     "N2": 121,
+     "N1": 241,
+     "N4": 202,
+     "B2": 34,
      "B1": 94,
      "B3C": 29,
-     "N4": 183,
-     "B2": 33
+     "B4": 4
     },
     "provisorio": true
    }
@@ -2151,44 +2724,44 @@
    {
     "tcb": "B3S",
     "nome": "Cooperativa singular",
-    "n": 719,
-    "share": 50.56
+    "n": 710,
+    "share": 50.5
    },
    {
     "tcb": "N1",
     "nome": "Não bancário de crédito (SCFI, SCD, SAM, SCM...)",
-    "n": 237,
-    "share": 16.67
+    "n": 233,
+    "share": 16.57
    },
    {
     "tcb": "N4",
     "nome": "Instituição de pagamento",
-    "n": 182,
-    "share": 12.8
+    "n": 183,
+    "share": 13.02
    },
    {
     "tcb": "N2",
     "nome": "Não bancário de mercado de capitais (corretoras, DTVM)",
-    "n": 124,
-    "share": 8.72
+    "n": 120,
+    "share": 8.53
    },
    {
     "tcb": "B1",
     "nome": "Banco comercial ou múltiplo com carteira comercial",
-    "n": 94,
+    "n": 93,
     "share": 6.61
    },
    {
     "tcb": "B2",
     "nome": "Banco múltiplo sem carteira comercial ou de investimento",
-    "n": 33,
-    "share": 2.32
+    "n": 34,
+    "share": 2.42
    },
    {
     "tcb": "B3C",
     "nome": "Cooperativa central ou confederação",
     "n": 29,
-    "share": 2.04
+    "share": 2.06
    },
    {
     "tcb": "B4",
@@ -2198,16 +2771,368 @@
    }
   ],
   "var_4t_por_tcb": {
-   "B3S": -29,
-   "N1": 13,
-   "N2": -4,
-   "B4": 0,
-   "B1": -3,
+   "B3S": -37,
+   "N2": -7,
+   "N1": 6,
+   "N4": 22,
+   "B2": 0,
+   "B1": -2,
    "B3C": 0,
-   "N4": 25,
-   "B2": 2
+   "B4": 0
   },
   "entradas": [
+   {
+    "cod": "32356381",
+    "nome": "CAIXA CARTÕES INSTITUIÇÃO DE PAGAMENTO S.A.",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "DF",
+    "sr": "S1",
+    "anomes": "202609",
+    "ativo": 20741208387.47,
+    "provisorio": false,
+    "inicio_atividade": "196407",
+    "cnpj8": "32356381",
+    "entregou": true,
+    "classe": "antiga",
+    "leitura": "já existia (atividade desde 07/1964): passou a reportar ou ganhou novo código"
+   },
+   {
+    "cod": "20247380",
+    "nome": "CATENO GESTAO DE CONTAS DE PAGAMENTO S.A",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "SP",
+    "sr": null,
+    "anomes": "202609",
+    "ativo": 9419660454.92,
+    "provisorio": false,
+    "inicio_atividade": "201704",
+    "cnpj8": "20247380",
+    "entregou": true,
+    "classe": "antiga",
+    "leitura": "já existia (atividade desde 04/2017): passou a reportar ou ganhou novo código"
+   },
+   {
+    "cod": "18727053",
+    "nome": "PAGAR.ME INSTITUICAO DE PAGAMENTO S.A",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "SP",
+    "sr": "S3",
+    "anomes": "202609",
+    "ativo": 9202106150.63,
+    "provisorio": false,
+    "inicio_atividade": "201707",
+    "cnpj8": "18727053",
+    "entregou": true,
+    "classe": "antiga",
+    "leitura": "já existia (atividade desde 07/2017): passou a reportar ou ganhou novo código"
+   },
+   {
+    "cod": "14625224",
+    "nome": "STELO S.A.",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "SP",
+    "sr": null,
+    "anomes": "202609",
+    "ativo": 857318934.47,
+    "provisorio": false,
+    "inicio_atividade": "201704",
+    "cnpj8": "14625224",
+    "entregou": true,
+    "classe": "antiga",
+    "leitura": "já existia (atividade desde 04/2017): passou a reportar ou ganhou novo código"
+   },
+   {
+    "cod": "34786340",
+    "nome": "STONE CARTOES INSTITUICAO DE PAGAMENTO S.A.",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "SP",
+    "sr": "S3",
+    "anomes": "202609",
+    "ativo": 519143589.94,
+    "provisorio": false,
+    "inicio_atividade": "201707",
+    "cnpj8": "34786340",
+    "entregou": true,
+    "classe": "antiga",
+    "leitura": "já existia (atividade desde 07/2017): passou a reportar ou ganhou novo código"
+   },
+   {
+    "cod": "32246162",
+    "nome": "AIBR INSTITUIÇÃO DE PAGAMENTO LTDA.",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "SP",
+    "sr": null,
+    "anomes": "202609",
+    "ativo": 459329250.69,
+    "provisorio": false,
+    "inicio_atividade": "202609",
+    "cnpj8": "32246162",
+    "entregou": true,
+    "classe": "nova",
+    "leitura": "instituição nova: início de atividade em 09/2026"
+   },
+   {
+    "cod": "18928397",
+    "nome": "ADIQPLUS INSTITUICAO DE PAGAMENTO LTDA",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "MG",
+    "sr": "S3",
+    "anomes": "202609",
+    "ativo": 367094702.88,
+    "provisorio": false,
+    "inicio_atividade": "199305",
+    "cnpj8": "18928397",
+    "entregou": true,
+    "classe": "antiga",
+    "leitura": "já existia (atividade desde 05/1993): passou a reportar ou ganhou novo código"
+   },
+   {
+    "cod": "42563672",
+    "nome": "PAGALEVE INSTITUICAO DE PAGAMENTO LTDA.",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "SP",
+    "sr": null,
+    "anomes": "202609",
+    "ativo": 323571555.44,
+    "provisorio": false,
+    "inicio_atividade": "202609",
+    "cnpj8": "42563672",
+    "entregou": true,
+    "classe": "nova",
+    "leitura": "instituição nova: início de atividade em 09/2026"
+   },
+   {
+    "cod": "27991450",
+    "nome": "TRIPAG MEIOS DE PAGAMENTO LTDA",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "MG",
+    "sr": "S4",
+    "anomes": "202609",
+    "ativo": 300257768.44,
+    "provisorio": false,
+    "inicio_atividade": "196810",
+    "cnpj8": "27991450",
+    "entregou": true,
+    "classe": "antiga",
+    "leitura": "já existia (atividade desde 10/1968): passou a reportar ou ganhou novo código"
+   },
+   {
+    "cod": "27126513",
+    "nome": "ATLAS BRASIL ARQ INSTITUICAO DE PAGAMENTO LTDA",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "SP",
+    "sr": null,
+    "anomes": "202609",
+    "ativo": 144781199.77,
+    "provisorio": false,
+    "inicio_atividade": "202609",
+    "cnpj8": "27126513",
+    "entregou": true,
+    "classe": "nova",
+    "leitura": "instituição nova: início de atividade em 09/2026"
+   },
+   {
+    "cod": "31591399",
+    "nome": "BB ADMINISTRADORA DE CARTOES DE CREDITO S A",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "DF",
+    "sr": "S1",
+    "anomes": "202609",
+    "ativo": 108697772.71,
+    "provisorio": false,
+    "inicio_atividade": "190607",
+    "cnpj8": "31591399",
+    "entregou": true,
+    "classe": "antiga",
+    "leitura": "já existia (atividade desde 07/1906): passou a reportar ou ganhou novo código"
+   },
+   {
+    "cod": "32270608",
+    "nome": "SAFRAPAY INSTITUICAO DE PAGAMENTO LTDA.",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "SP",
+    "sr": "S2",
+    "anomes": "202609",
+    "ativo": 105297564.24,
+    "provisorio": false,
+    "inicio_atividade": "194103",
+    "cnpj8": "32270608",
+    "entregou": true,
+    "classe": "antiga",
+    "leitura": "já existia (atividade desde 03/1941): passou a reportar ou ganhou novo código"
+   },
+   {
+    "cod": "60849822",
+    "nome": "CREDI COOPERALFA COOPERATIVA DE CRÉDITO",
+    "tcb": "B3S",
+    "tcb_nome": "Cooperativa singular",
+    "uf": "SC",
+    "sr": "S5",
+    "anomes": "202609",
+    "ativo": 26409132.11,
+    "provisorio": false,
+    "inicio_atividade": "202607",
+    "cnpj8": "60849822",
+    "entregou": true,
+    "classe": "nova",
+    "leitura": "instituição nova: início de atividade em 07/2026"
+   },
+   {
+    "cod": "57164291",
+    "nome": "VISA CONECTA INSTITUICAO DE PAGAMENTO LTDA",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "SP",
+    "sr": null,
+    "anomes": "202609",
+    "ativo": 19975174.4,
+    "provisorio": false,
+    "inicio_atividade": "202608",
+    "cnpj8": "57164291",
+    "entregou": true,
+    "classe": "nova",
+    "leitura": "instituição nova: início de atividade em 08/2026"
+   },
+   {
+    "cod": "67093727",
+    "nome": "NINE - SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "tcb": "N1",
+    "tcb_nome": "Não bancário de crédito (SCFI, SCD, SAM, SCM...)",
+    "uf": "SP",
+    "sr": "S5",
+    "anomes": "202609",
+    "ativo": 11634526.43,
+    "provisorio": false,
+    "inicio_atividade": "202609",
+    "cnpj8": "67093727",
+    "entregou": true,
+    "classe": "nova",
+    "leitura": "instituição nova: início de atividade em 09/2026"
+   },
+   {
+    "cod": "65505918",
+    "nome": "XTB BRASIL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+    "tcb": "N2",
+    "tcb_nome": "Não bancário de mercado de capitais (corretoras, DTVM)",
+    "uf": "SP",
+    "sr": "S4",
+    "anomes": "202609",
+    "ativo": 9390694.38,
+    "provisorio": false,
+    "inicio_atividade": "202608",
+    "cnpj8": "65505918",
+    "entregou": true,
+    "classe": "nova",
+    "leitura": "instituição nova: início de atividade em 08/2026"
+   },
+   {
+    "cod": "55586562",
+    "nome": "8B SERVICOS FINANCEIROS INSTITUICAO DE PAGAMENTO S/A",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "SP",
+    "sr": null,
+    "anomes": "202609",
+    "ativo": 4299124.54,
+    "provisorio": false,
+    "inicio_atividade": "202607",
+    "cnpj8": "55586562",
+    "entregou": true,
+    "classe": "nova",
+    "leitura": "instituição nova: início de atividade em 07/2026"
+   },
+   {
+    "cod": "65815966",
+    "nome": "TMB SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "tcb": "N1",
+    "tcb_nome": "Não bancário de crédito (SCFI, SCD, SAM, SCM...)",
+    "uf": "SP",
+    "sr": "S5",
+    "anomes": "202609",
+    "ativo": 4059738.75,
+    "provisorio": false,
+    "inicio_atividade": "202608",
+    "cnpj8": "65815966",
+    "entregou": true,
+    "classe": "nova",
+    "leitura": "instituição nova: início de atividade em 08/2026"
+   },
+   {
+    "cod": "02151453",
+    "nome": "BOC BRASIL ADMINISTRADORA DE CARTOES DE CREDITO LTDA",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "SP",
+    "sr": "S3",
+    "anomes": "202609",
+    "ativo": 3850738.47,
+    "provisorio": false,
+    "inicio_atividade": "197206",
+    "cnpj8": "02151453",
+    "entregou": true,
+    "classe": "antiga",
+    "leitura": "já existia (atividade desde 06/1972): passou a reportar ou ganhou novo código"
+   },
+   {
+    "cod": "57487320",
+    "nome": "SILVERLEAF INSTITUIÇÃO DE PAGAMENTO LTDA.",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "SP",
+    "sr": null,
+    "anomes": "202609",
+    "ativo": 2000000.0,
+    "provisorio": false,
+    "inicio_atividade": "202607",
+    "cnpj8": "57487320",
+    "entregou": true,
+    "classe": "nova",
+    "leitura": "instituição nova: início de atividade em 07/2026"
+   },
+   {
+    "cod": "13207930",
+    "nome": "SLED S/A",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "SP",
+    "sr": "S4",
+    "anomes": "202609",
+    "ativo": 66066.94,
+    "provisorio": false,
+    "inicio_atividade": "202209",
+    "cnpj8": "13207930",
+    "entregou": true,
+    "classe": "antiga",
+    "leitura": "já existia (atividade desde 09/2022): passou a reportar ou ganhou novo código"
+   },
+   {
+    "cod": "03766873",
+    "nome": "SICOOB INSTITUIÇÃO DE PAGAMENTO LTDA.",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "DF",
+    "sr": "S2",
+    "anomes": "202609",
+    "ativo": null,
+    "provisorio": false,
+    "inicio_atividade": "199709",
+    "cnpj8": "03766873",
+    "entregou": false,
+    "classe": "antiga",
+    "leitura": "já existia (atividade desde 09/1997): passou a reportar ou ganhou novo código"
+   },
    {
     "cod": "14630124",
     "nome": "PAGBRASIL INSTITUICAO DE PAGAMENTO LTDA",
@@ -2234,11 +3159,11 @@
     "anomes": "202606",
     "ativo": 46249750.92,
     "provisorio": false,
-    "inicio_atividade": "202112",
-    "cnpj8": "40475846",
+    "inicio_atividade": null,
+    "cnpj8": null,
     "entregou": true,
-    "classe": "troca_codigo",
-    "leitura": "mesma instituição: antes reportava como J17 - SOCIEDADE DE CRÉDITO DIRETO S/A (40475846)"
+    "classe": "sem_data",
+    "leitura": "início de atividade não informado no cadastro"
    },
    {
     "cod": "33423888",
@@ -2370,7 +3295,7 @@
    },
    {
     "cod": "C0086275",
-    "nome": "MAREE IP - PRUDENCIAL",
+    "nome": "SHPP BRASIL IP - PRUDENCIAL",
     "tcb": "N1",
     "tcb_nome": "Não bancário de crédito (SCFI, SCD, SAM, SCM...)",
     "uf": "SP",
@@ -2378,11 +3303,11 @@
     "anomes": "202603",
     "ativo": 61108032.86,
     "provisorio": false,
-    "inicio_atividade": "202205",
-    "cnpj8": "38372267",
+    "inicio_atividade": null,
+    "cnpj8": null,
     "entregou": true,
-    "classe": "antiga",
-    "leitura": "já existia (atividade desde 05/2022): passou a reportar ou ganhou novo código"
+    "classe": "sem_data",
+    "leitura": "início de atividade não informado no cadastro"
    },
    {
     "cod": "62448932",
@@ -2626,7 +3551,7 @@
    },
    {
     "cod": "59379565",
-    "nome": "99PAY SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "nome": "99PAY SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO S.A.",
     "tcb": "N1",
     "tcb_nome": "Não bancário de crédito (SCFI, SCD, SAM, SCM...)",
     "uf": "SP",
@@ -2690,7 +3615,7 @@
    },
    {
     "cod": "53822116",
-    "nome": "MW INSTITUICAO DE PAGAMENTO LTDA",
+    "nome": "MW INSTITUICAO DE PAGAMENTO LTDA - EM LIQUIDAÇÃO EXTRAJUDICIAL",
     "tcb": "N4",
     "tcb_nome": "Instituição de pagamento",
     "uf": "SC",
@@ -2755,18 +3680,18 @@
    {
     "cod": "C0085874",
     "nome": "MÉRITO DTVM - PRUDENCIAL",
-    "tcb": "N1",
-    "tcb_nome": "Não bancário de crédito (SCFI, SCD, SAM, SCM...)",
+    "tcb": "N2",
+    "tcb_nome": "Não bancário de mercado de capitais (corretoras, DTVM)",
     "uf": "SP",
     "sr": "S4",
     "anomes": "202512",
     "ativo": 13905088.29,
     "provisorio": false,
-    "inicio_atividade": "202109",
-    "cnpj8": "41592532",
+    "inicio_atividade": null,
+    "cnpj8": null,
     "entregou": true,
-    "classe": "troca_codigo",
-    "leitura": "mesma instituição: antes reportava como MÉRITO DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA. (41592532)"
+    "classe": "sem_data",
+    "leitura": "início de atividade não informado no cadastro"
    },
    {
     "cod": "37374538",
@@ -2938,11 +3863,11 @@
     "anomes": "202512",
     "ativo": 3741581.72,
     "provisorio": false,
-    "inicio_atividade": "202409",
-    "cnpj8": "08422119",
+    "inicio_atividade": null,
+    "cnpj8": null,
     "entregou": true,
-    "classe": "antiga",
-    "leitura": "já existia (atividade desde 09/2024): passou a reportar ou ganhou novo código"
+    "classe": "sem_data",
+    "leitura": "início de atividade não informado no cadastro"
    },
    {
     "cod": "62469998",
@@ -3290,11 +4215,11 @@
     "anomes": "202509",
     "ativo": 5695163.67,
     "provisorio": false,
-    "inicio_atividade": "202507",
+    "inicio_atividade": null,
     "cnpj8": "56106523",
     "entregou": true,
-    "classe": "nova",
-    "leitura": "instituição nova: início de atividade em 07/2025"
+    "classe": "sem_data",
+    "leitura": "início de atividade não informado no cadastro"
    },
    {
     "cod": "61637240",
@@ -3354,11 +4279,11 @@
     "anomes": "202509",
     "ativo": null,
     "provisorio": false,
-    "inicio_atividade": "201811",
-    "cnpj8": "10573521",
+    "inicio_atividade": null,
+    "cnpj8": null,
     "entregou": false,
-    "classe": "antiga",
-    "leitura": "já existia (atividade desde 11/2018): passou a reportar ou ganhou novo código"
+    "classe": "sem_data",
+    "leitura": "início de atividade não informado no cadastro"
    },
    {
     "cod": "C0085520",
@@ -3370,11 +4295,11 @@
     "anomes": "202509",
     "ativo": null,
     "provisorio": false,
-    "inicio_atividade": "201309",
-    "cnpj8": "18282093",
+    "inicio_atividade": null,
+    "cnpj8": null,
     "entregou": false,
-    "classe": "troca_codigo",
-    "leitura": "mesma instituição: antes reportava como OXY COMPANHIA HIPOTECÁRIA (18282093)"
+    "classe": "sem_data",
+    "leitura": "início de atividade não informado no cadastro"
    },
    {
     "cod": "C0052657",
@@ -3386,11 +4311,11 @@
     "anomes": "202509",
     "ativo": null,
     "provisorio": false,
-    "inicio_atividade": "196708",
-    "cnpj8": "61024352",
+    "inicio_atividade": null,
+    "cnpj8": null,
     "entregou": false,
-    "classe": "antiga",
-    "leitura": "já existia (atividade desde 08/1967): passou a reportar ou ganhou novo código"
+    "classe": "sem_data",
+    "leitura": "início de atividade não informado no cadastro"
    },
    {
     "cod": "32343119",
@@ -3430,7 +4355,7 @@
     "tcb": "N4",
     "tcb_nome": "Instituição de pagamento",
     "uf": "SP",
-    "sr": null,
+    "sr": "S4",
     "anomes": "202506",
     "ativo": 138100693.21,
     "provisorio": false,
@@ -3562,11 +4487,11 @@
     "anomes": "202503",
     "ativo": 20151363506.37,
     "provisorio": false,
-    "inicio_atividade": "201707",
-    "cnpj8": "16501555",
+    "inicio_atividade": null,
+    "cnpj8": null,
     "entregou": true,
-    "classe": "antiga",
-    "leitura": "já existia (atividade desde 07/2017): passou a reportar ou ganhou novo código"
+    "classe": "sem_data",
+    "leitura": "início de atividade não informado no cadastro"
    },
    {
     "cod": "61533584",
@@ -3594,11 +4519,11 @@
     "anomes": "202503",
     "ativo": 8894081176.93,
     "provisorio": false,
-    "inicio_atividade": "201207",
-    "cnpj8": "15581638",
+    "inicio_atividade": null,
+    "cnpj8": null,
     "entregou": true,
-    "classe": "troca_codigo",
-    "leitura": "mesma instituição: antes reportava como FACTA FINANCEIRA S.A. - CRÉDITO FINANCIAMENTO E INVESTIMENTO (15581638)"
+    "classe": "sem_data",
+    "leitura": "início de atividade não informado no cadastro"
    },
    {
     "cod": "04088208",
@@ -3626,11 +4551,11 @@
     "anomes": "202503",
     "ativo": 1676234610.59,
     "provisorio": false,
-    "inicio_atividade": "201504",
-    "cnpj8": "03751794",
+    "inicio_atividade": null,
+    "cnpj8": null,
     "entregou": true,
-    "classe": "troca_codigo",
-    "leitura": "mesma instituição: antes reportava como TERRA INVESTIMENTOS DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA. (03751794)"
+    "classe": "sem_data",
+    "leitura": "início de atividade não informado no cadastro"
    },
    {
     "cod": "62816426",
@@ -3658,11 +4583,11 @@
     "anomes": "202503",
     "ativo": 133000092.22,
     "provisorio": false,
-    "inicio_atividade": "199110",
-    "cnpj8": "67030395",
+    "inicio_atividade": null,
+    "cnpj8": null,
     "entregou": true,
-    "classe": "troca_codigo",
-    "leitura": "mesma instituição: antes reportava como TRUSTEE DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA. (67030395)"
+    "classe": "sem_data",
+    "leitura": "início de atividade não informado no cadastro"
    },
    {
     "cod": "34878543",
@@ -3765,7 +4690,7 @@
     "nome": "P R DO BRASIL INSTITUICAO DE PAGAMENTOS LTDA",
     "tcb": "N4",
     "tcb_nome": "Instituição de pagamento",
-    "uf": "PR",
+    "uf": "SP",
     "sr": null,
     "anomes": "202503",
     "ativo": 3700217.93,
@@ -3775,70 +4700,25 @@
     "entregou": true,
     "classe": "antiga",
     "leitura": "já existia (atividade desde 11/2023): passou a reportar ou ganhou novo código"
-   },
+   }
+  ],
+  "saidas": [
    {
-    "cod": "59396084",
-    "nome": "BFC SOCIEDADE DE CRÉDITO DIRETO S.A.",
-    "tcb": "N1",
-    "tcb_nome": "Não bancário de crédito (SCFI, SCD, SAM, SCM...)",
-    "uf": "PE",
-    "sr": "S5",
-    "anomes": "202503",
-    "ativo": 3111622.77,
-    "provisorio": false,
-    "inicio_atividade": "202503",
-    "cnpj8": "59396084",
-    "entregou": true,
-    "classe": "nova",
-    "leitura": "instituição nova: início de atividade em 03/2025"
-   },
-   {
-    "cod": "C0084882",
-    "nome": "QI SCD - PRUDENCIAL",
-    "tcb": "N1",
-    "tcb_nome": "Não bancário de crédito (SCFI, SCD, SAM, SCM...)",
-    "uf": "SP",
+    "cod": "32983165",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO VALE DO CERRADO - SICREDI VALE DO CERRADO",
+    "tcb": "B3S",
+    "tcb_nome": "Cooperativa singular",
+    "uf": "MT",
     "sr": "S4",
-    "anomes": "202503",
-    "ativo": null,
-    "provisorio": false,
-    "inicio_atividade": "201902",
-    "cnpj8": "32402502",
-    "entregou": false,
-    "classe": "antiga",
-    "leitura": "já existia (atividade desde 02/2019): passou a reportar ou ganhou novo código"
-   },
-   {
-    "cod": "92894922",
-    "nome": "BANCO ORIGINAL S.A.",
-    "tcb": "B1",
-    "tcb_nome": "Banco comercial ou múltiplo com carteira comercial",
-    "uf": "SP",
-    "sr": "S3",
-    "anomes": "202412",
-    "ativo": 28399599551.0,
-    "provisorio": false,
-    "inicio_atividade": "196808",
-    "cnpj8": "92894922",
-    "entregou": true,
-    "classe": "antiga",
-    "leitura": "já existia (atividade desde 08/1968): passou a reportar ou ganhou novo código"
-   },
-   {
-    "cod": "C0052632",
-    "nome": "PICPAY - FINANCEIRO",
-    "tcb": "B1",
-    "tcb_nome": "Banco comercial ou múltiplo com carteira comercial",
-    "uf": "SP",
-    "sr": "S3",
-    "anomes": "202412",
-    "ativo": 26107775500.95,
-    "provisorio": false,
-    "inicio_atividade": "202010",
-    "cnpj8": "22896431",
-    "entregou": true,
-    "classe": "troca_codigo",
-    "leitura": "mesma instituição: antes reportava como ORIGINAL (C0051781)"
+    "anomes": "202609",
+    "ativo": 4277773504.41,
+    "ultimo_entregue": "202606",
+    "provisorio": true,
+    "cnpj8": "32983165",
+    "situacao": "A",
+    "classe": "fora_cadastro",
+    "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
+    "no_cadastro_hoje": false
    },
    {
     "cod": "16581207",
@@ -3847,289 +4727,339 @@
     "tcb_nome": "Instituição de pagamento",
     "uf": "SP",
     "sr": "S4",
-    "anomes": "202412",
-    "ativo": 481325485.91,
-    "provisorio": false,
-    "inicio_atividade": "196505",
+    "anomes": "202609",
+    "ativo": 824327130.45,
+    "ultimo_entregue": "202606",
+    "provisorio": true,
     "cnpj8": "16581207",
-    "entregou": true,
-    "classe": "antiga",
-    "leitura": "já existia (atividade desde 05/1965): passou a reportar ou ganhou novo código"
+    "situacao": "A",
+    "classe": "fora_cadastro",
+    "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
+    "no_cadastro_hoje": false
    },
    {
-    "cod": "08611734",
-    "nome": "CALCARD S.A. - INSTITUIÇÃO DE PAGAMENTOS",
-    "tcb": "N4",
-    "tcb_nome": "Instituição de pagamento",
-    "uf": "SC",
-    "sr": "S4",
-    "anomes": "202412",
-    "ativo": 461097465.0,
-    "provisorio": false,
-    "inicio_atividade": "202411",
-    "cnpj8": "08611734",
-    "entregou": true,
-    "classe": "nova",
-    "leitura": "instituição nova: início de atividade em 11/2024"
-   },
-   {
-    "cod": "16814330",
-    "nome": "BK INSTITUIÇÃO DE PAGAMENTO S.A.",
-    "tcb": "N4",
-    "tcb_nome": "Instituição de pagamento",
-    "uf": "SP",
-    "sr": null,
-    "anomes": "202412",
-    "ativo": 350464468.14,
-    "provisorio": false,
-    "inicio_atividade": "202411",
-    "cnpj8": "16814330",
-    "entregou": true,
-    "classe": "nova",
-    "leitura": "instituição nova: início de atividade em 11/2024"
-   },
-   {
-    "cod": "02685483",
-    "nome": "CM CAPITAL MARKETS CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS LTDA",
-    "tcb": "N2",
-    "tcb_nome": "Não bancário de mercado de capitais (corretoras, DTVM)",
-    "uf": "SP",
-    "sr": "S4",
-    "anomes": "202412",
-    "ativo": 115566065.74,
-    "provisorio": false,
-    "inicio_atividade": "199811",
-    "cnpj8": "02685483",
-    "entregou": true,
-    "classe": "antiga",
-    "leitura": "já existia (atividade desde 11/1998): passou a reportar ou ganhou novo código"
-   },
-   {
-    "cod": "34006497",
-    "nome": "ASTRO INSTITUICAO DE PAGAMENTO LTDA.",
-    "tcb": "N4",
-    "tcb_nome": "Instituição de pagamento",
-    "uf": "SP",
-    "sr": null,
-    "anomes": "202412",
-    "ativo": 45238176.05,
-    "provisorio": false,
-    "inicio_atividade": "202412",
-    "cnpj8": "34006497",
-    "entregou": true,
-    "classe": "nova",
-    "leitura": "instituição nova: início de atividade em 12/2024"
-   },
-   {
-    "cod": "02671743",
-    "nome": "BANVOX DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA",
-    "tcb": "N2",
-    "tcb_nome": "Não bancário de mercado de capitais (corretoras, DTVM)",
-    "uf": "SP",
-    "sr": "S4",
-    "anomes": "202412",
-    "ativo": 27334704.9,
-    "provisorio": false,
-    "inicio_atividade": "199110",
-    "cnpj8": "02671743",
-    "entregou": true,
-    "classe": "antiga",
-    "leitura": "já existia (atividade desde 10/1991): passou a reportar ou ganhou novo código"
-   },
-   {
-    "cod": "36010822",
-    "nome": "3X INSTITUIÇÃO DE PAGAMENTO LTDA",
-    "tcb": "N4",
-    "tcb_nome": "Instituição de pagamento",
-    "uf": "MG",
-    "sr": null,
-    "anomes": "202412",
-    "ativo": 14462664.29,
-    "provisorio": false,
-    "inicio_atividade": "202410",
-    "cnpj8": "36010822",
-    "entregou": true,
-    "classe": "nova",
-    "leitura": "instituição nova: início de atividade em 10/2024"
-   },
-   {
-    "cod": "53899051",
-    "nome": "UNICRED DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA",
-    "tcb": "N2",
-    "tcb_nome": "Não bancário de mercado de capitais (corretoras, DTVM)",
-    "uf": "RS",
-    "sr": "S4",
-    "anomes": "202412",
-    "ativo": 7886421.58,
-    "provisorio": false,
-    "inicio_atividade": "202412",
-    "cnpj8": "53899051",
-    "entregou": true,
-    "classe": "nova",
-    "leitura": "instituição nova: início de atividade em 12/2024"
-   },
-   {
-    "cod": "34669130",
-    "nome": "LP DO BRASIL INSTITUIÇÃO DE PAGAMENTO LTDA.",
-    "tcb": "N4",
-    "tcb_nome": "Instituição de pagamento",
-    "uf": "SP",
-    "sr": null,
-    "anomes": "202412",
-    "ativo": 7510615.48,
-    "provisorio": false,
-    "inicio_atividade": "202410",
-    "cnpj8": "34669130",
-    "entregou": true,
-    "classe": "nova",
-    "leitura": "instituição nova: início de atividade em 10/2024"
-   },
-   {
-    "cod": "C0052656",
-    "nome": "BARU",
+    "cod": "34991938",
+    "nome": "SIMPALA S.A. CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
     "tcb": "N1",
     "tcb_nome": "Não bancário de crédito (SCFI, SCD, SAM, SCM...)",
     "uf": "RS",
     "sr": "S4",
-    "anomes": "202412",
-    "ativo": 6772195.41,
-    "provisorio": false,
-    "inicio_atividade": "202108",
-    "cnpj8": "42723848",
-    "entregou": true,
-    "classe": "troca_codigo",
-    "leitura": "mesma instituição: antes reportava como BARU SOCIEDADE DE CRÉDITO DIRETO S/A (42723848)"
+    "anomes": "202609",
+    "ativo": 817930540.98,
+    "ultimo_entregue": "202606",
+    "provisorio": true,
+    "cnpj8": "34991938",
+    "situacao": "A",
+    "classe": "fora_cadastro",
+    "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
+    "no_cadastro_hoje": false
    },
    {
-    "cod": "54541468",
-    "nome": "BCP SECURITIES DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+    "cod": "66788142",
+    "nome": "COOPERATIVA DE CREDITO CREDIMOTA   SICOOB CREDIMOTA",
+    "tcb": "B3S",
+    "tcb_nome": "Cooperativa singular",
+    "uf": "SP",
+    "sr": "S5",
+    "anomes": "202609",
+    "ativo": 447994501.48,
+    "ultimo_entregue": "202606",
+    "provisorio": true,
+    "cnpj8": "66788142",
+    "situacao": "A",
+    "classe": "fora_cadastro",
+    "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
+    "no_cadastro_hoje": false
+   },
+   {
+    "cod": "28581308",
+    "nome": "GREENPASS TECNOLOGIA EM PAGAMENTOS S.A.",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "SP",
+    "sr": null,
+    "anomes": "202609",
+    "ativo": 420288367.38,
+    "ultimo_entregue": "202606",
+    "provisorio": true,
+    "cnpj8": "28581308",
+    "situacao": "A",
+    "classe": "fora_cadastro",
+    "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
+    "no_cadastro_hoje": false
+   },
+   {
+    "cod": "36272465",
+    "nome": "REAG IP S.A. - INSTITUIÇÃO DE PAGAMENTO",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "SP",
+    "sr": "S4",
+    "anomes": "202609",
+    "ativo": 239068652.24,
+    "ultimo_entregue": "202606",
+    "provisorio": true,
+    "cnpj8": "36272465",
+    "situacao": "A",
+    "classe": "fora_cadastro",
+    "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
+    "no_cadastro_hoje": false
+   },
+   {
+    "cod": "09579249",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPRESÁRIOS DE AMERICANA, LIMEIRA E REGIÃO - SICOOB ACICRED",
+    "tcb": "B3S",
+    "tcb_nome": "Cooperativa singular",
+    "uf": "SP",
+    "sr": "S5",
+    "anomes": "202609",
+    "ativo": 90931316.89,
+    "ultimo_entregue": "202606",
+    "provisorio": true,
+    "cnpj8": "09579249",
+    "situacao": "A",
+    "classe": "fora_cadastro",
+    "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
+    "no_cadastro_hoje": false
+   },
+   {
+    "cod": "C0086354",
+    "nome": "TRUSTEE/BANVOX - PRUDENCIAL",
+    "tcb": "N2",
+    "tcb_nome": "Não bancário de mercado de capitais (corretoras, DTVM)",
+    "uf": "SP",
+    "sr": "S4",
+    "anomes": "202609",
+    "ativo": 90688261.88,
+    "ultimo_entregue": "202603",
+    "provisorio": true,
+    "cnpj8": null,
+    "situacao": null,
+    "classe": "sem_cruzamento",
+    "leitura": "sem cruzamento com o cadastro do Unicad",
+    "no_cadastro_hoje": null
+   },
+   {
+    "cod": "92935741",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DO BANRISUL",
+    "tcb": "B3S",
+    "tcb_nome": "Cooperativa singular",
+    "uf": "RS",
+    "sr": "S5",
+    "anomes": "202609",
+    "ativo": 80342546.18,
+    "ultimo_entregue": "202606",
+    "provisorio": true,
+    "cnpj8": "92935741",
+    "situacao": "A",
+    "classe": "fora_cadastro",
+    "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
+    "no_cadastro_hoje": false
+   },
+   {
+    "cod": "33924028",
+    "nome": "COOPERATIVA DE CRÉDITO CLÁSSICA DOS EMPREGADOS DA VALE S/A E ENTIDADES VINCULADAS LTDA. - SICOOB COOPVALE",
+    "tcb": "B3S",
+    "tcb_nome": "Cooperativa singular",
+    "uf": "RJ",
+    "sr": "S5",
+    "anomes": "202609",
+    "ativo": 71618869.63,
+    "ultimo_entregue": "202606",
+    "provisorio": true,
+    "cnpj8": "33924028",
+    "situacao": "A",
+    "classe": "fora_cadastro",
+    "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
+    "no_cadastro_hoje": false
+   },
+   {
+    "cod": "57563728",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DAS EMPRESAS DO GRUPO ECONÔMICO RHODIA - CREDIRHODIA",
+    "tcb": "B3S",
+    "tcb_nome": "Cooperativa singular",
+    "uf": "SP",
+    "sr": "S5",
+    "anomes": "202609",
+    "ativo": 28428210.31,
+    "ultimo_entregue": "202606",
+    "provisorio": true,
+    "cnpj8": "57563728",
+    "situacao": "A",
+    "classe": "fora_cadastro",
+    "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
+    "no_cadastro_hoje": false
+   },
+   {
+    "cod": "18287740",
+    "nome": "CONECTA CORRETORA DE CÂMBIO LTDA.",
+    "tcb": "N2",
+    "tcb_nome": "Não bancário de mercado de capitais (corretoras, DTVM)",
+    "uf": "SP",
+    "sr": "S5",
+    "anomes": "202609",
+    "ativo": 17132661.71,
+    "ultimo_entregue": "202603",
+    "provisorio": true,
+    "cnpj8": "18287740",
+    "situacao": "A",
+    "classe": "fora_cadastro",
+    "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
+    "no_cadastro_hoje": false
+   },
+   {
+    "cod": "01788147",
+    "nome": "H.COMMCOR DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+    "tcb": "N2",
+    "tcb_nome": "Não bancário de mercado de capitais (corretoras, DTVM)",
+    "uf": "SP",
+    "sr": "S4",
+    "anomes": "202609",
+    "ativo": 10747884.96,
+    "ultimo_entregue": "202606",
+    "provisorio": true,
+    "cnpj8": "01788147",
+    "situacao": "A",
+    "classe": "fora_cadastro",
+    "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
+    "no_cadastro_hoje": false
+   },
+   {
+    "cod": "17352220",
+    "nome": "SENSO CORRETORA DE CAMBIO E VALORES MOBILIARIOS S.A",
     "tcb": "N2",
     "tcb_nome": "Não bancário de mercado de capitais (corretoras, DTVM)",
     "uf": "RJ",
     "sr": "S4",
-    "anomes": "202412",
-    "ativo": 4790393.74,
-    "provisorio": false,
-    "inicio_atividade": "202404",
-    "cnpj8": "54541468",
-    "entregou": true,
-    "classe": "nova",
-    "leitura": "instituição nova: início de atividade em 04/2024"
+    "anomes": "202609",
+    "ativo": 7643894.49,
+    "ultimo_entregue": "202606",
+    "provisorio": true,
+    "cnpj8": "17352220",
+    "situacao": "A",
+    "classe": "fora_cadastro",
+    "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
+    "no_cadastro_hoje": false
    },
    {
-    "cod": "57523215",
-    "nome": "VUON SOCIEDADE DE CRÉDITO DIRETO S.A.",
-    "tcb": "N1",
-    "tcb_nome": "Não bancário de crédito (SCFI, SCD, SAM, SCM...)",
+    "cod": "87963450",
+    "nome": "NIKOS DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+    "tcb": "N2",
+    "tcb_nome": "Não bancário de mercado de capitais (corretoras, DTVM)",
+    "uf": "RJ",
+    "sr": "S4",
+    "anomes": "202609",
+    "ativo": 6274169.55,
+    "ultimo_entregue": "202606",
+    "provisorio": true,
+    "cnpj8": "87963450",
+    "situacao": "A",
+    "classe": "autorizada_hoje",
+    "leitura": "ainda autorizada hoje (Unicad): deixou de reportar, mudou de código ou foi consolidada",
+    "no_cadastro_hoje": true
+   },
+   {
+    "cod": "48552108",
+    "nome": "LIQUIDO INSTITUICAO DE PAGAMENTO LTDA",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
     "uf": "SP",
-    "sr": "S5",
-    "anomes": "202412",
-    "ativo": 3892700.07,
-    "provisorio": false,
-    "inicio_atividade": "202407",
-    "cnpj8": "57523215",
-    "entregou": true,
-    "classe": "nova",
-    "leitura": "instituição nova: início de atividade em 07/2024"
+    "sr": null,
+    "anomes": "202609",
+    "ativo": 3328138.81,
+    "ultimo_entregue": "202606",
+    "provisorio": true,
+    "cnpj8": "48552108",
+    "situacao": "A",
+    "classe": "fora_cadastro",
+    "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
+    "no_cadastro_hoje": false
    },
    {
-    "cod": "54264235",
-    "nome": "VBS SOCIEDADE DE CRÉDITO DIRETO S.A.",
-    "tcb": "N1",
-    "tcb_nome": "Não bancário de crédito (SCFI, SCD, SAM, SCM...)",
+    "cod": "47438068",
+    "nome": "DATANOMIK BRASIL INSTITUICAO DE PAGAMENTO LTDA",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
     "uf": "SP",
-    "sr": "S5",
-    "anomes": "202412",
-    "ativo": 3585353.2,
-    "provisorio": false,
-    "inicio_atividade": "202410",
-    "cnpj8": "54264235",
-    "entregou": true,
-    "classe": "nova",
-    "leitura": "instituição nova: início de atividade em 10/2024"
+    "sr": null,
+    "anomes": "202609",
+    "ativo": 3310743.2,
+    "ultimo_entregue": "202606",
+    "provisorio": true,
+    "cnpj8": "47438068",
+    "situacao": "A",
+    "classe": "fora_cadastro",
+    "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
+    "no_cadastro_hoje": false
    },
    {
-    "cod": "56198117",
-    "nome": "SQUID SOCIEDADE DE CRÉDITO DIRETO S.A.",
-    "tcb": "N1",
-    "tcb_nome": "Não bancário de crédito (SCFI, SCD, SAM, SCM...)",
-    "uf": "RS",
-    "sr": "S5",
-    "anomes": "202412",
-    "ativo": 3009383.19,
-    "provisorio": false,
-    "inicio_atividade": "202411",
-    "cnpj8": "56198117",
-    "entregou": true,
-    "classe": "nova",
-    "leitura": "instituição nova: início de atividade em 11/2024"
+    "cod": "43010260",
+    "nome": "OMIE INSTITUICAO DE PAGAMENTO LTDA.",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "SP",
+    "sr": null,
+    "anomes": "202609",
+    "ativo": 1440767.25,
+    "ultimo_entregue": "202603",
+    "provisorio": true,
+    "cnpj8": "43010260",
+    "situacao": "A",
+    "classe": "fora_cadastro",
+    "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
+    "no_cadastro_hoje": false
    },
    {
-    "cod": "44323831",
-    "nome": "ATUAL SOCIEDADE CORRETORA DE CÂMBIO LTDA",
+    "cod": "65635377",
+    "nome": "NGO ASSOCIADOS CORRETORA DE CÂMBIO LTDA.",
     "tcb": "N2",
     "tcb_nome": "Não bancário de mercado de capitais (corretoras, DTVM)",
     "uf": "SP",
-    "sr": "S4",
-    "anomes": "202412",
-    "ativo": 806267.06,
-    "provisorio": false,
-    "inicio_atividade": "202410",
-    "cnpj8": "44323831",
-    "entregou": true,
-    "classe": "nova",
-    "leitura": "instituição nova: início de atividade em 10/2024"
+    "sr": "S5",
+    "anomes": "202609",
+    "ativo": 851225.8,
+    "ultimo_entregue": "202603",
+    "provisorio": true,
+    "cnpj8": "65635377",
+    "situacao": "A",
+    "classe": "fora_cadastro",
+    "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
+    "no_cadastro_hoje": false
    },
    {
-    "cod": "55823094",
-    "nome": "DELTA GLOBAL SOCIEDADE DE CRÉDITO DIRETO S.A.",
-    "tcb": "N1",
-    "tcb_nome": "Não bancário de crédito (SCFI, SCD, SAM, SCM...)",
+    "cod": "43561343",
+    "nome": "CRYSTAL BMC - INSTITUICAO DE PAGAMENTO LTDA.",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
     "uf": "SP",
+    "sr": null,
+    "anomes": "202609",
+    "ativo": 686955.03,
+    "ultimo_entregue": "202606",
+    "provisorio": true,
+    "cnpj8": "43561343",
+    "situacao": "A",
+    "classe": "fora_cadastro",
+    "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
+    "no_cadastro_hoje": false
+   },
+   {
+    "cod": "03443143",
+    "nome": "AVIPAM CORRETORA DE CAMBIO LTDA",
+    "tcb": "N2",
+    "tcb_nome": "Não bancário de mercado de capitais (corretoras, DTVM)",
+    "uf": "RJ",
     "sr": "S4",
-    "anomes": "202412",
-    "ativo": 230729.2,
-    "provisorio": false,
-    "inicio_atividade": "202410",
-    "cnpj8": "55823094",
-    "entregou": true,
-    "classe": "nova",
-    "leitura": "instituição nova: início de atividade em 10/2024"
+    "anomes": "202609",
+    "ativo": 556807.78,
+    "ultimo_entregue": "202606",
+    "provisorio": true,
+    "cnpj8": "03443143",
+    "situacao": "A",
+    "classe": "fora_cadastro",
+    "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
+    "no_cadastro_hoje": false
    },
-   {
-    "cod": "04891850",
-    "nome": "CONFEDERACAO NACIONAL DAS COOPERATIVAS DO SICOOB LTDA",
-    "tcb": "B3C",
-    "tcb_nome": "Cooperativa central ou confederação",
-    "uf": "DF",
-    "sr": null,
-    "anomes": "202412",
-    "ativo": null,
-    "provisorio": false,
-    "inicio_atividade": "202410",
-    "cnpj8": "04891850",
-    "entregou": false,
-    "classe": "nova",
-    "leitura": "instituição nova: início de atividade em 10/2024"
-   },
-   {
-    "cod": "03795072",
-    "nome": "CONFEDERACAO DAS COOPERATIVAS DO SICREDI - CONFEDERACAO SICREDI",
-    "tcb": "B3C",
-    "tcb_nome": "Cooperativa central ou confederação",
-    "uf": "RS",
-    "sr": null,
-    "anomes": "202412",
-    "ativo": null,
-    "provisorio": false,
-    "inicio_atividade": "202410",
-    "cnpj8": "03795072",
-    "entregou": false,
-    "classe": "nova",
-    "leitura": "instituição nova: início de atividade em 10/2024"
-   }
-  ],
-  "saidas": [
    {
     "cod": "03326437",
     "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DO CENTRO NORTE DOS ESTADOS DE MATO GROSSO E MATO GROSSO DO SUL - SICOOB UNIÃO MT/MS",
@@ -4140,7 +5070,7 @@
     "anomes": "202606",
     "ativo": 1465858132.71,
     "ultimo_entregue": "202603",
-    "provisorio": true,
+    "provisorio": false,
     "cnpj8": "03326437",
     "situacao": "A",
     "classe": "fora_cadastro",
@@ -4157,7 +5087,7 @@
     "anomes": "202606",
     "ativo": 653934247.07,
     "ultimo_entregue": "202603",
-    "provisorio": true,
+    "provisorio": false,
     "cnpj8": "83315408",
     "situacao": "A",
     "classe": "fora_cadastro",
@@ -4174,7 +5104,7 @@
     "anomes": "202606",
     "ativo": 450080221.41,
     "ultimo_entregue": "202603",
-    "provisorio": true,
+    "provisorio": false,
     "cnpj8": "07215632",
     "situacao": "A",
     "classe": "fora_cadastro",
@@ -4191,7 +5121,7 @@
     "anomes": "202606",
     "ativo": 260065685.93,
     "ultimo_entregue": "202603",
-    "provisorio": true,
+    "provisorio": false,
     "cnpj8": "07509426",
     "situacao": "A",
     "classe": "fora_cadastro",
@@ -4208,7 +5138,7 @@
     "anomes": "202606",
     "ativo": 126744889.93,
     "ultimo_entregue": "202603",
-    "provisorio": true,
+    "provisorio": false,
     "cnpj8": "02904138",
     "situacao": "A",
     "classe": "fora_cadastro",
@@ -4225,7 +5155,7 @@
     "anomes": "202606",
     "ativo": 94507417.94,
     "ultimo_entregue": "202512",
-    "provisorio": true,
+    "provisorio": false,
     "cnpj8": "05956581",
     "situacao": "A",
     "classe": "fora_cadastro",
@@ -4242,7 +5172,7 @@
     "anomes": "202606",
     "ativo": 74170756.07,
     "ultimo_entregue": "202603",
-    "provisorio": true,
+    "provisorio": false,
     "cnpj8": "00329598",
     "situacao": "A",
     "classe": "fora_cadastro",
@@ -4259,7 +5189,7 @@
     "anomes": "202606",
     "ativo": 54849403.79,
     "ultimo_entregue": "202512",
-    "provisorio": true,
+    "provisorio": false,
     "cnpj8": "71677850",
     "situacao": "A",
     "classe": "fora_cadastro",
@@ -4276,11 +5206,11 @@
     "anomes": "202606",
     "ativo": 46736793.46,
     "ultimo_entregue": "202603",
-    "provisorio": true,
+    "provisorio": false,
     "cnpj8": "40475846",
     "situacao": "A",
-    "classe": "troca_codigo",
-    "leitura": "mesma instituição: passou a reportar como J17 SCD - PRUDENCIAL (C0085616)",
+    "classe": "autorizada_hoje",
+    "leitura": "ainda autorizada hoje (Unicad): deixou de reportar, mudou de código ou foi consolidada",
     "no_cadastro_hoje": true
    },
    {
@@ -4293,7 +5223,7 @@
     "anomes": "202606",
     "ativo": 35778690.27,
     "ultimo_entregue": "202603",
-    "provisorio": true,
+    "provisorio": false,
     "cnpj8": "02072790",
     "situacao": "A",
     "classe": "fora_cadastro",
@@ -4310,7 +5240,7 @@
     "anomes": "202606",
     "ativo": 21778350.39,
     "ultimo_entregue": "202603",
-    "provisorio": true,
+    "provisorio": false,
     "cnpj8": "58022195",
     "situacao": "A",
     "classe": "fora_cadastro",
@@ -4327,7 +5257,7 @@
     "anomes": "202606",
     "ativo": 14251831.91,
     "ultimo_entregue": "202512",
-    "provisorio": true,
+    "provisorio": false,
     "cnpj8": "05491616",
     "situacao": "A",
     "classe": "fora_cadastro",
@@ -4346,23 +5276,6 @@
     "ultimo_entregue": "202406",
     "provisorio": false,
     "cnpj8": "23862762",
-    "situacao": "A",
-    "classe": "fora_cadastro",
-    "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
-    "no_cadastro_hoje": false
-   },
-   {
-    "cod": "17887874",
-    "nome": "ENTREPAY INSTITUICAO DE PAGAMENTO S.A",
-    "tcb": "N4",
-    "tcb_nome": "Instituição de pagamento",
-    "uf": "SP",
-    "sr": "S4",
-    "anomes": "202603",
-    "ativo": 1510087868.25,
-    "ultimo_entregue": "202512",
-    "provisorio": false,
-    "cnpj8": "17887874",
     "situacao": "A",
     "classe": "fora_cadastro",
     "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
@@ -4448,23 +5361,6 @@
     "ultimo_entregue": "202512",
     "provisorio": false,
     "cnpj8": "34829992",
-    "situacao": "A",
-    "classe": "fora_cadastro",
-    "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
-    "no_cadastro_hoje": false
-   },
-   {
-    "cod": "33171211",
-    "nome": "ACQIO ADQUIRENCIA INSTITUICAO DE PAGAMENTO S.A.",
-    "tcb": "N4",
-    "tcb_nome": "Instituição de pagamento",
-    "uf": "SP",
-    "sr": "S4",
-    "anomes": "202603",
-    "ativo": 114229798.99,
-    "ultimo_entregue": "202512",
-    "provisorio": false,
-    "cnpj8": "33171211",
     "situacao": "A",
     "classe": "fora_cadastro",
     "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
@@ -4617,11 +5513,11 @@
     "ativo": null,
     "ultimo_entregue": null,
     "provisorio": false,
-    "cnpj8": "61024352",
-    "situacao": "A",
-    "classe": "fora_cadastro",
-    "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
-    "no_cadastro_hoje": false
+    "cnpj8": null,
+    "situacao": null,
+    "classe": "sem_cruzamento",
+    "leitura": "sem cruzamento com o cadastro do Unicad",
+    "no_cadastro_hoje": null
    },
    {
     "cod": "C0050201",
@@ -4634,15 +5530,15 @@
     "ativo": 86125053517.09,
     "ultimo_entregue": "202506",
     "provisorio": false,
-    "cnpj8": "33923798",
-    "situacao": "A",
-    "classe": "fora_cadastro",
-    "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
-    "no_cadastro_hoje": false
+    "cnpj8": null,
+    "situacao": null,
+    "classe": "sem_cruzamento",
+    "leitura": "sem cruzamento com o cadastro do Unicad",
+    "no_cadastro_hoje": null
    },
    {
     "cod": "04740876",
-    "nome": "ALELO INSTITUICAO DE PAGAMENTO SA",
+    "nome": "ALELO S.A.",
     "tcb": "N4",
     "tcb_nome": "Instituição de pagamento",
     "uf": "SP",
@@ -4710,7 +5606,7 @@
    },
    {
     "cod": "08718431",
-    "nome": "WIRECARD BRAZIL INSTITUIÇÃO DE PAGAMENTO S.A.",
+    "nome": "WIRECARD BRAZIL TECNOLOGIA LTDA",
     "tcb": "N4",
     "tcb_nome": "Instituição de pagamento",
     "uf": "SP",
@@ -4737,23 +5633,6 @@
     "ultimo_entregue": "202509",
     "provisorio": false,
     "cnpj8": "57647653",
-    "situacao": "A",
-    "classe": "fora_cadastro",
-    "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
-    "no_cadastro_hoje": false
-   },
-   {
-    "cod": "32778350",
-    "nome": "AME DIGITAL BRASIL INSTITUICAO DE PAGAMENTO LTDA",
-    "tcb": "N4",
-    "tcb_nome": "Instituição de pagamento",
-    "uf": "SP",
-    "sr": "S5",
-    "anomes": "202512",
-    "ativo": 553558488.64,
-    "ultimo_entregue": "202509",
-    "provisorio": false,
-    "cnpj8": "32778350",
     "situacao": "A",
     "classe": "fora_cadastro",
     "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
@@ -4874,8 +5753,8 @@
     "provisorio": false,
     "cnpj8": "42723848",
     "situacao": "A",
-    "classe": "troca_codigo",
-    "leitura": "mesma instituição: passou a reportar como BARU (C0052656)",
+    "classe": "autorizada_hoje",
+    "leitura": "ainda autorizada hoje (Unicad): deixou de reportar, mudou de código ou foi consolidada",
     "no_cadastro_hoje": true
    },
    {
@@ -4908,8 +5787,8 @@
     "provisorio": false,
     "cnpj8": "41592532",
     "situacao": "A",
-    "classe": "troca_codigo",
-    "leitura": "mesma instituição: passou a reportar como MÉRITO DTVM - PRUDENCIAL (C0085874)",
+    "classe": "autorizada_hoje",
+    "leitura": "ainda autorizada hoje (Unicad): deixou de reportar, mudou de código ou foi consolidada",
     "no_cadastro_hoje": true
    },
    {
@@ -4940,11 +5819,11 @@
     "ativo": null,
     "ultimo_entregue": null,
     "provisorio": false,
-    "cnpj8": "32402502",
-    "situacao": "A",
-    "classe": "autorizada_hoje",
-    "leitura": "ainda autorizada hoje (Unicad): deixou de reportar, mudou de código ou foi consolidada",
-    "no_cadastro_hoje": true
+    "cnpj8": null,
+    "situacao": null,
+    "classe": "sem_cruzamento",
+    "leitura": "sem cruzamento com o cadastro do Unicad",
+    "no_cadastro_hoje": null
    },
    {
     "cod": "37679449",
@@ -4964,23 +5843,6 @@
     "no_cadastro_hoje": true
    },
    {
-    "cod": "02732968",
-    "nome": "FORTBRASIL INSTITUIÇÃO DE PAGAMENTO S/A",
-    "tcb": "N4",
-    "tcb_nome": "Instituição de pagamento",
-    "uf": "SP",
-    "sr": "S4",
-    "anomes": "202509",
-    "ativo": 954833841.36,
-    "ultimo_entregue": "202506",
-    "provisorio": false,
-    "cnpj8": "02732968",
-    "situacao": "A",
-    "classe": "fora_cadastro",
-    "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
-    "no_cadastro_hoje": false
-   },
-   {
     "cod": "18282093",
     "nome": "OXY COMPANHIA HIPOTECÁRIA",
     "tcb": "N1",
@@ -4993,8 +5855,8 @@
     "provisorio": false,
     "cnpj8": "18282093",
     "situacao": "A",
-    "classe": "troca_codigo",
-    "leitura": "mesma instituição: passou a reportar como OXY CH - PRUDENCIAL (C0085520)",
+    "classe": "autorizada_hoje",
+    "leitura": "ainda autorizada hoje (Unicad): deixou de reportar, mudou de código ou foi consolidada",
     "no_cadastro_hoje": true
    },
    {
@@ -5231,8 +6093,8 @@
     "provisorio": false,
     "cnpj8": "03751794",
     "situacao": "A",
-    "classe": "troca_codigo",
-    "leitura": "mesma instituição: passou a reportar como TERRA INVESTIMENTOS DTVM - PRUDENCIAL (C0084514)",
+    "classe": "autorizada_hoje",
+    "leitura": "ainda autorizada hoje (Unicad): deixou de reportar, mudou de código ou foi consolidada",
     "no_cadastro_hoje": true
    },
    {
@@ -5248,8 +6110,8 @@
     "provisorio": false,
     "cnpj8": "15581638",
     "situacao": "A",
-    "classe": "troca_codigo",
-    "leitura": "mesma instituição: passou a reportar como FACTA S.A. CFI - PRUDENCIAL (C0083704)",
+    "classe": "autorizada_hoje",
+    "leitura": "ainda autorizada hoje (Unicad): deixou de reportar, mudou de código ou foi consolidada",
     "no_cadastro_hoje": true
    },
    {
@@ -5333,8 +6195,8 @@
     "provisorio": false,
     "cnpj8": "67030395",
     "situacao": "A",
-    "classe": "troca_codigo",
-    "leitura": "mesma instituição: passou a reportar como TRUSTEE/BANVOX - PRUDENCIAL (C0086354)",
+    "classe": "fora_cadastro",
+    "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
     "no_cadastro_hoje": false
    },
    {
@@ -5435,8 +6297,8 @@
     "provisorio": false,
     "cnpj8": "22896431",
     "situacao": "A",
-    "classe": "troca_codigo",
-    "leitura": "mesma instituição: passou a reportar como PICPAY - FINANCEIRO (C0052632)",
+    "classe": "autorizada_hoje",
+    "leitura": "ainda autorizada hoje (Unicad): deixou de reportar, mudou de código ou foi consolidada",
     "no_cadastro_hoje": true
    },
    {
@@ -5625,162 +6487,53 @@
     "classe": "fora_cadastro",
     "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
     "no_cadastro_hoje": false
-   },
-   {
-    "cod": "C0051877",
-    "nome": "UBS",
-    "tcb": "B2",
-    "tcb_nome": "Banco múltiplo sem carteira comercial ou de investimento",
-    "uf": "SP",
-    "sr": "S3",
-    "anomes": "202409",
-    "ativo": 1209438540.92,
-    "ultimo_entregue": "202406",
-    "provisorio": false,
-    "cnpj8": "18520834",
-    "situacao": "A",
-    "classe": "autorizada_hoje",
-    "leitura": "ainda autorizada hoje (Unicad): deixou de reportar, mudou de código ou foi consolidada",
-    "no_cadastro_hoje": true
-   },
-   {
-    "cod": "C0052065",
-    "nome": "GUIDE RBDTVM",
-    "tcb": "N2",
-    "tcb_nome": "Não bancário de mercado de capitais (corretoras, DTVM)",
-    "uf": "SP",
-    "sr": null,
-    "anomes": "202409",
-    "ativo": 476901413.41,
-    "ultimo_entregue": "202406",
-    "provisorio": false,
-    "cnpj8": "65913436",
-    "situacao": "A",
-    "classe": "troca_codigo",
-    "leitura": "mesma instituição: passou a reportar como GUIDE INVESTIMENTOS S.A. CORRETORA DE VALORES (65913436)",
-    "no_cadastro_hoje": true
-   },
-   {
-    "cod": "01664968",
-    "nome": "COOPERATIVA  DE CRÉDITO DE LIVRE ADMISSÃO DE ASSOCIADOS UNIRONDÔNIA LTDA",
-    "tcb": "B3S",
-    "tcb_nome": "Cooperativa singular",
-    "uf": "RO",
-    "sr": null,
-    "anomes": "202409",
-    "ativo": 472750318.27,
-    "ultimo_entregue": "202406",
-    "provisorio": false,
-    "cnpj8": "01664968",
-    "situacao": "A",
-    "classe": "fora_cadastro",
-    "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
-    "no_cadastro_hoje": false
-   },
-   {
-    "cod": "86774775",
-    "nome": "COOPERATIVA CENTRAL DE CRÉDITO UNICRED CENTRAL COALIZÃO LTDA - UNICRED CENTRAL COALIZÃO",
-    "tcb": "B3C",
-    "tcb_nome": "Cooperativa central ou confederação",
-    "uf": "RJ",
-    "sr": null,
-    "anomes": "202409",
-    "ativo": 164450238.37,
-    "ultimo_entregue": "202406",
-    "provisorio": false,
-    "cnpj8": "86774775",
-    "situacao": "A",
-    "classe": "fora_cadastro",
-    "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
-    "no_cadastro_hoje": false
-   },
-   {
-    "cod": "01090027",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS MÉDICOS E CATEGORIAS AFINS - UNICRED MÚLTIPLO VALOR LTDA.",
-    "tcb": "B3S",
-    "tcb_nome": "Cooperativa singular",
-    "uf": "RJ",
-    "sr": null,
-    "anomes": "202409",
-    "ativo": 145699010.06,
-    "ultimo_entregue": "202406",
-    "provisorio": false,
-    "cnpj8": "01090027",
-    "situacao": "A",
-    "classe": "fora_cadastro",
-    "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
-    "no_cadastro_hoje": false
-   },
-   {
-    "cod": "39231527",
-    "nome": "UNICRED COSTA DO SOL RJ - COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO LTDA.",
-    "tcb": "B3S",
-    "tcb_nome": "Cooperativa singular",
-    "uf": "RJ",
-    "sr": null,
-    "anomes": "202409",
-    "ativo": 134534614.21,
-    "ultimo_entregue": "202406",
-    "provisorio": false,
-    "cnpj8": "39231527",
-    "situacao": "A",
-    "classe": "fora_cadastro",
-    "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
-    "no_cadastro_hoje": false
-   },
-   {
-    "cod": "10013534",
-    "nome": "COOPERATIVA CENTRAL DE CRÉDITO COM INTERAÇÃO SOLIDÁRIA - CENTRAL CRESOL NORDESTE",
-    "tcb": "B3C",
-    "tcb_nome": "Cooperativa central ou confederação",
-    "uf": "BA",
-    "sr": null,
-    "anomes": "202409",
-    "ativo": 38215638.07,
-    "ultimo_entregue": "202403",
-    "provisorio": false,
-    "cnpj8": "10013534",
-    "situacao": "A",
-    "classe": "fora_cadastro",
-    "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
-    "no_cadastro_hoje": false
-   },
-   {
-    "cod": "43060029",
-    "nome": "NOVINVEST CORRETORA DE VALORES MOBILIARIOS LTDA.",
-    "tcb": "N2",
-    "tcb_nome": "Não bancário de mercado de capitais (corretoras, DTVM)",
-    "uf": "SP",
-    "sr": null,
-    "anomes": "202409",
-    "ativo": 4631519.42,
-    "ultimo_entregue": "202406",
-    "provisorio": false,
-    "cnpj8": "43060029",
-    "situacao": "A",
-    "classe": "fora_cadastro",
-    "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
-    "no_cadastro_hoje": false
-   },
-   {
-    "cod": "15077393",
-    "nome": "MEGA CORRETORA DE CÂMBIO LTDA.",
-    "tcb": "N2",
-    "tcb_nome": "Não bancário de mercado de capitais (corretoras, DTVM)",
-    "uf": "SP",
-    "sr": null,
-    "anomes": "202409",
-    "ativo": 461553.21,
-    "ultimo_entregue": "202406",
-    "provisorio": false,
-    "cnpj8": "15077393",
-    "situacao": "A",
-    "classe": "fora_cadastro",
-    "leitura": "fora do cadastro do Unicad hoje: saiu do sistema",
-    "no_cadastro_hoje": false
    }
   ],
   "ausencias": [
+   {
+    "cod": "17887874",
+    "nome": "ENTREPAY INSTITUICAO DE PAGAMENTO S.A",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "SP",
+    "sr": "S4",
+    "anomes": "202603",
+    "voltou_em": "202609",
+    "ativo": 1510087868.25
+   },
+   {
+    "cod": "33171211",
+    "nome": "ACQIO ADQUIRENCIA INSTITUICAO DE PAGAMENTO S.A.",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "SP",
+    "sr": "S4",
+    "anomes": "202603",
+    "voltou_em": "202609",
+    "ativo": 114229798.99
+   },
+   {
+    "cod": "32778350",
+    "nome": "AME DIGITAL BRASIL INSTITUICAO DE PAGAMENTO LTDA",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "SP",
+    "sr": "S5",
+    "anomes": "202512",
+    "voltou_em": "202609",
+    "ativo": 553558488.64
+   },
+   {
+    "cod": "02732968",
+    "nome": "FORTBRASIL ADMINISTRADORA DE CARTOES DE CREDITO S/A",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "CE",
+    "sr": null,
+    "anomes": "202509",
+    "voltou_em": "202609",
+    "ativo": 954833841.36
+   },
    {
     "cod": "59109165",
     "nome": "BANCO VOLKSWAGEN S.A.",
@@ -5901,20 +6654,53 @@
     "anomes": "202412",
     "voltou_em": "202512",
     "ativo": 915441.58
-   },
-   {
-    "cod": "23862762",
-    "nome": "WILL FINANCEIRA S.A. CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
-    "tcb": "N1",
-    "tcb_nome": "Não bancário de crédito (SCFI, SCD, SAM, SCM...)",
-    "uf": "SP",
-    "sr": "S3",
-    "anomes": "202409",
-    "voltou_em": "202512",
-    "ativo": 7084468695.72
    }
   ],
   "retornos": [
+   {
+    "cod": "02732968",
+    "nome": "FORTBRASIL ADMINISTRADORA DE CARTOES DE CREDITO S/A",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "CE",
+    "sr": null,
+    "anomes": "202609",
+    "ausente_desde": "202509",
+    "ativo": null
+   },
+   {
+    "cod": "32778350",
+    "nome": "AME DIGITAL BRASIL INSTITUICAO DE PAGAMENTO LTDA",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "SP",
+    "sr": "S5",
+    "anomes": "202609",
+    "ausente_desde": "202512",
+    "ativo": null
+   },
+   {
+    "cod": "17887874",
+    "nome": "ENTREPAY INSTITUICAO DE PAGAMENTO S.A",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "SP",
+    "sr": "S4",
+    "anomes": "202609",
+    "ausente_desde": "202603",
+    "ativo": null
+   },
+   {
+    "cod": "33171211",
+    "nome": "ACQIO ADQUIRENCIA INSTITUICAO DE PAGAMENTO S.A.",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "SP",
+    "sr": "S4",
+    "anomes": "202609",
+    "ausente_desde": "202603",
+    "ativo": null
+   },
    {
     "cod": "C0052395",
     "nome": "QI",
@@ -5993,6 +6779,17 @@
     "ativo": 559140.45
    },
    {
+    "cod": "33884941",
+    "nome": "BANCO MASTER MÚLTIPLO S.A. - SOB RAET",
+    "tcb": "B1",
+    "tcb_nome": "Banco comercial ou múltiplo com carteira comercial",
+    "uf": "SP",
+    "sr": "S3",
+    "anomes": "202512",
+    "ausente_desde": "201806",
+    "ativo": null
+   },
+   {
     "cod": "23862762",
     "nome": "WILL FINANCEIRA S.A. CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
     "tcb": "N1",
@@ -6012,17 +6809,6 @@
     "sr": "S5",
     "anomes": "202512",
     "ausente_desde": "202412",
-    "ativo": null
-   },
-   {
-    "cod": "33884941",
-    "nome": "BANCO MASTER MÚLTIPLO S.A. - SOB RAET",
-    "tcb": "B1",
-    "tcb_nome": "Banco comercial ou múltiplo com carteira comercial",
-    "uf": "SP",
-    "sr": "S3",
-    "anomes": "202512",
-    "ausente_desde": "201806",
     "ativo": null
    },
    {
@@ -6070,17 +6856,6 @@
     "ativo": 8085979.9
    },
    {
-    "cod": "05428587",
-    "nome": "COOPERATIVA DE CREDITO E ECONOMIA COM INTERAÇÃO SOLIDARIA - CRESOL OLIVEIRA DOS BREJINHOS",
-    "tcb": "B3S",
-    "tcb_nome": "Cooperativa singular",
-    "uf": "BA",
-    "sr": null,
-    "anomes": "202503",
-    "ausente_desde": "202309",
-    "ativo": null
-   },
-   {
     "cod": "21110927",
     "nome": "COOPERATIVA DE CRÉDITO CLÁSSICA DOS FUNCIONÁRIOS E PRESTADORES DE SERVIÇOS DAS EMPRESAS LIGADAS AO GRUPO EUCATUR LTDA. - SICOOB EUCRED",
     "tcb": "B3S",
@@ -6089,6 +6864,17 @@
     "sr": null,
     "anomes": "202503",
     "ausente_desde": "202406",
+    "ativo": null
+   },
+   {
+    "cod": "05428587",
+    "nome": "COOPERATIVA DE CREDITO E ECONOMIA COM INTERAÇÃO SOLIDARIA - CRESOL OLIVEIRA DOS BREJINHOS",
+    "tcb": "B3S",
+    "tcb_nome": "Cooperativa singular",
+    "uf": "BA",
+    "sr": null,
+    "anomes": "202503",
+    "ausente_desde": "202309",
     "ativo": null
    },
    {
@@ -6156,17 +6942,6 @@
     "anomes": "202412",
     "ausente_desde": "202406",
     "ativo": null
-   },
-   {
-    "cod": "72600026",
-    "nome": "RIO BRAVO INVESTIMENTOS - DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
-    "tcb": "N2",
-    "tcb_nome": "Não bancário de mercado de capitais (corretoras, DTVM)",
-    "uf": "SP",
-    "sr": "S4",
-    "anomes": "202409",
-    "ausente_desde": "201812",
-    "ativo": 14577614.11
    }
   ],
   "sem_resumo": [
@@ -6177,13 +6952,336 @@
     "tcb_nome": "Banco comercial ou múltiplo com carteira comercial",
     "uf": "DF",
     "sr": "S3",
-    "anomes": "202606",
+    "anomes": "202609",
     "desde": "202512",
-    "trimestres": 3,
+    "trimestres": 4,
     "ultimo_entregue": "202509",
     "ativo": 81653987621.78,
     "voltou_em": null,
     "nunca_entregou": false,
+    "situacao": null,
+    "saiu_da_lista": false
+   },
+   {
+    "cod": "17887874",
+    "nome": "ENTREPAY INSTITUICAO DE PAGAMENTO S.A",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "SP",
+    "sr": "S4",
+    "anomes": "202609",
+    "desde": "202609",
+    "trimestres": 1,
+    "ultimo_entregue": "202512",
+    "ativo": 1510087868.25,
+    "voltou_em": null,
+    "nunca_entregou": false,
+    "situacao": "A",
+    "saiu_da_lista": false
+   },
+   {
+    "cod": "02732968",
+    "nome": "FORTBRASIL ADMINISTRADORA DE CARTOES DE CREDITO S/A",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "CE",
+    "sr": null,
+    "anomes": "202609",
+    "desde": "202609",
+    "trimestres": 1,
+    "ultimo_entregue": "202506",
+    "ativo": 954833841.36,
+    "voltou_em": null,
+    "nunca_entregou": false,
+    "situacao": "A",
+    "saiu_da_lista": false
+   },
+   {
+    "cod": "11271860",
+    "nome": "LEBES FINANCEIRA S.A. - SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
+    "tcb": "N1",
+    "tcb_nome": "Não bancário de crédito (SCFI, SCD, SAM, SCM...)",
+    "uf": "RS",
+    "sr": "S5",
+    "anomes": "202609",
+    "desde": "202603",
+    "trimestres": 3,
+    "ultimo_entregue": "202512",
+    "ativo": 696028166.83,
+    "voltou_em": null,
+    "nunca_entregou": false,
+    "situacao": "A",
+    "saiu_da_lista": false
+   },
+   {
+    "cod": "32778350",
+    "nome": "AME DIGITAL BRASIL INSTITUICAO DE PAGAMENTO LTDA",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "SP",
+    "sr": "S5",
+    "anomes": "202609",
+    "desde": "202609",
+    "trimestres": 1,
+    "ultimo_entregue": "202509",
+    "ativo": 553558488.64,
+    "voltou_em": null,
+    "nunca_entregou": false,
+    "situacao": "A",
+    "saiu_da_lista": false
+   },
+   {
+    "cod": "33171211",
+    "nome": "ACQIO ADQUIRENCIA INSTITUICAO DE PAGAMENTO S.A.",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "SP",
+    "sr": "S4",
+    "anomes": "202609",
+    "desde": "202609",
+    "trimestres": 1,
+    "ultimo_entregue": "202512",
+    "ativo": 114229798.99,
+    "voltou_em": null,
+    "nunca_entregou": false,
+    "situacao": "A",
+    "saiu_da_lista": false
+   },
+   {
+    "cod": "53841911",
+    "nome": "COOPERATIVA DE CRÉDITO E INVESTIMENTO UNINDÚSTRIA",
+    "tcb": "B3S",
+    "tcb_nome": "Cooperativa singular",
+    "uf": "SC",
+    "sr": "S5",
+    "anomes": "202609",
+    "desde": "202603",
+    "trimestres": 3,
+    "ultimo_entregue": "202512",
+    "ativo": 54380549.12,
+    "voltou_em": null,
+    "nunca_entregou": false,
+    "situacao": "A",
+    "saiu_da_lista": false
+   },
+   {
+    "cod": "26615279",
+    "nome": "TYCOON TECHNOLOGY INSTITUICAO DE PAGAMENTO S.A",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "PR",
+    "sr": null,
+    "anomes": "202609",
+    "desde": "202512",
+    "trimestres": 4,
+    "ultimo_entregue": "202509",
+    "ativo": 32370640.51,
+    "voltou_em": null,
+    "nunca_entregou": false,
+    "situacao": "A",
+    "saiu_da_lista": false
+   },
+   {
+    "cod": "29341260",
+    "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS SERVIDORES DA COMLURB LTDA",
+    "tcb": "B3S",
+    "tcb_nome": "Cooperativa singular",
+    "uf": "RJ",
+    "sr": "S5",
+    "anomes": "202609",
+    "desde": "202606",
+    "trimestres": 2,
+    "ultimo_entregue": "202603",
+    "ativo": 16421176.97,
+    "voltou_em": null,
+    "nunca_entregou": false,
+    "situacao": "A",
+    "saiu_da_lista": false
+   },
+   {
+    "cod": "20833992",
+    "nome": "COOPERATIVA DE CRÉDITO MÚTUO DOS EMPREGADOS DO CENTRO UNIVERSITÁRIO NEWTON PAIVA LTDA. - CREDIPAIVA",
+    "tcb": "B3S",
+    "tcb_nome": "Cooperativa singular",
+    "uf": "MG",
+    "sr": "S5",
+    "anomes": "202609",
+    "desde": "202603",
+    "trimestres": 3,
+    "ultimo_entregue": "202512",
+    "ativo": 15249665.11,
+    "voltou_em": null,
+    "nunca_entregou": false,
+    "situacao": "A",
+    "saiu_da_lista": false
+   },
+   {
+    "cod": "36010822",
+    "nome": "3X INSTITUIÇÃO DE PAGAMENTO LTDA",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "MG",
+    "sr": null,
+    "anomes": "202609",
+    "desde": "202503",
+    "trimestres": 7,
+    "ultimo_entregue": "202412",
+    "ativo": 14462664.29,
+    "voltou_em": null,
+    "nunca_entregou": false,
+    "situacao": "A",
+    "saiu_da_lista": false
+   },
+   {
+    "cod": "31818873",
+    "nome": "QESH INSTITUICAO DE PAGAMENTO LTDA",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "MG",
+    "sr": null,
+    "anomes": "202609",
+    "desde": "202312",
+    "trimestres": 12,
+    "ultimo_entregue": "202309",
+    "ativo": 12435198.42,
+    "voltou_em": null,
+    "nunca_entregou": false,
+    "situacao": "A",
+    "saiu_da_lista": false
+   },
+   {
+    "cod": "00512839",
+    "nome": "COOPERATIVA DE CRÉDITO DOS SERVIDORES DO MUNICIPIO DE SANTO ANDRÉ - SP - CECRESA",
+    "tcb": "B3S",
+    "tcb_nome": "Cooperativa singular",
+    "uf": "SP",
+    "sr": "S5",
+    "anomes": "202609",
+    "desde": "202609",
+    "trimestres": 1,
+    "ultimo_entregue": "202606",
+    "ativo": 4934971.2,
+    "voltou_em": null,
+    "nunca_entregou": false,
+    "situacao": "A",
+    "saiu_da_lista": false
+   },
+   {
+    "cod": "08482873",
+    "nome": "COOPERATIVA DE CRÉDITO RURAL DO AGRESTE ALAGOANO - COOPERAGRE - EM LIQUIDAÇÃO EXTRAJUDICIAL",
+    "tcb": "B3S",
+    "tcb_nome": "Cooperativa singular",
+    "uf": "AL",
+    "sr": "S5",
+    "anomes": "202609",
+    "desde": "202512",
+    "trimestres": 4,
+    "ultimo_entregue": "202509",
+    "ativo": 4013755.26,
+    "voltou_em": null,
+    "nunca_entregou": false,
+    "situacao": "A",
+    "saiu_da_lista": false
+   },
+   {
+    "cod": "62451088",
+    "nome": "CONLIFE SOCIEDADE DE CRÉDITO DIRETO S/A",
+    "tcb": "N1",
+    "tcb_nome": "Não bancário de crédito (SCFI, SCD, SAM, SCM...)",
+    "uf": "SP",
+    "sr": "S5",
+    "anomes": "202609",
+    "desde": "202609",
+    "trimestres": 1,
+    "ultimo_entregue": "202606",
+    "ativo": 2876554.85,
+    "voltou_em": null,
+    "nunca_entregou": false,
+    "situacao": "A",
+    "saiu_da_lista": false
+   },
+   {
+    "cod": "34254279",
+    "nome": "NEXOOS SOCIEDADE DE EMPRÉSTIMO ENTRE PESSOAS S.A.",
+    "tcb": "N1",
+    "tcb_nome": "Não bancário de crédito (SCFI, SCD, SAM, SCM...)",
+    "uf": "SP",
+    "sr": "S5",
+    "anomes": "202609",
+    "desde": "202606",
+    "trimestres": 2,
+    "ultimo_entregue": "202603",
+    "ativo": 2364492.69,
+    "voltou_em": null,
+    "nunca_entregou": false,
+    "situacao": "A",
+    "saiu_da_lista": false
+   },
+   {
+    "cod": "43438662",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS FUNCIONÁRIOS DA EDUCAÇÃO E COMUNICAÇÃO",
+    "tcb": "B3S",
+    "tcb_nome": "Cooperativa singular",
+    "uf": "SP",
+    "sr": "S5",
+    "anomes": "202609",
+    "desde": "202609",
+    "trimestres": 1,
+    "ultimo_entregue": "202606",
+    "ativo": 1247499.52,
+    "voltou_em": null,
+    "nunca_entregou": false,
+    "situacao": "A",
+    "saiu_da_lista": false
+   },
+   {
+    "cod": "44064068",
+    "nome": "OPPENS SOCIEDADE DE EMPRESTIMO ENTRE PESSOAS S.A",
+    "tcb": "N1",
+    "tcb_nome": "Não bancário de crédito (SCFI, SCD, SAM, SCM...)",
+    "uf": "DF",
+    "sr": "S5",
+    "anomes": "202609",
+    "desde": "202606",
+    "trimestres": 2,
+    "ultimo_entregue": "202603",
+    "ativo": 1160116.24,
+    "voltou_em": null,
+    "nunca_entregou": false,
+    "situacao": "A",
+    "saiu_da_lista": false
+   },
+   {
+    "cod": "42064545",
+    "nome": "QUANTO NETWORK INSTITUICAO DE PAGAMENTO LTDA.",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "SP",
+    "sr": null,
+    "anomes": "202609",
+    "desde": "202603",
+    "trimestres": 3,
+    "ultimo_entregue": "202512",
+    "ativo": 983528.4,
+    "voltou_em": null,
+    "nunca_entregou": false,
+    "situacao": "A",
+    "saiu_da_lista": false
+   },
+   {
+    "cod": "03766873",
+    "nome": "SICOOB INSTITUIÇÃO DE PAGAMENTO LTDA.",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "DF",
+    "sr": "S2",
+    "anomes": "202609",
+    "desde": "202609",
+    "trimestres": 1,
+    "ultimo_entregue": null,
+    "ativo": null,
+    "voltou_em": null,
+    "nunca_entregou": true,
     "situacao": "A",
     "saiu_da_lista": false
    },
@@ -6199,7 +7297,7 @@
     "trimestres": 1,
     "ultimo_entregue": "202603",
     "ativo": 2215798606.18,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": false,
     "situacao": "A",
     "saiu_da_lista": false
@@ -6216,7 +7314,7 @@
     "trimestres": 1,
     "ultimo_entregue": "202603",
     "ativo": 1789702942.05,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": false,
     "situacao": "A",
     "saiu_da_lista": false
@@ -6233,26 +7331,9 @@
     "trimestres": 2,
     "ultimo_entregue": "202512",
     "ativo": 792391272.14,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": false,
-    "situacao": "A",
-    "saiu_da_lista": false
-   },
-   {
-    "cod": "11271860",
-    "nome": "LEBES FINANCEIRA S.A. - SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
-    "tcb": "N1",
-    "tcb_nome": "Não bancário de crédito (SCFI, SCD, SAM, SCM...)",
-    "uf": "RS",
-    "sr": "S5",
-    "anomes": "202606",
-    "desde": "202603",
-    "trimestres": 2,
-    "ultimo_entregue": "202512",
-    "ativo": 696028166.83,
-    "voltou_em": null,
-    "nunca_entregou": false,
-    "situacao": "A",
+    "situacao": null,
     "saiu_da_lista": false
    },
    {
@@ -6267,7 +7348,7 @@
     "trimestres": 2,
     "ultimo_entregue": "202512",
     "ativo": 190201328.38,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": false,
     "situacao": "A",
     "saiu_da_lista": false
@@ -6284,7 +7365,7 @@
     "trimestres": 1,
     "ultimo_entregue": "202603",
     "ativo": 146907266.93,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": false,
     "situacao": "A",
     "saiu_da_lista": false
@@ -6301,7 +7382,7 @@
     "trimestres": 1,
     "ultimo_entregue": "202603",
     "ativo": 101368556.3,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": false,
     "situacao": "A",
     "saiu_da_lista": false
@@ -6320,12 +7401,12 @@
     "ativo": 90688261.88,
     "voltou_em": null,
     "nunca_entregou": false,
-    "situacao": "A",
-    "saiu_da_lista": false
+    "situacao": null,
+    "saiu_da_lista": true
    },
    {
     "cod": "12473687",
-    "nome": "CONTA PRONTA INSTITUICAO DE PAGAMENTO LTDA",
+    "nome": "CONTA PRONTA INSTITUICAO DE PAGAMENTO LTDA - EM LIQUIDAÇÃO EXTRAJUDICIAL",
     "tcb": "N4",
     "tcb_nome": "Instituição de pagamento",
     "uf": "SP",
@@ -6335,24 +7416,7 @@
     "trimestres": 1,
     "ultimo_entregue": "202603",
     "ativo": 62457363.34,
-    "voltou_em": null,
-    "nunca_entregou": false,
-    "situacao": "A",
-    "saiu_da_lista": false
-   },
-   {
-    "cod": "53841911",
-    "nome": "COOPERATIVA DE CRÉDITO E INVESTIMENTO UNINDÚSTRIA",
-    "tcb": "B3S",
-    "tcb_nome": "Cooperativa singular",
-    "uf": "SC",
-    "sr": "S5",
-    "anomes": "202606",
-    "desde": "202603",
-    "trimestres": 2,
-    "ultimo_entregue": "202512",
-    "ativo": 54380549.12,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": false,
     "situacao": "A",
     "saiu_da_lista": false
@@ -6369,24 +7433,7 @@
     "trimestres": 1,
     "ultimo_entregue": "202603",
     "ativo": 50275094.74,
-    "voltou_em": null,
-    "nunca_entregou": false,
-    "situacao": "A",
-    "saiu_da_lista": false
-   },
-   {
-    "cod": "26615279",
-    "nome": "TYCOON TECHNOLOGY INSTITUICAO DE PAGAMENTO S.A",
-    "tcb": "N4",
-    "tcb_nome": "Instituição de pagamento",
-    "uf": "PR",
-    "sr": null,
-    "anomes": "202606",
-    "desde": "202512",
-    "trimestres": 3,
-    "ultimo_entregue": "202509",
-    "ativo": 32370640.51,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": false,
     "situacao": "A",
     "saiu_da_lista": false
@@ -6403,7 +7450,7 @@
     "trimestres": 1,
     "ultimo_entregue": "202603",
     "ativo": 30991907.92,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": false,
     "situacao": "A",
     "saiu_da_lista": false
@@ -6420,7 +7467,7 @@
     "trimestres": 1,
     "ultimo_entregue": "202603",
     "ativo": 28243030.84,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": false,
     "situacao": "A",
     "saiu_da_lista": false
@@ -6437,7 +7484,7 @@
     "trimestres": 1,
     "ultimo_entregue": "202603",
     "ativo": 23045000.71,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": false,
     "situacao": "A",
     "saiu_da_lista": false
@@ -6454,7 +7501,7 @@
     "trimestres": 2,
     "ultimo_entregue": "202512",
     "ativo": 18066531.06,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": false,
     "situacao": "A",
     "saiu_da_lista": false
@@ -6471,7 +7518,7 @@
     "trimestres": 2,
     "ultimo_entregue": "202512",
     "ativo": 17296573.3,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": false,
     "situacao": "A",
     "saiu_da_lista": false
@@ -6491,24 +7538,7 @@
     "voltou_em": null,
     "nunca_entregou": false,
     "situacao": "A",
-    "saiu_da_lista": false
-   },
-   {
-    "cod": "29341260",
-    "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS SERVIDORES DA COMLURB LTDA",
-    "tcb": "B3S",
-    "tcb_nome": "Cooperativa singular",
-    "uf": "RJ",
-    "sr": "S5",
-    "anomes": "202606",
-    "desde": "202606",
-    "trimestres": 1,
-    "ultimo_entregue": "202603",
-    "ativo": 16421176.97,
-    "voltou_em": null,
-    "nunca_entregou": false,
-    "situacao": "A",
-    "saiu_da_lista": false
+    "saiu_da_lista": true
    },
    {
     "cod": "20251847",
@@ -6522,7 +7552,7 @@
     "trimestres": 1,
     "ultimo_entregue": "202603",
     "ativo": 15736346.23,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": false,
     "situacao": "A",
     "saiu_da_lista": false
@@ -6539,41 +7569,7 @@
     "trimestres": 2,
     "ultimo_entregue": "202512",
     "ativo": 15608569.45,
-    "voltou_em": null,
-    "nunca_entregou": false,
-    "situacao": "A",
-    "saiu_da_lista": false
-   },
-   {
-    "cod": "20833992",
-    "nome": "COOPERATIVA DE CRÉDITO MÚTUO DOS EMPREGADOS DO CENTRO UNIVERSITÁRIO NEWTON PAIVA LTDA. - CREDIPAIVA",
-    "tcb": "B3S",
-    "tcb_nome": "Cooperativa singular",
-    "uf": "MG",
-    "sr": "S5",
-    "anomes": "202606",
-    "desde": "202603",
-    "trimestres": 2,
-    "ultimo_entregue": "202512",
-    "ativo": 15249665.11,
-    "voltou_em": null,
-    "nunca_entregou": false,
-    "situacao": "A",
-    "saiu_da_lista": false
-   },
-   {
-    "cod": "36010822",
-    "nome": "3X INSTITUIÇÃO DE PAGAMENTO LTDA",
-    "tcb": "N4",
-    "tcb_nome": "Instituição de pagamento",
-    "uf": "MG",
-    "sr": null,
-    "anomes": "202606",
-    "desde": "202503",
-    "trimestres": 6,
-    "ultimo_entregue": "202412",
-    "ativo": 14462664.29,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": false,
     "situacao": "A",
     "saiu_da_lista": false
@@ -6590,7 +7586,7 @@
     "trimestres": 1,
     "ultimo_entregue": "202603",
     "ativo": 13996281.13,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": false,
     "situacao": "A",
     "saiu_da_lista": false
@@ -6607,7 +7603,7 @@
     "trimestres": 2,
     "ultimo_entregue": "202512",
     "ativo": 13883320.51,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": false,
     "situacao": "A",
     "saiu_da_lista": false
@@ -6624,24 +7620,7 @@
     "trimestres": 3,
     "ultimo_entregue": "202509",
     "ativo": 13235788.94,
-    "voltou_em": null,
-    "nunca_entregou": false,
-    "situacao": "A",
-    "saiu_da_lista": false
-   },
-   {
-    "cod": "31818873",
-    "nome": "QESH INSTITUICAO DE PAGAMENTO LTDA",
-    "tcb": "N4",
-    "tcb_nome": "Instituição de pagamento",
-    "uf": "MG",
-    "sr": null,
-    "anomes": "202606",
-    "desde": "202312",
-    "trimestres": 11,
-    "ultimo_entregue": "202309",
-    "ativo": 12435198.42,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": false,
     "situacao": "A",
     "saiu_da_lista": false
@@ -6658,7 +7637,7 @@
     "trimestres": 1,
     "ultimo_entregue": "202603",
     "ativo": 9530155.09,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": false,
     "situacao": "A",
     "saiu_da_lista": false
@@ -6675,7 +7654,7 @@
     "trimestres": 1,
     "ultimo_entregue": "202603",
     "ativo": 9099804.69,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": false,
     "situacao": "A",
     "saiu_da_lista": false
@@ -6692,7 +7671,7 @@
     "trimestres": 1,
     "ultimo_entregue": "202603",
     "ativo": 9086189.33,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": false,
     "situacao": "A",
     "saiu_da_lista": false
@@ -6709,7 +7688,7 @@
     "trimestres": 3,
     "ultimo_entregue": "202509",
     "ativo": 7893119.03,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": false,
     "situacao": "A",
     "saiu_da_lista": false
@@ -6726,7 +7705,7 @@
     "trimestres": 3,
     "ultimo_entregue": "202509",
     "ativo": 5778295.92,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": false,
     "situacao": "A",
     "saiu_da_lista": false
@@ -6743,7 +7722,7 @@
     "trimestres": 1,
     "ultimo_entregue": "202603",
     "ativo": 5703336.6,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": false,
     "situacao": "A",
     "saiu_da_lista": false
@@ -6760,24 +7739,7 @@
     "trimestres": 2,
     "ultimo_entregue": "202512",
     "ativo": 4213126.0,
-    "voltou_em": null,
-    "nunca_entregou": false,
-    "situacao": "A",
-    "saiu_da_lista": false
-   },
-   {
-    "cod": "08482873",
-    "nome": "COOPERATIVA DE CRÉDITO RURAL DO AGRESTE ALAGOANO - COOPERAGRE",
-    "tcb": "B3S",
-    "tcb_nome": "Cooperativa singular",
-    "uf": "AL",
-    "sr": "S5",
-    "anomes": "202606",
-    "desde": "202512",
-    "trimestres": 3,
-    "ultimo_entregue": "202509",
-    "ativo": 4013755.26,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": false,
     "situacao": "A",
     "saiu_da_lista": false
@@ -6794,7 +7756,7 @@
     "trimestres": 1,
     "ultimo_entregue": "202603",
     "ativo": 3925273.19,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": false,
     "situacao": "A",
     "saiu_da_lista": false
@@ -6811,7 +7773,7 @@
     "trimestres": 1,
     "ultimo_entregue": "202603",
     "ativo": 3694000.3,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": false,
     "situacao": "A",
     "saiu_da_lista": false
@@ -6828,7 +7790,7 @@
     "trimestres": 1,
     "ultimo_entregue": "202603",
     "ativo": 3223486.81,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": false,
     "situacao": "A",
     "saiu_da_lista": false
@@ -6845,24 +7807,7 @@
     "trimestres": 1,
     "ultimo_entregue": "202603",
     "ativo": 2554525.59,
-    "voltou_em": null,
-    "nunca_entregou": false,
-    "situacao": "A",
-    "saiu_da_lista": false
-   },
-   {
-    "cod": "34254279",
-    "nome": "NEXOOS SOCIEDADE DE EMPRÉSTIMO ENTRE PESSOAS S.A.",
-    "tcb": "N1",
-    "tcb_nome": "Não bancário de crédito (SCFI, SCD, SAM, SCM...)",
-    "uf": "SP",
-    "sr": "S5",
-    "anomes": "202606",
-    "desde": "202606",
-    "trimestres": 1,
-    "ultimo_entregue": "202603",
-    "ativo": 2364492.69,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": false,
     "situacao": "A",
     "saiu_da_lista": false
@@ -6879,7 +7824,7 @@
     "trimestres": 3,
     "ultimo_entregue": "202509",
     "ativo": 1516653.83,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": false,
     "situacao": "A",
     "saiu_da_lista": false
@@ -6899,24 +7844,7 @@
     "voltou_em": null,
     "nunca_entregou": false,
     "situacao": "A",
-    "saiu_da_lista": false
-   },
-   {
-    "cod": "44064068",
-    "nome": "OPPENS SOCIEDADE DE EMPRESTIMO ENTRE PESSOAS S.A",
-    "tcb": "N1",
-    "tcb_nome": "Não bancário de crédito (SCFI, SCD, SAM, SCM...)",
-    "uf": "DF",
-    "sr": "S5",
-    "anomes": "202606",
-    "desde": "202606",
-    "trimestres": 1,
-    "ultimo_entregue": "202603",
-    "ativo": 1160116.24,
-    "voltou_em": null,
-    "nunca_entregou": false,
-    "situacao": "A",
-    "saiu_da_lista": false
+    "saiu_da_lista": true
    },
    {
     "cod": "11356599",
@@ -6930,7 +7858,7 @@
     "trimestres": 2,
     "ultimo_entregue": "202512",
     "ativo": 1048430.47,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": false,
     "situacao": "A",
     "saiu_da_lista": false
@@ -6947,7 +7875,7 @@
     "trimestres": 1,
     "ultimo_entregue": "202603",
     "ativo": 1038208.14,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": false,
     "situacao": "A",
     "saiu_da_lista": false
@@ -6964,24 +7892,7 @@
     "trimestres": 1,
     "ultimo_entregue": "202603",
     "ativo": 991905.23,
-    "voltou_em": null,
-    "nunca_entregou": false,
-    "situacao": "A",
-    "saiu_da_lista": false
-   },
-   {
-    "cod": "42064545",
-    "nome": "QUANTO NETWORK INSTITUICAO DE PAGAMENTO LTDA.",
-    "tcb": "N4",
-    "tcb_nome": "Instituição de pagamento",
-    "uf": "SP",
-    "sr": null,
-    "anomes": "202606",
-    "desde": "202603",
-    "trimestres": 2,
-    "ultimo_entregue": "202512",
-    "ativo": 983528.4,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": false,
     "situacao": "A",
     "saiu_da_lista": false
@@ -6998,7 +7909,7 @@
     "trimestres": 1,
     "ultimo_entregue": "202603",
     "ativo": 957016.05,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": false,
     "situacao": "A",
     "saiu_da_lista": false
@@ -7018,7 +7929,7 @@
     "voltou_em": null,
     "nunca_entregou": false,
     "situacao": "A",
-    "saiu_da_lista": false
+    "saiu_da_lista": true
    },
    {
     "cod": "62223733",
@@ -7032,7 +7943,7 @@
     "trimestres": 3,
     "ultimo_entregue": "202509",
     "ativo": 32000.0,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": false,
     "situacao": "A",
     "saiu_da_lista": false
@@ -7049,7 +7960,7 @@
     "trimestres": 1,
     "ultimo_entregue": null,
     "ativo": null,
-    "voltou_em": null,
+    "voltou_em": "202609",
     "nunca_entregou": true,
     "situacao": "A",
     "saiu_da_lista": false
@@ -7357,7 +8268,7 @@
     "ativo": 9911201159.62,
     "voltou_em": "202603",
     "nunca_entregou": false,
-    "situacao": "A",
+    "situacao": null,
     "saiu_da_lista": false
    },
    {
@@ -7408,7 +8319,7 @@
     "ativo": 2661491535.73,
     "voltou_em": "202603",
     "nunca_entregou": false,
-    "situacao": "A",
+    "situacao": null,
     "saiu_da_lista": false
    },
    {
@@ -7476,7 +8387,7 @@
     "ativo": 258944886.73,
     "voltou_em": "202603",
     "nunca_entregou": false,
-    "situacao": "A",
+    "situacao": null,
     "saiu_da_lista": false
    },
    {
@@ -7561,7 +8472,7 @@
     "ativo": 54994124.32,
     "voltou_em": "202603",
     "nunca_entregou": false,
-    "situacao": "A",
+    "situacao": null,
     "saiu_da_lista": false
    },
    {
@@ -7714,7 +8625,7 @@
     "ativo": null,
     "voltou_em": null,
     "nunca_entregou": true,
-    "situacao": "A",
+    "situacao": null,
     "saiu_da_lista": true
    },
    {
@@ -7731,7 +8642,7 @@
     "ativo": 86125053517.09,
     "voltou_em": null,
     "nunca_entregou": false,
-    "situacao": "A",
+    "situacao": null,
     "saiu_da_lista": true
    },
    {
@@ -7816,7 +8727,7 @@
     "ativo": null,
     "voltou_em": null,
     "nunca_entregou": true,
-    "situacao": "A",
+    "situacao": null,
     "saiu_da_lista": true
    },
    {
@@ -7833,7 +8744,7 @@
     "ativo": null,
     "voltou_em": "202512",
     "nunca_entregou": true,
-    "situacao": "A",
+    "situacao": null,
     "saiu_da_lista": false
    },
    {
@@ -7850,7 +8761,7 @@
     "ativo": null,
     "voltou_em": "202512",
     "nunca_entregou": true,
-    "situacao": "A",
+    "situacao": null,
     "saiu_da_lista": false
    },
    {
@@ -7867,7 +8778,7 @@
     "ativo": 5912279082.06,
     "voltou_em": "202509",
     "nunca_entregou": false,
-    "situacao": "A",
+    "situacao": null,
     "saiu_da_lista": false
    },
    {
@@ -7954,70 +8865,9 @@
     "nunca_entregou": true,
     "situacao": "A",
     "saiu_da_lista": false
-   },
-   {
-    "cod": "33449007",
-    "nome": "EMPRESA BRASILEIRA DE BENEFICIOS E PAGAMENTOS INSTITUICAO DE PAGAMENTO LTDA",
-    "tcb": "N4",
-    "tcb_nome": "Instituição de pagamento",
-    "uf": "SP",
-    "sr": null,
-    "anomes": "202409",
-    "desde": "202409",
-    "trimestres": 1,
-    "ultimo_entregue": null,
-    "ativo": null,
-    "voltou_em": "202412",
-    "nunca_entregou": true,
-    "situacao": "A",
-    "saiu_da_lista": false
-   },
-   {
-    "cod": "40820176",
-    "nome": "PAY BROKERS IP INSTITUICAO DE PAGAMENTO LTDA.",
-    "tcb": "N4",
-    "tcb_nome": "Instituição de pagamento",
-    "uf": "PR",
-    "sr": null,
-    "anomes": "202409",
-    "desde": "202409",
-    "trimestres": 1,
-    "ultimo_entregue": null,
-    "ativo": null,
-    "voltou_em": "202412",
-    "nunca_entregou": true,
-    "situacao": "A",
-    "saiu_da_lista": false
    }
   ],
   "conversoes": [
-   {
-    "nome": "J17 SCD - PRUDENCIAL",
-    "de": "N1",
-    "para": "N1",
-    "de_cod": "40475846",
-    "para_cod": "C0085616",
-    "anomes": "202606",
-    "tipo": "novo código, mesmo tipo"
-   },
-   {
-    "nome": "MÉRITO DTVM - PRUDENCIAL",
-    "de": "N2",
-    "para": "N1",
-    "de_cod": "41592532",
-    "para_cod": "C0085874",
-    "anomes": "202512",
-    "tipo": "conversão de tipo"
-   },
-   {
-    "nome": "OXY CH - PRUDENCIAL",
-    "de": "N1",
-    "para": "N1",
-    "de_cod": "18282093",
-    "para_cod": "C0085520",
-    "anomes": "202509",
-    "tipo": "novo código, mesmo tipo"
-   },
    {
     "nome": "BANCO SOCIETE GENERALE BRASIL S.A.",
     "de": "B1",
@@ -8025,60 +8875,6 @@
     "de_cod": "C0031859",
     "para_cod": "61533584",
     "anomes": "202503",
-    "tipo": "novo código, mesmo tipo"
-   },
-   {
-    "nome": "FACTA S.A. CFI - PRUDENCIAL",
-    "de": "N1",
-    "para": "N1",
-    "de_cod": "15581638",
-    "para_cod": "C0083704",
-    "anomes": "202503",
-    "tipo": "novo código, mesmo tipo"
-   },
-   {
-    "nome": "TERRA INVESTIMENTOS DTVM - PRUDENCIAL",
-    "de": "N2",
-    "para": "N2",
-    "de_cod": "03751794",
-    "para_cod": "C0084514",
-    "anomes": "202503",
-    "tipo": "novo código, mesmo tipo"
-   },
-   {
-    "nome": "TRUSTEE/BANVOX - PRUDENCIAL",
-    "de": "N2",
-    "para": "N2",
-    "de_cod": "67030395",
-    "para_cod": "C0086354",
-    "anomes": "202503",
-    "tipo": "novo código, mesmo tipo"
-   },
-   {
-    "nome": "PICPAY - FINANCEIRO",
-    "de": "B1",
-    "para": "B1",
-    "de_cod": "C0051781",
-    "para_cod": "C0052632",
-    "anomes": "202412",
-    "tipo": "novo código, mesmo tipo"
-   },
-   {
-    "nome": "BARU",
-    "de": "N1",
-    "para": "N1",
-    "de_cod": "42723848",
-    "para_cod": "C0052656",
-    "anomes": "202412",
-    "tipo": "novo código, mesmo tipo"
-   },
-   {
-    "nome": "GUIDE INVESTIMENTOS S.A. CORRETORA DE VALORES",
-    "de": "N2",
-    "para": "N2",
-    "de_cod": "C0052065",
-    "para_cod": "65913436",
-    "anomes": "202409",
     "tipo": "novo código, mesmo tipo"
    }
   ],
@@ -8097,15 +8893,70 @@
  },
  "regimes": {
   "disponivel": true,
-  "vigentes": 25,
+  "vigentes": 30,
   "por_tipo": [
    {
     "tipo": "LIQUIDAÇÃO EXTRAJUDICIAL",
-    "n": 25
+    "n": 30
    }
   ],
-  "decretados_12m": 23,
+  "decretados_12m": 24,
   "recentes": [
+   {
+    "cnpj": "11581339000145",
+    "cnpj8": "11581339",
+    "nome": "BMP SOCIEDADE DE CRÉDITO AO MICROEMPREENDEDOR E A EMPRESA DE PEQUENO PORTE LTDA.",
+    "tipo": "LIQUIDAÇÃO EXTRAJUDICIAL",
+    "inicio": "04/12/2026",
+    "inicio_iso": "2026-12-04",
+    "responsavel": "JOSE EDUARDO VICTORIA",
+    "municipio": "São Paulo",
+    "uf": "SP"
+   },
+   {
+    "cnpj": "34337707000100",
+    "cnpj8": "34337707",
+    "nome": "BMP SOCIEDADE DE CRÉDITO DIRETO S.A",
+    "tipo": "LIQUIDAÇÃO EXTRAJUDICIAL",
+    "inicio": "04/12/2026",
+    "inicio_iso": "2026-12-04",
+    "responsavel": "JOSE EDUARDO VICTORIA",
+    "municipio": "São Paulo",
+    "uf": "SP"
+   },
+   {
+    "cnpj": "12473687000161",
+    "cnpj8": "12473687",
+    "nome": "CONTA PRONTA INSTITUICAO DE PAGAMENTO LTDA",
+    "tipo": "LIQUIDAÇÃO EXTRAJUDICIAL",
+    "inicio": "04/12/2026",
+    "inicio_iso": "2026-12-04",
+    "responsavel": "CONVERSE ADMINISTRACAO DE FALENCIAS E EMPRESAS EM RECUPERACAO LTDA",
+    "municipio": "Barueri",
+    "uf": "SP"
+   },
+   {
+    "cnpj": "61550836000154",
+    "cnpj8": "61550836",
+    "nome": "COOPERATIVA ADMINISTRADORA DE CONSÓRCIOS ROMA - PROIBIDA DE CONSTITUIR NOVOS GRUPOS DE CONSÓRCIO ATÉ 21.4.2029",
+    "tipo": "LIQUIDAÇÃO EXTRAJUDICIAL",
+    "inicio": "12/11/2026",
+    "inicio_iso": "2026-11-12",
+    "responsavel": "SMM REGIMES ESPECIAIS DE EMPRESAS LTDA.",
+    "municipio": "Barueri",
+    "uf": "SP"
+   },
+   {
+    "cnpj": "08482873000190",
+    "cnpj8": "08482873",
+    "nome": "COOPERATIVA DE CRÉDITO RURAL DO AGRESTE ALAGOANO - COOPERAGRE",
+    "tipo": "LIQUIDAÇÃO EXTRAJUDICIAL",
+    "inicio": "12/11/2026",
+    "inicio_iso": "2026-11-12",
+    "responsavel": "JUBSON TELLES MEDEIROS DE LIMA",
+    "municipio": "Igaci",
+    "uf": "AL"
+   },
    {
     "cnpj": "53822116000172",
     "cnpj8": "53822116",
@@ -8182,64 +9033,9 @@
     "responsavel": "EDISON BENEDITO ALEXANDRE",
     "municipio": "São Paulo",
     "uf": "SP"
-   },
-   {
-    "cnpj": "71677850000177",
-    "cnpj8": "71677850",
-    "nome": "FRENTE SOCIEDADE CORRETORA DE CÂMBIO S.A.",
-    "tipo": "LIQUIDAÇÃO EXTRAJUDICIAL",
-    "inicio": "30/04/2026",
-    "inicio_iso": "2026-04-30",
-    "responsavel": "MARINA RAMOS",
-    "municipio": "São Paulo",
-    "uf": "SP"
-   },
-   {
-    "cnpj": "05491616000126",
-    "cnpj8": "05491616",
-    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E SERVIÇOS FINANCEIROS",
-    "tipo": "LIQUIDAÇÃO EXTRAJUDICIAL",
-    "inicio": "16/04/2026",
-    "inicio_iso": "2026-04-16",
-    "responsavel": "FABIANO FABRI BAYARRI",
-    "municipio": "Mineiros",
-    "uf": "GO"
-   },
-   {
-    "cnpj": "33171211000146",
-    "cnpj8": "33171211",
-    "nome": "ACQIO ADQUIRENCIA INSTITUICAO DE PAGAMENTO S.A.",
-    "tipo": "LIQUIDAÇÃO EXTRAJUDICIAL",
-    "inicio": "27/03/2026",
-    "inicio_iso": "2026-03-27",
-    "responsavel": "CASSIO HAIG VARTANIAN",
-    "municipio": "São Paulo",
-    "uf": "SP"
-   },
-   {
-    "cnpj": "17887874000105",
-    "cnpj8": "17887874",
-    "nome": "ENTREPAY INSTITUICAO DE PAGAMENTO S.A",
-    "tipo": "LIQUIDAÇÃO EXTRAJUDICIAL",
-    "inicio": "27/03/2026",
-    "inicio_iso": "2026-03-27",
-    "responsavel": "CASSIO HAIG VARTANIAN",
-    "municipio": "São Paulo",
-    "uf": "SP"
-   },
-   {
-    "cnpj": "39416705000120",
-    "cnpj8": "39416705",
-    "nome": "OCTA SOCIEDADE DE CRÉDITO DIRETO S.A.",
-    "tipo": "LIQUIDAÇÃO EXTRAJUDICIAL",
-    "inicio": "27/03/2026",
-    "inicio_iso": "2026-03-27",
-    "responsavel": "CASSIO HAIG VARTANIAN",
-    "municipio": "São Paulo",
-    "uf": "SP"
    }
   ],
-  "gerado_em": "2026-11-10T18:14:22+00:00"
+  "gerado_em": "2026-12-15T06:56:44+00:00"
  },
  "catalogo": [
   {

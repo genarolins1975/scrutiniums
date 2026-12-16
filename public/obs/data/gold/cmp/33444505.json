@@ -3,7 +3,7 @@
  "nome": "MR S.A INSTITUICAO DE PAGAMENTO",
  "sr": null,
  "tcb": "N4",
- "porte_quartil": null,
+ "porte_quartil": "P2",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -51,50 +51,114 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
   "ativo_total": {
    "202509": 25702489.67,
-   "202603": 28243030.84
+   "202603": 28243030.84,
+   "202609": 25484377.86
   },
   "patrimonio_liquido": {
    "202509": 2416944.55,
-   "202603": 3799607.4
+   "202603": 3799607.4,
+   "202609": 13541298.05
   },
   "carteira_credito": {
    "202509": 0.0,
-   "202603": 0.0
+   "202603": 0.0,
+   "202609": 0.0
   },
   "captacoes": {
    "202509": 0.0,
-   "202603": 0.0
+   "202603": 0.0,
+   "202609": 0.0
   },
   "lucro_liquido": {
    "202509": -1148251.91,
-   "202603": -326826.79
+   "202603": -326826.79,
+   "202609": -342652.2
   },
   "indice_basileia": {
    "202509": 8.62305614435834,
-   "202603": 12.3240786966427
+   "202603": 12.3240786966427,
+   "202609": 12.703697692359201
   },
   "patrimonio_referencia": {
    "202509": 2416944.55,
-   "202603": 3799607.4
+   "202603": 3799607.4,
+   "202609": 3541298.05
   },
   "rwa": {
    "202509": 25210988.12,
-   "202603": 27985710.6
+   "202603": 27985710.6,
+   "202609": 24980459.04
   },
   "roe_periodo": {
    "202509": -47.50840932614693,
-   "202603": -8.601593680441827
+   "202603": -8.601593680441827,
+   "202609": -2.5304235881581527
   },
   "cart_ativo_pct": {
    "202509": 0.0,
-   "202603": 0.0
+   "202603": 0.0,
+   "202609": 0.0
   }
  },
- "gerado_em": "2026-11-10T18:14:36+00:00"
+ "gerado_em": "2026-12-15T06:57:04+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "50626276",
+    "nome": "KONECT SOCIEDADE DE CRÉDITO DIRETO S/A",
+    "sr": "S5",
+    "ativo_brl": 25462043.71
+   },
+   {
+    "cod": "68969625",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DAS EMPRESAS CONTROLADAS E COLIGADAS DA USINA SANTA ADELIA - USAGRO",
+    "sr": "S5",
+    "ativo_brl": 25519921.4
+   },
+   {
+    "cod": "47631123",
+    "nome": "WEALTH HIGH GOVERNANCE DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+    "sr": "S5",
+    "ativo_brl": 25587346.68
+   },
+   {
+    "cod": "17314501",
+    "nome": "COOPERATIVA DE CRÉDITO COOPAÇO LTDA.",
+    "sr": "S5",
+    "ativo_brl": 25671299.63
+   },
+   {
+    "cod": "53505681",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DAS EMPRESAS METALÚRGICAS DE MATÃO - METALCOOPERCRED",
+    "sr": "S5",
+    "ativo_brl": 25696346.84
+   },
+   {
+    "cod": "38320462",
+    "nome": "V3 INSTITUICAO DE PAGAMENTO S.A.",
+    "sr": null,
+    "ativo_brl": 25081863.1
+   },
+   {
+    "cod": "03058464",
+    "nome": "AGENCIA DE FOMENTO DO ESTADO DE RORAIMA S/A",
+    "sr": "S4",
+    "ativo_brl": 25051844.75
+   },
+   {
+    "cod": "42047025",
+    "nome": "UNAVANTI SOCIEDADE DE CRÉDITO DIRETO S/A",
+    "sr": "S5",
+    "ativo_brl": 25044354.51
+   }
+  ]
+ }
 }

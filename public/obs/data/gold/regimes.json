@@ -1,8 +1,63 @@
 {
  "disponivel": true,
- "gerado_em": "2026-11-10T18:14:22+00:00",
+ "gerado_em": "2026-12-15T06:56:44+00:00",
  "titulo": "Sob regime de resolução do BCB",
  "vigentes": [
+  {
+   "cnpj": "11581339000145",
+   "cnpj8": "11581339",
+   "nome": "BMP SOCIEDADE DE CRÉDITO AO MICROEMPREENDEDOR E A EMPRESA DE PEQUENO PORTE LTDA.",
+   "tipo": "LIQUIDAÇÃO EXTRAJUDICIAL",
+   "inicio": "04/12/2026",
+   "inicio_iso": "2026-12-04",
+   "responsavel": "JOSE EDUARDO VICTORIA",
+   "municipio": "São Paulo",
+   "uf": "SP"
+  },
+  {
+   "cnpj": "34337707000100",
+   "cnpj8": "34337707",
+   "nome": "BMP SOCIEDADE DE CRÉDITO DIRETO S.A",
+   "tipo": "LIQUIDAÇÃO EXTRAJUDICIAL",
+   "inicio": "04/12/2026",
+   "inicio_iso": "2026-12-04",
+   "responsavel": "JOSE EDUARDO VICTORIA",
+   "municipio": "São Paulo",
+   "uf": "SP"
+  },
+  {
+   "cnpj": "12473687000161",
+   "cnpj8": "12473687",
+   "nome": "CONTA PRONTA INSTITUICAO DE PAGAMENTO LTDA",
+   "tipo": "LIQUIDAÇÃO EXTRAJUDICIAL",
+   "inicio": "04/12/2026",
+   "inicio_iso": "2026-12-04",
+   "responsavel": "CONVERSE ADMINISTRACAO DE FALENCIAS E EMPRESAS EM RECUPERACAO LTDA",
+   "municipio": "Barueri",
+   "uf": "SP"
+  },
+  {
+   "cnpj": "61550836000154",
+   "cnpj8": "61550836",
+   "nome": "COOPERATIVA ADMINISTRADORA DE CONSÓRCIOS ROMA - PROIBIDA DE CONSTITUIR NOVOS GRUPOS DE CONSÓRCIO ATÉ 21.4.2029",
+   "tipo": "LIQUIDAÇÃO EXTRAJUDICIAL",
+   "inicio": "12/11/2026",
+   "inicio_iso": "2026-11-12",
+   "responsavel": "SMM REGIMES ESPECIAIS DE EMPRESAS LTDA.",
+   "municipio": "Barueri",
+   "uf": "SP"
+  },
+  {
+   "cnpj": "08482873000190",
+   "cnpj8": "08482873",
+   "nome": "COOPERATIVA DE CRÉDITO RURAL DO AGRESTE ALAGOANO - COOPERAGRE",
+   "tipo": "LIQUIDAÇÃO EXTRAJUDICIAL",
+   "inicio": "12/11/2026",
+   "inicio_iso": "2026-11-12",
+   "responsavel": "JUBSON TELLES MEDEIROS DE LIMA",
+   "municipio": "Igaci",
+   "uf": "AL"
+  },
   {
    "cnpj": "53822116000172",
    "cnpj8": "53822116",
