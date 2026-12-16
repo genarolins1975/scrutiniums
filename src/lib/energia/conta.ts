@@ -30,6 +30,7 @@ import type {
   ComposicaoDistribuidora,
   ContaGold,
   EventoB1,
+  EvolucaoResolucoes,
   FinanciamentoCde,
   GrupoCdeId,
   GrupoComponenteId,
@@ -304,7 +305,31 @@ export type LinhaEvolucao = {
   p25: number | null;
   p75: number | null;
   real: number | null;
+  /** Só nos meses lidos das resoluções (antes da emenda): origem e contagens das ressalvas do mês. */
+  origem?: "resolucoes";
+  pisCofins?: number;
+  prorrogacao?: number;
 };
+
+/**
+ * Série longa da mediana: os meses de 1998 a 2010 lidos das resoluções da ANEEL (só concessionárias, gold
+ * `tarifas.evolucao_resolucoes`) seguidos da série dos dados abertos. A gold já corta as resoluções no mês anterior
+ * ao primeiro com mediana nos dados abertos; aqui só se juntam as linhas, sem recalcular nada.
+ */
+export function linhasSerieLonga(evolucao: readonly LinhaEvolucao[], resolucoes: EvolucaoResolucoes | null | undefined): LinhaEvolucao[] {
+  if (!resolucoes?.pontos.length) return [...evolucao];
+  const inicioAberto = evolucao[0]?.m;
+  const antes: LinhaEvolucao[] = resolucoes.pontos
+    .filter(([m]) => !inicioAberto || m < inicioAberto)
+    .map(([m, n, mediana, real, pisCofins, prorrogacao]) => ({ m, n, mediana, p25: null, p75: null, real, origem: "resolucoes", pisCofins, prorrogacao }));
+  return [...antes, ...evolucao];
+}
+
+/** Último mês em que pelo menos metade das concessionárias ainda tinha PIS/COFINS dentro da tarifa (AAAA-MM), ou null. */
+export function fimPisCofinsEmbutido(linhas: readonly LinhaEvolucao[]): string | null {
+  const meses = linhas.filter((l) => l.origem === "resolucoes" && l.pisCofins !== undefined && l.n > 0 && l.pisCofins * 2 >= l.n);
+  return meses.length ? meses[meses.length - 1].m : null;
+}
 
 /**
  * Evolução mensal da mediana a partir do primeiro mês com mediana publicada (antes

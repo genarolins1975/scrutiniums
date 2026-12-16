@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -62,7 +63,8 @@
    "202509": 3618556.22,
    "202512": 8291481.68,
    "202603": 12001895.34,
-   "202606": 25568116.81
+   "202606": 25568116.81,
+   "202609": 19810318.2
   },
   "patrimonio_liquido": {
    "202412": 105318.82,
@@ -71,7 +73,8 @@
    "202509": 2989885.36,
    "202512": 5733813.35,
    "202603": 7213680.63,
-   "202606": 11494591.87
+   "202606": 11494591.87,
+   "202609": 10680321.51
   },
   "carteira_credito": {
    "202412": 134363.8,
@@ -80,13 +83,15 @@
    "202509": 2507217.63,
    "202512": 7655633.31,
    "202603": 11187556.34,
-   "202606": 15919779.16
+   "202606": 15919779.16,
+   "202609": 5391262.78
   },
   "carteira_pf": {
    "202506": 57692.13,
    "202509": 2580202.86,
    "202512": 12268019.98,
-   "202603": 18728536.06
+   "202603": 18728536.06,
+   "202609": 6964976.93
   },
   "captacoes": {
    "202412": 0.0,
@@ -95,7 +100,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 185219.36,
-   "202606": 6038450.18
+   "202606": 6038450.18,
+   "202609": 1852387.29
   },
   "lucro_liquido": {
    "202412": -138107.0,
@@ -104,48 +110,56 @@
    "202509": -929792.85,
    "202512": 3414135.14,
    "202603": 1485025.06,
-   "202606": 4564492.13
+   "202606": 4564492.13,
+   "202609": 640806.89
   },
   "indice_basileia": {
    "202503": -249.43981336751602,
    "202506": 2726.17946674751,
    "202509": 109.181431769633,
-   "202603": 41.284051025001304
+   "202603": 41.284051025001304,
+   "202609": 28.022172887188102
   },
   "indice_capital_principal": {
    "202503": -249.43981336751602,
    "202506": 2726.17946674751,
    "202509": 109.181431769633,
-   "202603": 41.284051025001304
+   "202603": 41.284051025001304,
+   "202609": 28.022172887188102
   },
   "indice_capital_nivel1": {
    "202503": -249.43981336751602,
    "202506": 2726.17946674751,
    "202509": 109.181431769633,
-   "202603": 41.284051025001304
+   "202603": 41.284051025001304,
+   "202609": 28.022172887188102
   },
   "patrimonio_referencia": {
    "202503": -646067.65,
    "202506": 3919678.21,
    "202509": 2989885.36,
-   "202603": 7213680.63
+   "202603": 7213680.63,
+   "202609": 9480321.51
   },
   "rwa": {
    "202503": 235461.3,
    "202506": 123196.59,
    "202509": 2699011.67,
-   "202603": 11543526.27
+   "202603": 11543526.27,
+   "202609": 15653769.44
   },
   "razao_alavancagem": {
    "202503": -64606.765,
    "202509": 82.6264724995761,
-   "202603": 60.10451204284541
+   "202603": 60.10451204284541,
+   "202609": 47.8554731644846
   },
   "provisao_credito": {
    "202506": 2218.06,
    "202509": 72876.23,
    "202512": 1525258.85,
-   "202603": 1992316.58
+   "202603": 1992316.58,
+   "202609": 1576165.14
   },
   "roe_periodo": {
    "202412": -131.13230854656365,
@@ -154,19 +168,23 @@
    "202509": -31.097943166623622,
    "202512": 59.54388347852307,
    "202603": 20.586232412676136,
-   "202606": 39.70991037892327
+   "202606": 39.70991037892327,
+   "202609": 5.999883893008386
   },
   "npl_pct": {
    "202512": 2.1023857999944338,
-   "202603": 15.780567955400567
+   "202603": 15.780567955400567,
+   "202609": 14.686192506886023
   },
   "ativos_problematicos_pct": {
    "202512": 4.484232344721042,
-   "202603": 22.642575780693456
+   "202603": 22.642575780693456,
+   "202609": 14.770966082726137
   },
   "cobertura_pct": {
    "202512": 591.3664259586973,
-   "202603": 67.41117356736868
+   "202603": 67.41117356736868,
+   "202609": 154.0894195144674
   },
   "cart_ativo_pct": {
    "202412": 58.23441506319962,
@@ -175,71 +193,74 @@
    "202509": 69.28778986885547,
    "202512": 92.33130585654263,
    "202603": 93.21491333717962,
-   "202606": 62.264183468426516
+   "202606": 62.264183468426516,
+   "202609": 27.214417888552646
   },
   "atraso15_consignado_pf": {
    "202509": 0.23843123525229556,
    "202512": 1.1604018201928588,
-   "202603": 2.217213219836691
+   "202603": 2.217213219836691,
+   "202609": 3.454841647572424
   },
   "atraso15_credito_pessoal_pf": {
    "202506": 0.0,
    "202509": 2.5306405513580668,
    "202512": 10.799633681112399,
-   "202603": 10.415037850161568
+   "202603": 10.415037850161568,
+   "202609": 40.97507156683216
   }
  },
- "gerado_em": "2026-11-09T21:38:28+00:00",
+ "gerado_em": "2026-12-15T06:57:03+00:00",
  "semelhantes": {
   "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
   "lista": [
    {
-    "cod": "53505681",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DAS EMPRESAS METALÚRGICAS DE MATÃO - METALCOOPERCRED",
-    "sr": "S5",
-    "ativo_brl": 25177981.04
-   },
-   {
-    "cod": "47631123",
-    "nome": "WEALTH HIGH GOVERNANCE DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-    "sr": "S5",
-    "ativo_brl": 25012896.03
-   },
-   {
-    "cod": "43167610",
-    "nome": "BNQI SOCIEDADE DE CREDITO DIRETO S.A.",
-    "sr": "S5",
-    "ativo_brl": 24812238.62
-   },
-   {
-    "cod": "68969625",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DAS EMPRESAS CONTROLADAS E COLIGADAS DA USINA SANTA ADELIA - USAGRO",
-    "sr": "S5",
-    "ativo_brl": 24807597.85
-   },
-   {
-    "cod": "38320462",
-    "nome": "V3 INSTITUICAO DE PAGAMENTO S.A.",
-    "sr": null,
-    "ativo_brl": 24713669.75
-   },
-   {
-    "cod": "38429045",
-    "nome": "FÊNIX DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+    "cod": "45854066",
+    "nome": "WNT CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
     "sr": "S4",
-    "ativo_brl": 26928327.63
+    "ativo_brl": 19742460.7
    },
    {
-    "cod": "44471172",
-    "nome": "INICIADOR INSTITUICAO DE PAGAMENTO LTDA",
+    "cod": "57164291",
+    "nome": "VISA CONECTA INSTITUICAO DE PAGAMENTO LTDA",
     "sr": null,
-    "ativo_brl": 26944530.64
+    "ativo_brl": 19975174.4
    },
    {
-    "cod": "24361690",
-    "nome": "LIMINE TRUST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+    "cod": "60717928",
+    "nome": "TORRA SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 20039267.61
+   },
+   {
+    "cod": "15173776",
+    "nome": "SOCIAL BANK BANCO MÚLTIPLO S/A",
     "sr": "S4",
-    "ativo_brl": 24254694.72
+    "ativo_brl": 20259746.57
+   },
+   {
+    "cod": "32422628",
+    "nome": "COOPERATIVA DE CREDITO RURAL DE GUACUI - CREDIGUAÇUÍ",
+    "sr": "S5",
+    "ativo_brl": 20309720.77
+   },
+   {
+    "cod": "36586946",
+    "nome": "BONUSPAGO SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 20375727.16
+   },
+   {
+    "cod": "57440521",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS FUNCIONÁRIOS DA TICKET SERVIÇOS COMÉRCIO E ADMINISTRAÇÃO",
+    "sr": "S5",
+    "ativo_brl": 20425557.46
+   },
+   {
+    "cod": "17502881",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DA CEMIG E DAS INDÚSTRIAS METALÚRGICAS E DE MATERIAL ELÉTRICO E DOS SERVIDORES PÚBLICOS MUNICIPAIS DE JUIZ DE FORA LTDA. - SICOOB CECREMEC",
+    "sr": "S5",
+    "ativo_brl": 20550429.73
    }
   ]
  }

@@ -3,7 +3,7 @@
  "nome": "FATURACRED SOCIEDADE DE CRÉDITO DIRETO S.A.",
  "sr": "S5",
  "tcb": "N1",
- "porte_quartil": null,
+ "porte_quartil": "P1",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -51,88 +51,162 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
   "ativo_total": {
    "202506": 3922834.74,
    "202509": 3694970.79,
-   "202512": 4213126.0
+   "202512": 4213126.0,
+   "202609": 8555575.21
   },
   "patrimonio_liquido": {
    "202506": 3795337.81,
    "202509": 3459371.73,
-   "202512": 3361366.25
+   "202512": 3361366.25,
+   "202609": 6634517.47
   },
   "carteira_credito": {
    "202506": 233959.16,
    "202509": 2068387.81,
-   "202512": 3478360.77
+   "202512": 3478360.77,
+   "202609": 4221305.59
   },
   "carteira_pf": {
    "202506": 235459.82,
    "202509": 2236390.49,
-   "202512": 3850161.68
+   "202512": 3850161.68,
+   "202609": 6027880.44
   },
   "captacoes": {
    "202506": 0.0,
    "202509": 0.0,
-   "202512": 0.0
+   "202512": 0.0,
+   "202609": 0.0
   },
   "lucro_liquido": {
    "202506": 295337.81,
    "202509": -335966.08,
-   "202512": -433971.56
+   "202512": -433971.56,
+   "202609": -1533932.86
   },
   "indice_basileia": {
    "202506": 92.34500278790179,
    "202509": 116.88836724382901,
-   "202512": 96.11641244710721
+   "202512": 96.11641244710721,
+   "202609": 73.578027215758
   },
   "patrimonio_referencia": {
    "202506": 3795337.81,
    "202509": 3459371.73,
-   "202512": 3361366.25
+   "202512": 3361366.25,
+   "202609": 6634517.47
   },
   "rwa": {
    "202506": 3736322.48,
    "202509": 2690501.6,
-   "202512": 3179256.72
+   "202512": 3179256.72,
+   "202609": 7417072.85
   },
   "provisao_credito": {
    "202506": 1500.66,
    "202509": 168002.68,
-   "202512": 318237.2
+   "202512": 318237.2,
+   "202609": 1789875.22
   },
   "roe_periodo": {
    "202506": 7.781594808816241,
    "202509": -9.711765783551686,
-   "202512": -12.910570515783574
+   "202512": -12.910570515783574,
+   "202609": -23.120488670595062
   },
   "npl_pct": {
-   "202509": 2.817932748408351
+   "202509": 2.817932748408351,
+   "202609": 30.919131169761556
   },
   "ativos_problematicos_pct": {
-   "202509": 2.817932748408351
+   "202509": 2.817932748408351,
+   "202609": 30.919131169761556
   },
   "cobertura_pct": {
-   "202509": 266.5863746703823
+   "202509": 266.5863746703823,
+   "202609": 96.03528820691474
   },
   "cart_ativo_pct": {
    "202506": 5.964033040045933,
    "202509": 55.9784617404242,
-   "202512": 82.56009362169563
+   "202512": 82.56009362169563,
+   "202609": 49.339822120504735
+  },
+  "atraso15_cartao_de_credito_pf": {
+   "202609": 10.565667248351195
   },
   "atraso15_consignado_pf": {
    "202506": 0.0,
    "202509": 0.935329018758615,
-   "202512": 0.7375333182001448
+   "202512": 0.7375333182001448,
+   "202609": 5.115376629431832
   },
   "atraso15_credito_pessoal_pf": {
    "202509": 10.073676618201006,
-   "202512": 38.05934476567883
+   "202512": 38.05934476567883,
+   "202609": 78.97989756210507
   }
  },
- "gerado_em": "2026-11-09T21:38:28+00:00"
+ "gerado_em": "2026-12-15T06:57:03+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "61637240",
+    "nome": "GO SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 8660657.82
+   },
+   {
+    "cod": "49204605",
+    "nome": "NOSSA TERRA BRASIL COOPERATIVA DE CRÉDITO",
+    "sr": "S5",
+    "ativo_brl": 8348683.99
+   },
+   {
+    "cod": "41219353",
+    "nome": "COOPSEBRAE - COOPERATIVA DE CRÉDITO MÚTUO DOS EMPREGADOS DO SEBRAE/PB, SEBRAE/RN, SESC/PB, SENAC/PB, SENAR/PB E FAEPA/PB",
+    "sr": "S5",
+    "ativo_brl": 8311033.89
+   },
+   {
+    "cod": "48140925",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DA SAINT-GOBAIN DO BRASIL PRODUTOS INDUSTRIAIS E PARA CONSTRUÇÃO - DIVISÃO VIDRO PLANO",
+    "sr": "S5",
+    "ativo_brl": 8824786.88
+   },
+   {
+    "cod": "57598120",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DO GRUPO TELEFÔNICA",
+    "sr": "S5",
+    "ativo_brl": 8148793.5
+   },
+   {
+    "cod": "04772908",
+    "nome": "ATLANTA SOCIEDADE DE CRÉDITO AO MICROEMPREENDEDOR LTDA",
+    "sr": "S5",
+    "ativo_brl": 8035917.04
+   },
+   {
+    "cod": "56106523",
+    "nome": "VUE INSTITUIÇÃO DE PAGAMENTO S.A.",
+    "sr": null,
+    "ativo_brl": 9133087.45
+   },
+   {
+    "cod": "53899051",
+    "nome": "UNICRED DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA",
+    "sr": "S4",
+    "ativo_brl": 9157823.42
+   }
+  ]
+ }
 }

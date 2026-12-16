@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-09T21:38:49+00:00",
+ "gerado_em": "2026-11-26T20:22:24+00:00",
  "familias": [
   {
    "id": "macro",
@@ -12,7 +12,7 @@
    "persistencia": "número de execuções anteriores em que a mesma regra disparou",
    "limitacao": "Séries agregadas: um alerta macro descreve o sistema, nunca uma instituição.",
    "view": "pulse",
-   "ativos": 4,
+   "ativos": 3,
    "arquivo": "alerts.json",
    "disponivel": true
   },
@@ -42,7 +42,7 @@
    "persistencia": "semanas consecutivas fora do limiar",
    "limitacao": "Métrica de disponibilidade técnica do ecossistema; não mede risco de crédito.",
    "view": "openfinance",
-   "ativos": 2,
+   "ativos": 1,
    "arquivo": "openfinance.json",
    "disponivel": true
   },
@@ -72,46 +72,28 @@
    "persistencia": "flags recalculadas a cada execução sobre a série completa",
    "limitacao": "Escopos declarados e distintos: empregados são o declarado no FRE (≠ conglomerado prudencial); a rede é do banco operacional — saltos podem ser reorganização societária, não fechamento real; troca de auditor inclui o rodízio obrigatório.",
    "view": "operacional",
-   "ativos": 9,
+   "ativos": 8,
    "arquivo": "operacional.json",
    "disponivel": true
   }
  ],
  "alertas": [
   {
-   "id": "macro:stale_data:convolacao_falencia_agregado",
+   "id": "macro:stale_data",
    "familia": "macro",
    "nivel": "informativo",
-   "titulo": "Série 'Convolações de RJ em falência (mov. 202) — agregado TJSP,TJRJ,TJMG,TJRS,TJPR,TJSC,TJBA,TJGO' sem atualização há 192 dias",
-   "detalhe": "Última referência conhecida; limiar: 100 dias. Ausência de dado novo NÃO foi interpretada como zero.",
-   "valor": 192,
+   "titulo": "7 séries mensais além do limiar de atualidade (100 dias desde a referência)",
+   "detalhe": "Defasagem conta a partir da data de referência (inclui o atraso normal de publicação da fonte). Mais defasadas: Convolações de RJ em falência (mov. 202) — agregado TJSP,TJRJ,TJMG,TJRS,TJPR,TJSC,TJBA,TJGO (209 dias); Extinções de processos de RJ (mov. 456) — agregado TJSP,TJRJ,TJMG,TJRS,TJPR,TJSC,TJBA,TJGO (209 dias); Comprometimento de renda das famílias com o serviço da dívida do SFN (117 dias). Ausência de dado novo NÃO foi interpretada como zero.",
+   "valor": 7,
    "limiar": 100,
    "referencia": null,
-   "fonte": "CNJ/DataJud",
-   "evidencia_persistencia": "11 execuções anteriores",
+   "fonte": "múltiplas",
+   "evidencia_persistencia": "30 execuções anteriores",
    "recorrente": true,
    "link": {
-    "view": "pulse"
+    "view": "method"
    },
-   "ordem": 0.92,
-   "serie_recente": null
-  },
-  {
-   "id": "macro:stale_data:extincao_rj_agregado",
-   "familia": "macro",
-   "nivel": "informativo",
-   "titulo": "Série 'Extinções de processos de RJ (mov. 456) — agregado TJSP,TJRJ,TJMG,TJRS,TJPR,TJSC,TJBA,TJGO' sem atualização há 192 dias",
-   "detalhe": "Última referência conhecida; limiar: 100 dias. Ausência de dado novo NÃO foi interpretada como zero.",
-   "valor": 192,
-   "limiar": 100,
-   "referencia": null,
-   "fonte": "CNJ/DataJud",
-   "evidencia_persistencia": "11 execuções anteriores",
-   "recorrente": true,
-   "link": {
-    "view": "pulse"
-   },
-   "ordem": 0.92,
+   "ordem": 0.93,
    "serie_recente": null
   },
   {
@@ -124,7 +106,7 @@
    "limiar": 0.3,
    "referencia": "2026-09",
    "fonte": "BCB/SGS",
-   "evidencia_persistencia": "11 execuções anteriores",
+   "evidencia_persistencia": "28 execuções anteriores",
    "recorrente": true,
    "link": {
     "view": "pulse"
@@ -239,7 +221,7 @@
    "limiar": 28.0,
    "referencia": "2026-08",
    "fonte": "BCB/SGS",
-   "evidencia_persistencia": "63 execuções anteriores",
+   "evidencia_persistencia": "80 execuções anteriores",
    "recorrente": true,
    "link": {
     "view": "pulse"
@@ -366,7 +348,7 @@
    "familia": "carteira",
    "nivel": null,
    "titulo": "Cartão — parcelado/financiado · PF — inadimplência (arrastada)",
-   "detalhe": "40.38% → 42.63% (2026-06 → 2026-09). Δ3m +2.25 p.p. · Δ12m +5.37 p.p. · carteira R$ 177.0 bi. Inadimplência arrastada por submodalidade do SCR.data: o ciclo do cartão migra saldos entre à vista, rotativo e parcelamento entre datas-base, então o nível por submodalidade não é comparável às séries SGS por modalidade.",
+   "detalhe": "40.25% → 42.63% (2026-06 → 2026-09). Δ3m +2.38 p.p. · Δ12m +5.37 p.p. · carteira R$ 177.0 bi. Inadimplência arrastada por submodalidade do SCR.data: o ciclo do cartão migra saldos entre à vista, rotativo e parcelamento entre datas-base, então o nível por submodalidade não é comparável às séries SGS por modalidade.",
    "valor": 42.63,
    "limiar": null,
    "referencia": "2026-09",
@@ -383,7 +365,7 @@
    "familia": "carteira",
    "nivel": null,
    "titulo": "Crédito pessoal · PF — inadimplência (arrastada)",
-   "detalhe": "10.62% → 11.81% (2026-06 → 2026-09). Δ3m +1.19 p.p. · Δ12m +2.60 p.p. · carteira R$ 380.2 bi.",
+   "detalhe": "10.61% → 11.81% (2026-06 → 2026-09). Δ3m +1.20 p.p. · Δ12m +2.60 p.p. · carteira R$ 380.2 bi.",
    "valor": 11.81,
    "limiar": null,
    "referencia": "2026-09",
@@ -400,7 +382,7 @@
    "familia": "carteira",
    "nivel": null,
    "titulo": "Outros · PF — inadimplência (arrastada)",
-   "detalhe": "7.67% → 8.33% (2026-06 → 2026-09). Δ3m +0.66 p.p. · Δ12m +1.64 p.p. · carteira R$ 1.342.6 bi. 'Outros' é o agregado residual do SCR (soma do que não cabe nas demais categorias) — a taxa é real, mas não aponta um produto único.",
+   "detalhe": "7.67% → 8.33% (2026-06 → 2026-09). Δ3m +0.66 p.p. · Δ12m +1.64 p.p. · carteira R$ 1.341.9 bi. 'Outros' é o agregado residual do SCR (soma do que não cabe nas demais categorias) — a taxa é real, mas não aponta um produto único.",
    "valor": 8.33,
    "limiar": null,
    "referencia": "2026-09",
@@ -417,7 +399,7 @@
    "familia": "carteira",
    "nivel": null,
    "titulo": "Mais de 1 a 2 salários mínimos · PF — inadimplência (arrastada)",
-   "detalhe": "7.57% → 8.05% (2026-06 → 2026-09). Δ3m +0.48 p.p. · Δ12m +1.56 p.p. · carteira R$ 637.2 bi.",
+   "detalhe": "7.57% → 8.05% (2026-06 → 2026-09). Δ3m +0.48 p.p. · Δ12m +1.56 p.p. · carteira R$ 637.3 bi.",
    "valor": 8.05,
    "limiar": null,
    "referencia": "2026-09",
@@ -451,7 +433,7 @@
    "familia": "carteira",
    "nivel": null,
    "titulo": "Consignado · PF — inadimplência (arrastada)",
-   "detalhe": "3.43% → 3.94% (2026-06 → 2026-09). Δ3m +0.51 p.p. · Δ12m +1.34 p.p. · carteira R$ 817.7 bi.",
+   "detalhe": "3.42% → 3.94% (2026-06 → 2026-09). Δ3m +0.52 p.p. · Δ12m +1.34 p.p. · carteira R$ 817.8 bi.",
    "valor": 3.94,
    "limiar": null,
    "referencia": "2026-09",
@@ -468,7 +450,7 @@
    "familia": "carteira",
    "nivel": null,
    "titulo": "Capital de giro · PJ — inadimplência (arrastada)",
-   "detalhe": "5.07% → 5.58% (2026-06 → 2026-09). Δ3m +0.51 p.p. · Δ12m +1.27 p.p. · carteira R$ 848.0 bi.",
+   "detalhe": "5.07% → 5.58% (2026-06 → 2026-09). Δ3m +0.51 p.p. · Δ12m +1.27 p.p. · carteira R$ 848.1 bi.",
    "valor": 5.58,
    "limiar": null,
    "referencia": "2026-09",
@@ -515,6 +497,24 @@
    "ordem": 0.71
   },
   {
+   "id": "carteira:uf_deterioracao:Pará (PA)",
+   "familia": "carteira",
+   "nivel": null,
+   "titulo": "Pará (PA) — inadimplência (arrastada)",
+   "detalhe": "6.15% → 6.74% (2026-06 → 2026-09). Δ3m +0.59 p.p..",
+   "valor": 6.74,
+   "limiar": null,
+   "referencia": "2026-09",
+   "fonte": "BCB/SCR.data",
+   "evidencia_persistencia": "alta em 2 datas-base consecutivas (exigido pela regra)",
+   "recorrente": null,
+   "link": {
+    "view": "panorama",
+    "uf": "PA"
+   },
+   "ordem": 0.59
+  },
+  {
    "id": "carteira:uf_deterioracao:Acre (AC)",
    "familia": "carteira",
    "nivel": null,
@@ -533,30 +533,12 @@
    "ordem": 0.57
   },
   {
-   "id": "carteira:uf_deterioracao:Pará (PA)",
-   "familia": "carteira",
-   "nivel": null,
-   "titulo": "Pará (PA) — inadimplência (arrastada)",
-   "detalhe": "6.17% → 6.74% (2026-06 → 2026-09). Δ3m +0.57 p.p..",
-   "valor": 6.74,
-   "limiar": null,
-   "referencia": "2026-09",
-   "fonte": "BCB/SCR.data",
-   "evidencia_persistencia": "alta em 2 datas-base consecutivas (exigido pela regra)",
-   "recorrente": null,
-   "link": {
-    "view": "panorama",
-    "uf": "PA"
-   },
-   "ordem": 0.57
-  },
-  {
    "id": "carteira:uf_deterioracao:Alagoas (AL)",
    "familia": "carteira",
    "nivel": null,
    "titulo": "Alagoas (AL) — inadimplência (arrastada)",
-   "detalhe": "5.72% → 6.21% (2026-06 → 2026-09). Δ3m +0.49 p.p..",
-   "valor": 6.21,
+   "detalhe": "5.72% → 6.22% (2026-06 → 2026-09). Δ3m +0.50 p.p..",
+   "valor": 6.22,
    "limiar": null,
    "referencia": "2026-09",
    "fonte": "BCB/SCR.data",
@@ -566,14 +548,14 @@
     "view": "panorama",
     "uf": "AL"
    },
-   "ordem": 0.49
+   "ordem": 0.5
   },
   {
    "id": "carteira:renda_deterioracao:Mais de 2 a 3 salários mínimos · PF",
    "familia": "carteira",
    "nivel": null,
    "titulo": "Mais de 2 a 3 salários mínimos · PF — inadimplência (arrastada)",
-   "detalhe": "5.79% → 6.13% (2026-06 → 2026-09). Δ3m +0.34 p.p. · Δ12m +0.48 p.p. · carteira R$ 493.3 bi.",
+   "detalhe": "5.79% → 6.13% (2026-06 → 2026-09). Δ3m +0.34 p.p. · Δ12m +0.48 p.p. · carteira R$ 493.4 bi.",
    "valor": 6.13,
    "limiar": null,
    "referencia": "2026-09",
@@ -607,8 +589,8 @@
    "familia": "carteira",
    "nivel": null,
    "titulo": "Bahia (BA) — inadimplência (arrastada)",
-   "detalhe": "5.69% → 6.14% (2026-06 → 2026-09). Δ3m +0.45 p.p..",
-   "valor": 6.14,
+   "detalhe": "5.67% → 6.13% (2026-06 → 2026-09). Δ3m +0.46 p.p..",
+   "valor": 6.13,
    "limiar": null,
    "referencia": "2026-09",
    "fonte": "BCB/SCR.data",
@@ -618,14 +600,14 @@
     "view": "panorama",
     "uf": "BA"
    },
-   "ordem": 0.45
+   "ordem": 0.46
   },
   {
    "id": "carteira:uf_deterioracao:Piauí (PI)",
    "familia": "carteira",
    "nivel": null,
    "titulo": "Piauí (PI) — inadimplência (arrastada)",
-   "detalhe": "4.94% → 5.38% (2026-06 → 2026-09). Δ3m +0.44 p.p..",
+   "detalhe": "4.93% → 5.38% (2026-06 → 2026-09). Δ3m +0.45 p.p..",
    "valor": 5.38,
    "limiar": null,
    "referencia": "2026-09",
@@ -636,14 +618,14 @@
     "view": "panorama",
     "uf": "PI"
    },
-   "ordem": 0.44
+   "ordem": 0.45
   },
   {
    "id": "carteira:uf_deterioracao:Amapá (AP)",
    "familia": "carteira",
    "nivel": null,
    "titulo": "Amapá (AP) — inadimplência (arrastada)",
-   "detalhe": "6.01% → 6.40% (2026-06 → 2026-09). Δ3m +0.39 p.p..",
+   "detalhe": "5.98% → 6.40% (2026-06 → 2026-09). Δ3m +0.42 p.p..",
    "valor": 6.4,
    "limiar": null,
    "referencia": "2026-09",
@@ -654,7 +636,7 @@
     "view": "panorama",
     "uf": "AP"
    },
-   "ordem": 0.39
+   "ordem": 0.42
   },
   {
    "id": "carteira:uf_deterioracao:Minas Gerais (MG)",
@@ -697,34 +679,17 @@
    "familia": "openfinance",
    "nivel": "relevante",
    "titulo": "taxa de sucesso — iniciacao pagamento",
-   "detalhe": "91.83 contra limiar 97 há 12 semanas (dado de 2026-09-25).",
-   "valor": 91.83,
+   "detalhe": "88.93 contra limiar 97 há 17 semanas (dado de 2026-10-30).",
+   "valor": 88.93,
    "limiar": 97,
-   "referencia": "2026-09-25",
+   "referencia": "2026-10-30",
    "fonte": "Dashboard do Cidadão",
-   "evidencia_persistencia": "12 semanas consecutivas fora do limiar",
+   "evidencia_persistencia": "17 semanas consecutivas fora do limiar",
    "recorrente": true,
    "link": {
     "view": "openfinance"
    },
-   "ordem": 12
-  },
-  {
-   "id": "openfinance:taxa de sucesso — dados transacionais",
-   "familia": "openfinance",
-   "nivel": "atencao",
-   "titulo": "taxa de sucesso — dados transacionais",
-   "detalhe": "96.45 contra limiar 97 há 1 semanas (dado de 2026-09-25).",
-   "valor": 96.45,
-   "limiar": 97,
-   "referencia": "2026-09-25",
-   "fonte": "Dashboard do Cidadão",
-   "evidencia_persistencia": "1 semanas consecutivas fora do limiar",
-   "recorrente": false,
-   "link": {
-    "view": "openfinance"
-   },
-   "ordem": 1
+   "ordem": 17
   },
   {
    "id": "antecedentes:Pressão Financeira das Famílias está 1.1",
@@ -744,14 +709,14 @@
    "ordem": 1.13
   },
   {
-   "id": "operacional:rede:queda_12m:Brb Banco De Brasilia S.A.:2026-06",
+   "id": "operacional:rede:queda_12m:Brb Banco De Brasilia S.A.:2026-08",
    "familia": "operacional",
    "nivel": "atencao",
    "titulo": "Brb Banco De Brasilia S.A. — rede",
-   "detalhe": "queda de 100.0% nas agências em 12 meses (86 → 0) — verificar reorganização societária",
+   "detalhe": "queda de 100.0% nas agências em 12 meses (64 → 0) — verificar reorganização societária",
    "valor": -100.0,
    "limiar": null,
-   "referencia": "2026-06",
+   "referencia": "2026-08",
    "fonte": "BCB/ESTBAN",
    "evidencia_persistencia": "recalculada a cada execução sobre a série completa",
    "recorrente": null,
@@ -759,23 +724,6 @@
     "view": "operacional"
    },
    "ordem": 100.0
-  },
-  {
-   "id": "operacional:rede:queda_12m:Inter & Co, Inc. (Banco Inter):2026-06",
-   "familia": "operacional",
-   "nivel": "atencao",
-   "titulo": "Inter & Co, Inc. (Banco Inter) — rede",
-   "detalhe": "queda de 87.5% nas agências em 12 meses (16 → 2) — verificar reorganização societária",
-   "valor": -87.5,
-   "limiar": null,
-   "referencia": "2026-06",
-   "fonte": "BCB/ESTBAN",
-   "evidencia_persistencia": "recalculada a cada execução sobre a série completa",
-   "recorrente": null,
-   "link": {
-    "view": "operacional"
-   },
-   "ordem": 87.5
   },
   {
    "id": "operacional:empregados:variacao_aa:Banco Btg Pactual S.A.:2026-12-31",
@@ -812,38 +760,38 @@
    "ordem": 49.1
   },
   {
-   "id": "operacional:rede:queda_12m:Banco Santander (Brasil) S.A.:2026-06",
+   "id": "operacional:rede:queda_12m:Banco Santander (Brasil) S.A.:2026-08",
    "familia": "operacional",
    "nivel": "atencao",
    "titulo": "Banco Santander (Brasil) S.A. — rede",
-   "detalhe": "queda de 46.8% nas agências em 12 meses (2207 → 1174) — verificar reorganização societária",
-   "valor": -46.8,
+   "detalhe": "queda de 44.8% nas agências em 12 meses (2103 → 1161) — verificar reorganização societária",
+   "valor": -44.8,
    "limiar": null,
-   "referencia": "2026-06",
+   "referencia": "2026-08",
    "fonte": "BCB/ESTBAN",
    "evidencia_persistencia": "recalculada a cada execução sobre a série completa",
    "recorrente": null,
    "link": {
     "view": "operacional"
    },
-   "ordem": 46.8
+   "ordem": 44.8
   },
   {
-   "id": "operacional:rede:queda_12m:Itau Unibanco Holding S.A.:2026-06",
+   "id": "operacional:rede:queda_12m:Itau Unibanco Holding S.A.:2026-08",
    "familia": "operacional",
    "nivel": "atencao",
    "titulo": "Itau Unibanco Holding S.A. — rede",
-   "detalhe": "queda de 30.6% nas agências em 12 meses (1860 → 1291) — verificar reorganização societária",
-   "valor": -30.6,
+   "detalhe": "queda de 26.9% nas agências em 12 meses (1696 → 1239) — verificar reorganização societária",
+   "valor": -26.9,
    "limiar": null,
-   "referencia": "2026-06",
+   "referencia": "2026-08",
    "fonte": "BCB/ESTBAN",
    "evidencia_persistencia": "recalculada a cada execução sobre a série completa",
    "recorrente": null,
    "link": {
     "view": "operacional"
    },
-   "ordem": 30.6
+   "ordem": 26.9
   },
   {
    "id": "operacional:auditoria:troca_auditor:Brbi Br Partners S.A.:2025-12-31",
@@ -897,7 +845,7 @@
    "ordem": 0.0
   }
  ],
- "total": 36,
+ "total": 33,
  "niveis": [
   "informativo",
   "atencao",

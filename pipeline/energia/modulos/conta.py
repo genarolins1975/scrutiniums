@@ -34,6 +34,7 @@ import html
 import json
 import os
 import re
+import shutil
 import sys
 from datetime import date, timedelta
 
@@ -42,6 +43,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirna
 from pipeline.common import http_download  # noqa: E402
 from pipeline.energia import base, entidades  # noqa: E402
 from pipeline.energia import evidencia as ev  # noqa: E402
+from pipeline.energia import historico_b1_1998_2010 as hb1  # noqa: E402
 from pipeline.energia.fontes import aneel_conta as fa  # noqa: E402
 from pipeline.energia.fontes import ckan  # noqa: E402
 from pipeline.energia.fontes import ibge_conta as fi  # noqa: E402
@@ -134,6 +136,8 @@ REGISTRO = {
         _url(CSV_BAND): "mes; bandeira; adicional_rs_mwh; adicional_tabela_rs_mwh; confere. Bandeira acionada por mês de competência e conferência com a tabela de adicionais.",
         _url(CSV_SUBS): "ano; cnpj; sigla; categoria; montante (Total = previsão + ajuste); valor_rs; meses; eh_total (sim na linha da categoria Total, que reúne as demais categorias da mesma distribuidora e ano: somar valor_rs sem filtrar eh_total conta cada real duas vezes). Soma dos repasses mensais homologados por ano de competência (competências futuras excluídas).",
         _url(CSV_IPCA): "mes; indice (dez/1993 = 100); variacao_12m_pct_publicada. IPCA do IBGE usado nas comparações.",
+        "/energia/series/conta_b1_resolucoes_mensal.csv": "mes; n (distribuidoras com tarifa no dia 1º); n_concessionarias; mediana e mediana_concessionarias (R$/MWh, sem RTE); p25; p75; com_pis_cofins_embutidos; com_prorrogacao_presumida (quantas distribuidoras estão em cada condição no mês). Mediana mensal da tarifa B1 residencial de 1998 a 2010 lida das resoluções da ANEEL; o gráfico usa só concessionárias, do primeiro mês com 80% de cobertura até a emenda com os dados abertos.",
+        "/energia/series/conta_b1_resolucoes_linha_do_tempo.csv": "chave (distribuidora, nome da época); tipo (concessionaria, permissionaria); inicio; ate_exclusivo (início da tarifa seguinte); fim_declarado; valor_sem_rte_rs_mwh; total_publicado_rs_mwh; rte_pct; pis_cofins_embutidos; ato; anexo; arquivo (PDF do CEDOC); pagina_pdf; linha_na_pagina (texto do pdftotext -layout); teto_sem_sucessora. Uma linha por tarifa B1 em vigor lida das resoluções de 1998 a 2010.",
         _url(CSV_CONF): "cnpj; sigla; subgrupo; subclasse; base; de; ate; escolhido_inicio; escolhido_fim; escolhido_ato; escolhido_te; escolhido_tusd; alternativas (inicio/fim/ato/te/tusd separados por |). Vigências sobrepostas com valores diferentes publicadas pela fonte e a escolha feita pela regra.",
         _url(CSV_JAN): "janela_meses (12, 60, 120); de; ate (últimos dias dos meses inicial e final do IPCA); cnpj; sigla; ato_de; tarifa_de_rs_mwh; ato_ate; tarifa_ate_rs_mwh (TE + TUSD B1 residencial de aplicação vigente em cada data); variacao_pct; ipca_pct (razão de números-índice nos mesmos meses); variacao_real_pct = (1 + variação) ÷ (1 + IPCA) − 1. Só distribuidoras com tarifa nas duas datas e sem mudança de perímetro (incorporação) dentro da janela.",
         _url(CSV_CDE): "ano; tipo (Despesa ou Receita); fonte (rubrica como publicada, aparada); grupo (classificação do observatório); valor_rs (R$ nominais do orçamento anual aprovado ou previsto pela ANEEL, não execução; vazio = a ANEEL não publicou valor para a rubrica no ano, diferente de zero).",
@@ -1602,6 +1606,15 @@ def construir(con, ctx):
                          c.r(c.quantil(vals, 0.75), 2) if ok else None,
                          c.r(med * fator, 2) if (med is not None and fator) else None])
 
+    # série longa: 1998 a 2010 lida das resoluções da ANEEL (semente versionada), emendada antes do primeiro mês
+    # com mediana nos dados abertos; as duas tabelas da semente vão para downloads
+    primeiro_publicado = next((e[0] for e in evolucao if e[2] is not None), None)
+    evolucao_resolucoes = hb1.bloco_gold(indice, ultimo_ipca, primeiro_publicado)
+    if evolucao_resolucoes:
+        for origem, destino in (("serie_mensal.csv", "conta_b1_resolucoes_mensal.csv"),
+                                ("linha_do_tempo.csv", "conta_b1_resolucoes_linha_do_tempo.csv")):
+            shutil.copyfile(os.path.join(hb1.SEED, origem), os.path.join(base.SERIES, destino))
+
     # ---- P048: composição (conjunto de componentes)
     obs_c = valores_vigentes(con, DS_COMP)
     comp_idx = {}
@@ -2496,6 +2509,7 @@ def construir(con, ctx):
         "siglas_substituidas": siglas_substituidas,
         "tarifas": {"resumo": resumo, "vigentes": vigentes, "sem_vigente": sem_vigente, "evolucao": evolucao,
                     "historico_url": _url(JSON_HIST), "proveniencia": prov_tarifa, "proveniencia_evolucao": prov_evolucao,
+                    "evolucao_resolucoes": evolucao_resolucoes,
                     "evidencia_mediana": ev_mediana},
         "composicao": {"grupos": [{"id": g, "rotulo": r_, "componentes": [{"codigo": cd, "descricao": DESCRICAO_COMPONENTE.get(cd)} for cd in cods]}
                                   for g, r_, cods in GRUPOS],

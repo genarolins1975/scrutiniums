@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -64,7 +65,8 @@
    "202509": 57747707.28,
    "202512": 42538802.91,
    "202603": 39614908.57,
-   "202606": 35775292.23
+   "202606": 35775292.23,
+   "202609": 31662564.84
   },
   "patrimonio_liquido": {
    "202406": 53964713.51,
@@ -75,7 +77,8 @@
    "202509": 48243419.84,
    "202512": 16000611.58,
    "202603": 15274066.06,
-   "202606": 15364377.17
+   "202606": 15364377.17,
+   "202609": 13897511.67
   },
   "carteira_credito": {
    "202406": 0.0,
@@ -86,7 +89,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "captacoes": {
    "202406": 17791072.49,
@@ -97,7 +101,8 @@
    "202509": 4930866.3,
    "202512": 8641778.23,
    "202603": 9773786.44,
-   "202606": 7666315.31
+   "202606": 7666315.31,
+   "202609": 6640464.0
   },
   "lucro_liquido": {
    "202406": 12622444.11,
@@ -108,7 +113,8 @@
    "202509": -521519.52,
    "202512": -1578894.45,
    "202603": -1280428.51,
-   "202606": -2190117.4
+   "202606": -2190117.4,
+   "202609": -1466865.5
   },
   "indice_basileia": {
    "202503": 123.432377789586,
@@ -116,7 +122,8 @@
    "202509": 153.817212864728,
    "202512": 78.19267878302941,
    "202603": 81.7587365691543,
-   "202606": 82.30952536970631
+   "202606": 82.30952536970631,
+   "202609": 84.0738628247267
   },
   "patrimonio_referencia": {
    "202503": 50577446.25,
@@ -124,7 +131,8 @@
    "202509": 47887845.54,
    "202512": 15704299.67,
    "202603": 15037016.54,
-   "202606": 15008802.91
+   "202606": 15008802.91,
+   "202609": 13660462.19
   },
   "rwa": {
    "202503": 14406000.89,
@@ -132,7 +140,8 @@
    "202509": 17587025.72,
    "202512": 15477993.07,
    "202603": 12868843.86,
-   "202606": 11624162.46
+   "202606": 11624162.46,
+   "202609": 8837047.53
   },
   "roe_periodo": {
    "202406": 23.39018089600528,
@@ -143,7 +152,8 @@
    "202509": -1.0810168966661713,
    "202512": -9.86771313150019,
    "202603": -8.383023256349594,
-   "202606": -14.254514685283528
+   "202606": -14.254514685283528,
+   "202609": -10.554878706570642
   },
   "cart_ativo_pct": {
    "202406": 0.0,
@@ -154,60 +164,61 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   }
  },
- "gerado_em": "2026-11-09T21:38:28+00:00",
+ "gerado_em": "2026-12-15T06:57:03+00:00",
  "semelhantes": {
   "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
   "lista": [
    {
-    "cod": "46743997",
-    "nome": "TTSCD SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "cod": "48718183",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS FUNCIONÁRIOS DA ERICSSON - COOPERICSSON",
     "sr": "S5",
-    "ativo_brl": 36311916.01
+    "ativo_brl": 31613842.35
    },
    {
-    "cod": "35340796",
-    "nome": "INCO SOCIEDADE DE EMPRÉSTIMO ENTRE PESSOAS S.A.",
+    "cod": "04831810",
+    "nome": "CRESERV CREDISIS - COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES PÚBLICOS DE PINHÃO",
     "sr": "S5",
-    "ativo_brl": 35145857.2
+    "ativo_brl": 31572178.75
    },
    {
-    "cod": "02285107",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES DA UNIVERSIDADE ESTADUAL DE CAMPINAS - COOPERUNICAMP",
-    "sr": "S5",
-    "ativo_brl": 36671262.51
+    "cod": "20110153",
+    "nome": "PAGHIPER INSTITUIÇAO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 31466475.1
    },
    {
-    "cod": "18140913",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DA CBMM LTDA.",
-    "sr": "S5",
-    "ativo_brl": 36688405.07
+    "cod": "52076716",
+    "nome": "AWX BRASIL  INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 31426191.79
    },
    {
-    "cod": "04414354",
-    "nome": "COOPERATIVA DE CRÉDITO MÚTUO DO ABC - COOPER 7",
+    "cod": "57487987",
+    "nome": "VIVO PAY SOCIEDADE DE CRÉDITO DIRETO S.A.",
     "sr": "S5",
-    "ativo_brl": 36984503.19
+    "ativo_brl": 31112827.34
    },
    {
-    "cod": "73092827",
-    "nome": "COOPERATIVA DE CRÉDITO MÚTUO DOS SERVIDORES DO MINISTERIO DA EDUCAÇÃO EM SÃO PAULO - COOPEMESP",
+    "cod": "44746352",
+    "nome": "COOPERATIVA DE CRÉDITO DOS FORNECEDORES DE CANA DE BARRA BONITA E REGIÃO",
     "sr": "S5",
-    "ativo_brl": 34510950.02
+    "ativo_brl": 32251486.96
    },
    {
-    "cod": "88325113",
-    "nome": "COOPERATIVA    DE    ECONOMIA    E    CRÉDITO   MÚTUO  MINUANO",
-    "sr": "S5",
-    "ativo_brl": 37114167.19
+    "cod": "44663846",
+    "nome": "FEATBANK INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 30981568.66
    },
    {
-    "cod": "53263331",
-    "nome": "COBANSA COMPANHIA HIPOTECARIA",
-    "sr": "S5",
-    "ativo_brl": 37440604.71
+    "cod": "27842177",
+    "nome": "BPY CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+    "sr": "S4",
+    "ativo_brl": 30977417.74
    }
   ]
  }

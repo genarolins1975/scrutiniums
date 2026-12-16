@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-09T21:38:39+00:00",
+ "gerado_em": "2026-12-15T06:57:15+00:00",
  "fonte": "BCB IF.data — carteiras por modalidade (relatórios 123/128), conglomerados prudenciais e instituições individuais",
  "frequencia": "trimestral",
  "anomes_list": [
@@ -48,9 +48,10 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
- "data_base": "202606",
+ "data_base": "202609",
  "consolidacao_nota": "Valores por conglomerado prudencial (códigos C…) e instituições individuais; a soma do mercado usa o universo IF.data.",
  "npl_nota": "A matriz traz DOIS conceitos distintos, sempre rotulados: (1) atraso ≥15d NO PRODUTO (vencido ≥15d ÷ carteira da modalidade, IF.data rel. 123/128 — específico do produto); (2) inadimplência >90d TOTAL da instituição (Res. 4.966 — não específica do produto).",
  "pct_carteira_conceito": "modalidades_123_128",
@@ -59,27 +60,27 @@
   "disponivel": true,
   "modelo": "est(i,p) = phi_i × beta × m_p × atraso15(i,p) — piso 0, teto de sanidade 100",
   "sem_intercepto": "MQO pela origem, de propósito: um intercepto de nível dominava os produtos de atraso baixo e o teto virava a estimativa. Migração: atraso zero ⇒ estimado zero.",
-  "beta": 1.121,
-  "r2_nao_centrado": 0.81,
-  "ep_beta": 0.0176,
-  "n_ifs": 958,
+  "beta": 1.064,
+  "r2_nao_centrado": 0.747,
+  "ep_beta": 0.0179,
+  "n_ifs": 1196,
   "m_produtos": {
-   "capital-de-giro-pj": 1.03,
+   "capital-de-giro-pj": 1.0,
    "cartao-de-credito-pf": 0.76,
-   "comercio-exterior-pj": 0.4,
-   "consignado-pf": 1.47,
-   "credito-pessoal-pf": 0.92,
-   "recebiveis-pj": 0.46,
-   "veiculos-pf": 1.18
+   "comercio-exterior-pj": 0.56,
+   "consignado-pf": 1.46,
+   "credito-pessoal-pf": 0.93,
+   "recebiveis-pj": 0.36,
+   "veiculos-pf": 1.17
   },
-  "phi_winsorizados": 38,
+  "phi_winsorizados": 61,
   "phi_limites": [
    0.25,
    4.0
   ],
-  "estimativas": 6024,
-  "estimativas_baixa_cobertura": 19,
-  "estimativas_teto_sanidade": 63,
+  "estimativas": 6953,
+  "estimativas_baixa_cobertura": 61,
+  "estimativas_teto_sanidade": 83,
   "reconciliacao": "a média ponderada por carteira das estimativas de cada IF reproduz o >90d TOTAL observado da instituição — exata, exceto onde o phi foi winsorizado (contado)",
   "conceito_atraso": "o \"vencido >=15d\" dos rel. 123/128 comporta-se empiricamente como banda curta (consignado do BB: 0,45% vs banda 15-90 do SCR 0,42%) — por isso a estimativa de >90d PODE exceder o atraso do produto: é a migração acumulada no estoque, não uma fração do atraso corrente.",
   "hipoteses": "(1) dentro da IF, a migração relativa entre produtos segue o perfil do sistema (SCR); (2) o perfil do SCR (arrastada ÷ banda 15-90) vale como razão ENTRE produtos, nunca como nível; (3) produtos sem par no SCR recebem perfil neutro 1,0, sinalizado por linha.",
@@ -94,13 +95,13 @@
    "definicao": "Carteira ativa total de cartão de crédito de pessoas físicas (todas as submodalidades).",
    "nota_taxonomia": "O corte integrado do IF.data não separa rotativo, parcelado e compras à vista — o SGS separa apenas no agregado do sistema.",
    "modalidade_original": "cartao_de_credito",
-   "data_base": "202606",
-   "mercado_total_brl": 757040778678.59,
-   "n_instituicoes": 229,
-   "share_segmento_pct": 15.59,
-   "crescimento_4t_pct": 17.03,
-   "crescimento_4t_n_pareado": 213,
-   "crescimento_1t_pct": 1.06,
+   "data_base": "202609",
+   "mercado_total_brl": 1195565546836.79,
+   "n_instituicoes": 300,
+   "share_segmento_pct": 15.37,
+   "crescimento_4t_pct": 15.38,
+   "crescimento_4t_n_pareado": 214,
+   "crescimento_1t_pct": 1.6,
    "serie": [
     {
      "anomes": "202503",
@@ -114,8 +115,8 @@
     },
     {
      "anomes": "202509",
-     "total_brl": 667143454407.81,
-     "n_inst": 227
+     "total_brl": 673603139742.46,
+     "n_inst": 228
     },
     {
      "anomes": "202512",
@@ -131,14 +132,19 @@
      "anomes": "202606",
      "total_brl": 757040778678.59,
      "n_inst": 229
+    },
+    {
+     "anomes": "202609",
+     "total_brl": 1195565546836.79,
+     "n_inst": 300
     }
    ],
    "atraso15": {
-    "agg_pct": 12.57,
-    "n": 229,
-    "mediana_pct": 7.4,
-    "p25_pct": 4.04,
-    "p75_pct": 12.95,
+    "agg_pct": 12.94,
+    "n": 300,
+    "mediana_pct": 8.05,
+    "p25_pct": 4.38,
+    "p75_pct": 16.27,
     "serie": [
      {
       "anomes": "202503",
@@ -153,7 +159,7 @@
      {
       "anomes": "202509",
       "agg_pct": 11.27,
-      "n": 227
+      "n": 228
      },
      {
       "anomes": "202512",
@@ -169,25 +175,30 @@
       "anomes": "202606",
       "agg_pct": 12.57,
       "n": 229
+     },
+     {
+      "anomes": "202609",
+      "agg_pct": 12.94,
+      "n": 300
      }
     ],
     "fonte": "BCB IF.data — subcoluna 'Vencido a Partir de 15 Dias' dos relatórios 123 (PF) / 128 (PJ), por modalidade × instituição",
     "nota": "Carteira da modalidade com parcelas vencidas há 15 dias ou mais ÷ carteira total da modalidade. Conceito de ATRASO (arrears) — NÃO é a inadimplência >90d (Res. 4.966), que a fonte pública não cruza com modalidade. Zero é zero real quando a modalidade é reportada."
    },
    "concentracao": {
-    "top1_pct": 20.0,
-    "top5_pct": 63.7,
-    "top10_pct": 79.0,
-    "hhi": 974,
-    "n_inst": 229,
+    "top1_pct": 12.9,
+    "top5_pct": 46.5,
+    "top10_pct": 69.1,
+    "hhi": 604,
+    "n_inst": 300,
     "nota": "shares sobre o universo IF.data do produto (todas as instituições reportantes)."
    },
-   "sintese": "Cartão de crédito: carteira cresceu 17.0% em 4 trimestres (amostra pareada, n=213); representa 15.6% da carteira PF no universo IF.data; atraso ≥15d agregado de 12.6% da carteira (n=229); top-5 concentra 64% (HHI 974).",
+   "sintese": "Cartão de crédito: carteira cresceu 15.4% em 4 trimestres (amostra pareada, n=214); representa 15.4% da carteira PF no universo IF.data; atraso ≥15d agregado de 12.9% da carteira (n=300); top-5 concentra 46% (HHI 604).",
    "sintese_regras": "crescimento = Δ da soma em amostra pareada 4T; participação = produto ÷ total do segmento (mesmo universo/data); concentração sobre reportantes do produto.",
    "lider": {
     "cod": "C0010069",
     "nome": "ITAU",
-    "share_pct": 19.99
+    "share_pct": 12.9
    },
    "taxas_disponiveis": true
   },
@@ -199,13 +210,13 @@
    "definicao": "Empréstimos com consignação em folha de pagamento a pessoas físicas.",
    "nota_taxonomia": "",
    "modalidade_original": "emprestimo_com_consignacao_em_folha",
-   "data_base": "202606",
-   "mercado_total_brl": 810068988487.64,
-   "n_instituicoes": 775,
-   "share_segmento_pct": 16.68,
-   "crescimento_4t_pct": 11.04,
-   "crescimento_4t_n_pareado": 736,
-   "crescimento_1t_pct": 1.16,
+   "data_base": "202609",
+   "mercado_total_brl": 1264652151381.49,
+   "n_instituicoes": 883,
+   "share_segmento_pct": 16.26,
+   "crescimento_4t_pct": 11.75,
+   "crescimento_4t_n_pareado": 750,
+   "crescimento_1t_pct": 2.55,
    "serie": [
     {
      "anomes": "202503",
@@ -219,13 +230,13 @@
     },
     {
      "anomes": "202509",
-     "total_brl": 736332313332.92,
-     "n_inst": 794
+     "total_brl": 736342233034.27,
+     "n_inst": 795
     },
     {
      "anomes": "202512",
-     "total_brl": 765730340308.66,
-     "n_inst": 787
+     "total_brl": 769180470705.91,
+     "n_inst": 788
     },
     {
      "anomes": "202603",
@@ -236,14 +247,19 @@
      "anomes": "202606",
      "total_brl": 810068988487.64,
      "n_inst": 775
+    },
+    {
+     "anomes": "202609",
+     "total_brl": 1264652151381.49,
+     "n_inst": 883
     }
    ],
    "atraso15": {
-    "agg_pct": 1.37,
-    "n": 775,
-    "mediana_pct": 0.71,
-    "p25_pct": 0.24,
-    "p75_pct": 1.62,
+    "agg_pct": 1.71,
+    "n": 883,
+    "mediana_pct": 0.82,
+    "p25_pct": 0.28,
+    "p75_pct": 2.12,
     "serie": [
      {
       "anomes": "202503",
@@ -258,12 +274,12 @@
      {
       "anomes": "202509",
       "agg_pct": 0.9,
-      "n": 794
+      "n": 795
      },
      {
       "anomes": "202512",
       "agg_pct": 1.0,
-      "n": 787
+      "n": 788
      },
      {
       "anomes": "202603",
@@ -274,25 +290,30 @@
       "anomes": "202606",
       "agg_pct": 1.37,
       "n": 775
+     },
+     {
+      "anomes": "202609",
+      "agg_pct": 1.71,
+      "n": 883
      }
     ],
     "fonte": "BCB IF.data — subcoluna 'Vencido a Partir de 15 Dias' dos relatórios 123 (PF) / 128 (PJ), por modalidade × instituição",
     "nota": "Carteira da modalidade com parcelas vencidas há 15 dias ou mais ÷ carteira total da modalidade. Conceito de ATRASO (arrears) — NÃO é a inadimplência >90d (Res. 4.966), que a fonte pública não cruza com modalidade. Zero é zero real quando a modalidade é reportada."
    },
    "concentracao": {
-    "top1_pct": 19.0,
-    "top5_pct": 63.5,
-    "top10_pct": 79.4,
-    "hhi": 966,
-    "n_inst": 775,
+    "top1_pct": 12.3,
+    "top5_pct": 47.9,
+    "top10_pct": 70.3,
+    "hhi": 609,
+    "n_inst": 883,
     "nota": "shares sobre o universo IF.data do produto (todas as instituições reportantes)."
    },
-   "sintese": "Crédito consignado: carteira cresceu 11.0% em 4 trimestres (amostra pareada, n=736); representa 16.7% da carteira PF no universo IF.data; atraso ≥15d agregado de 1.4% da carteira (n=775); top-5 concentra 64% (HHI 966).",
+   "sintese": "Crédito consignado: carteira cresceu 11.8% em 4 trimestres (amostra pareada, n=750); representa 16.3% da carteira PF no universo IF.data; atraso ≥15d agregado de 1.7% da carteira (n=883); top-5 concentra 48% (HHI 609).",
    "sintese_regras": "crescimento = Δ da soma em amostra pareada 4T; participação = produto ÷ total do segmento (mesmo universo/data); concentração sobre reportantes do produto.",
    "lider": {
     "cod": "C0049906",
     "nome": "BB",
-    "share_pct": 18.99
+    "share_pct": 12.29
    },
    "taxas_disponiveis": true
   },
@@ -304,13 +325,13 @@
    "definicao": "Empréstimos sem consignação em folha a pessoas físicas.",
    "nota_taxonomia": "",
    "modalidade_original": "emprestimo_sem_consignacao_em_folha",
-   "data_base": "202606",
-   "mercado_total_brl": 403370226062.42,
-   "n_instituicoes": 882,
-   "share_segmento_pct": 8.3,
-   "crescimento_4t_pct": 7.95,
-   "crescimento_4t_n_pareado": 845,
-   "crescimento_1t_pct": -1.38,
+   "data_base": "202609",
+   "mercado_total_brl": 604995928814.09,
+   "n_instituicoes": 1041,
+   "share_segmento_pct": 7.78,
+   "crescimento_4t_pct": 6.56,
+   "crescimento_4t_n_pareado": 853,
+   "crescimento_1t_pct": 1.71,
    "serie": [
     {
      "anomes": "202503",
@@ -324,13 +345,13 @@
     },
     {
      "anomes": "202509",
-     "total_brl": 384658146291.52,
-     "n_inst": 901
+     "total_brl": 385132872947.58,
+     "n_inst": 902
     },
     {
      "anomes": "202512",
-     "total_brl": 397259603686.2,
-     "n_inst": 893
+     "total_brl": 398020673899.66,
+     "n_inst": 894
     },
     {
      "anomes": "202603",
@@ -339,16 +360,21 @@
     },
     {
      "anomes": "202606",
-     "total_brl": 403370226062.42,
-     "n_inst": 882
+     "total_brl": 403374214867.34,
+     "n_inst": 883
+    },
+    {
+     "anomes": "202609",
+     "total_brl": 604995928814.09,
+     "n_inst": 1041
     }
    ],
    "atraso15": {
-    "agg_pct": 6.38,
-    "n": 882,
-    "mediana_pct": 3.68,
-    "p25_pct": 1.81,
-    "p75_pct": 7.78,
+    "agg_pct": 7.58,
+    "n": 1041,
+    "mediana_pct": 3.95,
+    "p25_pct": 1.91,
+    "p75_pct": 10.19,
     "serie": [
      {
       "anomes": "202503",
@@ -363,12 +389,12 @@
      {
       "anomes": "202509",
       "agg_pct": 5.77,
-      "n": 901
+      "n": 902
      },
      {
       "anomes": "202512",
       "agg_pct": 5.9,
-      "n": 893
+      "n": 894
      },
      {
       "anomes": "202603",
@@ -378,26 +404,31 @@
      {
       "anomes": "202606",
       "agg_pct": 6.38,
-      "n": 882
+      "n": 883
+     },
+     {
+      "anomes": "202609",
+      "agg_pct": 7.58,
+      "n": 1041
      }
     ],
     "fonte": "BCB IF.data — subcoluna 'Vencido a Partir de 15 Dias' dos relatórios 123 (PF) / 128 (PJ), por modalidade × instituição",
     "nota": "Carteira da modalidade com parcelas vencidas há 15 dias ou mais ÷ carteira total da modalidade. Conceito de ATRASO (arrears) — NÃO é a inadimplência >90d (Res. 4.966), que a fonte pública não cruza com modalidade. Zero é zero real quando a modalidade é reportada."
    },
    "concentracao": {
-    "top1_pct": 14.9,
-    "top5_pct": 52.1,
-    "top10_pct": 65.0,
-    "hhi": 684,
-    "n_inst": 882,
+    "top1_pct": 10.7,
+    "top5_pct": 46.5,
+    "top10_pct": 61.6,
+    "hhi": 517,
+    "n_inst": 1041,
     "nota": "shares sobre o universo IF.data do produto (todas as instituições reportantes)."
    },
-   "sintese": "Crédito pessoal não consignado: carteira cresceu 7.9% em 4 trimestres (amostra pareada, n=845); representa 8.3% da carteira PF no universo IF.data; atraso ≥15d agregado de 6.4% da carteira (n=882); top-5 concentra 52% (HHI 684).",
+   "sintese": "Crédito pessoal não consignado: carteira cresceu 6.6% em 4 trimestres (amostra pareada, n=853); representa 7.8% da carteira PF no universo IF.data; atraso ≥15d agregado de 7.6% da carteira (n=1041); top-5 concentra 46% (HHI 517).",
    "sintese_regras": "crescimento = Δ da soma em amostra pareada 4T; participação = produto ÷ total do segmento (mesmo universo/data); concentração sobre reportantes do produto.",
    "lider": {
-    "cod": "C0052058",
-    "nome": "NUBANK",
-    "share_pct": 14.94
+    "cod": "C0084693",
+    "nome": "NU PAGAMENTOS - PRUDENCIAL",
+    "share_pct": 10.71
    },
    "taxas_disponiveis": true
   },
@@ -409,13 +440,13 @@
    "definicao": "Financiamentos de veículos a pessoas físicas (garantia do próprio bem).",
    "nota_taxonomia": "",
    "modalidade_original": "veiculos",
-   "data_base": "202606",
-   "mercado_total_brl": 426345974185.24,
-   "n_instituicoes": 592,
-   "share_segmento_pct": 8.78,
-   "crescimento_4t_pct": 12.15,
-   "crescimento_4t_n_pareado": 577,
-   "crescimento_1t_pct": -1.12,
+   "data_base": "202609",
+   "mercado_total_brl": 695350436017.27,
+   "n_instituicoes": 647,
+   "share_segmento_pct": 8.94,
+   "crescimento_4t_pct": 10.29,
+   "crescimento_4t_n_pareado": 578,
+   "crescimento_1t_pct": 2.43,
    "serie": [
     {
      "anomes": "202503",
@@ -446,14 +477,19 @@
      "anomes": "202606",
      "total_brl": 426345974185.24,
      "n_inst": 592
+    },
+    {
+     "anomes": "202609",
+     "total_brl": 695350436017.27,
+     "n_inst": 647
     }
    ],
    "atraso15": {
-    "agg_pct": 2.8,
-    "n": 592,
-    "mediana_pct": 1.24,
+    "agg_pct": 3.2,
+    "n": 647,
+    "mediana_pct": 1.19,
     "p25_pct": 0.51,
-    "p75_pct": 2.47,
+    "p75_pct": 2.49,
     "serie": [
      {
       "anomes": "202503",
@@ -484,25 +520,30 @@
       "anomes": "202606",
       "agg_pct": 2.8,
       "n": 592
+     },
+     {
+      "anomes": "202609",
+      "agg_pct": 3.2,
+      "n": 647
      }
     ],
     "fonte": "BCB IF.data — subcoluna 'Vencido a Partir de 15 Dias' dos relatórios 123 (PF) / 128 (PJ), por modalidade × instituição",
     "nota": "Carteira da modalidade com parcelas vencidas há 15 dias ou mais ÷ carteira total da modalidade. Conceito de ATRASO (arrears) — NÃO é a inadimplência >90d (Res. 4.966), que a fonte pública não cruza com modalidade. Zero é zero real quando a modalidade é reportada."
    },
    "concentracao": {
-    "top1_pct": 19.7,
-    "top5_pct": 60.0,
-    "top10_pct": 85.1,
-    "hhi": 970,
-    "n_inst": 592,
+    "top1_pct": 11.5,
+    "top5_pct": 45.9,
+    "top10_pct": 69.7,
+    "hhi": 613,
+    "n_inst": 647,
     "nota": "shares sobre o universo IF.data do produto (todas as instituições reportantes)."
    },
-   "sintese": "Financiamento de veículos: carteira cresceu 12.1% em 4 trimestres (amostra pareada, n=577); representa 8.8% da carteira PF no universo IF.data; atraso ≥15d agregado de 2.8% da carteira (n=592); top-5 concentra 60% (HHI 970).",
+   "sintese": "Financiamento de veículos: carteira cresceu 10.3% em 4 trimestres (amostra pareada, n=578); representa 8.9% da carteira PF no universo IF.data; atraso ≥15d agregado de 3.2% da carteira (n=647); top-5 concentra 46% (HHI 613).",
    "sintese_regras": "crescimento = Δ da soma em amostra pareada 4T; participação = produto ÷ total do segmento (mesmo universo/data); concentração sobre reportantes do produto.",
    "lider": {
-    "cod": "C0030379",
-    "nome": "SANTANDER",
-    "share_pct": 19.67
+    "cod": "10977742",
+    "nome": "SANTANDER BRASIL ASSET MANAGEMENT DISTRIBUIDORA DE TITULOS E VALORES MOBILIÁRIOS S.A.",
+    "share_pct": 11.52
    },
    "taxas_disponiveis": true
   },
@@ -514,13 +555,13 @@
    "definicao": "Financiamentos habitacionais a pessoas físicas (majoritariamente recursos direcionados SFH/SFI).",
    "nota_taxonomia": "",
    "modalidade_original": "habitacao",
-   "data_base": "202606",
-   "mercado_total_brl": 1414184458720.55,
-   "n_instituicoes": 126,
-   "share_segmento_pct": 29.11,
-   "crescimento_4t_pct": 13.05,
+   "data_base": "202609",
+   "mercado_total_brl": 2673349652461.1,
+   "n_instituicoes": 154,
+   "share_segmento_pct": 34.38,
+   "crescimento_4t_pct": 13.92,
    "crescimento_4t_n_pareado": 113,
-   "crescimento_1t_pct": 3.39,
+   "crescimento_1t_pct": 3.4,
    "serie": [
     {
      "anomes": "202503",
@@ -549,16 +590,21 @@
     },
     {
      "anomes": "202606",
-     "total_brl": 1414184458720.55,
-     "n_inst": 126
+     "total_brl": 1414184660554.35,
+     "n_inst": 127
+    },
+    {
+     "anomes": "202609",
+     "total_brl": 2673349652461.1,
+     "n_inst": 154
     }
    ],
    "atraso15": {
-    "agg_pct": 0.44,
-    "n": 126,
-    "mediana_pct": 0.12,
+    "agg_pct": 0.54,
+    "n": 154,
+    "mediana_pct": 0.14,
     "p25_pct": 0.0,
-    "p75_pct": 0.42,
+    "p75_pct": 0.52,
     "serie": [
      {
       "anomes": "202503",
@@ -588,26 +634,31 @@
      {
       "anomes": "202606",
       "agg_pct": 0.44,
-      "n": 126
+      "n": 127
+     },
+     {
+      "anomes": "202609",
+      "agg_pct": 0.54,
+      "n": 154
      }
     ],
     "fonte": "BCB IF.data — subcoluna 'Vencido a Partir de 15 Dias' dos relatórios 123 (PF) / 128 (PJ), por modalidade × instituição",
     "nota": "Carteira da modalidade com parcelas vencidas há 15 dias ou mais ÷ carteira total da modalidade. Conceito de ATRASO (arrears) — NÃO é a inadimplência >90d (Res. 4.966), que a fonte pública não cruza com modalidade. Zero é zero real quando a modalidade é reportada."
    },
    "concentracao": {
-    "top1_pct": 69.2,
-    "top5_pct": 96.0,
-    "top10_pct": 99.0,
-    "hhi": 5008,
-    "n_inst": 126,
+    "top1_pct": 38.0,
+    "top5_pct": 90.4,
+    "top10_pct": 98.2,
+    "hhi": 2975,
+    "n_inst": 154,
     "nota": "shares sobre o universo IF.data do produto (todas as instituições reportantes)."
    },
-   "sintese": "Crédito imobiliário (habitação): carteira cresceu 13.0% em 4 trimestres (amostra pareada, n=113); representa 29.1% da carteira PF no universo IF.data; atraso ≥15d agregado de 0.4% da carteira (n=126); top-5 concentra 96% (HHI 5008).",
+   "sintese": "Crédito imobiliário (habitação): carteira cresceu 13.9% em 4 trimestres (amostra pareada, n=113); representa 34.4% da carteira PF no universo IF.data; atraso ≥15d agregado de 0.5% da carteira (n=154); top-5 concentra 90% (HHI 2975).",
    "sintese_regras": "crescimento = Δ da soma em amostra pareada 4T; participação = produto ÷ total do segmento (mesmo universo/data); concentração sobre reportantes do produto.",
    "lider": {
-    "cod": "C0051626",
-    "nome": "CAIXA ECONÔMICA FEDERAL",
-    "share_pct": 69.24
+    "cod": "05349595",
+    "nome": "CAIXA CONSÓRCIOS S.A ADMINISTRADORA DE CONSÓRCIOS",
+    "share_pct": 37.98
    },
    "taxas_disponiveis": false
   },
@@ -619,13 +670,13 @@
    "definicao": "Crédito rural e agroindustrial a pessoas físicas.",
    "nota_taxonomia": "",
    "modalidade_original": "rural_e_agroindustrial",
-   "data_base": "202606",
-   "mercado_total_brl": 687139931914.26,
-   "n_instituicoes": 425,
-   "share_segmento_pct": 14.15,
-   "crescimento_4t_pct": 5.45,
+   "data_base": "202609",
+   "mercado_total_brl": 851705510038.76,
+   "n_instituicoes": 454,
+   "share_segmento_pct": 10.95,
+   "crescimento_4t_pct": 2.9,
    "crescimento_4t_n_pareado": 415,
-   "crescimento_1t_pct": -2.02,
+   "crescimento_1t_pct": -1.09,
    "serie": [
     {
      "anomes": "202503",
@@ -656,14 +707,19 @@
      "anomes": "202606",
      "total_brl": 687139931914.26,
      "n_inst": 425
+    },
+    {
+     "anomes": "202609",
+     "total_brl": 851705510038.76,
+     "n_inst": 454
     }
    ],
    "atraso15": {
-    "agg_pct": 5.63,
-    "n": 425,
-    "mediana_pct": 1.3,
+    "agg_pct": 6.37,
+    "n": 454,
+    "mediana_pct": 1.31,
     "p25_pct": 0.36,
-    "p75_pct": 3.09,
+    "p75_pct": 3.21,
     "serie": [
      {
       "anomes": "202503",
@@ -694,25 +750,30 @@
       "anomes": "202606",
       "agg_pct": 5.63,
       "n": 425
+     },
+     {
+      "anomes": "202609",
+      "agg_pct": 6.37,
+      "n": 454
      }
     ],
     "fonte": "BCB IF.data — subcoluna 'Vencido a Partir de 15 Dias' dos relatórios 123 (PF) / 128 (PJ), por modalidade × instituição",
     "nota": "Carteira da modalidade com parcelas vencidas há 15 dias ou mais ÷ carteira total da modalidade. Conceito de ATRASO (arrears) — NÃO é a inadimplência >90d (Res. 4.966), que a fonte pública não cruza com modalidade. Zero é zero real quando a modalidade é reportada."
    },
    "concentracao": {
-    "top1_pct": 53.4,
-    "top5_pct": 73.1,
-    "top10_pct": 80.8,
-    "hhi": 2970,
-    "n_inst": 425,
+    "top1_pct": 41.4,
+    "top5_pct": 59.9,
+    "top10_pct": 74.1,
+    "hhi": 1858,
+    "n_inst": 454,
     "nota": "shares sobre o universo IF.data do produto (todas as instituições reportantes)."
    },
-   "sintese": "Crédito rural PF: carteira cresceu 5.5% em 4 trimestres (amostra pareada, n=415); representa 14.1% da carteira PF no universo IF.data; atraso ≥15d agregado de 5.6% da carteira (n=425); top-5 concentra 73% (HHI 2970).",
+   "sintese": "Crédito rural PF: carteira cresceu 2.9% em 4 trimestres (amostra pareada, n=415); representa 11.0% da carteira PF no universo IF.data; atraso ≥15d agregado de 6.4% da carteira (n=454); top-5 concentra 60% (HHI 1858).",
    "sintese_regras": "crescimento = Δ da soma em amostra pareada 4T; participação = produto ÷ total do segmento (mesmo universo/data); concentração sobre reportantes do produto.",
    "lider": {
     "cod": "C0049906",
     "nome": "BB",
-    "share_pct": 53.39
+    "share_pct": 41.4
    },
    "taxas_disponiveis": false
   },
@@ -724,13 +785,13 @@
    "definicao": "Operações de capital de giro para pessoas jurídicas.",
    "nota_taxonomia": "",
    "modalidade_original": "capital_de_giro",
-   "data_base": "202606",
-   "mercado_total_brl": 785106715334.26,
-   "n_instituicoes": 746,
-   "share_segmento_pct": 23.91,
-   "crescimento_4t_pct": 10.47,
-   "crescimento_4t_n_pareado": 719,
-   "crescimento_1t_pct": 2.23,
+   "data_base": "202609",
+   "mercado_total_brl": 1125008282881.3699,
+   "n_instituicoes": 909,
+   "share_segmento_pct": 21.93,
+   "crescimento_4t_pct": 5.69,
+   "crescimento_4t_n_pareado": 722,
+   "crescimento_1t_pct": -1.81,
    "serie": [
     {
      "anomes": "202503",
@@ -744,13 +805,13 @@
     },
     {
      "anomes": "202509",
-     "total_brl": 727577394107.2,
-     "n_inst": 766
+     "total_brl": 727848980493.23,
+     "n_inst": 767
     },
     {
      "anomes": "202512",
-     "total_brl": 761713910032.42,
-     "n_inst": 765
+     "total_brl": 761981691675.9,
+     "n_inst": 766
     },
     {
      "anomes": "202603",
@@ -759,16 +820,21 @@
     },
     {
      "anomes": "202606",
-     "total_brl": 785106715334.26,
-     "n_inst": 746
+     "total_brl": 785502900661.23,
+     "n_inst": 747
+    },
+    {
+     "anomes": "202609",
+     "total_brl": 1125008282881.3699,
+     "n_inst": 909
     }
    ],
    "atraso15": {
-    "agg_pct": 2.4,
-    "n": 746,
-    "mediana_pct": 1.79,
-    "p25_pct": 0.84,
-    "p75_pct": 3.6,
+    "agg_pct": 3.05,
+    "n": 909,
+    "mediana_pct": 1.94,
+    "p25_pct": 0.87,
+    "p75_pct": 4.68,
     "serie": [
      {
       "anomes": "202503",
@@ -783,12 +849,12 @@
      {
       "anomes": "202509",
       "agg_pct": 1.98,
-      "n": 766
+      "n": 767
      },
      {
       "anomes": "202512",
       "agg_pct": 1.99,
-      "n": 765
+      "n": 766
      },
      {
       "anomes": "202603",
@@ -797,27 +863,32 @@
      },
      {
       "anomes": "202606",
-      "agg_pct": 2.4,
-      "n": 746
+      "agg_pct": 2.41,
+      "n": 747
+     },
+     {
+      "anomes": "202609",
+      "agg_pct": 3.05,
+      "n": 909
      }
     ],
     "fonte": "BCB IF.data — subcoluna 'Vencido a Partir de 15 Dias' dos relatórios 123 (PF) / 128 (PJ), por modalidade × instituição",
     "nota": "Carteira da modalidade com parcelas vencidas há 15 dias ou mais ÷ carteira total da modalidade. Conceito de ATRASO (arrears) — NÃO é a inadimplência >90d (Res. 4.966), que a fonte pública não cruza com modalidade. Zero é zero real quando a modalidade é reportada."
    },
    "concentracao": {
-    "top1_pct": 15.6,
-    "top5_pct": 57.5,
-    "top10_pct": 70.4,
-    "hhi": 778,
-    "n_inst": 746,
+    "top1_pct": 10.9,
+    "top5_pct": 46.8,
+    "top10_pct": 67.6,
+    "hhi": 568,
+    "n_inst": 909,
     "nota": "shares sobre o universo IF.data do produto (todas as instituições reportantes)."
    },
-   "sintese": "Capital de giro: carteira cresceu 10.5% em 4 trimestres (amostra pareada, n=719); representa 23.9% da carteira PJ no universo IF.data; atraso ≥15d agregado de 2.4% da carteira (n=746); top-5 concentra 58% (HHI 778).",
+   "sintese": "Capital de giro: carteira cresceu 5.7% em 4 trimestres (amostra pareada, n=722); representa 21.9% da carteira PJ no universo IF.data; atraso ≥15d agregado de 3.0% da carteira (n=909); top-5 concentra 47% (HHI 568).",
    "sintese_regras": "crescimento = Δ da soma em amostra pareada 4T; participação = produto ÷ total do segmento (mesmo universo/data); concentração sobre reportantes do produto.",
    "lider": {
-    "cod": "C0010045",
-    "nome": "BRADESCO",
-    "share_pct": 15.6
+    "cod": "C0010069",
+    "nome": "ITAU",
+    "share_pct": 10.9
    },
    "taxas_disponiveis": true
   },
@@ -829,13 +900,13 @@
    "definicao": "Limites rotativos de cheque especial e conta garantida para PJ.",
    "nota_taxonomia": "",
    "modalidade_original": "cheque_especial_e_conta_garantida",
-   "data_base": "202606",
-   "mercado_total_brl": 67193731452.28,
-   "n_instituicoes": 578,
-   "share_segmento_pct": 2.05,
-   "crescimento_4t_pct": 5.35,
-   "crescimento_4t_n_pareado": 575,
-   "crescimento_1t_pct": 2.6,
+   "data_base": "202609",
+   "mercado_total_brl": 89619276579.48,
+   "n_instituicoes": 612,
+   "share_segmento_pct": 1.75,
+   "crescimento_4t_pct": 7.62,
+   "crescimento_4t_n_pareado": 568,
+   "crescimento_1t_pct": -2.02,
    "serie": [
     {
      "anomes": "202503",
@@ -849,8 +920,8 @@
     },
     {
      "anomes": "202509",
-     "total_brl": 61255274974.68,
-     "n_inst": 590
+     "total_brl": 61270776584.6,
+     "n_inst": 591
     },
     {
      "anomes": "202512",
@@ -864,16 +935,21 @@
     },
     {
      "anomes": "202606",
-     "total_brl": 67193731452.28,
-     "n_inst": 578
+     "total_brl": 67254250826.43,
+     "n_inst": 579
+    },
+    {
+     "anomes": "202609",
+     "total_brl": 89619276579.48,
+     "n_inst": 612
     }
    ],
    "atraso15": {
-    "agg_pct": 11.82,
-    "n": 578,
-    "mediana_pct": 10.25,
-    "p25_pct": 4.25,
-    "p75_pct": 20.72,
+    "agg_pct": 13.55,
+    "n": 612,
+    "mediana_pct": 11.1,
+    "p25_pct": 4.09,
+    "p75_pct": 20.37,
     "serie": [
      {
       "anomes": "202503",
@@ -887,8 +963,8 @@
      },
      {
       "anomes": "202509",
-      "agg_pct": 10.2,
-      "n": 590
+      "agg_pct": 10.19,
+      "n": 591
      },
      {
       "anomes": "202512",
@@ -902,27 +978,32 @@
      },
      {
       "anomes": "202606",
-      "agg_pct": 11.82,
-      "n": 578
+      "agg_pct": 11.81,
+      "n": 579
+     },
+     {
+      "anomes": "202609",
+      "agg_pct": 13.55,
+      "n": 612
      }
     ],
     "fonte": "BCB IF.data — subcoluna 'Vencido a Partir de 15 Dias' dos relatórios 123 (PF) / 128 (PJ), por modalidade × instituição",
     "nota": "Carteira da modalidade com parcelas vencidas há 15 dias ou mais ÷ carteira total da modalidade. Conceito de ATRASO (arrears) — NÃO é a inadimplência >90d (Res. 4.966), que a fonte pública não cruza com modalidade. Zero é zero real quando a modalidade é reportada."
    },
    "concentracao": {
-    "top1_pct": 25.9,
-    "top5_pct": 63.0,
-    "top10_pct": 71.0,
-    "hhi": 1083,
-    "n_inst": 578,
+    "top1_pct": 18.5,
+    "top5_pct": 57.1,
+    "top10_pct": 72.6,
+    "hhi": 780,
+    "n_inst": 612,
     "nota": "shares sobre o universo IF.data do produto (todas as instituições reportantes)."
    },
-   "sintese": "Cheque especial e conta garantida: carteira cresceu 5.3% em 4 trimestres (amostra pareada, n=575); representa 2.0% da carteira PJ no universo IF.data; atraso ≥15d agregado de 11.8% da carteira (n=578); top-5 concentra 63% (HHI 1083).",
+   "sintese": "Cheque especial e conta garantida: carteira cresceu 7.6% em 4 trimestres (amostra pareada, n=568); representa 1.7% da carteira PJ no universo IF.data; atraso ≥15d agregado de 13.6% da carteira (n=612); top-5 concentra 57% (HHI 780).",
    "sintese_regras": "crescimento = Δ da soma em amostra pareada 4T; participação = produto ÷ total do segmento (mesmo universo/data); concentração sobre reportantes do produto.",
    "lider": {
     "cod": "C0010069",
     "nome": "ITAU",
-    "share_pct": 25.93
+    "share_pct": 18.54
    },
    "taxas_disponiveis": true
   },
@@ -934,13 +1015,13 @@
    "definicao": "Operações com recebíveis (duplicatas, cartões e afins) para PJ.",
    "nota_taxonomia": "",
    "modalidade_original": "operacoes_com_recebiveis",
-   "data_base": "202606",
-   "mercado_total_brl": 216291273286.87,
-   "n_instituicoes": 607,
-   "share_segmento_pct": 6.59,
-   "crescimento_4t_pct": 7.43,
-   "crescimento_4t_n_pareado": 593,
-   "crescimento_1t_pct": 4.65,
+   "data_base": "202609",
+   "mercado_total_brl": 331178249482.58,
+   "n_instituicoes": 704,
+   "share_segmento_pct": 6.46,
+   "crescimento_4t_pct": 4.12,
+   "crescimento_4t_n_pareado": 596,
+   "crescimento_1t_pct": -1.82,
    "serie": [
     {
      "anomes": "202503",
@@ -969,16 +1050,21 @@
     },
     {
      "anomes": "202606",
-     "total_brl": 216291273286.87,
-     "n_inst": 607
+     "total_brl": 216292851838.41,
+     "n_inst": 608
+    },
+    {
+     "anomes": "202609",
+     "total_brl": 331178249482.58,
+     "n_inst": 704
     }
    ],
    "atraso15": {
-    "agg_pct": 1.25,
-    "n": 607,
-    "mediana_pct": 4.14,
-    "p25_pct": 1.29,
-    "p75_pct": 8.52,
+    "agg_pct": 1.16,
+    "n": 704,
+    "mediana_pct": 3.77,
+    "p25_pct": 0.77,
+    "p75_pct": 9.1,
     "serie": [
      {
       "anomes": "202503",
@@ -1008,26 +1094,31 @@
      {
       "anomes": "202606",
       "agg_pct": 1.25,
-      "n": 607
+      "n": 608
+     },
+     {
+      "anomes": "202609",
+      "agg_pct": 1.16,
+      "n": 704
      }
     ],
     "fonte": "BCB IF.data — subcoluna 'Vencido a Partir de 15 Dias' dos relatórios 123 (PF) / 128 (PJ), por modalidade × instituição",
     "nota": "Carteira da modalidade com parcelas vencidas há 15 dias ou mais ÷ carteira total da modalidade. Conceito de ATRASO (arrears) — NÃO é a inadimplência >90d (Res. 4.966), que a fonte pública não cruza com modalidade. Zero é zero real quando a modalidade é reportada."
    },
    "concentracao": {
-    "top1_pct": 13.8,
-    "top5_pct": 52.7,
-    "top10_pct": 72.6,
-    "hhi": 714,
-    "n_inst": 607,
+    "top1_pct": 8.5,
+    "top5_pct": 40.6,
+    "top10_pct": 62.4,
+    "hhi": 475,
+    "n_inst": 704,
     "nota": "shares sobre o universo IF.data do produto (todas as instituições reportantes)."
    },
-   "sintese": "Antecipação de recebíveis: carteira cresceu 7.4% em 4 trimestres (amostra pareada, n=593); representa 6.6% da carteira PJ no universo IF.data; atraso ≥15d agregado de 1.2% da carteira (n=607); top-5 concentra 53% (HHI 714).",
+   "sintese": "Antecipação de recebíveis: carteira cresceu 4.1% em 4 trimestres (amostra pareada, n=596); representa 6.5% da carteira PJ no universo IF.data; atraso ≥15d agregado de 1.2% da carteira (n=704); top-5 concentra 41% (HHI 475).",
    "sintese_regras": "crescimento = Δ da soma em amostra pareada 4T; participação = produto ÷ total do segmento (mesmo universo/data); concentração sobre reportantes do produto.",
    "lider": {
     "cod": "C0010069",
     "nome": "ITAU",
-    "share_pct": 13.84
+    "share_pct": 8.53
    },
    "taxas_disponiveis": true
   },
@@ -1039,13 +1130,13 @@
    "definicao": "Financiamentos de investimento para PJ (inclui repasses).",
    "nota_taxonomia": "",
    "modalidade_original": "investimento",
-   "data_base": "202606",
-   "mercado_total_brl": 322515120608.97003,
-   "n_instituicoes": 621,
-   "share_segmento_pct": 9.82,
-   "crescimento_4t_pct": 1.59,
-   "crescimento_4t_n_pareado": 599,
-   "crescimento_1t_pct": 0.62,
+   "data_base": "202609",
+   "mercado_total_brl": 465023871354.52,
+   "n_instituicoes": 712,
+   "share_segmento_pct": 9.06,
+   "crescimento_4t_pct": 1.02,
+   "crescimento_4t_n_pareado": 601,
+   "crescimento_1t_pct": -1.06,
    "serie": [
     {
      "anomes": "202503",
@@ -1059,8 +1150,8 @@
     },
     {
      "anomes": "202509",
-     "total_brl": 315270450357.52,
-     "n_inst": 641
+     "total_brl": 315328762979.47,
+     "n_inst": 642
     },
     {
      "anomes": "202512",
@@ -1074,16 +1165,21 @@
     },
     {
      "anomes": "202606",
-     "total_brl": 322515120608.97003,
-     "n_inst": 621
+     "total_brl": 323202614558.3,
+     "n_inst": 622
+    },
+    {
+     "anomes": "202609",
+     "total_brl": 465023871354.52,
+     "n_inst": 712
     }
    ],
    "atraso15": {
-    "agg_pct": 1.36,
-    "n": 621,
-    "mediana_pct": 1.12,
-    "p25_pct": 0.49,
-    "p75_pct": 2.27,
+    "agg_pct": 1.82,
+    "n": 712,
+    "mediana_pct": 1.14,
+    "p25_pct": 0.43,
+    "p75_pct": 2.75,
     "serie": [
      {
       "anomes": "202503",
@@ -1098,7 +1194,7 @@
      {
       "anomes": "202509",
       "agg_pct": 0.98,
-      "n": 641
+      "n": 642
      },
      {
       "anomes": "202512",
@@ -1113,26 +1209,31 @@
      {
       "anomes": "202606",
       "agg_pct": 1.36,
-      "n": 621
+      "n": 622
+     },
+     {
+      "anomes": "202609",
+      "agg_pct": 1.82,
+      "n": 712
      }
     ],
     "fonte": "BCB IF.data — subcoluna 'Vencido a Partir de 15 Dias' dos relatórios 123 (PF) / 128 (PJ), por modalidade × instituição",
     "nota": "Carteira da modalidade com parcelas vencidas há 15 dias ou mais ÷ carteira total da modalidade. Conceito de ATRASO (arrears) — NÃO é a inadimplência >90d (Res. 4.966), que a fonte pública não cruza com modalidade. Zero é zero real quando a modalidade é reportada."
    },
    "concentracao": {
-    "top1_pct": 28.9,
-    "top5_pct": 57.3,
-    "top10_pct": 68.8,
-    "hhi": 1114,
-    "n_inst": 621,
+    "top1_pct": 20.5,
+    "top5_pct": 45.0,
+    "top10_pct": 59.0,
+    "hhi": 652,
+    "n_inst": 712,
     "nota": "shares sobre o universo IF.data do produto (todas as instituições reportantes)."
    },
-   "sintese": "Financiamento de investimentos: carteira cresceu 1.6% em 4 trimestres (amostra pareada, n=599); representa 9.8% da carteira PJ no universo IF.data; atraso ≥15d agregado de 1.4% da carteira (n=621); top-5 concentra 57% (HHI 1114).",
+   "sintese": "Financiamento de investimentos: carteira cresceu 1.0% em 4 trimestres (amostra pareada, n=601); representa 9.1% da carteira PJ no universo IF.data; atraso ≥15d agregado de 1.8% da carteira (n=712); top-5 concentra 45% (HHI 652).",
    "sintese_regras": "crescimento = Δ da soma em amostra pareada 4T; participação = produto ÷ total do segmento (mesmo universo/data); concentração sobre reportantes do produto.",
    "lider": {
     "cod": "C0049906",
     "nome": "BB",
-    "share_pct": 28.89
+    "share_pct": 20.5
    },
    "taxas_disponiveis": false
   },
@@ -1144,13 +1245,13 @@
    "definicao": "Financiamentos à exportação/importação (ACC/ACE e afins).",
    "nota_taxonomia": "",
    "modalidade_original": "comercio_exterior",
-   "data_base": "202606",
-   "mercado_total_brl": 256201537759.79,
-   "n_instituicoes": 90,
-   "share_segmento_pct": 7.8,
-   "crescimento_4t_pct": -2.98,
+   "data_base": "202609",
+   "mercado_total_brl": 375713953046.16,
+   "n_instituicoes": 146,
+   "share_segmento_pct": 7.32,
+   "crescimento_4t_pct": -3.0,
    "crescimento_4t_n_pareado": 60,
-   "crescimento_1t_pct": 0.13,
+   "crescimento_1t_pct": 1.9,
    "serie": [
     {
      "anomes": "202503",
@@ -1181,14 +1282,19 @@
      "anomes": "202606",
      "total_brl": 256201537759.79,
      "n_inst": 90
+    },
+    {
+     "anomes": "202609",
+     "total_brl": 375713953046.16,
+     "n_inst": 146
     }
    ],
    "atraso15": {
-    "agg_pct": 0.67,
-    "n": 90,
+    "agg_pct": 0.73,
+    "n": 146,
     "mediana_pct": 0.0,
     "p25_pct": 0.0,
-    "p75_pct": 0.28,
+    "p75_pct": 0.54,
     "serie": [
      {
       "anomes": "202503",
@@ -1219,25 +1325,30 @@
       "anomes": "202606",
       "agg_pct": 0.67,
       "n": 90
+     },
+     {
+      "anomes": "202609",
+      "agg_pct": 0.73,
+      "n": 146
      }
     ],
     "fonte": "BCB IF.data — subcoluna 'Vencido a Partir de 15 Dias' dos relatórios 123 (PF) / 128 (PJ), por modalidade × instituição",
     "nota": "Carteira da modalidade com parcelas vencidas há 15 dias ou mais ÷ carteira total da modalidade. Conceito de ATRASO (arrears) — NÃO é a inadimplência >90d (Res. 4.966), que a fonte pública não cruza com modalidade. Zero é zero real quando a modalidade é reportada."
    },
    "concentracao": {
-    "top1_pct": 25.4,
-    "top5_pct": 64.5,
-    "top10_pct": 80.2,
-    "hhi": 1167,
-    "n_inst": 90,
+    "top1_pct": 18.2,
+    "top5_pct": 50.1,
+    "top10_pct": 66.1,
+    "hhi": 702,
+    "n_inst": 146,
     "nota": "shares sobre o universo IF.data do produto (todas as instituições reportantes)."
    },
-   "sintese": "Comércio exterior: carteira recuou 3.0% em 4 trimestres (amostra pareada, n=60); representa 7.8% da carteira PJ no universo IF.data; atraso ≥15d agregado de 0.7% da carteira (n=90); top-5 concentra 64% (HHI 1167).",
+   "sintese": "Comércio exterior: carteira recuou 3.0% em 4 trimestres (amostra pareada, n=60); representa 7.3% da carteira PJ no universo IF.data; atraso ≥15d agregado de 0.7% da carteira (n=146); top-5 concentra 50% (HHI 702).",
    "sintese_regras": "crescimento = Δ da soma em amostra pareada 4T; participação = produto ÷ total do segmento (mesmo universo/data); concentração sobre reportantes do produto.",
    "lider": {
     "cod": "C0049906",
     "nome": "BB",
-    "share_pct": 25.43
+    "share_pct": 18.24
    },
    "taxas_disponiveis": true
   },
@@ -1249,13 +1360,13 @@
    "definicao": "Financiamento de infraestrutura, desenvolvimento e projeto.",
    "nota_taxonomia": "",
    "modalidade_original": "financiamento_de_infraestrutura_desenvolvimento_",
-   "data_base": "202606",
-   "mercado_total_brl": 689327220353.85,
-   "n_instituicoes": 205,
-   "share_segmento_pct": 20.99,
-   "crescimento_4t_pct": 10.83,
-   "crescimento_4t_n_pareado": 179,
-   "crescimento_1t_pct": 2.18,
+   "data_base": "202609",
+   "mercado_total_brl": 1298918107242.6602,
+   "n_instituicoes": 266,
+   "share_segmento_pct": 25.32,
+   "crescimento_4t_pct": 9.62,
+   "crescimento_4t_n_pareado": 178,
+   "crescimento_1t_pct": 1.81,
    "serie": [
     {
      "anomes": "202503",
@@ -1286,14 +1397,19 @@
      "anomes": "202606",
      "total_brl": 689327220353.85,
      "n_inst": 205
+    },
+    {
+     "anomes": "202609",
+     "total_brl": 1298918107242.6602,
+     "n_inst": 266
     }
    ],
    "atraso15": {
-    "agg_pct": 0.19,
-    "n": 205,
-    "mediana_pct": 0.71,
+    "agg_pct": 0.21,
+    "n": 266,
+    "mediana_pct": 0.62,
     "p25_pct": 0.01,
-    "p75_pct": 1.95,
+    "p75_pct": 2.39,
     "serie": [
      {
       "anomes": "202503",
@@ -1324,25 +1440,30 @@
       "anomes": "202606",
       "agg_pct": 0.19,
       "n": 205
+     },
+     {
+      "anomes": "202609",
+      "agg_pct": 0.21,
+      "n": 266
      }
     ],
     "fonte": "BCB IF.data — subcoluna 'Vencido a Partir de 15 Dias' dos relatórios 123 (PF) / 128 (PJ), por modalidade × instituição",
     "nota": "Carteira da modalidade com parcelas vencidas há 15 dias ou mais ÷ carteira total da modalidade. Conceito de ATRASO (arrears) — NÃO é a inadimplência >90d (Res. 4.966), que a fonte pública não cruza com modalidade. Zero é zero real quando a modalidade é reportada."
    },
    "concentracao": {
-    "top1_pct": 51.5,
-    "top5_pct": 83.6,
-    "top10_pct": 90.6,
-    "hhi": 3029,
-    "n_inst": 205,
+    "top1_pct": 27.7,
+    "top5_pct": 76.1,
+    "top10_pct": 86.2,
+    "hhi": 1728,
+    "n_inst": 266,
     "nota": "shares sobre o universo IF.data do produto (todas as instituições reportantes)."
    },
-   "sintese": "Infraestrutura e desenvolvimento: carteira cresceu 10.8% em 4 trimestres (amostra pareada, n=179); representa 21.0% da carteira PJ no universo IF.data; atraso ≥15d agregado de 0.2% da carteira (n=205); top-5 concentra 84% (HHI 3029).",
+   "sintese": "Infraestrutura e desenvolvimento: carteira cresceu 9.6% em 4 trimestres (amostra pareada, n=178); representa 25.3% da carteira PJ no universo IF.data; atraso ≥15d agregado de 0.2% da carteira (n=266); top-5 concentra 76% (HHI 1728).",
    "sintese_regras": "crescimento = Δ da soma em amostra pareada 4T; participação = produto ÷ total do segmento (mesmo universo/data); concentração sobre reportantes do produto.",
    "lider": {
-    "cod": "33657248",
-    "nome": "BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO E SOCIAL",
-    "share_pct": 51.49
+    "cod": "C0081847",
+    "nome": "BNDES - PRUDENCIAL",
+    "share_pct": 27.69
    },
    "taxas_disponiveis": false
   },
@@ -1354,13 +1475,13 @@
    "definicao": "Crédito rural e agroindustrial a pessoas jurídicas.",
    "nota_taxonomia": "",
    "modalidade_original": "rural_e_agroindustrial",
-   "data_base": "202606",
-   "mercado_total_brl": 91072422929.96,
-   "n_instituicoes": 305,
-   "share_segmento_pct": 2.77,
-   "crescimento_4t_pct": 17.52,
-   "crescimento_4t_n_pareado": 267,
-   "crescimento_1t_pct": 4.18,
+   "data_base": "202609",
+   "mercado_total_brl": 137482891264.18,
+   "n_instituicoes": 340,
+   "share_segmento_pct": 2.68,
+   "crescimento_4t_pct": 21.3,
+   "crescimento_4t_n_pareado": 271,
+   "crescimento_1t_pct": 1.71,
    "serie": [
     {
      "anomes": "202503",
@@ -1389,13 +1510,18 @@
     },
     {
      "anomes": "202606",
-     "total_brl": 91072422929.96,
-     "n_inst": 305
+     "total_brl": 91092814278.59,
+     "n_inst": 306
+    },
+    {
+     "anomes": "202609",
+     "total_brl": 137482891264.18,
+     "n_inst": 340
     }
    ],
    "atraso15": {
-    "agg_pct": 0.34,
-    "n": 305,
+    "agg_pct": 0.49,
+    "n": 340,
     "mediana_pct": 0.0,
     "p25_pct": 0.0,
     "p75_pct": 0.0,
@@ -1428,26 +1554,31 @@
      {
       "anomes": "202606",
       "agg_pct": 0.34,
-      "n": 305
+      "n": 306
+     },
+     {
+      "anomes": "202609",
+      "agg_pct": 0.49,
+      "n": 340
      }
     ],
     "fonte": "BCB IF.data — subcoluna 'Vencido a Partir de 15 Dias' dos relatórios 123 (PF) / 128 (PJ), por modalidade × instituição",
     "nota": "Carteira da modalidade com parcelas vencidas há 15 dias ou mais ÷ carteira total da modalidade. Conceito de ATRASO (arrears) — NÃO é a inadimplência >90d (Res. 4.966), que a fonte pública não cruza com modalidade. Zero é zero real quando a modalidade é reportada."
    },
    "concentracao": {
-    "top1_pct": 20.6,
-    "top5_pct": 65.7,
-    "top10_pct": 81.6,
-    "hhi": 1034,
-    "n_inst": 305,
+    "top1_pct": 14.2,
+    "top5_pct": 48.9,
+    "top10_pct": 73.0,
+    "hhi": 652,
+    "n_inst": 340,
     "nota": "shares sobre o universo IF.data do produto (todas as instituições reportantes)."
    },
-   "sintese": "Crédito rural PJ: carteira cresceu 17.5% em 4 trimestres (amostra pareada, n=267); representa 2.8% da carteira PJ no universo IF.data; atraso ≥15d agregado de 0.3% da carteira (n=305); top-5 concentra 66% (HHI 1034).",
+   "sintese": "Crédito rural PJ: carteira cresceu 21.3% em 4 trimestres (amostra pareada, n=271); representa 2.7% da carteira PJ no universo IF.data; atraso ≥15d agregado de 0.5% da carteira (n=340); top-5 concentra 49% (HHI 652).",
    "sintese_regras": "crescimento = Δ da soma em amostra pareada 4T; participação = produto ÷ total do segmento (mesmo universo/data); concentração sobre reportantes do produto.",
    "lider": {
     "cod": "C0010069",
     "nome": "ITAU",
-    "share_pct": 20.58
+    "share_pct": 14.16
    },
    "taxas_disponiveis": false
   }

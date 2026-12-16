@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -60,120 +61,130 @@
    "202509": 11063433.24,
    "202512": 12227203.69,
    "202603": 20822649.94,
-   "202606": 14202951.51
+   "202606": 14202951.51,
+   "202609": 11225599.92
   },
   "patrimonio_liquido": {
    "202506": 4219950.4,
    "202509": 6897130.13,
    "202512": 7546022.87,
    "202603": 8252371.62,
-   "202606": 6890645.36
+   "202606": 6890645.36,
+   "202609": 6505955.01
   },
   "carteira_credito": {
    "202506": 0.0,
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "captacoes": {
    "202506": 642977.12,
    "202509": 653917.53,
    "202512": 623020.86,
    "202603": 8262083.66,
-   "202606": 947640.38
+   "202606": 947640.38,
+   "202609": 1111684.93
   },
   "lucro_liquido": {
    "202506": 880292.92,
    "202509": 677179.73,
    "202512": 2206365.39,
    "202603": 706348.75,
-   "202606": -655377.510000002
+   "202606": -655377.510000002,
+   "202609": -384690.35
   },
   "indice_basileia": {
    "202509": 22.366367774013,
    "202512": 54.053569629683196,
    "202603": 36.7755172422468,
-   "202606": 36.1483166767595
+   "202606": 36.1483166767595,
+   "202609": 41.4815859720885
   },
   "patrimonio_referencia": {
    "202509": 2719542.54,
    "202512": 7449407.92,
    "202603": 8234783.32,
-   "202606": 6389165.2
+   "202606": 6389165.2,
+   "202609": 5839085.64
   },
   "rwa": {
    "202509": 3015306.88,
    "202512": 3637823.28,
    "202603": 11300256.33,
-   "202606": 6151060.56
+   "202606": 6151060.56,
+   "202609": 3173088.33
   },
   "roe_periodo": {
    "202506": 20.86026698323279,
    "202509": 9.818282636926266,
    "202512": 29.238784827589587,
    "202603": 8.559342483900403,
-   "202606": -9.511119434537289
+   "202606": -9.511119434537289,
+   "202609": -5.912895945463969
   },
   "cart_ativo_pct": {
    "202506": 0.0,
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   }
  },
- "gerado_em": "2026-11-09T21:38:28+00:00",
+ "gerado_em": "2026-12-15T06:57:03+00:00",
  "semelhantes": {
   "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
   "lista": [
    {
-    "cod": "49947715",
-    "nome": "ZM SOCIEDADE DE CRÉDITO DIRETO S.A.",
-    "sr": "S5",
-    "ativo_brl": 14241395.41
-   },
-   {
-    "cod": "34978626",
-    "nome": "INTEGRAL ACCESS DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+    "cod": "17312661",
+    "nome": "AMARIL FRANKLIN CORRETORA DE TÍTULOS E VALORES LTDA",
     "sr": "S4",
-    "ativo_brl": 13910056.46
+    "ativo_brl": 11252821.12
    },
    {
-    "cod": "12651789",
-    "nome": "SISPAY INSTITUIÇÃO DE PAGAMENTO LTDA.",
-    "sr": null,
-    "ativo_brl": 13862907.75
-   },
-   {
-    "cod": "03639902",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES PÚBLICOS DO PODER EXECUTIVO FEDERAL NO ESTADO DO ESPÍRITO SANTO - CREDES",
+    "cod": "35479592",
+    "nome": "DUFRIO FINANCEIRA, CRÉDITO, FINANCIAMENTO E INVESTIMENTOS S.A.",
     "sr": "S5",
-    "ativo_brl": 13844475.42
+    "ativo_brl": 11286920.42
    },
    {
-    "cod": "17508380",
-    "nome": "INVEST CORRETORA DE CÂMBIO LTDA.",
-    "sr": "S5",
-    "ativo_brl": 13820607.22
-   },
-   {
-    "cod": "43215815",
-    "nome": "BELVO INSTITUICAO DE PAGAMENTO LTDA",
+    "cod": "00714671",
+    "nome": "EWALLY INSTITUIÇÃO DE PAGAMENTO S.A.",
     "sr": null,
-    "ativo_brl": 14724205.76
+    "ativo_brl": 11137640.33
    },
    {
-    "cod": "72600026",
-    "nome": "RIO BRAVO INVESTIMENTOS - DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+    "cod": "02104058",
+    "nome": "COOPERATIVA DE CRÉDITO MÚTUO DOS EMPREGADOS DA PILKINGTON BRASIL",
+    "sr": "S5",
+    "ativo_brl": 11376257.06
+   },
+   {
+    "cod": "04608925",
+    "nome": "CREDJUST - COOPERATIVA DE CRÉDITO MÚTUO DOS INTEGRANTES DA JUSTIÇA DO TRABALHO DA 13ª REGIÃO LTDA.",
+    "sr": "S5",
+    "ativo_brl": 11407806.3
+   },
+   {
+    "cod": "45457891",
+    "nome": "LEV DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
     "sr": "S4",
-    "ativo_brl": 14730889.19
+    "ativo_brl": 11423465.28
    },
    {
-    "cod": "04478231",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS MEMBROS DO MINISTÉRIO PÚBLICO DE SÃO PAULO - PROMOCRED",
+    "cod": "26758433",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS PETROLEIROS NO ESTADO DE MINAS GERAIS LTDA. - COPETRO",
     "sr": "S5",
-    "ativo_brl": 13634350.58
+    "ativo_brl": 11017235.98
+   },
+   {
+    "cod": "63822040",
+    "nome": "GUARDIAN SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "sr": "S5",
+    "ativo_brl": 10983340.68
    }
   ]
  }

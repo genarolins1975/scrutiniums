@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -69,7 +70,8 @@
    "202509": 2421925.08,
    "202512": 3948515.33,
    "202603": 4649526.07,
-   "202606": 5697688.01
+   "202606": 5697688.01,
+   "202609": 6357057.19
   },
   "patrimonio_liquido": {
    "202303": 1977.33999999985,
@@ -85,7 +87,8 @@
    "202509": 2366257.3,
    "202512": 3841976.29,
    "202603": 4203955.18,
-   "202606": 4891502.82
+   "202606": 4891502.82,
+   "202609": 5541329.57
   },
   "carteira_credito": {
    "202303": 0.0,
@@ -101,7 +104,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "captacoes": {
    "202303": 0.0,
@@ -117,7 +121,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "lucro_liquido": {
    "202303": -1059160.43,
@@ -133,7 +138,8 @@
    "202509": 356385.29,
    "202512": -6202.93000000017,
    "202603": 111978.89,
-   "202606": 799526.53
+   "202606": 799526.53,
+   "202609": 649826.75
   },
   "indice_basileia": {
    "202503": 426.275031965284,
@@ -141,7 +147,8 @@
    "202509": 897.107014747775,
    "202512": 259.244420179546,
    "202603": 348.581085551225,
-   "202606": 545.54479121885
+   "202606": 545.54479121885,
+   "202609": 793.3435540213279
   },
   "patrimonio_referencia": {
    "202503": 2034673.39,
@@ -149,7 +156,8 @@
    "202509": 2338164.91,
    "202512": 1975576.9,
    "202603": 3925862.79,
-   "202606": 4863410.43
+   "202606": 4863410.43,
+   "202609": 5513237.18
   },
   "rwa": {
    "202503": 329128.95,
@@ -157,7 +165,8 @@
    "202509": 179817.51,
    "202512": 698549.35,
    "202603": 1126189.66,
-   "202606": 891192.25
+   "202606": 891192.25,
+   "202609": 694445.78
   },
   "roe_periodo": {
    "202303": -53564.91195242498,
@@ -173,7 +182,8 @@
    "202509": 15.061138532990476,
    "202512": -0.1614515429505727,
    "202603": 2.6636556577180257,
-   "202606": 16.345212492384906
+   "202606": 16.345212492384906,
+   "202609": 11.726910334264778
   },
   "cart_ativo_pct": {
    "202303": 0.0,
@@ -189,60 +199,61 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   }
  },
- "gerado_em": "2026-11-09T21:38:28+00:00",
+ "gerado_em": "2026-12-15T06:57:03+00:00",
  "semelhantes": {
   "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
   "lista": [
    {
-    "cod": "63822040",
-    "nome": "GUARDIAN SOCIEDADE DE CRÉDITO DIRETO S.A.",
-    "sr": "S5",
-    "ativo_brl": 5700751.27
-   },
-   {
-    "cod": "94968518",
-    "nome": "EFX CORRETORA DE CÂMBIO LTDA.",
+    "cod": "47215387",
+    "nome": "CATÁLISE DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA",
     "sr": "S4",
-    "ativo_brl": 5683674.9
+    "ativo_brl": 6354172.12
    },
    {
-    "cod": "30586895",
-    "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS EMPREGADOS DOS LABORATORIOS B.BRAUN LTDA",
+    "cod": "43446335",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS FUNCIONÁRIOS DAS EMPRESAS ITAÚ",
     "sr": "S5",
-    "ativo_brl": 5775022.0
+    "ativo_brl": 6345945.82
    },
    {
-    "cod": "65645137",
-    "nome": "DASCAM CORRETORA DE CÂMBIO LTDA.",
+    "cod": "62469998",
+    "nome": "TINO SOCIEDADE DE CRÉDITO DIRETO S.A.",
     "sr": "S5",
-    "ativo_brl": 5585711.08
+    "ativo_brl": 6428143.8
    },
    {
-    "cod": "44223196",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DA RECKITT BENCKISER",
+    "cod": "15482499",
+    "nome": "TURCÂMBIO - CORRETORA DE CÂMBIO LTDA.",
     "sr": "S5",
-    "ativo_brl": 5557472.71
+    "ativo_brl": 6441784.68
    },
    {
-    "cod": "59394633",
-    "nome": "SRM DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+    "cod": "04684647",
+    "nome": "ARC CORRETORA DE CAMBIO, ASSOCIADOS GOUVEIA, CAMPEDELLI S.A.",
     "sr": "S4",
-    "ativo_brl": 5849873.75
+    "ativo_brl": 6445171.31
    },
    {
-    "cod": "01504952",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS FUNCIONÁRIOS DAS EMPRESAS MELHORAMENTOS DE SÃO PAULO - COOPERMEL",
+    "cod": "55319370",
+    "nome": "COOPERATIVA DE CRÉDITO MÚTUO DOS EMPREGADOS DA FIAÇÃO ALPINA - COOPERALPINA",
     "sr": "S5",
-    "ativo_brl": 5869558.36
+    "ativo_brl": 6234861.8
    },
    {
-    "cod": "57654096",
-    "nome": "APUSDIGITAL INSTITUICAO DE PAGAMENTO LTDA",
-    "sr": null,
-    "ativo_brl": 5513845.54
+    "cod": "06077760",
+    "nome": "COOPERATIVA DE CRÉDITO MÚTUO DOS FUNCIONÁRIOS DA RICLAN",
+    "sr": "S5",
+    "ativo_brl": 6537224.73
+   },
+   {
+    "cod": "30304919",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DA CNC, SESC E SENAC ADMINISTRAÇÕES NACIONAIS LTDA.",
+    "sr": "S5",
+    "ativo_brl": 6174882.56
    }
   ]
  }

@@ -17,7 +17,7 @@
   "data_base": "2026-T2",
   "data_base_universo": "2026-T2",
   "sem_balanco_na_data_base": null,
-  "atualizado_em": "2026-11-09T21:38:10+00:00",
+  "atualizado_em": "2026-11-26T20:21:56+00:00",
   "aviso_pares": null,
   "cnpj": "raiz 01.401.771"
  },
@@ -95,7 +95,7 @@
    },
    {
     "cod": "16501555",
-    "nome": "STONE INSTITUIÇÃO DE PAGAMENTO S.A."
+    "nome": "STONE PAGAMENTOS S.A."
    },
    {
     "cod": "08561701",
@@ -1171,7 +1171,7 @@
     "atraso15_pct": 0.0,
     "mediana_produto_pct": 3.68,
     "percentil_no_produto": 0.0,
-    "n_universo": 882,
+    "n_universo": 883,
     "serie": [
      {
       "p": "2025-T2",

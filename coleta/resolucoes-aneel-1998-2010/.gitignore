@@ -1,0 +1,5 @@
+# Saída da coleta: fica na máquina de quem coleta e segue por zip, não pelo git.
+/resolucoes/
+*.zip
+*.parcial
+/pdf/

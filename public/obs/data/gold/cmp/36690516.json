@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -60,123 +61,133 @@
    "202509": 6384428.69,
    "202512": 57800434.72,
    "202603": 64411957.07,
-   "202606": 112953039.58
+   "202606": 112953039.58,
+   "202609": 50793666.79
   },
   "patrimonio_liquido": {
    "202506": 2310677.84,
    "202509": 2496466.56,
    "202512": 5307759.23,
    "202603": 6676030.91,
-   "202606": 6998845.99
+   "202606": 6998845.99,
+   "202609": 10013496.45
   },
   "carteira_credito": {
    "202506": 0.0,
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "captacoes": {
    "202506": 263675.07,
    "202509": 245490.7,
    "202512": 50372352.35,
    "202603": 55108379.79,
-   "202606": 104060380.93
+   "202606": 104060380.93,
+   "202609": 38851954.69
   },
   "lucro_liquido": {
    "202506": -8080254.33,
    "202509": -2314410.38,
    "202512": -1461523.71,
    "202603": 1368271.68,
-   "202606": 1691086.76
+   "202606": 1691086.76,
+   "202609": 3014650.46
   },
   "indice_basileia": {
    "202503": 182.787878449218,
    "202506": 108.079315234099,
    "202509": -0.6952851392827291,
    "202603": 10.8760474749322,
-   "202606": 78.1435283978414
+   "202606": 78.1435283978414,
+   "202609": 75.4528978405804
   },
   "patrimonio_referencia": {
    "202503": 5613271.82,
    "202506": 2310677.84,
    "202509": -19560.04,
    "202603": 2201598.31,
-   "202606": 6983018.49
+   "202606": 6983018.49,
+   "202609": 7324904.87
   },
   "rwa": {
    "202503": 3070921.26,
    "202506": 2137945.91,
    "202509": 2813239.05,
    "202603": 1164634.9,
-   "202606": 563100.96
+   "202606": 563100.96,
+   "202609": 1167817.35
   },
   "roe_periodo": {
    "202506": -349.691947104145,
    "202509": -92.70744567874364,
    "202512": -27.535606772427013,
    "202603": 20.495286772121908,
-   "202606": 24.16236565879913
+   "202606": 24.16236565879913,
+   "202609": 30.10587235989883
   },
   "cart_ativo_pct": {
    "202506": 0.0,
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   }
  },
- "gerado_em": "2026-11-09T21:38:28+00:00",
+ "gerado_em": "2026-12-15T06:57:03+00:00",
  "semelhantes": {
   "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
   "lista": [
    {
-    "cod": "33630661",
-    "nome": "GOWD INSTITUIÇÃO DE PAGAMENTO LTDA.",
+    "cod": "52833288",
+    "nome": "LB PAY INSTITUIÇÃO DE PAGAMENTO LTDA",
     "sr": null,
-    "ativo_brl": 112954335.48
+    "ativo_brl": 51266513.42
    },
    {
-    "cod": "12599971",
-    "nome": "CREDITÁ S/A CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
+    "cod": "35340796",
+    "nome": "INCO SOCIEDADE DE EMPRÉSTIMO ENTRE PESSOAS S.A.",
     "sr": "S5",
-    "ativo_brl": 112972804.22
+    "ativo_brl": 51503592.38
    },
    {
-    "cod": "38224857",
-    "nome": "DELCRED SOCIEDADE DE CRÉDITO DIRETO S.A.",
-    "sr": "S5",
-    "ativo_brl": 112886634.51
-   },
-   {
-    "cod": "49288113",
-    "nome": "KANASTRA FINANCEIRA S.A, CREDITO, FINANCIAMENTO E INVESTIMENTO",
+    "cod": "35470647",
+    "nome": "HEDGEPOINT GLOBAL MARKETS DISTRIBUIDORA DE TITULOS E VALORES MOBILIÁRIOS LTDA.",
     "sr": "S4",
-    "ativo_brl": 112564149.23
+    "ativo_brl": 49973388.29
    },
    {
-    "cod": "48632754",
-    "nome": "VIA CAPITAL - SOCIEDADE DE CRÉDITO DIRETO S/A",
+    "cod": "39676772",
+    "nome": "CREDIFIT SOCIEDADE DE CRÉDITO DIRETO S.A.",
     "sr": "S5",
-    "ativo_brl": 111955936.26
+    "ativo_brl": 49675397.56
    },
    {
-    "cod": "03102185",
-    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO CENTRO NORDESTE - SICOOB CENTRO NORDESTE",
-    "sr": "S5",
-    "ativo_brl": 111803122.04
+    "cod": "08609934",
+    "nome": "MONEYCORP BANCO DE CÂMBIO S.A.",
+    "sr": "S4",
+    "ativo_brl": 49551441.53
    },
    {
-    "cod": "51489318",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS MAGISTRADOS DE SÃO PAULO - MAGISCRED",
+    "cod": "21332862",
+    "nome": "CARTOS SOCIEDADE DE CRÉDITO DIRETO S.A.",
     "sr": "S5",
-    "ativo_brl": 111364833.47
+    "ativo_brl": 49518463.22
    },
    {
-    "cod": "20308187",
-    "nome": "PROVER PROMOCAO DE VENDAS INSTITUICAO DE PAGAMENTO LTDA",
+    "cod": "12272183",
+    "nome": "COOPERATIVA DE CRÉDITO RURAL DOS PLANTADORES DE CANA DE ALAGOAS",
     "sr": "S5",
-    "ativo_brl": 110960335.28
+    "ativo_brl": 52370740.87
+   },
+   {
+    "cod": "07631026",
+    "nome": "GOLCRED S/A - CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
+    "sr": "S5",
+    "ativo_brl": 48887787.09
    }
   ]
  }

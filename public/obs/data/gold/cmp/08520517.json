@@ -3,7 +3,7 @@
  "nome": "SOL CORRETORA DE CÂMBIO S.A.",
  "sr": "S4",
  "tcb": "N2",
- "porte_quartil": null,
+ "porte_quartil": "P1",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -100,7 +101,8 @@
    "202506": 427419.85,
    "202509": 389312.58,
    "202512": 785332.97,
-   "202603": 957016.05
+   "202603": 957016.05,
+   "202609": 417591.91
   },
   "patrimonio_liquido": {
    "201503": 6678775.01,
@@ -147,7 +149,8 @@
    "202506": 311971.84,
    "202509": 224524.09,
    "202512": 341050.05,
-   "202603": 234918.2
+   "202603": 234918.2,
+   "202609": 130420.31
   },
   "carteira_credito": {
    "201503": 0.0,
@@ -194,7 +197,8 @@
    "202506": 0.0,
    "202509": 0.0,
    "202512": 0.0,
-   "202603": 0.0
+   "202603": 0.0,
+   "202609": 0.0
   },
   "captacoes": {
    "201503": 0.0,
@@ -241,7 +245,8 @@
    "202506": 0.0,
    "202509": 0.0,
    "202512": 0.0,
-   "202603": 0.0
+   "202603": 0.0,
+   "202609": 0.0
   },
   "lucro_liquido": {
    "201503": 641420.77,
@@ -288,42 +293,48 @@
    "202506": -103713.89,
    "202509": -87447.75,
    "202512": 29078.2100000001,
-   "202603": -106131.85
+   "202603": -106131.85,
+   "202609": -101108.06
   },
   "indice_basileia": {
    "202503": 14.952107940835099,
    "202506": 11.250472144732,
    "202509": 7.2839879635642895,
    "202512": 18.3580853811091,
-   "202603": 12.0461808124878
+   "202603": 12.0461808124878,
+   "202609": 6.504660085112091
   },
   "indice_capital_principal": {
    "202503": 14.952107940835099,
    "202506": 11.250472144732,
    "202509": 7.2839879635642895,
    "202512": 18.3580853811091,
-   "202603": 12.0461808124878
+   "202603": 12.0461808124878,
+   "202609": 6.504660085112091
   },
   "indice_capital_nivel1": {
    "202503": 14.952107940835099,
    "202506": 11.250472144732,
    "202509": 7.2839879635642895,
    "202512": 18.3580853811091,
-   "202603": 12.0461808124878
+   "202603": 12.0461808124878,
+   "202609": 6.504660085112091
   },
   "patrimonio_referencia": {
    "202503": 285987.59,
    "202506": 211971.84,
    "202509": 124524.09,
    "202512": 341050.05,
-   "202603": 234918.2
+   "202603": 234918.2,
+   "202609": 130420.31
   },
   "rwa": {
    "202503": 97420.19,
    "202506": 61617.04,
    "202509": 72509.18,
    "202512": 160125.59,
-   "202603": 259335.6
+   "202603": 259335.6,
+   "202609": 113265.81
   },
   "roe_periodo": {
    "201503": 9.603868509413974,
@@ -370,7 +381,8 @@
    "202506": -33.244631951396634,
    "202509": -38.948047846447125,
    "202512": 8.526082901908417,
-   "202603": -45.17821522555511
+   "202603": -45.17821522555511,
+   "202609": -77.52478122464208
   },
   "cart_ativo_pct": {
    "201503": 0.0,
@@ -417,8 +429,62 @@
    "202506": 0.0,
    "202509": 0.0,
    "202512": 0.0,
-   "202603": 0.0
+   "202603": 0.0,
+   "202609": 0.0
   }
  },
- "gerado_em": "2026-11-09T21:38:28+00:00"
+ "gerado_em": "2026-12-15T06:57:03+00:00",
+ "semelhantes": {
+  "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
+  "lista": [
+   {
+    "cod": "71491609",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS BANCÁRIOS DE SOROCABA E REGIÃO",
+    "sr": "S5",
+    "ativo_brl": 448852.91
+   },
+   {
+    "cod": "04158581",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS BANCÁRIOS DE JUIZ DE FORA LTDA. - COCBAN",
+    "sr": "S5",
+    "ativo_brl": 471518.3
+   },
+   {
+    "cod": "72556996",
+    "nome": "ÍCARO CORRETORA DE CÂMBIO LTDA",
+    "sr": "S5",
+    "ativo_brl": 474296.66
+   },
+   {
+    "cod": "00129753",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DAS EMPRESAS SOMART LTDA.",
+    "sr": "S5",
+    "ativo_brl": 502489.42
+   },
+   {
+    "cod": "89784367",
+    "nome": "EBADIVAL - E. BAGGIO DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+    "sr": "S5",
+    "ativo_brl": 511512.25
+   },
+   {
+    "cod": "03165497",
+    "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS FUNCIONARIOS DA SANEPAR - CREDISANEPAR",
+    "sr": "S5",
+    "ativo_brl": 515231.78
+   },
+   {
+    "cod": "02447184",
+    "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS EMPREGADOS DO COLEGIO SANTO INACIO - COESI",
+    "sr": "S5",
+    "ativo_brl": 533003.74
+   },
+   {
+    "cod": "03219207",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS FUNCIONÁRIOS DO BANESPA DE BOTUCATU E CIDADES LIMÍTROFES",
+    "sr": "S5",
+    "ativo_brl": 553754.89
+   }
+  ]
+ }
 }

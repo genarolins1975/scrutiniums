@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -75,7 +76,8 @@
    "202509": 455018471.5,
    "202512": 458709119.55,
    "202603": 469332908.06,
-   "202606": 510822408.17
+   "202606": 510822408.17,
+   "202609": 375653447.17
   },
   "patrimonio_liquido": {
    "202109": 36009624.99,
@@ -97,7 +99,8 @@
    "202509": 356067934.51,
    "202512": 378515085.22,
    "202603": 393205251.88,
-   "202606": 406291644.22
+   "202606": 406291644.22,
+   "202609": 272163588.95
   },
   "carteira_credito": {
    "202109": 0.0,
@@ -119,7 +122,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "captacoes": {
    "202109": 4360508.76,
@@ -141,7 +145,8 @@
    "202509": 43211379.12,
    "202512": 45482739.6,
    "202603": 40098175.26,
-   "202606": 41054991.52
+   "202606": 41054991.52,
+   "202609": 38369520.43
   },
   "lucro_liquido": {
    "202109": -26987375.24,
@@ -163,28 +168,32 @@
    "202509": 6272157.52,
    "202512": 28668444.82,
    "202603": 14690166.66,
-   "202606": 27777469.49
+   "202606": 27777469.49,
+   "202609": 6789861.17
   },
   "indice_basileia": {
    "202503": 58.54461456732481,
    "202506": 65.4463885179963,
    "202509": 56.204957270871304,
    "202512": 70.7166931533748,
-   "202603": 67.678290053208
+   "202603": 67.678290053208,
+   "202609": 56.5686202541579
   },
   "patrimonio_referencia": {
    "202503": 115652329.13,
    "202506": 174774239.47,
    "202509": 187996914.21,
    "202512": 189727566.66,
-   "202603": 192644919.32
+   "202603": 192644919.32,
+   "202609": 232846353.74
   },
   "rwa": {
    "202503": 160682433.49,
    "202506": 229736136.46,
    "202509": 293527322.12,
    "202512": 226820108.51,
-   "202603": 235608927.75
+   "202603": 235608927.75,
+   "202609": 342419296.0
   },
   "provisao_credito": {
    "202503": 24584740.85,
@@ -192,7 +201,8 @@
    "202509": 37055911.08,
    "202512": 61722892.99,
    "202603": 77782298.41,
-   "202606": 91545907.06
+   "202606": 91545907.06,
+   "202609": 111742632.56
   },
   "roe_periodo": {
    "202109": -74.94489389293692,
@@ -214,7 +224,8 @@
    "202509": 1.7615058566369868,
    "202512": 7.573923983330114,
    "202603": 3.7360046921456704,
-   "202606": 6.836830115797057
+   "202606": 6.836830115797057,
+   "202609": 2.494772058303283
   },
   "cart_ativo_pct": {
    "202109": 0.0,
@@ -236,60 +247,61 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   }
  },
- "gerado_em": "2026-11-09T21:38:28+00:00",
+ "gerado_em": "2026-12-15T06:57:03+00:00",
  "semelhantes": {
   "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
   "lista": [
    {
-    "cod": "27214112",
-    "nome": "AL5 S.A. SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
+    "cod": "59158642",
+    "nome": "EDENRED SOLUCOES E INSTITUICAO DE PAGAMENTO AHA S.A.",
+    "sr": null,
+    "ativo_brl": 374872744.64
+   },
+   {
+    "cod": "07070495",
+    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO EMPREENDEDORES - SICREDI EMPREENDEDORES PR",
     "sr": "S4",
-    "ativo_brl": 511368968.81
+    "ativo_brl": 377539562.92
    },
    {
-    "cod": "33615055",
-    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DE ANÁPOLIS E REGIÃO LTDA",
+    "cod": "07194313",
+    "nome": "COOPERATIVA DE CRÉDITO HORIZONTE - SICOOB HORIZONTE",
     "sr": "S5",
-    "ativo_brl": 513986937.66
+    "ativo_brl": 372683127.5
    },
    {
-    "cod": "01703620",
-    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO UNIÃO DO CENTRO OESTE DE MINAS LTDA - SICOOB CREDESP",
+    "cod": "66259110",
+    "nome": "COOPERATIVA DE CRÉDITO CREDIBAM LTDA. - SICOOB CREDIBAM",
     "sr": "S5",
-    "ativo_brl": 507625882.25
+    "ativo_brl": 378812569.69
    },
    {
-    "cod": "00429890",
-    "nome": "COOPERATIVA DE CREDITO CREDIAGRO LTDA. - SICOOB CREDIAGRO",
+    "cod": "04379829",
+    "nome": "NEGRESCO S.A. - CREDITO, FINANCIAMENTO E INVESTIMENTOS",
     "sr": "S5",
-    "ativo_brl": 515900362.91
+    "ativo_brl": 378981020.59
    },
    {
-    "cod": "97259253",
-    "nome": "COOPERATIVA E ECONOMIA E CRÉDITO MÚTUO DOS MÉDICOS DO PLANALTO MÉDIO DO RIO GRANDE DO SUL LTDA. - CREDISIS/CREDIPLAN",
+    "cod": "02876918",
+    "nome": "COOPERATIVA DE CRÉDITO SICOOB NORTE SUL LTDA",
     "sr": "S5",
-    "ativo_brl": 516005366.17
+    "ativo_brl": 381158751.11
    },
    {
-    "cod": "01572667",
-    "nome": "COOPERATIVA DE CRÉDITO UNIPRIME SUL",
-    "sr": "S5",
-    "ativo_brl": 516595244.8
+    "cod": "09343038",
+    "nome": "COOPERATIVA DE CRÉDITO SICREDI ALTO SERTÃO PARAIBANO - SICREDI ALTO SERTÃO PARAIBANO",
+    "sr": "S4",
+    "ativo_brl": 381980116.82
    },
    {
-    "cod": "05494591",
-    "nome": "COOPERATIVA DE CRÉDITO E INVESTIMENTO COM INTERAÇÃO SOLIDÁRIA NASCENTE - CRESOL NASCENTE",
+    "cod": "37631058",
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DE PALMEIRAS E REGIÃO LTDA.",
     "sr": "S5",
-    "ativo_brl": 505038062.33
-   },
-   {
-    "cod": "03419786",
-    "nome": "COOPERATIVA DE CRÉDITO NOSSA SENHORA DO DESTERRO - SICOOB CREDISC",
-    "sr": "S5",
-    "ativo_brl": 517785077.24
+    "ativo_brl": 368925760.64
    }
   ]
  }

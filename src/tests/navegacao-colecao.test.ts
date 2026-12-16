@@ -92,7 +92,8 @@ describe("catálogo único das 24 coleções", () => {
 
   it("cobre as 24 coleções do registro, na ordem dos observatórios", () => {
     // eram 28 até a fusão das coleções de uma página só (decisão do dono de 10/11/2026): 24 coleções
-    expect(ids).toHaveLength(24);
+    // 25 desde 23/11/2026: a coleção Varejo entrou no Observatório da Economia (pedido do dono); eram 24 desde a fusão de 10/11/2026
+    expect(ids).toHaveLength(25);
     expect(ids).toEqual(OBSERVATORIOS.flatMap((o) => o.colecoes.map((c) => c.id)));
   });
 
@@ -116,9 +117,10 @@ describe("catálogo único das 24 coleções", () => {
     expect(faltam).toEqual([]);
   });
 
-  it("o Território e Clima, que mantém painéis próprios, tem a navegação do observatório: entrada, Queimadas, Desastres, Emissões e Método", () => {
+  it("o Território e Clima, que mantém painéis próprios, tem a navegação do observatório: entrada, a consulta por município em segundo, Queimadas, Desastres, Emissões e Método", () => {
     const nav = navegacaoDoObservatorio("territorio-e-clima");
-    expect(nav.itens.map((i) => i.href)).toEqual(["/territorio", "/territorio/queimadas", "/territorio/desastres", "/territorio/emissoes"]);
+    expect(nav.itens.map((i) => i.href)).toEqual(["/territorio", "/territorio/queimadas/municipio", "/territorio/queimadas", "/territorio/desastres", "/territorio/emissoes"]);
+    expect(nav.itens[1].subpaginas?.map((p) => p.href)).toEqual(["/territorio/queimadas/municipio", "/territorio/desastres/municipio"]);
     expect(nav.atalhos).toEqual({ metodo: "/territorio/metodologia" });
   });
 

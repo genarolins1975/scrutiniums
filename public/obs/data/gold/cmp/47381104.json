@@ -51,34 +51,40 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
   "ativo_total": {
    "202512": 232009269.22,
    "202603": 260477366.9,
-   "202606": 276138647.65
+   "202606": 276138647.65,
+   "202609": 286816209.11
   },
   "patrimonio_liquido": {
    "202512": 9790953.02,
    "202603": 11198761.58,
-   "202606": 13735281.79
+   "202606": 13735281.79,
+   "202609": 16288869.82
   },
   "carteira_credito": {
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "captacoes": {
    "202512": 207341559.58,
    "202603": 231145484.08,
-   "202606": 257617533.9
+   "202606": 257617533.9,
+   "202609": 265619321.96
   },
   "lucro_liquido": {
    "202512": 2468276.53,
    "202603": 1407808.56,
-   "202606": 3944328.77
+   "202606": 3944328.77,
+   "202609": 2553588.03
   },
   "indice_basileia": {
    "202503": 76.7536759866373,
@@ -86,7 +92,8 @@
    "202509": 24.2138372611507,
    "202512": 20.8840886470814,
    "202603": 57.293318659453895,
-   "202606": 133.114241006687
+   "202606": 133.114241006687,
+   "202609": 221.86666203508
   },
   "patrimonio_referencia": {
    "202503": 2153085.2,
@@ -94,7 +101,8 @@
    "202509": 2231345.64,
    "202512": 3529250.98,
    "202603": 5064009.88,
-   "202606": 7727480.43
+   "202606": 7727480.43,
+   "202609": 15882064.73
   },
   "rwa": {
    "202503": 2805188.38,
@@ -102,20 +110,23 @@
    "202509": 9211080.41,
    "202512": 16898335.61,
    "202603": 8837727.7,
-   "202606": 5804078.42
+   "202606": 5804078.42,
+   "202609": 7157350.56
   },
   "roe_periodo": {
    "202512": 25.20976788427078,
    "202603": 12.571109313678235,
-   "202606": 28.716766283394907
+   "202606": 28.716766283394907,
+   "202609": 15.676888932248827
   },
   "cart_ativo_pct": {
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   }
  },
- "gerado_em": "2026-11-09T21:38:29+00:00",
+ "gerado_em": "2026-12-15T06:57:04+00:00",
  "semelhantes": {
   "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
   "lista": [
@@ -123,49 +134,49 @@
     "cod": "62673470",
     "nome": "COOPERATIVA DE CRÉDITO SICOOB COOPMIL",
     "sr": "S5",
-    "ativo_brl": 274054562.3
-   },
-   {
-    "cod": "68512748",
-    "nome": "COOPERATIVA DE CRÉDITO CREDIESMERALDAS LTDA. - SICOOB CREDIESMERALDAS",
-    "sr": "S5",
-    "ativo_brl": 273931369.85
-   },
-   {
-    "cod": "04649337",
-    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO BRMIL LTDA. - SICOOB BRMIL",
-    "sr": "S5",
-    "ativo_brl": 273536253.63
-   },
-   {
-    "cod": "54190525",
-    "nome": "SICOOB CRESSEM - COOPERATIVA DE ECONOMIA E CRÉDITO MUTUO DOS SERVIDORES MUNICIPAIS DA REGIÃO METROPOLITANA DO VALE DO PARAIBA E LITORAL NORTE",
-    "sr": "S5",
-    "ativo_brl": 278960496.37
-   },
-   {
-    "cod": "07512441",
-    "nome": "HS FINANCEIRA S/A CREDITO, FINANCIAMENTO E INVESTIMENTOS",
-    "sr": "S4",
-    "ativo_brl": 273336294.01
-   },
-   {
-    "cod": "04120633",
-    "nome": "COOPERATIVA DE CREDITO CLASSICA DO ESTADO DO RIO DE JANEIRO - SICOOB EMPRESAS RJ",
-    "sr": "S5",
-    "ativo_brl": 279597072.36
+    "ativo_brl": 285027738.86
    },
    {
     "cod": "25363615",
     "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO SICOOB COOPJUS LTDA.",
     "sr": "S5",
-    "ativo_brl": 280266337.15
+    "ativo_brl": 284534146.32
    },
    {
-    "cod": "39696395",
-    "nome": "CACTVS INSTITUICAO DE PAGAMENTO S.A",
-    "sr": null,
-    "ativo_brl": 271996499.24
+    "cod": "54190525",
+    "nome": "SICOOB CRESSEM - COOPERATIVA DE ECONOMIA E CRÉDITO MUTUO DOS SERVIDORES MUNICIPAIS DA REGIÃO METROPOLITANA DO VALE DO PARAIBA E LITORAL NORTE",
+    "sr": "S5",
+    "ativo_brl": 284080720.84
+   },
+   {
+    "cod": "68512748",
+    "nome": "COOPERATIVA DE CRÉDITO CREDIESMERALDAS LTDA. - SICOOB CREDIESMERALDAS",
+    "sr": "S5",
+    "ativo_brl": 283837482.54
+   },
+   {
+    "cod": "00707903",
+    "nome": "COOPERATIVA DE CRÉDITO VALE DO CANOAS - SICOOB/SC CREDICANOAS",
+    "sr": "S5",
+    "ativo_brl": 282941811.8
+   },
+   {
+    "cod": "94243839",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DO VALE DAS ANTAS LTDA. - UNICRED PIONEIRA",
+    "sr": "S5",
+    "ativo_brl": 280831965.97
+   },
+   {
+    "cod": "04649337",
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO BRMIL LTDA. - SICOOB BRMIL",
+    "sr": "S5",
+    "ativo_brl": 294841166.93
+   },
+   {
+    "cod": "16721078",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS FUNCIONÁRIOS DA SECRETARIA DE ESTADO DA FAZENDA  DO ESTADO DE MINAS GERAIS E DE LIVRE ADMISSÃO LTDA - SICOOB COOPSEF",
+    "sr": "S5",
+    "ativo_brl": 295182283.39
    }
   ]
  }

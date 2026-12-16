@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -79,7 +80,8 @@
    "202509": 1222735269.34,
    "202512": 1292126328.41,
    "202603": 1546013248.77,
-   "202606": 1273180228.03
+   "202606": 1273180228.03,
+   "202609": 1128705339.62
   },
   "patrimonio_liquido": {
    "202009": 89000246.23,
@@ -105,7 +107,8 @@
    "202509": -41472191.02,
    "202512": 59228183.27,
    "202603": 50202665.61,
-   "202606": 49569040.58
+   "202606": 49569040.58,
+   "202609": 49062633.02
   },
   "carteira_credito": {
    "202009": 0.0,
@@ -131,7 +134,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "captacoes": {
    "202009": 65927152.81,
@@ -157,7 +161,8 @@
    "202509": 469627964.02,
    "202512": 421301166.59,
    "202603": 419107069.69,
-   "202606": 420848612.1
+   "202606": 420848612.1,
+   "202609": 400105544.61
   },
   "lucro_liquido": {
    "202009": -11910383.24,
@@ -183,7 +188,8 @@
    "202509": -82044715.57,
    "202512": -67488392.93,
    "202603": -8694939.27,
-   "202606": -9328564.3
+   "202606": -9328564.3,
+   "202609": -506407.559999999
   },
   "indice_basileia": {
    "202503": -0.506813356290315,
@@ -191,7 +197,8 @@
    "202509": -18.4363737417947,
    "202512": -14.9220966421972,
    "202603": 15.4937513977279,
-   "202606": 16.2071907348613
+   "202606": 16.2071907348613,
+   "202609": 16.859534244052803
   },
   "patrimonio_referencia": {
    "202503": -2028872.39,
@@ -199,7 +206,8 @@
    "202509": -54157932.2,
    "202512": -38547095.18,
    "202603": 39666472.43,
-   "202606": 39815949.63
+   "202606": 39815949.63,
+   "202609": 40835057.06
   },
   "rwa": {
    "202503": 89700732.8,
@@ -207,7 +215,8 @@
    "202509": 38807817.11,
    "202512": 21209892.14,
    "202603": 17156540.75,
-   "202606": 17127963.39
+   "202606": 17127963.39,
+   "202609": 27615050.76
   },
   "roe_periodo": {
    "202009": -13.382416054468482,
@@ -233,7 +242,8 @@
    "202509": 197.8306753323784,
    "202512": -113.94641740460732,
    "202603": -17.319676484007317,
-   "202606": -18.81933600256905
+   "202606": -18.81933600256905,
+   "202609": -1.032165476715377
   },
   "cart_ativo_pct": {
    "202009": 0.0,
@@ -259,60 +269,61 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   }
  },
- "gerado_em": "2026-11-09T21:38:28+00:00",
+ "gerado_em": "2026-12-15T06:57:03+00:00",
  "semelhantes": {
   "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
   "lista": [
    {
-    "cod": "03732359",
-    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DE PERNAMBUCO - SICOOB PERNAMBUCO",
+    "cod": "01739375",
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DE  LAGOA DA PRATA E REGIÃO LTDA.   SICOOB LAGOACRED GERAIS",
     "sr": "S5",
-    "ativo_brl": 1270990806.62
+    "ativo_brl": 1130425258.54
    },
    {
-    "cod": "41931445",
-    "nome": "COOPERATIVA DE CRÉDITO CREDIFOR LTDA - SICOOB CREDIFOR",
-    "sr": "S5",
-    "ativo_brl": 1268290556.05
+    "cod": "44431743",
+    "nome": "RP FINANCEIRA S.A. - SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
+    "sr": "S4",
+    "ativo_brl": 1133728564.78
    },
    {
-    "cod": "03222753",
-    "nome": "CREDISIS CREDIARI - COOPERATIVA DE CRÉDITO LTDA.",
+    "cod": "06139650",
+    "nome": "COOPERATIVA DE CRÉDITO E INVESTIMENTO COM INTERAÇÃO SOLIDÁRIA DO RIO GRANDE DO SUL - CRESOL RIO GRANDE DO SUL",
     "sr": "S5",
-    "ativo_brl": 1278284176.36
+    "ativo_brl": 1122837738.07
    },
    {
-    "cod": "78865995",
-    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DE ASSOCIADOS VALE DO RIO DO PEIXE - SICOOB CREDIRIO SC",
-    "sr": "S5",
-    "ativo_brl": 1280529209.44
+    "cod": "09313766",
+    "nome": "CARUANA S.A. - SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
+    "sr": "S4",
+    "ativo_brl": 1112573240.63
    },
    {
-    "cod": "02448310",
-    "nome": "COOPERATIVA DE CRÉDITO E INVESTIMENTO COM INTERAÇÃO SOLIDÁRIA PROGRESSO - CRESOL PROGRESSO",
-    "sr": "S5",
-    "ativo_brl": 1261588711.33
+    "cod": "70241658",
+    "nome": "SICREDI RECIFE - COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO SICREDI RECIFE",
+    "sr": "S4",
+    "ativo_brl": 1109860385.0
    },
    {
-    "cod": "08742188",
-    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO UNIÃO E NEGÓCIOS - SICOOB INTEGRAÇÃO",
-    "sr": "S5",
-    "ativo_brl": 1258416344.27
+    "cod": "65697260",
+    "nome": "REPOM INSTITUIÇÃO DE PAGAMENTO HUSA S.A.",
+    "sr": null,
+    "ativo_brl": 1150013922.38
    },
    {
-    "cod": "21670187",
-    "nome": "COOPERATIVA DE CRÉDITO CREDIBOM LTDA. - SICOOB CREDIBOM",
+    "cod": "73647935",
+    "nome": "COOPERATIVA DE CRÉDITO UNIQUE BR",
     "sr": "S5",
-    "ativo_brl": 1291374046.65
+    "ativo_brl": 1101807294.33
    },
    {
-    "cod": "04261151",
-    "nome": "COOPERATIVA DE CRÉDITO E INVESTIMENTO COM INTERAÇÃO SOLIDÁRIA TRANSFORMAÇÃO - CRESOL TRANSFORMAÇÃO",
+    "cod": "38588174",
+    "nome": "COOPERATIVA DE CRÉDITO CREDICOPE LTDA. - SICOOB CREDICOPE",
     "sr": "S5",
-    "ativo_brl": 1296552281.38
+    "ativo_brl": 1098266066.97
    }
   ]
  }

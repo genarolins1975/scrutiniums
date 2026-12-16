@@ -3,7 +3,7 @@
  "nome": "SRM BANK INSTITUIÇÃO DE PAGAMENTO S/A",
  "sr": "S4",
  "tcb": "N4",
- "porte_quartil": "P2",
+ "porte_quartil": "P3",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -74,7 +75,8 @@
    "202509": 163267827.0,
    "202512": 206161222.2,
    "202603": 227164642.58,
-   "202606": 219609445.42
+   "202606": 219609445.42,
+   "202609": 249086424.28
   },
   "patrimonio_liquido": {
    "202112": 7717664.82,
@@ -95,7 +97,8 @@
    "202509": 11546354.15,
    "202512": 8416217.76,
    "202603": 14916307.38,
-   "202606": 21272399.15
+   "202606": 21272399.15,
+   "202609": 7789490.64999999
   },
   "carteira_credito": {
    "202112": 0.0,
@@ -116,7 +119,11 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
+  },
+  "carteira_pj": {
+   "202609": 13684375.04
   },
   "captacoes": {
    "202112": 35774487.64,
@@ -137,7 +144,8 @@
    "202509": 143250120.25,
    "202512": 177367563.77,
    "202603": 191198054.56,
-   "202606": 181017367.94
+   "202606": 181017367.94,
+   "202609": 222876391.74
   },
   "lucro_liquido": {
    "202112": 158224.300000001,
@@ -158,7 +166,8 @@
    "202509": 2076234.41,
    "202512": 2850529.39,
    "202603": 6500089.62,
-   "202606": 12856181.39
+   "202606": 12856181.39,
+   "202609": -13482908.5
   },
   "indice_basileia": {
    "202503": 26.883389928040902,
@@ -166,7 +175,8 @@
    "202509": 32.6132112128384,
    "202512": 12.4268944916719,
    "202603": 22.7918829295555,
-   "202606": 35.9460497895339
+   "202606": 35.9460497895339,
+   "202609": 6.36225403009051
   },
   "indice_capital_principal": {
    "202503": 26.883389928040902,
@@ -174,7 +184,8 @@
    "202509": 28.8699951824058,
    "202512": 9.86410266819094,
    "202603": 20.5854629377969,
-   "202606": 28.213047337319402
+   "202606": 28.213047337319402,
+   "202609": 6.36225403009051
   },
   "indice_capital_nivel1": {
    "202503": 26.883389928040902,
@@ -182,7 +193,8 @@
    "202509": 32.6132112128384,
    "202512": 12.4268944916719,
    "202603": 22.7918829295555,
-   "202606": 35.9460497895339
+   "202606": 35.9460497895339,
+   "202609": 6.36225403009051
   },
   "patrimonio_referencia": {
    "202503": 8652411.15,
@@ -190,7 +202,8 @@
    "202509": 13036249.22,
    "202512": 7255264.75,
    "202603": 15455960.71,
-   "202606": 26924514.2
+   "202606": 26924514.2,
+   "202609": 5740836.23
   },
   "rwa": {
    "202503": 32184970.62,
@@ -198,7 +211,8 @@
    "202509": 39972295.69,
    "202512": 58383570.85,
    "202603": 67813443.75,
-   "202606": 74902567.48
+   "202606": 74902567.48,
+   "202609": 84447332.33
   },
   "roe_periodo": {
    "202112": 2.0501577056050615,
@@ -219,7 +233,8 @@
    "202509": 17.981731575416816,
    "202512": 33.86948236472437,
    "202603": 43.577069407375,
-   "202606": 60.435972921277205
+   "202606": 60.435972921277205,
+   "202609": -173.09101590615577
   },
   "cart_ativo_pct": {
    "202112": 0.0,
@@ -240,60 +255,61 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   }
  },
- "gerado_em": "2026-11-09T21:38:28+00:00",
+ "gerado_em": "2026-12-15T06:57:03+00:00",
  "semelhantes": {
   "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
   "lista": [
    {
-    "cod": "01657678",
-    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DA REGIÃO DE SÃO SEBASTIÃO DO PARAÍSO LTDA. - SICOOB PARAÍSOCRED",
-    "sr": "S5",
-    "ativo_brl": 219822923.56
-   },
-   {
-    "cod": "28080769",
-    "nome": "BOLT CARD INSTITUIÇÃO DE PAGAMENTOS LTDA.",
+    "cod": "06284531",
+    "nome": "AGÊNCIA DE FOMENTO DO ESTADO DE MATO GROSSO S/A - DESENVOLVE MT",
     "sr": "S4",
-    "ativo_brl": 218166101.02
+    "ativo_brl": 249709933.01
    },
    {
-    "cod": "11836226",
-    "nome": "AGÊNCIA DE FOMENTO E DESENVOLVIMENTO DO ESTADO DO PIAUÍ S.A.",
-    "sr": "S4",
-    "ativo_brl": 218103424.07
-   },
-   {
-    "cod": "02338666",
-    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO CREDIEMBRAPA LTDA - SICOOB.",
+    "cod": "01699652",
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DA REGIÃO DE GUAXUPÉ LTDA. - SICOOB ACICREDI",
     "sr": "S5",
-    "ativo_brl": 216979666.51
+    "ativo_brl": 248099674.97
    },
    {
-    "cod": "02031139",
-    "nome": "SICOOB CREDIMONTES - COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO REGIONAL DE MONTES CLAROS LTDA",
+    "cod": "09576849",
+    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DE CERES E RIALMA LTDA",
     "sr": "S5",
-    "ativo_brl": 226339201.91
+    "ativo_brl": 250343638.95
    },
    {
     "cod": "29759316",
-    "nome": "SERVNET INSTITUIÇÃO DE PAGAMENTO LTDA.",
+    "nome": "SERVNET INSTITUIÇÃO DE PAGAMENTO LTDA",
     "sr": null,
-    "ativo_brl": 226716821.19
-   },
-   {
-    "cod": "49173791",
-    "nome": "C&A PAY SOCIEDADE DE CRÉDITO DIRETO S.A.",
-    "sr": "S5",
-    "ativo_brl": 212161438.16
+    "ativo_brl": 247619865.07
    },
    {
     "cod": "32206435",
     "nome": "SUL AMERICA INVESTIMENTOS DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
     "sr": "S4",
-    "ativo_brl": 228176285.56
+    "ativo_brl": 250756011.65
+   },
+   {
+    "cod": "02179673",
+    "nome": "COOPERATIVA DE CRÉDITO LIVRE ADMISSÃO SICOOB OURICRED",
+    "sr": "S5",
+    "ativo_brl": 245737038.55
+   },
+   {
+    "cod": "12815827",
+    "nome": "ROADCARD INSTITUICAO DE PAGAMENTO INTEGRADO DA LOGISTICA S.A.",
+    "sr": null,
+    "ativo_brl": 245143180.68
+   },
+   {
+    "cod": "84156470",
+    "nome": "COOPERATIVA DE CRÉDITO DOS INTEGRANTES DO MINISTÉRIO PÚBLICO E DO PODER JUDICIÁRIO NOS ESTADOS DO AMAPÁ E CEARÁ E LIVRE ADMISSÃO NO ESTADO DO PARÁ - SICOOB COIMPPA",
+    "sr": "S5",
+    "ativo_brl": 254149729.77
    }
   ]
  }

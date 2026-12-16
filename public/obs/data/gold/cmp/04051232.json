@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -61,7 +62,8 @@
    "202509": 24250764.48,
    "202512": 28555869.23,
    "202603": 27152577.39,
-   "202606": 27879801.91
+   "202606": 27879801.91,
+   "202609": 28577067.76
   },
   "patrimonio_liquido": {
    "202503": 5737130.08,
@@ -69,7 +71,8 @@
    "202509": 6279348.95,
    "202512": 6304086.74,
    "202603": 6774370.58,
-   "202606": 7167031.54
+   "202606": 7167031.54,
+   "202609": 7586711.42
   },
   "carteira_credito": {
    "202503": 0.0,
@@ -77,7 +80,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "captacoes": {
    "202503": 15410241.37,
@@ -85,7 +89,8 @@
    "202509": 15811895.62,
    "202512": 19359866.77,
    "202603": 17113593.64,
-   "202606": 17666075.06
+   "202606": 17666075.06,
+   "202609": 17715275.73
   },
   "lucro_liquido": {
    "202503": 765549.74,
@@ -93,7 +98,8 @@
    "202509": 253803.14,
    "202512": 927540.93,
    "202603": 470283.84,
-   "202606": 862944.8
+   "202606": 862944.8,
+   "202609": 419679.88
   },
   "roe_periodo": {
    "202503": 13.343775185937565,
@@ -101,7 +107,8 @@
    "202509": 4.041870296123613,
    "202512": 14.713327532672876,
    "202603": 6.94210383749039,
-   "202606": 12.040477221061595
+   "202606": 12.040477221061595,
+   "202609": 5.531775979954171
   },
   "cart_ativo_pct": {
    "202503": 0.0,
@@ -109,60 +116,61 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   }
  },
- "gerado_em": "2026-11-09T21:38:28+00:00",
+ "gerado_em": "2026-12-15T06:57:03+00:00",
  "semelhantes": {
   "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
   "lista": [
    {
-    "cod": "37663090",
-    "nome": "LINA INSTITUICAO DE PAGAMENTO S.A",
+    "cod": "44471172",
+    "nome": "INICIADOR INSTITUICAO DE PAGAMENTO LTDA",
     "sr": null,
-    "ativo_brl": 27794509.93
+    "ativo_brl": 28603087.62
    },
    {
     "cod": "23241540",
     "nome": "CREBEL - COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS COLABORADORES DAS EMPRESAS BELGO BEKAERT - CREBEL LTDA.",
     "sr": "S5",
-    "ativo_brl": 28176688.91
+    "ativo_brl": 28489627.27
    },
    {
-    "cod": "56392166",
-    "nome": "HARMOS S.A. - SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
-    "sr": "S4",
-    "ativo_brl": 28228720.07
+    "cod": "12473687",
+    "nome": "CONTA PRONTA INSTITUICAO DE PAGAMENTO LTDA - EM LIQUIDAÇÃO EXTRAJUDICIAL",
+    "sr": null,
+    "ativo_brl": 28927210.61
    },
    {
-    "cod": "05040680",
-    "nome": "COOPERATIVA DE CRÉDITO DOS MAGISTRADOS DO ESTADO DO RIO DE JANEIRO LTDA. - MAGICREDI-RJ",
+    "cod": "44019481",
+    "nome": "PEAK SOCIEDADE DE EMPRÉSTIMO ENTRE PESSOAS S.A.",
     "sr": "S5",
-    "ativo_brl": 27533146.43
+    "ativo_brl": 28081712.83
    },
    {
     "cod": "20062766",
     "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS COLABORADORES DO GRUPO EMPRESARIAL A COSTA LTDA.",
     "sr": "S5",
-    "ativo_brl": 28282650.5
+    "ativo_brl": 28039910.85
+   },
+   {
+    "cod": "37663090",
+    "nome": "LINA INSTITUICAO DE PAGAMENTO S.A",
+    "sr": null,
+    "ativo_brl": 27921981.91
    },
    {
     "cod": "35911258",
     "nome": "FARMTECH SOCIEDADE DE CRÉDITO DIRETO S.A.",
     "sr": "S5",
-    "ativo_brl": 27482479.07
+    "ativo_brl": 27889683.6
    },
    {
-    "cod": "00250699",
-    "nome": "AGK CORRETORA DE CAMBIO S.A.",
-    "sr": "S4",
-    "ativo_brl": 27382094.28
-   },
-   {
-    "cod": "57563728",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DAS EMPRESAS DO GRUPO ECONÔMICO RHODIA - CREDIRHODIA",
+    "cod": "04791645",
+    "nome": "COOPERATIVA DE CRÉDITO MÚTUO DOS SERVIDORES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE SÃO PAULO - COOPERALESP",
     "sr": "S5",
-    "ativo_brl": 28428210.31
+    "ativo_brl": 27765902.3
    }
   ]
  }

@@ -51,118 +51,129 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
   "ativo_total": {
    "202512": 1628420.98,
    "202603": 1610654.42,
-   "202606": 1616746.78
+   "202606": 1616746.78,
+   "202609": 1999950.53
   },
   "patrimonio_liquido": {
    "202512": 1621911.65,
    "202603": 1604895.36,
-   "202606": 1611446.01
+   "202606": 1611446.01,
+   "202609": 1988701.54
   },
   "carteira_credito": {
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "captacoes": {
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "lucro_liquido": {
    "202512": -50053.72,
    "202603": -17016.29,
-   "202606": -10465.64
+   "202606": -10465.64,
+   "202609": -28153.17
   },
   "indice_basileia": {
    "202503": 102.226479998461,
    "202506": 102.18560238152901,
    "202509": 148.907813015291,
    "202512": 148.158824491019,
-   "202606": 281.30987721214
+   "202606": 281.30987721214,
+   "202609": 122.083799309383
   },
   "patrimonio_referencia": {
    "202503": 1127442.17,
    "202506": 566626.87,
    "202509": 1008578.87,
    "202512": 990787.9,
-   "202606": 421834.71
+   "202606": 421834.71,
+   "202609": 393681.54
   },
   "rwa": {
    "202503": 1102886.49,
    "202506": 554507.41,
    "202509": 677317.63,
    "202512": 668733.64,
-   "202606": 149953.75
+   "202606": 149953.75,
+   "202609": 322468.29
   },
   "roe_periodo": {
    "202512": -3.086094116162246,
    "202603": -1.0602741103320281,
-   "202606": -0.6494564468840007
+   "202606": -0.6494564468840007,
+   "202609": -1.4156558655855416
   },
   "cart_ativo_pct": {
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   }
  },
- "gerado_em": "2026-11-09T21:38:29+00:00",
+ "gerado_em": "2026-12-15T06:57:04+00:00",
  "semelhantes": {
   "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
   "lista": [
    {
-    "cod": "40819834",
-    "nome": "FIDO SOCIEDADE DE EMPRÉSTIMO ENTRE PESSOAS S.A.",
-    "sr": "S5",
-    "ativo_brl": 1638564.7
+    "cod": "57487320",
+    "nome": "PAPEL INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 2000000.0
    },
    {
-    "cod": "16854999",
-    "nome": "SINGRATUR CORRETORA DE CÂMBIO LTDA",
+    "cod": "18340695",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DA INDÚSTRIA DE PAPÉIS SUDESTE LTDA . - CREDESTE",
     "sr": "S5",
-    "ativo_brl": 1580653.79
+    "ativo_brl": 1981727.55
    },
    {
-    "cod": "63436443",
-    "nome": "IGUÁ CORRETORA DE CÂMBIO LTDA.",
+    "cod": "34139916",
+    "nome": "EMCASH SERVIÇOS FINANCEIROS SOCIEDADE DE EMPRÉSTIMO ENTRE PESSOAS S.A.",
+    "sr": "S5",
+    "ativo_brl": 2024056.52
+   },
+   {
+    "cod": "77162881",
+    "nome": "DEBONI DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA",
     "sr": "S4",
-    "ativo_brl": 1565853.05
+    "ativo_brl": 1941639.18
    },
    {
-    "cod": "10548608",
-    "nome": "COOPERATIVA DE CRÉDITO DE SERVIDORES DA UESC - UESCOOP",
+    "cod": "52137361",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES DA PREFEITURA MUNICIPAL DE VOTORANTIM",
     "sr": "S5",
-    "ativo_brl": 1693360.36
+    "ativo_brl": 1939074.48
    },
    {
-    "cod": "27348513",
-    "nome": "FINANCRED - SOCIEDADE DE CRÉDITO AO MICROEMPREENDEDOR E A EMPRESA DE PEQUENO PORTE LTDA.",
+    "cod": "06942423",
+    "nome": "COOPERATIVA DE CRÉDITO MÚTUO DOS TRABALHADORES DO SISTEMA FINANCEIRO DE CURITIBA E REGIÃO - COOPCREFI",
     "sr": "S5",
-    "ativo_brl": 1540821.13
+    "ativo_brl": 2110034.45
    },
    {
-    "cod": "20177390",
-    "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS TRABALHADORES DO GRUPO EMPRESARIAL ITATIAIA LTDA. - COOPERITA",
+    "cod": "47593544",
+    "nome": "RED SOCIEDADE DE CRÉDITO DIRETO S.A.",
     "sr": "S5",
-    "ativo_brl": 1513659.76
+    "ativo_brl": 1876811.4
    },
    {
-    "cod": "08931800",
-    "nome": "COOPERATIVA DE CRÉDITO DOS EMPREGADOS DA CBA ITAPISSUMA E EMPREGADOS DE EMPRESAS PRESTADORA DE SERVIÇOS INDUSTRIAIS, NO ESTADO DE PERNAMBUCO - CREDCOOPE",
+    "cod": "07651495",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS FUNCIONÁRIOS DO PODER JUDICIÁRIO E SERVIDORES PÚBLICOS DO ESTADO DE SÃO PAULO - SPCRED",
     "sr": "S5",
-    "ativo_brl": 1483085.55
-   },
-   {
-    "cod": "04152107",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES DA POLÍCIA MILITAR DO ESTADO DE SÃO PAULO DA REGIÃO CENTRO-OESTE PAULISTA - CREDMIL",
-    "sr": "S5",
-    "ativo_brl": 1780831.9
+    "ativo_brl": 2152050.32
    }
   ]
  }

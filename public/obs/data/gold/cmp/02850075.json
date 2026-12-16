@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -101,7 +102,8 @@
    "202509": 2081513.74,
    "202512": 2071645.19,
    "202603": 2140680.47,
-   "202606": 2198840.85
+   "202606": 2198840.85,
+   "202609": 2255265.0
   },
   "patrimonio_liquido": {
    "201503": 1588450.6,
@@ -149,7 +151,8 @@
    "202509": 1948780.72,
    "202512": 1952923.88,
    "202603": 2020467.2,
-   "202606": 2082775.64
+   "202606": 2082775.64,
+   "202609": 2136895.94
   },
   "carteira_credito": {
    "201503": 998720.49,
@@ -197,7 +200,8 @@
    "202509": 1036286.2,
    "202512": 1010469.89,
    "202603": 1127708.6,
-   "202606": 1121582.08
+   "202606": 1121582.08,
+   "202609": 1161508.11
   },
   "carteira_pf": {
    "202503": 996619.53,
@@ -205,7 +209,8 @@
    "202509": 1041213.12,
    "202512": 1015446.42,
    "202603": 1133291.28,
-   "202606": 1127091.08
+   "202606": 1127091.08,
+   "202609": 1167342.51
   },
   "captacoes": {
    "201503": 0.0,
@@ -253,7 +258,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "lucro_liquido": {
    "201503": 24493.72,
@@ -301,7 +307,8 @@
    "202509": 15497.76,
    "202512": -10088.56,
    "202603": -20171.19,
-   "202606": 11027.63
+   "202606": 11027.63,
+   "202609": 18296.57
   },
   "indice_basileia": {
    "202503": 101.29305897620699,
@@ -309,7 +316,8 @@
    "202509": 100.40252881651399,
    "202512": 102.26364933610199,
    "202603": 100.49899193721402,
-   "202606": 102.85628650624801
+   "202606": 102.85628650624801,
+   "202609": 104.817621578236
   },
   "patrimonio_referencia": {
    "202503": 1923950.79,
@@ -317,7 +325,8 @@
    "202509": 1948280.72,
    "202512": 1952923.88,
    "202603": 2020467.2,
-   "202606": 2082775.64
+   "202606": 2082775.64,
+   "202609": 2136895.94
   },
   "rwa": {
    "202503": 1694679.18,
@@ -325,7 +334,8 @@
    "202509": 1732687.56,
    "202512": 1701912.87,
    "202603": 1804693.89,
-   "202606": 1819196.22
+   "202606": 1819196.22,
+   "202609": 1834353.74
   },
   "provisao_credito": {
    "202503": 5903.64,
@@ -333,7 +343,8 @@
    "202509": 5207.52,
    "202512": 5077.86,
    "202603": 5666.89,
-   "202606": 5636.09
+   "202606": 5636.09,
+   "202609": 5836.73
   },
   "roe_periodo": {
    "201503": 1.5419881487028932,
@@ -381,7 +392,8 @@
    "202509": 0.7952541730811048,
    "202512": -0.5165874667885161,
    "202603": -0.9983428585230189,
-   "202606": 0.5294679747646751
+   "202606": 0.5294679747646751,
+   "202609": 0.8562218523378354
   },
   "cart_ativo_pct": {
    "201503": 55.61306978442868,
@@ -429,7 +441,8 @@
    "202509": 49.7852202503357,
    "202512": 48.7762042881484,
    "202603": 52.679912570043676,
-   "202606": 51.00787899224266
+   "202606": 51.00787899224266,
+   "202609": 51.50206782794927
   },
   "atraso15_consignado_pf": {
    "202503": 0.0,
@@ -437,60 +450,61 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   }
  },
- "gerado_em": "2026-11-09T21:38:28+00:00",
+ "gerado_em": "2026-12-15T06:57:03+00:00",
  "semelhantes": {
   "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
   "lista": [
    {
-    "cod": "03674133",
-    "nome": "COOPERATIVA DE CRÉDITO MÚTUO DOS EMPREGADOS EM INSTITUIÇÕES DO SISTEMA FINANCEIRO NAS REGIÕES DE SÃO PAULO E CAMPINAS (SP) - CREDISCOOP",
-    "sr": "S5",
-    "ativo_brl": 2162956.06
-   },
-   {
-    "cod": "77162881",
-    "nome": "DEBONI DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA",
-    "sr": "S4",
-    "ativo_brl": 2134141.78
-   },
-   {
     "cod": "58526733",
     "nome": "DIVI SOCIEDADE DE CREDITO DIRETO S.A.",
     "sr": "S5",
-    "ativo_brl": 2074707.33
+    "ativo_brl": 2242614.89
    },
    {
     "cod": "10749264",
     "nome": "GDC PARTNERS SERVIÇOS FIDUCIÁRIOS DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
     "sr": "S5",
-    "ativo_brl": 2029101.09
-   },
-   {
-    "cod": "37943755",
-    "nome": "PLUGGY BRASIL INSTITUICAO DE PAGAMENTO LTDA",
-    "sr": null,
-    "ativo_brl": 2394445.9
-   },
-   {
-    "cod": "53058329",
-    "nome": "LA FINTECA INSTITUICAO DE PAGAMENTO LTDA",
-    "sr": null,
-    "ativo_brl": 2443769.48
+    "ativo_brl": 2361860.78
    },
    {
     "cod": "28762249",
     "nome": "SADOC SOCIEDADE CORRETORA DE CÂMBIO LTDA.",
     "sr": "S5",
-    "ativo_brl": 2496289.56
+    "ativo_brl": 2362960.32
    },
    {
-    "cod": "47593544",
-    "nome": "RED SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "cod": "07651495",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS FUNCIONÁRIOS DO PODER JUDICIÁRIO E SERVIDORES PÚBLICOS DO ESTADO DE SÃO PAULO - SPCRED",
     "sr": "S5",
-    "ativo_brl": 2514341.58
+    "ativo_brl": 2152050.32
+   },
+   {
+    "cod": "34139916",
+    "nome": "EMCASH SERVIÇOS FINANCEIROS SOCIEDADE DE EMPRÉSTIMO ENTRE PESSOAS S.A.",
+    "sr": "S5",
+    "ativo_brl": 2024056.52
+   },
+   {
+    "cod": "57487320",
+    "nome": "PAPEL INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 2000000.0
+   },
+   {
+    "cod": "51982600",
+    "nome": "DELEND INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 1999950.53
+   },
+   {
+    "cod": "42445122",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DA PONTIFÍCIA UNIVERSIDADE CATÓLICA DO RIO DE JANEIRO E EMPREGADOS EM ESTABELECIMENTOS PRIVADOS DE ENSINO DO MUNICÍPIO DO RIO DE JANEIRO LTDA.",
+    "sr": "S5",
+    "ativo_brl": 2617317.32
    }
   ]
  }

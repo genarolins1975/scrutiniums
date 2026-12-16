@@ -9,7 +9,7 @@
   "licenca": "dados abertos do BCB",
   "nivel": "A — registro administrativo do supervisor, mensal"
  },
- "gerado_em": "2026-11-09T21:38:48+00:00",
+ "gerado_em": "2026-11-26T20:22:23+00:00",
  "faixas": [
   {
    "id": "ate90",
@@ -56,50 +56,50 @@
  ],
  "brasil": {
   "total": {
-   "saldo": 7755141146729.85,
-   "a_vencer": 7472409995158.817,
-   "vencido": 282731151571.0322,
+   "saldo": 7756079724853.681,
+   "a_vencer": 7473328192015.207,
+   "vencido": 282751532838.47363,
    "vencido_pct": 3.65,
    "faixas": {
-    "ate90": 1491942960281.191,
-    "de91a360": 1681039283460.4573,
-    "de361a1080": 1925370325406.2195,
-    "de1081a1800": 890296170339.7299,
-    "de1801a5400": 1164238253278.1597,
-    "mais5400": 319523002393.0598
+    "ate90": 1492571427558.2698,
+    "de91a360": 1681168073090.4775,
+    "de361a1080": 1925498787454.1304,
+    "de1081a1800": 890314601240.9099,
+    "de1801a5400": 1164252190302.2695,
+    "mais5400": 319523112369.14984
    },
    "shares": {
     "ate90": 19.97,
     "de91a360": 22.5,
-    "de361a1080": 25.77,
+    "de361a1080": 25.76,
     "de1081a1800": 11.91,
     "de1801a5400": 15.58,
     "mais5400": 4.28
    },
-   "curto_12m_pct": 42.46,
+   "curto_12m_pct": 42.47,
    "medio_1a5_pct": 37.68,
-   "longo_5a_pct": 19.86,
+   "longo_5a_pct": 19.85,
    "prazo_medio_anos": 3.52,
    "d12": {
-    "curto_12m_pct": -0.54,
-    "longo_5a_pct": 0.61,
+    "curto_12m_pct": -0.53,
+    "longo_5a_pct": 0.6,
     "prazo_medio_anos": 0.08,
     "vencido_pct": 0.62,
-    "a_vencer_pct": 7.6
+    "a_vencer_pct": 7.61
    }
   },
   "PF": {
-   "saldo": 4785228356861.294,
-   "a_vencer": 4561943874485.038,
-   "vencido": 223284482376.25586,
+   "saldo": 4785358635287.658,
+   "a_vencer": 4562066430752.697,
+   "vencido": 223292204534.96094,
    "vencido_pct": 4.67,
    "faixas": {
-    "ate90": 800030199977.5009,
-    "de91a360": 998794600880.5781,
-    "de361a1080": 1128524036950.5898,
-    "de1081a1800": 567953880031.5796,
-    "de1801a5400": 808807497969.0497,
-    "mais5400": 257833658675.7399
+    "ate90": 800050098841.1095,
+    "de91a360": 998831384952.1583,
+    "de361a1080": 1128567943806.2097,
+    "de1081a1800": 567965326970.3898,
+    "de1801a5400": 808817961601.6997,
+    "mais5400": 257833714581.1299
    },
    "shares": {
     "ate90": 17.54,
@@ -122,36 +122,36 @@
    }
   },
   "PJ": {
-   "saldo": 2969912789868.5537,
-   "a_vencer": 2910466120673.779,
-   "vencido": 59446669194.7749,
+   "saldo": 2970721089566.0234,
+   "a_vencer": 2911261761262.509,
+   "vencido": 59459328303.51465,
    "vencido_pct": 2.0,
    "faixas": {
-    "ate90": 691912760303.6901,
-    "de91a360": 682244682579.8792,
-    "de361a1080": 796846288455.6296,
-    "de1081a1800": 322342290308.14996,
-    "de1801a5400": 355430755309.1098,
-    "mais5400": 61689343717.31997
+    "ate90": 692521328717.16,
+    "de91a360": 682336688138.3191,
+    "de361a1080": 796930843647.92,
+    "de1081a1800": 322349274270.52,
+    "de1801a5400": 355434228700.5698,
+    "mais5400": 61689397788.01997
    },
    "shares": {
-    "ate90": 23.77,
+    "ate90": 23.79,
     "de91a360": 23.44,
-    "de361a1080": 27.38,
-    "de1081a1800": 11.08,
+    "de361a1080": 27.37,
+    "de1081a1800": 11.07,
     "de1801a5400": 12.21,
     "mais5400": 2.12
    },
-   "curto_12m_pct": 47.21,
+   "curto_12m_pct": 47.23,
    "medio_1a5_pct": 38.45,
    "longo_5a_pct": 14.33,
    "prazo_medio_anos": 2.77,
    "d12": {
-    "curto_12m_pct": -0.97,
+    "curto_12m_pct": -0.95,
     "longo_5a_pct": 0.47,
     "prazo_medio_anos": 0.08,
     "vencido_pct": 0.4,
-    "a_vencer_pct": 5.27
+    "a_vencer_pct": 5.3
    }
   }
  },
@@ -831,21 +831,21 @@
   {
    "ref": "2026-05",
    "total": {
-    "a_vencer": 7321244795669.753,
+    "a_vencer": 7321247533405.953,
     "vencido_pct": 3.6,
     "curto_12m_pct": 42.38,
     "longo_5a_pct": 19.73,
     "prazo_medio_anos": 3.51
    },
    "PF": {
-    "a_vencer": 4475801067129.103,
+    "a_vencer": 4475803488726.303,
     "vencido_pct": 4.63,
     "curto_12m_pct": 39.45,
     "longo_5a_pct": 23.01,
     "prazo_medio_anos": 3.95
    },
    "PJ": {
-    "a_vencer": 2845443728540.651,
+    "a_vencer": 2845444044679.6504,
     "vencido_pct": 1.93,
     "curto_12m_pct": 47.0,
     "longo_5a_pct": 14.58,
@@ -855,21 +855,21 @@
   {
    "ref": "2026-06",
    "total": {
-    "a_vencer": 7377888724486.941,
+    "a_vencer": 7377782851232.925,
     "vencido_pct": 3.46,
     "curto_12m_pct": 42.47,
     "longo_5a_pct": 19.79,
     "prazo_medio_anos": 3.51
    },
    "PF": {
-    "a_vencer": 4481796384736.681,
-    "vencido_pct": 4.45,
+    "a_vencer": 4481680313777.553,
+    "vencido_pct": 4.44,
     "curto_12m_pct": 39.27,
     "longo_5a_pct": 23.21,
     "prazo_medio_anos": 3.98
    },
    "PJ": {
-    "a_vencer": 2896092339750.2607,
+    "a_vencer": 2896102537455.3716,
     "vencido_pct": 1.89,
     "curto_12m_pct": 47.42,
     "longo_5a_pct": 14.49,
@@ -879,21 +879,21 @@
   {
    "ref": "2026-07",
    "total": {
-    "a_vencer": 7378070210208.65,
+    "a_vencer": 7378078100612.8,
     "vencido_pct": 3.55,
     "curto_12m_pct": 42.24,
     "longo_5a_pct": 19.84,
     "prazo_medio_anos": 3.53
    },
    "PF": {
-    "a_vencer": 4513847751784.38,
+    "a_vencer": 4513851805402.38,
     "vencido_pct": 4.54,
     "curto_12m_pct": 39.43,
     "longo_5a_pct": 23.25,
     "prazo_medio_anos": 3.98
    },
    "PJ": {
-    "a_vencer": 2864222458424.27,
+    "a_vencer": 2864226295210.4204,
     "vencido_pct": 1.96,
     "curto_12m_pct": 46.67,
     "longo_5a_pct": 14.48,
@@ -903,23 +903,23 @@
   {
    "ref": "2026-08",
    "total": {
-    "a_vencer": 7439694780174.5205,
+    "a_vencer": 7437713729660.689,
     "vencido_pct": 3.64,
-    "curto_12m_pct": 42.34,
+    "curto_12m_pct": 42.35,
     "longo_5a_pct": 19.81,
     "prazo_medio_anos": 3.52
    },
    "PF": {
-    "a_vencer": 4553071574158.939,
+    "a_vencer": 4553073737947.649,
     "vencido_pct": 4.68,
     "curto_12m_pct": 39.55,
     "longo_5a_pct": 23.22,
     "prazo_medio_anos": 3.98
    },
    "PJ": {
-    "a_vencer": 2886623206015.5806,
+    "a_vencer": 2884639991713.0405,
     "vencido_pct": 1.96,
-    "curto_12m_pct": 46.75,
+    "curto_12m_pct": 46.78,
     "longo_5a_pct": 14.45,
     "prazo_medio_anos": 2.81
    }
@@ -927,23 +927,23 @@
   {
    "ref": "2026-09",
    "total": {
-    "a_vencer": 7472409995158.817,
+    "a_vencer": 7473328192015.207,
     "vencido_pct": 3.65,
-    "curto_12m_pct": 42.46,
-    "longo_5a_pct": 19.86,
+    "curto_12m_pct": 42.47,
+    "longo_5a_pct": 19.85,
     "prazo_medio_anos": 3.52
    },
    "PF": {
-    "a_vencer": 4561943874485.038,
+    "a_vencer": 4562066430752.697,
     "vencido_pct": 4.67,
     "curto_12m_pct": 39.43,
     "longo_5a_pct": 23.38,
     "prazo_medio_anos": 4.0
    },
    "PJ": {
-    "a_vencer": 2910466120673.779,
+    "a_vencer": 2911261761262.509,
     "vencido_pct": 2.0,
-    "curto_12m_pct": 47.21,
+    "curto_12m_pct": 47.23,
     "longo_5a_pct": 14.33,
     "prazo_medio_anos": 2.77
    }
@@ -954,12 +954,12 @@
    "uf": "AC",
    "nome": "Acre",
    "regiao": "Norte",
-   "saldo": 20105672367.26995,
-   "a_vencer": 19068122875.56,
+   "saldo": 20106547552.759964,
+   "a_vencer": 19069148314.28,
    "share_a_vencer": 0.26,
    "vencido_pct": 5.16,
    "curto_12m_pct": 39.02,
-   "medio_1a5_pct": 43.28,
+   "medio_1a5_pct": 43.29,
    "longo_5a_pct": 17.69,
    "prazo_medio_anos": 3.33,
    "shares": {
@@ -971,14 +971,14 @@
     "mais5400": 2.96
    },
    "pf": {
-    "a_vencer": 14421393664.369997,
+    "a_vencer": 14422289596.419998,
     "vencido_pct": 5.93,
     "curto_12m_pct": 39.96,
     "longo_5a_pct": 15.67,
     "prazo_medio_anos": 3.06
    },
    "pj": {
-    "a_vencer": 4646729211.190002,
+    "a_vencer": 4646858717.8600025,
     "vencido_pct": 2.7,
     "curto_12m_pct": 36.11,
     "longo_5a_pct": 23.97,
@@ -997,8 +997,8 @@
    "uf": "AL",
    "nome": "Alagoas",
    "regiao": "Nordeste",
-   "saldo": 61449484394.340096,
-   "a_vencer": 58522844644.63998,
+   "saldo": 61441546549.96012,
+   "a_vencer": 58514558685.589966,
    "share_a_vencer": 0.78,
    "vencido_pct": 4.76,
    "curto_12m_pct": 41.56,
@@ -1009,19 +1009,19 @@
     "ate90": 19.4,
     "de91a360": 22.15,
     "de361a1080": 25.48,
-    "de1081a1800": 12.11,
+    "de1081a1800": 12.12,
     "de1801a5400": 16.05,
     "mais5400": 4.8
    },
    "pf": {
-    "a_vencer": 42171510025.79999,
+    "a_vencer": 42162819075.17998,
     "vencido_pct": 5.69,
     "curto_12m_pct": 42.32,
     "longo_5a_pct": 22.48,
     "prazo_medio_anos": 3.9
    },
    "pj": {
-    "a_vencer": 16351334618.839987,
+    "a_vencer": 16351739610.409988,
     "vencido_pct": 2.29,
     "curto_12m_pct": 39.59,
     "longo_5a_pct": 16.65,
@@ -1040,40 +1040,40 @@
    "uf": "AM",
    "nome": "Amazonas",
    "regiao": "Norte",
-   "saldo": 82098549615.4199,
-   "a_vencer": 78757061781.48004,
-   "share_a_vencer": 1.05,
-   "vencido_pct": 4.07,
-   "curto_12m_pct": 41.43,
-   "medio_1a5_pct": 40.72,
-   "longo_5a_pct": 17.85,
-   "prazo_medio_anos": 3.26,
+   "saldo": 82237469131.6401,
+   "a_vencer": 78897304282.26004,
+   "share_a_vencer": 1.06,
+   "vencido_pct": 4.06,
+   "curto_12m_pct": 41.55,
+   "medio_1a5_pct": 40.64,
+   "longo_5a_pct": 17.82,
+   "prazo_medio_anos": 3.25,
    "shares": {
-    "ate90": 19.03,
-    "de91a360": 22.4,
-    "de361a1080": 28.42,
-    "de1081a1800": 12.3,
-    "de1801a5400": 14.94,
-    "mais5400": 2.92
+    "ate90": 19.2,
+    "de91a360": 22.35,
+    "de361a1080": 28.36,
+    "de1081a1800": 12.27,
+    "de1801a5400": 14.91,
+    "mais5400": 2.91
    },
    "pf": {
-    "a_vencer": 44831322439.79001,
+    "a_vencer": 44813189076.50001,
     "vencido_pct": 5.33,
     "curto_12m_pct": 42.7,
     "longo_5a_pct": 18.56,
     "prazo_medio_anos": 3.41
    },
    "pj": {
-    "a_vencer": 33925739341.690025,
-    "vencido_pct": 2.35,
-    "curto_12m_pct": 39.75,
-    "longo_5a_pct": 16.92,
-    "prazo_medio_anos": 3.05
+    "a_vencer": 34084115205.760025,
+    "vencido_pct": 2.34,
+    "curto_12m_pct": 40.03,
+    "longo_5a_pct": 16.84,
+    "prazo_medio_anos": 3.03
    },
-   "d12_curto_12m_pp": 0.61,
-   "d12_prazo_medio_anos": -0.01,
+   "d12_curto_12m_pp": 0.73,
+   "d12_prazo_medio_anos": -0.02,
    "posicoes": {
-    "curto_12m_pct": 10,
+    "curto_12m_pct": 9,
     "longo_5a_pct": 18,
     "prazo_medio_anos": 23,
     "vencido_pct": 17
@@ -1083,8 +1083,8 @@
    "uf": "AP",
    "nome": "Amapá",
    "regiao": "Norte",
-   "saldo": 20025715237.660023,
-   "a_vencer": 19234739440.979992,
+   "saldo": 20026987951.340027,
+   "a_vencer": 19235704781.63,
    "share_a_vencer": 0.26,
    "vencido_pct": 3.95,
    "curto_12m_pct": 37.86,
@@ -1100,17 +1100,17 @@
     "mais5400": 2.12
    },
    "pf": {
-    "a_vencer": 13114733095.209991,
+    "a_vencer": 13115667506.44,
     "vencido_pct": 4.57,
     "curto_12m_pct": 37.93,
     "longo_5a_pct": 18.19,
     "prazo_medio_anos": 3.3
    },
    "pj": {
-    "a_vencer": 6120006345.77,
+    "a_vencer": 6120037275.190001,
     "vencido_pct": 2.6,
-    "curto_12m_pct": 37.71,
-    "longo_5a_pct": 21.68,
+    "curto_12m_pct": 37.72,
+    "longo_5a_pct": 21.67,
     "prazo_medio_anos": 3.58
    },
    "d12_curto_12m_pp": 0.29,
@@ -1126,33 +1126,33 @@
    "uf": "BA",
    "nome": "Bahia",
    "regiao": "Nordeste",
-   "saldo": 304142289696.8688,
-   "a_vencer": 289830719787.7399,
+   "saldo": 304163073545.73883,
+   "a_vencer": 289862684317.09973,
    "share_a_vencer": 3.88,
-   "vencido_pct": 4.71,
+   "vencido_pct": 4.7,
    "curto_12m_pct": 41.11,
    "medio_1a5_pct": 38.27,
-   "longo_5a_pct": 20.63,
+   "longo_5a_pct": 20.62,
    "prazo_medio_anos": 3.6,
    "shares": {
     "ate90": 19.25,
     "de91a360": 21.86,
     "de361a1080": 24.97,
     "de1081a1800": 13.3,
-    "de1801a5400": 16.63,
+    "de1801a5400": 16.62,
     "mais5400": 4.0
    },
    "pf": {
-    "a_vencer": 185916986829.87988,
+    "a_vencer": 185918611454.4997,
     "vencido_pct": 6.01,
     "curto_12m_pct": 43.81,
     "longo_5a_pct": 20.13,
     "prazo_medio_anos": 3.56
    },
    "pj": {
-    "a_vencer": 103913732957.86003,
+    "a_vencer": 103944072862.60007,
     "vencido_pct": 2.27,
-    "curto_12m_pct": 36.27,
+    "curto_12m_pct": 36.28,
     "longo_5a_pct": 21.51,
     "prazo_medio_anos": 3.68
    },
@@ -1169,33 +1169,33 @@
    "uf": "CE",
    "nome": "Ceará",
    "regiao": "Nordeste",
-   "saldo": 180056201458.64005,
-   "a_vencer": 172644258042.74997,
+   "saldo": 180064523704.79987,
+   "a_vencer": 172652001104.44998,
    "share_a_vencer": 2.31,
    "vencido_pct": 4.12,
    "curto_12m_pct": 39.88,
    "medio_1a5_pct": 35.92,
-   "longo_5a_pct": 24.2,
+   "longo_5a_pct": 24.19,
    "prazo_medio_anos": 4.11,
    "shares": {
     "ate90": 18.82,
     "de91a360": 21.06,
-    "de361a1080": 24.37,
+    "de361a1080": 24.38,
     "de1081a1800": 11.55,
     "de1801a5400": 17.76,
-    "mais5400": 6.44
+    "mais5400": 6.43
    },
    "pf": {
-    "a_vencer": 114241988370.34998,
+    "a_vencer": 114248159138.66,
     "vencido_pct": 4.91,
-    "curto_12m_pct": 42.09,
-    "longo_5a_pct": 23.12,
+    "curto_12m_pct": 42.1,
+    "longo_5a_pct": 23.11,
     "prazo_medio_anos": 3.97
    },
    "pj": {
-    "a_vencer": 58402269672.399994,
+    "a_vencer": 58403841965.78999,
     "vencido_pct": 2.52,
-    "curto_12m_pct": 35.55,
+    "curto_12m_pct": 35.56,
     "longo_5a_pct": 26.31,
     "prazo_medio_anos": 4.39
    },
@@ -1212,34 +1212,34 @@
    "uf": "DF",
    "nome": "Distrito Federal",
    "regiao": "Centro-Oeste",
-   "saldo": 182005675034.95966,
-   "a_vencer": 177301126326.17004,
+   "saldo": 182050050524.30963,
+   "a_vencer": 177346280409.16,
    "share_a_vencer": 2.37,
    "vencido_pct": 2.58,
    "curto_12m_pct": 31.28,
-   "medio_1a5_pct": 34.69,
-   "longo_5a_pct": 34.03,
+   "medio_1a5_pct": 34.7,
+   "longo_5a_pct": 34.02,
    "prazo_medio_anos": 4.97,
    "shares": {
     "ate90": 14.8,
     "de91a360": 16.48,
     "de361a1080": 22.48,
     "de1081a1800": 12.22,
-    "de1801a5400": 28.23,
+    "de1801a5400": 28.22,
     "mais5400": 5.8
    },
    "pf": {
-    "a_vencer": 105979512717.15002,
+    "a_vencer": 105984666982.81001,
     "vencido_pct": 3.41,
     "curto_12m_pct": 36.24,
-    "longo_5a_pct": 27.37,
+    "longo_5a_pct": 27.36,
     "prazo_medio_anos": 4.55
    },
    "pj": {
-    "a_vencer": 71321613609.02002,
+    "a_vencer": 71361613426.34999,
     "vencido_pct": 1.33,
-    "curto_12m_pct": 23.9,
-    "longo_5a_pct": 43.93,
+    "curto_12m_pct": 23.92,
+    "longo_5a_pct": 43.9,
     "prazo_medio_anos": 5.6
    },
    "d12_curto_12m_pp": 0.23,
@@ -1255,12 +1255,12 @@
    "uf": "ES",
    "nome": "Espírito Santo",
    "regiao": "Sudeste",
-   "saldo": 134807961774.72029,
-   "a_vencer": 130426818056.79015,
+   "saldo": 134834452621.32999,
+   "a_vencer": 130452636317.19005,
    "share_a_vencer": 1.75,
    "vencido_pct": 3.25,
    "curto_12m_pct": 45.72,
-   "medio_1a5_pct": 37.99,
+   "medio_1a5_pct": 37.98,
    "longo_5a_pct": 16.3,
    "prazo_medio_anos": 3.05,
    "shares": {
@@ -1272,14 +1272,14 @@
     "mais5400": 2.76
    },
    "pf": {
-    "a_vencer": 77243200571.84013,
+    "a_vencer": 77265289526.05005,
     "vencido_pct": 4.09,
-    "curto_12m_pct": 41.23,
+    "curto_12m_pct": 41.24,
     "longo_5a_pct": 21.66,
     "prazo_medio_anos": 3.71
    },
    "pj": {
-    "a_vencer": 53183617484.95001,
+    "a_vencer": 53187346791.13999,
     "vencido_pct": 2.0,
     "curto_12m_pct": 52.22,
     "longo_5a_pct": 8.51,
@@ -1298,14 +1298,14 @@
    "uf": "GO",
    "nome": "Goiás",
    "regiao": "Centro-Oeste",
-   "saldo": 349861976561.17053,
-   "a_vencer": 331909973664.18005,
+   "saldo": 349851865866.5298,
+   "a_vencer": 331895834655.01996,
    "share_a_vencer": 4.44,
    "vencido_pct": 5.13,
    "curto_12m_pct": 38.5,
-   "medio_1a5_pct": 40.28,
-   "longo_5a_pct": 21.22,
-   "prazo_medio_anos": 3.8,
+   "medio_1a5_pct": 40.27,
+   "longo_5a_pct": 21.23,
+   "prazo_medio_anos": 3.81,
    "shares": {
     "ate90": 15.45,
     "de91a360": 23.05,
@@ -1315,21 +1315,21 @@
     "mais5400": 5.08
    },
    "pf": {
-    "a_vencer": 244317567240.72006,
+    "a_vencer": 244305178512.84,
     "vencido_pct": 5.74,
     "curto_12m_pct": 36.23,
-    "longo_5a_pct": 24.84,
+    "longo_5a_pct": 24.85,
     "prazo_medio_anos": 4.25
    },
    "pj": {
-    "a_vencer": 87592406423.45998,
+    "a_vencer": 87590656142.17996,
     "vencido_pct": 3.39,
     "curto_12m_pct": 44.84,
     "longo_5a_pct": 11.14,
     "prazo_medio_anos": 2.55
    },
    "d12_curto_12m_pp": -1.7,
-   "d12_prazo_medio_anos": 0.2,
+   "d12_prazo_medio_anos": 0.21,
    "posicoes": {
     "curto_12m_pct": 20,
     "longo_5a_pct": 8,
@@ -1341,31 +1341,31 @@
    "uf": "MA",
    "nome": "Maranhão",
    "regiao": "Nordeste",
-   "saldo": 116073229777.10995,
-   "a_vencer": 108431371424.24991,
+   "saldo": 116102897502.84013,
+   "a_vencer": 108462188056.85986,
    "share_a_vencer": 1.45,
    "vencido_pct": 6.58,
    "curto_12m_pct": 40.72,
    "medio_1a5_pct": 42.43,
-   "longo_5a_pct": 16.85,
+   "longo_5a_pct": 16.84,
    "prazo_medio_anos": 3.3,
    "shares": {
-    "ate90": 17.3,
+    "ate90": 17.29,
     "de91a360": 23.43,
-    "de361a1080": 28.43,
+    "de361a1080": 28.44,
     "de1081a1800": 14.0,
-    "de1801a5400": 13.22,
+    "de1801a5400": 13.21,
     "mais5400": 3.63
    },
    "pf": {
-    "a_vencer": 83248402710.7399,
+    "a_vencer": 83278950459.65985,
     "vencido_pct": 7.43,
     "curto_12m_pct": 41.34,
-    "longo_5a_pct": 18.79,
+    "longo_5a_pct": 18.78,
     "prazo_medio_anos": 3.5
    },
    "pj": {
-    "a_vencer": 25182968713.510006,
+    "a_vencer": 25183237597.200012,
     "vencido_pct": 3.67,
     "curto_12m_pct": 38.68,
     "longo_5a_pct": 10.43,
@@ -1384,11 +1384,11 @@
    "uf": "MG",
    "nome": "Minas Gerais",
    "regiao": "Sudeste",
-   "saldo": 683355954744.2397,
-   "a_vencer": 658195940154.5493,
+   "saldo": 683286991193.1208,
+   "a_vencer": 658141570944.5795,
    "share_a_vencer": 8.81,
    "vencido_pct": 3.68,
-   "curto_12m_pct": 44.29,
+   "curto_12m_pct": 44.3,
    "medio_1a5_pct": 37.55,
    "longo_5a_pct": 18.16,
    "prazo_medio_anos": 3.33,
@@ -1396,25 +1396,25 @@
     "ate90": 19.89,
     "de91a360": 24.41,
     "de361a1080": 26.12,
-    "de1081a1800": 11.43,
+    "de1081a1800": 11.42,
     "de1801a5400": 14.12,
     "mais5400": 4.04
    },
    "pf": {
-    "a_vencer": 431751550934.89935,
-    "vencido_pct": 4.48,
+    "a_vencer": 431715040772.6696,
+    "vencido_pct": 4.47,
     "curto_12m_pct": 40.93,
     "longo_5a_pct": 22.9,
     "prazo_medio_anos": 3.92
    },
    "pj": {
-    "a_vencer": 226444389219.64993,
+    "a_vencer": 226426530171.90982,
     "vencido_pct": 2.13,
     "curto_12m_pct": 50.72,
     "longo_5a_pct": 9.13,
     "prazo_medio_anos": 2.21
    },
-   "d12_curto_12m_pp": -0.38,
+   "d12_curto_12m_pp": -0.37,
    "d12_prazo_medio_anos": 0.07,
    "posicoes": {
     "curto_12m_pct": 3,
@@ -1427,11 +1427,11 @@
    "uf": "MS",
    "nome": "Mato Grosso do Sul",
    "regiao": "Centro-Oeste",
-   "saldo": 143772557724.54974,
-   "a_vencer": 136901350293.21,
+   "saldo": 143754098932.9798,
+   "a_vencer": 136878138281.62004,
    "share_a_vencer": 1.83,
    "vencido_pct": 4.78,
-   "curto_12m_pct": 40.04,
+   "curto_12m_pct": 40.03,
    "medio_1a5_pct": 40.31,
    "longo_5a_pct": 19.66,
    "prazo_medio_anos": 3.56,
@@ -1444,20 +1444,20 @@
     "mais5400": 3.98
    },
    "pf": {
-    "a_vencer": 98086060761.43,
-    "vencido_pct": 5.42,
+    "a_vencer": 98082203497.84001,
+    "vencido_pct": 5.43,
     "curto_12m_pct": 38.02,
     "longo_5a_pct": 20.83,
     "prazo_medio_anos": 3.73
    },
    "pj": {
-    "a_vencer": 38815289531.780014,
+    "a_vencer": 38795934783.78003,
     "vencido_pct": 3.11,
-    "curto_12m_pct": 45.14,
-    "longo_5a_pct": 16.68,
+    "curto_12m_pct": 45.13,
+    "longo_5a_pct": 16.69,
     "prazo_medio_anos": 3.14
    },
-   "d12_curto_12m_pp": -2.1,
+   "d12_curto_12m_pp": -2.11,
    "d12_prazo_medio_anos": 0.3,
    "posicoes": {
     "curto_12m_pct": 15,
@@ -1470,32 +1470,32 @@
    "uf": "MT",
    "nome": "Mato Grosso",
    "regiao": "Centro-Oeste",
-   "saldo": 266096442018.71924,
-   "a_vencer": 254620156112.72992,
+   "saldo": 266046870581.9793,
+   "a_vencer": 254572101812.47006,
    "share_a_vencer": 3.41,
    "vencido_pct": 4.31,
    "curto_12m_pct": 39.69,
-   "medio_1a5_pct": 45.2,
-   "longo_5a_pct": 15.12,
+   "medio_1a5_pct": 45.19,
+   "longo_5a_pct": 15.11,
    "prazo_medio_anos": 3.09,
    "shares": {
     "ate90": 14.39,
     "de91a360": 25.3,
     "de361a1080": 31.48,
-    "de1081a1800": 13.72,
+    "de1081a1800": 13.71,
     "de1801a5400": 12.47,
     "mais5400": 2.64
    },
    "pf": {
-    "a_vencer": 172666379781.62994,
+    "a_vencer": 172617853032.44006,
     "vencido_pct": 5.07,
-    "curto_12m_pct": 38.6,
-    "longo_5a_pct": 17.4,
+    "curto_12m_pct": 38.61,
+    "longo_5a_pct": 17.39,
     "prazo_medio_anos": 3.39
    },
    "pj": {
-    "a_vencer": 81953776331.09998,
-    "vencido_pct": 2.67,
+    "a_vencer": 81954248780.03,
+    "vencido_pct": 2.68,
     "curto_12m_pct": 41.96,
     "longo_5a_pct": 10.31,
     "prazo_medio_anos": 2.46
@@ -1513,9 +1513,9 @@
    "uf": "PA",
    "nome": "Pará",
    "regiao": "Norte",
-   "saldo": 170416395865.87033,
-   "a_vencer": 161861491745.05994,
-   "share_a_vencer": 2.17,
+   "saldo": 170287658557.63055,
+   "a_vencer": 161739786338.3799,
+   "share_a_vencer": 2.16,
    "vencido_pct": 5.02,
    "curto_12m_pct": 42.01,
    "medio_1a5_pct": 42.41,
@@ -1530,14 +1530,14 @@
     "mais5400": 2.83
    },
    "pf": {
-    "a_vencer": 108178122334.05003,
+    "a_vencer": 108058251034.89003,
     "vencido_pct": 6.13,
-    "curto_12m_pct": 42.69,
+    "curto_12m_pct": 42.7,
     "longo_5a_pct": 15.89,
     "prazo_medio_anos": 3.08
    },
    "pj": {
-    "a_vencer": 53683369411.009895,
+    "a_vencer": 53681535303.48989,
     "vencido_pct": 2.7,
     "curto_12m_pct": 40.63,
     "longo_5a_pct": 14.96,
@@ -1556,11 +1556,11 @@
    "uf": "PB",
    "nome": "Paraíba",
    "regiao": "Nordeste",
-   "saldo": 79802447977.97987,
-   "a_vencer": 76144655828.87991,
+   "saldo": 79818122295.3399,
+   "a_vencer": 76159608293.36993,
    "share_a_vencer": 1.02,
    "vencido_pct": 4.58,
-   "curto_12m_pct": 37.77,
+   "curto_12m_pct": 37.78,
    "medio_1a5_pct": 35.58,
    "longo_5a_pct": 26.65,
    "prazo_medio_anos": 4.47,
@@ -1573,20 +1573,20 @@
     "mais5400": 7.66
    },
    "pf": {
-    "a_vencer": 62210870054.199905,
+    "a_vencer": 62225919912.20994,
     "vencido_pct": 4.23,
     "curto_12m_pct": 37.23,
     "longo_5a_pct": 29.54,
     "prazo_medio_anos": 4.83
    },
    "pj": {
-    "a_vencer": 13933785774.680002,
+    "a_vencer": 13933688381.159998,
     "vencido_pct": 6.14,
     "curto_12m_pct": 40.21,
     "longo_5a_pct": 13.73,
     "prazo_medio_anos": 2.86
    },
-   "d12_curto_12m_pp": -0.15,
+   "d12_curto_12m_pp": -0.14,
    "d12_prazo_medio_anos": 0.08,
    "posicoes": {
     "curto_12m_pct": 22,
@@ -1599,12 +1599,12 @@
    "uf": "PE",
    "nome": "Pernambuco",
    "regiao": "Nordeste",
-   "saldo": 177976889331.16992,
-   "a_vencer": 170003685647.62003,
+   "saldo": 178008725358.9898,
+   "a_vencer": 170034085484.23004,
    "share_a_vencer": 2.28,
    "vencido_pct": 4.48,
    "curto_12m_pct": 42.52,
-   "medio_1a5_pct": 36.97,
+   "medio_1a5_pct": 36.98,
    "longo_5a_pct": 20.5,
    "prazo_medio_anos": 3.61,
    "shares": {
@@ -1616,14 +1616,14 @@
     "mais5400": 4.72
    },
    "pf": {
-    "a_vencer": 119278414136.76004,
+    "a_vencer": 119300743063.62006,
     "vencido_pct": 5.4,
     "curto_12m_pct": 42.64,
     "longo_5a_pct": 22.84,
     "prazo_medio_anos": 3.93
    },
    "pj": {
-    "a_vencer": 50725271510.85999,
+    "a_vencer": 50733342420.609985,
     "vencido_pct": 2.25,
     "curto_12m_pct": 42.25,
     "longo_5a_pct": 15.0,
@@ -1642,12 +1642,12 @@
    "uf": "PI",
    "nome": "Piauí",
    "regiao": "Nordeste",
-   "saldo": 68518762488.279724,
-   "a_vencer": 65922767179.72994,
+   "saldo": 68522250670.54982,
+   "a_vencer": 65925719359.77994,
    "share_a_vencer": 0.88,
    "vencido_pct": 3.79,
    "curto_12m_pct": 34.77,
-   "medio_1a5_pct": 34.42,
+   "medio_1a5_pct": 34.43,
    "longo_5a_pct": 30.8,
    "prazo_medio_anos": 5.15,
    "shares": {
@@ -1659,14 +1659,14 @@
     "mais5400": 10.8
    },
    "pf": {
-    "a_vencer": 39579462021.43994,
+    "a_vencer": 39582653001.17994,
     "vencido_pct": 5.17,
-    "curto_12m_pct": 40.77,
-    "longo_5a_pct": 22.23,
-    "prazo_medio_anos": 3.88
+    "curto_12m_pct": 40.78,
+    "longo_5a_pct": 22.22,
+    "prazo_medio_anos": 3.87
    },
    "pj": {
-    "a_vencer": 26343305158.29,
+    "a_vencer": 26343066358.600002,
     "vencido_pct": 1.63,
     "curto_12m_pct": 25.75,
     "longo_5a_pct": 43.69,
@@ -1685,37 +1685,37 @@
    "uf": "PR",
    "nome": "Paraná",
    "regiao": "Sul",
-   "saldo": 576562778286.3508,
-   "a_vencer": 557744801335.9005,
+   "saldo": 576671234618.3912,
+   "a_vencer": 557841248949.2002,
    "share_a_vencer": 7.46,
-   "vencido_pct": 3.26,
-   "curto_12m_pct": 42.0,
+   "vencido_pct": 3.27,
+   "curto_12m_pct": 42.01,
    "medio_1a5_pct": 40.65,
    "longo_5a_pct": 17.34,
    "prazo_medio_anos": 3.28,
    "shares": {
     "ate90": 16.54,
-    "de91a360": 25.47,
+    "de91a360": 25.46,
     "de361a1080": 28.59,
     "de1081a1800": 12.06,
     "de1801a5400": 13.78,
     "mais5400": 3.56
    },
    "pf": {
-    "a_vencer": 346387144461.7406,
+    "a_vencer": 346436311196.55023,
     "vencido_pct": 3.88,
     "curto_12m_pct": 38.69,
     "longo_5a_pct": 23.65,
     "prazo_medio_anos": 4.04
    },
    "pj": {
-    "a_vencer": 211357656874.1599,
+    "a_vencer": 211404937752.65,
     "vencido_pct": 2.24,
-    "curto_12m_pct": 47.43,
+    "curto_12m_pct": 47.44,
     "longo_5a_pct": 7.01,
     "prazo_medio_anos": 2.04
    },
-   "d12_curto_12m_pp": -1.18,
+   "d12_curto_12m_pp": -1.17,
    "d12_prazo_medio_anos": 0.06,
    "posicoes": {
     "curto_12m_pct": 6,
@@ -1728,38 +1728,38 @@
    "uf": "RJ",
    "nome": "Rio de Janeiro",
    "regiao": "Sudeste",
-   "saldo": 580995724899.4513,
-   "a_vencer": 560999233065.3604,
+   "saldo": 581441023434.4705,
+   "a_vencer": 561443191801.1105,
    "share_a_vencer": 7.51,
    "vencido_pct": 3.44,
-   "curto_12m_pct": 36.71,
-   "medio_1a5_pct": 37.77,
-   "longo_5a_pct": 25.52,
-   "prazo_medio_anos": 4.06,
+   "curto_12m_pct": 36.76,
+   "medio_1a5_pct": 37.74,
+   "longo_5a_pct": 25.5,
+   "prazo_medio_anos": 4.05,
    "shares": {
-    "ate90": 18.17,
+    "ate90": 18.22,
     "de91a360": 18.54,
-    "de361a1080": 23.44,
-    "de1081a1800": 14.33,
-    "de1801a5400": 21.73,
+    "de361a1080": 23.42,
+    "de1081a1800": 14.32,
+    "de1801a5400": 21.71,
     "mais5400": 3.79
    },
    "pf": {
-    "a_vencer": 282425255363.7701,
+    "a_vencer": 282428818645.3602,
     "vencido_pct": 5.24,
     "curto_12m_pct": 42.53,
     "longo_5a_pct": 21.52,
     "prazo_medio_anos": 3.69
    },
    "pj": {
-    "a_vencer": 278573977701.5902,
+    "a_vencer": 279014373155.75024,
     "vencido_pct": 1.54,
-    "curto_12m_pct": 30.81,
-    "longo_5a_pct": 29.58,
+    "curto_12m_pct": 30.92,
+    "longo_5a_pct": 29.53,
     "prazo_medio_anos": 4.42
    },
-   "d12_curto_12m_pp": 1.93,
-   "d12_prazo_medio_anos": -0.16,
+   "d12_curto_12m_pp": 1.98,
+   "d12_prazo_medio_anos": -0.17,
    "posicoes": {
     "curto_12m_pct": 25,
     "longo_5a_pct": 4,
@@ -1771,8 +1771,8 @@
    "uf": "RN",
    "nome": "Rio Grande do Norte",
    "regiao": "Nordeste",
-   "saldo": 73801868885.99002,
-   "a_vencer": 70570592377.21996,
+   "saldo": 73799608347.28986,
+   "a_vencer": 70567740379.08,
    "share_a_vencer": 0.94,
    "vencido_pct": 4.38,
    "curto_12m_pct": 37.32,
@@ -1788,14 +1788,14 @@
     "mais5400": 6.36
    },
    "pf": {
-    "a_vencer": 52165654282.51996,
+    "a_vencer": 52163013899.91001,
     "vencido_pct": 4.99,
-    "curto_12m_pct": 38.43,
-    "longo_5a_pct": 26.92,
+    "curto_12m_pct": 38.44,
+    "longo_5a_pct": 26.91,
     "prazo_medio_anos": 4.48
    },
    "pj": {
-    "a_vencer": 18404938094.699993,
+    "a_vencer": 18404726479.16999,
     "vencido_pct": 2.61,
     "curto_12m_pct": 34.16,
     "longo_5a_pct": 21.5,
@@ -1814,12 +1814,12 @@
    "uf": "RO",
    "nome": "Rondônia",
    "regiao": "Norte",
-   "saldo": 65212286708.10987,
-   "a_vencer": 61681591026.24993,
+   "saldo": 65197963581.6399,
+   "a_vencer": 61667522805.68995,
    "share_a_vencer": 0.83,
    "vencido_pct": 5.41,
    "curto_12m_pct": 41.56,
-   "medio_1a5_pct": 42.95,
+   "medio_1a5_pct": 42.96,
    "longo_5a_pct": 15.48,
    "prazo_medio_anos": 3.07,
    "shares": {
@@ -1827,20 +1827,20 @@
     "de91a360": 26.7,
     "de361a1080": 29.26,
     "de1081a1800": 13.69,
-    "de1801a5400": 13.0,
+    "de1801a5400": 12.99,
     "mais5400": 2.49
    },
    "pf": {
-    "a_vencer": 49714099904.05993,
+    "a_vencer": 49697147930.40994,
     "vencido_pct": 5.77,
     "curto_12m_pct": 39.84,
     "longo_5a_pct": 17.22,
     "prazo_medio_anos": 3.3
    },
    "pj": {
-    "a_vencer": 11967491122.190006,
-    "vencido_pct": 3.9,
-    "curto_12m_pct": 48.71,
+    "a_vencer": 11970374875.280006,
+    "vencido_pct": 3.91,
+    "curto_12m_pct": 48.7,
     "longo_5a_pct": 8.26,
     "prazo_medio_anos": 2.14
    },
@@ -1857,8 +1857,8 @@
    "uf": "RR",
    "nome": "Roraima",
    "regiao": "Norte",
-   "saldo": 17120163395.329987,
-   "a_vencer": 16328980732.270002,
+   "saldo": 17120992544.759983,
+   "a_vencer": 16330298688.350006,
    "share_a_vencer": 0.22,
    "vencido_pct": 4.62,
    "curto_12m_pct": 37.68,
@@ -1874,14 +1874,14 @@
     "mais5400": 2.79
    },
    "pf": {
-    "a_vencer": 12725267835.920002,
+    "a_vencer": 12726592680.270004,
     "vencido_pct": 5.22,
     "curto_12m_pct": 38.35,
     "longo_5a_pct": 18.99,
     "prazo_medio_anos": 3.49
    },
    "pj": {
-    "a_vencer": 3603712896.3499994,
+    "a_vencer": 3603706008.0800004,
     "vencido_pct": 2.43,
     "curto_12m_pct": 35.3,
     "longo_5a_pct": 19.0,
@@ -1900,8 +1900,8 @@
    "uf": "RS",
    "nome": "Rio Grande do Sul",
    "regiao": "Sul",
-   "saldo": 542085242403.2197,
-   "a_vencer": 523728437447.26,
+   "saldo": 542053507396.7097,
+   "a_vencer": 523692709845.5697,
    "share_a_vencer": 7.01,
    "vencido_pct": 3.39,
    "curto_12m_pct": 40.59,
@@ -1917,16 +1917,16 @@
     "mais5400": 3.44
    },
    "pf": {
-    "a_vencer": 337203389079.5101,
+    "a_vencer": 337211167559.7497,
     "vencido_pct": 4.05,
     "curto_12m_pct": 37.14,
     "longo_5a_pct": 22.54,
     "prazo_medio_anos": 3.94
    },
    "pj": {
-    "a_vencer": 186525048367.74994,
+    "a_vencer": 186481542285.82004,
     "vencido_pct": 2.16,
-    "curto_12m_pct": 46.83,
+    "curto_12m_pct": 46.82,
     "longo_5a_pct": 9.22,
     "prazo_medio_anos": 2.29
    },
@@ -1943,8 +1943,8 @@
    "uf": "SC",
    "nome": "Santa Catarina",
    "regiao": "Sul",
-   "saldo": 424488471688.3308,
-   "a_vencer": 413455024528.76953,
+   "saldo": 424589769843.9415,
+   "a_vencer": 413547805142.8895,
    "share_a_vencer": 5.53,
    "vencido_pct": 2.6,
    "curto_12m_pct": 40.41,
@@ -1960,14 +1960,14 @@
     "mais5400": 3.55
    },
    "pf": {
-    "a_vencer": 228925928564.93967,
+    "a_vencer": 229004283557.88965,
     "vencido_pct": 3.3,
     "curto_12m_pct": 38.47,
-    "longo_5a_pct": 22.69,
+    "longo_5a_pct": 22.68,
     "prazo_medio_anos": 3.92
    },
    "pj": {
-    "a_vencer": 184529095963.82986,
+    "a_vencer": 184543521584.99985,
     "vencido_pct": 1.71,
     "curto_12m_pct": 42.82,
     "longo_5a_pct": 12.94,
@@ -1986,40 +1986,40 @@
    "uf": "SE",
    "nome": "Sergipe",
    "regiao": "Nordeste",
-   "saldo": 48394275173.80006,
-   "a_vencer": 46234702811.689995,
+   "saldo": 48399610765.400085,
+   "a_vencer": 46239507898.54001,
    "share_a_vencer": 0.62,
    "vencido_pct": 4.46,
-   "curto_12m_pct": 41.55,
+   "curto_12m_pct": 41.54,
    "medio_1a5_pct": 35.78,
    "longo_5a_pct": 22.68,
    "prazo_medio_anos": 3.94,
    "shares": {
     "ate90": 19.34,
-    "de91a360": 22.21,
+    "de91a360": 22.2,
     "de361a1080": 24.11,
     "de1081a1800": 11.67,
     "de1801a5400": 16.54,
     "mais5400": 6.14
    },
    "pf": {
-    "a_vencer": 35945626373.70999,
+    "a_vencer": 35947208573.93001,
     "vencido_pct": 4.98,
     "curto_12m_pct": 40.07,
     "longo_5a_pct": 26.45,
     "prazo_medio_anos": 4.41
    },
    "pj": {
-    "a_vencer": 10289076437.980007,
+    "a_vencer": 10292299324.610006,
     "vencido_pct": 2.62,
-    "curto_12m_pct": 46.69,
-    "longo_5a_pct": 9.5,
+    "curto_12m_pct": 46.68,
+    "longo_5a_pct": 9.51,
     "prazo_medio_anos": 2.29
    },
-   "d12_curto_12m_pp": -0.63,
+   "d12_curto_12m_pp": -0.64,
    "d12_prazo_medio_anos": 0.11,
    "posicoes": {
-    "curto_12m_pct": 9,
+    "curto_12m_pct": 10,
     "longo_5a_pct": 7,
     "prazo_medio_anos": 7,
     "vencido_pct": 13
@@ -2029,8 +2029,8 @@
    "uf": "SP",
    "nome": "São Paulo",
    "regiao": "Sudeste",
-   "saldo": 2325583578992.9473,
-   "a_vencer": 2255475047244.6875,
+   "saldo": 2325888648906.3115,
+   "a_vencer": 2255767006676.9673,
    "share_a_vencer": 30.18,
    "vencido_pct": 3.01,
    "curto_12m_pct": 47.34,
@@ -2038,7 +2038,7 @@
    "longo_5a_pct": 19.2,
    "prazo_medio_anos": 3.38,
    "shares": {
-    "ate90": 26.3,
+    "ate90": 26.29,
     "de91a360": 21.04,
     "de361a1080": 23.38,
     "de1081a1800": 10.08,
@@ -2046,17 +2046,17 @@
     "mais5400": 4.75
    },
    "pf": {
-    "a_vencer": 1219071466399.9084,
+    "a_vencer": 1219243857531.4082,
     "vencido_pct": 4.16,
     "curto_12m_pct": 38.46,
     "longo_5a_pct": 26.69,
     "prazo_medio_anos": 4.37
    },
    "pj": {
-    "a_vencer": 1036403580844.779,
+    "a_vencer": 1036523149145.5591,
     "vencido_pct": 1.63,
     "curto_12m_pct": 57.79,
-    "longo_5a_pct": 10.4,
+    "longo_5a_pct": 10.39,
     "prazo_medio_anos": 2.22
    },
    "d12_curto_12m_pp": -1.25,
@@ -2072,37 +2072,37 @@
    "uf": "TO",
    "nome": "Tocantins",
    "regiao": "Norte",
-   "saldo": 60330550227.35013,
-   "a_vencer": 56414501583.08999,
+   "saldo": 60313232872.93018,
+   "a_vencer": 56391808389.83995,
    "share_a_vencer": 0.75,
-   "vencido_pct": 6.49,
-   "curto_12m_pct": 38.84,
-   "medio_1a5_pct": 43.69,
+   "vencido_pct": 6.5,
+   "curto_12m_pct": 38.82,
+   "medio_1a5_pct": 43.7,
    "longo_5a_pct": 17.48,
    "prazo_medio_anos": 3.28,
    "shares": {
-    "ate90": 14.55,
-    "de91a360": 24.29,
+    "ate90": 14.57,
+    "de91a360": 24.26,
     "de361a1080": 29.49,
-    "de1081a1800": 14.2,
+    "de1081a1800": 14.21,
     "de1801a5400": 14.97,
     "mais5400": 2.51
    },
    "pf": {
-    "a_vencer": 40142564528.700005,
-    "vencido_pct": 7.95,
-    "curto_12m_pct": 39.61,
-    "longo_5a_pct": 17.18,
+    "a_vencer": 40110543533.309975,
+    "vencido_pct": 7.97,
+    "curto_12m_pct": 39.59,
+    "longo_5a_pct": 17.19,
     "prazo_medio_anos": 3.33
    },
    "pj": {
-    "a_vencer": 16271937054.38998,
+    "a_vencer": 16281264856.529984,
     "vencido_pct": 2.69,
-    "curto_12m_pct": 36.93,
-    "longo_5a_pct": 18.2,
+    "curto_12m_pct": 36.94,
+    "longo_5a_pct": 18.19,
     "prazo_medio_anos": 3.16
    },
-   "d12_curto_12m_pp": -1.82,
+   "d12_curto_12m_pp": -1.84,
    "d12_prazo_medio_anos": 0.17,
    "posicoes": {
     "curto_12m_pct": 19,

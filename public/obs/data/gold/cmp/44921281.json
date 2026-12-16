@@ -3,7 +3,7 @@
  "nome": "NIXFIN SOCIEDADE DE CRÉDITO DIRETO S.A.",
  "sr": "S5",
  "tcb": "N1",
- "porte_quartil": "P1",
+ "porte_quartil": "P2",
  "nivel": "instituição individual",
  "anomes_list": [
   "201503",
@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -70,7 +71,8 @@
    "202509": 2812845.19,
    "202512": 2781622.41,
    "202603": 5706023.1,
-   "202606": 17966809.37
+   "202606": 17966809.37,
+   "202609": 56547381.61
   },
   "patrimonio_liquido": {
    "202212": 919771.62,
@@ -87,7 +89,8 @@
    "202509": 2786756.61,
    "202512": 2750078.02,
    "202603": 5134819.62,
-   "202606": 8733357.9
+   "202606": 8733357.9,
+   "202609": 9029442.61
   },
   "carteira_credito": {
    "202212": 179271.36,
@@ -104,7 +107,8 @@
    "202509": 22714.76,
    "202512": 14050.37,
    "202603": 5385.98,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "carteira_pj": {
    "202503": 90324.17,
@@ -112,7 +116,8 @@
    "202509": 78057.6,
    "202512": 78057.6,
    "202603": 78057.6,
-   "202606": 78057.6
+   "202606": 78057.6,
+   "202609": 78057.6
   },
   "captacoes": {
    "202212": 0.0,
@@ -129,7 +134,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 504568.95,
-   "202606": 9084267.72
+   "202606": 9084267.72,
+   "202609": 46906111.02
   },
   "lucro_liquido": {
    "202212": -80228.38,
@@ -146,7 +152,8 @@
    "202509": -52087.28,
    "202512": -88765.87,
    "202603": 107462.58,
-   "202606": 483982.8
+   "202606": 483982.8,
+   "202609": 300249.71
   },
   "indice_basileia": {
    "202503": 380.16987399769005,
@@ -154,13 +161,16 @@
    "202509": 94.6749596610546,
    "202512": 94.1470347148188,
    "202603": 62.705566560652706,
-   "202606": 616.483529915139
+   "202606": 616.483529915139,
+   "202609": 2.99606086282616
   },
   "indice_capital_principal": {
-   "202606": 616.483529915139
+   "202606": 616.483529915139,
+   "202609": 2.99606086282616
   },
   "indice_capital_nivel1": {
-   "202606": 616.483529915139
+   "202606": 616.483529915139,
+   "202609": 2.99606086282616
   },
   "patrimonio_referencia": {
    "202503": 1357103.12,
@@ -168,7 +178,8 @@
    "202509": 1289516.52,
    "202512": 1252837.93,
    "202603": 1363565.76,
-   "202606": 1740085.98
+   "202606": 1740085.98,
+   "202609": 2040335.69
   },
   "rwa": {
    "202503": 299765.64,
@@ -176,7 +187,8 @@
    "202509": 1293572.02,
    "202512": 1262250.79,
    "202603": 1249419.54,
-   "202606": 8034.14
+   "202606": 8034.14,
+   "202609": 65644523.92
   },
   "provisao_credito": {
    "202503": 38243.64,
@@ -184,7 +196,8 @@
    "202509": 55342.84,
    "202512": 64007.23,
    "202603": 72671.62,
-   "202606": 78057.6
+   "202606": 78057.6,
+   "202609": 78057.6
   },
   "roe_periodo": {
    "202212": -8.722641387869741,
@@ -201,7 +214,8 @@
    "202509": -1.8691004378742642,
    "202512": -3.227758243746117,
    "202603": 2.0928209353535188,
-   "202606": 5.541772197381261
+   "202606": 5.541772197381261,
+   "202609": 3.325229728659852
   },
   "npl_pct": {
    "202503": 86.4193936130274,
@@ -209,7 +223,8 @@
    "202509": 100.0,
    "202512": 100.0,
    "202603": 100.0,
-   "202606": 100.0
+   "202606": 100.0,
+   "202609": 100.0
   },
   "ativos_problematicos_pct": {
    "202503": 86.4193936130274,
@@ -217,7 +232,8 @@
    "202509": 100.0,
    "202512": 100.0,
    "202603": 100.0,
-   "202606": 100.0
+   "202606": 100.0,
+   "202609": 100.0
   },
   "cobertura_pct": {
    "202503": 48.99412741360226,
@@ -225,7 +241,8 @@
    "202509": 70.90000204976836,
    "202512": 81.99999743778953,
    "202603": 93.09999282581067,
-   "202606": 100.0
+   "202606": 100.0,
+   "202609": 100.0
   },
   "cart_ativo_pct": {
    "202212": 19.47902696136786,
@@ -242,7 +259,8 @@
    "202509": 0.8075367987102057,
    "202512": 0.5051142077906973,
    "202603": 0.09439113557041155,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "atraso15_recebiveis_pj": {
    "202503": 86.4193936130274,
@@ -250,60 +268,61 @@
    "202509": 100.0,
    "202512": 100.0,
    "202603": 100.0,
-   "202606": 100.0
+   "202606": 100.0,
+   "202609": 100.0
   }
  },
- "gerado_em": "2026-11-09T21:38:28+00:00",
+ "gerado_em": "2026-12-15T06:57:03+00:00",
  "semelhantes": {
   "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
   "lista": [
    {
-    "cod": "02588819",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DA UNIÃO MARISTA DO BRASIL E SUAS ASSOCIADAS, PROVÍNCIA MARISTA BRASIL CENTRO-NORTE E UNIÃO BRASILEIRA DE EDUCAÇÃO CATÓLICA.",
+    "cod": "83325811",
+    "nome": "CREDISIS COOPERUFPA - COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES PÚBLICOS FEDERAIS E ESTADUAIS E DAS ENTIDADES DE ENSINO COM SEUS RESPECTIVOS FUNCIONÁRIOS NO ESTADO DO PARÁ",
     "sr": "S5",
-    "ativo_brl": 18010030.67
+    "ativo_brl": 56455995.79
    },
    {
-    "cod": "53146221",
-    "nome": "FAMÍLIA PAULISTA COMPANHIA HIPOTECÁRIA",
-    "sr": "S5",
-    "ativo_brl": 18010293.76
+    "cod": "05607266",
+    "nome": "FINNET S/A - TECNOLOGIA E INSTITUICAO DE PAGAMENTO",
+    "sr": null,
+    "ativo_brl": 56197820.07
    },
    {
-    "cod": "35977097",
-    "nome": "UP.P SOCIEDADE DE EMPRÉSTIMO ENTRE PESSOAS S.A.",
+    "cod": "02853045",
+    "nome": "COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS MEDICOS E DEMAIS PROFISSIONAIS DA SAUDE DE JOACABA",
     "sr": "S5",
-    "ativo_brl": 17900648.72
+    "ativo_brl": 57170342.73
    },
    {
-    "cod": "59620708",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDÍTO MÚTUO DOS FUNCIONÁRIOS DA MWM TUPY DO BRASIL",
+    "cod": "09004796",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO SICOOB CRED-ACILPA",
     "sr": "S5",
-    "ativo_brl": 18052176.83
+    "ativo_brl": 57293103.24
    },
    {
-    "cod": "20622809",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DA SAMARCO MINERAÇÃO S.A. LTDA - CREDISAM",
+    "cod": "62795257",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DA MONDELEZ BRASIL E PHILIP MORRIS BRASIL - SICOOB COOPMOND",
     "sr": "S5",
-    "ativo_brl": 18081103.44
+    "ativo_brl": 57312300.69
    },
    {
-    "cod": "45756448",
-    "nome": "MICROCASH SOCIEDADE DE CRÉDITO AO MICROEMPREENDEDOR E À EMPRESA DE PEQUENO PORTE LTDA.",
+    "cod": "03973814",
+    "nome": "SERVICOOP - COOPERATIVA DE CRÉDITO DOS SERVIDORES PÚBLICOS ESTADUAIS E MUNICIPAIS DO RIO GRANDE DO SUL",
     "sr": "S5",
-    "ativo_brl": 18118941.63
+    "ativo_brl": 57899985.07
    },
    {
-    "cod": "73302408",
-    "nome": "EXIM CORRETORA DE CAMBIO LTDA",
-    "sr": "S4",
-    "ativo_brl": 18225736.13
+    "cod": "01864151",
+    "nome": "COOPERATIVA  ECONOMIA CRÉDITO MÚTUO  SERVS E EMPREGADOS PÚBLICOS MUNIC DE BELO HORIZONTE BETIM BRUMADINHO CONTAGEM IBIRITÉ NOVA LIMA RIBEIRÃO DAS NEVES SABARÁ SANTA LUZIA E VESPASIANO SICOOB CREDISERV",
+    "sr": "S5",
+    "ativo_brl": 54697543.29
    },
    {
-    "cod": "02083914",
-    "nome": "COOPERATIVA DE CRÉDITO MÚTUO DOS POLICIAIS FEDERAIS E SERVIDORES PÚBLICOS NO ESPÍRITO SANTO - CREDFEDERAL",
-    "sr": "S5",
-    "ativo_brl": 18255231.76
+    "cod": "23114447",
+    "nome": "FLAGSHIP INSTITUICAO DE PAGAMENTO LTDA",
+    "sr": null,
+    "ativo_brl": 54455268.01
    }
   ]
  }

@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -100,7 +101,8 @@
    "202509": 12509430.97,
    "202512": 3885630.12,
    "202603": 9792295.9,
-   "202606": 18225736.13
+   "202606": 18225736.13,
+   "202609": 14376615.48
   },
   "patrimonio_liquido": {
    "201503": 386866.59,
@@ -147,7 +149,8 @@
    "202509": 923484.97,
    "202512": 897787.04,
    "202603": 716403.34,
-   "202606": 2398343.78
+   "202606": 2398343.78,
+   "202609": 2354002.94
   },
   "carteira_credito": {
    "201503": 0.0,
@@ -194,7 +197,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "captacoes": {
    "201503": 0.0,
@@ -241,7 +245,8 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "lucro_liquido": {
    "201503": 30920.29,
@@ -288,7 +293,8 @@
    "202509": 45232.1899999999,
    "202512": 19534.26,
    "202603": -181383.7,
-   "202606": -141943.26
+   "202606": -141943.26,
+   "202609": -44340.84
   },
   "indice_basileia": {
    "202503": 12.3466940292264,
@@ -296,7 +302,8 @@
    "202509": 8.48222929398786,
    "202512": 10.6222584869772,
    "202603": 8.03285715688591,
-   "202606": 5.88999299574052
+   "202606": 5.88999299574052,
+   "202609": 24.989860886172398
   },
   "indice_capital_principal": {
    "202503": 12.3466940292264,
@@ -304,7 +311,8 @@
    "202509": 8.48222929398786,
    "202512": 10.6222584869772,
    "202603": 8.03285715688591,
-   "202606": 5.88999299574052
+   "202606": 5.88999299574052,
+   "202609": 24.989860886172398
   },
   "indice_capital_nivel1": {
    "202503": 12.3466940292264,
@@ -312,7 +320,8 @@
    "202509": 8.48222929398786,
    "202512": 10.6222584869772,
    "202603": 8.03285715688591,
-   "202606": 5.88999299574052
+   "202606": 5.88999299574052,
+   "202609": 24.989860886172398
   },
   "patrimonio_referencia": {
    "202503": 1505724.99,
@@ -320,7 +329,8 @@
    "202509": 920102.36,
    "202512": 896218.29,
    "202603": 716403.34,
-   "202606": 755843.78
+   "202606": 755843.78,
+   "202609": 2354002.94
   },
   "rwa": {
    "202503": 4089581.89,
@@ -328,7 +338,8 @@
    "202509": 3566531.65,
    "202512": 1173151.43,
    "202603": 2569428.04,
-   "202606": 6475683.94
+   "202606": 6475683.94,
+   "202609": 3833593.99
   },
   "roe_periodo": {
    "201503": 7.992494260101396,
@@ -375,7 +386,8 @@
    "202509": 4.89798875665512,
    "202512": 2.1758233444759902,
    "202603": -25.318656387057047,
-   "202606": -5.9183867293620445
+   "202606": -5.9183867293620445,
+   "202609": -1.8836357103275323
   },
   "cart_ativo_pct": {
    "201503": 0.0,
@@ -422,60 +434,61 @@
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   }
  },
- "gerado_em": "2026-11-09T21:38:28+00:00",
+ "gerado_em": "2026-12-15T06:57:04+00:00",
  "semelhantes": {
   "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
   "lista": [
    {
-    "cod": "02083914",
-    "nome": "COOPERATIVA DE CRÉDITO MÚTUO DOS POLICIAIS FEDERAIS E SERVIDORES PÚBLICOS NO ESPÍRITO SANTO - CREDFEDERAL",
+    "cod": "27302181",
+    "nome": "COOPERATIVA DE CRÉDITO DOS SERVIDORES DA UNIVERSIDADE FEDERAL DO ESPIRITO SANTO",
     "sr": "S5",
-    "ativo_brl": 18255231.76
+    "ativo_brl": 14373446.94
    },
    {
-    "cod": "44728700",
-    "nome": "ATF SOCIEDADE DE CRÉDITO DIRETO S.A.",
-    "sr": "S5",
-    "ativo_brl": 18323883.98
+    "cod": "34978626",
+    "nome": "INTEGRAL ACCESS DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+    "sr": "S4",
+    "ativo_brl": 14384373.06
    },
    {
-    "cod": "45756448",
-    "nome": "MICROCASH SOCIEDADE DE CRÉDITO AO MICROEMPREENDEDOR E À EMPRESA DE PEQUENO PORTE LTDA.",
+    "cod": "06132348",
+    "nome": "LABOR SOCIEDADE CORRETORA DE CÂMBIO LTDA.",
     "sr": "S5",
-    "ativo_brl": 18118941.63
+    "ativo_brl": 14296271.47
    },
    {
-    "cod": "20622809",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DA SAMARCO MINERAÇÃO S.A. LTDA - CREDISAM",
-    "sr": "S5",
-    "ativo_brl": 18081103.44
+    "cod": "44459799",
+    "nome": "KLAVI INSTITUIÇÃO DE PAGAMENTOS E GESTÃO DE DADOS LTDA.",
+    "sr": null,
+    "ativo_brl": 14279328.25
    },
    {
-    "cod": "59620708",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDÍTO MÚTUO DOS FUNCIONÁRIOS DA MWM TUPY DO BRASIL",
-    "sr": "S5",
-    "ativo_brl": 18052176.83
+    "cod": "72600026",
+    "nome": "RIO BRAVO INVESTIMENTOS - DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+    "sr": "S4",
+    "ativo_brl": 14247023.21
    },
    {
-    "cod": "53146221",
-    "nome": "FAMÍLIA PAULISTA COMPANHIA HIPOTECÁRIA",
-    "sr": "S5",
-    "ativo_brl": 18010293.76
+    "cod": "40820176",
+    "nome": "PAY BROKERS IP INSTITUICAO DE PAGAMENTO LTDA.",
+    "sr": null,
+    "ativo_brl": 14219053.86
    },
    {
-    "cod": "02588819",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS DA UNIÃO MARISTA DO BRASIL E SUAS ASSOCIADAS, PROVÍNCIA MARISTA BRASIL CENTRO-NORTE E UNIÃO BRASILEIRA DE EDUCAÇÃO CATÓLICA.",
+    "cod": "44478623",
+    "nome": "ATICCA - SOCIEDADE DE CRÉDITO DIRETO S.A.",
     "sr": "S5",
-    "ativo_brl": 18010030.67
+    "ativo_brl": 14182131.11
    },
    {
-    "cod": "44921281",
-    "nome": "NIXFIN SOCIEDADE DE CRÉDITO DIRETO S.A.",
+    "cod": "16564240",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS APOSENTADOS, PENSIONISTAS E IDOSOS - SICOOB COOPERNAPI",
     "sr": "S5",
-    "ativo_brl": 17966809.37
+    "ativo_brl": 14616345.18
    }
   ]
  }

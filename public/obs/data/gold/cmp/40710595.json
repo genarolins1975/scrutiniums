@@ -51,7 +51,8 @@
   "202509",
   "202512",
   "202603",
-  "202606"
+  "202606",
+  "202609"
  ],
  "fonte": "BCB IF.data (Olinda + interface, conglomerados prudenciais tipo 2 e instituições individuais)",
  "metrics": {
@@ -60,129 +61,145 @@
    "202509": 115814582.15,
    "202512": 122205658.36,
    "202603": 114266877.81,
-   "202606": 110323231.2
+   "202606": 110323231.2,
+   "202609": 106575911.48
   },
   "patrimonio_liquido": {
    "202506": 13006522.23,
    "202509": 10392103.87,
    "202512": 74577690.25,
    "202603": 72800201.52,
-   "202606": 65312008.39
+   "202606": 65312008.39,
+   "202609": 61485802.93
   },
   "carteira_credito": {
    "202506": 0.0,
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
   },
   "carteira_pf": {
-   "202606": 24463.91
+   "202606": 24463.91,
+   "202609": 2341946.78
   },
   "captacoes": {
    "202506": 17187892.99,
    "202509": 16419779.65,
    "202512": 19909578.16,
    "202603": 16828886.82,
-   "202606": 17847034.89
+   "202606": 17847034.89,
+   "202609": 17747331.91
   },
   "lucro_liquido": {
    "202506": -9479039.03,
    "202509": -2614418.36,
    "202512": -4134234.9,
    "202603": -1777488.73,
-   "202606": -9392123.6
+   "202606": -9392123.6,
+   "202609": -3826205.46
   },
   "indice_basileia": {
    "202509": 17.1693415727417,
    "202512": 347.588427072528,
    "202603": 455.512629669065,
-   "202606": 365.333478249741
+   "202606": 365.333478249741,
+   "202609": 139.560192746872
   },
   "patrimonio_referencia": {
    "202509": 11044706.05,
    "202512": 75323319.7,
    "202603": 73651130.5,
-   "202606": 66108208.91
+   "202606": 66108208.91,
+   "202609": 61881242.04
   },
   "rwa": {
    "202509": 54573336.23,
    "202512": 15427188.05,
    "202603": 10321800.48,
-   "202606": 11952200.44
+   "202606": 11952200.44,
+   "202609": 35618210.09
   },
   "provisao_credito": {
-   "202606": 6633.75
+   "202606": 6633.75,
+   "202609": 513943.23
   },
   "roe_periodo": {
    "202506": -72.87912066252625,
    "202509": -25.15773892086781,
    "202512": -5.5435276771661615,
    "202603": -2.4415986396846447,
-   "202606": -14.380393179637757
+   "202606": -14.380393179637757,
+   "202609": -6.222908830443405
   },
   "cart_ativo_pct": {
    "202506": 0.0,
    "202509": 0.0,
    "202512": 0.0,
    "202603": 0.0,
-   "202606": 0.0
+   "202606": 0.0,
+   "202609": 0.0
+  },
+  "atraso15_consignado_pf": {
+   "202609": 0.0
   },
   "atraso15_credito_pessoal_pf": {
-   "202606": 8.698037231170325
+   "202606": 8.698037231170325,
+   "202609": 8.873417745550434
   }
  },
- "gerado_em": "2026-11-09T21:38:28+00:00",
+ "gerado_em": "2026-12-15T06:57:03+00:00",
  "semelhantes": {
   "criterios": "mesmo nível de consolidação; ativos entre 1/3 e 3× dos ativos da instituição; especialização em crédito (carteira÷ativos) dentro de ±15 p.p. quando ambas reportam; mix PF (carteira PF ÷ carteira PF+PJ) dentro de ±20 p.p. quando ambas reportam; ordenadas pela proximidade de porte (razão de ativos). Máx. 8.",
   "lista": [
    {
-    "cod": "19962468",
-    "nome": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO DA ADVOCACIA E SERVENTUÁRIOS DO PODER JUDICIÁRIO NO ESTADO DO RIO GRANDE DO SUL - SICREDI COOABCRED RS",
-    "sr": "S4",
-    "ativo_brl": 110618823.31
+    "cod": "37511258",
+    "nome": "INOVANTI INSTITUIÇÃO DE PAGAMENTO S.A.",
+    "sr": null,
+    "ativo_brl": 105883379.85
    },
    {
-    "cod": "20308187",
-    "nome": "PROVER PROMOCAO DE VENDAS INSTITUICAO DE PAGAMENTO LTDA",
+    "cod": "10789035",
+    "nome": "FACILITA INSTITUICAO DE PAGAMENTO S/A",
+    "sr": null,
+    "ativo_brl": 105591123.67
+   },
+   {
+    "cod": "37229413",
+    "nome": "SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO EFÍ S.A.",
     "sr": "S5",
-    "ativo_brl": 110960335.28
+    "ativo_brl": 105539368.51
    },
    {
-    "cod": "04230630",
-    "nome": "JBCRED S.A. SOCIEDADE DE CREDITO, FINANCIAMENTO E INVESTIMENTO",
+    "cod": "30765018",
+    "nome": "GALAX PAY INSTITUIÇÃO DE PAGAMENTO S.A.",
+    "sr": null,
+    "ativo_brl": 105455225.77
+   },
+   {
+    "cod": "62562012",
+    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS FUNCIONÁRIOS DA  NESTLÉ - NESCRED",
     "sr": "S5",
-    "ativo_brl": 109621572.56
+    "ativo_brl": 105448282.71
    },
    {
-    "cod": "02685483",
-    "nome": "CM CAPITAL MARKETS CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS LTDA",
-    "sr": "S4",
-    "ativo_brl": 109462724.81
-   },
-   {
-    "cod": "51489318",
-    "nome": "COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS MAGISTRADOS DE SÃO PAULO - MAGISCRED",
-    "sr": "S5",
-    "ativo_brl": 111364833.47
-   },
-   {
-    "cod": "03102185",
-    "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO CENTRO NORDESTE - SICOOB CENTRO NORDESTE",
-    "sr": "S5",
-    "ativo_brl": 111803122.04
+    "cod": "32270608",
+    "nome": "SAFRAPAY INSTITUICAO DE PAGAMENTO LTDA.",
+    "sr": "S2",
+    "ativo_brl": 105297564.24
    },
    {
     "cod": "48632754",
     "nome": "VIA CAPITAL - SOCIEDADE DE CRÉDITO DIRETO S/A",
     "sr": "S5",
-    "ativo_brl": 111955936.26
+    "ativo_brl": 107980405.6
    },
    {
-    "cod": "01374196",
-    "nome": "COOPERATIVA DE CRÉDITO DE SÃO FRANCISCO DE SALES LTDA. - SICOOB CREDISALES",
-    "sr": "S5",
-    "ativo_brl": 108214101.74
+    "cod": "03848103",
+    "nome": "AGENCIA DE FOMENTO DO RIO GRANDE DO NORTE S.A.",
+    "sr": "S4",
+    "ativo_brl": 108044512.36
    }
   ]
  }
