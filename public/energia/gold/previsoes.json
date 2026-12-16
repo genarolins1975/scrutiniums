@@ -1,20 +1,20 @@
 {
  "dominio": "energia",
  "gold": "previsoes.json",
- "gerado_em": "2026-12-14T00:14:56Z",
+ "gerado_em": "2026-12-16T19:12:27Z",
  "versao_pipeline": "energia-0.1.0",
- "versao_codigo": "b89d3daa247d",
+ "versao_codigo": "72030d9e5545",
  "disponivel": true,
  "atual": {
   "disponivel": false,
   "motivo_codigo": "NENHUM_MODELO_EM_PRODUCAO",
   "motivo": "Nenhum modelo de previsão do PLD está em produção: todos estão em pesquisa, e modelo em pesquisa não pode alimentar a previsão oficial.",
   "ultima_execucao": {
-   "run_id": "prosp_2026-12-13_20261214T001455Z",
+   "run_id": "prosp_2026-12-16_20261216T191226Z",
    "tipo": "REFERENCIA_EXPERIMENTAL",
-   "origem": "2026-12-13",
-   "cutoff": "2026-12-13T10:00:00Z",
-   "emitido_em": "2026-12-14T00:14:55Z",
+   "origem": "2026-12-16",
+   "cutoff": "2026-12-16T10:00:00Z",
+   "emitido_em": "2026-12-16T19:12:26Z",
    "modelo": "B0",
    "versao_modelo": "B0-v1",
    "estado_modelo": "PESQUISA",
@@ -37,11 +37,11 @@
  "referencia_experimental": {
   "modelo": "B0",
   "ultima_rodada": {
-   "run_id": "prosp_2026-12-13_20261214T001455Z",
+   "run_id": "prosp_2026-12-16_20261216T191226Z",
    "tipo": "REFERENCIA_EXPERIMENTAL",
-   "origem": "2026-12-13",
-   "cutoff": "2026-12-13T10:00:00Z",
-   "emitido_em": "2026-12-14T00:14:55Z",
+   "origem": "2026-12-16",
+   "cutoff": "2026-12-16T10:00:00Z",
+   "emitido_em": "2026-12-16T19:12:26Z",
    "modelo": "B0",
    "versao_modelo": "B0-v1",
    "estado_modelo": "PESQUISA",
@@ -59,6 +59,157 @@
  },
  "publicacoes": 0,
  "rodadas": [
+  {
+   "run_id": "prosp_2026-12-16_20261216T191226Z",
+   "tipo": "REFERENCIA_EXPERIMENTAL",
+   "origem": "2026-12-16",
+   "cutoff": "2026-12-16T10:00:00Z",
+   "emitido_em": "2026-12-16T19:12:26Z",
+   "modelo": "B0",
+   "versao_modelo": "B0-v1",
+   "estado_modelo": "PESQUISA",
+   "celulas": 28,
+   "com_numero": 28,
+   "motivos": [],
+   "alertas": [
+    "ATRASADO_APOS_08H",
+    "LIMITE_PROVISORIO"
+   ],
+   "modo": "agendada"
+  },
+  {
+   "run_id": "prosp_2026-12-16_20261216T045317Z",
+   "tipo": "REFERENCIA_EXPERIMENTAL",
+   "origem": "2026-12-16",
+   "cutoff": "2026-12-16T10:00:00Z",
+   "emitido_em": "2026-12-16T04:53:17Z",
+   "modelo": "B0",
+   "versao_modelo": "B0-v1",
+   "estado_modelo": "PESQUISA",
+   "celulas": 28,
+   "com_numero": 0,
+   "motivos": [
+    "FALHA_NA_EXECUCAO"
+   ],
+   "alertas": [
+    "FALHA"
+   ],
+   "modo": "agendada"
+  },
+  {
+   "run_id": "prosp_2026-12-16_20261216T044554Z",
+   "tipo": "REFERENCIA_EXPERIMENTAL",
+   "origem": "2026-12-16",
+   "cutoff": "2026-12-16T10:00:00Z",
+   "emitido_em": "2026-12-16T04:45:54Z",
+   "modelo": "B0",
+   "versao_modelo": "B0-v1",
+   "estado_modelo": "PESQUISA",
+   "celulas": 28,
+   "com_numero": 0,
+   "motivos": [
+    "FALHA_NA_EXECUCAO"
+   ],
+   "alertas": [
+    "FALHA"
+   ],
+   "modo": "agendada"
+  },
+  {
+   "run_id": "prosp_2026-12-16_20261216T043443Z",
+   "tipo": "REFERENCIA_EXPERIMENTAL",
+   "origem": "2026-12-16",
+   "cutoff": "2026-12-16T10:00:00Z",
+   "emitido_em": "2026-12-16T04:34:43Z",
+   "modelo": "B0",
+   "versao_modelo": "B0-v1",
+   "estado_modelo": "PESQUISA",
+   "celulas": 28,
+   "com_numero": 0,
+   "motivos": [
+    "FALHA_NA_EXECUCAO"
+   ],
+   "alertas": [
+    "FALHA"
+   ],
+   "modo": "agendada"
+  },
+  {
+   "run_id": "prosp_2026-12-16_20261216T042235Z",
+   "tipo": "REFERENCIA_EXPERIMENTAL",
+   "origem": "2026-12-16",
+   "cutoff": "2026-12-16T10:00:00Z",
+   "emitido_em": "2026-12-16T04:22:35Z",
+   "modelo": "B0",
+   "versao_modelo": "B0-v1",
+   "estado_modelo": "PESQUISA",
+   "celulas": 28,
+   "com_numero": 0,
+   "motivos": [
+    "FALHA_NA_EXECUCAO"
+   ],
+   "alertas": [
+    "FALHA"
+   ],
+   "modo": "agendada"
+  },
+  {
+   "run_id": "prosp_2026-12-16_20261216T040056Z",
+   "tipo": "REFERENCIA_EXPERIMENTAL",
+   "origem": "2026-12-16",
+   "cutoff": "2026-12-16T10:00:00Z",
+   "emitido_em": "2026-12-16T04:00:56Z",
+   "modelo": "B0",
+   "versao_modelo": "B0-v1",
+   "estado_modelo": "PESQUISA",
+   "celulas": 28,
+   "com_numero": 0,
+   "motivos": [
+    "FALHA_NA_EXECUCAO"
+   ],
+   "alertas": [
+    "FALHA"
+   ],
+   "modo": "agendada"
+  },
+  {
+   "run_id": "prosp_2026-12-15_20261215T064149Z",
+   "tipo": "REFERENCIA_EXPERIMENTAL",
+   "origem": "2026-12-15",
+   "cutoff": "2026-12-15T10:00:00Z",
+   "emitido_em": "2026-12-15T06:41:49Z",
+   "modelo": "B0",
+   "versao_modelo": "B0-v1",
+   "estado_modelo": "PESQUISA",
+   "celulas": 28,
+   "com_numero": 0,
+   "motivos": [
+    "FALHA_NA_EXECUCAO"
+   ],
+   "alertas": [
+    "FALHA"
+   ],
+   "modo": "agendada"
+  },
+  {
+   "run_id": "prosp_2026-12-15_20261215T055126Z",
+   "tipo": "REFERENCIA_EXPERIMENTAL",
+   "origem": "2026-12-15",
+   "cutoff": "2026-12-15T10:00:00Z",
+   "emitido_em": "2026-12-15T05:51:26Z",
+   "modelo": "B0",
+   "versao_modelo": "B0-v1",
+   "estado_modelo": "PESQUISA",
+   "celulas": 28,
+   "com_numero": 0,
+   "motivos": [
+    "FALHA_NA_EXECUCAO"
+   ],
+   "alertas": [
+    "FALHA"
+   ],
+   "modo": "agendada"
+  },
   {
    "run_id": "prosp_2026-12-13_20261214T001455Z",
    "tipo": "REFERENCIA_EXPERIMENTAL",
@@ -1027,153 +1178,9 @@
     "LIMITE_PROVISORIO"
    ],
    "modo": "agendada"
-  },
-  {
-   "run_id": "prosp_2026-10-26_20261026T153319Z",
-   "tipo": "REFERENCIA_EXPERIMENTAL",
-   "origem": "2026-10-26",
-   "cutoff": "2026-10-26T10:00:00Z",
-   "emitido_em": "2026-10-26T15:33:19Z",
-   "modelo": "B0",
-   "versao_modelo": "B0-v1",
-   "estado_modelo": "PESQUISA",
-   "celulas": 28,
-   "com_numero": 28,
-   "motivos": [],
-   "alertas": [
-    "ATRASADO_APOS_08H",
-    "LIMITE_PROVISORIO"
-   ],
-   "modo": "agendada"
-  },
-  {
-   "run_id": "prosp_2026-10-25_20261025T132455Z",
-   "tipo": "REFERENCIA_EXPERIMENTAL",
-   "origem": "2026-10-25",
-   "cutoff": "2026-10-25T10:00:00Z",
-   "emitido_em": "2026-10-25T13:24:55Z",
-   "modelo": "B0",
-   "versao_modelo": "B0-v1",
-   "estado_modelo": "PESQUISA",
-   "celulas": 28,
-   "com_numero": 28,
-   "motivos": [],
-   "alertas": [
-    "ATRASADO_APOS_08H",
-    "LIMITE_PROVISORIO"
-   ],
-   "modo": "agendada"
-  },
-  {
-   "run_id": "prosp_2026-10-24_20261024T125840Z",
-   "tipo": "REFERENCIA_EXPERIMENTAL",
-   "origem": "2026-10-24",
-   "cutoff": "2026-10-24T10:00:00Z",
-   "emitido_em": "2026-10-24T12:58:40Z",
-   "modelo": "B0",
-   "versao_modelo": "B0-v1",
-   "estado_modelo": "PESQUISA",
-   "celulas": 28,
-   "com_numero": 28,
-   "motivos": [],
-   "alertas": [
-    "ATRASADO_APOS_08H",
-    "LIMITE_PROVISORIO"
-   ],
-   "modo": "agendada"
-  },
-  {
-   "run_id": "prosp_2026-10-23_20261023T135236Z",
-   "tipo": "REFERENCIA_EXPERIMENTAL",
-   "origem": "2026-10-23",
-   "cutoff": "2026-10-23T10:00:00Z",
-   "emitido_em": "2026-10-23T13:52:36Z",
-   "modelo": "B0",
-   "versao_modelo": "B0-v1",
-   "estado_modelo": "PESQUISA",
-   "celulas": 28,
-   "com_numero": 28,
-   "motivos": [],
-   "alertas": [
-    "ATRASADO_APOS_08H",
-    "LIMITE_PROVISORIO"
-   ],
-   "modo": "agendada"
-  },
-  {
-   "run_id": "prosp_2026-10-22_20261022T140914Z",
-   "tipo": "REFERENCIA_EXPERIMENTAL",
-   "origem": "2026-10-22",
-   "cutoff": "2026-10-22T10:00:00Z",
-   "emitido_em": "2026-10-22T14:09:14Z",
-   "modelo": "B0",
-   "versao_modelo": "B0-v1",
-   "estado_modelo": "PESQUISA",
-   "celulas": 28,
-   "com_numero": 28,
-   "motivos": [],
-   "alertas": [
-    "ATRASADO_APOS_08H",
-    "LIMITE_PROVISORIO"
-   ],
-   "modo": "agendada"
-  },
-  {
-   "run_id": "prosp_2026-10-21_20261021T141103Z",
-   "tipo": "REFERENCIA_EXPERIMENTAL",
-   "origem": "2026-10-21",
-   "cutoff": "2026-10-21T10:00:00Z",
-   "emitido_em": "2026-10-21T14:11:03Z",
-   "modelo": "B0",
-   "versao_modelo": "B0-v1",
-   "estado_modelo": "PESQUISA",
-   "celulas": 28,
-   "com_numero": 28,
-   "motivos": [],
-   "alertas": [
-    "ATRASADO_APOS_08H",
-    "LIMITE_PROVISORIO"
-   ],
-   "modo": "agendada"
-  },
-  {
-   "run_id": "prosp_2026-10-20_20261020T135354Z",
-   "tipo": "REFERENCIA_EXPERIMENTAL",
-   "origem": "2026-10-20",
-   "cutoff": "2026-10-20T10:00:00Z",
-   "emitido_em": "2026-10-20T13:53:54Z",
-   "modelo": "B0",
-   "versao_modelo": "B0-v1",
-   "estado_modelo": "PESQUISA",
-   "celulas": 28,
-   "com_numero": 28,
-   "motivos": [],
-   "alertas": [
-    "ATRASADO_APOS_08H",
-    "LIMITE_PROVISORIO"
-   ],
-   "modo": "agendada"
-  },
-  {
-   "run_id": "prosp_2026-10-19_20261019T155457Z",
-   "tipo": "REFERENCIA_EXPERIMENTAL",
-   "origem": "2026-10-19",
-   "cutoff": "2026-10-19T10:00:00Z",
-   "emitido_em": "2026-10-19T15:54:57Z",
-   "modelo": "B0",
-   "versao_modelo": "B0-v1",
-   "estado_modelo": "PESQUISA",
-   "celulas": 28,
-   "com_numero": 28,
-   "motivos": [],
-   "alertas": [
-    "ATRASADO_APOS_08H",
-    "LIMITE_PROVISORIO"
-   ],
-   "modo": "agendada"
   }
  ],
- "rodadas_total": 62,
+ "rodadas_total": 70,
  "arquivo": [
   {
    "alertas": [
@@ -2427,19 +2434,19 @@
    {
     "mes": "2026-12",
     "url": "/energia/series/previsoes_emissoes_2026-12.json",
-    "registros": 476,
+    "registros": 700,
     "registros_com_campos_omitidos": 0,
     "primeiro": "prosp_2026-12-02_20261202T062916Z:W1:SE:B0",
-    "ultimo_sha256": "59196dc8f1a3ae2e4ff05f25f3f5f4dbc6d3be72155e9d0f4c6843eddecd9d3a",
-    "sha256_particao": "0f05c1db453ab430f1b92ec09140c9e5f6b48f82e29fa89426180016ad7d7dfb",
+    "ultimo_sha256": "07a134cc4d4edde20cc9f064dd4bb5f1aa08b257c3e9013539d77a771b02ddc1",
+    "sha256_particao": "924e4c7bdfaa7497de88cb0e0bcd0f518f3947dc5b5b8149d399a01aa42340f6",
     "por_tipo": {
      "PUBLICACAO": 0,
      "RODADA_INTERNA": 0,
-     "REFERENCIA_EXPERIMENTAL": 476
+     "REFERENCIA_EXPERIMENTAL": 700
     }
    }
   ],
-  "registros": 1708,
+  "registros": 1932,
   "cadeia": "íntegra",
   "nota": "Registros a partir do particionamento: um arquivo por mês de inclusão, carregado sob demanda. `arquivo` guarda só os registros anteriores ao particionamento."
  },
