@@ -14,13 +14,13 @@
   "licenca": "dados abertos do Tesouro Nacional",
   "nivel": "A — registro administrativo da STN, atualizado continuamente"
  },
- "gerado_em": "2026-12-16T20:20:16+00:00",
+ "gerado_em": "2026-12-17T16:07:09+00:00",
  "coleta": {
-  "linhas": 26868,
+  "linhas": 26877,
   "paginas": 6,
   "mb": 13.9,
-  "data_status_max": "2026-12-15",
-  "coletado_em": "2026-12-16T19:46:00+00:00"
+  "data_status_max": "2026-12-16",
+  "coletado_em": "2026-12-17T15:57:36+00:00"
  },
  "kpis": {
   "mes": "2026-11",
@@ -40,8 +40,8 @@
   "moeda_estrangeira_12m_n": 46,
   "taxa_deferimento_12m_pct": 94.66,
   "concluidos_12m_n": 1292,
-  "em_tramitacao_n": 292,
-  "em_tramitacao_valor": 23861154370.17,
+  "em_tramitacao_n": 290,
+  "em_tramitacao_valor": 23887894325.5,
   "em_tramitacao_desde": "2023-12",
   "renegociacao_uniao_12m_n": 0,
   "renegociacao_uniao_12m_valor": 0,
@@ -284,15 +284,15 @@
   },
   {
    "ano": "2026",
-   "deferidos_n": 1171,
-   "deferidos_valor": 63177623446.15,
-   "municipios_valor": 29987530371.18,
+   "deferidos_n": 1181,
+   "deferidos_valor": 63292021446.15,
+   "municipios_valor": 30101928371.18,
    "estados_valor": 33190093074.97,
    "garantia_uniao_valor": 49446433280.78,
-   "externas_n": 42,
+   "externas_n": 45,
    "pgfn_valor": 49446433280.78,
    "renegociacao_uniao_valor": 0,
-   "arquivados_n": 68,
+   "arquivados_n": 69,
    "parcial": true
   }
  ],
@@ -551,9 +551,9 @@
   },
   {
    "mes": "2026-12",
-   "n": 38,
-   "valor": 614118942.72,
-   "municipios_valor": 614118942.72,
+   "n": 48,
+   "valor": 728516942.72,
+   "municipios_valor": 728516942.72,
    "parcial": true
   }
  ],
@@ -922,21 +922,21 @@
    "nome": "Deferido: limites verificados, operação liberada",
    "n": 974,
    "valor": 14097591980.93,
-   "share_n_pct": 67.5
+   "share_n_pct": 67.59
   },
   {
    "id": "pgfn",
    "nome": "Manifestação técnica favorável, encaminhado à PGFN (garantia da União)",
    "n": 249,
    "valor": 55470767280.78,
-   "share_n_pct": 17.26
+   "share_n_pct": 17.28
   },
   {
    "id": "arquivado",
    "nome": "Arquivado, indeferido ou cancelado",
    "n": 69,
    "valor": 4131114702.82,
-   "share_n_pct": 4.78
+   "share_n_pct": 4.79
   },
   {
    "id": "regularizado",
@@ -948,9 +948,9 @@
   {
    "id": "tramitacao",
    "nome": "Em análise ou em retificação",
-   "n": 148,
-   "valor": 8960243217.62,
-   "share_n_pct": 10.26
+   "n": 146,
+   "valor": 8933884986.06,
+   "share_n_pct": 10.13
   }
  ],
  "moedas_12m": [

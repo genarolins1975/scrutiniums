@@ -1,8 +1,19 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-16T20:19:30+00:00",
+ "gerado_em": "2026-12-17T16:06:22+00:00",
  "titulo": "Sob regime de resolução do BCB",
  "vigentes": [
+  {
+   "cnpj": "16814330000150",
+   "cnpj8": "16814330",
+   "nome": "BK INSTITUIÇÃO DE PAGAMENTO S.A.",
+   "tipo": "LIQUIDAÇÃO EXTRAJUDICIAL",
+   "inicio": "17/12/2026",
+   "inicio_iso": "2026-12-17",
+   "responsavel": "MARINA RAMOS",
+   "municipio": "Barueri",
+   "uf": "SP"
+  },
   {
    "cnpj": "11581339000145",
    "cnpj8": "11581339",

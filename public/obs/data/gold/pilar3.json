@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-16T20:19:30+00:00",
+ "gerado_em": "2026-12-17T16:06:22+00:00",
  "titulo": "Liquidez e capital — Pilar 3 (KM1)",
  "metricas": {
   "icp_pct": {
@@ -4781,6 +4781,10 @@
      {
       "p": "2026-2",
       "v": 19.58
+     },
+     {
+      "p": "2026-3",
+      "v": 19.43
      }
     ],
     "basileia_pct": [
@@ -4803,6 +4807,10 @@
      {
       "p": "2026-2",
       "v": 33.81
+     },
+     {
+      "p": "2026-3",
+      "v": 34.15
      }
     ],
     "icp_pct": [
@@ -4825,6 +4833,10 @@
      {
       "p": "2026-2",
       "v": 33.81
+     },
+     {
+      "p": "2026-3",
+      "v": 34.15
      }
     ],
     "margem_capital_principal_pct": [
@@ -4847,6 +4859,10 @@
      {
       "p": "2026-2",
       "v": 26.81
+     },
+     {
+      "p": "2026-3",
+      "v": 27.15
      }
     ],
     "nivel1_pct": [
@@ -4869,17 +4885,21 @@
      {
       "p": "2026-2",
       "v": 33.81
+     },
+     {
+      "p": "2026-3",
+      "v": 34.15
      }
     ]
    },
    "ultimo": {
-    "alavancagem_pct": 19.58,
-    "basileia_pct": 33.81,
-    "icp_pct": 33.81,
-    "margem_capital_principal_pct": 26.81,
-    "nivel1_pct": 33.81
+    "alavancagem_pct": 19.43,
+    "basileia_pct": 34.15,
+    "icp_pct": 34.15,
+    "margem_capital_principal_pct": 27.15,
+    "nivel1_pct": 34.15
    },
-   "periodo_ultimo": "2026-2"
+   "periodo_ultimo": "2026-3"
   },
   {
    "cnpj8": "63917579",

@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-16T20:19:30+00:00",
+ "gerado_em": "2026-12-17T16:06:22+00:00",
  "titulo": "Quem banca a folha dos servidores",
  "leiloes": [
   {
@@ -131,23 +131,23 @@
  },
  "pncp": {
   "disponivel": true,
-  "total_contratos_if": 332,
-  "total_editais": 1253,
+  "total_contratos_if": 334,
+  "total_editais": 1259,
   "backfill_completo": false,
   "ranking": [
    {
     "cnpj8": "00360305",
     "banco": "CAIXA ECONOMICA FEDERAL",
-    "contratos": 115,
+    "contratos": 116,
     "ufs": 20,
     "como_receita": 12
    },
    {
     "cnpj8": "60746948",
     "banco": "BANCO BRADESCO S.A.",
-    "contratos": 81,
+    "contratos": 82,
     "ufs": 16,
-    "como_receita": 24
+    "como_receita": 25
    },
    {
     "cnpj8": "90400888",
@@ -550,6 +550,21 @@
    }
   ],
   "recentes": [
+   {
+    "controle": "82821190000172-2-001539/2026",
+    "ente": "MUNICIPIO DE MARAVILHA",
+    "esfera": "Municipal",
+    "municipio": "Maravilha",
+    "uf": "SC",
+    "modalidade": "Dispensa",
+    "assinatura": "2026-12-14",
+    "vig_fim": "2031-11-18",
+    "valor": 1420000.0,
+    "receita": false,
+    "banco": "CAIXA ECONOMICA FEDERAL",
+    "cnpj8": "00360305",
+    "url": "https://pncp.gov.br/contratos/82821190000172/2026/1539"
+   },
    {
     "controle": "01134808000124-2-000062/2026",
     "ente": "MUNICIPIO DE ITAPACI",
@@ -1134,24 +1149,63 @@
     "banco": "BANCO DO ESTADO DO RIO GRANDE DO SUL SA",
     "cnpj8": "92702067",
     "url": "https://pncp.gov.br/contratos/88814181000130/2026/192"
-   },
-   {
-    "controle": "01612444000140-2-000105/2026",
-    "ente": "MUNICIPIO DE PEROBAL",
-    "esfera": "Municipal",
-    "municipio": "Perobal",
-    "uf": "PR",
-    "modalidade": "Pregão - Eletrônico",
-    "assinatura": "2026-09-23",
-    "vig_fim": "2031-09-23",
-    "valor": 69000.0,
-    "receita": false,
-    "banco": "COOPERATIVA DE CREDITO, POUPANCA E INVESTIMENTO VALE DO PIQUIRI ABCD - SICREDI VALE DO PIQUIRI ABCD",
-    "cnpj8": "81099491",
-    "url": "https://pncp.gov.br/contratos/01612444000140/2026/105"
    }
   ],
   "editais_recentes": [
+   {
+    "ente": "MUNICIPIO DE VALENTE",
+    "municipio": "Valente",
+    "uf": "BA",
+    "modalidade": "Dispensa",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-17",
+    "url": "https://pncp.gov.br/compras/13845896000151/2026/144"
+   },
+   {
+    "ente": "MUNICIPIO DE BIGUACU",
+    "municipio": "Biguaçu",
+    "uf": "SC",
+    "modalidade": "Dispensa",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-17",
+    "url": "https://pncp.gov.br/compras/82892308000153/2026/276"
+   },
+   {
+    "ente": "MUNICIPIO DE CORDILHEIRA ALTA",
+    "municipio": "Cordilheira Alta",
+    "uf": "SC",
+    "modalidade": "Inexigibilidade",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-17",
+    "url": "https://pncp.gov.br/compras/95990198000104/2026/133"
+   },
+   {
+    "ente": "MUNICIPIO DE MACAUBAS",
+    "municipio": "Macaúbas",
+    "uf": "BA",
+    "modalidade": "Pregão - Eletrônico",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-17",
+    "url": "https://pncp.gov.br/compras/13782461000105/2026/53"
+   },
+   {
+    "ente": "MUNICIPIO DE PINHAL DA SERRA",
+    "municipio": "Pinhal da Serra",
+    "uf": "RS",
+    "modalidade": "Pregão - Eletrônico",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-16",
+    "url": "https://pncp.gov.br/compras/04213870000108/2026/46"
+   },
+   {
+    "ente": "MUNICIPIO DE CAPITAO LEONIDAS MARQUES",
+    "municipio": "Capitão Leônidas Marques",
+    "uf": "PR",
+    "modalidade": "Dispensa",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-16",
+    "url": "https://pncp.gov.br/compras/76208834000159/2026/487"
+   },
    {
     "ente": "SERVICO AUTONOMO DE AGUA E ESGOTO",
     "municipio": "Cruzeiro",
@@ -1205,60 +1259,6 @@
     "situacao": "Divulgada no PNCP",
     "publicacao": "2026-12-15",
     "url": "https://pncp.gov.br/compras/01613464000136/2026/163"
-   },
-   {
-    "ente": "MUNICIPIO DE TELEMACO BORBA",
-    "municipio": "Telêmaco Borba",
-    "uf": "PR",
-    "modalidade": "Dispensa",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-14",
-    "url": "https://pncp.gov.br/compras/76170240000104/2026/343"
-   },
-   {
-    "ente": "MUNICIPIO DE BIGUACU",
-    "municipio": "Biguaçu",
-    "uf": "SC",
-    "modalidade": "Dispensa",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-11",
-    "url": "https://pncp.gov.br/compras/82892308000153/2026/271"
-   },
-   {
-    "ente": "MUNICIPIO DE MARTINHO CAMPOS",
-    "municipio": "Martinho Campos",
-    "uf": "MG",
-    "modalidade": "Pregão - Eletrônico",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-11",
-    "url": "https://pncp.gov.br/compras/18315234000193/2026/170"
-   },
-   {
-    "ente": "MUNICIPIO DE VICENTE DUTRA",
-    "municipio": "Vicente Dutra",
-    "uf": "RS",
-    "modalidade": "Pregão - Eletrônico",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-11",
-    "url": "https://pncp.gov.br/compras/87612883000179/2026/101"
-   },
-   {
-    "ente": "MUNICIPIO DE SAO JOSE DE MIPIBU",
-    "municipio": "São José de Mipibu",
-    "uf": "RN",
-    "modalidade": "Dispensa",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-11",
-    "url": "https://pncp.gov.br/compras/08365850000103/2026/155"
-   },
-   {
-    "ente": "MUNICIPIO DE SIDROLANDIA",
-    "municipio": "Sidrolândia",
-    "uf": "MS",
-    "modalidade": "Pregão - Eletrônico",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-10",
-    "url": "https://pncp.gov.br/compras/03501574000131/2026/128"
    }
   ],
   "criterio_if": "Heurística declarada sobre a razão social do fornecedor (denominações do sistema financeiro + marcas bancárias); contratos de software/assessoria de folha ficam fora pelo objeto. Contagem por CNPJ-raiz do fornecedor, como registrado pelo próprio ente no PNCP.",
