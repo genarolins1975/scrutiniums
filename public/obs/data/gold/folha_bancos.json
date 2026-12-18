@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-17T16:06:22+00:00",
+ "gerado_em": "2026-12-18T16:31:57+00:00",
  "titulo": "Quem banca a folha dos servidores",
  "leiloes": [
   {
@@ -132,7 +132,7 @@
  "pncp": {
   "disponivel": true,
   "total_contratos_if": 334,
-  "total_editais": 1259,
+  "total_editais": 1260,
   "backfill_completo": false,
   "ranking": [
    {
@@ -1189,6 +1189,15 @@
     "url": "https://pncp.gov.br/compras/13782461000105/2026/53"
    },
    {
+    "ente": "MUNICIPIO DE PATO BRANCO",
+    "municipio": "Pato Branco",
+    "uf": "PR",
+    "modalidade": "Dispensa",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-17",
+    "url": "https://pncp.gov.br/compras/76995448000154/2026/208"
+   },
+   {
     "ente": "MUNICIPIO DE PINHAL DA SERRA",
     "municipio": "Pinhal da Serra",
     "uf": "RS",
@@ -1250,15 +1259,6 @@
     "situacao": "Divulgada no PNCP",
     "publicacao": "2026-12-15",
     "url": "https://pncp.gov.br/compras/02528193000183/2026/126"
-   },
-   {
-    "ente": "MUNICIPIO DE ESPERANCA DO SUL",
-    "municipio": "Esperança do Sul",
-    "uf": "RS",
-    "modalidade": "Pregão - Eletrônico",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-15",
-    "url": "https://pncp.gov.br/compras/01613464000136/2026/163"
    }
   ],
   "criterio_if": "Heurística declarada sobre a razão social do fornecedor (denominações do sistema financeiro + marcas bancárias); contratos de software/assessoria de folha ficam fora pelo objeto. Contagem por CNPJ-raiz do fornecedor, como registrado pelo próprio ente no PNCP.",

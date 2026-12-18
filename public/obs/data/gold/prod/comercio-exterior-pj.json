@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-17T16:06:57+00:00",
+ "gerado_em": "2026-12-18T16:32:27+00:00",
  "fonte": "BCB IF.data — carteiras por modalidade (relatórios 123/128), conglomerados prudenciais e instituições individuais",
  "frequencia": "trimestral",
  "anomes_list": [
@@ -234,7 +234,7 @@
     "npl_inst_pct": 2.35,
     "basileia_pct": 15.45,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 6.12
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 6.16
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -286,7 +286,7 @@
     "npl_inst_pct": 4.26,
     "basileia_pct": 15.97,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 7.03
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 6.41
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -313,7 +313,7 @@
     "npl_inst_pct": 4.11,
     "basileia_pct": 15.09,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 6.84
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 6.79
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -340,7 +340,7 @@
     "npl_inst_pct": 4.11,
     "basileia_pct": 15.09,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 6.84
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 6.79
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -417,7 +417,7 @@
     "npl_inst_pct": 1.84,
     "basileia_pct": 15.39,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 6.57
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 6.54
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -469,7 +469,7 @@
     "npl_inst_pct": 6.75,
     "basileia_pct": 16.35,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.21
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.78
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -496,7 +496,7 @@
     "npl_inst_pct": 4.17,
     "basileia_pct": 13.04,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 6.51
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 6.5
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -523,7 +523,7 @@
     "npl_inst_pct": 4.17,
     "basileia_pct": 13.04,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 6.51
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 6.5
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -677,7 +677,7 @@
     "npl_inst_pct": 0.89,
     "basileia_pct": 16.23,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.6
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 6.89
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -881,7 +881,7 @@
     "npl_inst_pct": 2.55,
     "basileia_pct": 14.33,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 9.87
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 10.35
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -908,7 +908,7 @@
     "npl_inst_pct": 2.55,
     "basileia_pct": 14.33,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 9.87
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 10.35
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -935,7 +935,7 @@
     "npl_inst_pct": 0.01,
     "basileia_pct": 20.31,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 7.89
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 7.97
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -962,7 +962,7 @@
     "npl_inst_pct": 0.01,
     "basileia_pct": 20.31,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 7.89
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 7.97
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -1093,7 +1093,7 @@
     "npl_inst_pct": 8.49,
     "basileia_pct": 15.62,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.22
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.25
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1170,7 +1170,7 @@
     "npl_inst_pct": null,
     "basileia_pct": 56.52,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.41
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.6
     },
     "taxa_casamento": "nome"
    },
@@ -1188,7 +1188,7 @@
     "npl_inst_pct": null,
     "basileia_pct": 56.52,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.41
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.6
     },
     "taxa_casamento": "cnpj8"
    },
@@ -1206,7 +1206,7 @@
     "npl_inst_pct": 0.37,
     "basileia_pct": 19.5,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.12
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.25
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1324,7 +1324,7 @@
     "npl_inst_pct": null,
     "basileia_pct": 20.58,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.21
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.24
     },
     "taxa_casamento": "nome"
    },
@@ -1342,7 +1342,7 @@
     "npl_inst_pct": null,
     "basileia_pct": 20.58,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.21
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.24
     },
     "taxa_casamento": "cnpj8"
    },
@@ -1428,7 +1428,7 @@
     "npl_inst_pct": null,
     "basileia_pct": 38.1,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.49
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.69
     },
     "taxa_casamento": "nome"
    },
@@ -1605,7 +1605,7 @@
     "npl_inst_pct": 35.4,
     "basileia_pct": 27.56,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.34
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.12
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1632,7 +1632,7 @@
     "npl_inst_pct": 35.4,
     "basileia_pct": 27.56,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.34
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.12
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -1684,7 +1684,7 @@
     "npl_inst_pct": 20.76,
     "basileia_pct": 55.23,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.49
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.69
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1711,7 +1711,7 @@
     "npl_inst_pct": 20.76,
     "basileia_pct": 55.23,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.49
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.69
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1820,7 +1820,7 @@
     "npl_inst_pct": 5.11,
     "basileia_pct": 16.59,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 7.37
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 6.84
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -1899,7 +1899,7 @@
     "npl_inst_pct": 5.35,
     "basileia_pct": 15.64,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.41
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 7.9
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -2226,7 +2226,7 @@
     "npl_inst_pct": 1.89,
     "basileia_pct": 21.58,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.12
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.25
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -2328,7 +2328,7 @@
     "npl_inst_pct": 5.05,
     "basileia_pct": 13.87,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 11.15
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 10.5
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -2355,7 +2355,7 @@
     "npl_inst_pct": 3.98,
     "basileia_pct": 16.53,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.12
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.25
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -2457,7 +2457,7 @@
     "npl_inst_pct": null,
     "basileia_pct": 64.61,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.49
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.69
     },
     "taxa_casamento": "nome"
    },
@@ -2475,7 +2475,7 @@
     "npl_inst_pct": null,
     "basileia_pct": 64.61,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.49
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.69
     },
     "taxa_casamento": "nome"
    },
@@ -2493,7 +2493,7 @@
     "npl_inst_pct": 1.65,
     "basileia_pct": 32.05,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.49
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.69
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -2520,7 +2520,7 @@
     "npl_inst_pct": 1.65,
     "basileia_pct": 32.05,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.49
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.69
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -2711,7 +2711,7 @@
     "npl_inst_pct": null,
     "basileia_pct": 199.89,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 9.2
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 9.21
     },
     "taxa_casamento": "nome"
    },
@@ -2729,7 +2729,7 @@
     "npl_inst_pct": null,
     "basileia_pct": 199.89,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 9.2
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 9.21
     },
     "taxa_casamento": "cnpj8"
    },
@@ -2847,7 +2847,7 @@
     "npl_inst_pct": 4.36,
     "basileia_pct": 16.27,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.12
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.25
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -2924,7 +2924,7 @@
     "npl_inst_pct": 9.38,
     "basileia_pct": 18.66,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.12
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.25
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3228,7 +3228,7 @@
     "npl_inst_pct": 4.56,
     "basileia_pct": 15.38,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.12
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.25
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3255,7 +3255,7 @@
     "npl_inst_pct": 4.95,
     "basileia_pct": 15.16,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.12
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.25
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3407,7 +3407,7 @@
     "npl_inst_pct": 5.17,
     "basileia_pct": 21.44,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.41
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 7.9
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3459,7 +3459,7 @@
     "npl_inst_pct": 1.9,
     "basileia_pct": 14.23,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.12
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.25
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3486,7 +3486,7 @@
     "npl_inst_pct": 4.77,
     "basileia_pct": 15.36,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.12
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.25
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3588,7 +3588,7 @@
     "npl_inst_pct": 4.49,
     "basileia_pct": 24.29,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.12
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.25
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3615,7 +3615,7 @@
     "npl_inst_pct": 5.84,
     "basileia_pct": 22.53,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.12
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.25
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3742,7 +3742,7 @@
     "npl_inst_pct": 3.43,
     "basileia_pct": 14.67,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.12
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.25
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4091,12 +4091,12 @@
     {
      "segmento": "PESSOA JURÍDICA",
      "modalidade": "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira",
-     "inicio": "2026-11-27",
-     "fim": "2026-12-03",
-     "n_inst": 33,
-     "mediana_aa": 7.98,
-     "p25_aa": 6.57,
-     "p75_aa": 9.2,
+     "inicio": "2026-11-30",
+     "fim": "2026-12-04",
+     "n_inst": 32,
+     "mediana_aa": 7.9,
+     "p25_aa": 6.41,
+     "p75_aa": 8.94,
      "min_aa": 4.83,
      "max_aa": 16.0,
      "moeda_estrangeira": true,
@@ -5201,19 +5201,19 @@
        "n": 35
       },
       {
-       "inicio": "2026-11-27",
-       "mediana_aa": 7.98,
-       "p25_aa": 6.57,
-       "p75_aa": 9.2,
-       "n": 33
+       "inicio": "2026-11-30",
+       "mediana_aa": 7.9,
+       "p25_aa": 6.41,
+       "p75_aa": 8.94,
+       "n": 32
       }
      ],
      "por_segmento": {
       "S1": {
        "n": 6,
-       "mediana_aa": 6.84,
-       "p25_aa": 6.12,
-       "p75_aa": 7.61,
+       "mediana_aa": 6.16,
+       "p25_aa": 5.78,
+       "p75_aa": 6.79,
        "serie": [
         {
          "inicio": "2023-11-29",
@@ -6315,19 +6315,19 @@
          "n": 6
         },
         {
-         "inicio": "2026-11-27",
-         "mediana_aa": 6.84,
-         "p25_aa": 6.12,
-         "p75_aa": 7.61,
+         "inicio": "2026-11-30",
+         "mediana_aa": 6.16,
+         "p25_aa": 5.78,
+         "p75_aa": 6.79,
          "n": 6
         }
        ]
       },
       "S2": {
-       "n": 7,
-       "mediana_aa": 7.89,
-       "p25_aa": 7.84,
-       "p75_aa": 8.12,
+       "n": 6,
+       "mediana_aa": 7.84,
+       "p25_aa": 6.63,
+       "p75_aa": 8.25,
        "serie": [
         {
          "inicio": "2023-11-30",
@@ -7422,18 +7422,18 @@
          "n": 7
         },
         {
-         "inicio": "2026-11-27",
-         "mediana_aa": 7.89,
-         "p25_aa": 7.84,
-         "p75_aa": 8.12,
-         "n": 7
+         "inicio": "2026-11-30",
+         "mediana_aa": 7.84,
+         "p25_aa": 6.63,
+         "p75_aa": 8.25,
+         "n": 6
         }
        ]
       },
       "S3": {
        "n": 13,
-       "mediana_aa": 8.14,
-       "p25_aa": 5.34,
+       "mediana_aa": 7.9,
+       "p25_aa": 5.24,
        "p75_aa": 9.6,
        "serie": [
         {
@@ -8536,9 +8536,9 @@
          "n": 17
         },
         {
-         "inicio": "2026-11-27",
-         "mediana_aa": 8.14,
-         "p25_aa": 5.34,
+         "inicio": "2026-11-30",
+         "mediana_aa": 7.9,
+         "p25_aa": 5.24,
          "p75_aa": 9.6,
          "n": 13
         }
@@ -8546,9 +8546,9 @@
       },
       "S4": {
        "n": 7,
-       "mediana_aa": 9.2,
-       "p25_aa": 8.73,
-       "p75_aa": 10.95,
+       "mediana_aa": 9.21,
+       "p25_aa": 8.94,
+       "p75_aa": 10.5,
        "serie": [
         {
          "inicio": "2023-11-30",
@@ -9615,10 +9615,10 @@
          "n": 5
         },
         {
-         "inicio": "2026-11-27",
-         "mediana_aa": 9.2,
-         "p25_aa": 8.73,
-         "p75_aa": 10.95,
+         "inicio": "2026-11-30",
+         "mediana_aa": 9.21,
+         "p25_aa": 8.94,
+         "p75_aa": 10.5,
          "n": 7
         }
        ]
@@ -9635,37 +9635,37 @@
        "sr": "S3"
       },
       {
+       "cnpj8": "60518222",
+       "nome": "BCO SUMITOMO MITSUI BRASIL S.A.",
+       "taxa_am": 0.42,
+       "taxa_aa": 5.12,
+       "posicao": 2,
+       "cod_congl": "C0081720",
+       "sr": "S3"
+      },
+      {
        "cnpj8": "53518684",
        "nome": "BCO HSBC S.A.",
        "taxa_am": 0.42,
        "taxa_aa": 5.12,
-       "posicao": 2,
+       "posicao": 3,
        "cod_congl": "C0084741",
        "sr": "S3"
       },
       {
        "cnpj8": "61088183",
        "nome": "BCO MIZUHO S.A.",
-       "taxa_am": 0.42,
-       "taxa_aa": 5.21,
-       "posicao": 3,
-       "cod_congl": "C0080697",
-       "sr": "S3"
-      },
-      {
-       "cnpj8": "60518222",
-       "nome": "BCO SUMITOMO MITSUI BRASIL S.A.",
        "taxa_am": 0.43,
-       "taxa_aa": 5.34,
+       "taxa_aa": 5.24,
        "posicao": 4,
-       "cod_congl": "C0081720",
+       "cod_congl": "C0080697",
        "sr": "S3"
       },
       {
        "cnpj8": "45283173",
        "nome": "BBVA BRASIL BI S.A.",
-       "taxa_am": 0.44,
-       "taxa_aa": 5.41,
+       "taxa_am": 0.46,
+       "taxa_aa": 5.6,
        "posicao": 5,
        "cod_congl": "C0081366",
        "sr": "S4"
@@ -9673,27 +9673,45 @@
       {
        "cnpj8": "00000000",
        "nome": "BCO DO BRASIL S.A.",
-       "taxa_am": 0.45,
-       "taxa_aa": 5.49,
+       "taxa_am": 0.46,
+       "taxa_aa": 5.69,
        "posicao": 6,
        "cod_congl": "C0080329",
+       "sr": "S1"
+      },
+      {
+       "cnpj8": "30306294",
+       "nome": "BANCO BTG PACTUAL S.A.",
+       "taxa_am": 0.47,
+       "taxa_aa": 5.78,
+       "posicao": 7,
+       "cod_congl": "C0080336",
        "sr": "S1"
       },
       {
        "cnpj8": "60701190",
        "nome": "ITAÚ UNIBANCO S.A.",
        "taxa_am": 0.5,
-       "taxa_aa": 6.12,
-       "posicao": 7,
+       "taxa_aa": 6.16,
+       "posicao": 8,
        "cod_congl": "C0080099",
+       "sr": "S1"
+      },
+      {
+       "cnpj8": "60746948",
+       "nome": "BCO BRADESCO S.A.",
+       "taxa_am": 0.52,
+       "taxa_aa": 6.41,
+       "posicao": 9,
+       "cod_congl": "C0080075",
        "sr": "S1"
       },
       {
        "cnpj8": "01023570",
        "nome": "BCO RABOBANK INTL BRASIL S.A.",
        "taxa_am": 0.53,
-       "taxa_aa": 6.51,
-       "posicao": 8,
+       "taxa_aa": 6.5,
+       "posicao": 10,
        "cod_congl": "C0081555",
        "sr": "S3"
       },
@@ -9701,71 +9719,71 @@
        "cnpj8": "33479023",
        "nome": "BCO CITIBANK S.A.",
        "taxa_am": 0.53,
-       "taxa_aa": 6.57,
-       "posicao": 9,
+       "taxa_aa": 6.54,
+       "posicao": 11,
        "cod_congl": "C0080192",
+       "sr": "S2"
+      },
+      {
+       "cnpj8": "92702067",
+       "nome": "BCO DO ESTADO DO RS S.A.",
+       "taxa_am": 0.54,
+       "taxa_aa": 6.63,
+       "posicao": 12,
+       "cod_congl": "C0080154",
        "sr": "S2"
       },
       {
        "cnpj8": "90400888",
        "nome": "BCO SANTANDER (BRASIL) S.A.",
        "taxa_am": 0.55,
-       "taxa_aa": 6.84,
-       "posicao": 10,
+       "taxa_aa": 6.79,
+       "posicao": 13,
        "cod_congl": "C0080185",
        "sr": "S1"
       },
       {
-       "cnpj8": "60746948",
-       "nome": "BCO BRADESCO S.A.",
-       "taxa_am": 0.57,
-       "taxa_aa": 7.03,
-       "posicao": 11,
-       "cod_congl": "C0080075",
-       "sr": "S1"
-      },
-      {
-       "cnpj8": "92702067",
-       "nome": "BCO DO ESTADO DO RS S.A.",
-       "taxa_am": 0.59,
-       "taxa_aa": 7.36,
-       "posicao": 12,
-       "cod_congl": "C0080154",
-       "sr": "S2"
-      },
-      {
        "cnpj8": "78632767",
        "nome": "OURIBANK S.A.",
-       "taxa_am": 0.59,
-       "taxa_aa": 7.37,
-       "posicao": 13,
+       "taxa_am": 0.55,
+       "taxa_aa": 6.84,
+       "posicao": 14,
        "cod_congl": "C0081012",
        "sr": "S4"
       },
       {
-       "cnpj8": "00360305",
-       "nome": "CAIXA ECONOMICA FEDERAL",
-       "taxa_am": 0.61,
-       "taxa_aa": 7.61,
-       "posicao": 14,
-       "cod_congl": "C0080738",
-       "sr": "S1"
+       "cnpj8": "28195667",
+       "nome": "BCO ABC BRASIL S.A.",
+       "taxa_am": 0.56,
+       "taxa_aa": 6.89,
+       "posicao": 15,
+       "cod_congl": "C0080312",
+       "sr": "S3"
       },
       {
        "cnpj8": "07237373",
        "nome": "BCO DO NORDESTE DO BRASIL S.A.",
        "taxa_am": 0.63,
        "taxa_aa": 7.84,
-       "posicao": 15,
+       "posicao": 16,
        "cod_congl": "C0081593",
        "sr": "S2"
+      },
+      {
+       "cnpj8": "00416968",
+       "nome": "BANCO INTER",
+       "taxa_am": 0.64,
+       "taxa_aa": 7.9,
+       "posicao": 17,
+       "cod_congl": "C0080996",
+       "sr": "S3"
       },
       {
        "cnpj8": "01181521",
        "nome": "BANCO COOPERATIVO SICREDI",
        "taxa_am": 0.64,
-       "taxa_aa": 7.89,
-       "posicao": 16,
+       "taxa_aa": 7.97,
+       "posicao": 18,
        "cod_congl": "C0080745",
        "sr": "S2"
       },
@@ -9774,69 +9792,51 @@
        "nome": "BCO SOFISA S.A.",
        "taxa_am": 0.64,
        "taxa_aa": 7.98,
-       "posicao": 17,
+       "posicao": 19,
        "cod_congl": "C0080271",
        "sr": "S3"
-      },
-      {
-       "cnpj8": "02038232",
-       "nome": "BANCO SICOOB S.A.",
-       "taxa_am": 0.65,
-       "taxa_aa": 8.12,
-       "posicao": 18,
-       "cod_congl": "C0080879",
-       "sr": "S2"
       },
       {
        "cnpj8": "07450604",
        "nome": "BOC BRASIL",
        "taxa_am": 0.65,
        "taxa_aa": 8.14,
-       "posicao": 19,
+       "posicao": 20,
        "cod_congl": "C0080295",
        "sr": "S3"
-      },
-      {
-       "cnpj8": "30306294",
-       "nome": "BANCO BTG PACTUAL S.A.",
-       "taxa_am": 0.66,
-       "taxa_aa": 8.21,
-       "posicao": 20,
-       "cod_congl": "C0080336",
-       "sr": "S1"
       },
       {
        "cnpj8": "59588111",
        "nome": "BCO VOTORANTIM S.A.",
        "taxa_am": 0.66,
-       "taxa_aa": 8.22,
+       "taxa_aa": 8.25,
        "posicao": 21,
        "cod_congl": "C0080484",
        "sr": "S2"
       },
       {
-       "cnpj8": "00416968",
-       "nome": "BANCO INTER",
-       "taxa_am": 0.68,
-       "taxa_aa": 8.41,
+       "cnpj8": "02038232",
+       "nome": "BANCO SICOOB S.A.",
+       "taxa_am": 0.66,
+       "taxa_aa": 8.25,
        "posicao": 22,
-       "cod_congl": "C0080996",
-       "sr": "S3"
+       "cod_congl": "C0080879",
+       "sr": "S2"
       },
       {
-       "cnpj8": "28195667",
-       "nome": "BCO ABC BRASIL S.A.",
+       "cnpj8": "00360305",
+       "nome": "CAIXA ECONOMICA FEDERAL",
        "taxa_am": 0.69,
-       "taxa_aa": 8.6,
+       "taxa_aa": 8.65,
        "posicao": 23,
-       "cod_congl": "C0080312",
-       "sr": "S3"
+       "cod_congl": "C0080738",
+       "sr": "S1"
       },
       {
        "cnpj8": "31895683",
        "nome": "BCO INDUSTRIAL DO BRASIL S.A.",
-       "taxa_am": 0.7,
-       "taxa_aa": 8.73,
+       "taxa_am": 0.72,
+       "taxa_aa": 8.94,
        "posicao": 24,
        "cod_congl": "C0080477",
        "sr": "S4"
@@ -9845,7 +9845,7 @@
        "cnpj8": "44189447",
        "nome": "BCO LA PROVINCIA B AIRES BCE",
        "taxa_am": 0.74,
-       "taxa_aa": 9.2,
+       "taxa_aa": 9.21,
        "posicao": 25,
        "cod_congl": "C0081263",
        "sr": "S4"
@@ -9860,65 +9860,56 @@
        "sr": "S3"
       },
       {
-       "cnpj8": "62232889",
-       "nome": "BCO DAYCOVAL S.A",
-       "taxa_am": 0.79,
-       "taxa_aa": 9.87,
-       "posicao": 27,
-       "cod_congl": "C0081744",
-       "sr": "S3"
-      },
-      {
-       "cnpj8": "33264668",
-       "nome": "BCO XP S.A.",
-       "taxa_am": 0.79,
-       "taxa_aa": 9.9,
-       "posicao": 28,
-       "cod_congl": "C0082475",
-       "sr": "S2"
-      },
-      {
        "cnpj8": "58616418",
        "nome": "BCO FIBRA S.A.",
        "taxa_am": 0.79,
        "taxa_aa": 9.95,
-       "posicao": 29,
+       "posicao": 27,
        "cod_congl": "C0081483",
        "sr": "S3"
       },
       {
-       "cnpj8": "31872495",
-       "nome": "BCO C6 S.A.",
-       "taxa_am": 0.85,
-       "taxa_aa": 10.73,
-       "posicao": 30,
-       "cod_congl": "C0084844",
+       "cnpj8": "62232889",
+       "nome": "BCO DAYCOVAL S.A",
+       "taxa_am": 0.82,
+       "taxa_aa": 10.35,
+       "posicao": 28,
+       "cod_congl": "C0081744",
        "sr": "S3"
+      },
+      {
+       "cnpj8": "68900810",
+       "nome": "BCO RENDIMENTO S.A.",
+       "taxa_am": 0.84,
+       "taxa_aa": 10.5,
+       "posicao": 29,
+       "cod_congl": "C0080659",
+       "sr": "S4"
       },
       {
        "cnpj8": "33466988",
        "nome": "BCO CAIXA GERAL BRASIL S.A.",
        "taxa_am": 0.87,
        "taxa_aa": 10.95,
-       "posicao": 31,
+       "posicao": 30,
        "cod_congl": "C0080927",
        "sr": "S4"
       },
       {
-       "cnpj8": "68900810",
-       "nome": "BCO RENDIMENTO S.A.",
-       "taxa_am": 0.89,
-       "taxa_aa": 11.15,
-       "posicao": 32,
-       "cod_congl": "C0080659",
-       "sr": "S4"
+       "cnpj8": "31872495",
+       "nome": "BCO C6 S.A.",
+       "taxa_am": 0.87,
+       "taxa_aa": 10.96,
+       "posicao": 31,
+       "cod_congl": "C0084844",
+       "sr": "S3"
       },
       {
        "cnpj8": "11703662",
        "nome": "BANCO TRAVELEX S.A.",
        "taxa_am": 1.24,
        "taxa_aa": 16.0,
-       "posicao": 33,
+       "posicao": 32,
        "cod_congl": "C0080783",
        "sr": "S4"
       }

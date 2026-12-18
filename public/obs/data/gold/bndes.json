@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-17T16:07:04+00:00",
+ "gerado_em": "2026-12-18T16:32:33+00:00",
  "fontes": {
   "sgs": {
    "nome": "BCB — Estatísticas de crédito com recursos direcionados (SGS)",
@@ -17,7 +17,7 @@
    "nivel": "A — registro administrativo do próprio banco"
   }
  },
- "sintese": "Em 2026-10, o crédito com recursos direcionados somava R$ 3287 bi, 44% da carteira do SFN; nas empresas, 42% do saldo é direcionado e os repasses do BNDES respondem por 18% de todo o crédito PJ. O Sistema BNDES desembolsou R$ 181 bi entre 2025-04 e 2026-03 (+33% sobre os 12 meses anteriores), 41% para micro, pequenas e médias empresas e 33% para infraestrutura; 58% passou por agentes financeiros em 2025. Nas operações não automáticas, 1343 contratos somaram R$ 80.5 bi entre 2025-10 e 2026-09, com juros médio ponderado de 2.9% a.a. sobre o custo financeiro e amortização média de 186 meses.",
+ "sintese": "Em 2026-10, o crédito com recursos direcionados somava R$ 3287 bi, 44% da carteira do SFN; nas empresas, 42% do saldo é direcionado e os repasses do BNDES respondem por 18% de todo o crédito PJ. O Sistema BNDES desembolsou R$ 204 bi entre 2025-10 e 2026-09 (+37% sobre os 12 meses anteriores), 44% para micro, pequenas e médias empresas e 39% para infraestrutura; 58% passou por agentes financeiros em 2025. Nas operações não automáticas, 1343 contratos somaram R$ 80.5 bi entre 2025-10 e 2026-09, com juros médio ponderado de 2.9% a.a. sobre o custo financeiro e amortização média de 186 meses.",
  "saldo": {
   "disponivel": true,
   "mes": "2026-10",
@@ -3262,105 +3262,33 @@
  },
  "desembolsos": {
   "disponivel": true,
-  "mes": "2026-03",
+  "mes": "2026-09",
   "janela": {
-   "ini": "2025-04",
-   "fim": "2026-03"
+   "ini": "2025-10",
+   "fim": "2026-09"
   },
   "janela_anterior": {
-   "ini": "2024-04",
-   "fim": "2025-03"
+   "ini": "2024-10",
+   "fim": "2025-09"
   },
   "unidade": "R$ milhões, nominal (desembolsos do Sistema BNDES: direto e indireto, automático e não automático)",
   "kpis": {
-   "desembolsos_12m": 180762.36952171,
-   "var_12m_pct": 33.4,
-   "mpme_share": 40.69,
-   "pf_share": 19.99,
-   "infraestrutura_share": 32.52,
-   "agropecuaria_share": 21.74,
-   "aprov_sobre_consulta": 59.11,
-   "desemb_sobre_aprov": 72.21,
+   "desembolsos_12m": 203696.27503973976,
+   "var_12m_pct": 37.1,
+   "mpme_share": 43.98,
+   "pf_share": 20.57,
+   "infraestrutura_share": 39.39,
+   "agropecuaria_share": 19.72,
+   "aprov_sobre_consulta": 60.58,
+   "desemb_sobre_aprov": 71.04,
    "via_agentes_share": 57.6,
    "agentes_publicos_share": 15.14,
    "hhi_agentes": 863,
    "n_agentes": 60,
    "ano_agentes": "2025",
-   "cobertura_produtos_pct": 46.96
+   "cobertura_produtos_pct": 41.81
   },
   "serie_mensal": [
-   {
-    "mes": "2006-04",
-    "total": 3853.07519421,
-    "micro": 293.07533091,
-    "pequena": 149.72939229,
-    "media": 262.8388764,
-    "grande": 3147.43159461,
-    "total_12m": 45565.59326582999,
-    "mpme_12m_share": 24.42,
-    "aprovacoes_12m": 55809.29449176,
-    "consultas_12m": 88685.00303736
-   },
-   {
-    "mes": "2006-05",
-    "total": 3010.6154448200004,
-    "micro": 358.61155785,
-    "pequena": 164.21226895,
-    "media": 432.56785483,
-    "grande": 2055.22376319,
-    "total_12m": 45524.31111647999,
-    "mpme_12m_share": 24.75,
-    "aprovacoes_12m": 52774.34200881,
-    "consultas_12m": 93452.11873931
-   },
-   {
-    "mes": "2006-06",
-    "total": 4614.604481300001,
-    "micro": 323.787946260001,
-    "pequena": 166.54218434,
-    "media": 316.24964828,
-    "grande": 3808.02470242,
-    "total_12m": 45257.12916974999,
-    "mpme_12m_share": 23.76,
-    "aprovacoes_12m": 57790.871270740005,
-    "consultas_12m": 86898.01581351
-   },
-   {
-    "mes": "2006-07",
-    "total": 4361.19516663,
-    "micro": 368.34099667,
-    "pequena": 214.44703958,
-    "media": 376.31992779,
-    "grande": 3402.08720259,
-    "total_12m": 45038.96302214999,
-    "mpme_12m_share": 23.57,
-    "aprovacoes_12m": 58032.602970030006,
-    "consultas_12m": 86889.00855789
-   },
-   {
-    "mes": "2006-08",
-    "total": 4727.81228122,
-    "micro": 258.86007892,
-    "pequena": 190.77779519,
-    "media": 331.80676329,
-    "grande": 3946.36764382,
-    "total_12m": 45579.87538368999,
-    "mpme_12m_share": 22.94,
-    "aprovacoes_12m": 64272.84269825,
-    "consultas_12m": 94832.16978617
-   },
-   {
-    "mes": "2006-09",
-    "total": 3834.78658271,
-    "micro": 305.79387299,
-    "pequena": 176.16646684,
-    "media": 408.77833324,
-    "grande": 2944.04790964,
-    "total_12m": 47008.504849139994,
-    "mpme_12m_share": 22.36,
-    "aprovacoes_12m": 65295.07533208001,
-    "consultas_12m": 94929.32771278
-   },
    {
     "mes": "2006-10",
     "total": 3783.82092599,
@@ -3387,8 +3315,8 @@
    },
    {
     "mes": "2006-12",
-    "total": 9835.78037099999,
-    "micro": 598.02700202,
+    "total": 9835.780370999988,
+    "micro": 598.027002019999,
     "pequena": 274.48209139,
     "media": 420.75425479,
     "grande": 8542.51702279999,
@@ -3428,7 +3356,7 @@
     "pequena": 233.94289048,
     "media": 476.70139283,
     "grande": 2913.0980815,
-    "total_12m": 55816.838810049994,
+    "total_12m": 55816.83881004999,
     "mpme_12m_share": 20.57,
     "aprovacoes_12m": 83885.50875667001,
     "consultas_12m": 118220.11430681
@@ -3500,7 +3428,7 @@
     "pequena": 303.53750749,
     "media": 434.13613014,
     "grande": 3689.89928218,
-    "total_12m": 61943.458804789996,
+    "total_12m": 61943.45880478999,
     "mpme_12m_share": 23.25,
     "aprovacoes_12m": 89321.98822708998,
     "consultas_12m": 123997.75627535
@@ -3760,7 +3688,7 @@
    {
     "mes": "2009-07",
     "total": 32172.539937710004,
-    "micro": 806.440338830005,
+    "micro": 806.440338830004,
     "pequena": 413.053549549999,
     "media": 507.47318866,
     "grande": 30445.57286067,
@@ -3771,8 +3699,8 @@
    },
    {
     "mes": "2009-08",
-    "total": 9089.385588259978,
-    "micro": 764.547915420001,
+    "total": 9089.38558825998,
+    "micro": 764.547915420002,
     "pequena": 490.470976879998,
     "media": 742.29460866,
     "grande": 7092.07208729998,
@@ -3807,10 +3735,10 @@
    },
    {
     "mes": "2009-11",
-    "total": 10972.280210000004,
+    "total": 10972.280210000003,
     "micro": 1360.85381300002,
     "pequena": 674.660990900002,
-    "media": 801.610357420002,
+    "media": 801.610357420001,
     "grande": 8135.15504867998,
     "total_12m": 129790.05239617,
     "mpme_12m_share": 17.82,
@@ -3831,8 +3759,8 @@
    },
    {
     "mes": "2010-01",
-    "total": 7702.736019960001,
-    "micro": 1714.64579084001,
+    "total": 7702.736019960012,
+    "micro": 1714.64579084002,
     "pequena": 783.089673930001,
     "media": 1143.30704162,
     "grande": 4061.69351356999,
@@ -3846,7 +3774,7 @@
     "total": 8313.735263229992,
     "micro": 1292.44840683,
     "pequena": 659.601938590002,
-    "media": 938.461338730001,
+    "media": 938.46133873,
     "grande": 5423.22357907999,
     "total_12m": 142898.3272355,
     "mpme_12m_share": 19.5,
@@ -3879,8 +3807,8 @@
    },
    {
     "mes": "2010-05",
-    "total": 10415.282871030031,
-    "micro": 1819.65822904003,
+    "total": 10415.282871030022,
+    "micro": 1819.65822904002,
     "pequena": 792.710018370002,
     "media": 1127.88928219,
     "grande": 6675.02534143,
@@ -4095,12 +4023,12 @@
    },
    {
     "mes": "2011-11",
-    "total": 14665.05150144004,
+    "total": 14665.051501440052,
     "micro": 1960.31909088004,
     "pequena": 1000.26606254,
-    "media": 1303.50549961,
+    "media": 1303.50549961001,
     "grande": 10400.96084841,
-    "total_12m": 132819.68807092012,
+    "total_12m": 132819.68807092015,
     "mpme_12m_share": 37.12,
     "aprovacoes_12m": 174655.4516945202,
     "consultas_12m": 200341.50824073024
@@ -4124,7 +4052,7 @@
     "pequena": 943.943990940002,
     "media": 930.469724520002,
     "grande": 3277.87008094,
-    "total_12m": 137642.0418772901,
+    "total_12m": 137642.04187729012,
     "mpme_12m_share": 35.7,
     "aprovacoes_12m": 164689.80593136026,
     "consultas_12m": 206898.4422820103
@@ -4136,19 +4064,19 @@
     "pequena": 764.31863928,
     "media": 835.541920060001,
     "grande": 5005.52395399999,
-    "total_12m": 136887.79876992007,
+    "total_12m": 136887.7987699201,
     "mpme_12m_share": 35.72,
     "aprovacoes_12m": 161566.09574863024,
     "consultas_12m": 209747.4018208703
    },
    {
     "mes": "2012-03",
-    "total": 9316.863815329998,
+    "total": 9316.863815330009,
     "micro": 1623.49706366002,
     "pequena": 841.061519179999,
     "media": 791.660894839999,
-    "grande": 6060.64433764998,
-    "total_12m": 138491.11256597008,
+    "grande": 6060.64433764999,
+    "total_12m": 138491.1125659701,
     "mpme_12m_share": 35.16,
     "aprovacoes_12m": 152684.89460301027,
     "consultas_12m": 210862.1155519803
@@ -4160,7 +4088,7 @@
     "pequena": 926.725569550001,
     "media": 974.284600810001,
     "grande": 5911.96994192998,
-    "total_12m": 139372.94374498003,
+    "total_12m": 139372.94374498006,
     "mpme_12m_share": 34.89,
     "aprovacoes_12m": 152704.30203860023,
     "consultas_12m": 216126.91349148029
@@ -4179,12 +4107,12 @@
    },
    {
     "mes": "2012-06",
-    "total": 9732.419216559985,
+    "total": 9732.419216559983,
     "micro": 1705.13218995,
-    "pequena": 890.804903070003,
+    "pequena": 890.804903070002,
     "media": 907.998265910002,
     "grande": 6228.48385762998,
-    "total_12m": 136816.77431317,
+    "total_12m": 136816.77431317003,
     "mpme_12m_share": 34.51,
     "aprovacoes_12m": 162350.3233173802,
     "consultas_12m": 222596.51778909014
@@ -4196,7 +4124,7 @@
     "pequena": 1083.60584457,
     "media": 1139.9040005,
     "grande": 10091.36479208,
-    "total_12m": 137568.69287837003,
+    "total_12m": 137568.69287837006,
     "mpme_12m_share": 34.22,
     "aprovacoes_12m": 170927.6284342702,
     "consultas_12m": 231804.39738069015
@@ -4208,7 +4136,7 @@
     "pequena": 1166.74397913,
     "media": 1361.95642567,
     "grande": 8648.78387606996,
-    "total_12m": 139545.75343216996,
+    "total_12m": 139545.75343217,
     "mpme_12m_share": 33.98,
     "aprovacoes_12m": 179250.0206335402,
     "consultas_12m": 244517.4145212101
@@ -4220,7 +4148,7 @@
     "pequena": 1025.84819773,
     "media": 1300.77862406,
     "grande": 9205.77917010999,
-    "total_12m": 141827.78290475995,
+    "total_12m": 141827.78290475998,
     "mpme_12m_share": 33.37,
     "aprovacoes_12m": 175285.5140792902,
     "consultas_12m": 256546.2291628301
@@ -4244,7 +4172,7 @@
     "pequena": 1452.07551217,
     "media": 1522.98860513,
     "grande": 7876.54279585999,
-    "total_12m": 142655.8544363299,
+    "total_12m": 142655.85443632992,
     "mpme_12m_share": 34.38,
     "aprovacoes_12m": 223394.23194502015,
     "consultas_12m": 293799.09886252
@@ -4268,7 +4196,7 @@
     "pequena": 1344.70634703,
     "media": 1400.3196844,
     "grande": 4793.40165154,
-    "total_12m": 159053.33216544005,
+    "total_12m": 159053.33216544008,
     "mpme_12m_share": 32.48,
     "aprovacoes_12m": 263798.18260758003,
     "consultas_12m": 315403.30004695995
@@ -4947,8 +4875,8 @@
    },
    {
     "mes": "2017-10",
-    "total": 5203.030338509998,
-    "micro": 570.543805039999,
+    "total": 5203.03033851,
+    "micro": 570.54380504,
     "pequena": 741.381928479999,
     "media": 1608.59820959,
     "grande": 2282.5063954,
@@ -5043,9 +4971,9 @@
    },
    {
     "mes": "2018-06",
-    "total": 5527.556601840002,
+    "total": 5527.556601840001,
     "micro": 530.83913898,
-    "pequena": 675.440743910002,
+    "pequena": 675.440743910001,
     "media": 1081.79388308,
     "grande": 3239.48283587,
     "total_12m": 64991.81882131,
@@ -5055,9 +4983,9 @@
    },
    {
     "mes": "2018-07",
-    "total": 5264.868214950001,
+    "total": 5264.86821495,
     "micro": 448.081857229999,
-    "pequena": 717.125050310002,
+    "pequena": 717.125050310001,
     "media": 1506.73559418,
     "grande": 2592.92571323,
     "total_12m": 63547.309318470005,
@@ -5108,7 +5036,7 @@
     "pequena": 1006.82106689,
     "media": 1442.97168813,
     "grande": 3424.56703281,
-    "total_12m": 65222.42354314,
+    "total_12m": 65222.423543139994,
     "mpme_12m_share": 48.04,
     "aprovacoes_12m": 88547.81203218999,
     "consultas_12m": 103633.94415173997
@@ -5272,9 +5200,9 @@
    {
     "mes": "2020-01",
     "total": 2302.356186840002,
-    "micro": 367.462550650001,
-    "pequena": 620.72766378,
-    "media": 674.553110010001,
+    "micro": 367.46255065,
+    "pequena": 620.727663780002,
+    "media": 674.55311001,
     "grande": 639.6128624,
     "total_12m": 51802.08818015999,
     "mpme_12m_share": 50.22,
@@ -5427,10 +5355,10 @@
    },
    {
     "mes": "2021-02",
-    "total": 3381.667511820002,
+    "total": 3381.667511820003,
     "micro": 237.572935400001,
     "pequena": 531.557698660001,
-    "media": 632.37682264,
+    "media": 632.376822640001,
     "grande": 1980.16005512,
     "total_12m": 65998.23365093001,
     "mpme_12m_share": 51.76,
@@ -5523,8 +5451,8 @@
    },
    {
     "mes": "2021-10",
-    "total": 6606.501994440001,
-    "micro": 637.281510940001,
+    "total": 6606.50199444,
+    "micro": 637.28151094,
     "pequena": 1114.82037316,
     "media": 1680.50026033,
     "grande": 3173.89985001,
@@ -5535,8 +5463,8 @@
    },
    {
     "mes": "2021-11",
-    "total": 6186.07969709,
-    "micro": 541.262136,
+    "total": 6186.079697090001,
+    "micro": 541.262136000001,
     "pequena": 1151.25129772,
     "media": 1481.57367625,
     "grande": 3011.99258712,
@@ -5571,12 +5499,12 @@
    },
    {
     "mes": "2022-02",
-    "total": 5387.71065805,
+    "total": 5387.710658050002,
     "micro": 220.49980178,
-    "pequena": 570.008594929999,
+    "pequena": 570.008594930001,
     "media": 940.778757410001,
     "grande": 3656.42350393,
-    "total_12m": 66928.38649942,
+    "total_12m": 66928.38649942001,
     "mpme_12m_share": 45.26,
     "aprovacoes_12m": 84364.00807698003,
     "consultas_12m": 120249.5935717
@@ -5612,16 +5540,16 @@
     "pequena": 443.2196199,
     "media": 2366.18483186,
     "grande": 4281.99407219,
-    "total_12m": 72005.3230599,
+    "total_12m": 72005.32305990001,
     "mpme_12m_share": 43.88,
     "aprovacoes_12m": 85158.84342355002,
     "consultas_12m": 114325.18367987001
    },
    {
     "mes": "2022-06",
-    "total": 6402.927949579998,
+    "total": 6402.927949580001,
     "micro": 280.33509943,
-    "pequena": 558.324915679999,
+    "pequena": 558.324915680001,
     "media": 1185.82205287,
     "grande": 4378.4458816,
     "total_12m": 73845.55764890999,
@@ -5684,18 +5612,18 @@
     "pequena": 1100.52485605,
     "media": 2190.05921262,
     "grande": 6441.51172771,
-    "total_12m": 89665.11020054999,
+    "total_12m": 89665.11020055,
     "mpme_12m_share": 43.82,
     "aprovacoes_12m": 107882.70116586004,
     "consultas_12m": 144980.62785816003
    },
    {
     "mes": "2022-12",
-    "total": 13633.61185286,
+    "total": 13633.61185285999,
     "micro": 419.37359706,
     "pequena": 1026.07675878,
     "media": 2462.48120155,
-    "grande": 9725.68029547,
+    "grande": 9725.68029546999,
     "total_12m": 97521.32796273999,
     "mpme_12m_share": 40.91,
     "aprovacoes_12m": 132013.05141708005,
@@ -5708,7 +5636,7 @@
     "pequena": 714.55892983,
     "media": 1461.5703405,
     "grande": 3374.25486816,
-    "total_12m": 99865.32427801,
+    "total_12m": 99865.32427800998,
     "mpme_12m_share": 40.49,
     "aprovacoes_12m": 132573.08947602005,
     "consultas_12m": 149464.28456308
@@ -5720,7 +5648,7 @@
     "pequena": 717.767058870001,
     "media": 922.33840421,
     "grande": 2601.33740994999,
-    "total_12m": 98993.95319831998,
+    "total_12m": 98993.95319831997,
     "mpme_12m_share": 41.03,
     "aprovacoes_12m": 134803.84037207003,
     "consultas_12m": 157817.23154013001
@@ -5744,7 +5672,7 @@
     "pequena": 542.46740186,
     "media": 1148.34652577,
     "grande": 4673.10537019,
-    "total_12m": 103429.51229916999,
+    "total_12m": 103429.51229916998,
     "mpme_12m_share": 40.01,
     "aprovacoes_12m": 134083.00826850004,
     "consultas_12m": 175162.95406381
@@ -5780,7 +5708,7 @@
     "pequena": 1782.63224886,
     "media": 2263.11418303,
     "grande": 4608.93186742,
-    "total_12m": 109262.97686445998,
+    "total_12m": 109262.97686445997,
     "mpme_12m_share": 40.31,
     "aprovacoes_12m": 139823.82560833005,
     "consultas_12m": 231679.07945654006
@@ -5804,7 +5732,7 @@
     "pequena": 2049.72245782,
     "media": 2247.47243911,
     "grande": 6990.79498884,
-    "total_12m": 110014.38635165998,
+    "total_12m": 110014.38635165997,
     "mpme_12m_share": 38.84,
     "aprovacoes_12m": 164943.27564172,
     "consultas_12m": 241496.06630979007
@@ -5828,7 +5756,7 @@
     "pequena": 1324.60581543,
     "media": 2763.56434792,
     "grande": 4724.00668254,
-    "total_12m": 115529.97804037998,
+    "total_12m": 115529.97804037997,
     "mpme_12m_share": 38.43,
     "aprovacoes_12m": 192114.43864928003,
     "consultas_12m": 247958.55633351003
@@ -6027,9 +5955,9 @@
    },
    {
     "mes": "2025-04",
-    "total": 9777.050825780001,
+    "total": 9777.05082578,
     "micro": 481.26722551,
-    "pequena": 899.390013880001,
+    "pequena": 899.39001388,
     "media": 2048.65189136,
     "grande": 6347.74169503,
     "total_12m": 137261.61211926996,
@@ -6111,10 +6039,10 @@
    },
    {
     "mes": "2025-11",
-    "total": 21252.214499660007,
+    "total": 21252.21449966,
     "micro": 783.904341749999,
     "pequena": 1603.77058083,
-    "media": 3879.03815775001,
+    "media": 3879.03815775,
     "grande": 14985.50141933,
     "total_12m": 157466.20735214997,
     "mpme_12m_share": 41.0,
@@ -6124,9 +6052,9 @@
    {
     "mes": "2025-12",
     "total": 28414.633266489993,
-    "micro": 950.41162805,
-    "pequena": 2724.29138252999,
-    "media": 6365.61194656,
+    "micro": 950.411628050002,
+    "pequena": 2724.29138253,
+    "media": 6365.61194655999,
     "grande": 18374.31830935,
     "total_12m": 169696.05715844998,
     "mpme_12m_share": 39.58,
@@ -6135,39 +6063,111 @@
    },
    {
     "mes": "2026-01",
-    "total": 10180.076396469998,
-    "micro": 662.086998639999,
+    "total": 10180.08390021,
+    "micro": 662.08699864,
     "pequena": 1532.8203638,
-    "media": 2475.75912327,
+    "media": 2475.76662701,
     "grande": 5509.40991076,
-    "total_12m": 171035.11980457,
+    "total_12m": 171035.12730830998,
     "mpme_12m_share": 39.19,
     "aprovacoes_12m": 233194.31978440998,
     "consultas_12m": 394646.96704347
    },
    {
     "mes": "2026-02",
-    "total": 10893.295235779999,
-    "micro": 896.67448826,
+    "total": 10879.150385179999,
+    "micro": 896.674488259999,
     "pequena": 2329.84136663,
-    "media": 2524.35554471,
+    "media": 2510.21069411,
     "grande": 5142.42383618,
-    "total_12m": 171484.26141764,
+    "total_12m": 171470.12407077997,
     "mpme_12m_share": 40.36,
     "aprovacoes_12m": 238780.79267606,
     "consultas_12m": 400531.29683189
    },
    {
     "mes": "2026-03",
-    "total": 15161.79112251,
+    "total": 15161.73520112999,
     "micro": 1037.73602084,
-    "pequena": 2537.6294154,
+    "pequena": 2537.57349401999,
     "media": 4080.45193502,
     "grande": 7505.97375125,
-    "total_12m": 180762.36952170997,
-    "mpme_12m_share": 40.69,
+    "total_12m": 180748.17625346998,
+    "mpme_12m_share": 40.68,
     "aprovacoes_12m": 250331.48222153,
     "consultas_12m": 423514.91291704
+   },
+   {
+    "mes": "2026-04",
+    "total": 12979.085258899999,
+    "micro": 969.507250179998,
+    "pequena": 1696.12500715,
+    "media": 3131.66606516,
+    "grande": 7181.78693641,
+    "total_12m": 183950.21068658997,
+    "mpme_12m_share": 41.26,
+    "aprovacoes_12m": 250773.93854571998,
+    "consultas_12m": 430200.00288848
+   },
+   {
+    "mes": "2026-05",
+    "total": 8752.366770820001,
+    "micro": 654.68134584,
+    "pequena": 1344.76695594,
+    "media": 2455.07451178,
+    "grande": 4297.84395726,
+    "total_12m": 184330.70471538996,
+    "mpme_12m_share": 41.24,
+    "aprovacoes_12m": 257783.24125044,
+    "consultas_12m": 457024.11809965
+   },
+   {
+    "mes": "2026-06",
+    "total": 16818.15130264999,
+    "micro": 1321.93737214,
+    "pequena": 2809.70350758,
+    "media": 4867.10198588,
+    "grande": 7819.40843704999,
+    "total_12m": 189879.49680801996,
+    "mpme_12m_share": 42.24,
+    "aprovacoes_12m": 281153.98504271003,
+    "consultas_12m": 490157.70018298
+   },
+   {
+    "mes": "2026-07",
+    "total": 19198.11595244001,
+    "micro": 1384.63206061,
+    "pequena": 1856.156996,
+    "media": 5197.38503046001,
+    "grande": 10759.94186537,
+    "total_12m": 193963.04952102999,
+    "mpme_12m_share": 42.73,
+    "aprovacoes_12m": 288831.2235056498,
+    "consultas_12m": 470053.9194997801
+   },
+   {
+    "mes": "2026-08",
+    "total": 19675.98210909989,
+    "micro": 3520.41501890989,
+    "pequena": 2796.45862233,
+    "media": 3980.47712028,
+    "grande": 9378.63134758,
+    "total_12m": 198536.07920108986,
+    "mpme_12m_share": 43.15,
+    "aprovacoes_12m": 285953.24647116044,
+    "consultas_12m": 458098.8452276312
+   },
+   {
+    "mes": "2026-09",
+    "total": 22258.980284859877,
+    "micro": 3545.84885299988,
+    "pequena": 2472.29228473,
+    "media": 3947.2229012,
+    "grande": 12293.61624593,
+    "total_12m": 203696.27503973973,
+    "mpme_12m_share": 43.98,
+    "aprovacoes_12m": 286745.6278787401,
+    "consultas_12m": 473305.47470700124
    }
   ],
   "anual": [
@@ -6175,7 +6175,7 @@
     "ano": "1995",
     "total": 7097.87047822001,
     "meses": 12,
-    "micro": 1426.2041656399836,
+    "micro": 1426.2041656399838,
     "pequena": 0.0,
     "media": 151.46927782000003,
     "grande": 5520.197034760027,
@@ -6327,9 +6327,9 @@
    },
    {
     "ano": "2006",
-    "total": 51318.015291339994,
+    "total": 51318.01529133999,
     "meses": 12,
-    "micro": 4761.146828290002,
+    "micro": 4761.1468282900005,
     "pequena": 2269.69496686,
     "media": 4086.53601499,
     "grande": 40200.63748119999,
@@ -6373,7 +6373,7 @@
     "meses": 12,
     "micro": 10854.532148240052,
     "pequena": 5817.7008131600005,
-    "media": 7246.716957720002,
+    "media": 7246.71695772,
     "grande": 112437.40519083994,
     "aprovacoes": 170174.5127923801,
     "consultas": 223946.17757361007,
@@ -6387,21 +6387,21 @@
     "meses": 12,
     "micro": 21627.78624322018,
     "pequena": 10266.290411660015,
-    "media": 13684.25072169,
+    "media": 13684.250721689998,
     "grande": 122844.41964812003,
     "aprovacoes": 200664.82338973018,
     "consultas": 255886.26077254012,
-    "infraestrutura": 52424.163135349954,
+    "infraestrutura": 52424.16313534994,
     "incompleto": false,
     "mpme_share": 27.06
    },
    {
     "ano": "2011",
-    "total": 138873.43665667006,
+    "total": 138873.4366566701,
     "meses": 12,
     "micro": 23295.53412299022,
     "pequena": 11997.87691670001,
-    "media": 14366.82215945,
+    "media": 14366.822159450008,
     "grande": 89213.20345752983,
     "aprovacoes": 164462.4853423402,
     "consultas": 195177.34264922026,
@@ -6411,15 +6411,15 @@
    },
    {
     "ano": "2012",
-    "total": 155992.2698209801,
+    "total": 155992.26982098012,
     "meses": 12,
     "micro": 23888.48902747011,
     "pequena": 12507.643652920004,
     "media": 13725.787966690004,
-    "grande": 105870.34917389996,
+    "grande": 105870.34917389997,
     "aprovacoes": 260069.16873822012,
     "consultas": 312305.06951753,
-    "infraestrutura": 52897.72844412,
+    "infraestrutura": 52897.728444119995,
     "incompleto": false,
     "mpme_share": 32.13
    },
@@ -6483,7 +6483,7 @@
     "ano": "2017",
     "total": 70750.78542084999,
     "meses": 12,
-    "micro": 8792.279334239996,
+    "micro": 8792.279334239998,
     "pequena": 7764.2400526599895,
     "media": 13152.51104038001,
     "grande": 41041.754993569986,
@@ -6498,7 +6498,7 @@
     "total": 69303.22080998,
     "meses": 12,
     "micro": 5856.150463939997,
-    "pequena": 8863.488681749994,
+    "pequena": 8863.488681749992,
     "media": 16245.837342510002,
     "grande": 38337.744321779996,
     "aprovacoes": 94884.92461727999,
@@ -6525,8 +6525,8 @@
     "ano": "2020",
     "total": 64921.46664383,
     "meses": 12,
-    "micro": 5766.640167860001,
-    "pequena": 11392.481511189993,
+    "micro": 5766.6401678600005,
+    "pequena": 11392.481511189995,
     "media": 16917.444573970013,
     "grande": 30844.90039081,
     "aprovacoes": 88732.55868612001,
@@ -6541,7 +6541,7 @@
     "meses": 12,
     "micro": 5693.702471649998,
     "pequena": 10125.308538189998,
-    "media": 13907.840371969998,
+    "media": 13907.84037197,
     "grande": 34575.043455470004,
     "aprovacoes": 85161.29400123001,
     "consultas": 121456.82473929998,
@@ -6554,9 +6554,9 @@
     "total": 97521.32796274,
     "meses": 12,
     "micro": 6878.432383720003,
-    "pequena": 12892.193022039988,
+    "pequena": 12892.193022039992,
     "media": 20128.09298049,
-    "grande": 57622.60957649001,
+    "grande": 57622.609576489995,
     "aprovacoes": 132013.05141708005,
     "consultas": 144329.56931750002,
     "infraestrutura": 42192.314305029984,
@@ -6595,9 +6595,9 @@
     "ano": "2025",
     "total": 169696.05715844998,
     "meses": 12,
-    "micro": 10297.12784951999,
-    "pequena": 18744.67158150999,
-    "media": 38122.87604803001,
+    "micro": 10297.127849519991,
+    "pequena": 18744.67158151,
+    "media": 38122.87604802999,
     "grande": 102531.38167939,
     "aprovacoes": 237856.06386701,
     "consultas": 389181.13085663004,
@@ -6607,17 +6607,17 @@
    },
    {
     "ano": "2026",
-    "total": 36235.16275475999,
-    "meses": 3,
-    "micro": 2596.497507739999,
-    "pequena": 6400.2911458300005,
-    "media": 9080.566603,
-    "grande": 18157.80749819,
-    "aprovacoes": 45898.56074261001,
-    "consultas": 85526.13408910001,
-    "infraestrutura": 13424.58709796,
+    "total": 135903.65116528975,
+    "meses": 9,
+    "micro": 13993.519408419766,
+    "pequena": 19375.73859817999,
+    "media": 32645.356870900006,
+    "grande": 69889.03628778999,
+    "aprovacoes": 190478.61185263007,
+    "consultas": 348812.88965396123,
+    "infraestrutura": 56755.660002851015,
     "incompleto": true,
-    "mpme_share": 49.89
+    "mpme_share": 48.57
    }
   ],
   "por_porte": [
@@ -6625,105 +6625,105 @@
     "id": "micro",
     "nome": "Micro",
     "cor": "#2f7d4f",
-    "valor": 11523.282121999988,
-    "share": 6.37,
-    "var_12m_pct": 18.5
+    "valor": 16827.07063026977,
+    "share": 8.26,
+    "var_12m_pct": 58.4
    },
    {
     "id": "pequena",
     "nome": "Pequena",
     "cor": "#0e7c7b",
-    "valor": 22086.714142259993,
-    "share": 12.22,
-    "var_12m_pct": 15.1
+    "valor": 25525.65450565999,
+    "share": 12.53,
+    "var_12m_pct": 30.7
    },
    {
     "id": "media",
     "nome": "Média",
     "cor": "#1d4e89",
-    "valor": 39941.022103660005,
-    "share": 22.1,
-    "var_12m_pct": 10.4
+    "valor": 47234.59002515,
+    "share": 23.19,
+    "var_12m_pct": 36.6
    },
    {
     "id": "grande",
     "nome": "Grande",
     "cor": "#6b46a3",
-    "valor": 107211.35115379,
-    "share": 59.31,
-    "var_12m_pct": 52.2
+    "valor": 114108.95987866,
+    "share": 56.02,
+    "var_12m_pct": 36.1
    }
   ],
   "funil": [
    {
     "porte": "Micro",
-    "consultas": 44897.04701301999,
-    "aprovacoes": 16103.490441670001,
-    "desembolsos": 11523.282121999988,
-    "aprov_sobre_consulta": 35.87,
-    "desemb_sobre_aprov": 71.56
+    "consultas": 48895.15786941124,
+    "aprovacoes": 27370.92873341005,
+    "desembolsos": 16827.07063026977,
+    "aprov_sobre_consulta": 55.98,
+    "desemb_sobre_aprov": 61.48
    },
    {
     "porte": "Pequena",
-    "consultas": 53334.75363067002,
-    "aprovacoes": 33568.75092350998,
-    "desembolsos": 22086.714142259993,
-    "aprov_sobre_consulta": 62.94,
-    "desemb_sobre_aprov": 65.8
+    "consultas": 54339.24528425998,
+    "aprovacoes": 37649.39102042997,
+    "desembolsos": 25525.65450565999,
+    "aprov_sobre_consulta": 69.29,
+    "desemb_sobre_aprov": 67.8
    },
    {
     "porte": "Média",
-    "consultas": 92545.83486897,
-    "aprovacoes": 62088.33811260002,
-    "desembolsos": 39941.022103660005,
-    "aprov_sobre_consulta": 67.09,
-    "desemb_sobre_aprov": 64.33
+    "consultas": 99405.61715037005,
+    "aprovacoes": 70146.40842445004,
+    "desembolsos": 47234.59002515,
+    "aprov_sobre_consulta": 70.57,
+    "desemb_sobre_aprov": 67.34
    },
    {
     "porte": "Grande",
-    "consultas": 232737.27740437997,
-    "aprovacoes": 138570.90274375,
-    "desembolsos": 107211.35115379,
-    "aprov_sobre_consulta": 59.54,
-    "desemb_sobre_aprov": 77.37
+    "consultas": 270665.45440295996,
+    "aprovacoes": 151578.89970045,
+    "desembolsos": 114108.95987866,
+    "aprov_sobre_consulta": 56.0,
+    "desemb_sobre_aprov": 75.28
    },
    {
     "porte": "Total",
-    "consultas": 423514.91291704,
-    "aprovacoes": 250331.48222153,
-    "desembolsos": 180762.36952171,
-    "aprov_sobre_consulta": 59.11,
-    "desemb_sobre_aprov": 72.21
+    "consultas": 473305.47470700124,
+    "aprovacoes": 286745.6278787401,
+    "desembolsos": 203696.27503973976,
+    "aprov_sobre_consulta": 60.58,
+    "desemb_sobre_aprov": 71.04
    }
   ],
   "por_setor": [
    {
     "id": "agropecuaria",
     "nome": "Agropecuária",
-    "valor": 39290.80725335,
-    "share": 21.74,
-    "var_12m_pct": 7.0
+    "valor": 40165.61686473997,
+    "share": 19.72,
+    "var_12m_pct": 3.8
    },
    {
     "id": "industria",
     "nome": "Indústria",
-    "valor": 52375.54783175001,
-    "share": 28.97,
-    "var_12m_pct": 95.1
+    "valor": 49710.86173817999,
+    "share": 24.4,
+    "var_12m_pct": 39.0
    },
    {
     "id": "infraestrutura",
     "nome": "Infraestrutura",
-    "valor": 58790.99400849001,
-    "share": 32.52,
-    "var_12m_pct": 22.9
+    "valor": 80237.72552517102,
+    "share": 39.39,
+    "var_12m_pct": 63.5
    },
    {
     "id": "comercio_e_servicos",
     "nome": "Comércio e serviços",
-    "valor": 30305.020428120002,
-    "share": 16.77,
-    "var_12m_pct": 25.6
+    "valor": 33582.07091165,
+    "share": 16.49,
+    "var_12m_pct": 34.0
    }
   ],
   "setor_anual": [
@@ -6833,7 +6833,7 @@
    },
    {
     "ano": "2025",
-    "total": 169696.05715845,
+    "total": 169696.05715844998,
     "agropecuaria": 21.61,
     "industria": 28.97,
     "infraestrutura": 32.0,
@@ -6841,545 +6841,545 @@
    },
    {
     "ano": "2026",
-    "total": 36235.16275476,
-    "agropecuaria": 25.14,
-    "industria": 22.12,
-    "infraestrutura": 37.05,
-    "comercio_e_servicos": 15.69
+    "total": 135903.65116529097,
+    "agropecuaria": 20.92,
+    "industria": 20.53,
+    "infraestrutura": 41.76,
+    "comercio_e_servicos": 16.79
    }
   ],
   "subsetores": [
    {
     "id": "agropecuaria",
     "nome": "agropecuaria",
-    "valor": 39290.80725335,
-    "share": 21.74,
-    "var_12m_pct": 7.0
+    "valor": 40165.61686473997,
+    "share": 19.72,
+    "var_12m_pct": 3.8
    },
    {
     "id": "transporte_terrestre",
     "nome": "transporte terrestre",
-    "valor": 16880.951019239998,
-    "share": 9.34,
-    "var_12m_pct": -5.7
+    "valor": 38677.54438377038,
+    "share": 18.99,
+    "var_12m_pct": 166.3
    },
    {
     "id": "eletricidade_e_gas",
     "nome": "eletricidade e gas",
-    "valor": 16236.197734649999,
-    "share": 8.98,
-    "var_12m_pct": 9.8
+    "valor": 17114.00974781,
+    "share": 8.4,
+    "var_12m_pct": -6.4
    },
    {
     "id": "ativ_aux_transporte_e_entrega",
     "nome": "ativ aux transporte e entrega",
-    "valor": 13814.572386700002,
-    "share": 7.64,
-    "var_12m_pct": 90.1
+    "valor": 12359.884622290003,
+    "share": 6.07,
+    "var_12m_pct": 92.8
    },
    {
     "id": "comercio",
     "nome": "comercio",
-    "valor": 13154.78649483,
-    "share": 7.28,
-    "var_12m_pct": 14.6
+    "valor": 11913.195578970002,
+    "share": 5.85,
+    "var_12m_pct": -2.8
    },
    {
     "id": "construcao",
     "nome": "construcao",
-    "valor": 9232.295923009999,
-    "share": 5.11,
-    "var_12m_pct": 32.4
+    "valor": 10248.940253109999,
+    "share": 5.03,
+    "var_12m_pct": 23.8
    },
    {
     "id": "produtos_alimenticios",
     "nome": "produtos alimenticios",
-    "valor": 8202.36815978,
-    "share": 4.54,
-    "var_12m_pct": 91.1
+    "valor": 9536.613915540001,
+    "share": 4.68,
+    "var_12m_pct": 92.3
    },
    {
     "id": "outros_equip_transporte",
     "nome": "outros equip transporte",
-    "valor": 7638.06958269,
-    "share": 4.23,
-    "var_12m_pct": 56.0
-   },
-   {
-    "id": "veiculo_reboque_e_carroceria",
-    "nome": "veiculo reboque e carroceria",
-    "valor": 5135.00306475,
-    "share": 2.84,
-    "var_12m_pct": 98.8
+    "valor": 7397.14756108,
+    "share": 3.63,
+    "var_12m_pct": 20.6
    },
    {
     "id": "ativ_imobil_profissional_e_adm",
     "nome": "ativ imobil profissional e adm",
-    "valor": 4759.7198932,
-    "share": 2.63,
-    "var_12m_pct": 34.1
-   },
-   {
-    "id": "quimica",
-    "nome": "quimica",
-    "valor": 3862.5654306900005,
-    "share": 2.14,
-    "var_12m_pct": 349.4
-   },
-   {
-    "id": "ativ_financeira_e_seguro",
-    "nome": "ativ financeira e seguro",
-    "valor": 3566.24686703,
-    "share": 1.97,
-    "var_12m_pct": 52.6
-   },
-   {
-    "id": "agua_esgoto_e_lixo",
-    "nome": "agua esgoto e lixo",
-    "valor": 3477.7927489899994,
-    "share": 1.92,
-    "var_12m_pct": 67.3
+    "valor": 5328.698905760003,
+    "share": 2.62,
+    "var_12m_pct": 51.8
    },
    {
     "id": "coque_petroleo_e_combustivel",
     "nome": "coque petroleo e combustivel",
-    "valor": 3442.3422867199997,
-    "share": 1.9,
-    "var_12m_pct": 94.9
+    "valor": 5254.466449810001,
+    "share": 2.58,
+    "var_12m_pct": 96.5
    },
    {
-    "id": "maq_aparelho_eletrico",
-    "nome": "maq aparelho eletrico",
-    "valor": 2749.9606402199997,
-    "share": 1.52,
-    "var_12m_pct": 43.9
-   },
-   {
-    "id": "maquinas_e_equipamentos",
-    "nome": "maquinas e equipamentos",
-    "valor": 2569.9507871299998,
-    "share": 1.42,
-    "var_12m_pct": 226.1
-   },
-   {
-    "id": "metalurgia",
-    "nome": "metalurgia",
-    "valor": 2395.62236889,
-    "share": 1.33,
-    "var_12m_pct": 420.9
+    "id": "ativ_financeira_e_seguro",
+    "nome": "ativ financeira e seguro",
+    "valor": 5176.650750229999,
+    "share": 2.54,
+    "var_12m_pct": 113.8
    },
    {
     "id": "administracao_publica",
     "nome": "administracao publica",
-    "valor": 2392.51028744,
-    "share": 1.32,
-    "var_12m_pct": 87.3
+    "valor": 3295.6982175199996,
+    "share": 1.62,
+    "var_12m_pct": 83.4
+   },
+   {
+    "id": "agua_esgoto_e_lixo",
+    "nome": "agua esgoto e lixo",
+    "valor": 3152.185308569999,
+    "share": 1.55,
+    "var_12m_pct": 57.2
+   },
+   {
+    "id": "quimica",
+    "nome": "quimica",
+    "valor": 2950.0188310799995,
+    "share": 1.45,
+    "var_12m_pct": 32.2
+   },
+   {
+    "id": "metalurgia",
+    "nome": "metalurgia",
+    "valor": 2759.9518709100003,
+    "share": 1.35,
+    "var_12m_pct": 157.6
+   },
+   {
+    "id": "maquinas_e_equipamentos",
+    "nome": "maquinas e equipamentos",
+    "valor": 2714.4474498300006,
+    "share": 1.33,
+    "var_12m_pct": 126.5
    },
    {
     "id": "produto_de_metal",
     "nome": "produto de metal",
-    "valor": 2139.78155431,
-    "share": 1.18,
-    "var_12m_pct": 67.2
+    "valor": 2172.527177910001,
+    "share": 1.07,
+    "var_12m_pct": 40.8
    },
    {
-    "id": "borracha_e_plastico",
-    "nome": "borracha e plastico",
-    "valor": 1889.5608212900001,
-    "share": 1.05,
-    "var_12m_pct": 39.4
+    "id": "informacao_e_comunicacao",
+    "nome": "informacao e comunicacao",
+    "valor": 2085.37616558,
+    "share": 1.02,
+    "var_12m_pct": 91.1
+   },
+   {
+    "id": "veiculo_reboque_e_carroceria",
+    "nome": "veiculo reboque e carroceria",
+    "valor": 2075.66977464,
+    "share": 1.02,
+    "var_12m_pct": -52.5
+   },
+   {
+    "id": "transporte_aquaviario",
+    "nome": "transporte aquaviario",
+    "valor": 2073.45052504,
+    "share": 1.02,
+    "var_12m_pct": 34.5
    }
   ],
   "n_subsetores": 44,
   "setor_cnae": [
    {
     "nome": "comercio e servicos",
-    "valor": 89096.01443661001,
-    "share": 49.29
+    "valor": 113819.79643682107,
+    "share": 55.88
    },
    {
     "nome": "industria de transformacao",
-    "valor": 51597.24846336998,
-    "share": 28.54
+    "valor": 48721.01900266998,
+    "share": 23.92
    },
    {
     "nome": "agropecuaria",
-    "valor": 39290.80725335,
-    "share": 21.74
+    "valor": 40165.61686473997,
+    "share": 19.72
    },
    {
     "nome": "industria extrativa",
-    "valor": 778.2993683799999,
-    "share": 0.43
+    "valor": 989.84273551,
+    "share": 0.49
    }
   ],
   "produtos": [
    {
     "nome": "Finem (direto)",
     "forma": "direta",
-    "valor": 38518.89201817,
-    "share": 45.38
+    "valor": 38426.27799677,
+    "share": 45.11
    },
    {
     "nome": "Mercado de capitais",
     "forma": "direta",
-    "valor": 17092.21573721,
-    "share": 20.14
-   },
-   {
-    "nome": "Exim (indireto)",
-    "forma": "indireta",
-    "valor": 10231.076026749999,
-    "share": 12.05
+    "valor": 23530.034918649995,
+    "share": 27.63
    },
    {
     "nome": "Exim (direto)",
     "forma": "direta",
-    "valor": 10143.55722454,
-    "share": 11.95
+    "valor": 10550.58797117,
+    "share": 12.39
    },
    {
-    "nome": "Máquinas e serviços (indireto)",
+    "nome": "Exim (indireto)",
     "forma": "indireta",
-    "valor": 5704.750645599999,
-    "share": 6.72
+    "valor": 8363.66640807,
+    "share": 9.82
    },
    {
     "nome": "Finame (direto)",
     "forma": "direta",
-    "valor": 2405.4496554999996,
-    "share": 2.83
+    "valor": 2510.43283264,
+    "share": 2.95
    },
    {
     "nome": "Não reembolsável",
     "forma": "direta",
-    "valor": 653.58843655,
-    "share": 0.77
+    "valor": 1277.67725189,
+    "share": 1.5
    },
    {
-    "nome": "Finem (indireto)",
+    "nome": "bndes_outros_produtos",
     "forma": "indireta",
-    "valor": 91.69060371,
-    "share": 0.11
+    "valor": 475.07351413000004,
+    "share": 0.56
    },
    {
     "nome": "Microcrédito",
     "forma": "direta",
-    "valor": 37.7,
-    "share": 0.04
+    "valor": 21.2,
+    "share": 0.02
+   },
+   {
+    "nome": "Finem (indireto)",
+    "forma": "indireta",
+    "valor": 19.69258969,
+    "share": 0.02
    }
   ],
   "cobertura_produtos": {
-   "valor": 84878.92034802999,
-   "pct": 46.96
+   "valor": 85174.64348300999,
+   "pct": 41.81
   },
   "ufs": [
    {
     "uf": "SP",
     "regiao": "Sudeste",
-    "valor": 48215.26774431999,
-    "share": 26.67,
-    "mpme_share": 17.07,
-    "var_12m_pct": 74.4,
+    "valor": 48434.55812853993,
+    "share": 23.78,
+    "mpme_share": 23.73,
+    "var_12m_pct": 37.5,
     "pop": 44411238.0,
-    "valor_hab": 1085.65
+    "valor_hab": 1090.59
    },
    {
     "uf": "RS",
     "regiao": "Sul",
-    "valor": 26236.43011949999,
-    "share": 14.51,
-    "mpme_share": 60.63,
-    "var_12m_pct": -6.9,
+    "valor": 28815.746468759993,
+    "share": 14.15,
+    "mpme_share": 62.77,
+    "var_12m_pct": 2.5,
     "pop": 10882965.0,
-    "valor_hab": 2410.78
+    "valor_hab": 2647.78
    },
    {
     "uf": "PR",
     "regiao": "Sul",
-    "valor": 17808.60739422,
-    "share": 9.85,
-    "mpme_share": 51.68,
-    "var_12m_pct": 29.8,
+    "valor": 19856.97115532999,
+    "share": 9.75,
+    "mpme_share": 57.69,
+    "var_12m_pct": 40.1,
     "pop": 11444380.0,
-    "valor_hab": 1556.1
-   },
-   {
-    "uf": "SC",
-    "regiao": "Sul",
-    "valor": 14956.920644119997,
-    "share": 8.27,
-    "mpme_share": 54.54,
-    "var_12m_pct": 34.3,
-    "pop": 7610361.0,
-    "valor_hab": 1965.34
+    "valor_hab": 1735.08
    },
    {
     "uf": "MG",
     "regiao": "Sudeste",
-    "valor": 14427.802156620002,
-    "share": 7.98,
-    "mpme_share": 52.55,
-    "var_12m_pct": 28.3,
+    "valor": 18808.68462536001,
+    "share": 9.23,
+    "mpme_share": 49.86,
+    "var_12m_pct": 66.4,
     "pop": 20539989.0,
-    "valor_hab": 702.43
+    "valor_hab": 915.71
+   },
+   {
+    "uf": "SC",
+    "regiao": "Sul",
+    "valor": 17908.821824630002,
+    "share": 8.79,
+    "mpme_share": 56.87,
+    "var_12m_pct": 52.5,
+    "pop": 7610361.0,
+    "valor_hab": 2353.22
    },
    {
     "uf": "MT",
     "regiao": "Centro-Oeste",
-    "valor": 10359.689834439998,
-    "share": 5.73,
-    "mpme_share": 58.75,
-    "var_12m_pct": 46.7,
+    "valor": 12148.802480440001,
+    "share": 5.96,
+    "mpme_share": 51.43,
+    "var_12m_pct": 63.2,
     "pop": 3658649.0,
-    "valor_hab": 2831.56
-   },
-   {
-    "uf": "MS",
-    "regiao": "Centro-Oeste",
-    "valor": 7821.65691467,
-    "share": 4.33,
-    "mpme_share": 38.17,
-    "var_12m_pct": 203.3,
-    "pop": 2757013.0,
-    "valor_hab": 2837.0
+    "valor_hab": 3320.57
    },
    {
     "uf": "RJ",
     "regiao": "Sudeste",
-    "valor": 6347.01787074,
-    "share": 3.51,
-    "mpme_share": 20.0,
-    "var_12m_pct": -6.7,
+    "valor": 8536.564088659981,
+    "share": 4.19,
+    "mpme_share": 27.32,
+    "var_12m_pct": 77.1,
     "pop": 16055174.0,
-    "valor_hab": 395.33
+    "valor_hab": 531.7
    },
    {
     "uf": "BA",
     "regiao": "Nordeste",
-    "valor": 5276.564210289999,
-    "share": 2.92,
-    "mpme_share": 30.16,
-    "var_12m_pct": -4.7,
+    "valor": 7589.838400980012,
+    "share": 3.73,
+    "mpme_share": 28.73,
+    "var_12m_pct": 33.1,
     "pop": 14141626.0,
-    "valor_hab": 373.12
+    "valor_hab": 536.7
+   },
+   {
+    "uf": "MS",
+    "regiao": "Centro-Oeste",
+    "valor": 7109.6013231399975,
+    "share": 3.49,
+    "mpme_share": 28.03,
+    "var_12m_pct": 71.9,
+    "pop": 2757013.0,
+    "valor_hab": 2578.73
    },
    {
     "uf": "GO",
     "regiao": "Centro-Oeste",
-    "valor": 5211.6105993599995,
-    "share": 2.88,
-    "mpme_share": 38.34,
-    "var_12m_pct": 76.3,
+    "valor": 6038.976797640009,
+    "share": 2.96,
+    "mpme_share": 42.11,
+    "var_12m_pct": 40.1,
     "pop": 7056495.0,
-    "valor_hab": 738.56
+    "valor_hab": 855.8
    },
    {
     "uf": "ES",
     "regiao": "Sudeste",
-    "valor": 4219.9888962,
-    "share": 2.33,
-    "mpme_share": 62.2,
-    "var_12m_pct": 46.8,
+    "valor": 4990.279681970002,
+    "share": 2.45,
+    "mpme_share": 68.62,
+    "var_12m_pct": 65.4,
     "pop": 3833712.0,
-    "valor_hab": 1100.76
-   },
-   {
-    "uf": "PA",
-    "regiao": "Norte",
-    "valor": 3216.48731549,
-    "share": 1.78,
-    "mpme_share": 44.38,
-    "var_12m_pct": -45.2,
-    "pop": 8120131.0,
-    "valor_hab": 396.11
+    "valor_hab": 1301.68
    },
    {
     "uf": "CE",
     "regiao": "Nordeste",
-    "valor": 2552.30408072,
-    "share": 1.41,
-    "mpme_share": 30.52,
-    "var_12m_pct": 70.2,
+    "valor": 4004.9684453100003,
+    "share": 1.97,
+    "mpme_share": 28.49,
+    "var_12m_pct": 144.5,
     "pop": 8794957.0,
-    "valor_hab": 290.2
+    "valor_hab": 455.37
    },
    {
-    "uf": "RN",
-    "regiao": "Nordeste",
-    "valor": 2271.83269194,
-    "share": 1.26,
-    "mpme_share": 39.17,
-    "var_12m_pct": 109.8,
-    "pop": 3302729.0,
-    "valor_hab": 687.87
+    "uf": "PA",
+    "regiao": "Norte",
+    "valor": 3265.225413460001,
+    "share": 1.6,
+    "mpme_share": 53.62,
+    "var_12m_pct": -45.1,
+    "pop": 8120131.0,
+    "valor_hab": 402.11
    },
    {
     "uf": "PE",
     "regiao": "Nordeste",
-    "valor": 1820.50476398,
-    "share": 1.01,
-    "mpme_share": 43.12,
-    "var_12m_pct": 91.8,
+    "valor": 2972.2003858599937,
+    "share": 1.46,
+    "mpme_share": 42.92,
+    "var_12m_pct": 162.6,
     "pop": 9058931.0,
-    "valor_hab": 200.96
+    "valor_hab": 328.1
+   },
+   {
+    "uf": "RN",
+    "regiao": "Nordeste",
+    "valor": 1971.849181,
+    "share": 0.97,
+    "mpme_share": 21.96,
+    "var_12m_pct": 14.3,
+    "pop": 3302729.0,
+    "valor_hab": 597.04
    },
    {
     "uf": "MA",
     "regiao": "Nordeste",
-    "valor": 1724.2166802,
-    "share": 0.95,
-    "mpme_share": 44.19,
-    "var_12m_pct": 28.5,
+    "valor": 1773.00855569,
+    "share": 0.87,
+    "mpme_share": 51.97,
+    "var_12m_pct": 7.9,
     "pop": 6776699.0,
-    "valor_hab": 254.43
-   },
-   {
-    "uf": "AM",
-    "regiao": "Norte",
-    "valor": 1718.0089703200003,
-    "share": 0.95,
-    "mpme_share": 25.83,
-    "var_12m_pct": 157.2,
-    "pop": 3941613.0,
-    "valor_hab": 435.86
+    "valor_hab": 261.63
    },
    {
     "uf": "TO",
     "regiao": "Norte",
-    "valor": 1288.636747,
-    "share": 0.71,
-    "mpme_share": 40.56,
-    "var_12m_pct": 23.5,
+    "valor": 1702.7519927199999,
+    "share": 0.84,
+    "mpme_share": 40.21,
+    "var_12m_pct": 86.9,
     "pop": 1511460.0,
-    "valor_hab": 852.58
-   },
-   {
-    "uf": "PI",
-    "regiao": "Nordeste",
-    "valor": 1133.57151532,
-    "share": 0.63,
-    "mpme_share": 33.77,
-    "var_12m_pct": 59.0,
-    "pop": 3271199.0,
-    "valor_hab": 346.53
+    "valor_hab": 1126.56
    },
    {
     "uf": "PB",
     "regiao": "Nordeste",
-    "valor": 1044.37476295,
-    "share": 0.58,
-    "mpme_share": 28.19,
-    "var_12m_pct": 87.9,
+    "valor": 1488.80534846,
+    "share": 0.73,
+    "mpme_share": 26.24,
+    "var_12m_pct": 240.2,
     "pop": 3974687.0,
-    "valor_hab": 262.76
+    "valor_hab": 374.57
+   },
+   {
+    "uf": "AM",
+    "regiao": "Norte",
+    "valor": 1476.9828934299996,
+    "share": 0.73,
+    "mpme_share": 37.01,
+    "var_12m_pct": -2.2,
+    "pop": 3941613.0,
+    "valor_hab": 374.72
    },
    {
     "uf": "RO",
     "regiao": "Norte",
-    "valor": 860.68714738,
-    "share": 0.48,
-    "mpme_share": 87.2,
-    "var_12m_pct": 22.9,
+    "valor": 1071.5755271000003,
+    "share": 0.53,
+    "mpme_share": 90.56,
+    "var_12m_pct": 45.0,
     "pop": 1581196.0,
-    "valor_hab": 544.33
+    "valor_hab": 677.7
+   },
+   {
+    "uf": "PI",
+    "regiao": "Nordeste",
+    "valor": 807.6452555200003,
+    "share": 0.4,
+    "mpme_share": 66.62,
+    "var_12m_pct": -36.9,
+    "pop": 3271199.0,
+    "valor_hab": 246.9
    },
    {
     "uf": "AL",
     "regiao": "Nordeste",
-    "valor": 503.28103699999997,
-    "share": 0.28,
-    "mpme_share": 29.95,
-    "var_12m_pct": 56.4,
+    "valor": 768.10624392,
+    "share": 0.38,
+    "mpme_share": 30.93,
+    "var_12m_pct": 182.1,
     "pop": 3127683.0,
-    "valor_hab": 160.91
-   },
-   {
-    "uf": "AP",
-    "regiao": "Norte",
-    "valor": 435.28585169999997,
-    "share": 0.24,
-    "mpme_share": 22.24,
-    "var_12m_pct": 116.9,
-    "pop": 733759.0,
-    "valor_hab": 593.23
+    "valor_hab": 245.58
    },
    {
     "uf": "DF",
     "regiao": "Centro-Oeste",
-    "valor": 419.3084034799999,
-    "share": 0.23,
-    "mpme_share": 56.38,
-    "var_12m_pct": 13.6,
+    "valor": 734.50682502,
+    "share": 0.36,
+    "mpme_share": 72.84,
+    "var_12m_pct": 98.2,
     "pop": 2817381.0,
-    "valor_hab": 148.83
+    "valor_hab": 260.71
    },
    {
     "uf": "AC",
     "regiao": "Norte",
-    "valor": 405.4158974,
-    "share": 0.22,
-    "mpme_share": 29.89,
-    "var_12m_pct": 114.9,
+    "valor": 486.57018409000005,
+    "share": 0.24,
+    "mpme_share": 42.01,
+    "var_12m_pct": 157.4,
     "pop": 830018.0,
-    "valor_hab": 488.44
+    "valor_hab": 586.22
    },
    {
     "uf": "SE",
     "regiao": "Nordeste",
-    "valor": 363.44800250000003,
-    "share": 0.2,
-    "mpme_share": 47.15,
-    "var_12m_pct": 117.1,
+    "valor": 455.53948063999997,
+    "share": 0.22,
+    "mpme_share": 69.63,
+    "var_12m_pct": 140.4,
     "pop": 2210004.0,
-    "valor_hab": 164.46
+    "valor_hab": 206.13
+   },
+   {
+    "uf": "AP",
+    "regiao": "Norte",
+    "valor": 328.2963568,
+    "share": 0.16,
+    "mpme_share": 55.95,
+    "var_12m_pct": -20.8,
+    "pop": 733759.0,
+    "valor_hab": 447.42
    },
    {
     "uf": "RR",
     "regiao": "Norte",
-    "valor": 123.44926985,
+    "valor": 149.39797527,
     "share": 0.07,
-    "mpme_share": 81.3,
-    "var_12m_pct": -8.0,
+    "mpme_share": 92.11,
+    "var_12m_pct": -16.7,
     "pop": 636707.0,
-    "valor_hab": 193.89
+    "valor_hab": 234.64
    }
   ],
   "regioes": [
    {
     "regiao": "Sudeste",
-    "valor": 73210.07666787998,
+    "valor": 80770.08652452994,
     "pop": 84840113.0,
-    "share": 40.5,
-    "valor_hab": 862.92
+    "share": 39.65,
+    "valor_hab": 952.03
    },
    {
     "regiao": "Sul",
-    "valor": 59001.95815783998,
+    "valor": 66581.53944872,
     "pop": 29937706.0,
-    "share": 32.64,
-    "valor_hab": 1970.82
+    "share": 32.69,
+    "valor_hab": 2224.0
    },
    {
     "regiao": "Centro-Oeste",
-    "valor": 23812.26575195,
+    "valor": 26031.887426240006,
     "pop": 16289538.0,
-    "share": 13.17,
-    "valor_hab": 1461.81
+    "share": 12.78,
+    "valor_hab": 1598.07
    },
    {
     "regiao": "Nordeste",
-    "valor": 16690.0977449,
+    "valor": 21831.961297380007,
     "pop": 54658515.0,
-    "share": 9.23,
-    "valor_hab": 305.35
+    "share": 10.72,
+    "valor_hab": 399.42
    },
    {
     "regiao": "Norte",
-    "valor": 8047.971199140002,
+    "valor": 8480.80034287,
     "pop": 17354884.0,
-    "share": 4.45,
-    "valor_hab": 463.73
+    "share": 4.16,
+    "valor_hab": 488.67
    }
   ],
   "finame": {
@@ -8235,7 +8235,7 @@
   "agentes": {
    "ano": "2025",
    "ano_mais_recente_publicado": "2026",
-   "total": 169696.05715845,
+   "total": 169696.0571584501,
    "direto_sem_agente": 71953.90982025,
    "top": [
     {
@@ -8253,7 +8253,7 @@
     {
      "nome": "SICREDI",
      "tipo": "Agente Privado",
-     "valor": 11165.55439226,
+     "valor": 11165.5543922601,
      "share": 6.58
     },
     {
@@ -8277,7 +8277,7 @@
     {
      "nome": "SANTANDER BM",
      "tipo": "Agente Privado",
-     "valor": 4695.93004107999,
+     "valor": 4695.93004108,
      "share": 2.77
     },
     {
@@ -8425,11 +8425,11 @@
    },
    {
     "ano": "2026",
-    "micro": 32717.0,
-    "pequena": 27033.0,
-    "media": 9270.0,
-    "grande": 1608.0,
-    "total": 70628.0
+    "micro": 153955.0,
+    "pequena": 85797.0,
+    "media": 33010.0,
+    "grande": 7664.0,
+    "total": 280426.0
    }
   ],
   "nota": "Desembolsos do Sistema BNDES por mês de liberação, em R$ milhões nominais; o BNDES publica as estatísticas com defasagem de alguns meses e o painel mostra o último mês publicado. As tabelas por produto e forma de apoio cobrem só parte do desembolso (as indiretas automáticas não estão nelas); a cobertura é declarada."
