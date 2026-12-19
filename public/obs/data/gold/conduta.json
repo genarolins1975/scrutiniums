@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-18T16:32:33+00:00",
+ "gerado_em": "2026-12-19T15:54:59+00:00",
  "fontes": {
   "bcb": {
    "nome": "BCB — Processos administrativos sancionadores (Gepad, API Olinda)",
@@ -24,7 +24,7 @@
    "nivel": "A — divulgação oficial trimestral"
   }
  },
- "sintese": "Nos últimos 12 meses o BCB decidiu 1507 processos sancionadores em 1ª instância, com 1611 decisões por apenado: 1546 multas somando R$ 82.5 milhões (mediana R$ 25 mil), 8 inabilitações e 53 decisões sem penalidade; 183 apenados recorreram. 374 pessoas seguem inabilitadas. A CVM abriu 75 processos sancionadores em 12 meses (197 acusados); 273 seguem em curso, com idade mediana de 20 meses, e os finalizados levaram 32 meses em mediana. Índice mediano de reclamações no ranking do BCB: 70.03 em 2026-3.",
+ "sintese": "Nos últimos 12 meses o BCB decidiu 1500 processos sancionadores em 1ª instância, com 1604 decisões por apenado: 1539 multas somando R$ 82.3 milhões (mediana R$ 25 mil), 8 inabilitações e 53 decisões sem penalidade; 184 apenados recorreram. 374 pessoas seguem inabilitadas. A CVM abriu 74 processos sancionadores em 12 meses (195 acusados); 273 seguem em curso, com idade mediana de 20 meses, e os finalizados levaram 32 meses em mediana. Índice mediano de reclamações no ranking do BCB: 70.03 em 2026-3.",
  "bcb": {
   "disponivel": true,
   "ultima_decisao": "2026-12-18",
@@ -35,42 +35,42 @@
    "apenados_distintos": 11618
   },
   "janela_12m": {
-   "ini": "2025-12-18",
-   "decisoes": 1611,
-   "processos": 1507,
-   "multas_n": 1546,
-   "multas_valor": 82491600.0,
+   "ini": "2025-12-19",
+   "decisoes": 1604,
+   "processos": 1500,
+   "multas_n": 1539,
+   "multas_valor": 82329100.0,
    "multa_mediana": 25000.0,
    "multa_p90": 25000.0,
    "inabilitacoes": 8,
    "sem_penalidade": 53,
-   "recursos": 183,
-   "pj": 440,
-   "pf": 1171
+   "recursos": 184,
+   "pj": 435,
+   "pf": 1169
   },
   "janela_12m_anterior": {
-   "decisoes": 843,
-   "processos": 681,
-   "multas_n": 719,
-   "multas_valor": 24918883.9,
+   "decisoes": 846,
+   "processos": 684,
+   "multas_n": 722,
+   "multas_valor": 24981383.9,
    "multa_mediana": 25000.0,
    "multa_p90": 25000.0,
    "inabilitacoes": 33,
    "sem_penalidade": 90,
-   "recursos": 133,
-   "pj": 259,
-   "pf": 584
+   "recursos": 134,
+   "pj": 260,
+   "pf": 586
   },
   "penas_12m": [
    {
     "pena": "MULTA",
-    "n": 1546,
-    "share": 95.97
+    "n": 1539,
+    "share": 95.95
    },
    {
     "pena": "NÃO HOUVE PENALIDADE",
     "n": 53,
-    "share": 3.29
+    "share": 3.3
    },
    {
     "pena": "INABILITAÇÃO",
@@ -91,43 +91,43 @@
   "situacao_12m": [
    {
     "situacao": "MULTA PAGA",
-    "n": 911,
-    "share": 56.55
+    "n": 910,
+    "share": 56.73
    },
    {
     "situacao": "AGUARDANDO PAGAMENTO DA MULTA",
-    "n": 238,
-    "share": 14.77
+    "n": 260,
+    "share": 16.21
    },
    {
     "situacao": "MULTA TRANSFERIDA PARA COBRANÇA",
-    "n": 152,
-    "share": 9.44
+    "n": 148,
+    "share": 9.23
    },
    {
     "situacao": "AGUARDANDO JULGAMENTO DE RECURSO PELA 2ª INSTÂNCIA",
-    "n": 102,
-    "share": 6.33
+    "n": 104,
+    "share": 6.48
    },
    {
     "situacao": "MULTA VENCIDA E NÃO PAGA",
     "n": 78,
-    "share": 4.84
+    "share": 4.86
    },
    {
     "situacao": "NÃO HOUVE PENALIDADE",
     "n": 53,
-    "share": 3.29
-   },
-   {
-    "situacao": "AGUARDANDO RETORNO DO PROCESSO AO BC APÓS JULGAMENTO DE 2ª INSTÂNCIA",
-    "n": 37,
-    "share": 2.3
+    "share": 3.3
    },
    {
     "situacao": "MULTA ESTÁ EM RECEBIMENTO PARCELADO",
     "n": 26,
-    "share": 1.61
+    "share": 1.62
+   },
+   {
+    "situacao": "AGUARDANDO RETORNO DO PROCESSO AO BC APÓS JULGAMENTO DE 2ª INSTÂNCIA",
+    "n": 12,
+    "share": 0.75
    },
    {
     "situacao": "AGUARDANDO INÍCIO DO CUMPRIMENTO",
@@ -138,11 +138,6 @@
     "situacao": "PENALIDADE ENCAMINHADA PARA A STN",
     "n": 2,
     "share": 0.12
-   },
-   {
-    "situacao": "REGISTRO DE MULTA NÃO DISPONÍVEL",
-    "n": 1,
-    "share": 0.06
    },
    {
     "situacao": "PENALIDADE ESTÁ EM CUMPRIMENTO",
@@ -163,13 +158,13 @@
   "cobranca_multas": [
    {
     "situacao": "MULTA PAGA",
-    "n": 12094,
-    "share": 86.65
+    "n": 12099,
+    "share": 86.68
    },
    {
     "situacao": "MULTA TRANSFERIDA PARA COBRANÇA",
-    "n": 901,
-    "share": 6.46
+    "n": 898,
+    "share": 6.43
    },
    {
     "situacao": "PENALIDADE EXTINTA",
@@ -178,13 +173,13 @@
    },
    {
     "situacao": "AGUARDANDO PAGAMENTO DA MULTA",
-    "n": 251,
-    "share": 1.8
+    "n": 273,
+    "share": 1.96
    },
    {
     "situacao": "AGUARDANDO JULGAMENTO DE RECURSO PELA 2ª INSTÂNCIA",
-    "n": 103,
-    "share": 0.74
+    "n": 105,
+    "share": 0.75
    },
    {
     "situacao": "PENALIDADE ESTÁ SUSPENSA",
@@ -203,19 +198,14 @@
    },
    {
     "situacao": "AGUARDANDO RETORNO DO PROCESSO AO BC APÓS JULGAMENTO DE 2ª INSTÂNCIA",
-    "n": 47,
-    "share": 0.34
-   },
-   {
-    "situacao": "REGISTRO DE MULTA NÃO DISPONÍVEL",
-    "n": 1,
-    "share": 0.01
+    "n": 22,
+    "share": 0.16
    }
   ],
   "tempo_citacao_decisao_meses": {
    "mediana": 2.6,
    "p90": 25.5,
-   "n": 3370
+   "n": 3365
   },
   "anual": [
    {
@@ -421,11 +411,11 @@
     "multas_valor": 81291600.0,
     "inabilitacoes": 8,
     "sem_penalidade": 53,
-    "recursos": 176,
+    "recursos": 178,
     "pf": 1131,
     "pj": 427,
     "incompleto": true,
-    "recurso_share": 11.3,
+    "recurso_share": 11.42,
     "sem_penalidade_share": 3.4
    }
   ],
@@ -438,7 +428,7 @@
     "pena": "MULTA",
     "multa": 12500.0,
     "recurso": "NÃO",
-    "situacao": "REGISTRO DE MULTA NÃO DISPONÍVEL"
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
    },
    {
     "pas": "316486",
@@ -808,7 +798,7 @@
     "pena": "MULTA",
     "multa": 25000.0,
     "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+    "situacao": "MULTA PAGA"
    },
    {
     "pas": "316106",
@@ -948,7 +938,7 @@
  "cvm": {
   "disponivel": true,
   "ultima_abertura": "2026-11-27",
-  "ultima_movimentacao": "2026-12-17",
+  "ultima_movimentacao": "2026-12-18",
   "acervo": {
    "processos": 606,
    "acusados": 2142,
@@ -956,9 +946,9 @@
    "finalizados": 333
   },
   "abertos_12m": {
-   "ini": "2025-12-18",
-   "processos": 75,
-   "acusados": 197
+   "ini": "2025-12-19",
+   "processos": 74,
+   "acusados": 195
   },
   "fases": [
    {
