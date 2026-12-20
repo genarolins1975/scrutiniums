@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-19T15:54:59+00:00",
+ "gerado_em": "2026-12-20T15:39:49+00:00",
  "fontes": {
   "sgs": {
    "nome": "BCB — Estatísticas de crédito ampliado ao setor não financeiro (SGS)",
@@ -10535,10 +10535,10 @@
     ],
     "kpis": {
      "n_cert": 2450,
-     "creditos": 265517723760.6697,
+     "creditos": 265557581729.4497,
      "vencidos_pct": 0.97,
-     "atraso_pct": 2.64,
-     "pdd_pct": 2.32,
+     "atraso_pct": 2.59,
+     "pdd_pct": 2.34,
      "var_12m_pct": 8.7,
      "vencidos_pct_12m_atras": 2.03
     },
@@ -11519,11 +11519,11 @@
       "mes": "2026-06",
       "n_cert": 2352,
       "n_com_credito": 2335,
-      "creditos": 262971727693.0693,
+      "creditos": 263005222007.9193,
       "vencidos_pct": 1.72,
       "atraso_pct": 2.56,
-      "pdd_pct": 2.33,
-      "ativo": 265634386080.12045,
+      "pdd_pct": 2.34,
+      "ativo": 265632740433.70047,
       "excluidos_unidade": 17,
       "parcial": false
      },
@@ -11567,23 +11567,23 @@
       "mes": "2026-10",
       "n_cert": 2450,
       "n_com_credito": 2428,
-      "creditos": 265517723760.6697,
+      "creditos": 265557581729.4497,
       "vencidos_pct": 0.97,
-      "atraso_pct": 2.64,
-      "pdd_pct": 2.32,
-      "ativo": 271606246418.87994,
+      "atraso_pct": 2.59,
+      "pdd_pct": 2.34,
+      "ativo": 271600416618.82993,
       "excluidos_unidade": 22,
       "parcial": false
      },
      {
       "mes": "2026-11",
-      "n_cert": 5,
-      "n_com_credito": 5,
-      "creditos": 1791404139.22,
-      "vencidos_pct": 0.01,
-      "atraso_pct": 99.87,
-      "pdd_pct": 0.0,
-      "ativo": 1795700290.13,
+      "n_cert": 348,
+      "n_com_credito": 348,
+      "creditos": 54531074382.16,
+      "vencidos_pct": 1.26,
+      "atraso_pct": 3.42,
+      "pdd_pct": 2.13,
+      "ativo": 55109965426.64996,
       "excluidos_unidade": 0,
       "parcial": true
      }
@@ -11596,8 +11596,8 @@
      },
      {
       "segmento": "Aquisição de imóveis",
-      "valor": 41803087831.8,
-      "share": 28.16
+      "valor": 41805644408.85,
+      "share": 28.17
      },
      {
       "segmento": "Incorporação imobiliária",
@@ -11628,17 +11628,17 @@
     "series_situacao": [
      {
       "situacao": "Adimplente",
-      "n": 2189,
-      "valor": 82609600242.98984,
-      "share_n": 87.88,
-      "share_valor": 79.59
+      "n": 2183,
+      "valor": 82552993215.11983,
+      "share_n": 87.85,
+      "share_valor": 79.58
      },
      {
       "situacao": "Em atraso",
       "n": 302,
       "valor": 21189348570.01001,
-      "share_n": 12.12,
-      "share_valor": 20.41
+      "share_n": 12.15,
+      "share_valor": 20.42
      }
     ],
     "excluidos_unidade_ultimo_mes": 22
@@ -11647,7 +11647,9 @@
     "nome": "CRA",
     "mes": "2026-10",
     "primeiro_mes_com_credito": "2019-09",
-    "meses_parciais": [],
+    "meses_parciais": [
+     "2026-11"
+    ],
     "kpis": {
      "n_cert": 615,
      "creditos": 185723310979.66006,
@@ -12689,6 +12691,18 @@
       "ativo": 185989762727.27005,
       "excluidos_unidade": 12,
       "parcial": false
+     },
+     {
+      "mes": "2026-11",
+      "n_cert": 33,
+      "n_com_credito": 33,
+      "creditos": 6105580816.919999,
+      "vencidos_pct": 0.0,
+      "atraso_pct": 0.06,
+      "pdd_pct": 0.2,
+      "ativo": 6156776868.320001,
+      "excluidos_unidade": 0,
+      "parcial": true
      }
     ],
     "segmentos": [
