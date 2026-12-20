@@ -1,9 +1,9 @@
 {
  "dominio": "energia",
  "gold": "previsoes_desempenho.json",
- "gerado_em": "2026-12-19T14:46:43Z",
+ "gerado_em": "2026-12-20T14:57:21Z",
  "versao_pipeline": "energia-0.1.0",
- "versao_codigo": "44a4c34102d7",
+ "versao_codigo": "fa36d6cbd8bd",
  "disponivel": true,
  "paineis": [
   "P013",
@@ -26,14 +26,14 @@
   "frequencia": "rodada diária; entregas semanais e mensais",
   "periodo_referencia": {
    "inicio": "2022-01-01",
-   "fim": "2026-12-19"
+   "fim": "2026-12-20"
   },
   "publicado_pela_fonte_em": null,
-  "capturado_em": "2026-12-19T02:36:47Z",
-  "validado_em": "2026-12-19T14:46:43Z",
+  "capturado_em": "2026-12-20T02:20:20Z",
+  "validado_em": "2026-12-20T14:57:21Z",
   "cobertura_historica": {
    "inicio": "2021-01-01",
-   "fim": "2026-12-19"
+   "fim": "2026-12-20"
   },
   "transformacoes": [
    "PLD horário como estava no corte das 07h00 (base.como_estava_em)",
@@ -43,18 +43,18 @@
   ],
   "formula": "B0 = mín(máx(Σ PLD_h ÷ n do último período elegível; piso), teto); atraso = máx(0, emitido_em − prazo)",
   "snapshot": {
-   "id": "ccee_pld_horario@2026-12-19T02:36:47Z",
-   "sha256": "15d4baae4f66cca74cdd6692a68044d6c7dab5b2c9bd79bc89647c07889f3b56"
+   "id": "ccee_pld_horario@2026-12-20T02:20:20Z",
+   "sha256": "4c3e25dd71f93237fc8ab4d4c59e7f365eb6c86d1347c9403cf7e408cc0d541d"
   },
   "versao_pipeline": "energia-0.1.0",
-  "versao_codigo": "44a4c34102d7",
+  "versao_codigo": "fa36d6cbd8bd",
   "revisoes_conhecidas": {
-   "detectado_em": "2026-12-19T14:45:57Z",
+   "detectado_em": "2026-12-20T14:56:07Z",
    "total": 0,
-   "vintages_comparadas": 53,
+   "vintages_comparadas": 54,
    "arquivos": 6,
-   "recapturas_sem_mudanca": 247,
-   "ultimo_download_ok": "2026-12-19T02:36:48Z",
+   "recapturas_sem_mudanca": 252,
+   "ultimo_download_ok": "2026-12-20T02:20:21Z",
    "exemplos": []
   },
   "limitacoes": [
@@ -87,37 +87,37 @@
   }
  },
  "dados": {
-  "instante_informacao": "2026-12-19T02:36:47Z",
-  "ultimo_dia_pld": "2026-12-19",
+  "instante_informacao": "2026-12-20T02:20:20Z",
+  "ultimo_dia_pld": "2026-12-20",
   "origens": {
    "inicio": "2022-01-01",
-   "fim": "2026-12-19",
-   "n": 1814
+   "fim": "2026-12-20",
+   "n": 1815
   },
   "snapshots": {
    "ccee_pld_horario": {
-    "id": "ccee_pld_horario@2026-12-19T02:36:47Z",
-    "sha256": "15d4baae4f66cca74cdd6692a68044d6c7dab5b2c9bd79bc89647c07889f3b56",
-    "ultima_captura": "2026-12-19T02:36:47Z",
+    "id": "ccee_pld_horario@2026-12-20T02:20:20Z",
+    "sha256": "4c3e25dd71f93237fc8ab4d4c59e7f365eb6c86d1347c9403cf7e408cc0d541d",
+    "ultima_captura": "2026-12-20T02:20:20Z",
     "revisoes": 0
    },
    "ear_subsistema_di": {
-    "id": "ear_subsistema_di@2026-12-19T02:36:22Z",
-    "sha256": "0b6fc73fd77ef10c2ea04e5840a322e7eae9aae1c848ccb18fc3430dbcb884ac",
-    "ultima_captura": "2026-12-19T02:36:22Z",
-    "revisoes": 59757
+    "id": "ear_subsistema_di@2026-12-20T02:19:50Z",
+    "sha256": "4177edb07ee6f98013fcd9c8e1018ec48201d4fe331bb9844d6beca6f9795bbb",
+    "ultima_captura": "2026-12-20T02:19:50Z",
+    "revisoes": 59761
    },
    "ena_subsistema_di": {
-    "id": "ena_subsistema_di@2026-12-19T02:36:24Z",
-    "sha256": "71ea670c130ba306efef9c19a31cec3f2e402fb6bbb8c96a736c1fa2b0ab917b",
-    "ultima_captura": "2026-12-19T02:36:24Z",
-    "revisoes": 99784
+    "id": "ena_subsistema_di@2026-12-20T02:19:52Z",
+    "sha256": "9d87036ec7f951a2e2a318932d79848c377e719b1846c458df979b20cf0f42c8",
+    "ultima_captura": "2026-12-20T02:19:52Z",
+    "revisoes": 99800
    }
   },
   "revisoes_hidrologia": {
    "ear_subsistema_di:ear_pct": {
-    "observacoes_revisadas": 36810,
-    "maior_revisao": 1.6181,
+    "observacoes_revisadas": 36812,
+    "maior_revisao": 1.6566,
     "exemplos": [
      {
       "serie": "ear_pct.N",
@@ -152,7 +152,7 @@
     ]
    },
    "ena_subsistema_di:ena_bruta_pct_mlt": {
-    "observacoes_revisadas": 36874,
+    "observacoes_revisadas": 36878,
     "maior_revisao": 48.1958,
     "exemplos": [
      {
@@ -214,11 +214,11 @@
   },
   "ultima_entrega_apurada_teste": "2026-12-19",
   "linhas_csv": {
-   "semanal": 29024,
-   "mensal": 21768
+   "semanal": 29040,
+   "mensal": 21780
   },
-  "ultimo_dia_ear": "2026-12-17",
-  "ultimo_dia_ena": "2026-12-17",
+  "ultimo_dia_ear": "2026-12-18",
+  "ultimo_dia_ena": "2026-12-18",
   "configuracao_sha256": "cf421e3e43c1df68f553f375e7fde983a5eec702ec68f2df3293dc5cee93d8e0",
   "configuracao_registrada_sha256": "cf421e3e43c1df68f553f375e7fde983a5eec702ec68f2df3293dc5cee93d8e0"
  },
@@ -292,6 +292,36 @@
  "g23_r1": null,
  "prospectivo": {
   "rodadas": [
+   {
+    "run_id": "prosp_2026-12-20_20261220T145605Z",
+    "origem": "2026-12-20",
+    "cutoff": "2026-12-20T10:00:00Z",
+    "prazo": "2026-12-20T11:00:00Z",
+    "emitido_em": "2026-12-20T14:56:05Z",
+    "atraso_min": 236.1,
+    "atraso_origem": "registrado",
+    "no_prazo": false,
+    "modo": "agendada",
+    "executor": "GitHub Actions",
+    "run_url": "https://github.com/genarolins1975/scrutiniums/actions/runs/50640132585",
+    "gatilho": "cron do GitHub",
+    "tipos": [
+     "REFERENCIA_EXPERIMENTAL"
+    ],
+    "modelos": [
+     "B0"
+    ],
+    "versao_codigo": "fa36d6cbd8bd",
+    "celulas": 28,
+    "com_numero": 28,
+    "falha": false,
+    "motivos": [],
+    "alertas": [
+     "ATRASADO_APOS_08H",
+     "LIMITE_PROVISORIO"
+    ],
+    "registrado_no_portal_em": "2026-12-20"
+   },
    {
     "run_id": "prosp_2026-12-19_20261219T144555Z",
     "origem": "2026-12-19",
@@ -1191,438 +1221,16 @@
      "LIMITE_PROVISORIO"
     ],
     "registrado_no_portal_em": "2026-11-30"
-   },
-   {
-    "run_id": "prosp_2026-11-29_20261129T171450Z",
-    "origem": "2026-11-29",
-    "cutoff": "2026-11-29T10:00:00Z",
-    "prazo": "2026-11-29T11:00:00Z",
-    "emitido_em": "2026-11-29T17:14:50Z",
-    "atraso_min": 374.8,
-    "atraso_origem": "registrado",
-    "no_prazo": false,
-    "modo": "agendada",
-    "executor": "GitHub Actions",
-    "run_url": "https://github.com/genarolins1975/scrutiniums/actions/runs/46288276691",
-    "gatilho": "cron do GitHub",
-    "tipos": [
-     "REFERENCIA_EXPERIMENTAL"
-    ],
-    "modelos": [
-     "B0"
-    ],
-    "versao_codigo": "1042e92016ad",
-    "celulas": 28,
-    "com_numero": 28,
-    "falha": false,
-    "motivos": [],
-    "alertas": [
-     "ATRASADO_APOS_08H",
-     "LIMITE_PROVISORIO"
-    ],
-    "registrado_no_portal_em": "2026-11-29"
    }
   ],
-  "total_rodadas": 73,
-  "registros": 2044,
+  "total_rodadas": 74,
+  "registros": 2072,
   "registros_por_tipo": {
    "PUBLICACAO": 0,
    "RODADA_INTERNA": 28,
-   "REFERENCIA_EXPERIMENTAL": 2016
+   "REFERENCIA_EXPERIMENTAL": 2044
   },
   "apuracoes": [
-   {
-    "forecast_id": "prosp_2026-12-18_20261218T152644Z:W1:SE:B0",
-    "modelo": "B0",
-    "tipo": "REFERENCIA_EXPERIMENTAL",
-    "origem": "2026-12-18",
-    "horizonte": "W1",
-    "submercado": "SE",
-    "entrega": "W2026-12-19",
-    "previsao": 60.387,
-    "realizado": null,
-    "erro": null,
-    "emitida_antes_da_entrega": true,
-    "no_prazo": false
-   },
-   {
-    "forecast_id": "prosp_2026-12-18_20261218T152644Z:W1:S:B0",
-    "modelo": "B0",
-    "tipo": "REFERENCIA_EXPERIMENTAL",
-    "origem": "2026-12-18",
-    "horizonte": "W1",
-    "submercado": "S",
-    "entrega": "W2026-12-19",
-    "previsao": 60.3869,
-    "realizado": null,
-    "erro": null,
-    "emitida_antes_da_entrega": true,
-    "no_prazo": false
-   },
-   {
-    "forecast_id": "prosp_2026-12-18_20261218T152644Z:W1:NE:B0",
-    "modelo": "B0",
-    "tipo": "REFERENCIA_EXPERIMENTAL",
-    "origem": "2026-12-18",
-    "horizonte": "W1",
-    "submercado": "NE",
-    "entrega": "W2026-12-19",
-    "previsao": 60.3868,
-    "realizado": null,
-    "erro": null,
-    "emitida_antes_da_entrega": true,
-    "no_prazo": false
-   },
-   {
-    "forecast_id": "prosp_2026-12-18_20261218T152644Z:W1:N:B0",
-    "modelo": "B0",
-    "tipo": "REFERENCIA_EXPERIMENTAL",
-    "origem": "2026-12-18",
-    "horizonte": "W1",
-    "submercado": "N",
-    "entrega": "W2026-12-19",
-    "previsao": 60.387,
-    "realizado": null,
-    "erro": null,
-    "emitida_antes_da_entrega": true,
-    "no_prazo": false
-   },
-   {
-    "forecast_id": "prosp_2026-12-18_20261218T152644Z:W2:SE:B0",
-    "modelo": "B0",
-    "tipo": "REFERENCIA_EXPERIMENTAL",
-    "origem": "2026-12-18",
-    "horizonte": "W2",
-    "submercado": "SE",
-    "entrega": "W2026-12-26",
-    "previsao": 60.387,
-    "realizado": null,
-    "erro": null,
-    "emitida_antes_da_entrega": true,
-    "no_prazo": false
-   },
-   {
-    "forecast_id": "prosp_2026-12-18_20261218T152644Z:W2:S:B0",
-    "modelo": "B0",
-    "tipo": "REFERENCIA_EXPERIMENTAL",
-    "origem": "2026-12-18",
-    "horizonte": "W2",
-    "submercado": "S",
-    "entrega": "W2026-12-26",
-    "previsao": 60.3869,
-    "realizado": null,
-    "erro": null,
-    "emitida_antes_da_entrega": true,
-    "no_prazo": false
-   },
-   {
-    "forecast_id": "prosp_2026-12-18_20261218T152644Z:W2:NE:B0",
-    "modelo": "B0",
-    "tipo": "REFERENCIA_EXPERIMENTAL",
-    "origem": "2026-12-18",
-    "horizonte": "W2",
-    "submercado": "NE",
-    "entrega": "W2026-12-26",
-    "previsao": 60.3868,
-    "realizado": null,
-    "erro": null,
-    "emitida_antes_da_entrega": true,
-    "no_prazo": false
-   },
-   {
-    "forecast_id": "prosp_2026-12-18_20261218T152644Z:W2:N:B0",
-    "modelo": "B0",
-    "tipo": "REFERENCIA_EXPERIMENTAL",
-    "origem": "2026-12-18",
-    "horizonte": "W2",
-    "submercado": "N",
-    "entrega": "W2026-12-26",
-    "previsao": 60.387,
-    "realizado": null,
-    "erro": null,
-    "emitida_antes_da_entrega": true,
-    "no_prazo": false
-   },
-   {
-    "forecast_id": "prosp_2026-12-18_20261218T152644Z:W3:SE:B0",
-    "modelo": "B0",
-    "tipo": "REFERENCIA_EXPERIMENTAL",
-    "origem": "2026-12-18",
-    "horizonte": "W3",
-    "submercado": "SE",
-    "entrega": "W2027-01-02",
-    "previsao": 60.387,
-    "realizado": null,
-    "erro": null,
-    "emitida_antes_da_entrega": true,
-    "no_prazo": false
-   },
-   {
-    "forecast_id": "prosp_2026-12-18_20261218T152644Z:W3:S:B0",
-    "modelo": "B0",
-    "tipo": "REFERENCIA_EXPERIMENTAL",
-    "origem": "2026-12-18",
-    "horizonte": "W3",
-    "submercado": "S",
-    "entrega": "W2027-01-02",
-    "previsao": 60.3869,
-    "realizado": null,
-    "erro": null,
-    "emitida_antes_da_entrega": true,
-    "no_prazo": false
-   },
-   {
-    "forecast_id": "prosp_2026-12-18_20261218T152644Z:W3:NE:B0",
-    "modelo": "B0",
-    "tipo": "REFERENCIA_EXPERIMENTAL",
-    "origem": "2026-12-18",
-    "horizonte": "W3",
-    "submercado": "NE",
-    "entrega": "W2027-01-02",
-    "previsao": 60.3868,
-    "realizado": null,
-    "erro": null,
-    "emitida_antes_da_entrega": true,
-    "no_prazo": false
-   },
-   {
-    "forecast_id": "prosp_2026-12-18_20261218T152644Z:W3:N:B0",
-    "modelo": "B0",
-    "tipo": "REFERENCIA_EXPERIMENTAL",
-    "origem": "2026-12-18",
-    "horizonte": "W3",
-    "submercado": "N",
-    "entrega": "W2027-01-02",
-    "previsao": 60.387,
-    "realizado": null,
-    "erro": null,
-    "emitida_antes_da_entrega": true,
-    "no_prazo": false
-   },
-   {
-    "forecast_id": "prosp_2026-12-18_20261218T152644Z:W4:SE:B0",
-    "modelo": "B0",
-    "tipo": "REFERENCIA_EXPERIMENTAL",
-    "origem": "2026-12-18",
-    "horizonte": "W4",
-    "submercado": "SE",
-    "entrega": "W2027-01-09",
-    "previsao": 60.387,
-    "realizado": null,
-    "erro": null,
-    "emitida_antes_da_entrega": true,
-    "no_prazo": false
-   },
-   {
-    "forecast_id": "prosp_2026-12-18_20261218T152644Z:W4:S:B0",
-    "modelo": "B0",
-    "tipo": "REFERENCIA_EXPERIMENTAL",
-    "origem": "2026-12-18",
-    "horizonte": "W4",
-    "submercado": "S",
-    "entrega": "W2027-01-09",
-    "previsao": 60.3869,
-    "realizado": null,
-    "erro": null,
-    "emitida_antes_da_entrega": true,
-    "no_prazo": false
-   },
-   {
-    "forecast_id": "prosp_2026-12-18_20261218T152644Z:W4:NE:B0",
-    "modelo": "B0",
-    "tipo": "REFERENCIA_EXPERIMENTAL",
-    "origem": "2026-12-18",
-    "horizonte": "W4",
-    "submercado": "NE",
-    "entrega": "W2027-01-09",
-    "previsao": 60.3868,
-    "realizado": null,
-    "erro": null,
-    "emitida_antes_da_entrega": true,
-    "no_prazo": false
-   },
-   {
-    "forecast_id": "prosp_2026-12-18_20261218T152644Z:W4:N:B0",
-    "modelo": "B0",
-    "tipo": "REFERENCIA_EXPERIMENTAL",
-    "origem": "2026-12-18",
-    "horizonte": "W4",
-    "submercado": "N",
-    "entrega": "W2027-01-09",
-    "previsao": 60.387,
-    "realizado": null,
-    "erro": null,
-    "emitida_antes_da_entrega": true,
-    "no_prazo": false
-   },
-   {
-    "forecast_id": "prosp_2026-12-18_20261218T152644Z:M1:SE:B0",
-    "modelo": "B0",
-    "tipo": "REFERENCIA_EXPERIMENTAL",
-    "origem": "2026-12-18",
-    "horizonte": "M1",
-    "submercado": "SE",
-    "entrega": "M2027-01",
-    "previsao": 85.3697,
-    "realizado": null,
-    "erro": null,
-    "emitida_antes_da_entrega": true,
-    "no_prazo": false
-   },
-   {
-    "forecast_id": "prosp_2026-12-18_20261218T152644Z:M1:S:B0",
-    "modelo": "B0",
-    "tipo": "REFERENCIA_EXPERIMENTAL",
-    "origem": "2026-12-18",
-    "horizonte": "M1",
-    "submercado": "S",
-    "entrega": "M2027-01",
-    "previsao": 85.3694,
-    "realizado": null,
-    "erro": null,
-    "emitida_antes_da_entrega": true,
-    "no_prazo": false
-   },
-   {
-    "forecast_id": "prosp_2026-12-18_20261218T152644Z:M1:NE:B0",
-    "modelo": "B0",
-    "tipo": "REFERENCIA_EXPERIMENTAL",
-    "origem": "2026-12-18",
-    "horizonte": "M1",
-    "submercado": "NE",
-    "entrega": "M2027-01",
-    "previsao": 85.3696,
-    "realizado": null,
-    "erro": null,
-    "emitida_antes_da_entrega": true,
-    "no_prazo": false
-   },
-   {
-    "forecast_id": "prosp_2026-12-18_20261218T152644Z:M1:N:B0",
-    "modelo": "B0",
-    "tipo": "REFERENCIA_EXPERIMENTAL",
-    "origem": "2026-12-18",
-    "horizonte": "M1",
-    "submercado": "N",
-    "entrega": "M2027-01",
-    "previsao": 85.3697,
-    "realizado": null,
-    "erro": null,
-    "emitida_antes_da_entrega": true,
-    "no_prazo": false
-   },
-   {
-    "forecast_id": "prosp_2026-12-18_20261218T152644Z:M2:SE:B0",
-    "modelo": "B0",
-    "tipo": "REFERENCIA_EXPERIMENTAL",
-    "origem": "2026-12-18",
-    "horizonte": "M2",
-    "submercado": "SE",
-    "entrega": "M2027-02",
-    "previsao": 85.3697,
-    "realizado": null,
-    "erro": null,
-    "emitida_antes_da_entrega": true,
-    "no_prazo": false
-   },
-   {
-    "forecast_id": "prosp_2026-12-18_20261218T152644Z:M2:S:B0",
-    "modelo": "B0",
-    "tipo": "REFERENCIA_EXPERIMENTAL",
-    "origem": "2026-12-18",
-    "horizonte": "M2",
-    "submercado": "S",
-    "entrega": "M2027-02",
-    "previsao": 85.3694,
-    "realizado": null,
-    "erro": null,
-    "emitida_antes_da_entrega": true,
-    "no_prazo": false
-   },
-   {
-    "forecast_id": "prosp_2026-12-18_20261218T152644Z:M2:NE:B0",
-    "modelo": "B0",
-    "tipo": "REFERENCIA_EXPERIMENTAL",
-    "origem": "2026-12-18",
-    "horizonte": "M2",
-    "submercado": "NE",
-    "entrega": "M2027-02",
-    "previsao": 85.3696,
-    "realizado": null,
-    "erro": null,
-    "emitida_antes_da_entrega": true,
-    "no_prazo": false
-   },
-   {
-    "forecast_id": "prosp_2026-12-18_20261218T152644Z:M2:N:B0",
-    "modelo": "B0",
-    "tipo": "REFERENCIA_EXPERIMENTAL",
-    "origem": "2026-12-18",
-    "horizonte": "M2",
-    "submercado": "N",
-    "entrega": "M2027-02",
-    "previsao": 85.3697,
-    "realizado": null,
-    "erro": null,
-    "emitida_antes_da_entrega": true,
-    "no_prazo": false
-   },
-   {
-    "forecast_id": "prosp_2026-12-18_20261218T152644Z:M3:SE:B0",
-    "modelo": "B0",
-    "tipo": "REFERENCIA_EXPERIMENTAL",
-    "origem": "2026-12-18",
-    "horizonte": "M3",
-    "submercado": "SE",
-    "entrega": "M2027-03",
-    "previsao": 85.3697,
-    "realizado": null,
-    "erro": null,
-    "emitida_antes_da_entrega": true,
-    "no_prazo": false
-   },
-   {
-    "forecast_id": "prosp_2026-12-18_20261218T152644Z:M3:S:B0",
-    "modelo": "B0",
-    "tipo": "REFERENCIA_EXPERIMENTAL",
-    "origem": "2026-12-18",
-    "horizonte": "M3",
-    "submercado": "S",
-    "entrega": "M2027-03",
-    "previsao": 85.3694,
-    "realizado": null,
-    "erro": null,
-    "emitida_antes_da_entrega": true,
-    "no_prazo": false
-   },
-   {
-    "forecast_id": "prosp_2026-12-18_20261218T152644Z:M3:NE:B0",
-    "modelo": "B0",
-    "tipo": "REFERENCIA_EXPERIMENTAL",
-    "origem": "2026-12-18",
-    "horizonte": "M3",
-    "submercado": "NE",
-    "entrega": "M2027-03",
-    "previsao": 85.3696,
-    "realizado": null,
-    "erro": null,
-    "emitida_antes_da_entrega": true,
-    "no_prazo": false
-   },
-   {
-    "forecast_id": "prosp_2026-12-18_20261218T152644Z:M3:N:B0",
-    "modelo": "B0",
-    "tipo": "REFERENCIA_EXPERIMENTAL",
-    "origem": "2026-12-18",
-    "horizonte": "M3",
-    "submercado": "N",
-    "entrega": "M2027-03",
-    "previsao": 85.3697,
-    "realizado": null,
-    "erro": null,
-    "emitida_antes_da_entrega": true,
-    "no_prazo": false
-   },
    {
     "forecast_id": "prosp_2026-12-19_20261219T144555Z:W1:SE:B0",
     "modelo": "B0",
@@ -2014,9 +1622,401 @@
     "erro": null,
     "emitida_antes_da_entrega": true,
     "no_prazo": false
+   },
+   {
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:W1:SE:B0",
+    "modelo": "B0",
+    "tipo": "REFERENCIA_EXPERIMENTAL",
+    "origem": "2026-12-20",
+    "horizonte": "W1",
+    "submercado": "SE",
+    "entrega": "W2026-12-26",
+    "previsao": 88.3376,
+    "realizado": null,
+    "erro": null,
+    "emitida_antes_da_entrega": true,
+    "no_prazo": false
+   },
+   {
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:W1:S:B0",
+    "modelo": "B0",
+    "tipo": "REFERENCIA_EXPERIMENTAL",
+    "origem": "2026-12-20",
+    "horizonte": "W1",
+    "submercado": "S",
+    "entrega": "W2026-12-26",
+    "previsao": 88.3364,
+    "realizado": null,
+    "erro": null,
+    "emitida_antes_da_entrega": true,
+    "no_prazo": false
+   },
+   {
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:W1:NE:B0",
+    "modelo": "B0",
+    "tipo": "REFERENCIA_EXPERIMENTAL",
+    "origem": "2026-12-20",
+    "horizonte": "W1",
+    "submercado": "NE",
+    "entrega": "W2026-12-26",
+    "previsao": 88.3368,
+    "realizado": null,
+    "erro": null,
+    "emitida_antes_da_entrega": true,
+    "no_prazo": false
+   },
+   {
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:W1:N:B0",
+    "modelo": "B0",
+    "tipo": "REFERENCIA_EXPERIMENTAL",
+    "origem": "2026-12-20",
+    "horizonte": "W1",
+    "submercado": "N",
+    "entrega": "W2026-12-26",
+    "previsao": 88.3376,
+    "realizado": null,
+    "erro": null,
+    "emitida_antes_da_entrega": true,
+    "no_prazo": false
+   },
+   {
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:W2:SE:B0",
+    "modelo": "B0",
+    "tipo": "REFERENCIA_EXPERIMENTAL",
+    "origem": "2026-12-20",
+    "horizonte": "W2",
+    "submercado": "SE",
+    "entrega": "W2027-01-02",
+    "previsao": 88.3376,
+    "realizado": null,
+    "erro": null,
+    "emitida_antes_da_entrega": true,
+    "no_prazo": false
+   },
+   {
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:W2:S:B0",
+    "modelo": "B0",
+    "tipo": "REFERENCIA_EXPERIMENTAL",
+    "origem": "2026-12-20",
+    "horizonte": "W2",
+    "submercado": "S",
+    "entrega": "W2027-01-02",
+    "previsao": 88.3364,
+    "realizado": null,
+    "erro": null,
+    "emitida_antes_da_entrega": true,
+    "no_prazo": false
+   },
+   {
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:W2:NE:B0",
+    "modelo": "B0",
+    "tipo": "REFERENCIA_EXPERIMENTAL",
+    "origem": "2026-12-20",
+    "horizonte": "W2",
+    "submercado": "NE",
+    "entrega": "W2027-01-02",
+    "previsao": 88.3368,
+    "realizado": null,
+    "erro": null,
+    "emitida_antes_da_entrega": true,
+    "no_prazo": false
+   },
+   {
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:W2:N:B0",
+    "modelo": "B0",
+    "tipo": "REFERENCIA_EXPERIMENTAL",
+    "origem": "2026-12-20",
+    "horizonte": "W2",
+    "submercado": "N",
+    "entrega": "W2027-01-02",
+    "previsao": 88.3376,
+    "realizado": null,
+    "erro": null,
+    "emitida_antes_da_entrega": true,
+    "no_prazo": false
+   },
+   {
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:W3:SE:B0",
+    "modelo": "B0",
+    "tipo": "REFERENCIA_EXPERIMENTAL",
+    "origem": "2026-12-20",
+    "horizonte": "W3",
+    "submercado": "SE",
+    "entrega": "W2027-01-09",
+    "previsao": 88.3376,
+    "realizado": null,
+    "erro": null,
+    "emitida_antes_da_entrega": true,
+    "no_prazo": false
+   },
+   {
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:W3:S:B0",
+    "modelo": "B0",
+    "tipo": "REFERENCIA_EXPERIMENTAL",
+    "origem": "2026-12-20",
+    "horizonte": "W3",
+    "submercado": "S",
+    "entrega": "W2027-01-09",
+    "previsao": 88.3364,
+    "realizado": null,
+    "erro": null,
+    "emitida_antes_da_entrega": true,
+    "no_prazo": false
+   },
+   {
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:W3:NE:B0",
+    "modelo": "B0",
+    "tipo": "REFERENCIA_EXPERIMENTAL",
+    "origem": "2026-12-20",
+    "horizonte": "W3",
+    "submercado": "NE",
+    "entrega": "W2027-01-09",
+    "previsao": 88.3368,
+    "realizado": null,
+    "erro": null,
+    "emitida_antes_da_entrega": true,
+    "no_prazo": false
+   },
+   {
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:W3:N:B0",
+    "modelo": "B0",
+    "tipo": "REFERENCIA_EXPERIMENTAL",
+    "origem": "2026-12-20",
+    "horizonte": "W3",
+    "submercado": "N",
+    "entrega": "W2027-01-09",
+    "previsao": 88.3376,
+    "realizado": null,
+    "erro": null,
+    "emitida_antes_da_entrega": true,
+    "no_prazo": false
+   },
+   {
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:W4:SE:B0",
+    "modelo": "B0",
+    "tipo": "REFERENCIA_EXPERIMENTAL",
+    "origem": "2026-12-20",
+    "horizonte": "W4",
+    "submercado": "SE",
+    "entrega": "W2027-01-16",
+    "previsao": 88.3376,
+    "realizado": null,
+    "erro": null,
+    "emitida_antes_da_entrega": true,
+    "no_prazo": false
+   },
+   {
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:W4:S:B0",
+    "modelo": "B0",
+    "tipo": "REFERENCIA_EXPERIMENTAL",
+    "origem": "2026-12-20",
+    "horizonte": "W4",
+    "submercado": "S",
+    "entrega": "W2027-01-16",
+    "previsao": 88.3364,
+    "realizado": null,
+    "erro": null,
+    "emitida_antes_da_entrega": true,
+    "no_prazo": false
+   },
+   {
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:W4:NE:B0",
+    "modelo": "B0",
+    "tipo": "REFERENCIA_EXPERIMENTAL",
+    "origem": "2026-12-20",
+    "horizonte": "W4",
+    "submercado": "NE",
+    "entrega": "W2027-01-16",
+    "previsao": 88.3368,
+    "realizado": null,
+    "erro": null,
+    "emitida_antes_da_entrega": true,
+    "no_prazo": false
+   },
+   {
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:W4:N:B0",
+    "modelo": "B0",
+    "tipo": "REFERENCIA_EXPERIMENTAL",
+    "origem": "2026-12-20",
+    "horizonte": "W4",
+    "submercado": "N",
+    "entrega": "W2027-01-16",
+    "previsao": 88.3376,
+    "realizado": null,
+    "erro": null,
+    "emitida_antes_da_entrega": true,
+    "no_prazo": false
+   },
+   {
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:M1:SE:B0",
+    "modelo": "B0",
+    "tipo": "REFERENCIA_EXPERIMENTAL",
+    "origem": "2026-12-20",
+    "horizonte": "M1",
+    "submercado": "SE",
+    "entrega": "M2027-01",
+    "previsao": 85.3697,
+    "realizado": null,
+    "erro": null,
+    "emitida_antes_da_entrega": true,
+    "no_prazo": false
+   },
+   {
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:M1:S:B0",
+    "modelo": "B0",
+    "tipo": "REFERENCIA_EXPERIMENTAL",
+    "origem": "2026-12-20",
+    "horizonte": "M1",
+    "submercado": "S",
+    "entrega": "M2027-01",
+    "previsao": 85.3694,
+    "realizado": null,
+    "erro": null,
+    "emitida_antes_da_entrega": true,
+    "no_prazo": false
+   },
+   {
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:M1:NE:B0",
+    "modelo": "B0",
+    "tipo": "REFERENCIA_EXPERIMENTAL",
+    "origem": "2026-12-20",
+    "horizonte": "M1",
+    "submercado": "NE",
+    "entrega": "M2027-01",
+    "previsao": 85.3696,
+    "realizado": null,
+    "erro": null,
+    "emitida_antes_da_entrega": true,
+    "no_prazo": false
+   },
+   {
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:M1:N:B0",
+    "modelo": "B0",
+    "tipo": "REFERENCIA_EXPERIMENTAL",
+    "origem": "2026-12-20",
+    "horizonte": "M1",
+    "submercado": "N",
+    "entrega": "M2027-01",
+    "previsao": 85.3697,
+    "realizado": null,
+    "erro": null,
+    "emitida_antes_da_entrega": true,
+    "no_prazo": false
+   },
+   {
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:M2:SE:B0",
+    "modelo": "B0",
+    "tipo": "REFERENCIA_EXPERIMENTAL",
+    "origem": "2026-12-20",
+    "horizonte": "M2",
+    "submercado": "SE",
+    "entrega": "M2027-02",
+    "previsao": 85.3697,
+    "realizado": null,
+    "erro": null,
+    "emitida_antes_da_entrega": true,
+    "no_prazo": false
+   },
+   {
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:M2:S:B0",
+    "modelo": "B0",
+    "tipo": "REFERENCIA_EXPERIMENTAL",
+    "origem": "2026-12-20",
+    "horizonte": "M2",
+    "submercado": "S",
+    "entrega": "M2027-02",
+    "previsao": 85.3694,
+    "realizado": null,
+    "erro": null,
+    "emitida_antes_da_entrega": true,
+    "no_prazo": false
+   },
+   {
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:M2:NE:B0",
+    "modelo": "B0",
+    "tipo": "REFERENCIA_EXPERIMENTAL",
+    "origem": "2026-12-20",
+    "horizonte": "M2",
+    "submercado": "NE",
+    "entrega": "M2027-02",
+    "previsao": 85.3696,
+    "realizado": null,
+    "erro": null,
+    "emitida_antes_da_entrega": true,
+    "no_prazo": false
+   },
+   {
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:M2:N:B0",
+    "modelo": "B0",
+    "tipo": "REFERENCIA_EXPERIMENTAL",
+    "origem": "2026-12-20",
+    "horizonte": "M2",
+    "submercado": "N",
+    "entrega": "M2027-02",
+    "previsao": 85.3697,
+    "realizado": null,
+    "erro": null,
+    "emitida_antes_da_entrega": true,
+    "no_prazo": false
+   },
+   {
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:M3:SE:B0",
+    "modelo": "B0",
+    "tipo": "REFERENCIA_EXPERIMENTAL",
+    "origem": "2026-12-20",
+    "horizonte": "M3",
+    "submercado": "SE",
+    "entrega": "M2027-03",
+    "previsao": 85.3697,
+    "realizado": null,
+    "erro": null,
+    "emitida_antes_da_entrega": true,
+    "no_prazo": false
+   },
+   {
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:M3:S:B0",
+    "modelo": "B0",
+    "tipo": "REFERENCIA_EXPERIMENTAL",
+    "origem": "2026-12-20",
+    "horizonte": "M3",
+    "submercado": "S",
+    "entrega": "M2027-03",
+    "previsao": 85.3694,
+    "realizado": null,
+    "erro": null,
+    "emitida_antes_da_entrega": true,
+    "no_prazo": false
+   },
+   {
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:M3:NE:B0",
+    "modelo": "B0",
+    "tipo": "REFERENCIA_EXPERIMENTAL",
+    "origem": "2026-12-20",
+    "horizonte": "M3",
+    "submercado": "NE",
+    "entrega": "M2027-03",
+    "previsao": 85.3696,
+    "realizado": null,
+    "erro": null,
+    "emitida_antes_da_entrega": true,
+    "no_prazo": false
+   },
+   {
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:M3:N:B0",
+    "modelo": "B0",
+    "tipo": "REFERENCIA_EXPERIMENTAL",
+    "origem": "2026-12-20",
+    "horizonte": "M3",
+    "submercado": "N",
+    "entrega": "M2027-03",
+    "previsao": 85.3697,
+    "realizado": null,
+    "erro": null,
+    "emitida_antes_da_entrega": true,
+    "no_prazo": false
    }
   ],
-  "apuracoes_total": 1336,
+  "apuracoes_total": 1364,
   "metricas": null,
   "leitura": "660 células apuradas; amostra prospectiva curta, sem inferência de ganho.",
   "revisoes_entre_rodadas": [
@@ -2024,15 +2024,8 @@
     "modelo": "B0",
     "entrega": "M2027-01",
     "submercado": "N",
-    "rodadas": 45,
+    "rodadas": 46,
     "sequencia": [
-     {
-      "run_id": "prosp_2026-11-27_20261127T183234Z",
-      "origem": "2026-11-27",
-      "horizonte": "M2",
-      "previsao": 84.7634,
-      "mudanca": 0.0
-     },
      {
       "run_id": "prosp_2026-11-28_20261128T171520Z",
       "origem": "2026-11-28",
@@ -2095,6 +2088,13 @@
       "horizonte": "M1",
       "previsao": 85.3697,
       "mudanca": 0.0
+     },
+     {
+      "run_id": "prosp_2026-12-20_20261220T145605Z",
+      "origem": "2026-12-20",
+      "horizonte": "M1",
+      "previsao": 85.3697,
+      "mudanca": 0.0
      }
     ]
    },
@@ -2102,15 +2102,8 @@
     "modelo": "B0",
     "entrega": "M2027-01",
     "submercado": "NE",
-    "rodadas": 45,
+    "rodadas": 46,
     "sequencia": [
-     {
-      "run_id": "prosp_2026-11-27_20261127T183234Z",
-      "origem": "2026-11-27",
-      "horizonte": "M2",
-      "previsao": 84.6054,
-      "mudanca": 0.0
-     },
      {
       "run_id": "prosp_2026-11-28_20261128T171520Z",
       "origem": "2026-11-28",
@@ -2173,6 +2166,13 @@
       "horizonte": "M1",
       "previsao": 85.3696,
       "mudanca": 0.0
+     },
+     {
+      "run_id": "prosp_2026-12-20_20261220T145605Z",
+      "origem": "2026-12-20",
+      "horizonte": "M1",
+      "previsao": 85.3696,
+      "mudanca": 0.0
      }
     ]
    },
@@ -2180,15 +2180,8 @@
     "modelo": "B0",
     "entrega": "M2027-01",
     "submercado": "S",
-    "rodadas": 45,
+    "rodadas": 46,
     "sequencia": [
-     {
-      "run_id": "prosp_2026-11-27_20261127T183234Z",
-      "origem": "2026-11-27",
-      "horizonte": "M2",
-      "previsao": 84.6733,
-      "mudanca": 0.0
-     },
      {
       "run_id": "prosp_2026-11-28_20261128T171520Z",
       "origem": "2026-11-28",
@@ -2251,6 +2244,13 @@
       "horizonte": "M1",
       "previsao": 85.3694,
       "mudanca": 0.0
+     },
+     {
+      "run_id": "prosp_2026-12-20_20261220T145605Z",
+      "origem": "2026-12-20",
+      "horizonte": "M1",
+      "previsao": 85.3694,
+      "mudanca": 0.0
      }
     ]
    },
@@ -2258,15 +2258,8 @@
     "modelo": "B0",
     "entrega": "M2027-01",
     "submercado": "SE",
-    "rodadas": 45,
+    "rodadas": 46,
     "sequencia": [
-     {
-      "run_id": "prosp_2026-11-27_20261127T183234Z",
-      "origem": "2026-11-27",
-      "horizonte": "M2",
-      "previsao": 84.7935,
-      "mudanca": 0.0
-     },
      {
       "run_id": "prosp_2026-11-28_20261128T171520Z",
       "origem": "2026-11-28",
@@ -2329,6 +2322,13 @@
       "horizonte": "M1",
       "previsao": 85.3697,
       "mudanca": 0.0
+     },
+     {
+      "run_id": "prosp_2026-12-20_20261220T145605Z",
+      "origem": "2026-12-20",
+      "horizonte": "M1",
+      "previsao": 85.3697,
+      "mudanca": 0.0
      }
     ]
    },
@@ -2336,15 +2336,8 @@
     "modelo": "B0",
     "entrega": "M2027-02",
     "submercado": "N",
-    "rodadas": 32,
+    "rodadas": 33,
     "sequencia": [
-     {
-      "run_id": "prosp_2026-11-27_20261127T183234Z",
-      "origem": "2026-11-27",
-      "horizonte": "M3",
-      "previsao": 84.7634,
-      "mudanca": 0.0
-     },
      {
       "run_id": "prosp_2026-11-28_20261128T171520Z",
       "origem": "2026-11-28",
@@ -2407,6 +2400,13 @@
       "horizonte": "M2",
       "previsao": 85.3697,
       "mudanca": 0.0
+     },
+     {
+      "run_id": "prosp_2026-12-20_20261220T145605Z",
+      "origem": "2026-12-20",
+      "horizonte": "M2",
+      "previsao": 85.3697,
+      "mudanca": 0.0
      }
     ]
    },
@@ -2414,15 +2414,8 @@
     "modelo": "B0",
     "entrega": "M2027-02",
     "submercado": "NE",
-    "rodadas": 32,
+    "rodadas": 33,
     "sequencia": [
-     {
-      "run_id": "prosp_2026-11-27_20261127T183234Z",
-      "origem": "2026-11-27",
-      "horizonte": "M3",
-      "previsao": 84.6054,
-      "mudanca": 0.0
-     },
      {
       "run_id": "prosp_2026-11-28_20261128T171520Z",
       "origem": "2026-11-28",
@@ -2485,6 +2478,13 @@
       "horizonte": "M2",
       "previsao": 85.3696,
       "mudanca": 0.0
+     },
+     {
+      "run_id": "prosp_2026-12-20_20261220T145605Z",
+      "origem": "2026-12-20",
+      "horizonte": "M2",
+      "previsao": 85.3696,
+      "mudanca": 0.0
      }
     ]
    },
@@ -2492,15 +2492,8 @@
     "modelo": "B0",
     "entrega": "M2027-02",
     "submercado": "S",
-    "rodadas": 32,
+    "rodadas": 33,
     "sequencia": [
-     {
-      "run_id": "prosp_2026-11-27_20261127T183234Z",
-      "origem": "2026-11-27",
-      "horizonte": "M3",
-      "previsao": 84.6733,
-      "mudanca": 0.0
-     },
      {
       "run_id": "prosp_2026-11-28_20261128T171520Z",
       "origem": "2026-11-28",
@@ -2563,6 +2556,13 @@
       "horizonte": "M2",
       "previsao": 85.3694,
       "mudanca": 0.0
+     },
+     {
+      "run_id": "prosp_2026-12-20_20261220T145605Z",
+      "origem": "2026-12-20",
+      "horizonte": "M2",
+      "previsao": 85.3694,
+      "mudanca": 0.0
      }
     ]
    },
@@ -2570,15 +2570,8 @@
     "modelo": "B0",
     "entrega": "M2027-02",
     "submercado": "SE",
-    "rodadas": 32,
+    "rodadas": 33,
     "sequencia": [
-     {
-      "run_id": "prosp_2026-11-27_20261127T183234Z",
-      "origem": "2026-11-27",
-      "horizonte": "M3",
-      "previsao": 84.7935,
-      "mudanca": 0.0
-     },
      {
       "run_id": "prosp_2026-11-28_20261128T171520Z",
       "origem": "2026-11-28",
@@ -2641,6 +2634,13 @@
       "horizonte": "M2",
       "previsao": 85.3697,
       "mudanca": 0.0
+     },
+     {
+      "run_id": "prosp_2026-12-20_20261220T145605Z",
+      "origem": "2026-12-20",
+      "horizonte": "M2",
+      "previsao": 85.3697,
+      "mudanca": 0.0
      }
     ]
    },
@@ -2648,7 +2648,7 @@
     "modelo": "B0",
     "entrega": "M2027-03",
     "submercado": "N",
-    "rodadas": 6,
+    "rodadas": 7,
     "sequencia": [
      {
       "run_id": "prosp_2026-12-12_20261213T005055Z",
@@ -2688,6 +2688,13 @@
      {
       "run_id": "prosp_2026-12-19_20261219T144555Z",
       "origem": "2026-12-19",
+      "horizonte": "M3",
+      "previsao": 85.3697,
+      "mudanca": 0.0
+     },
+     {
+      "run_id": "prosp_2026-12-20_20261220T145605Z",
+      "origem": "2026-12-20",
       "horizonte": "M3",
       "previsao": 85.3697,
       "mudanca": 0.0
@@ -2698,7 +2705,7 @@
     "modelo": "B0",
     "entrega": "M2027-03",
     "submercado": "NE",
-    "rodadas": 6,
+    "rodadas": 7,
     "sequencia": [
      {
       "run_id": "prosp_2026-12-12_20261213T005055Z",
@@ -2738,6 +2745,13 @@
      {
       "run_id": "prosp_2026-12-19_20261219T144555Z",
       "origem": "2026-12-19",
+      "horizonte": "M3",
+      "previsao": 85.3696,
+      "mudanca": 0.0
+     },
+     {
+      "run_id": "prosp_2026-12-20_20261220T145605Z",
+      "origem": "2026-12-20",
       "horizonte": "M3",
       "previsao": 85.3696,
       "mudanca": 0.0
@@ -2748,7 +2762,7 @@
     "modelo": "B0",
     "entrega": "M2027-03",
     "submercado": "S",
-    "rodadas": 6,
+    "rodadas": 7,
     "sequencia": [
      {
       "run_id": "prosp_2026-12-12_20261213T005055Z",
@@ -2788,6 +2802,13 @@
      {
       "run_id": "prosp_2026-12-19_20261219T144555Z",
       "origem": "2026-12-19",
+      "horizonte": "M3",
+      "previsao": 85.3694,
+      "mudanca": 0.0
+     },
+     {
+      "run_id": "prosp_2026-12-20_20261220T145605Z",
+      "origem": "2026-12-20",
       "horizonte": "M3",
       "previsao": 85.3694,
       "mudanca": 0.0
@@ -2798,7 +2819,7 @@
     "modelo": "B0",
     "entrega": "M2027-03",
     "submercado": "SE",
-    "rodadas": 6,
+    "rodadas": 7,
     "sequencia": [
      {
       "run_id": "prosp_2026-12-12_20261213T005055Z",
@@ -2841,6 +2862,13 @@
       "horizonte": "M3",
       "previsao": 85.3697,
       "mudanca": 0.0
+     },
+     {
+      "run_id": "prosp_2026-12-20_20261220T145605Z",
+      "origem": "2026-12-20",
+      "horizonte": "M3",
+      "previsao": 85.3697,
+      "mudanca": 0.0
      }
     ]
    },
@@ -2848,15 +2876,8 @@
     "modelo": "B0",
     "entrega": "W2026-12-26",
     "submercado": "N",
-    "rodadas": 13,
+    "rodadas": 14,
     "sequencia": [
-     {
-      "run_id": "prosp_2026-12-02_20261202T100008Z",
-      "origem": "2026-12-02",
-      "horizonte": "W4",
-      "previsao": 73.4763,
-      "mudanca": 0.0
-     },
      {
       "run_id": "prosp_2026-12-03_20261203T104549Z",
       "origem": "2026-12-03",
@@ -2919,6 +2940,13 @@
       "horizonte": "W1",
       "previsao": 60.387,
       "mudanca": 0.0
+     },
+     {
+      "run_id": "prosp_2026-12-20_20261220T145605Z",
+      "origem": "2026-12-20",
+      "horizonte": "W1",
+      "previsao": 88.3376,
+      "mudanca": 27.9506
      }
     ]
    },
@@ -2926,15 +2954,8 @@
     "modelo": "B0",
     "entrega": "W2026-12-26",
     "submercado": "NE",
-    "rodadas": 13,
+    "rodadas": 14,
     "sequencia": [
-     {
-      "run_id": "prosp_2026-12-02_20261202T100008Z",
-      "origem": "2026-12-02",
-      "horizonte": "W4",
-      "previsao": 73.4762,
-      "mudanca": 0.0
-     },
      {
       "run_id": "prosp_2026-12-03_20261203T104549Z",
       "origem": "2026-12-03",
@@ -2997,6 +3018,13 @@
       "horizonte": "W1",
       "previsao": 60.3868,
       "mudanca": 0.0
+     },
+     {
+      "run_id": "prosp_2026-12-20_20261220T145605Z",
+      "origem": "2026-12-20",
+      "horizonte": "W1",
+      "previsao": 88.3368,
+      "mudanca": 27.95
      }
     ]
    },
@@ -3004,15 +3032,8 @@
     "modelo": "B0",
     "entrega": "W2026-12-26",
     "submercado": "S",
-    "rodadas": 13,
+    "rodadas": 14,
     "sequencia": [
-     {
-      "run_id": "prosp_2026-12-02_20261202T100008Z",
-      "origem": "2026-12-02",
-      "horizonte": "W4",
-      "previsao": 73.4761,
-      "mudanca": 0.0
-     },
      {
       "run_id": "prosp_2026-12-03_20261203T104549Z",
       "origem": "2026-12-03",
@@ -3075,6 +3096,13 @@
       "horizonte": "W1",
       "previsao": 60.3869,
       "mudanca": 0.0
+     },
+     {
+      "run_id": "prosp_2026-12-20_20261220T145605Z",
+      "origem": "2026-12-20",
+      "horizonte": "W1",
+      "previsao": 88.3364,
+      "mudanca": 27.9495
      }
     ]
    },
@@ -3082,15 +3110,8 @@
     "modelo": "B0",
     "entrega": "W2026-12-26",
     "submercado": "SE",
-    "rodadas": 13,
+    "rodadas": 14,
     "sequencia": [
-     {
-      "run_id": "prosp_2026-12-02_20261202T100008Z",
-      "origem": "2026-12-02",
-      "horizonte": "W4",
-      "previsao": 73.4763,
-      "mudanca": 0.0
-     },
      {
       "run_id": "prosp_2026-12-03_20261203T104549Z",
       "origem": "2026-12-03",
@@ -3153,6 +3174,13 @@
       "horizonte": "W1",
       "previsao": 60.387,
       "mudanca": 0.0
+     },
+     {
+      "run_id": "prosp_2026-12-20_20261220T145605Z",
+      "origem": "2026-12-20",
+      "horizonte": "W1",
+      "previsao": 88.3376,
+      "mudanca": 27.9506
      }
     ]
    },
@@ -3160,7 +3188,7 @@
     "modelo": "B0",
     "entrega": "W2027-01-02",
     "submercado": "N",
-    "rodadas": 7,
+    "rodadas": 8,
     "sequencia": [
      {
       "run_id": "prosp_2026-12-05_20261205T173416Z",
@@ -3210,6 +3238,13 @@
       "horizonte": "W2",
       "previsao": 60.387,
       "mudanca": 0.0
+     },
+     {
+      "run_id": "prosp_2026-12-20_20261220T145605Z",
+      "origem": "2026-12-20",
+      "horizonte": "W2",
+      "previsao": 88.3376,
+      "mudanca": 27.9506
      }
     ]
    },
@@ -3217,7 +3252,7 @@
     "modelo": "B0",
     "entrega": "W2027-01-02",
     "submercado": "NE",
-    "rodadas": 7,
+    "rodadas": 8,
     "sequencia": [
      {
       "run_id": "prosp_2026-12-05_20261205T173416Z",
@@ -3267,6 +3302,13 @@
       "horizonte": "W2",
       "previsao": 60.3868,
       "mudanca": 0.0
+     },
+     {
+      "run_id": "prosp_2026-12-20_20261220T145605Z",
+      "origem": "2026-12-20",
+      "horizonte": "W2",
+      "previsao": 88.3368,
+      "mudanca": 27.95
      }
     ]
    },
@@ -3274,7 +3316,7 @@
     "modelo": "B0",
     "entrega": "W2027-01-02",
     "submercado": "S",
-    "rodadas": 7,
+    "rodadas": 8,
     "sequencia": [
      {
       "run_id": "prosp_2026-12-05_20261205T173416Z",
@@ -3324,6 +3366,13 @@
       "horizonte": "W2",
       "previsao": 60.3869,
       "mudanca": 0.0
+     },
+     {
+      "run_id": "prosp_2026-12-20_20261220T145605Z",
+      "origem": "2026-12-20",
+      "horizonte": "W2",
+      "previsao": 88.3364,
+      "mudanca": 27.9495
      }
     ]
    },
@@ -3331,7 +3380,7 @@
     "modelo": "B0",
     "entrega": "W2027-01-02",
     "submercado": "SE",
-    "rodadas": 7,
+    "rodadas": 8,
     "sequencia": [
      {
       "run_id": "prosp_2026-12-05_20261205T173416Z",
@@ -3381,6 +3430,13 @@
       "horizonte": "W2",
       "previsao": 60.387,
       "mudanca": 0.0
+     },
+     {
+      "run_id": "prosp_2026-12-20_20261220T145605Z",
+      "origem": "2026-12-20",
+      "horizonte": "W2",
+      "previsao": 88.3376,
+      "mudanca": 27.9506
      }
     ]
    },
@@ -3388,7 +3444,7 @@
     "modelo": "B0",
     "entrega": "W2027-01-09",
     "submercado": "N",
-    "rodadas": 6,
+    "rodadas": 7,
     "sequencia": [
      {
       "run_id": "prosp_2026-12-12_20261213T005055Z",
@@ -3431,6 +3487,13 @@
       "horizonte": "W3",
       "previsao": 60.387,
       "mudanca": 0.0
+     },
+     {
+      "run_id": "prosp_2026-12-20_20261220T145605Z",
+      "origem": "2026-12-20",
+      "horizonte": "W3",
+      "previsao": 88.3376,
+      "mudanca": 27.9506
      }
     ]
    },
@@ -3438,7 +3501,7 @@
     "modelo": "B0",
     "entrega": "W2027-01-09",
     "submercado": "NE",
-    "rodadas": 6,
+    "rodadas": 7,
     "sequencia": [
      {
       "run_id": "prosp_2026-12-12_20261213T005055Z",
@@ -3481,6 +3544,13 @@
       "horizonte": "W3",
       "previsao": 60.3868,
       "mudanca": 0.0
+     },
+     {
+      "run_id": "prosp_2026-12-20_20261220T145605Z",
+      "origem": "2026-12-20",
+      "horizonte": "W3",
+      "previsao": 88.3368,
+      "mudanca": 27.95
      }
     ]
    },
@@ -3488,7 +3558,7 @@
     "modelo": "B0",
     "entrega": "W2027-01-09",
     "submercado": "S",
-    "rodadas": 6,
+    "rodadas": 7,
     "sequencia": [
      {
       "run_id": "prosp_2026-12-12_20261213T005055Z",
@@ -3531,6 +3601,13 @@
       "horizonte": "W3",
       "previsao": 60.3869,
       "mudanca": 0.0
+     },
+     {
+      "run_id": "prosp_2026-12-20_20261220T145605Z",
+      "origem": "2026-12-20",
+      "horizonte": "W3",
+      "previsao": 88.3364,
+      "mudanca": 27.9495
      }
     ]
    },
@@ -3538,7 +3615,7 @@
     "modelo": "B0",
     "entrega": "W2027-01-09",
     "submercado": "SE",
-    "rodadas": 6,
+    "rodadas": 7,
     "sequencia": [
      {
       "run_id": "prosp_2026-12-12_20261213T005055Z",
@@ -3581,6 +3658,13 @@
       "horizonte": "W3",
       "previsao": 60.387,
       "mudanca": 0.0
+     },
+     {
+      "run_id": "prosp_2026-12-20_20261220T145605Z",
+      "origem": "2026-12-20",
+      "horizonte": "W3",
+      "previsao": 88.3376,
+      "mudanca": 27.9506
      }
     ]
    },
@@ -3588,7 +3672,7 @@
     "modelo": "B0",
     "entrega": "W2027-01-16",
     "submercado": "N",
-    "rodadas": 1,
+    "rodadas": 2,
     "sequencia": [
      {
       "run_id": "prosp_2026-12-19_20261219T144555Z",
@@ -3596,6 +3680,13 @@
       "horizonte": "W4",
       "previsao": 60.387,
       "mudanca": null
+     },
+     {
+      "run_id": "prosp_2026-12-20_20261220T145605Z",
+      "origem": "2026-12-20",
+      "horizonte": "W4",
+      "previsao": 88.3376,
+      "mudanca": 27.9506
      }
     ]
    },
@@ -3603,7 +3694,7 @@
     "modelo": "B0",
     "entrega": "W2027-01-16",
     "submercado": "NE",
-    "rodadas": 1,
+    "rodadas": 2,
     "sequencia": [
      {
       "run_id": "prosp_2026-12-19_20261219T144555Z",
@@ -3611,6 +3702,13 @@
       "horizonte": "W4",
       "previsao": 60.3868,
       "mudanca": null
+     },
+     {
+      "run_id": "prosp_2026-12-20_20261220T145605Z",
+      "origem": "2026-12-20",
+      "horizonte": "W4",
+      "previsao": 88.3368,
+      "mudanca": 27.95
      }
     ]
    },
@@ -3618,7 +3716,7 @@
     "modelo": "B0",
     "entrega": "W2027-01-16",
     "submercado": "S",
-    "rodadas": 1,
+    "rodadas": 2,
     "sequencia": [
      {
       "run_id": "prosp_2026-12-19_20261219T144555Z",
@@ -3626,6 +3724,13 @@
       "horizonte": "W4",
       "previsao": 60.3869,
       "mudanca": null
+     },
+     {
+      "run_id": "prosp_2026-12-20_20261220T145605Z",
+      "origem": "2026-12-20",
+      "horizonte": "W4",
+      "previsao": 88.3364,
+      "mudanca": 27.9495
      }
     ]
    },
@@ -3633,7 +3738,7 @@
     "modelo": "B0",
     "entrega": "W2027-01-16",
     "submercado": "SE",
-    "rodadas": 1,
+    "rodadas": 2,
     "sequencia": [
      {
       "run_id": "prosp_2026-12-19_20261219T144555Z",
@@ -3641,12 +3746,19 @@
       "horizonte": "W4",
       "previsao": 60.387,
       "mudanca": null
+     },
+     {
+      "run_id": "prosp_2026-12-20_20261220T145605Z",
+      "origem": "2026-12-20",
+      "horizonte": "W4",
+      "previsao": 88.3376,
+      "mudanca": 27.9506
      }
     ]
    }
   ],
   "reexecucao": {
-   "conferidas": 1336,
+   "conferidas": 1364,
    "divergentes": [],
    "tolerancia": "0.005 R$/MWh"
   },
@@ -3926,14 +4038,14 @@
   "horarios": "Gatilhos do cron do GitHub às 05h47, 06h17, 06h43, 07h13, 07h37 de Brasília, que o GitHub pode atrasar em horas, e, quando configurado, um agendador externo que dispara o mesmo workflow no horário (docs/observatorios/energia/previsao-disparo-externo.md). O primeiro que rodar confere o dado, tenta coletar o que falta antes do corte, espera as 07h00 e emite com o dado como estava no corte; os seguintes ficam na fila do mesmo grupo de concorrência, partem do main atual (não do commit em que o gatilho foi criado), conferem de novo logo antes de emitir e saem ao ver a rodada registrada. O arquivo de emissões é commitado em seguida (prazo 08h00). Pré-carga: coleta noturna (atualizar-energia.yml). O gatilho de cada rodada fica no arquivo; a comprovação segue o critério publicado.",
   "fuso": "America/Sao_Paulo; o cron do GitHub é em UTC e supõe UTC−3 (sem horário de verão desde 2019). Se o horário de verão voltar, o cron precisa mudar; a emissão calcula o corte pelo fuso e marca o atraso de qualquer forma.",
   "inicio_operacao_agendada": "2026-10-02",
-  "verificado_em": "2026-12-19T14:46:41Z",
-  "dias_vencidos_ate": "2026-12-19",
-  "execucoes_agendadas": 71,
+  "verificado_em": "2026-12-20T14:57:17Z",
+  "dias_vencidos_ate": "2026-12-20",
+  "execucoes_agendadas": 72,
   "no_prazo": 2,
   "agendadas_por_gatilho": {
-   "cron do GitHub": 71
+   "cron do GitHub": 72
   },
-  "atrasadas": 57,
+  "atrasadas": 58,
   "falhas": 12,
   "dias_sem_rodada": [
    "2026-10-02",
@@ -3960,8 +4072,8 @@
   "dias_sem_rodada_total": 20,
   "janela_comprovacao": {
    "dias": 30,
-   "inicio": "2026-11-20",
-   "fim": "2026-12-19",
+   "inicio": "2026-11-21",
+   "fim": "2026-12-20",
    "no_prazo": 2,
    "dias_sem_rodada": 3
   },
@@ -3976,24 +4088,24 @@
     "correcao": "https://github.com/genarolins1975/scrutiniums/pull/282"
    }
   ],
-  "leitura": "71 execuções agendadas registradas desde 02/10/2026, 2 no prazo, 20 dias sem rodada; ainda não há sete rodadas no prazo sem dia faltante nos últimos 30 dias; a rotina não é declarada comprovada.",
+  "leitura": "72 execuções agendadas registradas desde 02/10/2026, 2 no prazo, 20 dias sem rodada; ainda não há sete rodadas no prazo sem dia faltante nos últimos 30 dias; a rotina não é declarada comprovada.",
   "criterio_comprovacao": "Pelo menos sete rodadas agendadas no prazo e nenhum dia faltante nos últimos 30 dias vencidos (ou desde o início da operação agendada, se for mais recente). Dia faltante é dia de Brasília cujo prazo das 08h00 já passou sem rodada agendada registrada; os dias faltantes anteriores à janela continuam contados no total."
  },
  "previsao_atual": {
   "disponivel": true,
   "rotulo": "B0: referência experimental de persistência, não é previsão aprovada",
-  "run_id": "prosp_2026-12-19_20261219T144555Z",
-  "origem": "2026-12-19",
-  "cutoff": "2026-12-19T10:00:00Z",
-  "prazo": "2026-12-19T11:00:00Z",
-  "emitido_em": "2026-12-19T14:45:55Z",
-  "atraso_min": 225.9,
+  "run_id": "prosp_2026-12-20_20261220T145605Z",
+  "origem": "2026-12-20",
+  "cutoff": "2026-12-20T10:00:00Z",
+  "prazo": "2026-12-20T11:00:00Z",
+  "emitido_em": "2026-12-20T14:56:05Z",
+  "atraso_min": 236.1,
   "modo": "agendada",
   "alertas": [
    "ATRASADO_APOS_08H",
    "LIMITE_PROVISORIO"
   ],
-  "versao_codigo": "44a4c34102d7",
+  "versao_codigo": "fa36d6cbd8bd",
   "celulas": [
    {
     "horizonte": "W1",
@@ -4003,12 +4115,12 @@
      "id": "W2026-12-26",
      "inicio": "2026-12-26T03:00:00Z"
     },
-    "previsao": 60.387,
+    "previsao": 88.3376,
     "status": "DISPONIVEL",
     "motivo": null,
     "quantis": {
      "p10": 57.31,
-     "p90": 131.5088,
+     "p90": 159.4594,
      "rotulo_faixa": "faixa de 80%"
     },
     "calibracao": "CALIBRADO",
@@ -4020,11 +4132,11 @@
     "ajustada_ao_limite": false,
     "fracao_conhecida": 0.0,
     "periodo_usado": {
-     "inicio": "2026-12-05",
-     "fim": "2026-12-12",
-     "capturado_em": "2026-12-12T03:19:59Z"
+     "inicio": "2026-12-12",
+     "fim": "2026-12-19",
+     "capturado_em": "2026-12-18T02:43:13Z"
     },
-    "forecast_id": "prosp_2026-12-19_20261219T144555Z:W1:SE:B0",
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:W1:SE:B0",
     "evidencia": "b0_semanal_SE"
    },
    {
@@ -4035,12 +4147,12 @@
      "id": "W2026-12-26",
      "inicio": "2026-12-26T03:00:00Z"
     },
-    "previsao": 60.3869,
+    "previsao": 88.3364,
     "status": "DISPONIVEL",
     "motivo": null,
     "quantis": {
      "p10": 57.31,
-     "p90": 151.5054,
+     "p90": 179.4549,
      "rotulo_faixa": "faixa de 80%"
     },
     "calibracao": "CALIBRADO",
@@ -4052,11 +4164,11 @@
     "ajustada_ao_limite": false,
     "fracao_conhecida": 0.0,
     "periodo_usado": {
-     "inicio": "2026-12-05",
-     "fim": "2026-12-12",
-     "capturado_em": "2026-12-12T03:19:59Z"
+     "inicio": "2026-12-12",
+     "fim": "2026-12-19",
+     "capturado_em": "2026-12-18T02:43:13Z"
     },
-    "forecast_id": "prosp_2026-12-19_20261219T144555Z:W1:S:B0",
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:W1:S:B0",
     "evidencia": "b0_semanal_S"
    },
    {
@@ -4067,12 +4179,12 @@
      "id": "W2026-12-26",
      "inicio": "2026-12-26T03:00:00Z"
     },
-    "previsao": 60.3868,
+    "previsao": 88.3368,
     "status": "DISPONIVEL",
     "motivo": null,
     "quantis": {
      "p10": 57.31,
-     "p90": 136.9411,
+     "p90": 164.8911,
      "rotulo_faixa": "faixa de 80%"
     },
     "calibracao": "CALIBRADO",
@@ -4084,11 +4196,11 @@
     "ajustada_ao_limite": false,
     "fracao_conhecida": 0.0,
     "periodo_usado": {
-     "inicio": "2026-12-05",
-     "fim": "2026-12-12",
-     "capturado_em": "2026-12-12T03:19:59Z"
+     "inicio": "2026-12-12",
+     "fim": "2026-12-19",
+     "capturado_em": "2026-12-18T02:43:13Z"
     },
-    "forecast_id": "prosp_2026-12-19_20261219T144555Z:W1:NE:B0",
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:W1:NE:B0",
     "evidencia": "b0_semanal_NE"
    },
    {
@@ -4099,12 +4211,12 @@
      "id": "W2026-12-26",
      "inicio": "2026-12-26T03:00:00Z"
     },
-    "previsao": 60.387,
+    "previsao": 88.3376,
     "status": "DISPONIVEL",
     "motivo": null,
     "quantis": {
      "p10": 57.31,
-     "p90": 138.4523,
+     "p90": 166.4028,
      "rotulo_faixa": "faixa de 80%"
     },
     "calibracao": "CALIBRADO",
@@ -4116,11 +4228,11 @@
     "ajustada_ao_limite": false,
     "fracao_conhecida": 0.0,
     "periodo_usado": {
-     "inicio": "2026-12-05",
-     "fim": "2026-12-12",
-     "capturado_em": "2026-12-12T03:19:59Z"
+     "inicio": "2026-12-12",
+     "fim": "2026-12-19",
+     "capturado_em": "2026-12-18T02:43:13Z"
     },
-    "forecast_id": "prosp_2026-12-19_20261219T144555Z:W1:N:B0",
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:W1:N:B0",
     "evidencia": "b0_semanal_N"
    },
    {
@@ -4131,12 +4243,12 @@
      "id": "W2027-01-02",
      "inicio": "2027-01-02T03:00:00Z"
     },
-    "previsao": 60.387,
+    "previsao": 88.3376,
     "status": "DISPONIVEL",
     "motivo": null,
     "quantis": {
      "p10": 57.31,
-     "p90": 144.684,
+     "p90": 172.6346,
      "rotulo_faixa": "faixa de 80%"
     },
     "calibracao": "CALIBRADO",
@@ -4148,11 +4260,11 @@
     "ajustada_ao_limite": false,
     "fracao_conhecida": 0.0,
     "periodo_usado": {
-     "inicio": "2026-12-05",
-     "fim": "2026-12-12",
-     "capturado_em": "2026-12-12T03:19:59Z"
+     "inicio": "2026-12-12",
+     "fim": "2026-12-19",
+     "capturado_em": "2026-12-18T02:43:13Z"
     },
-    "forecast_id": "prosp_2026-12-19_20261219T144555Z:W2:SE:B0",
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:W2:SE:B0",
     "evidencia": "b0_semanal_SE"
    },
    {
@@ -4163,12 +4275,12 @@
      "id": "W2027-01-02",
      "inicio": "2027-01-02T03:00:00Z"
     },
-    "previsao": 60.3869,
+    "previsao": 88.3364,
     "status": "DISPONIVEL",
     "motivo": null,
     "quantis": {
      "p10": 57.31,
-     "p90": 157.6811,
+     "p90": 185.6306,
      "rotulo_faixa": "faixa de 80%"
     },
     "calibracao": "CALIBRADO",
@@ -4180,11 +4292,11 @@
     "ajustada_ao_limite": false,
     "fracao_conhecida": 0.0,
     "periodo_usado": {
-     "inicio": "2026-12-05",
-     "fim": "2026-12-12",
-     "capturado_em": "2026-12-12T03:19:59Z"
+     "inicio": "2026-12-12",
+     "fim": "2026-12-19",
+     "capturado_em": "2026-12-18T02:43:13Z"
     },
-    "forecast_id": "prosp_2026-12-19_20261219T144555Z:W2:S:B0",
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:W2:S:B0",
     "evidencia": "b0_semanal_S"
    },
    {
@@ -4195,12 +4307,12 @@
      "id": "W2027-01-02",
      "inicio": "2027-01-02T03:00:00Z"
     },
-    "previsao": 60.3868,
+    "previsao": 88.3368,
     "status": "DISPONIVEL",
     "motivo": null,
     "quantis": {
      "p10": 57.31,
-     "p90": 155.8516,
+     "p90": 183.8016,
      "rotulo_faixa": "faixa de 80%"
     },
     "calibracao": "CALIBRADO",
@@ -4212,11 +4324,11 @@
     "ajustada_ao_limite": false,
     "fracao_conhecida": 0.0,
     "periodo_usado": {
-     "inicio": "2026-12-05",
-     "fim": "2026-12-12",
-     "capturado_em": "2026-12-12T03:19:59Z"
+     "inicio": "2026-12-12",
+     "fim": "2026-12-19",
+     "capturado_em": "2026-12-18T02:43:13Z"
     },
-    "forecast_id": "prosp_2026-12-19_20261219T144555Z:W2:NE:B0",
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:W2:NE:B0",
     "evidencia": "b0_semanal_NE"
    },
    {
@@ -4227,12 +4339,12 @@
      "id": "W2027-01-02",
      "inicio": "2027-01-02T03:00:00Z"
     },
-    "previsao": 60.387,
+    "previsao": 88.3376,
     "status": "DISPONIVEL",
     "motivo": null,
     "quantis": {
      "p10": 57.31,
-     "p90": 155.8888,
+     "p90": 183.8393,
      "rotulo_faixa": "faixa de 80%"
     },
     "calibracao": "CALIBRADO",
@@ -4244,11 +4356,11 @@
     "ajustada_ao_limite": false,
     "fracao_conhecida": 0.0,
     "periodo_usado": {
-     "inicio": "2026-12-05",
-     "fim": "2026-12-12",
-     "capturado_em": "2026-12-12T03:19:59Z"
+     "inicio": "2026-12-12",
+     "fim": "2026-12-19",
+     "capturado_em": "2026-12-18T02:43:13Z"
     },
-    "forecast_id": "prosp_2026-12-19_20261219T144555Z:W2:N:B0",
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:W2:N:B0",
     "evidencia": "b0_semanal_N"
    },
    {
@@ -4259,12 +4371,12 @@
      "id": "W2027-01-09",
      "inicio": "2027-01-09T03:00:00Z"
     },
-    "previsao": 60.387,
+    "previsao": 88.3376,
     "status": "DISPONIVEL",
     "motivo": null,
     "quantis": {
      "p10": 57.31,
-     "p90": 132.3637,
+     "p90": 160.3143,
      "rotulo_faixa": "faixa de 80%"
     },
     "calibracao": "CALIBRADO",
@@ -4276,11 +4388,11 @@
     "ajustada_ao_limite": false,
     "fracao_conhecida": 0.0,
     "periodo_usado": {
-     "inicio": "2026-12-05",
-     "fim": "2026-12-12",
-     "capturado_em": "2026-12-12T03:19:59Z"
+     "inicio": "2026-12-12",
+     "fim": "2026-12-19",
+     "capturado_em": "2026-12-18T02:43:13Z"
     },
-    "forecast_id": "prosp_2026-12-19_20261219T144555Z:W3:SE:B0",
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:W3:SE:B0",
     "evidencia": "b0_semanal_SE"
    },
    {
@@ -4291,12 +4403,12 @@
      "id": "W2027-01-09",
      "inicio": "2027-01-09T03:00:00Z"
     },
-    "previsao": 60.3869,
+    "previsao": 88.3364,
     "status": "DISPONIVEL",
     "motivo": null,
     "quantis": {
      "p10": 57.31,
-     "p90": 139.6906,
+     "p90": 167.6401,
      "rotulo_faixa": "faixa de 80%"
     },
     "calibracao": "CALIBRADO",
@@ -4308,11 +4420,11 @@
     "ajustada_ao_limite": false,
     "fracao_conhecida": 0.0,
     "periodo_usado": {
-     "inicio": "2026-12-05",
-     "fim": "2026-12-12",
-     "capturado_em": "2026-12-12T03:19:59Z"
+     "inicio": "2026-12-12",
+     "fim": "2026-12-19",
+     "capturado_em": "2026-12-18T02:43:13Z"
     },
-    "forecast_id": "prosp_2026-12-19_20261219T144555Z:W3:S:B0",
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:W3:S:B0",
     "evidencia": "b0_semanal_S"
    },
    {
@@ -4323,12 +4435,12 @@
      "id": "W2027-01-09",
      "inicio": "2027-01-09T03:00:00Z"
     },
-    "previsao": 60.3868,
+    "previsao": 88.3368,
     "status": "DISPONIVEL",
     "motivo": null,
     "quantis": {
      "p10": 57.31,
-     "p90": 162.9624,
+     "p90": 190.9124,
      "rotulo_faixa": "faixa de 80%"
     },
     "calibracao": "CALIBRADO",
@@ -4340,11 +4452,11 @@
     "ajustada_ao_limite": false,
     "fracao_conhecida": 0.0,
     "periodo_usado": {
-     "inicio": "2026-12-05",
-     "fim": "2026-12-12",
-     "capturado_em": "2026-12-12T03:19:59Z"
+     "inicio": "2026-12-12",
+     "fim": "2026-12-19",
+     "capturado_em": "2026-12-18T02:43:13Z"
     },
-    "forecast_id": "prosp_2026-12-19_20261219T144555Z:W3:NE:B0",
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:W3:NE:B0",
     "evidencia": "b0_semanal_NE"
    },
    {
@@ -4355,12 +4467,12 @@
      "id": "W2027-01-09",
      "inicio": "2027-01-09T03:00:00Z"
     },
-    "previsao": 60.387,
+    "previsao": 88.3376,
     "status": "DISPONIVEL",
     "motivo": null,
     "quantis": {
      "p10": 57.31,
-     "p90": 164.1209,
+     "p90": 192.0714,
      "rotulo_faixa": "faixa de 80%"
     },
     "calibracao": "CALIBRADO",
@@ -4372,11 +4484,11 @@
     "ajustada_ao_limite": false,
     "fracao_conhecida": 0.0,
     "periodo_usado": {
-     "inicio": "2026-12-05",
-     "fim": "2026-12-12",
-     "capturado_em": "2026-12-12T03:19:59Z"
+     "inicio": "2026-12-12",
+     "fim": "2026-12-19",
+     "capturado_em": "2026-12-18T02:43:13Z"
     },
-    "forecast_id": "prosp_2026-12-19_20261219T144555Z:W3:N:B0",
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:W3:N:B0",
     "evidencia": "b0_semanal_N"
    },
    {
@@ -4387,12 +4499,12 @@
      "id": "W2027-01-16",
      "inicio": "2027-01-16T03:00:00Z"
     },
-    "previsao": 60.387,
+    "previsao": 88.3376,
     "status": "DISPONIVEL",
     "motivo": null,
     "quantis": {
      "p10": 57.31,
-     "p90": 122.8375,
+     "p90": 150.7881,
      "rotulo_faixa": "faixa de 80%"
     },
     "calibracao": "CALIBRADO",
@@ -4404,11 +4516,11 @@
     "ajustada_ao_limite": false,
     "fracao_conhecida": 0.0,
     "periodo_usado": {
-     "inicio": "2026-12-05",
-     "fim": "2026-12-12",
-     "capturado_em": "2026-12-12T03:19:59Z"
+     "inicio": "2026-12-12",
+     "fim": "2026-12-19",
+     "capturado_em": "2026-12-18T02:43:13Z"
     },
-    "forecast_id": "prosp_2026-12-19_20261219T144555Z:W4:SE:B0",
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:W4:SE:B0",
     "evidencia": "b0_semanal_SE"
    },
    {
@@ -4419,12 +4531,12 @@
      "id": "W2027-01-16",
      "inicio": "2027-01-16T03:00:00Z"
     },
-    "previsao": 60.3869,
+    "previsao": 88.3364,
     "status": "DISPONIVEL",
     "motivo": null,
     "quantis": {
      "p10": 57.31,
-     "p90": 148.1412,
+     "p90": 176.0908,
      "rotulo_faixa": "faixa de 80%"
     },
     "calibracao": "CALIBRADO",
@@ -4436,11 +4548,11 @@
     "ajustada_ao_limite": false,
     "fracao_conhecida": 0.0,
     "periodo_usado": {
-     "inicio": "2026-12-05",
-     "fim": "2026-12-12",
-     "capturado_em": "2026-12-12T03:19:59Z"
+     "inicio": "2026-12-12",
+     "fim": "2026-12-19",
+     "capturado_em": "2026-12-18T02:43:13Z"
     },
-    "forecast_id": "prosp_2026-12-19_20261219T144555Z:W4:S:B0",
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:W4:S:B0",
     "evidencia": "b0_semanal_S"
    },
    {
@@ -4451,12 +4563,12 @@
      "id": "W2027-01-16",
      "inicio": "2027-01-16T03:00:00Z"
     },
-    "previsao": 60.3868,
+    "previsao": 88.3368,
     "status": "DISPONIVEL",
     "motivo": null,
     "quantis": {
      "p10": 57.31,
-     "p90": 135.5883,
+     "p90": 163.5383,
      "rotulo_faixa": "faixa de 80%"
     },
     "calibracao": "CALIBRADO",
@@ -4468,11 +4580,11 @@
     "ajustada_ao_limite": false,
     "fracao_conhecida": 0.0,
     "periodo_usado": {
-     "inicio": "2026-12-05",
-     "fim": "2026-12-12",
-     "capturado_em": "2026-12-12T03:19:59Z"
+     "inicio": "2026-12-12",
+     "fim": "2026-12-19",
+     "capturado_em": "2026-12-18T02:43:13Z"
     },
-    "forecast_id": "prosp_2026-12-19_20261219T144555Z:W4:NE:B0",
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:W4:NE:B0",
     "evidencia": "b0_semanal_NE"
    },
    {
@@ -4483,12 +4595,12 @@
      "id": "W2027-01-16",
      "inicio": "2027-01-16T03:00:00Z"
     },
-    "previsao": 60.387,
+    "previsao": 88.3376,
     "status": "DISPONIVEL",
     "motivo": null,
     "quantis": {
      "p10": 57.31,
-     "p90": 132.2596,
+     "p90": 160.2102,
      "rotulo_faixa": "faixa de 80%"
     },
     "calibracao": "CALIBRADO",
@@ -4500,11 +4612,11 @@
     "ajustada_ao_limite": false,
     "fracao_conhecida": 0.0,
     "periodo_usado": {
-     "inicio": "2026-12-05",
-     "fim": "2026-12-12",
-     "capturado_em": "2026-12-12T03:19:59Z"
+     "inicio": "2026-12-12",
+     "fim": "2026-12-19",
+     "capturado_em": "2026-12-18T02:43:13Z"
     },
-    "forecast_id": "prosp_2026-12-19_20261219T144555Z:W4:N:B0",
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:W4:N:B0",
     "evidencia": "b0_semanal_N"
    },
    {
@@ -4532,7 +4644,7 @@
      "fim": "2026-12-01",
      "capturado_em": "2026-12-12T03:19:59Z"
     },
-    "forecast_id": "prosp_2026-12-19_20261219T144555Z:M1:SE:B0",
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:M1:SE:B0",
     "evidencia": "b0_mensal_SE"
    },
    {
@@ -4560,7 +4672,7 @@
      "fim": "2026-12-01",
      "capturado_em": "2026-12-12T03:19:59Z"
     },
-    "forecast_id": "prosp_2026-12-19_20261219T144555Z:M1:S:B0",
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:M1:S:B0",
     "evidencia": "b0_mensal_S"
    },
    {
@@ -4588,7 +4700,7 @@
      "fim": "2026-12-01",
      "capturado_em": "2026-12-12T03:19:59Z"
     },
-    "forecast_id": "prosp_2026-12-19_20261219T144555Z:M1:NE:B0",
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:M1:NE:B0",
     "evidencia": "b0_mensal_NE"
    },
    {
@@ -4616,7 +4728,7 @@
      "fim": "2026-12-01",
      "capturado_em": "2026-12-12T03:19:59Z"
     },
-    "forecast_id": "prosp_2026-12-19_20261219T144555Z:M1:N:B0",
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:M1:N:B0",
     "evidencia": "b0_mensal_N"
    },
    {
@@ -4644,7 +4756,7 @@
      "fim": "2026-12-01",
      "capturado_em": "2026-12-12T03:19:59Z"
     },
-    "forecast_id": "prosp_2026-12-19_20261219T144555Z:M2:SE:B0",
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:M2:SE:B0",
     "evidencia": "b0_mensal_SE"
    },
    {
@@ -4672,7 +4784,7 @@
      "fim": "2026-12-01",
      "capturado_em": "2026-12-12T03:19:59Z"
     },
-    "forecast_id": "prosp_2026-12-19_20261219T144555Z:M2:S:B0",
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:M2:S:B0",
     "evidencia": "b0_mensal_S"
    },
    {
@@ -4700,7 +4812,7 @@
      "fim": "2026-12-01",
      "capturado_em": "2026-12-12T03:19:59Z"
     },
-    "forecast_id": "prosp_2026-12-19_20261219T144555Z:M2:NE:B0",
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:M2:NE:B0",
     "evidencia": "b0_mensal_NE"
    },
    {
@@ -4728,7 +4840,7 @@
      "fim": "2026-12-01",
      "capturado_em": "2026-12-12T03:19:59Z"
     },
-    "forecast_id": "prosp_2026-12-19_20261219T144555Z:M2:N:B0",
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:M2:N:B0",
     "evidencia": "b0_mensal_N"
    },
    {
@@ -4756,7 +4868,7 @@
      "fim": "2026-12-01",
      "capturado_em": "2026-12-12T03:19:59Z"
     },
-    "forecast_id": "prosp_2026-12-19_20261219T144555Z:M3:SE:B0",
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:M3:SE:B0",
     "evidencia": "b0_mensal_SE"
    },
    {
@@ -4784,7 +4896,7 @@
      "fim": "2026-12-01",
      "capturado_em": "2026-12-12T03:19:59Z"
     },
-    "forecast_id": "prosp_2026-12-19_20261219T144555Z:M3:S:B0",
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:M3:S:B0",
     "evidencia": "b0_mensal_S"
    },
    {
@@ -4812,7 +4924,7 @@
      "fim": "2026-12-01",
      "capturado_em": "2026-12-12T03:19:59Z"
     },
-    "forecast_id": "prosp_2026-12-19_20261219T144555Z:M3:NE:B0",
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:M3:NE:B0",
     "evidencia": "b0_mensal_NE"
    },
    {
@@ -4840,7 +4952,7 @@
      "fim": "2026-12-01",
      "capturado_em": "2026-12-12T03:19:59Z"
     },
-    "forecast_id": "prosp_2026-12-19_20261219T144555Z:M3:N:B0",
+    "forecast_id": "prosp_2026-12-20_20261220T145605Z:M3:N:B0",
     "evidencia": "b0_mensal_N"
    }
   ],
@@ -4850,329 +4962,329 @@
    "motivo": "C2-P e C2-H não são emitidos: a governança retém número de rodada interna dos candidatos até a liberação formal registrada no registro de modelos. O período prospectivo deles ainda não começou."
   },
   "ja_publicado_no_corte": {
-   "cutoff": "2026-12-19T10:00:00Z",
-   "origem": "2026-12-19",
+   "cutoff": "2026-12-20T10:00:00Z",
+   "origem": "2026-12-20",
    "natureza": "OBSERVADO",
    "nota": "PLD publicado pela CCEE e capturado pelo observatório até o corte. É dado, não previsão, e não entra em nenhuma entrega prevista (todas começam depois do dia de origem).",
    "submercados": {
     "SE": {
      "horas": 17,
-     "primeira": "2026-12-19T07:00",
-     "ultima": "2026-12-19T23:00",
+     "primeira": "2026-12-20T07:00",
+     "ultima": "2026-12-20T23:00",
      "media": 57.31,
      "minimo": 57.31,
      "maximo": 57.31,
      "valores": [
       [
-       "2026-12-19T07:00",
+       "2026-12-20T07:00",
        57.31
       ],
       [
-       "2026-12-19T08:00",
+       "2026-12-20T08:00",
        57.31
       ],
       [
-       "2026-12-19T09:00",
+       "2026-12-20T09:00",
        57.31
       ],
       [
-       "2026-12-19T10:00",
+       "2026-12-20T10:00",
        57.31
       ],
       [
-       "2026-12-19T11:00",
+       "2026-12-20T11:00",
        57.31
       ],
       [
-       "2026-12-19T12:00",
+       "2026-12-20T12:00",
        57.31
       ],
       [
-       "2026-12-19T13:00",
+       "2026-12-20T13:00",
        57.31
       ],
       [
-       "2026-12-19T14:00",
+       "2026-12-20T14:00",
        57.31
       ],
       [
-       "2026-12-19T15:00",
+       "2026-12-20T15:00",
        57.31
       ],
       [
-       "2026-12-19T16:00",
+       "2026-12-20T16:00",
        57.31
       ],
       [
-       "2026-12-19T17:00",
+       "2026-12-20T17:00",
        57.31
       ],
       [
-       "2026-12-19T18:00",
+       "2026-12-20T18:00",
        57.31
       ],
       [
-       "2026-12-19T19:00",
+       "2026-12-20T19:00",
        57.31
       ],
       [
-       "2026-12-19T20:00",
+       "2026-12-20T20:00",
        57.31
       ],
       [
-       "2026-12-19T21:00",
+       "2026-12-20T21:00",
        57.31
       ],
       [
-       "2026-12-19T22:00",
+       "2026-12-20T22:00",
        57.31
       ],
       [
-       "2026-12-19T23:00",
+       "2026-12-20T23:00",
        57.31
       ]
      ],
-     "capturado_em": "2026-12-19T02:36:47Z",
+     "capturado_em": "2026-12-20T02:20:20Z",
      "evidencia": "pld_no_corte_SE"
     },
     "S": {
      "horas": 17,
-     "primeira": "2026-12-19T07:00",
-     "ultima": "2026-12-19T23:00",
+     "primeira": "2026-12-20T07:00",
+     "ultima": "2026-12-20T23:00",
      "media": 57.31,
      "minimo": 57.31,
      "maximo": 57.31,
      "valores": [
       [
-       "2026-12-19T07:00",
+       "2026-12-20T07:00",
        57.31
       ],
       [
-       "2026-12-19T08:00",
+       "2026-12-20T08:00",
        57.31
       ],
       [
-       "2026-12-19T09:00",
+       "2026-12-20T09:00",
        57.31
       ],
       [
-       "2026-12-19T10:00",
+       "2026-12-20T10:00",
        57.31
       ],
       [
-       "2026-12-19T11:00",
+       "2026-12-20T11:00",
        57.31
       ],
       [
-       "2026-12-19T12:00",
+       "2026-12-20T12:00",
        57.31
       ],
       [
-       "2026-12-19T13:00",
+       "2026-12-20T13:00",
        57.31
       ],
       [
-       "2026-12-19T14:00",
+       "2026-12-20T14:00",
        57.31
       ],
       [
-       "2026-12-19T15:00",
+       "2026-12-20T15:00",
        57.31
       ],
       [
-       "2026-12-19T16:00",
+       "2026-12-20T16:00",
        57.31
       ],
       [
-       "2026-12-19T17:00",
+       "2026-12-20T17:00",
        57.31
       ],
       [
-       "2026-12-19T18:00",
+       "2026-12-20T18:00",
        57.31
       ],
       [
-       "2026-12-19T19:00",
+       "2026-12-20T19:00",
        57.31
       ],
       [
-       "2026-12-19T20:00",
+       "2026-12-20T20:00",
        57.31
       ],
       [
-       "2026-12-19T21:00",
+       "2026-12-20T21:00",
        57.31
       ],
       [
-       "2026-12-19T22:00",
+       "2026-12-20T22:00",
        57.31
       ],
       [
-       "2026-12-19T23:00",
+       "2026-12-20T23:00",
        57.31
       ]
      ],
-     "capturado_em": "2026-12-19T02:36:47Z",
+     "capturado_em": "2026-12-20T02:20:20Z",
      "evidencia": "pld_no_corte_S"
     },
     "NE": {
      "horas": 17,
-     "primeira": "2026-12-19T07:00",
-     "ultima": "2026-12-19T23:00",
+     "primeira": "2026-12-20T07:00",
+     "ultima": "2026-12-20T23:00",
      "media": 57.31,
      "minimo": 57.31,
      "maximo": 57.31,
      "valores": [
       [
-       "2026-12-19T07:00",
+       "2026-12-20T07:00",
        57.31
       ],
       [
-       "2026-12-19T08:00",
+       "2026-12-20T08:00",
        57.31
       ],
       [
-       "2026-12-19T09:00",
+       "2026-12-20T09:00",
        57.31
       ],
       [
-       "2026-12-19T10:00",
+       "2026-12-20T10:00",
        57.31
       ],
       [
-       "2026-12-19T11:00",
+       "2026-12-20T11:00",
        57.31
       ],
       [
-       "2026-12-19T12:00",
+       "2026-12-20T12:00",
        57.31
       ],
       [
-       "2026-12-19T13:00",
+       "2026-12-20T13:00",
        57.31
       ],
       [
-       "2026-12-19T14:00",
+       "2026-12-20T14:00",
        57.31
       ],
       [
-       "2026-12-19T15:00",
+       "2026-12-20T15:00",
        57.31
       ],
       [
-       "2026-12-19T16:00",
+       "2026-12-20T16:00",
        57.31
       ],
       [
-       "2026-12-19T17:00",
+       "2026-12-20T17:00",
        57.31
       ],
       [
-       "2026-12-19T18:00",
+       "2026-12-20T18:00",
        57.31
       ],
       [
-       "2026-12-19T19:00",
+       "2026-12-20T19:00",
        57.31
       ],
       [
-       "2026-12-19T20:00",
+       "2026-12-20T20:00",
        57.31
       ],
       [
-       "2026-12-19T21:00",
+       "2026-12-20T21:00",
        57.31
       ],
       [
-       "2026-12-19T22:00",
+       "2026-12-20T22:00",
        57.31
       ],
       [
-       "2026-12-19T23:00",
+       "2026-12-20T23:00",
        57.31
       ]
      ],
-     "capturado_em": "2026-12-19T02:36:47Z",
+     "capturado_em": "2026-12-20T02:20:20Z",
      "evidencia": "pld_no_corte_NE"
     },
     "N": {
      "horas": 17,
-     "primeira": "2026-12-19T07:00",
-     "ultima": "2026-12-19T23:00",
+     "primeira": "2026-12-20T07:00",
+     "ultima": "2026-12-20T23:00",
      "media": 57.31,
      "minimo": 57.31,
      "maximo": 57.31,
      "valores": [
       [
-       "2026-12-19T07:00",
+       "2026-12-20T07:00",
        57.31
       ],
       [
-       "2026-12-19T08:00",
+       "2026-12-20T08:00",
        57.31
       ],
       [
-       "2026-12-19T09:00",
+       "2026-12-20T09:00",
        57.31
       ],
       [
-       "2026-12-19T10:00",
+       "2026-12-20T10:00",
        57.31
       ],
       [
-       "2026-12-19T11:00",
+       "2026-12-20T11:00",
        57.31
       ],
       [
-       "2026-12-19T12:00",
+       "2026-12-20T12:00",
        57.31
       ],
       [
-       "2026-12-19T13:00",
+       "2026-12-20T13:00",
        57.31
       ],
       [
-       "2026-12-19T14:00",
+       "2026-12-20T14:00",
        57.31
       ],
       [
-       "2026-12-19T15:00",
+       "2026-12-20T15:00",
        57.31
       ],
       [
-       "2026-12-19T16:00",
+       "2026-12-20T16:00",
        57.31
       ],
       [
-       "2026-12-19T17:00",
+       "2026-12-20T17:00",
        57.31
       ],
       [
-       "2026-12-19T18:00",
+       "2026-12-20T18:00",
        57.31
       ],
       [
-       "2026-12-19T19:00",
+       "2026-12-20T19:00",
        57.31
       ],
       [
-       "2026-12-19T20:00",
+       "2026-12-20T20:00",
        57.31
       ],
       [
-       "2026-12-19T21:00",
+       "2026-12-20T21:00",
        57.31
       ],
       [
-       "2026-12-19T22:00",
+       "2026-12-20T22:00",
        57.31
       ],
       [
-       "2026-12-19T23:00",
+       "2026-12-20T23:00",
        57.31
       ]
      ],
-     "capturado_em": "2026-12-19T02:36:47Z",
+     "capturado_em": "2026-12-20T02:20:20Z",
      "evidencia": "pld_no_corte_N"
     }
    },
@@ -5190,15 +5302,15 @@
     "unidade": "R$/MWh nominais",
     "frequencia": "horária",
     "periodo_referencia": {
-     "inicio": "2026-12-19T07:00",
-     "fim": "2026-12-19T23:00"
+     "inicio": "2026-12-20T07:00",
+     "fim": "2026-12-20T23:00"
     },
     "publicado_pela_fonte_em": null,
-    "capturado_em": "2026-12-19T02:36:47Z",
-    "validado_em": "2026-12-19T14:46:41Z",
+    "capturado_em": "2026-12-20T02:20:20Z",
+    "validado_em": "2026-12-20T14:57:17Z",
     "cobertura_historica": {
-     "inicio": "2026-12-19",
-     "fim": "2026-12-19"
+     "inicio": "2026-12-20",
+     "fim": "2026-12-20"
     },
     "transformacoes": [
      "PLD horário como estava no corte (base.como_estava_em)",
@@ -5206,18 +5318,18 @@
     ],
     "formula": null,
     "snapshot": {
-     "id": "ccee_pld_horario@2026-12-19T02:36:47Z",
-     "sha256": "15d4baae4f66cca74cdd6692a68044d6c7dab5b2c9bd79bc89647c07889f3b56"
+     "id": "ccee_pld_horario@2026-12-20T02:20:20Z",
+     "sha256": "4c3e25dd71f93237fc8ab4d4c59e7f365eb6c86d1347c9403cf7e408cc0d541d"
     },
     "versao_pipeline": "energia-0.1.0",
-    "versao_codigo": "44a4c34102d7",
+    "versao_codigo": "fa36d6cbd8bd",
     "revisoes_conhecidas": {
-     "detectado_em": "2026-12-19T14:45:57Z",
+     "detectado_em": "2026-12-20T14:56:07Z",
      "total": 0,
-     "vintages_comparadas": 53,
+     "vintages_comparadas": 54,
      "arquivos": 6,
-     "recapturas_sem_mudanca": 247,
-     "ultimo_download_ok": "2026-12-19T02:36:48Z",
+     "recapturas_sem_mudanca": 252,
+     "ultimo_download_ok": "2026-12-20T02:20:21Z",
      "exemplos": []
     },
     "limitacoes": [
@@ -5243,14 +5355,14 @@
    "frequencia": "rodada diária; entregas semanais (W1 a W4) e mensais (M1 a M3)",
    "periodo_referencia": {
     "inicio": "2026-11-01",
-    "fim": "2026-12-12"
+    "fim": "2026-12-19"
    },
    "publicado_pela_fonte_em": null,
-   "capturado_em": "2026-12-12T03:19:59Z",
-   "validado_em": "2026-12-19T14:46:41Z",
+   "capturado_em": "2026-12-18T02:43:13Z",
+   "validado_em": "2026-12-20T14:57:18Z",
    "cobertura_historica": {
     "inicio": "2021-01-01",
-    "fim": "2026-12-19"
+    "fim": "2026-12-20"
    },
    "transformacoes": [
     "PLD horário como estava no corte das 07h00 de Brasília (base.como_estava_em)",
@@ -5260,25 +5372,25 @@
    ],
    "formula": "B0 = mín(máx(Σ PLD_h ÷ n do último período elegível; piso), teto)",
    "snapshot": {
-    "id": "corte@2026-12-19T10:00:00Z:b64e7cec3308",
-    "sha256": "b64e7cec3308ff97835782c4b1ba86eda321d57e8acc11a2e340b7ba990522c4"
+    "id": "corte@2026-12-20T10:00:00Z:b5c591da986f",
+    "sha256": "b5c591da986f363ea46bae4090da41ecdc40d601ced578d041b8890077b1d085"
    },
    "versao_pipeline": "energia-0.1.0",
-   "versao_codigo": "44a4c34102d7",
+   "versao_codigo": "fa36d6cbd8bd",
    "revisoes_conhecidas": {
-    "detectado_em": "2026-12-19T14:45:57Z",
+    "detectado_em": "2026-12-20T14:56:07Z",
     "total": 0,
-    "vintages_comparadas": 53,
+    "vintages_comparadas": 54,
     "arquivos": 6,
-    "recapturas_sem_mudanca": 247,
-    "ultimo_download_ok": "2026-12-19T02:36:48Z",
+    "recapturas_sem_mudanca": 252,
+    "ultimo_download_ok": "2026-12-20T02:20:21Z",
     "exemplos": []
    },
    "limitacoes": [
     "Referência experimental identificada (seção 12.4): não é previsão aprovada nem a previsão principal.",
     "Persistência pura: não usa chuva, reservatórios nem vazões.",
     "Faixa de incerteza só nos segmentos calibrados.",
-    "Rodada agendada, emitida 226 minutos depois do prazo das 08h00."
+    "Rodada agendada, emitida 236 minutos depois do prazo das 08h00."
    ],
    "download": "/energia/series/previsoes_emissoes.csv",
    "notas_fonte": null
@@ -5373,7 +5485,7 @@
     "teste": "python3 -m unittest pipeline.tests.test_energia_previsoes",
     "tolerancia": "0.005 R$/MWh (previsão gravada com 4 casas decimais)",
     "reexecucao_do_arquivo": {
-     "conferidas": 1336,
+     "conferidas": 1364,
      "divergentes": [],
      "tolerancia": "0.005 R$/MWh"
     }
@@ -5497,7 +5609,7 @@
      {
       "horizonte": "M1",
       "submercado": "N",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 0.3,
@@ -5511,7 +5623,7 @@
      {
       "horizonte": "M1",
       "submercado": "NE",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 0.3,
@@ -5525,7 +5637,7 @@
      {
       "horizonte": "M1",
       "submercado": "S",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 0.01,
@@ -5539,7 +5651,7 @@
      {
       "horizonte": "M1",
       "submercado": "SE",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 0.3,
@@ -5553,7 +5665,7 @@
      {
       "horizonte": "M2",
       "submercado": "N",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 1.0,
@@ -5567,7 +5679,7 @@
      {
       "horizonte": "M2",
       "submercado": "NE",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 1.0,
@@ -5581,7 +5693,7 @@
      {
       "horizonte": "M2",
       "submercado": "S",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 3.0,
@@ -5595,7 +5707,7 @@
      {
       "horizonte": "M2",
       "submercado": "SE",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 3.0,
@@ -5609,7 +5721,7 @@
      {
       "horizonte": "M3",
       "submercado": "N",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 1.0,
@@ -5623,7 +5735,7 @@
      {
       "horizonte": "M3",
       "submercado": "NE",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 0.3,
@@ -5637,7 +5749,7 @@
      {
       "horizonte": "M3",
       "submercado": "S",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 1.0,
@@ -5651,7 +5763,7 @@
      {
       "horizonte": "M3",
       "submercado": "SE",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 3.0,
@@ -5665,225 +5777,225 @@
      {
       "horizonte": "W1",
       "submercado": "N",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 1.0,
-      "entregas_treino": 257,
+      "entregas_treino": 258,
       "coeficientes": {
-       "mm_menos_b0": -0.024,
-       "saz_menos_b0": 0.019,
-       "d7_menos_b0": 0.5282
+       "mm_menos_b0": -0.0232,
+       "saz_menos_b0": 0.0192,
+       "d7_menos_b0": 0.5279
       }
      },
      {
       "horizonte": "W1",
       "submercado": "NE",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 1.0,
-      "entregas_treino": 257,
-      "coeficientes": {
-       "mm_menos_b0": 0.0083,
-       "saz_menos_b0": 0.0182,
-       "d7_menos_b0": 0.5749
-      }
-     },
-     {
-      "horizonte": "W1",
-      "submercado": "S",
-      "origem_ajuste": "2026-12-13",
-      "ok": true,
-      "motivo": null,
-      "lambda": 0.3,
-      "entregas_treino": 257,
-      "coeficientes": {
-       "mm_menos_b0": -0.0459,
-       "saz_menos_b0": 0.0271,
-       "d7_menos_b0": 1.0677
-      }
-     },
-     {
-      "horizonte": "W1",
-      "submercado": "SE",
-      "origem_ajuste": "2026-12-13",
-      "ok": true,
-      "motivo": null,
-      "lambda": 1.0,
-      "entregas_treino": 257,
-      "coeficientes": {
-       "mm_menos_b0": -0.0368,
-       "saz_menos_b0": 0.0165,
-       "d7_menos_b0": 0.674
-      }
-     },
-     {
-      "horizonte": "W2",
-      "submercado": "N",
-      "origem_ajuste": "2026-12-13",
-      "ok": true,
-      "motivo": null,
-      "lambda": 1.0,
-      "entregas_treino": 256,
-      "coeficientes": {
-       "mm_menos_b0": 0.0029,
-       "saz_menos_b0": 0.0298,
-       "d7_menos_b0": 0.6201
-      }
-     },
-     {
-      "horizonte": "W2",
-      "submercado": "NE",
-      "origem_ajuste": "2026-12-13",
-      "ok": true,
-      "motivo": null,
-      "lambda": 1.0,
-      "entregas_treino": 256,
-      "coeficientes": {
-       "mm_menos_b0": 0.0662,
-       "saz_menos_b0": 0.0279,
-       "d7_menos_b0": 0.6313
-      }
-     },
-     {
-      "horizonte": "W2",
-      "submercado": "S",
-      "origem_ajuste": "2026-12-13",
-      "ok": true,
-      "motivo": null,
-      "lambda": 1.0,
-      "entregas_treino": 256,
-      "coeficientes": {
-       "mm_menos_b0": 0.0167,
-       "saz_menos_b0": 0.0304,
-       "d7_menos_b0": 0.768
-      }
-     },
-     {
-      "horizonte": "W2",
-      "submercado": "SE",
-      "origem_ajuste": "2026-12-13",
-      "ok": true,
-      "motivo": null,
-      "lambda": 1.0,
-      "entregas_treino": 256,
+      "entregas_treino": 258,
       "coeficientes": {
        "mm_menos_b0": 0.0091,
-       "saz_menos_b0": 0.0261,
-       "d7_menos_b0": 0.7582
+       "saz_menos_b0": 0.0184,
+       "d7_menos_b0": 0.5746
+      }
+     },
+     {
+      "horizonte": "W1",
+      "submercado": "S",
+      "origem_ajuste": "2026-12-20",
+      "ok": true,
+      "motivo": null,
+      "lambda": 0.3,
+      "entregas_treino": 258,
+      "coeficientes": {
+       "mm_menos_b0": -0.0452,
+       "saz_menos_b0": 0.0275,
+       "d7_menos_b0": 1.0671
+      }
+     },
+     {
+      "horizonte": "W1",
+      "submercado": "SE",
+      "origem_ajuste": "2026-12-20",
+      "ok": true,
+      "motivo": null,
+      "lambda": 1.0,
+      "entregas_treino": 258,
+      "coeficientes": {
+       "mm_menos_b0": -0.0362,
+       "saz_menos_b0": 0.0167,
+       "d7_menos_b0": 0.6737
+      }
+     },
+     {
+      "horizonte": "W2",
+      "submercado": "N",
+      "origem_ajuste": "2026-12-20",
+      "ok": true,
+      "motivo": null,
+      "lambda": 1.0,
+      "entregas_treino": 257,
+      "coeficientes": {
+       "mm_menos_b0": 0.0033,
+       "saz_menos_b0": 0.0298,
+       "d7_menos_b0": 0.6185
+      }
+     },
+     {
+      "horizonte": "W2",
+      "submercado": "NE",
+      "origem_ajuste": "2026-12-20",
+      "ok": true,
+      "motivo": null,
+      "lambda": 1.0,
+      "entregas_treino": 257,
+      "coeficientes": {
+       "mm_menos_b0": 0.0665,
+       "saz_menos_b0": 0.0279,
+       "d7_menos_b0": 0.6291
+      }
+     },
+     {
+      "horizonte": "W2",
+      "submercado": "S",
+      "origem_ajuste": "2026-12-20",
+      "ok": true,
+      "motivo": null,
+      "lambda": 1.0,
+      "entregas_treino": 257,
+      "coeficientes": {
+       "mm_menos_b0": 0.0169,
+       "saz_menos_b0": 0.0304,
+       "d7_menos_b0": 0.7652
+      }
+     },
+     {
+      "horizonte": "W2",
+      "submercado": "SE",
+      "origem_ajuste": "2026-12-20",
+      "ok": true,
+      "motivo": null,
+      "lambda": 1.0,
+      "entregas_treino": 257,
+      "coeficientes": {
+       "mm_menos_b0": 0.0093,
+       "saz_menos_b0": 0.0262,
+       "d7_menos_b0": 0.7553
       }
      },
      {
       "horizonte": "W3",
       "submercado": "N",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 0.3,
-      "entregas_treino": 255,
+      "entregas_treino": 256,
       "coeficientes": {
-       "mm_menos_b0": 0.1168,
-       "saz_menos_b0": 0.0618,
-       "d7_menos_b0": 0.9596
+       "mm_menos_b0": 0.1214,
+       "saz_menos_b0": 0.0611,
+       "d7_menos_b0": 0.9521
       }
      },
      {
       "horizonte": "W3",
       "submercado": "NE",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 0.3,
-      "entregas_treino": 255,
+      "entregas_treino": 256,
       "coeficientes": {
-       "mm_menos_b0": 0.2523,
-       "saz_menos_b0": 0.0545,
-       "d7_menos_b0": 0.971
+       "mm_menos_b0": 0.2555,
+       "saz_menos_b0": 0.0539,
+       "d7_menos_b0": 0.9607
       }
      },
      {
       "horizonte": "W3",
       "submercado": "S",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 1.0,
-      "entregas_treino": 255,
+      "entregas_treino": 256,
       "coeficientes": {
-       "mm_menos_b0": 0.0882,
-       "saz_menos_b0": 0.043,
-       "d7_menos_b0": 0.7272
+       "mm_menos_b0": 0.0907,
+       "saz_menos_b0": 0.0425,
+       "d7_menos_b0": 0.7204
       }
      },
      {
       "horizonte": "W3",
       "submercado": "SE",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 1.0,
-      "entregas_treino": 255,
+      "entregas_treino": 256,
       "coeficientes": {
-       "mm_menos_b0": 0.0949,
-       "saz_menos_b0": 0.0372,
-       "d7_menos_b0": 0.7442
+       "mm_menos_b0": 0.0975,
+       "saz_menos_b0": 0.0367,
+       "d7_menos_b0": 0.7365
       }
      },
      {
       "horizonte": "W4",
       "submercado": "N",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 1.0,
-      "entregas_treino": 254,
+      "entregas_treino": 255,
       "coeficientes": {
-       "mm_menos_b0": 0.159,
-       "saz_menos_b0": 0.052,
-       "d7_menos_b0": 0.5585
+       "mm_menos_b0": 0.1591,
+       "saz_menos_b0": 0.0519,
+       "d7_menos_b0": 0.5535
       }
      },
      {
       "horizonte": "W4",
       "submercado": "NE",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 1.0,
-      "entregas_treino": 254,
+      "entregas_treino": 255,
       "coeficientes": {
        "mm_menos_b0": 0.2333,
-       "saz_menos_b0": 0.0459,
-       "d7_menos_b0": 0.5129
+       "saz_menos_b0": 0.0458,
+       "d7_menos_b0": 0.5077
       }
      },
      {
       "horizonte": "W4",
       "submercado": "S",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 1.0,
-      "entregas_treino": 254,
+      "entregas_treino": 255,
       "coeficientes": {
-       "mm_menos_b0": 0.1708,
-       "saz_menos_b0": 0.0536,
-       "d7_menos_b0": 0.6873
+       "mm_menos_b0": 0.1707,
+       "saz_menos_b0": 0.0535,
+       "d7_menos_b0": 0.6803
       }
      },
      {
       "horizonte": "W4",
       "submercado": "SE",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 1.0,
-      "entregas_treino": 254,
+      "entregas_treino": 255,
       "coeficientes": {
        "mm_menos_b0": 0.183,
-       "saz_menos_b0": 0.0467,
-       "d7_menos_b0": 0.6625
+       "saz_menos_b0": 0.0466,
+       "d7_menos_b0": 0.6555
       }
      }
     ],
@@ -6022,7 +6134,7 @@
      {
       "horizonte": "M1",
       "submercado": "N",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 0.3,
@@ -6038,7 +6150,7 @@
      {
       "horizonte": "M1",
       "submercado": "NE",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 0.1,
@@ -6054,7 +6166,7 @@
      {
       "horizonte": "M1",
       "submercado": "S",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 0.03,
@@ -6070,7 +6182,7 @@
      {
       "horizonte": "M1",
       "submercado": "SE",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 0.3,
@@ -6086,7 +6198,7 @@
      {
       "horizonte": "M2",
       "submercado": "N",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 3.0,
@@ -6102,7 +6214,7 @@
      {
       "horizonte": "M2",
       "submercado": "NE",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 1.0,
@@ -6118,7 +6230,7 @@
      {
       "horizonte": "M2",
       "submercado": "S",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 1.0,
@@ -6134,7 +6246,7 @@
      {
       "horizonte": "M2",
       "submercado": "SE",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 3.0,
@@ -6150,7 +6262,7 @@
      {
       "horizonte": "M3",
       "submercado": "N",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 1.0,
@@ -6166,7 +6278,7 @@
      {
       "horizonte": "M3",
       "submercado": "NE",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 0.1,
@@ -6182,7 +6294,7 @@
      {
       "horizonte": "M3",
       "submercado": "S",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 1.0,
@@ -6198,7 +6310,7 @@
      {
       "horizonte": "M3",
       "submercado": "SE",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 3.0,
@@ -6214,257 +6326,257 @@
      {
       "horizonte": "W1",
       "submercado": "N",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 1.0,
-      "entregas_treino": 257,
+      "entregas_treino": 258,
       "coeficientes": {
-       "mm_menos_b0": -0.0241,
-       "saz_menos_b0": 0.0193,
-       "d7_menos_b0": 0.5281,
-       "ear28": 0.0574,
-       "ena7_menos_100": -0.0079
+       "mm_menos_b0": -0.0233,
+       "saz_menos_b0": 0.0195,
+       "d7_menos_b0": 0.5277,
+       "ear28": 0.0551,
+       "ena7_menos_100": -0.0093
       }
      },
      {
       "horizonte": "W1",
       "submercado": "NE",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 1.0,
-      "entregas_treino": 257,
+      "entregas_treino": 258,
       "coeficientes": {
-       "mm_menos_b0": 0.0123,
-       "saz_menos_b0": 0.0174,
-       "d7_menos_b0": 0.572,
-       "ear28": -0.1547,
-       "ena7_menos_100": -0.0338
+       "mm_menos_b0": 0.013,
+       "saz_menos_b0": 0.0177,
+       "d7_menos_b0": 0.5717,
+       "ear28": -0.1545,
+       "ena7_menos_100": -0.0347
       }
      },
      {
       "horizonte": "W1",
       "submercado": "S",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 0.3,
-      "entregas_treino": 257,
+      "entregas_treino": 258,
       "coeficientes": {
-       "mm_menos_b0": -0.0309,
-       "saz_menos_b0": 0.0291,
-       "d7_menos_b0": 1.0553,
-       "ear28": -0.3349,
-       "ena7_menos_100": 0.0026
+       "mm_menos_b0": -0.0301,
+       "saz_menos_b0": 0.0294,
+       "d7_menos_b0": 1.0549,
+       "ear28": -0.3371,
+       "ena7_menos_100": 0.0033
       }
      },
      {
       "horizonte": "W1",
       "submercado": "SE",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 1.0,
-      "entregas_treino": 257,
+      "entregas_treino": 258,
       "coeficientes": {
-       "mm_menos_b0": -0.0321,
-       "saz_menos_b0": 0.0171,
-       "d7_menos_b0": 0.6697,
-       "ear28": 0.1993,
-       "ena7_menos_100": -0.0749
+       "mm_menos_b0": -0.0315,
+       "saz_menos_b0": 0.0173,
+       "d7_menos_b0": 0.6695,
+       "ear28": 0.2044,
+       "ena7_menos_100": -0.0737
       }
      },
      {
       "horizonte": "W2",
       "submercado": "N",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 1.0,
-      "entregas_treino": 256,
+      "entregas_treino": 257,
       "coeficientes": {
-       "mm_menos_b0": 0.0027,
+       "mm_menos_b0": 0.0031,
        "saz_menos_b0": 0.0299,
-       "d7_menos_b0": 0.6203,
-       "ear28": 0.0527,
-       "ena7_menos_100": 0.0018
+       "d7_menos_b0": 0.6186,
+       "ear28": 0.0512,
+       "ena7_menos_100": 0.0017
       }
      },
      {
       "horizonte": "W2",
       "submercado": "NE",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 1.0,
-      "entregas_treino": 256,
+      "entregas_treino": 257,
       "coeficientes": {
-       "mm_menos_b0": 0.0719,
+       "mm_menos_b0": 0.0722,
        "saz_menos_b0": 0.0267,
-       "d7_menos_b0": 0.6271,
-       "ear28": -0.2363,
-       "ena7_menos_100": -0.0453
+       "d7_menos_b0": 0.625,
+       "ear28": -0.2369,
+       "ena7_menos_100": -0.0454
       }
      },
      {
       "horizonte": "W2",
       "submercado": "S",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 1.0,
-      "entregas_treino": 256,
+      "entregas_treino": 257,
       "coeficientes": {
-       "mm_menos_b0": 0.0274,
-       "saz_menos_b0": 0.0322,
-       "d7_menos_b0": 0.759,
-       "ear28": -0.3462,
-       "ena7_menos_100": -0.0016
+       "mm_menos_b0": 0.0275,
+       "saz_menos_b0": 0.0323,
+       "d7_menos_b0": 0.7562,
+       "ear28": -0.3468,
+       "ena7_menos_100": -0.0012
       }
      },
      {
       "horizonte": "W2",
       "submercado": "SE",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 1.0,
-      "entregas_treino": 256,
+      "entregas_treino": 257,
       "coeficientes": {
        "mm_menos_b0": 0.0131,
-       "saz_menos_b0": 0.0267,
-       "d7_menos_b0": 0.7543,
-       "ear28": 0.3695,
-       "ena7_menos_100": -0.0793
+       "saz_menos_b0": 0.0268,
+       "d7_menos_b0": 0.7513,
+       "ear28": 0.3699,
+       "ena7_menos_100": -0.0773
       }
      },
      {
       "horizonte": "W3",
       "submercado": "N",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
-      "lambda": 0.3,
-      "entregas_treino": 255,
+      "lambda": 1.0,
+      "entregas_treino": 256,
       "coeficientes": {
-       "mm_menos_b0": 0.1166,
-       "saz_menos_b0": 0.0623,
-       "d7_menos_b0": 0.9593,
-       "ear28": 0.0694,
-       "ena7_menos_100": -0.0121
+       "mm_menos_b0": 0.0884,
+       "saz_menos_b0": 0.0421,
+       "d7_menos_b0": 0.625,
+       "ear28": 0.029,
+       "ena7_menos_100": 0.004
       }
      },
      {
       "horizonte": "W3",
       "submercado": "NE",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 0.3,
-      "entregas_treino": 255,
+      "entregas_treino": 256,
       "coeficientes": {
-       "mm_menos_b0": 0.2686,
-       "saz_menos_b0": 0.0512,
-       "d7_menos_b0": 0.9604,
-       "ear28": -0.4005,
-       "ena7_menos_100": -0.0848
+       "mm_menos_b0": 0.2718,
+       "saz_menos_b0": 0.0506,
+       "d7_menos_b0": 0.9502,
+       "ear28": -0.3974,
+       "ena7_menos_100": -0.084
       }
      },
      {
       "horizonte": "W3",
       "submercado": "S",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 1.0,
-      "entregas_treino": 255,
+      "entregas_treino": 256,
       "coeficientes": {
-       "mm_menos_b0": 0.1025,
-       "saz_menos_b0": 0.0455,
-       "d7_menos_b0": 0.7151,
-       "ear28": -0.4619,
-       "ena7_menos_100": -0.0014
+       "mm_menos_b0": 0.105,
+       "saz_menos_b0": 0.0451,
+       "d7_menos_b0": 0.7082,
+       "ear28": -0.4616,
+       "ena7_menos_100": -0.0024
       }
      },
      {
       "horizonte": "W3",
       "submercado": "SE",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 1.0,
-      "entregas_treino": 255,
+      "entregas_treino": 256,
       "coeficientes": {
-       "mm_menos_b0": 0.0967,
-       "saz_menos_b0": 0.0375,
-       "d7_menos_b0": 0.7416,
-       "ear28": 0.549,
-       "ena7_menos_100": -0.0646
+       "mm_menos_b0": 0.0995,
+       "saz_menos_b0": 0.0371,
+       "d7_menos_b0": 0.7336,
+       "ear28": 0.5481,
+       "ena7_menos_100": -0.0684
       }
      },
      {
       "horizonte": "W4",
       "submercado": "N",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 1.0,
-      "entregas_treino": 254,
+      "entregas_treino": 255,
       "coeficientes": {
-       "mm_menos_b0": 0.1589,
-       "saz_menos_b0": 0.0519,
-       "d7_menos_b0": 0.5585,
-       "ear28": -0.0118,
-       "ena7_menos_100": 0.0051
+       "mm_menos_b0": 0.159,
+       "saz_menos_b0": 0.0518,
+       "d7_menos_b0": 0.5536,
+       "ear28": -0.0123,
+       "ena7_menos_100": 0.0047
       }
      },
      {
       "horizonte": "W4",
       "submercado": "NE",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
-      "lambda": 0.3,
-      "entregas_treino": 254,
+      "lambda": 1.0,
+      "entregas_treino": 255,
       "coeficientes": {
-       "mm_menos_b0": 0.3691,
-       "saz_menos_b0": 0.061,
-       "d7_menos_b0": 0.7742,
-       "ear28": -0.5035,
-       "ena7_menos_100": -0.1042
+       "mm_menos_b0": 0.2422,
+       "saz_menos_b0": 0.044,
+       "d7_menos_b0": 0.5012,
+       "ear28": -0.3896,
+       "ena7_menos_100": -0.0695
       }
      },
      {
       "horizonte": "W4",
       "submercado": "S",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 0.3,
-      "entregas_treino": 254,
+      "entregas_treino": 255,
       "coeficientes": {
-       "mm_menos_b0": 0.2971,
-       "saz_menos_b0": 0.0831,
-       "d7_menos_b0": 1.0185,
-       "ear28": -0.9469,
-       "ena7_menos_100": 0.0138
+       "mm_menos_b0": 0.2967,
+       "saz_menos_b0": 0.0828,
+       "d7_menos_b0": 1.0071,
+       "ear28": -0.9465,
+       "ena7_menos_100": 0.0132
       }
      },
      {
       "horizonte": "W4",
       "submercado": "SE",
-      "origem_ajuste": "2026-12-13",
+      "origem_ajuste": "2026-12-20",
       "ok": true,
       "motivo": null,
       "lambda": 1.0,
-      "entregas_treino": 254,
+      "entregas_treino": 255,
       "coeficientes": {
-       "mm_menos_b0": 0.1843,
+       "mm_menos_b0": 0.1842,
        "saz_menos_b0": 0.0468,
-       "d7_menos_b0": 0.6598,
-       "ear28": 0.7073,
-       "ena7_menos_100": -0.0701
+       "d7_menos_b0": 0.653,
+       "ear28": 0.7063,
+       "ena7_menos_100": -0.0691
       }
      }
     ],
@@ -6643,7 +6755,7 @@
    {
     "item": "B0 como referência experimental identificada (seção 12.4)",
     "estado": "atendido",
-    "evidencia": "Recálculo independente de 14512 valores de B0 (maior diferença 5.0e-10 R$/MWh); cada registro guarda capturado_em ≤ corte.",
+    "evidencia": "Recálculo independente de 14520 valores de B0 (maior diferença 5.0e-10 R$/MWh); cada registro guarda capturado_em ≤ corte.",
     "responsavel": "regra da especificação (sem aprovação adicional)"
    },
    {
@@ -6679,7 +6791,7 @@
    {
     "item": "G23-R1",
     "estado": "DOCUMENTADA_COM_EVIDENCIA",
-    "evidencia": "Coeficiente de d7 − B0 acima de 1 em 1389 de 10040 ajustes (coeficientes por origem em previsoes_ajustes_c2.csv); previsões brutas fora da faixa contadas por modelo e frequência nos resultados retidos.",
+    "evidencia": "Coeficiente de d7 − B0 acima de 1 em 1392 de 10096 ajustes (coeficientes por origem em previsoes_ajustes_c2.csv); previsões brutas fora da faixa contadas por modelo e frequência nos resultados retidos.",
     "responsavel": "revisor independente e responsável pela plataforma"
    },
    {
@@ -6691,7 +6803,7 @@
    {
     "item": "Rotina diária comprovada",
     "estado": "não comprovada",
-    "evidencia": "71 execuções agendadas registradas desde 02/10/2026, 2 no prazo, 20 dias sem rodada; ainda não há sete rodadas no prazo sem dia faltante nos últimos 30 dias; a rotina não é declarada comprovada.",
+    "evidencia": "72 execuções agendadas registradas desde 02/10/2026, 2 no prazo, 20 dias sem rodada; ainda não há sete rodadas no prazo sem dia faltante nos últimos 30 dias; a rotina não é declarada comprovada.",
     "responsavel": "execuções agendadas registradas"
    }
   ],
@@ -6700,7 +6812,7 @@
     "estado": "em verificação pelas rodadas agendadas",
     "diagnostico": "A rodada interna de 27/09/2026 teve 28 células sem número porque, no corte das 07h, o sistema ainda não tinha nenhuma captura do PLD (a primeira é das 15h44 UTC daquele dia); e foi emitida às 19h10 UTC, depois do prazo. Reproduzido: como_estava_em no corte de 27/09 não devolve nenhuma hora.",
     "correcao": "Emissão a partir do dado como estava no corte, com verificação e retentativa de coleta antes das 07h, espera até o corte, registro do atraso e da falha, e workflow agendado (previsao-pld.yml).",
-    "confirmacao": "71 execuções agendadas registradas desde 02/10/2026, 2 no prazo, 20 dias sem rodada; ainda não há sete rodadas no prazo sem dia faltante nos últimos 30 dias; a rotina não é declarada comprovada."
+    "confirmacao": "72 execuções agendadas registradas desde 02/10/2026, 2 no prazo, 20 dias sem rodada; ainda não há sete rodadas no prazo sem dia faltante nos últimos 30 dias; a rotina não é declarada comprovada."
    },
    "A09": {
     "estado": "distinção mantida; hipótese LAT1D documentada e com sensibilidade",
@@ -6711,13 +6823,13 @@
  },
  "evidencias": {
   "pld_no_corte_SE": {
-   "indicador": "PLD médio já publicado pela CCEE para 19/12/2026, das 07h às 23h, submercado SE",
+   "indicador": "PLD médio já publicado pela CCEE para 20/12/2026, das 07h às 23h, submercado SE",
    "valor_exibido": "R$ 57,31/MWh",
    "valor_calculo": 57.31,
    "unidade": "R$/MWh",
    "periodo": {
-    "inicio": "2026-12-19T07:00",
-    "fim": "2026-12-19T23:00"
+    "inicio": "2026-12-20T07:00",
+    "fim": "2026-12-20T23:00"
    },
    "entidade": "submercado SE",
    "universo": "17 horas do dia de origem a partir do corte",
@@ -6729,7 +6841,7 @@
     "url": "https://dadosabertos.ccee.org.br/dataset/pld_horario",
     "arquivo": null,
     "sha256": null,
-    "capturado_em": "2026-12-19T02:36:47Z",
+    "capturado_em": "2026-12-20T02:20:20Z",
     "publicado_em": null,
     "arquivos": [
      {
@@ -7067,6 +7179,13 @@
       "sha256": "192de8da14e561fdeb2bcc4ca0a7cf2a1d8781f57aba45d50791c25c869bfcdf",
       "capturado_em": "2026-12-19T02:36:47Z",
       "publicado_em": null
+     },
+     {
+      "recurso": "pld_horario_2026",
+      "arquivo": "data/energia/bronze/ccee/ccee_pld_horario/pld_horario_2026/20261220T022020Z.6d179ccc0cd6.csv.gz",
+      "sha256": "6d179ccc0cd6d3791a93f24dfc3a95e4cdbb348f6f0fba2c4a30993832e14609",
+      "capturado_em": "2026-12-20T02:20:20Z",
+      "publicado_em": null
      }
     ]
    },
@@ -7075,7 +7194,7 @@
     "pld.SE"
    ],
    "chaves_total": null,
-   "consulta": "silver ccee_pld_horario, série pld.SE, referências de 2026-12-19T07:00 a 2026-12-19T23:00 (hora de Brasília), como estavam no corte 2026-12-19T10:00:00Z",
+   "consulta": "silver ccee_pld_horario, série pld.SE, referências de 2026-12-20T07:00 a 2026-12-20T23:00 (hora de Brasília), como estavam no corte 2026-12-20T10:00:00Z",
    "manifesto": null,
    "formula": "média = Σ PLD_h ÷ horas, nas horas do dia de origem a partir das 07h",
    "numerador": {
@@ -7092,8 +7211,8 @@
    "tratamento_ausencia": "Hora não capturada até o corte fica fora e a contagem de horas aparece ao lado; nunca é preenchida.",
    "versao": {
     "pipeline": "energia-0.1.0",
-    "codigo": "44a4c34102d7",
-    "publicacao": "2026-12-19T14:46:41Z"
+    "codigo": "fa36d6cbd8bd",
+    "publicacao": "2026-12-20T14:57:17Z"
    },
    "revisoes": "Detecção de revisões não disponível para este número.",
    "testes": [
@@ -7105,7 +7224,7 @@
     {
      "nome": "Capturado até o corte",
      "resultado": "aprovado",
-     "detalhe": "capturado_em 2026-12-19T02:36:47Z; corte 2026-12-19T10:00:00Z"
+     "detalhe": "capturado_em 2026-12-20T02:20:20Z; corte 2026-12-20T10:00:00Z"
     }
    ],
    "reconciliacao": null,
@@ -7120,16 +7239,16 @@
     }
    ],
    "reproducao": "python3 pipeline/energia/executar_modulo.py previsoes --sem-coleta",
-   "citacao": "SCRUTINIUMS. PLD médio já publicado pela CCEE para 19/12/2026, das 07h às 23h, submercado SE: R$ 57,31/MWh, submercado SE, 19/12/2026 07:00 a 19/12/2026 23:00. Observatório Brasileiro do Setor Elétrico, 2026. Dados primários: CCEE, PLD_HORARIO (PLD horário por submercado) (recurso pld_horario_2026, capturado em 18/12/2026). Versão energia-0.1.0, código 44a4c34102d7, publicada em 19/12/2026. Disponível em: https://scrutiniums.com/setor-eletrico."
+   "citacao": "SCRUTINIUMS. PLD médio já publicado pela CCEE para 20/12/2026, das 07h às 23h, submercado SE: R$ 57,31/MWh, submercado SE, 20/12/2026 07:00 a 20/12/2026 23:00. Observatório Brasileiro do Setor Elétrico, 2026. Dados primários: CCEE, PLD_HORARIO (PLD horário por submercado) (recurso pld_horario_2026, capturado em 19/12/2026). Versão energia-0.1.0, código fa36d6cbd8bd, publicada em 20/12/2026. Disponível em: https://scrutiniums.com/setor-eletrico."
   },
   "pld_no_corte_S": {
-   "indicador": "PLD médio já publicado pela CCEE para 19/12/2026, das 07h às 23h, submercado S",
+   "indicador": "PLD médio já publicado pela CCEE para 20/12/2026, das 07h às 23h, submercado S",
    "valor_exibido": "R$ 57,31/MWh",
    "valor_calculo": 57.31,
    "unidade": "R$/MWh",
    "periodo": {
-    "inicio": "2026-12-19T07:00",
-    "fim": "2026-12-19T23:00"
+    "inicio": "2026-12-20T07:00",
+    "fim": "2026-12-20T23:00"
    },
    "entidade": "submercado S",
    "universo": "17 horas do dia de origem a partir do corte",
@@ -7141,7 +7260,7 @@
     "url": "https://dadosabertos.ccee.org.br/dataset/pld_horario",
     "arquivo": null,
     "sha256": null,
-    "capturado_em": "2026-12-19T02:36:47Z",
+    "capturado_em": "2026-12-20T02:20:20Z",
     "publicado_em": null,
     "arquivos": [
      {
@@ -7479,6 +7598,13 @@
       "sha256": "192de8da14e561fdeb2bcc4ca0a7cf2a1d8781f57aba45d50791c25c869bfcdf",
       "capturado_em": "2026-12-19T02:36:47Z",
       "publicado_em": null
+     },
+     {
+      "recurso": "pld_horario_2026",
+      "arquivo": "data/energia/bronze/ccee/ccee_pld_horario/pld_horario_2026/20261220T022020Z.6d179ccc0cd6.csv.gz",
+      "sha256": "6d179ccc0cd6d3791a93f24dfc3a95e4cdbb348f6f0fba2c4a30993832e14609",
+      "capturado_em": "2026-12-20T02:20:20Z",
+      "publicado_em": null
      }
     ]
    },
@@ -7487,7 +7613,7 @@
     "pld.S"
    ],
    "chaves_total": null,
-   "consulta": "silver ccee_pld_horario, série pld.S, referências de 2026-12-19T07:00 a 2026-12-19T23:00 (hora de Brasília), como estavam no corte 2026-12-19T10:00:00Z",
+   "consulta": "silver ccee_pld_horario, série pld.S, referências de 2026-12-20T07:00 a 2026-12-20T23:00 (hora de Brasília), como estavam no corte 2026-12-20T10:00:00Z",
    "manifesto": null,
    "formula": "média = Σ PLD_h ÷ horas, nas horas do dia de origem a partir das 07h",
    "numerador": {
@@ -7504,8 +7630,8 @@
    "tratamento_ausencia": "Hora não capturada até o corte fica fora e a contagem de horas aparece ao lado; nunca é preenchida.",
    "versao": {
     "pipeline": "energia-0.1.0",
-    "codigo": "44a4c34102d7",
-    "publicacao": "2026-12-19T14:46:41Z"
+    "codigo": "fa36d6cbd8bd",
+    "publicacao": "2026-12-20T14:57:17Z"
    },
    "revisoes": "Detecção de revisões não disponível para este número.",
    "testes": [
@@ -7517,7 +7643,7 @@
     {
      "nome": "Capturado até o corte",
      "resultado": "aprovado",
-     "detalhe": "capturado_em 2026-12-19T02:36:47Z; corte 2026-12-19T10:00:00Z"
+     "detalhe": "capturado_em 2026-12-20T02:20:20Z; corte 2026-12-20T10:00:00Z"
     }
    ],
    "reconciliacao": null,
@@ -7532,16 +7658,16 @@
     }
    ],
    "reproducao": "python3 pipeline/energia/executar_modulo.py previsoes --sem-coleta",
-   "citacao": "SCRUTINIUMS. PLD médio já publicado pela CCEE para 19/12/2026, das 07h às 23h, submercado S: R$ 57,31/MWh, submercado S, 19/12/2026 07:00 a 19/12/2026 23:00. Observatório Brasileiro do Setor Elétrico, 2026. Dados primários: CCEE, PLD_HORARIO (PLD horário por submercado) (recurso pld_horario_2026, capturado em 18/12/2026). Versão energia-0.1.0, código 44a4c34102d7, publicada em 19/12/2026. Disponível em: https://scrutiniums.com/setor-eletrico."
+   "citacao": "SCRUTINIUMS. PLD médio já publicado pela CCEE para 20/12/2026, das 07h às 23h, submercado S: R$ 57,31/MWh, submercado S, 20/12/2026 07:00 a 20/12/2026 23:00. Observatório Brasileiro do Setor Elétrico, 2026. Dados primários: CCEE, PLD_HORARIO (PLD horário por submercado) (recurso pld_horario_2026, capturado em 19/12/2026). Versão energia-0.1.0, código fa36d6cbd8bd, publicada em 20/12/2026. Disponível em: https://scrutiniums.com/setor-eletrico."
   },
   "pld_no_corte_NE": {
-   "indicador": "PLD médio já publicado pela CCEE para 19/12/2026, das 07h às 23h, submercado NE",
+   "indicador": "PLD médio já publicado pela CCEE para 20/12/2026, das 07h às 23h, submercado NE",
    "valor_exibido": "R$ 57,31/MWh",
    "valor_calculo": 57.31,
    "unidade": "R$/MWh",
    "periodo": {
-    "inicio": "2026-12-19T07:00",
-    "fim": "2026-12-19T23:00"
+    "inicio": "2026-12-20T07:00",
+    "fim": "2026-12-20T23:00"
    },
    "entidade": "submercado NE",
    "universo": "17 horas do dia de origem a partir do corte",
@@ -7553,7 +7679,7 @@
     "url": "https://dadosabertos.ccee.org.br/dataset/pld_horario",
     "arquivo": null,
     "sha256": null,
-    "capturado_em": "2026-12-19T02:36:47Z",
+    "capturado_em": "2026-12-20T02:20:20Z",
     "publicado_em": null,
     "arquivos": [
      {
@@ -7891,6 +8017,13 @@
       "sha256": "192de8da14e561fdeb2bcc4ca0a7cf2a1d8781f57aba45d50791c25c869bfcdf",
       "capturado_em": "2026-12-19T02:36:47Z",
       "publicado_em": null
+     },
+     {
+      "recurso": "pld_horario_2026",
+      "arquivo": "data/energia/bronze/ccee/ccee_pld_horario/pld_horario_2026/20261220T022020Z.6d179ccc0cd6.csv.gz",
+      "sha256": "6d179ccc0cd6d3791a93f24dfc3a95e4cdbb348f6f0fba2c4a30993832e14609",
+      "capturado_em": "2026-12-20T02:20:20Z",
+      "publicado_em": null
      }
     ]
    },
@@ -7899,7 +8032,7 @@
     "pld.NE"
    ],
    "chaves_total": null,
-   "consulta": "silver ccee_pld_horario, série pld.NE, referências de 2026-12-19T07:00 a 2026-12-19T23:00 (hora de Brasília), como estavam no corte 2026-12-19T10:00:00Z",
+   "consulta": "silver ccee_pld_horario, série pld.NE, referências de 2026-12-20T07:00 a 2026-12-20T23:00 (hora de Brasília), como estavam no corte 2026-12-20T10:00:00Z",
    "manifesto": null,
    "formula": "média = Σ PLD_h ÷ horas, nas horas do dia de origem a partir das 07h",
    "numerador": {
@@ -7916,8 +8049,8 @@
    "tratamento_ausencia": "Hora não capturada até o corte fica fora e a contagem de horas aparece ao lado; nunca é preenchida.",
    "versao": {
     "pipeline": "energia-0.1.0",
-    "codigo": "44a4c34102d7",
-    "publicacao": "2026-12-19T14:46:41Z"
+    "codigo": "fa36d6cbd8bd",
+    "publicacao": "2026-12-20T14:57:17Z"
    },
    "revisoes": "Detecção de revisões não disponível para este número.",
    "testes": [
@@ -7929,7 +8062,7 @@
     {
      "nome": "Capturado até o corte",
      "resultado": "aprovado",
-     "detalhe": "capturado_em 2026-12-19T02:36:47Z; corte 2026-12-19T10:00:00Z"
+     "detalhe": "capturado_em 2026-12-20T02:20:20Z; corte 2026-12-20T10:00:00Z"
     }
    ],
    "reconciliacao": null,
@@ -7944,16 +8077,16 @@
     }
    ],
    "reproducao": "python3 pipeline/energia/executar_modulo.py previsoes --sem-coleta",
-   "citacao": "SCRUTINIUMS. PLD médio já publicado pela CCEE para 19/12/2026, das 07h às 23h, submercado NE: R$ 57,31/MWh, submercado NE, 19/12/2026 07:00 a 19/12/2026 23:00. Observatório Brasileiro do Setor Elétrico, 2026. Dados primários: CCEE, PLD_HORARIO (PLD horário por submercado) (recurso pld_horario_2026, capturado em 18/12/2026). Versão energia-0.1.0, código 44a4c34102d7, publicada em 19/12/2026. Disponível em: https://scrutiniums.com/setor-eletrico."
+   "citacao": "SCRUTINIUMS. PLD médio já publicado pela CCEE para 20/12/2026, das 07h às 23h, submercado NE: R$ 57,31/MWh, submercado NE, 20/12/2026 07:00 a 20/12/2026 23:00. Observatório Brasileiro do Setor Elétrico, 2026. Dados primários: CCEE, PLD_HORARIO (PLD horário por submercado) (recurso pld_horario_2026, capturado em 19/12/2026). Versão energia-0.1.0, código fa36d6cbd8bd, publicada em 20/12/2026. Disponível em: https://scrutiniums.com/setor-eletrico."
   },
   "pld_no_corte_N": {
-   "indicador": "PLD médio já publicado pela CCEE para 19/12/2026, das 07h às 23h, submercado N",
+   "indicador": "PLD médio já publicado pela CCEE para 20/12/2026, das 07h às 23h, submercado N",
    "valor_exibido": "R$ 57,31/MWh",
    "valor_calculo": 57.31,
    "unidade": "R$/MWh",
    "periodo": {
-    "inicio": "2026-12-19T07:00",
-    "fim": "2026-12-19T23:00"
+    "inicio": "2026-12-20T07:00",
+    "fim": "2026-12-20T23:00"
    },
    "entidade": "submercado N",
    "universo": "17 horas do dia de origem a partir do corte",
@@ -7965,7 +8098,7 @@
     "url": "https://dadosabertos.ccee.org.br/dataset/pld_horario",
     "arquivo": null,
     "sha256": null,
-    "capturado_em": "2026-12-19T02:36:47Z",
+    "capturado_em": "2026-12-20T02:20:20Z",
     "publicado_em": null,
     "arquivos": [
      {
@@ -8303,6 +8436,13 @@
       "sha256": "192de8da14e561fdeb2bcc4ca0a7cf2a1d8781f57aba45d50791c25c869bfcdf",
       "capturado_em": "2026-12-19T02:36:47Z",
       "publicado_em": null
+     },
+     {
+      "recurso": "pld_horario_2026",
+      "arquivo": "data/energia/bronze/ccee/ccee_pld_horario/pld_horario_2026/20261220T022020Z.6d179ccc0cd6.csv.gz",
+      "sha256": "6d179ccc0cd6d3791a93f24dfc3a95e4cdbb348f6f0fba2c4a30993832e14609",
+      "capturado_em": "2026-12-20T02:20:20Z",
+      "publicado_em": null
      }
     ]
    },
@@ -8311,7 +8451,7 @@
     "pld.N"
    ],
    "chaves_total": null,
-   "consulta": "silver ccee_pld_horario, série pld.N, referências de 2026-12-19T07:00 a 2026-12-19T23:00 (hora de Brasília), como estavam no corte 2026-12-19T10:00:00Z",
+   "consulta": "silver ccee_pld_horario, série pld.N, referências de 2026-12-20T07:00 a 2026-12-20T23:00 (hora de Brasília), como estavam no corte 2026-12-20T10:00:00Z",
    "manifesto": null,
    "formula": "média = Σ PLD_h ÷ horas, nas horas do dia de origem a partir das 07h",
    "numerador": {
@@ -8328,8 +8468,8 @@
    "tratamento_ausencia": "Hora não capturada até o corte fica fora e a contagem de horas aparece ao lado; nunca é preenchida.",
    "versao": {
     "pipeline": "energia-0.1.0",
-    "codigo": "44a4c34102d7",
-    "publicacao": "2026-12-19T14:46:41Z"
+    "codigo": "fa36d6cbd8bd",
+    "publicacao": "2026-12-20T14:57:17Z"
    },
    "revisoes": "Detecção de revisões não disponível para este número.",
    "testes": [
@@ -8341,7 +8481,7 @@
     {
      "nome": "Capturado até o corte",
      "resultado": "aprovado",
-     "detalhe": "capturado_em 2026-12-19T02:36:47Z; corte 2026-12-19T10:00:00Z"
+     "detalhe": "capturado_em 2026-12-20T02:20:20Z; corte 2026-12-20T10:00:00Z"
     }
    ],
    "reconciliacao": null,
@@ -8356,19 +8496,19 @@
     }
    ],
    "reproducao": "python3 pipeline/energia/executar_modulo.py previsoes --sem-coleta",
-   "citacao": "SCRUTINIUMS. PLD médio já publicado pela CCEE para 19/12/2026, das 07h às 23h, submercado N: R$ 57,31/MWh, submercado N, 19/12/2026 07:00 a 19/12/2026 23:00. Observatório Brasileiro do Setor Elétrico, 2026. Dados primários: CCEE, PLD_HORARIO (PLD horário por submercado) (recurso pld_horario_2026, capturado em 18/12/2026). Versão energia-0.1.0, código 44a4c34102d7, publicada em 19/12/2026. Disponível em: https://scrutiniums.com/setor-eletrico."
+   "citacao": "SCRUTINIUMS. PLD médio já publicado pela CCEE para 20/12/2026, das 07h às 23h, submercado N: R$ 57,31/MWh, submercado N, 20/12/2026 07:00 a 20/12/2026 23:00. Observatório Brasileiro do Setor Elétrico, 2026. Dados primários: CCEE, PLD_HORARIO (PLD horário por submercado) (recurso pld_horario_2026, capturado em 19/12/2026). Versão energia-0.1.0, código fa36d6cbd8bd, publicada em 20/12/2026. Disponível em: https://scrutiniums.com/setor-eletrico."
   },
   "b0_semanal_SE": {
-   "indicador": "Referência experimental B0 semanal (W1, W2, W3, W4), submercado SE, rodada de 19/12/2026",
-   "valor_exibido": "R$ 60,39/MWh",
-   "valor_calculo": 60.387,
+   "indicador": "Referência experimental B0 semanal (W1, W2, W3, W4), submercado SE, rodada de 20/12/2026",
+   "valor_exibido": "R$ 88,34/MWh",
+   "valor_calculo": 88.3376,
    "unidade": "R$/MWh",
    "periodo": {
-    "inicio": "2026-12-05",
-    "fim": "2026-12-11"
+    "inicio": "2026-12-12",
+    "fim": "2026-12-18"
    },
    "entidade": "submercado SE",
-   "universo": "168 horas do PLD horário de 05/12/2026 a 11/12/2026; o mesmo número vale para as entregas W2026-12-26, W2027-01-02, W2027-01-09, W2027-01-16",
+   "universo": "168 horas do PLD horário de 12/12/2026 a 18/12/2026; o mesmo número vale para as entregas W2026-12-26, W2027-01-02, W2027-01-09, W2027-01-16",
    "filtros": [],
    "fonte": {
     "orgao": "CCEE",
@@ -8377,7 +8517,7 @@
     "url": "https://dadosabertos.ccee.org.br/dataset/pld_horario",
     "arquivo": null,
     "sha256": null,
-    "capturado_em": "2026-12-19T02:36:47Z",
+    "capturado_em": "2026-12-20T02:20:20Z",
     "publicado_em": null,
     "arquivos": [
      {
@@ -8714,6 +8854,13 @@
       "arquivo": "data/energia/bronze/ccee/ccee_pld_horario/pld_horario_2026/20261219T023647Z.192de8da14e5.csv.gz",
       "sha256": "192de8da14e561fdeb2bcc4ca0a7cf2a1d8781f57aba45d50791c25c869bfcdf",
       "capturado_em": "2026-12-19T02:36:47Z",
+      "publicado_em": null
+     },
+     {
+      "recurso": "pld_horario_2026",
+      "arquivo": "data/energia/bronze/ccee/ccee_pld_horario/pld_horario_2026/20261220T022020Z.6d179ccc0cd6.csv.gz",
+      "sha256": "6d179ccc0cd6d3791a93f24dfc3a95e4cdbb348f6f0fba2c4a30993832e14609",
+      "capturado_em": "2026-12-20T02:20:20Z",
       "publicado_em": null
      }
     ]
@@ -8723,12 +8870,12 @@
     "pld.SE"
    ],
    "chaves_total": null,
-   "consulta": "silver ccee_pld_horario, série pld.SE, referências de 2026-12-05T00:00 a 2026-12-11T23:00 (hora de Brasília), como estavam no corte 2026-12-19T10:00:00Z (base.como_estava_em)",
+   "consulta": "silver ccee_pld_horario, série pld.SE, referências de 2026-12-12T00:00 a 2026-12-18T23:00 (hora de Brasília), como estavam no corte 2026-12-20T10:00:00Z (base.como_estava_em)",
    "manifesto": null,
    "formula": "B0 = Σ PLD_h ÷ n nas horas do último período completo elegível no corte (fim excluído), limitado à faixa [piso médio, teto estrutural médio] da entrega",
    "numerador": {
     "descricao": "Σ PLD_h das 168 horas (R$/MWh)",
-    "valor": 10145.02
+    "valor": 14840.72
    },
    "denominador": {
     "descricao": "horas do período",
@@ -8740,20 +8887,20 @@
    "tratamento_ausencia": "Hora ausente deixa o período sem média e a célula sem número, com o motivo; nunca média parcial.",
    "versao": {
     "pipeline": "energia-0.1.0",
-    "codigo": "44a4c34102d7",
-    "publicacao": "2026-12-19T14:46:41Z"
+    "codigo": "fa36d6cbd8bd",
+    "publicacao": "2026-12-20T14:57:18Z"
    },
-   "revisoes": "Nenhuma revisão detectada entre as capturas integradas. Verificação em 2026-12-19.",
+   "revisoes": "Nenhuma revisão detectada entre as capturas integradas. Verificação em 2026-12-20.",
    "testes": [
     {
      "nome": "Média refeita hora a hora com o dado como estava no corte (sem as somas acumuladas da emissão)",
      "resultado": "aprovado",
-     "detalhe": "refeita 60.387024; arquivada 60.3870; diferença 0.000024 R$/MWh"
+     "detalhe": "refeita 88.337619; arquivada 88.3376; diferença 0.000019 R$/MWh"
     },
     {
      "nome": "Dado usado capturado até o corte (sem olhar para o futuro)",
      "resultado": "aprovado",
-     "detalhe": "capturado_em 2026-12-12T03:19:59Z; corte 2026-12-19T10:00:00Z"
+     "detalhe": "capturado_em 2026-12-18T02:43:13Z; corte 2026-12-20T10:00:00Z"
     },
     {
      "nome": "Reexecução das células arquivadas com este B0",
@@ -8777,19 +8924,19 @@
     }
    ],
    "reproducao": "python3 pipeline/energia/executar_modulo.py previsoes --sem-coleta",
-   "citacao": "SCRUTINIUMS. Referência experimental B0 semanal (W1, W2, W3, W4), submercado SE, rodada de 19/12/2026: R$ 60,39/MWh, submercado SE, 05/12/2026 a 11/12/2026. Observatório Brasileiro do Setor Elétrico, 2026. Dados primários: CCEE, PLD_HORARIO (PLD horário por submercado) (recurso pld_horario_2026, capturado em 18/12/2026). Versão energia-0.1.0, código 44a4c34102d7, publicada em 19/12/2026. Disponível em: https://scrutiniums.com/setor-eletrico."
+   "citacao": "SCRUTINIUMS. Referência experimental B0 semanal (W1, W2, W3, W4), submercado SE, rodada de 20/12/2026: R$ 88,34/MWh, submercado SE, 12/12/2026 a 18/12/2026. Observatório Brasileiro do Setor Elétrico, 2026. Dados primários: CCEE, PLD_HORARIO (PLD horário por submercado) (recurso pld_horario_2026, capturado em 19/12/2026). Versão energia-0.1.0, código fa36d6cbd8bd, publicada em 20/12/2026. Disponível em: https://scrutiniums.com/setor-eletrico."
   },
   "b0_semanal_S": {
-   "indicador": "Referência experimental B0 semanal (W1, W2, W3, W4), submercado S, rodada de 19/12/2026",
-   "valor_exibido": "R$ 60,39/MWh",
-   "valor_calculo": 60.3869,
+   "indicador": "Referência experimental B0 semanal (W1, W2, W3, W4), submercado S, rodada de 20/12/2026",
+   "valor_exibido": "R$ 88,34/MWh",
+   "valor_calculo": 88.3364,
    "unidade": "R$/MWh",
    "periodo": {
-    "inicio": "2026-12-05",
-    "fim": "2026-12-11"
+    "inicio": "2026-12-12",
+    "fim": "2026-12-18"
    },
    "entidade": "submercado S",
-   "universo": "168 horas do PLD horário de 05/12/2026 a 11/12/2026; o mesmo número vale para as entregas W2026-12-26, W2027-01-02, W2027-01-09, W2027-01-16",
+   "universo": "168 horas do PLD horário de 12/12/2026 a 18/12/2026; o mesmo número vale para as entregas W2026-12-26, W2027-01-02, W2027-01-09, W2027-01-16",
    "filtros": [],
    "fonte": {
     "orgao": "CCEE",
@@ -8798,7 +8945,7 @@
     "url": "https://dadosabertos.ccee.org.br/dataset/pld_horario",
     "arquivo": null,
     "sha256": null,
-    "capturado_em": "2026-12-19T02:36:47Z",
+    "capturado_em": "2026-12-20T02:20:20Z",
     "publicado_em": null,
     "arquivos": [
      {
@@ -9135,6 +9282,13 @@
       "arquivo": "data/energia/bronze/ccee/ccee_pld_horario/pld_horario_2026/20261219T023647Z.192de8da14e5.csv.gz",
       "sha256": "192de8da14e561fdeb2bcc4ca0a7cf2a1d8781f57aba45d50791c25c869bfcdf",
       "capturado_em": "2026-12-19T02:36:47Z",
+      "publicado_em": null
+     },
+     {
+      "recurso": "pld_horario_2026",
+      "arquivo": "data/energia/bronze/ccee/ccee_pld_horario/pld_horario_2026/20261220T022020Z.6d179ccc0cd6.csv.gz",
+      "sha256": "6d179ccc0cd6d3791a93f24dfc3a95e4cdbb348f6f0fba2c4a30993832e14609",
+      "capturado_em": "2026-12-20T02:20:20Z",
       "publicado_em": null
      }
     ]
@@ -9144,12 +9298,12 @@
     "pld.S"
    ],
    "chaves_total": null,
-   "consulta": "silver ccee_pld_horario, série pld.S, referências de 2026-12-05T00:00 a 2026-12-11T23:00 (hora de Brasília), como estavam no corte 2026-12-19T10:00:00Z (base.como_estava_em)",
+   "consulta": "silver ccee_pld_horario, série pld.S, referências de 2026-12-12T00:00 a 2026-12-18T23:00 (hora de Brasília), como estavam no corte 2026-12-20T10:00:00Z (base.como_estava_em)",
    "manifesto": null,
    "formula": "B0 = Σ PLD_h ÷ n nas horas do último período completo elegível no corte (fim excluído), limitado à faixa [piso médio, teto estrutural médio] da entrega",
    "numerador": {
     "descricao": "Σ PLD_h das 168 horas (R$/MWh)",
-    "valor": 10145.0
+    "valor": 14840.52
    },
    "denominador": {
     "descricao": "horas do período",
@@ -9161,20 +9315,20 @@
    "tratamento_ausencia": "Hora ausente deixa o período sem média e a célula sem número, com o motivo; nunca média parcial.",
    "versao": {
     "pipeline": "energia-0.1.0",
-    "codigo": "44a4c34102d7",
-    "publicacao": "2026-12-19T14:46:41Z"
+    "codigo": "fa36d6cbd8bd",
+    "publicacao": "2026-12-20T14:57:18Z"
    },
-   "revisoes": "Nenhuma revisão detectada entre as capturas integradas. Verificação em 2026-12-19.",
+   "revisoes": "Nenhuma revisão detectada entre as capturas integradas. Verificação em 2026-12-20.",
    "testes": [
     {
      "nome": "Média refeita hora a hora com o dado como estava no corte (sem as somas acumuladas da emissão)",
      "resultado": "aprovado",
-     "detalhe": "refeita 60.386905; arquivada 60.3869; diferença 0.000005 R$/MWh"
+     "detalhe": "refeita 88.336429; arquivada 88.3364; diferença 0.000029 R$/MWh"
     },
     {
      "nome": "Dado usado capturado até o corte (sem olhar para o futuro)",
      "resultado": "aprovado",
-     "detalhe": "capturado_em 2026-12-12T03:19:59Z; corte 2026-12-19T10:00:00Z"
+     "detalhe": "capturado_em 2026-12-18T02:43:13Z; corte 2026-12-20T10:00:00Z"
     },
     {
      "nome": "Reexecução das células arquivadas com este B0",
@@ -9198,19 +9352,19 @@
     }
    ],
    "reproducao": "python3 pipeline/energia/executar_modulo.py previsoes --sem-coleta",
-   "citacao": "SCRUTINIUMS. Referência experimental B0 semanal (W1, W2, W3, W4), submercado S, rodada de 19/12/2026: R$ 60,39/MWh, submercado S, 05/12/2026 a 11/12/2026. Observatório Brasileiro do Setor Elétrico, 2026. Dados primários: CCEE, PLD_HORARIO (PLD horário por submercado) (recurso pld_horario_2026, capturado em 18/12/2026). Versão energia-0.1.0, código 44a4c34102d7, publicada em 19/12/2026. Disponível em: https://scrutiniums.com/setor-eletrico."
+   "citacao": "SCRUTINIUMS. Referência experimental B0 semanal (W1, W2, W3, W4), submercado S, rodada de 20/12/2026: R$ 88,34/MWh, submercado S, 12/12/2026 a 18/12/2026. Observatório Brasileiro do Setor Elétrico, 2026. Dados primários: CCEE, PLD_HORARIO (PLD horário por submercado) (recurso pld_horario_2026, capturado em 19/12/2026). Versão energia-0.1.0, código fa36d6cbd8bd, publicada em 20/12/2026. Disponível em: https://scrutiniums.com/setor-eletrico."
   },
   "b0_semanal_NE": {
-   "indicador": "Referência experimental B0 semanal (W1, W2, W3, W4), submercado NE, rodada de 19/12/2026",
-   "valor_exibido": "R$ 60,39/MWh",
-   "valor_calculo": 60.3868,
+   "indicador": "Referência experimental B0 semanal (W1, W2, W3, W4), submercado NE, rodada de 20/12/2026",
+   "valor_exibido": "R$ 88,34/MWh",
+   "valor_calculo": 88.3368,
    "unidade": "R$/MWh",
    "periodo": {
-    "inicio": "2026-12-05",
-    "fim": "2026-12-11"
+    "inicio": "2026-12-12",
+    "fim": "2026-12-18"
    },
    "entidade": "submercado NE",
-   "universo": "168 horas do PLD horário de 05/12/2026 a 11/12/2026; o mesmo número vale para as entregas W2026-12-26, W2027-01-02, W2027-01-09, W2027-01-16",
+   "universo": "168 horas do PLD horário de 12/12/2026 a 18/12/2026; o mesmo número vale para as entregas W2026-12-26, W2027-01-02, W2027-01-09, W2027-01-16",
    "filtros": [],
    "fonte": {
     "orgao": "CCEE",
@@ -9219,7 +9373,7 @@
     "url": "https://dadosabertos.ccee.org.br/dataset/pld_horario",
     "arquivo": null,
     "sha256": null,
-    "capturado_em": "2026-12-19T02:36:47Z",
+    "capturado_em": "2026-12-20T02:20:20Z",
     "publicado_em": null,
     "arquivos": [
      {
@@ -9556,6 +9710,13 @@
       "arquivo": "data/energia/bronze/ccee/ccee_pld_horario/pld_horario_2026/20261219T023647Z.192de8da14e5.csv.gz",
       "sha256": "192de8da14e561fdeb2bcc4ca0a7cf2a1d8781f57aba45d50791c25c869bfcdf",
       "capturado_em": "2026-12-19T02:36:47Z",
+      "publicado_em": null
+     },
+     {
+      "recurso": "pld_horario_2026",
+      "arquivo": "data/energia/bronze/ccee/ccee_pld_horario/pld_horario_2026/20261220T022020Z.6d179ccc0cd6.csv.gz",
+      "sha256": "6d179ccc0cd6d3791a93f24dfc3a95e4cdbb348f6f0fba2c4a30993832e14609",
+      "capturado_em": "2026-12-20T02:20:20Z",
       "publicado_em": null
      }
     ]
@@ -9565,12 +9726,12 @@
     "pld.NE"
    ],
    "chaves_total": null,
-   "consulta": "silver ccee_pld_horario, série pld.NE, referências de 2026-12-05T00:00 a 2026-12-11T23:00 (hora de Brasília), como estavam no corte 2026-12-19T10:00:00Z (base.como_estava_em)",
+   "consulta": "silver ccee_pld_horario, série pld.NE, referências de 2026-12-12T00:00 a 2026-12-18T23:00 (hora de Brasília), como estavam no corte 2026-12-20T10:00:00Z (base.como_estava_em)",
    "manifesto": null,
    "formula": "B0 = Σ PLD_h ÷ n nas horas do último período completo elegível no corte (fim excluído), limitado à faixa [piso médio, teto estrutural médio] da entrega",
    "numerador": {
     "descricao": "Σ PLD_h das 168 horas (R$/MWh)",
-    "valor": 10144.98
+    "valor": 14840.58
    },
    "denominador": {
     "descricao": "horas do período",
@@ -9582,20 +9743,20 @@
    "tratamento_ausencia": "Hora ausente deixa o período sem média e a célula sem número, com o motivo; nunca média parcial.",
    "versao": {
     "pipeline": "energia-0.1.0",
-    "codigo": "44a4c34102d7",
-    "publicacao": "2026-12-19T14:46:41Z"
+    "codigo": "fa36d6cbd8bd",
+    "publicacao": "2026-12-20T14:57:18Z"
    },
-   "revisoes": "Nenhuma revisão detectada entre as capturas integradas. Verificação em 2026-12-19.",
+   "revisoes": "Nenhuma revisão detectada entre as capturas integradas. Verificação em 2026-12-20.",
    "testes": [
     {
      "nome": "Média refeita hora a hora com o dado como estava no corte (sem as somas acumuladas da emissão)",
      "resultado": "aprovado",
-     "detalhe": "refeita 60.386786; arquivada 60.3868; diferença 0.000014 R$/MWh"
+     "detalhe": "refeita 88.336786; arquivada 88.3368; diferença 0.000014 R$/MWh"
     },
     {
      "nome": "Dado usado capturado até o corte (sem olhar para o futuro)",
      "resultado": "aprovado",
-     "detalhe": "capturado_em 2026-12-12T03:19:59Z; corte 2026-12-19T10:00:00Z"
+     "detalhe": "capturado_em 2026-12-18T02:43:13Z; corte 2026-12-20T10:00:00Z"
     },
     {
      "nome": "Reexecução das células arquivadas com este B0",
@@ -9619,19 +9780,19 @@
     }
    ],
    "reproducao": "python3 pipeline/energia/executar_modulo.py previsoes --sem-coleta",
-   "citacao": "SCRUTINIUMS. Referência experimental B0 semanal (W1, W2, W3, W4), submercado NE, rodada de 19/12/2026: R$ 60,39/MWh, submercado NE, 05/12/2026 a 11/12/2026. Observatório Brasileiro do Setor Elétrico, 2026. Dados primários: CCEE, PLD_HORARIO (PLD horário por submercado) (recurso pld_horario_2026, capturado em 18/12/2026). Versão energia-0.1.0, código 44a4c34102d7, publicada em 19/12/2026. Disponível em: https://scrutiniums.com/setor-eletrico."
+   "citacao": "SCRUTINIUMS. Referência experimental B0 semanal (W1, W2, W3, W4), submercado NE, rodada de 20/12/2026: R$ 88,34/MWh, submercado NE, 12/12/2026 a 18/12/2026. Observatório Brasileiro do Setor Elétrico, 2026. Dados primários: CCEE, PLD_HORARIO (PLD horário por submercado) (recurso pld_horario_2026, capturado em 19/12/2026). Versão energia-0.1.0, código fa36d6cbd8bd, publicada em 20/12/2026. Disponível em: https://scrutiniums.com/setor-eletrico."
   },
   "b0_semanal_N": {
-   "indicador": "Referência experimental B0 semanal (W1, W2, W3, W4), submercado N, rodada de 19/12/2026",
-   "valor_exibido": "R$ 60,39/MWh",
-   "valor_calculo": 60.387,
+   "indicador": "Referência experimental B0 semanal (W1, W2, W3, W4), submercado N, rodada de 20/12/2026",
+   "valor_exibido": "R$ 88,34/MWh",
+   "valor_calculo": 88.3376,
    "unidade": "R$/MWh",
    "periodo": {
-    "inicio": "2026-12-05",
-    "fim": "2026-12-11"
+    "inicio": "2026-12-12",
+    "fim": "2026-12-18"
    },
    "entidade": "submercado N",
-   "universo": "168 horas do PLD horário de 05/12/2026 a 11/12/2026; o mesmo número vale para as entregas W2026-12-26, W2027-01-02, W2027-01-09, W2027-01-16",
+   "universo": "168 horas do PLD horário de 12/12/2026 a 18/12/2026; o mesmo número vale para as entregas W2026-12-26, W2027-01-02, W2027-01-09, W2027-01-16",
    "filtros": [],
    "fonte": {
     "orgao": "CCEE",
@@ -9640,7 +9801,7 @@
     "url": "https://dadosabertos.ccee.org.br/dataset/pld_horario",
     "arquivo": null,
     "sha256": null,
-    "capturado_em": "2026-12-19T02:36:47Z",
+    "capturado_em": "2026-12-20T02:20:20Z",
     "publicado_em": null,
     "arquivos": [
      {
@@ -9978,6 +10139,13 @@
       "sha256": "192de8da14e561fdeb2bcc4ca0a7cf2a1d8781f57aba45d50791c25c869bfcdf",
       "capturado_em": "2026-12-19T02:36:47Z",
       "publicado_em": null
+     },
+     {
+      "recurso": "pld_horario_2026",
+      "arquivo": "data/energia/bronze/ccee/ccee_pld_horario/pld_horario_2026/20261220T022020Z.6d179ccc0cd6.csv.gz",
+      "sha256": "6d179ccc0cd6d3791a93f24dfc3a95e4cdbb348f6f0fba2c4a30993832e14609",
+      "capturado_em": "2026-12-20T02:20:20Z",
+      "publicado_em": null
      }
     ]
    },
@@ -9986,12 +10154,12 @@
     "pld.N"
    ],
    "chaves_total": null,
-   "consulta": "silver ccee_pld_horario, série pld.N, referências de 2026-12-05T00:00 a 2026-12-11T23:00 (hora de Brasília), como estavam no corte 2026-12-19T10:00:00Z (base.como_estava_em)",
+   "consulta": "silver ccee_pld_horario, série pld.N, referências de 2026-12-12T00:00 a 2026-12-18T23:00 (hora de Brasília), como estavam no corte 2026-12-20T10:00:00Z (base.como_estava_em)",
    "manifesto": null,
    "formula": "B0 = Σ PLD_h ÷ n nas horas do último período completo elegível no corte (fim excluído), limitado à faixa [piso médio, teto estrutural médio] da entrega",
    "numerador": {
     "descricao": "Σ PLD_h das 168 horas (R$/MWh)",
-    "valor": 10145.02
+    "valor": 14840.71
    },
    "denominador": {
     "descricao": "horas do período",
@@ -10003,20 +10171,20 @@
    "tratamento_ausencia": "Hora ausente deixa o período sem média e a célula sem número, com o motivo; nunca média parcial.",
    "versao": {
     "pipeline": "energia-0.1.0",
-    "codigo": "44a4c34102d7",
-    "publicacao": "2026-12-19T14:46:41Z"
+    "codigo": "fa36d6cbd8bd",
+    "publicacao": "2026-12-20T14:57:18Z"
    },
-   "revisoes": "Nenhuma revisão detectada entre as capturas integradas. Verificação em 2026-12-19.",
+   "revisoes": "Nenhuma revisão detectada entre as capturas integradas. Verificação em 2026-12-20.",
    "testes": [
     {
      "nome": "Média refeita hora a hora com o dado como estava no corte (sem as somas acumuladas da emissão)",
      "resultado": "aprovado",
-     "detalhe": "refeita 60.387024; arquivada 60.3870; diferença 0.000024 R$/MWh"
+     "detalhe": "refeita 88.337560; arquivada 88.3376; diferença 0.000040 R$/MWh"
     },
     {
      "nome": "Dado usado capturado até o corte (sem olhar para o futuro)",
      "resultado": "aprovado",
-     "detalhe": "capturado_em 2026-12-12T03:19:59Z; corte 2026-12-19T10:00:00Z"
+     "detalhe": "capturado_em 2026-12-18T02:43:13Z; corte 2026-12-20T10:00:00Z"
     },
     {
      "nome": "Reexecução das células arquivadas com este B0",
@@ -10040,10 +10208,10 @@
     }
    ],
    "reproducao": "python3 pipeline/energia/executar_modulo.py previsoes --sem-coleta",
-   "citacao": "SCRUTINIUMS. Referência experimental B0 semanal (W1, W2, W3, W4), submercado N, rodada de 19/12/2026: R$ 60,39/MWh, submercado N, 05/12/2026 a 11/12/2026. Observatório Brasileiro do Setor Elétrico, 2026. Dados primários: CCEE, PLD_HORARIO (PLD horário por submercado) (recurso pld_horario_2026, capturado em 18/12/2026). Versão energia-0.1.0, código 44a4c34102d7, publicada em 19/12/2026. Disponível em: https://scrutiniums.com/setor-eletrico."
+   "citacao": "SCRUTINIUMS. Referência experimental B0 semanal (W1, W2, W3, W4), submercado N, rodada de 20/12/2026: R$ 88,34/MWh, submercado N, 12/12/2026 a 18/12/2026. Observatório Brasileiro do Setor Elétrico, 2026. Dados primários: CCEE, PLD_HORARIO (PLD horário por submercado) (recurso pld_horario_2026, capturado em 19/12/2026). Versão energia-0.1.0, código fa36d6cbd8bd, publicada em 20/12/2026. Disponível em: https://scrutiniums.com/setor-eletrico."
   },
   "b0_mensal_SE": {
-   "indicador": "Referência experimental B0 mensal (M1, M2, M3), submercado SE, rodada de 19/12/2026",
+   "indicador": "Referência experimental B0 mensal (M1, M2, M3), submercado SE, rodada de 20/12/2026",
    "valor_exibido": "R$ 85,37/MWh",
    "valor_calculo": 85.3697,
    "unidade": "R$/MWh",
@@ -10061,7 +10229,7 @@
     "url": "https://dadosabertos.ccee.org.br/dataset/pld_horario",
     "arquivo": null,
     "sha256": null,
-    "capturado_em": "2026-12-19T02:36:47Z",
+    "capturado_em": "2026-12-20T02:20:20Z",
     "publicado_em": null,
     "arquivos": [
      {
@@ -10399,6 +10567,13 @@
       "sha256": "192de8da14e561fdeb2bcc4ca0a7cf2a1d8781f57aba45d50791c25c869bfcdf",
       "capturado_em": "2026-12-19T02:36:47Z",
       "publicado_em": null
+     },
+     {
+      "recurso": "pld_horario_2026",
+      "arquivo": "data/energia/bronze/ccee/ccee_pld_horario/pld_horario_2026/20261220T022020Z.6d179ccc0cd6.csv.gz",
+      "sha256": "6d179ccc0cd6d3791a93f24dfc3a95e4cdbb348f6f0fba2c4a30993832e14609",
+      "capturado_em": "2026-12-20T02:20:20Z",
+      "publicado_em": null
      }
     ]
    },
@@ -10407,7 +10582,7 @@
     "pld.SE"
    ],
    "chaves_total": null,
-   "consulta": "silver ccee_pld_horario, série pld.SE, referências de 2026-11-01T00:00 a 2026-11-30T23:00 (hora de Brasília), como estavam no corte 2026-12-19T10:00:00Z (base.como_estava_em)",
+   "consulta": "silver ccee_pld_horario, série pld.SE, referências de 2026-11-01T00:00 a 2026-11-30T23:00 (hora de Brasília), como estavam no corte 2026-12-20T10:00:00Z (base.como_estava_em)",
    "manifesto": null,
    "formula": "B0 = Σ PLD_h ÷ n nas horas do último período completo elegível no corte (fim excluído), limitado à faixa [piso médio, teto estrutural médio] da entrega",
    "numerador": {
@@ -10424,10 +10599,10 @@
    "tratamento_ausencia": "Hora ausente deixa o período sem média e a célula sem número, com o motivo; nunca média parcial.",
    "versao": {
     "pipeline": "energia-0.1.0",
-    "codigo": "44a4c34102d7",
-    "publicacao": "2026-12-19T14:46:41Z"
+    "codigo": "fa36d6cbd8bd",
+    "publicacao": "2026-12-20T14:57:18Z"
    },
-   "revisoes": "Nenhuma revisão detectada entre as capturas integradas. Verificação em 2026-12-19.",
+   "revisoes": "Nenhuma revisão detectada entre as capturas integradas. Verificação em 2026-12-20.",
    "testes": [
     {
      "nome": "Média refeita hora a hora com o dado como estava no corte (sem as somas acumuladas da emissão)",
@@ -10437,7 +10612,7 @@
     {
      "nome": "Dado usado capturado até o corte (sem olhar para o futuro)",
      "resultado": "aprovado",
-     "detalhe": "capturado_em 2026-12-12T03:19:59Z; corte 2026-12-19T10:00:00Z"
+     "detalhe": "capturado_em 2026-12-12T03:19:59Z; corte 2026-12-20T10:00:00Z"
     },
     {
      "nome": "Reexecução das células arquivadas com este B0",
@@ -10461,10 +10636,10 @@
     }
    ],
    "reproducao": "python3 pipeline/energia/executar_modulo.py previsoes --sem-coleta",
-   "citacao": "SCRUTINIUMS. Referência experimental B0 mensal (M1, M2, M3), submercado SE, rodada de 19/12/2026: R$ 85,37/MWh, submercado SE, 01/11/2026 a 30/11/2026. Observatório Brasileiro do Setor Elétrico, 2026. Dados primários: CCEE, PLD_HORARIO (PLD horário por submercado) (recurso pld_horario_2026, capturado em 18/12/2026). Versão energia-0.1.0, código 44a4c34102d7, publicada em 19/12/2026. Disponível em: https://scrutiniums.com/setor-eletrico."
+   "citacao": "SCRUTINIUMS. Referência experimental B0 mensal (M1, M2, M3), submercado SE, rodada de 20/12/2026: R$ 85,37/MWh, submercado SE, 01/11/2026 a 30/11/2026. Observatório Brasileiro do Setor Elétrico, 2026. Dados primários: CCEE, PLD_HORARIO (PLD horário por submercado) (recurso pld_horario_2026, capturado em 19/12/2026). Versão energia-0.1.0, código fa36d6cbd8bd, publicada em 20/12/2026. Disponível em: https://scrutiniums.com/setor-eletrico."
   },
   "b0_mensal_S": {
-   "indicador": "Referência experimental B0 mensal (M1, M2, M3), submercado S, rodada de 19/12/2026",
+   "indicador": "Referência experimental B0 mensal (M1, M2, M3), submercado S, rodada de 20/12/2026",
    "valor_exibido": "R$ 85,37/MWh",
    "valor_calculo": 85.3694,
    "unidade": "R$/MWh",
@@ -10482,7 +10657,7 @@
     "url": "https://dadosabertos.ccee.org.br/dataset/pld_horario",
     "arquivo": null,
     "sha256": null,
-    "capturado_em": "2026-12-19T02:36:47Z",
+    "capturado_em": "2026-12-20T02:20:20Z",
     "publicado_em": null,
     "arquivos": [
      {
@@ -10820,6 +10995,13 @@
       "sha256": "192de8da14e561fdeb2bcc4ca0a7cf2a1d8781f57aba45d50791c25c869bfcdf",
       "capturado_em": "2026-12-19T02:36:47Z",
       "publicado_em": null
+     },
+     {
+      "recurso": "pld_horario_2026",
+      "arquivo": "data/energia/bronze/ccee/ccee_pld_horario/pld_horario_2026/20261220T022020Z.6d179ccc0cd6.csv.gz",
+      "sha256": "6d179ccc0cd6d3791a93f24dfc3a95e4cdbb348f6f0fba2c4a30993832e14609",
+      "capturado_em": "2026-12-20T02:20:20Z",
+      "publicado_em": null
      }
     ]
    },
@@ -10828,7 +11010,7 @@
     "pld.S"
    ],
    "chaves_total": null,
-   "consulta": "silver ccee_pld_horario, série pld.S, referências de 2026-11-01T00:00 a 2026-11-30T23:00 (hora de Brasília), como estavam no corte 2026-12-19T10:00:00Z (base.como_estava_em)",
+   "consulta": "silver ccee_pld_horario, série pld.S, referências de 2026-11-01T00:00 a 2026-11-30T23:00 (hora de Brasília), como estavam no corte 2026-12-20T10:00:00Z (base.como_estava_em)",
    "manifesto": null,
    "formula": "B0 = Σ PLD_h ÷ n nas horas do último período completo elegível no corte (fim excluído), limitado à faixa [piso médio, teto estrutural médio] da entrega",
    "numerador": {
@@ -10845,10 +11027,10 @@
    "tratamento_ausencia": "Hora ausente deixa o período sem média e a célula sem número, com o motivo; nunca média parcial.",
    "versao": {
     "pipeline": "energia-0.1.0",
-    "codigo": "44a4c34102d7",
-    "publicacao": "2026-12-19T14:46:41Z"
+    "codigo": "fa36d6cbd8bd",
+    "publicacao": "2026-12-20T14:57:18Z"
    },
-   "revisoes": "Nenhuma revisão detectada entre as capturas integradas. Verificação em 2026-12-19.",
+   "revisoes": "Nenhuma revisão detectada entre as capturas integradas. Verificação em 2026-12-20.",
    "testes": [
     {
      "nome": "Média refeita hora a hora com o dado como estava no corte (sem as somas acumuladas da emissão)",
@@ -10858,7 +11040,7 @@
     {
      "nome": "Dado usado capturado até o corte (sem olhar para o futuro)",
      "resultado": "aprovado",
-     "detalhe": "capturado_em 2026-12-12T03:19:59Z; corte 2026-12-19T10:00:00Z"
+     "detalhe": "capturado_em 2026-12-12T03:19:59Z; corte 2026-12-20T10:00:00Z"
     },
     {
      "nome": "Reexecução das células arquivadas com este B0",
@@ -10882,10 +11064,10 @@
     }
    ],
    "reproducao": "python3 pipeline/energia/executar_modulo.py previsoes --sem-coleta",
-   "citacao": "SCRUTINIUMS. Referência experimental B0 mensal (M1, M2, M3), submercado S, rodada de 19/12/2026: R$ 85,37/MWh, submercado S, 01/11/2026 a 30/11/2026. Observatório Brasileiro do Setor Elétrico, 2026. Dados primários: CCEE, PLD_HORARIO (PLD horário por submercado) (recurso pld_horario_2026, capturado em 18/12/2026). Versão energia-0.1.0, código 44a4c34102d7, publicada em 19/12/2026. Disponível em: https://scrutiniums.com/setor-eletrico."
+   "citacao": "SCRUTINIUMS. Referência experimental B0 mensal (M1, M2, M3), submercado S, rodada de 20/12/2026: R$ 85,37/MWh, submercado S, 01/11/2026 a 30/11/2026. Observatório Brasileiro do Setor Elétrico, 2026. Dados primários: CCEE, PLD_HORARIO (PLD horário por submercado) (recurso pld_horario_2026, capturado em 19/12/2026). Versão energia-0.1.0, código fa36d6cbd8bd, publicada em 20/12/2026. Disponível em: https://scrutiniums.com/setor-eletrico."
   },
   "b0_mensal_NE": {
-   "indicador": "Referência experimental B0 mensal (M1, M2, M3), submercado NE, rodada de 19/12/2026",
+   "indicador": "Referência experimental B0 mensal (M1, M2, M3), submercado NE, rodada de 20/12/2026",
    "valor_exibido": "R$ 85,37/MWh",
    "valor_calculo": 85.3696,
    "unidade": "R$/MWh",
@@ -10903,7 +11085,7 @@
     "url": "https://dadosabertos.ccee.org.br/dataset/pld_horario",
     "arquivo": null,
     "sha256": null,
-    "capturado_em": "2026-12-19T02:36:47Z",
+    "capturado_em": "2026-12-20T02:20:20Z",
     "publicado_em": null,
     "arquivos": [
      {
@@ -11241,6 +11423,13 @@
       "sha256": "192de8da14e561fdeb2bcc4ca0a7cf2a1d8781f57aba45d50791c25c869bfcdf",
       "capturado_em": "2026-12-19T02:36:47Z",
       "publicado_em": null
+     },
+     {
+      "recurso": "pld_horario_2026",
+      "arquivo": "data/energia/bronze/ccee/ccee_pld_horario/pld_horario_2026/20261220T022020Z.6d179ccc0cd6.csv.gz",
+      "sha256": "6d179ccc0cd6d3791a93f24dfc3a95e4cdbb348f6f0fba2c4a30993832e14609",
+      "capturado_em": "2026-12-20T02:20:20Z",
+      "publicado_em": null
      }
     ]
    },
@@ -11249,7 +11438,7 @@
     "pld.NE"
    ],
    "chaves_total": null,
-   "consulta": "silver ccee_pld_horario, série pld.NE, referências de 2026-11-01T00:00 a 2026-11-30T23:00 (hora de Brasília), como estavam no corte 2026-12-19T10:00:00Z (base.como_estava_em)",
+   "consulta": "silver ccee_pld_horario, série pld.NE, referências de 2026-11-01T00:00 a 2026-11-30T23:00 (hora de Brasília), como estavam no corte 2026-12-20T10:00:00Z (base.como_estava_em)",
    "manifesto": null,
    "formula": "B0 = Σ PLD_h ÷ n nas horas do último período completo elegível no corte (fim excluído), limitado à faixa [piso médio, teto estrutural médio] da entrega",
    "numerador": {
@@ -11266,10 +11455,10 @@
    "tratamento_ausencia": "Hora ausente deixa o período sem média e a célula sem número, com o motivo; nunca média parcial.",
    "versao": {
     "pipeline": "energia-0.1.0",
-    "codigo": "44a4c34102d7",
-    "publicacao": "2026-12-19T14:46:41Z"
+    "codigo": "fa36d6cbd8bd",
+    "publicacao": "2026-12-20T14:57:18Z"
    },
-   "revisoes": "Nenhuma revisão detectada entre as capturas integradas. Verificação em 2026-12-19.",
+   "revisoes": "Nenhuma revisão detectada entre as capturas integradas. Verificação em 2026-12-20.",
    "testes": [
     {
      "nome": "Média refeita hora a hora com o dado como estava no corte (sem as somas acumuladas da emissão)",
@@ -11279,7 +11468,7 @@
     {
      "nome": "Dado usado capturado até o corte (sem olhar para o futuro)",
      "resultado": "aprovado",
-     "detalhe": "capturado_em 2026-12-12T03:19:59Z; corte 2026-12-19T10:00:00Z"
+     "detalhe": "capturado_em 2026-12-12T03:19:59Z; corte 2026-12-20T10:00:00Z"
     },
     {
      "nome": "Reexecução das células arquivadas com este B0",
@@ -11303,10 +11492,10 @@
     }
    ],
    "reproducao": "python3 pipeline/energia/executar_modulo.py previsoes --sem-coleta",
-   "citacao": "SCRUTINIUMS. Referência experimental B0 mensal (M1, M2, M3), submercado NE, rodada de 19/12/2026: R$ 85,37/MWh, submercado NE, 01/11/2026 a 30/11/2026. Observatório Brasileiro do Setor Elétrico, 2026. Dados primários: CCEE, PLD_HORARIO (PLD horário por submercado) (recurso pld_horario_2026, capturado em 18/12/2026). Versão energia-0.1.0, código 44a4c34102d7, publicada em 19/12/2026. Disponível em: https://scrutiniums.com/setor-eletrico."
+   "citacao": "SCRUTINIUMS. Referência experimental B0 mensal (M1, M2, M3), submercado NE, rodada de 20/12/2026: R$ 85,37/MWh, submercado NE, 01/11/2026 a 30/11/2026. Observatório Brasileiro do Setor Elétrico, 2026. Dados primários: CCEE, PLD_HORARIO (PLD horário por submercado) (recurso pld_horario_2026, capturado em 19/12/2026). Versão energia-0.1.0, código fa36d6cbd8bd, publicada em 20/12/2026. Disponível em: https://scrutiniums.com/setor-eletrico."
   },
   "b0_mensal_N": {
-   "indicador": "Referência experimental B0 mensal (M1, M2, M3), submercado N, rodada de 19/12/2026",
+   "indicador": "Referência experimental B0 mensal (M1, M2, M3), submercado N, rodada de 20/12/2026",
    "valor_exibido": "R$ 85,37/MWh",
    "valor_calculo": 85.3697,
    "unidade": "R$/MWh",
@@ -11324,7 +11513,7 @@
     "url": "https://dadosabertos.ccee.org.br/dataset/pld_horario",
     "arquivo": null,
     "sha256": null,
-    "capturado_em": "2026-12-19T02:36:47Z",
+    "capturado_em": "2026-12-20T02:20:20Z",
     "publicado_em": null,
     "arquivos": [
      {
@@ -11662,6 +11851,13 @@
       "sha256": "192de8da14e561fdeb2bcc4ca0a7cf2a1d8781f57aba45d50791c25c869bfcdf",
       "capturado_em": "2026-12-19T02:36:47Z",
       "publicado_em": null
+     },
+     {
+      "recurso": "pld_horario_2026",
+      "arquivo": "data/energia/bronze/ccee/ccee_pld_horario/pld_horario_2026/20261220T022020Z.6d179ccc0cd6.csv.gz",
+      "sha256": "6d179ccc0cd6d3791a93f24dfc3a95e4cdbb348f6f0fba2c4a30993832e14609",
+      "capturado_em": "2026-12-20T02:20:20Z",
+      "publicado_em": null
      }
     ]
    },
@@ -11670,7 +11866,7 @@
     "pld.N"
    ],
    "chaves_total": null,
-   "consulta": "silver ccee_pld_horario, série pld.N, referências de 2026-11-01T00:00 a 2026-11-30T23:00 (hora de Brasília), como estavam no corte 2026-12-19T10:00:00Z (base.como_estava_em)",
+   "consulta": "silver ccee_pld_horario, série pld.N, referências de 2026-11-01T00:00 a 2026-11-30T23:00 (hora de Brasília), como estavam no corte 2026-12-20T10:00:00Z (base.como_estava_em)",
    "manifesto": null,
    "formula": "B0 = Σ PLD_h ÷ n nas horas do último período completo elegível no corte (fim excluído), limitado à faixa [piso médio, teto estrutural médio] da entrega",
    "numerador": {
@@ -11687,10 +11883,10 @@
    "tratamento_ausencia": "Hora ausente deixa o período sem média e a célula sem número, com o motivo; nunca média parcial.",
    "versao": {
     "pipeline": "energia-0.1.0",
-    "codigo": "44a4c34102d7",
-    "publicacao": "2026-12-19T14:46:41Z"
+    "codigo": "fa36d6cbd8bd",
+    "publicacao": "2026-12-20T14:57:18Z"
    },
-   "revisoes": "Nenhuma revisão detectada entre as capturas integradas. Verificação em 2026-12-19.",
+   "revisoes": "Nenhuma revisão detectada entre as capturas integradas. Verificação em 2026-12-20.",
    "testes": [
     {
      "nome": "Média refeita hora a hora com o dado como estava no corte (sem as somas acumuladas da emissão)",
@@ -11700,7 +11896,7 @@
     {
      "nome": "Dado usado capturado até o corte (sem olhar para o futuro)",
      "resultado": "aprovado",
-     "detalhe": "capturado_em 2026-12-12T03:19:59Z; corte 2026-12-19T10:00:00Z"
+     "detalhe": "capturado_em 2026-12-12T03:19:59Z; corte 2026-12-20T10:00:00Z"
     },
     {
      "nome": "Reexecução das células arquivadas com este B0",
@@ -11724,19 +11920,19 @@
     }
    ],
    "reproducao": "python3 pipeline/energia/executar_modulo.py previsoes --sem-coleta",
-   "citacao": "SCRUTINIUMS. Referência experimental B0 mensal (M1, M2, M3), submercado N, rodada de 19/12/2026: R$ 85,37/MWh, submercado N, 01/11/2026 a 30/11/2026. Observatório Brasileiro do Setor Elétrico, 2026. Dados primários: CCEE, PLD_HORARIO (PLD horário por submercado) (recurso pld_horario_2026, capturado em 18/12/2026). Versão energia-0.1.0, código 44a4c34102d7, publicada em 19/12/2026. Disponível em: https://scrutiniums.com/setor-eletrico."
+   "citacao": "SCRUTINIUMS. Referência experimental B0 mensal (M1, M2, M3), submercado N, rodada de 20/12/2026: R$ 85,37/MWh, submercado N, 01/11/2026 a 30/11/2026. Observatório Brasileiro do Setor Elétrico, 2026. Dados primários: CCEE, PLD_HORARIO (PLD horário por submercado) (recurso pld_horario_2026, capturado em 19/12/2026). Versão energia-0.1.0, código fa36d6cbd8bd, publicada em 20/12/2026. Disponível em: https://scrutiniums.com/setor-eletrico."
   }
  },
  "validacoes": [
   {
    "nome": "28 células por origem (7 horizontes × 4 submercados)",
    "resultado": "aprovado",
-   "detalhe": "1814 origens; 0 fora do esperado"
+   "detalhe": "1815 origens; 0 fora do esperado"
   },
   {
    "nome": "Treino do C2 só com entregas encerradas até o domingo de ajuste menos k dias",
    "resultado": "aprovado",
-   "detalhe": "10040 ajustes; 0 violações"
+   "detalhe": "10096 ajustes; 0 violações"
   },
   {
    "nome": "Previsões finitas, dentro da faixa de preço e quantis não cruzados",
@@ -11751,7 +11947,7 @@
   {
    "nome": "B0 refeito hora a hora por outro caminho (sem somas acumuladas)",
    "resultado": "aprovado",
-   "detalhe": "14512 valores de B0; maior diferença 5.00e-10 R$/MWh (tolerância 1e-6)"
+   "detalhe": "14520 valores de B0; maior diferença 5.00e-10 R$/MWh (tolerância 1e-6)"
   },
   {
    "nome": "MAE e cobertura P10 a P90 refeitos por outro leitor a partir dos CSV do teste retrospectivo",
@@ -11761,7 +11957,7 @@
   {
    "nome": "Reexecução das previsões B0 arquivadas",
    "resultado": "aprovado",
-   "detalhe": "1336 previsões refeitas com o dado como estava no corte; tolerância 0.005 R$/MWh"
+   "detalhe": "1364 previsões refeitas com o dado como estava no corte; tolerância 0.005 R$/MWh"
   }
  ],
  "downloads": [
