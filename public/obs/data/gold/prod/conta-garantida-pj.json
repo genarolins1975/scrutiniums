@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T15:39:42+00:00",
+ "gerado_em": "2026-12-21T20:10:54+00:00",
  "fonte": "BCB IF.data — carteiras por modalidade (relatórios 123/128), conglomerados prudenciais e instituições individuais",
  "frequencia": "trimestral",
  "anomes_list": [
@@ -209,9 +209,9 @@
     "npl_inst_pct": 2.35,
     "basileia_pct": 15.45,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 60.49,
-     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 28.35,
-     "Cheque especial - Prefixado": 502.16
+     "Conta garantida - Prefixado": 62.28,
+     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 26.37,
+     "Cheque especial - Prefixado": 499.6
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -263,9 +263,9 @@
     "npl_inst_pct": 4.26,
     "basileia_pct": 15.97,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 29.52,
-     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 73.79,
-     "Cheque especial - Prefixado": 475.35
+     "Conta garantida - Prefixado": 51.09,
+     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 71.24,
+     "Cheque especial - Prefixado": 483.73
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -292,9 +292,9 @@
     "npl_inst_pct": 4.11,
     "basileia_pct": 15.09,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 39.95,
-     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 23.02,
-     "Cheque especial - Prefixado": 508.19
+     "Conta garantida - Prefixado": 40.08,
+     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 23.26,
+     "Cheque especial - Prefixado": 508.26
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -321,9 +321,9 @@
     "npl_inst_pct": 4.11,
     "basileia_pct": 15.09,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 39.95,
-     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 23.02,
-     "Cheque especial - Prefixado": 508.19
+     "Conta garantida - Prefixado": 40.08,
+     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 23.26,
+     "Cheque especial - Prefixado": 508.26
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -425,9 +425,9 @@
     "npl_inst_pct": 2.55,
     "basileia_pct": 14.33,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 123.49,
-     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 22.59,
-     "Cheque especial - Prefixado": 592.99
+     "Conta garantida - Prefixado": 138.42,
+     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 25.06,
+     "Cheque especial - Prefixado": 696.39
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -454,9 +454,9 @@
     "npl_inst_pct": 2.55,
     "basileia_pct": 14.33,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 123.49,
-     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 22.59,
-     "Cheque especial - Prefixado": 592.99
+     "Conta garantida - Prefixado": 138.42,
+     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 25.06,
+     "Cheque especial - Prefixado": 696.39
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -483,9 +483,9 @@
     "npl_inst_pct": 2.08,
     "basileia_pct": 20.05,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 230.51,
-     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 22.49,
-     "Cheque especial - Prefixado": 271.84
+     "Conta garantida - Prefixado": 224.27,
+     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 22.4,
+     "Cheque especial - Prefixado": 273.9
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -562,7 +562,7 @@
     "npl_inst_pct": 6.75,
     "basileia_pct": 16.35,
     "taxas_novas": {
-     "Cheque especial - Prefixado": 433.0
+     "Cheque especial - Prefixado": 433.43
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -589,9 +589,9 @@
     "npl_inst_pct": 7.09,
     "basileia_pct": 15.31,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 351.73,
-     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 28.8,
-     "Cheque especial - Prefixado": 376.29
+     "Conta garantida - Prefixado": 364.59,
+     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 28.53,
+     "Cheque especial - Prefixado": 339.96
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -619,8 +619,8 @@
     "basileia_pct": 16.23,
     "taxas_novas": {
      "Conta garantida - Prefixado": 159.6,
-     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 29.23,
-     "Cheque especial - Prefixado": 213.26
+     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 28.44,
+     "Cheque especial - Prefixado": 224.2
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -672,9 +672,9 @@
     "npl_inst_pct": 4.62,
     "basileia_pct": 22.36,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 29.56,
-     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 27.36,
-     "Cheque especial - Prefixado": 460.36
+     "Conta garantida - Prefixado": 29.94,
+     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 26.73,
+     "Cheque especial - Prefixado": 412.35
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -801,9 +801,9 @@
     "npl_inst_pct": 2.88,
     "basileia_pct": 15.24,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 35.94,
-     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 27.82,
-     "Cheque especial - Prefixado": 153.37
+     "Conta garantida - Prefixado": 36.41,
+     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 27.87,
+     "Cheque especial - Prefixado": 145.93
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -905,7 +905,7 @@
     "npl_inst_pct": 8.78,
     "basileia_pct": 20.42,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1032,7 +1032,7 @@
     "npl_inst_pct": 1.84,
     "basileia_pct": 15.39,
     "taxas_novas": {
-     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 25.07,
+     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 24.99,
      "Cheque especial - Prefixado": 29.21
     },
     "taxa_casamento": "nome",
@@ -1060,7 +1060,7 @@
     "npl_inst_pct": null,
     "basileia_pct": 17.71,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 11.35
+     "Conta garantida - Prefixado": 17.12
     },
     "taxa_casamento": "nome"
    },
@@ -1078,7 +1078,7 @@
     "npl_inst_pct": null,
     "basileia_pct": 17.71,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 11.35
+     "Conta garantida - Prefixado": 17.12
     },
     "taxa_casamento": "cnpj8"
    },
@@ -1196,9 +1196,9 @@
     "npl_inst_pct": 1.82,
     "basileia_pct": 16.48,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 29.56,
-     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 27.36,
-     "Cheque especial - Prefixado": 460.36
+     "Conta garantida - Prefixado": 29.94,
+     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 26.73,
+     "Cheque especial - Prefixado": 412.35
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1476,7 +1476,7 @@
     "basileia_pct": 14.75,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1503,7 +1503,7 @@
     "npl_inst_pct": 9.38,
     "basileia_pct": 18.66,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1555,7 +1555,7 @@
     "npl_inst_pct": null,
     "basileia_pct": 24.54,
     "taxas_novas": {
-     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 21.19
+     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 20.52
     },
     "taxa_casamento": "nome"
    },
@@ -1599,7 +1599,7 @@
     "basileia_pct": 15.8,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1652,7 +1652,7 @@
     "basileia_pct": 21.44,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1805,7 +1805,7 @@
     "basileia_pct": 13.9,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1832,8 +1832,8 @@
     "npl_inst_pct": 6.78,
     "basileia_pct": 14.16,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 53.63,
-     "Cheque especial - Prefixado": 125.89
+     "Conta garantida - Prefixado": 54.34,
+     "Cheque especial - Prefixado": 119.76
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1860,8 +1860,8 @@
     "npl_inst_pct": 6.78,
     "basileia_pct": 14.16,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 53.63,
-     "Cheque especial - Prefixado": 125.89
+     "Conta garantida - Prefixado": 54.34,
+     "Cheque especial - Prefixado": 119.76
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -1889,7 +1889,7 @@
     "basileia_pct": 18.63,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1966,9 +1966,9 @@
     "npl_inst_pct": 10.09,
     "basileia_pct": 13.44,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 108.63,
-     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 30.61,
-     "Cheque especial - Prefixado": 422.6
+     "Conta garantida - Prefixado": 106.72,
+     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 29.04,
+     "Cheque especial - Prefixado": 418.69
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -1996,7 +1996,7 @@
     "basileia_pct": 24.49,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -2198,7 +2198,7 @@
     "npl_inst_pct": 17.67,
     "basileia_pct": 12.63,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -2400,7 +2400,7 @@
     "npl_inst_pct": 16.73,
     "basileia_pct": 12.53,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 45.7,
+     "Conta garantida - Prefixado": 46.03,
      "Conta garantida - Pós-fixado referenciado em juros flutuantes": 27.38
     },
     "taxa_casamento": "nome",
@@ -2428,7 +2428,7 @@
     "npl_inst_pct": 16.73,
     "basileia_pct": 12.53,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 45.7,
+     "Conta garantida - Prefixado": 46.03,
      "Conta garantida - Pós-fixado referenciado em juros flutuantes": 27.38
     },
     "taxa_casamento": "cnpj8",
@@ -2456,7 +2456,7 @@
     "npl_inst_pct": 4.95,
     "basileia_pct": 15.16,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -2484,7 +2484,7 @@
     "basileia_pct": 15.79,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -2536,7 +2536,7 @@
     "npl_inst_pct": 2.82,
     "basileia_pct": 24.02,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -2614,7 +2614,7 @@
     "basileia_pct": 18.07,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -2641,9 +2641,9 @@
     "npl_inst_pct": 0.42,
     "basileia_pct": 12.19,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 127.47,
+     "Conta garantida - Prefixado": 119.76,
      "Conta garantida - Pós-fixado referenciado em juros flutuantes": 32.71,
-     "Cheque especial - Prefixado": 201.95
+     "Cheque especial - Prefixado": 107.42
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -2670,9 +2670,9 @@
     "npl_inst_pct": 0.42,
     "basileia_pct": 12.19,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 127.47,
+     "Conta garantida - Prefixado": 119.76,
      "Conta garantida - Pós-fixado referenciado em juros flutuantes": 32.71,
-     "Cheque especial - Prefixado": 201.95
+     "Cheque especial - Prefixado": 107.42
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -2774,7 +2774,7 @@
     "npl_inst_pct": 5.64,
     "basileia_pct": 21.07,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -2801,8 +2801,8 @@
     "npl_inst_pct": 22.07,
     "basileia_pct": 13.95,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 94.23,
-     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 36.77
+     "Conta garantida - Prefixado": 95.36,
+     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 36.46
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -2829,8 +2829,8 @@
     "npl_inst_pct": 22.07,
     "basileia_pct": 13.95,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 94.23,
-     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 36.77
+     "Conta garantida - Prefixado": 95.36,
+     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 36.46
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -2857,7 +2857,7 @@
     "npl_inst_pct": 6.57,
     "basileia_pct": 26.94,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3060,7 +3060,7 @@
     "basileia_pct": 12.47,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3088,7 +3088,7 @@
     "basileia_pct": 14.99,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3216,7 +3216,7 @@
     "basileia_pct": 12.69,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3318,7 +3318,7 @@
     "npl_inst_pct": 5.54,
     "basileia_pct": 45.01,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3447,7 +3447,7 @@
     "npl_inst_pct": 3.98,
     "basileia_pct": 16.53,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3500,7 +3500,7 @@
     "basileia_pct": 17.38,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3580,7 +3580,7 @@
     "basileia_pct": 15.22,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3707,7 +3707,7 @@
     "npl_inst_pct": 2.91,
     "basileia_pct": 15.35,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3734,7 +3734,7 @@
     "npl_inst_pct": 5.08,
     "basileia_pct": 28.09,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3762,7 +3762,7 @@
     "basileia_pct": 13.58,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3915,7 +3915,7 @@
     "basileia_pct": 17.42,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3942,8 +3942,8 @@
     "npl_inst_pct": 10.33,
     "basileia_pct": 18.97,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 103.37,
-     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 33.11
+     "Conta garantida - Prefixado": 132.31,
+     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 34.5
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3970,8 +3970,8 @@
     "npl_inst_pct": 10.33,
     "basileia_pct": 18.97,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 103.37,
-     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 33.11
+     "Conta garantida - Prefixado": 132.31,
+     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 34.5
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -4023,7 +4023,7 @@
     "npl_inst_pct": 5.84,
     "basileia_pct": 22.53,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4075,7 +4075,7 @@
     "npl_inst_pct": 1.86,
     "basileia_pct": 15.82,
     "taxas_novas": {
-     "Cheque especial - Prefixado": 52.31
+     "Cheque especial - Prefixado": 65.7
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4102,7 +4102,7 @@
     "npl_inst_pct": 1.86,
     "basileia_pct": 15.82,
     "taxas_novas": {
-     "Cheque especial - Prefixado": 52.31
+     "Cheque especial - Prefixado": 65.7
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -4129,7 +4129,7 @@
     "npl_inst_pct": 2.12,
     "basileia_pct": 23.27,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4181,7 +4181,7 @@
     "npl_inst_pct": 9.94,
     "basileia_pct": 16.21,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4208,7 +4208,7 @@
     "npl_inst_pct": 3.4,
     "basileia_pct": 23.12,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4235,7 +4235,7 @@
     "npl_inst_pct": 5.19,
     "basileia_pct": 13.15,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4290,7 +4290,7 @@
     "basileia_pct": 19.93,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4317,7 +4317,7 @@
     "npl_inst_pct": 4.36,
     "basileia_pct": 16.27,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4369,7 +4369,7 @@
     "npl_inst_pct": 13.64,
     "basileia_pct": 13.98,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 43.55,
+     "Conta garantida - Prefixado": 44.47,
      "Conta garantida - Pós-fixado referenciado em juros flutuantes": 21.42
     },
     "taxa_casamento": "nome",
@@ -4472,7 +4472,7 @@
     "npl_inst_pct": 4.84,
     "basileia_pct": 16.65,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4500,7 +4500,7 @@
     "basileia_pct": 14.87,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4552,9 +4552,9 @@
     "npl_inst_pct": 8.79,
     "basileia_pct": 12.82,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 29.56,
-     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 27.36,
-     "Cheque especial - Prefixado": 460.36
+     "Conta garantida - Prefixado": 29.94,
+     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 26.73,
+     "Cheque especial - Prefixado": 412.35
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4582,7 +4582,7 @@
     "basileia_pct": 14.68,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4634,7 +4634,7 @@
     "npl_inst_pct": 5.05,
     "basileia_pct": 13.87,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 132.67,
+     "Conta garantida - Prefixado": 131.27,
      "Cheque especial - Prefixado": 189.07
     },
     "taxa_casamento": "nome",
@@ -4662,7 +4662,7 @@
     "npl_inst_pct": 4.23,
     "basileia_pct": 16.58,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4740,7 +4740,7 @@
     "basileia_pct": 18.02,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4768,7 +4768,7 @@
     "basileia_pct": 17.25,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4821,7 +4821,7 @@
     "basileia_pct": 15.5,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4926,7 +4926,7 @@
     "npl_inst_pct": 7.52,
     "basileia_pct": 13.92,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4954,7 +4954,7 @@
     "basileia_pct": 13.44,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4981,7 +4981,7 @@
     "npl_inst_pct": 2.87,
     "basileia_pct": 32.65,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -5034,7 +5034,7 @@
     "basileia_pct": 16.87,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -5087,7 +5087,7 @@
     "basileia_pct": 14.45,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -5189,7 +5189,7 @@
     "npl_inst_pct": 1.9,
     "basileia_pct": 14.23,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -5316,7 +5316,7 @@
     "npl_inst_pct": 4.87,
     "basileia_pct": 17.28,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -5368,7 +5368,7 @@
     "npl_inst_pct": 4.67,
     "basileia_pct": 22.61,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -5420,7 +5420,7 @@
     "npl_inst_pct": 34.76,
     "basileia_pct": 11.16,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 139.03,
+     "Conta garantida - Prefixado": 135.94,
      "Conta garantida - Pós-fixado referenciado em juros flutuantes": 23.5
     },
     "taxa_casamento": "nome",
@@ -5448,7 +5448,7 @@
     "npl_inst_pct": 34.76,
     "basileia_pct": 11.16,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 139.03,
+     "Conta garantida - Prefixado": 135.94,
      "Conta garantida - Pós-fixado referenciado em juros flutuantes": 23.5
     },
     "taxa_casamento": "cnpj8",
@@ -5477,7 +5477,7 @@
     "basileia_pct": 16.31,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -5505,7 +5505,7 @@
     "basileia_pct": 19.2,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -5662,7 +5662,7 @@
     "basileia_pct": 13.45,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -5790,7 +5790,7 @@
     "basileia_pct": 16.65,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -5867,7 +5867,7 @@
     "npl_inst_pct": 2.55,
     "basileia_pct": 15.86,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -5971,7 +5971,7 @@
     "npl_inst_pct": 7.48,
     "basileia_pct": 19.03,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6023,7 +6023,7 @@
     "npl_inst_pct": 2.78,
     "basileia_pct": 30.05,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6050,7 +6050,7 @@
     "npl_inst_pct": 3.28,
     "basileia_pct": 18.52,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6078,7 +6078,7 @@
     "basileia_pct": 14.57,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6106,7 +6106,7 @@
     "basileia_pct": 18.7,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6133,7 +6133,7 @@
     "npl_inst_pct": 3.7,
     "basileia_pct": 25.23,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6160,7 +6160,7 @@
     "npl_inst_pct": 8.61,
     "basileia_pct": 21.18,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6188,7 +6188,7 @@
     "basileia_pct": 17.32,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6216,7 +6216,7 @@
     "basileia_pct": 14.17,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6269,7 +6269,7 @@
     "basileia_pct": 15.64,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6297,7 +6297,7 @@
     "basileia_pct": 15.53,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6349,7 +6349,7 @@
     "npl_inst_pct": 10.39,
     "basileia_pct": 24.89,
     "taxas_novas": {
-     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 22.68
+     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 22.78
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6376,7 +6376,7 @@
     "npl_inst_pct": 5.77,
     "basileia_pct": 16.99,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6428,7 +6428,7 @@
     "npl_inst_pct": 1.89,
     "basileia_pct": 21.58,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6481,7 +6481,7 @@
     "basileia_pct": 15.73,
     "taxas_novas": {
      "Conta garantida - Prefixado": 25.36,
-     "Cheque especial - Prefixado": 143.41
+     "Cheque especial - Prefixado": 140.66
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -6508,7 +6508,7 @@
     "npl_inst_pct": 2.06,
     "basileia_pct": 32.93,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6536,7 +6536,7 @@
     "basileia_pct": 14.32,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6563,7 +6563,7 @@
     "npl_inst_pct": 4.17,
     "basileia_pct": 15.82,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6590,7 +6590,7 @@
     "npl_inst_pct": 6.31,
     "basileia_pct": 18.88,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6642,7 +6642,7 @@
     "npl_inst_pct": 3.94,
     "basileia_pct": 22.0,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6669,7 +6669,7 @@
     "npl_inst_pct": 4.62,
     "basileia_pct": 17.47,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6696,7 +6696,7 @@
     "npl_inst_pct": 14.95,
     "basileia_pct": 40.01,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6749,7 +6749,7 @@
     "basileia_pct": 17.58,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6776,7 +6776,7 @@
     "npl_inst_pct": 7.67,
     "basileia_pct": 21.62,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6803,7 +6803,7 @@
     "npl_inst_pct": 2.31,
     "basileia_pct": 32.33,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6830,7 +6830,7 @@
     "npl_inst_pct": 9.03,
     "basileia_pct": 20.85,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6857,7 +6857,7 @@
     "npl_inst_pct": 9.41,
     "basileia_pct": 16.76,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6884,7 +6884,7 @@
     "npl_inst_pct": 3.25,
     "basileia_pct": 25.83,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6936,7 +6936,7 @@
     "npl_inst_pct": 4.2,
     "basileia_pct": 37.21,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6964,7 +6964,7 @@
     "basileia_pct": 12.23,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7045,7 +7045,7 @@
     "basileia_pct": 15.56,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7098,7 +7098,7 @@
     "basileia_pct": 14.91,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7125,7 +7125,7 @@
     "npl_inst_pct": 5.33,
     "basileia_pct": 20.36,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7177,7 +7177,7 @@
     "npl_inst_pct": 4.77,
     "basileia_pct": 15.36,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7230,7 +7230,7 @@
     "basileia_pct": 22.69,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7257,7 +7257,7 @@
     "npl_inst_pct": 2.17,
     "basileia_pct": 21.91,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7309,7 +7309,7 @@
     "npl_inst_pct": 4.56,
     "basileia_pct": 15.38,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7336,7 +7336,7 @@
     "npl_inst_pct": 3.21,
     "basileia_pct": 33.02,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7389,7 +7389,7 @@
     "basileia_pct": 23.01,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7416,7 +7416,7 @@
     "npl_inst_pct": 2.85,
     "basileia_pct": 27.16,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7444,7 +7444,7 @@
     "basileia_pct": 18.73,
     "taxas_novas": {
      "Conta garantida - Prefixado": 297.38,
-     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 33.1,
+     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 33.14,
      "Cheque especial - Prefixado": 297.38
     },
     "taxa_casamento": "nome",
@@ -7473,7 +7473,7 @@
     "basileia_pct": 18.73,
     "taxas_novas": {
      "Conta garantida - Prefixado": 297.38,
-     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 33.1,
+     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 33.14,
      "Cheque especial - Prefixado": 297.38
     },
     "taxa_casamento": "cnpj8",
@@ -7576,7 +7576,7 @@
     "npl_inst_pct": 4.98,
     "basileia_pct": 24.21,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7603,7 +7603,7 @@
     "npl_inst_pct": 4.7,
     "basileia_pct": 17.21,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7655,7 +7655,7 @@
     "npl_inst_pct": 5.99,
     "basileia_pct": 21.01,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7682,7 +7682,7 @@
     "npl_inst_pct": 3.41,
     "basileia_pct": 18.36,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7709,7 +7709,7 @@
     "npl_inst_pct": 2.62,
     "basileia_pct": 15.34,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7736,7 +7736,7 @@
     "npl_inst_pct": 6.19,
     "basileia_pct": 17.22,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7788,7 +7788,7 @@
     "npl_inst_pct": 2.72,
     "basileia_pct": 21.82,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7815,7 +7815,7 @@
     "npl_inst_pct": 2.41,
     "basileia_pct": 28.75,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7916,8 +7916,12 @@
     "pct_carteira_inst": 31.8,
     "npl_inst_pct": null,
     "basileia_pct": 49.82,
-    "taxas_novas": null,
-    "taxa_casamento": null
+    "taxas_novas": {
+     "Conta garantida - Prefixado": 29.94,
+     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 26.73,
+     "Cheque especial - Prefixado": 412.35
+    },
+    "taxa_casamento": "nome"
    },
    {
     "cod": "15357060",
@@ -7933,9 +7937,11 @@
     "npl_inst_pct": null,
     "basileia_pct": 49.82,
     "taxas_novas": {
-     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 24.87
+     "Conta garantida - Prefixado": 29.94,
+     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 26.73,
+     "Cheque especial - Prefixado": 412.35
     },
-    "taxa_casamento": "cnpj8"
+    "taxa_casamento": "nome"
    },
    {
     "cod": "81014060",
@@ -7951,7 +7957,7 @@
     "npl_inst_pct": 5.37,
     "basileia_pct": 16.94,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8028,7 +8034,7 @@
     "npl_inst_pct": 5.03,
     "basileia_pct": 31.68,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8055,7 +8061,7 @@
     "npl_inst_pct": 5.68,
     "basileia_pct": 20.03,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8082,7 +8088,7 @@
     "npl_inst_pct": 4.49,
     "basileia_pct": 24.29,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8109,7 +8115,7 @@
     "npl_inst_pct": 6.53,
     "basileia_pct": 14.94,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8137,7 +8143,7 @@
     "basileia_pct": 14.73,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8189,7 +8195,7 @@
     "npl_inst_pct": 5.19,
     "basileia_pct": 13.53,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8216,7 +8222,7 @@
     "npl_inst_pct": 6.15,
     "basileia_pct": 16.54,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8269,7 +8275,7 @@
     "basileia_pct": 14.9,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8371,7 +8377,7 @@
     "npl_inst_pct": 10.82,
     "basileia_pct": 12.95,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8473,7 +8479,7 @@
     "npl_inst_pct": 8.1,
     "basileia_pct": 31.71,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8501,7 +8507,7 @@
     "basileia_pct": 12.81,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8554,7 +8560,7 @@
     "basileia_pct": 18.69,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8581,7 +8587,7 @@
     "npl_inst_pct": 3.42,
     "basileia_pct": 22.55,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8609,7 +8615,7 @@
     "basileia_pct": 15.32,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8636,7 +8642,7 @@
     "npl_inst_pct": 3.28,
     "basileia_pct": 28.15,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8688,7 +8694,7 @@
     "npl_inst_pct": 4.84,
     "basileia_pct": 27.47,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8715,7 +8721,7 @@
     "npl_inst_pct": 7.94,
     "basileia_pct": 15.03,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8742,7 +8748,7 @@
     "npl_inst_pct": 8.39,
     "basileia_pct": 20.34,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8769,7 +8775,7 @@
     "npl_inst_pct": 7.36,
     "basileia_pct": 13.64,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8796,7 +8802,7 @@
     "npl_inst_pct": 3.79,
     "basileia_pct": 26.25,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8823,7 +8829,7 @@
     "npl_inst_pct": 1.98,
     "basileia_pct": 15.13,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8876,7 +8882,7 @@
     "basileia_pct": 16.59,
     "taxas_novas": {
      "Conta garantida - Prefixado": 46.88,
-     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 24.72
+     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 24.97
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -8903,9 +8909,9 @@
     "npl_inst_pct": 6.98,
     "basileia_pct": 21.16,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 29.56,
-     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 27.36,
-     "Cheque especial - Prefixado": 460.36
+     "Conta garantida - Prefixado": 29.94,
+     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 26.73,
+     "Cheque especial - Prefixado": 412.35
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8932,7 +8938,7 @@
     "npl_inst_pct": 5.85,
     "basileia_pct": 16.93,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8959,7 +8965,7 @@
     "npl_inst_pct": 3.17,
     "basileia_pct": 17.99,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8986,7 +8992,7 @@
     "npl_inst_pct": 2.57,
     "basileia_pct": 28.6,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9013,7 +9019,7 @@
     "npl_inst_pct": 5.65,
     "basileia_pct": 27.42,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9065,7 +9071,7 @@
     "npl_inst_pct": 3.43,
     "basileia_pct": 14.67,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9092,7 +9098,7 @@
     "npl_inst_pct": 10.18,
     "basileia_pct": 16.59,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9119,7 +9125,7 @@
     "npl_inst_pct": 5.84,
     "basileia_pct": 15.7,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9147,7 +9153,7 @@
     "basileia_pct": 13.33,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9174,7 +9180,7 @@
     "npl_inst_pct": 4.02,
     "basileia_pct": 24.7,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9201,7 +9207,7 @@
     "npl_inst_pct": 8.2,
     "basileia_pct": 20.1,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9228,7 +9234,7 @@
     "npl_inst_pct": 2.87,
     "basileia_pct": 15.01,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9255,7 +9261,7 @@
     "npl_inst_pct": 3.32,
     "basileia_pct": 12.47,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9282,7 +9288,7 @@
     "npl_inst_pct": 6.7,
     "basileia_pct": 14.58,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9309,7 +9315,7 @@
     "npl_inst_pct": 5.74,
     "basileia_pct": 15.24,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9337,7 +9343,7 @@
     "basileia_pct": 14.32,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9364,7 +9370,7 @@
     "npl_inst_pct": 8.24,
     "basileia_pct": 21.72,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9391,7 +9397,7 @@
     "npl_inst_pct": 4.6,
     "basileia_pct": 15.75,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9418,7 +9424,7 @@
     "npl_inst_pct": 12.87,
     "basileia_pct": 21.64,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9445,7 +9451,7 @@
     "npl_inst_pct": 5.85,
     "basileia_pct": 24.24,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9473,7 +9479,7 @@
     "basileia_pct": 18.79,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9500,7 +9506,7 @@
     "npl_inst_pct": 5.42,
     "basileia_pct": 24.25,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9528,7 +9534,7 @@
     "basileia_pct": 12.06,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9555,7 +9561,7 @@
     "npl_inst_pct": 2.97,
     "basileia_pct": 11.72,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 55.03
+     "Conta garantida - Prefixado": 49.44
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9582,7 +9588,7 @@
     "npl_inst_pct": 2.97,
     "basileia_pct": 11.72,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 55.03
+     "Conta garantida - Prefixado": 49.44
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -9659,7 +9665,7 @@
     "npl_inst_pct": 5.9,
     "basileia_pct": 56.54,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9686,7 +9692,7 @@
     "npl_inst_pct": 3.26,
     "basileia_pct": 21.26,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9713,7 +9719,7 @@
     "npl_inst_pct": 7.03,
     "basileia_pct": 24.23,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9740,7 +9746,7 @@
     "npl_inst_pct": 5.13,
     "basileia_pct": 14.02,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9767,7 +9773,7 @@
     "npl_inst_pct": 3.89,
     "basileia_pct": 23.42,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9794,7 +9800,7 @@
     "npl_inst_pct": 7.08,
     "basileia_pct": 15.0,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9821,7 +9827,7 @@
     "npl_inst_pct": 3.34,
     "basileia_pct": 28.38,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9848,7 +9854,7 @@
     "npl_inst_pct": 5.85,
     "basileia_pct": 20.88,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9875,7 +9881,7 @@
     "npl_inst_pct": 6.15,
     "basileia_pct": 24.28,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9902,7 +9908,7 @@
     "npl_inst_pct": 3.4,
     "basileia_pct": 29.95,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9954,7 +9960,7 @@
     "npl_inst_pct": 7.02,
     "basileia_pct": 26.24,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9981,7 +9987,7 @@
     "npl_inst_pct": 3.16,
     "basileia_pct": 19.72,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10033,7 +10039,7 @@
     "npl_inst_pct": 6.17,
     "basileia_pct": 17.87,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10060,7 +10066,7 @@
     "npl_inst_pct": 3.3,
     "basileia_pct": 23.39,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10137,7 +10143,7 @@
     "npl_inst_pct": 5.88,
     "basileia_pct": 22.49,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10164,7 +10170,7 @@
     "npl_inst_pct": 9.17,
     "basileia_pct": 18.51,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10216,7 +10222,7 @@
     "npl_inst_pct": 5.47,
     "basileia_pct": 34.15,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10244,7 +10250,7 @@
     "basileia_pct": 15.2,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10296,7 +10302,7 @@
     "npl_inst_pct": 3.36,
     "basileia_pct": 24.65,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10377,7 +10383,7 @@
     "npl_inst_pct": 4.14,
     "basileia_pct": 27.46,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10405,7 +10411,7 @@
     "basileia_pct": 16.83,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10432,7 +10438,7 @@
     "npl_inst_pct": 1.9,
     "basileia_pct": 17.98,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10509,7 +10515,7 @@
     "npl_inst_pct": 4.64,
     "basileia_pct": 15.63,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10536,7 +10542,7 @@
     "npl_inst_pct": 4.93,
     "basileia_pct": 24.14,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10563,7 +10569,7 @@
     "npl_inst_pct": 9.69,
     "basileia_pct": 23.55,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10590,7 +10596,7 @@
     "npl_inst_pct": 3.41,
     "basileia_pct": 20.55,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10642,7 +10648,7 @@
     "npl_inst_pct": 6.05,
     "basileia_pct": 20.93,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10669,7 +10675,7 @@
     "npl_inst_pct": 5.46,
     "basileia_pct": 31.1,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10696,7 +10702,7 @@
     "npl_inst_pct": 5.13,
     "basileia_pct": 19.59,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10775,7 +10781,7 @@
     "npl_inst_pct": 5.13,
     "basileia_pct": 15.6,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10802,7 +10808,7 @@
     "npl_inst_pct": 1.49,
     "basileia_pct": 24.5,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10829,7 +10835,7 @@
     "npl_inst_pct": 5.48,
     "basileia_pct": 20.39,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10856,7 +10862,7 @@
     "npl_inst_pct": 3.99,
     "basileia_pct": 22.85,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10883,7 +10889,7 @@
     "npl_inst_pct": 5.63,
     "basileia_pct": 17.51,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10910,7 +10916,7 @@
     "npl_inst_pct": 4.29,
     "basileia_pct": 25.43,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10962,7 +10968,7 @@
     "npl_inst_pct": 7.23,
     "basileia_pct": 24.07,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10989,7 +10995,7 @@
     "npl_inst_pct": 10.21,
     "basileia_pct": 22.88,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11016,7 +11022,7 @@
     "npl_inst_pct": 7.33,
     "basileia_pct": 21.02,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11043,7 +11049,7 @@
     "npl_inst_pct": 4.29,
     "basileia_pct": 32.64,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11095,7 +11101,7 @@
     "npl_inst_pct": 3.92,
     "basileia_pct": 23.61,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11147,7 +11153,7 @@
     "npl_inst_pct": 4.28,
     "basileia_pct": 16.67,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11174,7 +11180,7 @@
     "npl_inst_pct": 3.29,
     "basileia_pct": 14.03,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11201,7 +11207,7 @@
     "npl_inst_pct": 5.58,
     "basileia_pct": 21.5,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11253,7 +11259,7 @@
     "npl_inst_pct": 0.82,
     "basileia_pct": 21.83,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11280,7 +11286,7 @@
     "npl_inst_pct": 3.96,
     "basileia_pct": 22.85,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11308,7 +11314,7 @@
     "basileia_pct": 16.9,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11335,7 +11341,7 @@
     "npl_inst_pct": 2.88,
     "basileia_pct": 40.46,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11387,7 +11393,7 @@
     "npl_inst_pct": 4.82,
     "basileia_pct": 0.48,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11414,7 +11420,7 @@
     "npl_inst_pct": 1.44,
     "basileia_pct": 22.95,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11441,7 +11447,7 @@
     "npl_inst_pct": 5.17,
     "basileia_pct": 41.42,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11468,7 +11474,7 @@
     "npl_inst_pct": 5.56,
     "basileia_pct": 23.98,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11495,7 +11501,7 @@
     "npl_inst_pct": 5.89,
     "basileia_pct": 13.65,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11550,7 +11556,7 @@
     "npl_inst_pct": 15.65,
     "basileia_pct": 34.52,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11634,7 +11640,7 @@
     "npl_inst_pct": 2.16,
     "basileia_pct": 18.67,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11661,7 +11667,7 @@
     "npl_inst_pct": 3.84,
     "basileia_pct": 29.47,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11688,7 +11694,7 @@
     "npl_inst_pct": 6.67,
     "basileia_pct": 22.06,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11715,7 +11721,7 @@
     "npl_inst_pct": 7.72,
     "basileia_pct": 14.55,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11742,7 +11748,7 @@
     "npl_inst_pct": 4.13,
     "basileia_pct": 13.36,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11769,7 +11775,7 @@
     "npl_inst_pct": 10.73,
     "basileia_pct": 22.44,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11821,7 +11827,7 @@
     "npl_inst_pct": 1.17,
     "basileia_pct": 37.5,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11848,7 +11854,7 @@
     "npl_inst_pct": 7.53,
     "basileia_pct": 16.06,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11875,7 +11881,7 @@
     "npl_inst_pct": 5.31,
     "basileia_pct": 15.57,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11902,7 +11908,7 @@
     "npl_inst_pct": 2.89,
     "basileia_pct": 23.47,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 57.72
+     "Conta garantida - Prefixado": 57.56
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11929,7 +11935,7 @@
     "npl_inst_pct": 2.89,
     "basileia_pct": 23.47,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 57.72
+     "Conta garantida - Prefixado": 57.56
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -11956,7 +11962,7 @@
     "npl_inst_pct": 8.46,
     "basileia_pct": 14.09,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11983,7 +11989,7 @@
     "npl_inst_pct": 8.03,
     "basileia_pct": 15.19,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -12035,7 +12041,7 @@
     "npl_inst_pct": 3.67,
     "basileia_pct": 16.72,
     "taxas_novas": {
-     "Cheque especial - Prefixado": 275.64
+     "Cheque especial - Prefixado": 264.96
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -12062,7 +12068,7 @@
     "npl_inst_pct": 3.67,
     "basileia_pct": 16.72,
     "taxas_novas": {
-     "Cheque especial - Prefixado": 275.64
+     "Cheque especial - Prefixado": 264.96
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -12114,7 +12120,7 @@
     "npl_inst_pct": 4.33,
     "basileia_pct": 16.36,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -12141,7 +12147,7 @@
     "npl_inst_pct": 2.52,
     "basileia_pct": 37.96,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -12194,7 +12200,7 @@
     "basileia_pct": 21.63,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -12221,7 +12227,7 @@
     "npl_inst_pct": 9.41,
     "basileia_pct": 15.67,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -12248,7 +12254,7 @@
     "npl_inst_pct": 7.29,
     "basileia_pct": 33.39,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -12325,7 +12331,7 @@
     "npl_inst_pct": 6.78,
     "basileia_pct": 26.75,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -12352,7 +12358,7 @@
     "npl_inst_pct": 6.6,
     "basileia_pct": 15.44,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -12379,7 +12385,7 @@
     "npl_inst_pct": 28.84,
     "basileia_pct": 17.12,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -12431,7 +12437,7 @@
     "npl_inst_pct": 3.9,
     "basileia_pct": 30.21,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -12458,7 +12464,7 @@
     "npl_inst_pct": 25.62,
     "basileia_pct": 22.73,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -12485,7 +12491,7 @@
     "npl_inst_pct": 3.83,
     "basileia_pct": 34.86,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -12512,7 +12518,7 @@
     "npl_inst_pct": 6.24,
     "basileia_pct": 14.28,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -12564,7 +12570,7 @@
     "npl_inst_pct": 4.5,
     "basileia_pct": 31.1,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -12591,7 +12597,7 @@
     "npl_inst_pct": 3.98,
     "basileia_pct": 33.75,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -12618,7 +12624,7 @@
     "npl_inst_pct": 12.26,
     "basileia_pct": 35.48,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -12670,7 +12676,7 @@
     "npl_inst_pct": 13.85,
     "basileia_pct": 9.36,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -12722,7 +12728,7 @@
     "npl_inst_pct": 5.74,
     "basileia_pct": 27.67,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -12799,7 +12805,7 @@
     "npl_inst_pct": 12.64,
     "basileia_pct": 26.72,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -12880,7 +12886,7 @@
     "npl_inst_pct": 2.06,
     "basileia_pct": 24.17,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -12982,7 +12988,7 @@
     "npl_inst_pct": 3.31,
     "basileia_pct": 40.43,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13009,7 +13015,7 @@
     "npl_inst_pct": 6.63,
     "basileia_pct": 17.18,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13036,7 +13042,7 @@
     "npl_inst_pct": 1.21,
     "basileia_pct": 47.97,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13063,7 +13069,7 @@
     "npl_inst_pct": 3.38,
     "basileia_pct": 25.92,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13115,7 +13121,7 @@
     "npl_inst_pct": 2.92,
     "basileia_pct": 19.02,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13217,7 +13223,7 @@
     "npl_inst_pct": 3.73,
     "basileia_pct": 19.62,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13245,7 +13251,7 @@
     "basileia_pct": 13.18,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13272,7 +13278,7 @@
     "npl_inst_pct": 3.53,
     "basileia_pct": 21.8,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13299,7 +13305,7 @@
     "npl_inst_pct": 1.11,
     "basileia_pct": 18.85,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13326,7 +13332,7 @@
     "npl_inst_pct": 12.23,
     "basileia_pct": 1.29,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13353,7 +13359,7 @@
     "npl_inst_pct": 8.65,
     "basileia_pct": 37.17,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13405,7 +13411,7 @@
     "npl_inst_pct": 2.39,
     "basileia_pct": 13.94,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13432,7 +13438,7 @@
     "npl_inst_pct": 6.59,
     "basileia_pct": 16.59,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13459,7 +13465,7 @@
     "npl_inst_pct": 1.44,
     "basileia_pct": 24.59,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13486,7 +13492,7 @@
     "npl_inst_pct": 14.65,
     "basileia_pct": 31.83,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13513,7 +13519,7 @@
     "npl_inst_pct": 4.0,
     "basileia_pct": 14.72,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13540,7 +13546,7 @@
     "npl_inst_pct": 5.44,
     "basileia_pct": 45.92,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13567,7 +13573,7 @@
     "npl_inst_pct": 4.51,
     "basileia_pct": 24.22,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13594,7 +13600,7 @@
     "npl_inst_pct": 1.32,
     "basileia_pct": 12.59,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13621,7 +13627,7 @@
     "npl_inst_pct": 3.08,
     "basileia_pct": 29.26,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13648,7 +13654,7 @@
     "npl_inst_pct": 8.17,
     "basileia_pct": 52.65,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13700,7 +13706,7 @@
     "npl_inst_pct": 2.96,
     "basileia_pct": 37.92,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13727,7 +13733,7 @@
     "npl_inst_pct": 4.83,
     "basileia_pct": 26.94,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13754,7 +13760,7 @@
     "npl_inst_pct": 5.31,
     "basileia_pct": 20.34,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13781,7 +13787,7 @@
     "npl_inst_pct": 6.96,
     "basileia_pct": 26.29,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13833,7 +13839,7 @@
     "npl_inst_pct": 0.96,
     "basileia_pct": 17.15,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13860,7 +13866,7 @@
     "npl_inst_pct": 1.31,
     "basileia_pct": 37.27,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13887,7 +13893,7 @@
     "npl_inst_pct": 2.96,
     "basileia_pct": 23.71,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13914,7 +13920,7 @@
     "npl_inst_pct": 2.78,
     "basileia_pct": 37.43,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13941,7 +13947,7 @@
     "npl_inst_pct": 3.8,
     "basileia_pct": 18.12,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13968,7 +13974,7 @@
     "npl_inst_pct": 8.89,
     "basileia_pct": 29.78,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13995,7 +14001,7 @@
     "npl_inst_pct": 2.97,
     "basileia_pct": 27.05,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -14022,7 +14028,7 @@
     "npl_inst_pct": 0.29,
     "basileia_pct": 31.83,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -14049,7 +14055,7 @@
     "npl_inst_pct": 4.28,
     "basileia_pct": 29.54,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -14101,7 +14107,7 @@
     "npl_inst_pct": 4.2,
     "basileia_pct": 22.71,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -14128,7 +14134,7 @@
     "npl_inst_pct": 9.23,
     "basileia_pct": 21.24,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -14155,7 +14161,7 @@
     "npl_inst_pct": 6.22,
     "basileia_pct": 33.84,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -14207,7 +14213,7 @@
     "npl_inst_pct": 1.75,
     "basileia_pct": 24.01,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -14234,7 +14240,7 @@
     "npl_inst_pct": 5.42,
     "basileia_pct": 20.63,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -14289,7 +14295,7 @@
     "npl_inst_pct": 5.64,
     "basileia_pct": 23.53,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -14316,7 +14322,7 @@
     "npl_inst_pct": 3.72,
     "basileia_pct": 23.12,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -14418,7 +14424,7 @@
     "npl_inst_pct": 3.46,
     "basileia_pct": 18.04,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -14495,7 +14501,7 @@
     "npl_inst_pct": 0.87,
     "basileia_pct": 30.97,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -14522,7 +14528,7 @@
     "npl_inst_pct": 1.54,
     "basileia_pct": 32.11,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -14549,7 +14555,7 @@
     "npl_inst_pct": 1.9,
     "basileia_pct": 27.83,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -14576,7 +14582,7 @@
     "npl_inst_pct": 4.79,
     "basileia_pct": 21.7,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -14603,7 +14609,7 @@
     "npl_inst_pct": 4.44,
     "basileia_pct": 19.06,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -14680,7 +14686,7 @@
     "npl_inst_pct": 4.45,
     "basileia_pct": 25.42,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -14707,7 +14713,7 @@
     "npl_inst_pct": 3.52,
     "basileia_pct": 50.54,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -14734,7 +14740,7 @@
     "npl_inst_pct": 2.69,
     "basileia_pct": 32.61,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -14843,7 +14849,7 @@
     "npl_inst_pct": 2.24,
     "basileia_pct": 18.84,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -14895,7 +14901,7 @@
     "npl_inst_pct": 12.99,
     "basileia_pct": 43.71,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -14922,7 +14928,7 @@
     "npl_inst_pct": 8.05,
     "basileia_pct": 29.43,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -14949,7 +14955,7 @@
     "npl_inst_pct": 6.28,
     "basileia_pct": 45.85,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -14976,7 +14982,7 @@
     "npl_inst_pct": 2.75,
     "basileia_pct": 39.98,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -15003,7 +15009,7 @@
     "npl_inst_pct": 5.51,
     "basileia_pct": 44.73,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -15056,7 +15062,7 @@
     "basileia_pct": 17.99,
     "taxas_novas": {
      "Conta garantida - Prefixado": 29.96,
-     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 34.14,
+     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 33.65,
      "Cheque especial - Prefixado": 46.26
     },
     "taxa_casamento": "cnpj8",
@@ -15084,7 +15090,7 @@
     "npl_inst_pct": 3.41,
     "basileia_pct": 50.07,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -15111,7 +15117,7 @@
     "npl_inst_pct": 1.94,
     "basileia_pct": 25.45,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -15163,7 +15169,7 @@
     "npl_inst_pct": 0.76,
     "basileia_pct": 57.99,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -15215,7 +15221,7 @@
     "npl_inst_pct": 12.72,
     "basileia_pct": 62.86,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -15242,7 +15248,7 @@
     "npl_inst_pct": 2.46,
     "basileia_pct": 57.75,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -15269,9 +15275,9 @@
     "npl_inst_pct": 9.56,
     "basileia_pct": 43.46,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 29.56,
-     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 27.36,
-     "Cheque especial - Prefixado": 460.36
+     "Conta garantida - Prefixado": 29.94,
+     "Conta garantida - Pós-fixado referenciado em juros flutuantes": 26.73,
+     "Cheque especial - Prefixado": 412.35
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -15348,7 +15354,7 @@
     "npl_inst_pct": 1.89,
     "basileia_pct": 28.11,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -15375,7 +15381,7 @@
     "npl_inst_pct": 1.44,
     "basileia_pct": 48.35,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -15402,7 +15408,7 @@
     "npl_inst_pct": 1.47,
     "basileia_pct": 21.96,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -15479,7 +15485,7 @@
     "npl_inst_pct": 2.32,
     "basileia_pct": 16.57,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -15506,7 +15512,7 @@
     "npl_inst_pct": 2.4,
     "basileia_pct": 6.09,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -15533,7 +15539,7 @@
     "npl_inst_pct": 0.83,
     "basileia_pct": 24.85,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -15642,7 +15648,7 @@
     "npl_inst_pct": 0.37,
     "basileia_pct": 19.5,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -15669,7 +15675,7 @@
     "npl_inst_pct": 0.01,
     "basileia_pct": 38.51,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -15746,7 +15752,7 @@
     "npl_inst_pct": 4.21,
     "basileia_pct": 34.37,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -15773,7 +15779,7 @@
     "npl_inst_pct": 13.12,
     "basileia_pct": 39.54,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -15826,7 +15832,7 @@
     "basileia_pct": 17.46,
     "taxas_novas": {
      "Conta garantida - Prefixado": 50.36,
-     "Cheque especial - Prefixado": 397.45
+     "Cheque especial - Prefixado": 395.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -15953,7 +15959,7 @@
     "npl_inst_pct": 5.17,
     "basileia_pct": 61.79,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -16021,7 +16027,7 @@
     "npl_inst_pct": 8.11,
     "basileia_pct": 36.73,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -16098,7 +16104,7 @@
     "npl_inst_pct": 0.61,
     "basileia_pct": 39.04,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -16150,7 +16156,7 @@
     "npl_inst_pct": 1.83,
     "basileia_pct": 26.68,
     "taxas_novas": {
-     "Conta garantida - Prefixado": 1.64
+     "Conta garantida - Prefixado": 0.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -16629,14 +16635,14 @@
     {
      "segmento": "PESSOA JURÍDICA",
      "modalidade": "Conta garantida - Prefixado",
-     "inicio": "2026-11-30",
-     "fim": "2026-12-04",
+     "inicio": "2026-12-01",
+     "fim": "2026-12-07",
      "n_inst": 38,
      "mediana_aa": 50.36,
      "p25_aa": 32.83,
-     "p75_aa": 123.49,
-     "min_aa": 1.64,
-     "max_aa": 435.25,
+     "p75_aa": 131.27,
+     "min_aa": 0.77,
+     "max_aa": 434.32,
      "moeda_estrangeira": false,
      "serie": [
       {
@@ -17730,14 +17736,21 @@
        "p25_aa": 32.83,
        "p75_aa": 123.49,
        "n": 38
+      },
+      {
+       "inicio": "2026-12-01",
+       "mediana_aa": 50.36,
+       "p25_aa": 32.83,
+       "p75_aa": 131.27,
+       "n": 38
       }
      ],
      "por_segmento": {
       "S1": {
        "n": 5,
-       "mediana_aa": 29.56,
-       "p25_aa": 29.52,
-       "p75_aa": 39.95,
+       "mediana_aa": 40.08,
+       "p25_aa": 29.94,
+       "p75_aa": 51.09,
        "serie": [
         {
          "inicio": "2023-12-13",
@@ -18830,12 +18843,19 @@
          "p25_aa": 29.52,
          "p75_aa": 39.95,
          "n": 5
+        },
+        {
+         "inicio": "2026-12-01",
+         "mediana_aa": 40.08,
+         "p25_aa": 29.94,
+         "p75_aa": 51.09,
+         "n": 5
         }
        ]
       },
       "S2": {
        "n": 5,
-       "mediana_aa": 48.89,
+       "mediana_aa": 33.4,
        "p25_aa": 25.36,
        "p75_aa": 159.6,
        "serie": [
@@ -19218,8 +19238,8 @@
          "n": 5
         },
         {
-         "inicio": "2026-11-30",
-         "mediana_aa": 48.89,
+         "inicio": "2026-12-01",
+         "mediana_aa": 33.4,
          "p25_aa": 25.36,
          "p75_aa": 159.6,
          "n": 5
@@ -19228,9 +19248,9 @@
       },
       "S3": {
        "n": 13,
-       "mediana_aa": 108.63,
-       "p25_aa": 35.94,
-       "p75_aa": 127.47,
+       "mediana_aa": 106.72,
+       "p25_aa": 36.41,
+       "p75_aa": 138.42,
        "serie": [
         {
          "inicio": "2023-12-12",
@@ -20323,14 +20343,21 @@
          "p25_aa": 35.94,
          "p75_aa": 127.47,
          "n": 13
+        },
+        {
+         "inicio": "2026-12-01",
+         "mediana_aa": 106.72,
+         "p25_aa": 36.41,
+         "p75_aa": 138.42,
+         "n": 13
         }
        ]
       },
       "S4": {
        "n": 15,
-       "mediana_aa": 53.63,
-       "p25_aa": 43.55,
-       "p75_aa": 94.23,
+       "mediana_aa": 49.44,
+       "p25_aa": 44.47,
+       "p75_aa": 95.36,
        "serie": [
         {
          "inicio": "2023-12-12",
@@ -21423,6 +21450,13 @@
          "p25_aa": 43.55,
          "p75_aa": 94.23,
          "n": 15
+        },
+        {
+         "inicio": "2026-12-01",
+         "mediana_aa": 49.44,
+         "p25_aa": 44.47,
+         "p75_aa": 95.36,
+         "n": 15
         }
        ]
       }
@@ -21431,8 +21465,8 @@
       {
        "cnpj8": "02038232",
        "nome": "BANCO SICOOB S.A.",
-       "taxa_am": 0.14,
-       "taxa_aa": 1.64,
+       "taxa_am": 0.06,
+       "taxa_aa": 0.77,
        "posicao": 1,
        "cod_congl": "C0080879",
        "sr": "S2"
@@ -21440,8 +21474,8 @@
       {
        "cnpj8": "62331228",
        "nome": "DEUTSCHE BANK S.A.BCO ALEMAO",
-       "taxa_am": 0.9,
-       "taxa_aa": 11.35,
+       "taxa_am": 1.33,
+       "taxa_aa": 17.12,
        "posicao": 2,
        "cod_congl": "C0080532",
        "sr": "S3"
@@ -21449,8 +21483,8 @@
       {
        "cnpj8": "59285411",
        "nome": "BANCO PAN",
-       "taxa_am": 1.56,
-       "taxa_aa": 20.48,
+       "taxa_am": 1.53,
+       "taxa_aa": 20.01,
        "posicao": 3,
        "cod_congl": "C0080336",
        "sr": "S1"
@@ -21467,8 +21501,8 @@
       {
        "cnpj8": "61186680",
        "nome": "BCO BMG S.A.",
-       "taxa_am": 1.93,
-       "taxa_aa": 25.8,
+       "taxa_am": 1.92,
+       "taxa_aa": 25.69,
        "posicao": 5,
        "cod_congl": "C0080178",
        "sr": "S3"
@@ -21483,20 +21517,11 @@
        "sr": "S4"
       },
       {
-       "cnpj8": "60746948",
-       "nome": "BCO BRADESCO S.A.",
-       "taxa_am": 2.18,
-       "taxa_aa": 29.52,
-       "posicao": 7,
-       "cod_congl": "C0080075",
-       "sr": "S1"
-      },
-      {
        "cnpj8": "00000000",
        "nome": "BCO DO BRASIL S.A.",
-       "taxa_am": 2.18,
-       "taxa_aa": 29.56,
-       "posicao": 8,
+       "taxa_am": 2.21,
+       "taxa_aa": 29.94,
+       "posicao": 7,
        "cod_congl": "C0080329",
        "sr": "S1"
       },
@@ -21505,9 +21530,18 @@
        "nome": "BCO RIBEIRAO PRETO S.A.",
        "taxa_am": 2.21,
        "taxa_aa": 29.96,
-       "posicao": 9,
+       "posicao": 8,
        "cod_congl": "C0084349",
        "sr": "S4"
+      },
+      {
+       "cnpj8": "00000208",
+       "nome": "BRB - BCO DE BRASILIA S.A.",
+       "taxa_am": 2.25,
+       "taxa_aa": 30.65,
+       "posicao": 9,
+       "cod_congl": "C0080288",
+       "sr": "S3"
       },
       {
        "cnpj8": "61820817",
@@ -21519,19 +21553,19 @@
        "sr": "S4"
       },
       {
-       "cnpj8": "00000208",
-       "nome": "BRB - BCO DE BRASILIA S.A.",
-       "taxa_am": 2.42,
-       "taxa_aa": 33.2,
+       "cnpj8": "92702067",
+       "nome": "BCO DO ESTADO DO RS S.A.",
+       "taxa_am": 2.43,
+       "taxa_aa": 33.4,
        "posicao": 11,
-       "cod_congl": "C0080288",
-       "sr": "S3"
+       "cod_congl": "C0080154",
+       "sr": "S2"
       },
       {
        "cnpj8": "28127603",
        "nome": "BCO BANESTES S.A.",
-       "taxa_am": 2.59,
-       "taxa_aa": 35.94,
+       "taxa_am": 2.62,
+       "taxa_aa": 36.41,
        "posicao": 12,
        "cod_congl": "C0080147",
        "sr": "S3"
@@ -21548,8 +21582,8 @@
       {
        "cnpj8": "90400888",
        "nome": "BCO SANTANDER (BRASIL) S.A.",
-       "taxa_am": 2.84,
-       "taxa_aa": 39.95,
+       "taxa_am": 2.85,
+       "taxa_aa": 40.08,
        "posicao": 14,
        "cod_congl": "C0080185",
        "sr": "S1"
@@ -21557,8 +21591,8 @@
       {
        "cnpj8": "60850229",
        "nome": "OMNI BANCO S.A.",
-       "taxa_am": 3.06,
-       "taxa_aa": 43.55,
+       "taxa_am": 3.11,
+       "taxa_aa": 44.47,
        "posicao": 15,
        "cod_congl": "C0080460",
        "sr": "S4"
@@ -21566,8 +21600,8 @@
       {
        "cnpj8": "00795423",
        "nome": "BANCO SEMEAR",
-       "taxa_am": 3.19,
-       "taxa_aa": 45.7,
+       "taxa_am": 3.21,
+       "taxa_aa": 46.03,
        "posicao": 16,
        "cod_congl": "C0081380",
        "sr": "S4"
@@ -21582,13 +21616,13 @@
        "sr": "S4"
       },
       {
-       "cnpj8": "92702067",
-       "nome": "BCO DO ESTADO DO RS S.A.",
-       "taxa_am": 3.37,
-       "taxa_aa": 48.89,
+       "cnpj8": "09313766",
+       "nome": "CARUANA SCFI",
+       "taxa_am": 3.4,
+       "taxa_aa": 49.44,
        "posicao": 18,
-       "cod_congl": "C0080154",
-       "sr": "S2"
+       "cod_congl": "C0083591",
+       "sr": "S4"
       },
       {
        "cnpj8": "00416968",
@@ -21609,28 +21643,28 @@
        "sr": "S3"
       },
       {
-       "cnpj8": "13009717",
-       "nome": "BCO DO EST. DE SE S.A.",
-       "taxa_am": 3.64,
-       "taxa_aa": 53.63,
+       "cnpj8": "60746948",
+       "nome": "BCO BRADESCO S.A.",
+       "taxa_am": 3.5,
+       "taxa_aa": 51.09,
        "posicao": 21,
-       "cod_congl": "C0081634",
-       "sr": "S4"
+       "cod_congl": "C0080075",
+       "sr": "S1"
       },
       {
-       "cnpj8": "09313766",
-       "nome": "CARUANA SCFI",
-       "taxa_am": 3.72,
-       "taxa_aa": 55.03,
+       "cnpj8": "13009717",
+       "nome": "BCO DO EST. DE SE S.A.",
+       "taxa_am": 3.68,
+       "taxa_aa": 54.34,
        "posicao": 22,
-       "cod_congl": "C0083591",
+       "cod_congl": "C0081634",
        "sr": "S4"
       },
       {
        "cnpj8": "07679404",
        "nome": "BANCO TOPÁZIO S.A.",
-       "taxa_am": 3.87,
-       "taxa_aa": 57.72,
+       "taxa_am": 3.86,
+       "taxa_aa": 57.56,
        "posicao": 23,
        "cod_congl": "C0081517",
        "sr": "S4"
@@ -21638,8 +21672,8 @@
       {
        "cnpj8": "60701190",
        "nome": "ITAÚ UNIBANCO S.A.",
-       "taxa_am": 4.02,
-       "taxa_aa": 60.49,
+       "taxa_am": 4.12,
+       "taxa_aa": 62.28,
        "posicao": 24,
        "cod_congl": "C0080099",
        "sr": "S1"
@@ -21647,74 +21681,74 @@
       {
        "cnpj8": "17351180",
        "nome": "BCO TRIANGULO S.A.",
-       "taxa_am": 5.69,
-       "taxa_aa": 94.23,
+       "taxa_am": 5.74,
+       "taxa_aa": 95.36,
        "posicao": 25,
        "cod_congl": "C0081438",
        "sr": "S4"
       },
       {
-       "cnpj8": "31880826",
-       "nome": "BCO GUANABARA S.A.",
-       "taxa_am": 6.09,
-       "taxa_aa": 103.37,
-       "posicao": 26,
-       "cod_congl": "C0081672",
-       "sr": "S4"
-      },
-      {
        "cnpj8": "71027866",
        "nome": "BCO BS2 S.A.",
-       "taxa_am": 6.32,
-       "taxa_aa": 108.63,
-       "posicao": 27,
+       "taxa_am": 6.24,
+       "taxa_aa": 106.72,
+       "posicao": 26,
        "cod_congl": "C0080422",
-       "sr": "S3"
-      },
-      {
-       "cnpj8": "17184037",
-       "nome": "BCO MERCANTIL DO BRASIL S.A.",
-       "taxa_am": 6.64,
-       "taxa_aa": 116.35,
-       "posicao": 28,
-       "cod_congl": "C0080123",
-       "sr": "S3"
-      },
-      {
-       "cnpj8": "62232889",
-       "nome": "BCO DAYCOVAL S.A",
-       "taxa_am": 6.93,
-       "taxa_aa": 123.49,
-       "posicao": 29,
-       "cod_congl": "C0081744",
        "sr": "S3"
       },
       {
        "cnpj8": "58616418",
        "nome": "BCO FIBRA S.A.",
-       "taxa_am": 7.09,
-       "taxa_aa": 127.47,
-       "posicao": 30,
+       "taxa_am": 6.78,
+       "taxa_aa": 119.76,
+       "posicao": 27,
        "cod_congl": "C0081483",
+       "sr": "S3"
+      },
+      {
+       "cnpj8": "17184037",
+       "nome": "BCO MERCANTIL DO BRASIL S.A.",
+       "taxa_am": 6.89,
+       "taxa_aa": 122.36,
+       "posicao": 28,
+       "cod_congl": "C0080123",
        "sr": "S3"
       },
       {
        "cnpj8": "68900810",
        "nome": "BCO RENDIMENTO S.A.",
-       "taxa_am": 7.29,
-       "taxa_aa": 132.67,
-       "posicao": 31,
+       "taxa_am": 7.24,
+       "taxa_aa": 131.27,
+       "posicao": 29,
        "cod_congl": "C0080659",
+       "sr": "S4"
+      },
+      {
+       "cnpj8": "31880826",
+       "nome": "BCO GUANABARA S.A.",
+       "taxa_am": 7.28,
+       "taxa_aa": 132.31,
+       "posicao": 30,
+       "cod_congl": "C0081672",
        "sr": "S4"
       },
       {
        "cnpj8": "04814563",
        "nome": "BCO AFINZ S.A. - BM",
-       "taxa_am": 7.53,
-       "taxa_aa": 139.03,
-       "posicao": 32,
+       "taxa_am": 7.42,
+       "taxa_aa": 135.94,
+       "posicao": 31,
        "cod_congl": "C0083539",
        "sr": "S4"
+      },
+      {
+       "cnpj8": "62232889",
+       "nome": "BCO DAYCOVAL S.A",
+       "taxa_am": 7.51,
+       "taxa_aa": 138.42,
+       "posicao": 32,
+       "cod_congl": "C0081744",
+       "sr": "S3"
       },
       {
        "cnpj8": "33264668",
@@ -21737,8 +21771,8 @@
       {
        "cnpj8": "58160789",
        "nome": "BCO SAFRA S.A.",
-       "taxa_am": 10.48,
-       "taxa_aa": 230.51,
+       "taxa_am": 10.3,
+       "taxa_aa": 224.27,
        "posicao": 35,
        "cod_congl": "C0080109",
        "sr": "S2"
@@ -21755,8 +21789,8 @@
       {
        "cnpj8": "60889128",
        "nome": "BCO SOFISA S.A.",
-       "taxa_am": 13.39,
-       "taxa_aa": 351.73,
+       "taxa_am": 13.66,
+       "taxa_aa": 364.59,
        "posicao": 37,
        "cod_congl": "C0080271",
        "sr": "S3"
@@ -21764,8 +21798,8 @@
       {
        "cnpj8": "31872495",
        "nome": "BCO C6 S.A.",
-       "taxa_am": 15.0,
-       "taxa_aa": 435.25,
+       "taxa_am": 14.99,
+       "taxa_aa": 434.32,
        "posicao": 38,
        "cod_congl": "C0084844",
        "sr": "S3"
@@ -21775,14 +21809,14 @@
     {
      "segmento": "PESSOA JURÍDICA",
      "modalidade": "Conta garantida - Pós-fixado referenciado em juros flutuantes",
-     "inicio": "2026-11-30",
-     "fim": "2026-12-04",
-     "n_inst": 29,
-     "mediana_aa": 27.36,
-     "p25_aa": 23.02,
+     "inicio": "2026-12-01",
+     "fim": "2026-12-07",
+     "n_inst": 28,
+     "mediana_aa": 26.84,
+     "p25_aa": 23.5,
      "p75_aa": 32.71,
-     "min_aa": 21.12,
-     "max_aa": 73.79,
+     "min_aa": 20.36,
+     "max_aa": 71.24,
      "moeda_estrangeira": false,
      "serie": [
       {
@@ -23079,14 +23113,21 @@
        "p25_aa": 23.02,
        "p75_aa": 32.71,
        "n": 29
+      },
+      {
+       "inicio": "2026-12-01",
+       "mediana_aa": 26.84,
+       "p25_aa": 23.5,
+       "p75_aa": 32.71,
+       "n": 28
       }
      ],
      "por_segmento": {
       "S1": {
        "n": 5,
-       "mediana_aa": 27.36,
-       "p25_aa": 23.02,
-       "p75_aa": 28.35,
+       "mediana_aa": 26.37,
+       "p25_aa": 23.26,
+       "p75_aa": 26.73,
        "serie": [
         {
          "inicio": "2023-05-25",
@@ -24375,14 +24416,21 @@
          "p25_aa": 23.02,
          "p75_aa": 28.35,
          "n": 5
+        },
+        {
+         "inicio": "2026-12-01",
+         "mediana_aa": 26.37,
+         "p25_aa": 23.26,
+         "p75_aa": 26.73,
+         "n": 5
         }
        ]
       },
       "S3": {
        "n": 11,
-       "mediana_aa": 27.82,
-       "p25_aa": 22.68,
-       "p75_aa": 30.61,
+       "mediana_aa": 27.87,
+       "p25_aa": 24.5,
+       "p75_aa": 29.04,
        "serie": [
         {
          "inicio": "2023-05-24",
@@ -25678,14 +25726,21 @@
          "p25_aa": 22.68,
          "p75_aa": 30.61,
          "n": 11
+        },
+        {
+         "inicio": "2026-12-01",
+         "mediana_aa": 27.87,
+         "p25_aa": 24.5,
+         "p75_aa": 29.04,
+         "n": 11
         }
        ]
       },
       "S4": {
-       "n": 10,
-       "mediana_aa": 27.38,
-       "p25_aa": 24.72,
-       "p75_aa": 34.14,
+       "n": 9,
+       "mediana_aa": 33.14,
+       "p25_aa": 24.97,
+       "p75_aa": 34.5,
        "serie": [
         {
          "inicio": "2023-05-25",
@@ -26939,80 +26994,78 @@
          "p25_aa": 24.72,
          "p75_aa": 34.14,
          "n": 10
+        },
+        {
+         "inicio": "2026-12-01",
+         "mediana_aa": 33.14,
+         "p25_aa": 24.97,
+         "p75_aa": 34.5,
+         "n": 9
         }
        ]
       }
      },
      "ranking": [
       {
-       "cnpj8": "00360305",
-       "nome": "CAIXA ECONOMICA FEDERAL",
-       "taxa_am": 1.61,
-       "taxa_aa": 21.12,
+       "cnpj8": "92702067",
+       "nome": "BCO DO ESTADO DO RS S.A.",
+       "taxa_am": 1.56,
+       "taxa_aa": 20.36,
        "posicao": 1,
-       "cod_congl": "C0080738",
-       "sr": "S1"
+       "cod_congl": "C0080154",
+       "sr": "S2"
       },
       {
        "cnpj8": "33172537",
        "nome": "BCO J.P. MORGAN S.A.",
-       "taxa_am": 1.61,
-       "taxa_aa": 21.19,
+       "taxa_am": 1.57,
+       "taxa_aa": 20.52,
        "posicao": 2,
        "cod_congl": "C0080116",
        "sr": "S3"
+      },
+      {
+       "cnpj8": "00360305",
+       "nome": "CAIXA ECONOMICA FEDERAL",
+       "taxa_am": 1.59,
+       "taxa_aa": 20.81,
+       "posicao": 3,
+       "cod_congl": "C0080738",
+       "sr": "S1"
       },
       {
        "cnpj8": "60850229",
        "nome": "OMNI BANCO S.A.",
        "taxa_am": 1.63,
        "taxa_aa": 21.42,
-       "posicao": 3,
+       "posicao": 4,
        "cod_congl": "C0080460",
        "sr": "S4"
-      },
-      {
-       "cnpj8": "92702067",
-       "nome": "BCO DO ESTADO DO RS S.A.",
-       "taxa_am": 1.65,
-       "taxa_aa": 21.72,
-       "posicao": 4,
-       "cod_congl": "C0080154",
-       "sr": "S2"
       },
       {
        "cnpj8": "58160789",
        "nome": "BCO SAFRA S.A.",
        "taxa_am": 1.7,
-       "taxa_aa": 22.49,
+       "taxa_aa": 22.4,
        "posicao": 5,
        "cod_congl": "C0080109",
        "sr": "S2"
       },
       {
-       "cnpj8": "62232889",
-       "nome": "BCO DAYCOVAL S.A",
-       "taxa_am": 1.71,
-       "taxa_aa": 22.59,
-       "posicao": 6,
-       "cod_congl": "C0081744",
-       "sr": "S3"
-      },
-      {
        "cnpj8": "62073200",
        "nome": "BOFA MERRILL LYNCH BM S.A.",
-       "taxa_am": 1.72,
-       "taxa_aa": 22.68,
-       "posicao": 7,
+       "taxa_am": 1.73,
+       "taxa_aa": 22.78,
+       "posicao": 6,
        "cod_congl": "C0080556",
        "sr": "S3"
       },
       {
        "cnpj8": "90400888",
        "nome": "BCO SANTANDER (BRASIL) S.A.",
-       "taxa_am": 1.74,
-       "taxa_aa": 23.02,
-       "posicao": 8,
+       "taxa_am": 1.76,
+       "taxa_aa": 23.26,
+       "posicao": 7,
        "cod_congl": "C0080185",
        "sr": "S1"
       },
@@ -27021,7 +27074,7 @@
        "nome": "BCO AFINZ S.A. - BM",
        "taxa_am": 1.77,
        "taxa_aa": 23.5,
-       "posicao": 9,
+       "posicao": 8,
        "cod_congl": "C0083539",
        "sr": "S4"
       },
@@ -27030,54 +27083,63 @@
        "nome": "BCO CRÉDIT AGRICOLE BR S.A.",
        "taxa_am": 1.84,
        "taxa_aa": 24.5,
-       "posicao": 10,
+       "posicao": 9,
        "cod_congl": "C0080491",
        "sr": "S3"
       },
       {
        "cnpj8": "78632767",
        "nome": "OURIBANK S.A.",
-       "taxa_am": 1.86,
-       "taxa_aa": 24.72,
-       "posicao": 11,
-       "cod_congl": "C0081012",
-       "sr": "S4"
-      },
-      {
-       "cnpj8": "15357060",
-       "nome": "BCO WOORI BANK DO BRASIL S.A.",
        "taxa_am": 1.87,
-       "taxa_aa": 24.87,
-       "posicao": 12,
-       "cod_congl": "C0081823",
+       "taxa_aa": 24.97,
+       "posicao": 10,
+       "cod_congl": "C0081012",
        "sr": "S4"
       },
       {
        "cnpj8": "33479023",
        "nome": "BCO CITIBANK S.A.",
        "taxa_am": 1.88,
-       "taxa_aa": 25.07,
-       "posicao": 13,
+       "taxa_aa": 24.99,
+       "posicao": 11,
        "cod_congl": "C0080192",
        "sr": "S2"
+      },
+      {
+       "cnpj8": "62232889",
+       "nome": "BCO DAYCOVAL S.A",
+       "taxa_am": 1.88,
+       "taxa_aa": 25.06,
+       "posicao": 12,
+       "cod_congl": "C0081744",
+       "sr": "S3"
+      },
+      {
+       "cnpj8": "60701190",
+       "nome": "ITAÚ UNIBANCO S.A.",
+       "taxa_am": 1.97,
+       "taxa_aa": 26.37,
+       "posicao": 13,
+       "cod_congl": "C0080099",
+       "sr": "S1"
+      },
+      {
+       "cnpj8": "00000000",
+       "nome": "BCO DO BRASIL S.A.",
+       "taxa_am": 1.99,
+       "taxa_aa": 26.73,
+       "posicao": 14,
+       "cod_congl": "C0080329",
+       "sr": "S1"
       },
       {
        "cnpj8": "62144175",
        "nome": "BCO PINE S.A.",
        "taxa_am": 2.0,
        "taxa_aa": 26.84,
-       "posicao": 14,
+       "posicao": 15,
        "cod_congl": "C0080374",
        "sr": "S3"
-      },
-      {
-       "cnpj8": "00000000",
-       "nome": "BCO DO BRASIL S.A.",
-       "taxa_am": 2.04,
-       "taxa_aa": 27.36,
-       "posicao": 15,
-       "cod_congl": "C0080329",
-       "sr": "S1"
       },
       {
        "cnpj8": "00795423",
@@ -27092,44 +27154,35 @@
        "cnpj8": "28127603",
        "nome": "BCO BANESTES S.A.",
        "taxa_am": 2.07,
-       "taxa_aa": 27.82,
+       "taxa_aa": 27.87,
        "posicao": 17,
        "cod_congl": "C0080147",
        "sr": "S3"
       },
       {
-       "cnpj8": "60701190",
-       "nome": "ITAÚ UNIBANCO S.A.",
-       "taxa_am": 2.1,
-       "taxa_aa": 28.35,
+       "cnpj8": "28195667",
+       "nome": "BCO ABC BRASIL S.A.",
+       "taxa_am": 2.11,
+       "taxa_aa": 28.44,
        "posicao": 18,
-       "cod_congl": "C0080099",
-       "sr": "S1"
+       "cod_congl": "C0080312",
+       "sr": "S3"
       },
       {
        "cnpj8": "60889128",
        "nome": "BCO SOFISA S.A.",
-       "taxa_am": 2.13,
-       "taxa_aa": 28.8,
+       "taxa_am": 2.11,
+       "taxa_aa": 28.53,
        "posicao": 19,
        "cod_congl": "C0080271",
        "sr": "S3"
       },
       {
-       "cnpj8": "28195667",
-       "nome": "BCO ABC BRASIL S.A.",
-       "taxa_am": 2.16,
-       "taxa_aa": 29.23,
-       "posicao": 20,
-       "cod_congl": "C0080312",
-       "sr": "S3"
-      },
-      {
        "cnpj8": "71027866",
        "nome": "BCO BS2 S.A.",
-       "taxa_am": 2.25,
-       "taxa_aa": 30.61,
-       "posicao": 21,
+       "taxa_am": 2.15,
+       "taxa_aa": 29.04,
+       "posicao": 20,
        "cod_congl": "C0080422",
        "sr": "S3"
       },
@@ -27138,7 +27191,7 @@
        "nome": "BCO FIBRA S.A.",
        "taxa_am": 2.39,
        "taxa_aa": 32.71,
-       "posicao": 22,
+       "posicao": 21,
        "cod_congl": "C0081483",
        "sr": "S3"
       },
@@ -27146,35 +27199,35 @@
        "cnpj8": "59118133",
        "nome": "BCO LUSO BRASILEIRO S.A.",
        "taxa_am": 2.41,
-       "taxa_aa": 33.1,
-       "posicao": 23,
+       "taxa_aa": 33.14,
+       "posicao": 22,
        "cod_congl": "C0081706",
-       "sr": "S4"
-      },
-      {
-       "cnpj8": "31880826",
-       "nome": "BCO GUANABARA S.A.",
-       "taxa_am": 2.41,
-       "taxa_aa": 33.11,
-       "posicao": 24,
-       "cod_congl": "C0081672",
        "sr": "S4"
       },
       {
        "cnpj8": "00517645",
        "nome": "BCO RIBEIRAO PRETO S.A.",
-       "taxa_am": 2.48,
-       "taxa_aa": 34.14,
-       "posicao": 25,
+       "taxa_am": 2.45,
+       "taxa_aa": 33.65,
+       "posicao": 23,
        "cod_congl": "C0084349",
+       "sr": "S4"
+      },
+      {
+       "cnpj8": "31880826",
+       "nome": "BCO GUANABARA S.A.",
+       "taxa_am": 2.5,
+       "taxa_aa": 34.5,
+       "posicao": 24,
+       "cod_congl": "C0081672",
        "sr": "S4"
       },
       {
        "cnpj8": "17351180",
        "nome": "BCO TRIANGULO S.A.",
-       "taxa_am": 2.64,
-       "taxa_aa": 36.77,
-       "posicao": 26,
+       "taxa_am": 2.62,
+       "taxa_aa": 36.46,
+       "posicao": 25,
        "cod_congl": "C0081438",
        "sr": "S4"
       },
@@ -27183,25 +27236,25 @@
        "nome": "PARANA BCO S.A.",
        "taxa_am": 2.99,
        "taxa_aa": 42.45,
-       "posicao": 27,
+       "posicao": 26,
        "cod_congl": "C0080233",
        "sr": "S4"
       },
       {
        "cnpj8": "17184037",
        "nome": "BCO MERCANTIL DO BRASIL S.A.",
-       "taxa_am": 4.25,
-       "taxa_aa": 64.86,
-       "posicao": 28,
+       "taxa_am": 3.77,
+       "taxa_aa": 55.96,
+       "posicao": 27,
        "cod_congl": "C0080123",
        "sr": "S3"
       },
       {
        "cnpj8": "60746948",
        "nome": "BCO BRADESCO S.A.",
-       "taxa_am": 4.71,
-       "taxa_aa": 73.79,
-       "posicao": 29,
+       "taxa_am": 4.58,
+       "taxa_aa": 71.24,
+       "posicao": 28,
        "cod_congl": "C0080075",
        "sr": "S1"
       }
@@ -27210,14 +27263,14 @@
     {
      "segmento": "PESSOA JURÍDICA",
      "modalidade": "Cheque especial - Prefixado",
-     "inicio": "2026-11-30",
-     "fim": "2026-12-04",
-     "n_inst": 33,
-     "mediana_aa": 213.26,
-     "p25_aa": 125.89,
-     "p75_aa": 433.0,
-     "min_aa": 0.0,
-     "max_aa": 592.99,
+     "inicio": "2026-12-01",
+     "fim": "2026-12-07",
+     "n_inst": 32,
+     "mediana_aa": 264.96,
+     "p25_aa": 119.76,
+     "p75_aa": 430.53,
+     "min_aa": 7.78,
+     "max_aa": 696.39,
      "moeda_estrangeira": false,
      "serie": [
       {
@@ -28381,14 +28434,21 @@
        "p25_aa": 125.89,
        "p75_aa": 433.0,
        "n": 33
+      },
+      {
+       "inicio": "2026-12-01",
+       "mediana_aa": 264.96,
+       "p25_aa": 119.76,
+       "p75_aa": 430.53,
+       "n": 32
       }
      ],
      "por_segmento": {
       "S1": {
        "n": 7,
-       "mediana_aa": 460.36,
-       "p25_aa": 446.46,
-       "p75_aa": 475.35,
+       "mediana_aa": 446.17,
+       "p25_aa": 442.8,
+       "p75_aa": 483.73,
        "serie": [
         {
          "inicio": "2023-10-04",
@@ -29551,14 +29611,21 @@
          "p25_aa": 446.46,
          "p75_aa": 475.35,
          "n": 7
+        },
+        {
+         "inicio": "2026-12-01",
+         "mediana_aa": 446.17,
+         "p25_aa": 442.8,
+         "p75_aa": 483.73,
+         "n": 7
         }
        ]
       },
       "S3": {
        "n": 17,
-       "mediana_aa": 158.02,
-       "p25_aa": 87.37,
-       "p75_aa": 376.29,
+       "mediana_aa": 150.11,
+       "p25_aa": 97.58,
+       "p75_aa": 339.96,
        "serie": [
         {
          "inicio": "2023-10-03",
@@ -30721,540 +30788,33 @@
          "p25_aa": 87.37,
          "p75_aa": 376.29,
          "n": 17
-        }
-       ]
-      },
-      "S4": {
-       "n": 5,
-       "mediana_aa": 125.89,
-       "p25_aa": 46.26,
-       "p75_aa": 189.07,
-       "serie": [
-        {
-         "inicio": "2023-10-04",
-         "mediana_aa": 187.48,
-         "p25_aa": 157.71,
-         "p75_aa": 280.83,
-         "n": 5
-        },
-        {
-         "inicio": "2023-10-13",
-         "mediana_aa": 156.79,
-         "p25_aa": 155.23,
-         "p75_aa": 187.48,
-         "n": 5
-        },
-        {
-         "inicio": "2023-10-26",
-         "mediana_aa": 187.47,
-         "p25_aa": 155.23,
-         "p75_aa": 206.12,
-         "n": 5
-        },
-        {
-         "inicio": "2023-11-01",
-         "mediana_aa": 187.4,
-         "p25_aa": 155.23,
-         "p75_aa": 288.53,
-         "n": 5
-        },
-        {
-         "inicio": "2023-11-07",
-         "mediana_aa": 187.48,
-         "p25_aa": 155.8,
-         "p75_aa": 279.59,
-         "n": 5
-        },
-        {
-         "inicio": "2023-12-28",
-         "mediana_aa": 187.41,
-         "p25_aa": 155.23,
-         "p75_aa": 223.05,
-         "n": 5
-        },
-        {
-         "inicio": "2024-01-03",
-         "mediana_aa": 187.31,
-         "p25_aa": 157.21,
-         "p75_aa": 279.85,
-         "n": 5
-        },
-        {
-         "inicio": "2024-01-26",
-         "mediana_aa": 187.48,
-         "p25_aa": 181.64,
-         "p75_aa": 295.77,
-         "n": 5
-        },
-        {
-         "inicio": "2024-02-01",
-         "mediana_aa": 187.48,
-         "p25_aa": 181.6,
-         "p75_aa": 270.69,
-         "n": 5
-        },
-        {
-         "inicio": "2024-02-07",
-         "mediana_aa": 182.03,
-         "p25_aa": 149.87,
-         "p75_aa": 293.58,
-         "n": 5
-        },
-        {
-         "inicio": "2024-02-14",
-         "mediana_aa": 155.23,
-         "p25_aa": 152.08,
-         "p75_aa": 279.47,
-         "n": 5
-        },
-        {
-         "inicio": "2024-02-20",
-         "mediana_aa": 187.48,
-         "p25_aa": 155.29,
-         "p75_aa": 196.99,
-         "n": 5
-        },
-        {
-         "inicio": "2024-02-26",
-         "mediana_aa": 163.61,
-         "p25_aa": 150.6,
-         "p75_aa": 262.67,
-         "n": 6
-        },
-        {
-         "inicio": "2024-03-04",
-         "mediana_aa": 155.01,
-         "p25_aa": 150.75,
-         "p75_aa": 271.05,
-         "n": 5
-        },
-        {
-         "inicio": "2024-03-11",
-         "mediana_aa": 187.48,
-         "p25_aa": 155.21,
-         "p75_aa": 262.23,
-         "n": 5
-        },
-        {
-         "inicio": "2024-03-19",
-         "mediana_aa": 187.48,
-         "p25_aa": 157.82,
-         "p75_aa": 220.94,
-         "n": 5
-        },
-        {
-         "inicio": "2024-03-25",
-         "mediana_aa": 187.48,
-         "p25_aa": 158.52,
-         "p75_aa": 295.13,
-         "n": 5
-        },
-        {
-         "inicio": "2024-04-01",
-         "mediana_aa": 184.88,
-         "p25_aa": 161.42,
-         "p75_aa": 294.25,
-         "n": 5
-        },
-        {
-         "inicio": "2024-04-23",
-         "mediana_aa": 153.71,
-         "p25_aa": 107.47,
-         "p75_aa": 155.23,
-         "n": 5
-        },
-        {
-         "inicio": "2024-04-29",
-         "mediana_aa": 167.97,
-         "p25_aa": 156.18,
-         "p75_aa": 293.43,
-         "n": 6
-        },
-        {
-         "inicio": "2024-05-06",
-         "mediana_aa": 153.99,
-         "p25_aa": 81.46,
-         "p75_aa": 295.81,
-         "n": 6
-        },
-        {
-         "inicio": "2024-05-13",
-         "mediana_aa": 155.44,
-         "p25_aa": 81.83,
-         "p75_aa": 187.48,
-         "n": 6
-        },
-        {
-         "inicio": "2024-05-20",
-         "mediana_aa": 155.23,
-         "p25_aa": 154.27,
-         "p75_aa": 295.81,
-         "n": 6
-        },
-        {
-         "inicio": "2024-05-27",
-         "mediana_aa": 180.98,
-         "p25_aa": 154.43,
-         "p75_aa": 277.96,
-         "n": 6
-        },
-        {
-         "inicio": "2024-06-03",
-         "mediana_aa": 163.85,
-         "p25_aa": 147.55,
-         "p75_aa": 188.0,
-         "n": 7
-        },
-        {
-         "inicio": "2024-06-11",
-         "mediana_aa": 187.48,
-         "p25_aa": 151.56,
-         "p75_aa": 235.54,
-         "n": 5
-        },
-        {
-         "inicio": "2024-06-17",
-         "mediana_aa": 155.2,
-         "p25_aa": 82.68,
-         "p75_aa": 156.4,
-         "n": 7
-        },
-        {
-         "inicio": "2024-06-24",
-         "mediana_aa": 156.37,
-         "p25_aa": 155.23,
-         "p75_aa": 187.48,
-         "n": 5
-        },
-        {
-         "inicio": "2024-07-01",
-         "mediana_aa": 175.3,
-         "p25_aa": 153.41,
-         "p75_aa": 181.64,
-         "n": 7
-        },
-        {
-         "inicio": "2024-07-08",
-         "mediana_aa": 93.88,
-         "p25_aa": 44.69,
-         "p75_aa": 149.18,
-         "n": 5
-        },
-        {
-         "inicio": "2024-07-15",
-         "mediana_aa": 153.31,
-         "p25_aa": 85.51,
-         "p75_aa": 155.3,
-         "n": 7
-        },
-        {
-         "inicio": "2024-07-23",
-         "mediana_aa": 155.23,
-         "p25_aa": 150.92,
-         "p75_aa": 285.0,
-         "n": 6
-        },
-        {
-         "inicio": "2024-07-29",
-         "mediana_aa": 153.66,
-         "p25_aa": 153.26,
-         "p75_aa": 286.02,
-         "n": 6
-        },
-        {
-         "inicio": "2024-08-05",
-         "mediana_aa": 153.31,
-         "p25_aa": 151.87,
-         "p75_aa": 172.82,
-         "n": 7
-        },
-        {
-         "inicio": "2024-08-12",
-         "mediana_aa": 153.25,
-         "p25_aa": 84.11,
-         "p75_aa": 155.22,
-         "n": 7
-        },
-        {
-         "inicio": "2024-08-19",
-         "mediana_aa": 94.91,
-         "p25_aa": 27.74,
-         "p75_aa": 155.45,
-         "n": 6
-        },
-        {
-         "inicio": "2024-08-26",
-         "mediana_aa": 150.36,
-         "p25_aa": 108.26,
-         "p75_aa": 156.35,
-         "n": 5
-        },
-        {
-         "inicio": "2024-09-02",
-         "mediana_aa": 157.01,
-         "p25_aa": 153.31,
-         "p75_aa": 272.26,
-         "n": 6
-        },
-        {
-         "inicio": "2024-09-09",
-         "mediana_aa": 149.81,
-         "p25_aa": 88.44,
-         "p75_aa": 152.78,
-         "n": 5
-        },
-        {
-         "inicio": "2024-09-16",
-         "mediana_aa": 155.98,
-         "p25_aa": 91.02,
-         "p75_aa": 280.43,
-         "n": 5
-        },
-        {
-         "inicio": "2024-09-23",
-         "mediana_aa": 187.48,
-         "p25_aa": 155.15,
-         "p75_aa": 269.91,
-         "n": 5
-        },
-        {
-         "inicio": "2024-09-30",
-         "mediana_aa": 155.23,
-         "p25_aa": 81.14,
-         "p75_aa": 155.39,
-         "n": 7
-        },
-        {
-         "inicio": "2024-10-07",
-         "mediana_aa": 153.81,
-         "p25_aa": 85.95,
-         "p75_aa": 286.05,
-         "n": 5
-        },
-        {
-         "inicio": "2024-10-14",
-         "mediana_aa": 138.63,
-         "p25_aa": 46.2,
-         "p75_aa": 150.08,
-         "n": 5
-        },
-        {
-         "inicio": "2024-10-28",
-         "mediana_aa": 83.91,
-         "p25_aa": 72.59,
-         "p75_aa": 155.23,
-         "n": 6
-        },
-        {
-         "inicio": "2024-11-04",
-         "mediana_aa": 144.24,
-         "p25_aa": 141.99,
-         "p75_aa": 287.43,
-         "n": 5
-        },
-        {
-         "inicio": "2024-11-11",
-         "mediana_aa": 82.83,
-         "p25_aa": 44.69,
-         "p75_aa": 155.45,
-         "n": 6
-        },
-        {
-         "inicio": "2024-11-25",
-         "mediana_aa": 135.36,
-         "p25_aa": 89.97,
-         "p75_aa": 195.36,
-         "n": 5
-        },
-        {
-         "inicio": "2024-12-02",
-         "mediana_aa": 151.4,
-         "p25_aa": 144.15,
-         "p75_aa": 290.88,
-         "n": 5
-        },
-        {
-         "inicio": "2024-12-09",
-         "mediana_aa": 138.77,
-         "p25_aa": 77.28,
-         "p75_aa": 155.23,
-         "n": 6
-        },
-        {
-         "inicio": "2024-12-17",
-         "mediana_aa": 139.29,
-         "p25_aa": 44.69,
-         "p75_aa": 155.23,
-         "n": 5
-        },
-        {
-         "inicio": "2025-01-28",
-         "mediana_aa": 44.69,
-         "p25_aa": 31.12,
-         "p75_aa": 138.64,
-         "n": 5
-        },
-        {
-         "inicio": "2025-02-03",
-         "mediana_aa": 121.06,
-         "p25_aa": 31.22,
-         "p75_aa": 126.6,
-         "n": 5
-        },
-        {
-         "inicio": "2025-04-10",
-         "mediana_aa": 96.38,
-         "p25_aa": 44.72,
-         "p75_aa": 143.03,
-         "n": 5
-        },
-        {
-         "inicio": "2025-04-25",
-         "mediana_aa": 47.89,
-         "p25_aa": 31.92,
-         "p75_aa": 131.78,
-         "n": 5
-        },
-        {
-         "inicio": "2025-06-05",
-         "mediana_aa": 63.45,
-         "p25_aa": 32.33,
-         "p75_aa": 143.99,
-         "n": 5
-        },
-        {
-         "inicio": "2025-09-16",
-         "mediana_aa": 294.58,
-         "p25_aa": 189.05,
-         "p75_aa": 297.24,
-         "n": 5
-        },
-        {
-         "inicio": "2025-09-22",
-         "mediana_aa": 292.85,
-         "p25_aa": 143.31,
-         "p75_aa": 296.12,
-         "n": 5
-        },
-        {
-         "inicio": "2025-09-29",
-         "mediana_aa": 189.72,
-         "p25_aa": 186.42,
-         "p75_aa": 293.62,
-         "n": 5
-        },
-        {
-         "inicio": "2025-10-06",
-         "mediana_aa": 129.48,
-         "p25_aa": 46.26,
-         "p75_aa": 130.8,
-         "n": 5
-        },
-        {
-         "inicio": "2026-02-02",
-         "mediana_aa": 188.45,
-         "p25_aa": 122.62,
-         "p75_aa": 297.38,
-         "n": 5
-        },
-        {
-         "inicio": "2026-02-19",
-         "mediana_aa": 132.89,
-         "p25_aa": 77.65,
-         "p75_aa": 189.05,
-         "n": 5
-        },
-        {
-         "inicio": "2026-02-25",
-         "mediana_aa": 131.58,
-         "p25_aa": 113.31,
-         "p75_aa": 189.16,
-         "n": 5
-        },
-        {
-         "inicio": "2026-07-01",
-         "mediana_aa": 121.61,
-         "p25_aa": 7.78,
-         "p75_aa": 189.08,
-         "n": 5
-        },
-        {
-         "inicio": "2026-07-07",
-         "mediana_aa": 140.32,
-         "p25_aa": 7.78,
-         "p75_aa": 189.05,
-         "n": 5
-        },
-        {
-         "inicio": "2026-07-24",
-         "mediana_aa": 130.66,
-         "p25_aa": 53.32,
-         "p75_aa": 297.38,
-         "n": 5
-        },
-        {
-         "inicio": "2026-07-30",
-         "mediana_aa": 135.56,
-         "p25_aa": 82.13,
-         "p75_aa": 189.05,
-         "n": 5
-        },
-        {
-         "inicio": "2026-10-02",
-         "mediana_aa": 109.0,
-         "p25_aa": 108.27,
-         "p75_aa": 189.05,
-         "n": 5
-        },
-        {
-         "inicio": "2026-10-08",
-         "mediana_aa": 189.05,
-         "p25_aa": 147.48,
-         "p75_aa": 286.01,
-         "n": 5
-        },
-        {
-         "inicio": "2026-11-25",
-         "mediana_aa": 121.98,
-         "p25_aa": 46.26,
-         "p75_aa": 156.81,
-         "n": 5
         },
         {
-         "inicio": "2026-11-30",
-         "mediana_aa": 125.89,
-         "p25_aa": 46.26,
-         "p75_aa": 189.07,
-         "n": 5
+         "inicio": "2026-12-01",
+         "mediana_aa": 150.11,
+         "p25_aa": 97.58,
+         "p75_aa": 339.96,
+         "n": 17
         }
        ]
       }
      },
      "ranking": [
       {
-       "cnpj8": "09516419",
-       "nome": "PICPAY BANK - BANCO MÚLTIPLO S.A",
-       "taxa_am": 0.0,
-       "taxa_aa": 0.0,
-       "posicao": 1,
-       "cod_congl": "C0088022",
-       "sr": "S3"
-      },
-      {
-       "cnpj8": "61033106",
-       "nome": "BCO CREFISA S.A.",
+       "cnpj8": "61348538",
+       "nome": "BCO C6 CONSIG",
        "taxa_am": 0.63,
        "taxa_aa": 7.78,
-       "posicao": 2,
-       "cod_congl": "C0083632",
-       "sr": "S4"
+       "posicao": 1,
+       "cod_congl": "C0084844",
+       "sr": "S3"
       },
       {
        "cnpj8": "33479023",
        "nome": "BCO CITIBANK S.A.",
        "taxa_am": 2.16,
        "taxa_aa": 29.21,
-       "posicao": 3,
+       "posicao": 2,
        "cod_congl": "C0080192",
        "sr": "S2"
       },
@@ -31263,7 +30823,7 @@
        "nome": "BCO SUMITOMO MITSUI BRASIL S.A.",
        "taxa_am": 2.51,
        "taxa_aa": 34.6,
-       "posicao": 4,
+       "posicao": 3,
        "cod_congl": "C0081720",
        "sr": "S3"
       },
@@ -31272,26 +30832,17 @@
        "nome": "BCO RIBEIRAO PRETO S.A.",
        "taxa_am": 3.22,
        "taxa_aa": 46.26,
-       "posicao": 5,
+       "posicao": 4,
        "cod_congl": "C0084349",
        "sr": "S4"
       },
       {
        "cnpj8": "92894922",
        "nome": "BANCO ORIGINAL",
-       "taxa_am": 3.57,
-       "taxa_aa": 52.31,
-       "posicao": 6,
+       "taxa_am": 4.3,
+       "taxa_aa": 65.7,
+       "posicao": 5,
        "cod_congl": "C0080903",
-       "sr": "S3"
-      },
-      {
-       "cnpj8": "61186680",
-       "nome": "BCO BMG S.A.",
-       "taxa_am": 5.34,
-       "taxa_aa": 86.68,
-       "posicao": 7,
-       "cod_congl": "C0080178",
        "sr": "S3"
       },
       {
@@ -31299,42 +30850,60 @@
        "nome": "BCO PINE S.A.",
        "taxa_am": 5.37,
        "taxa_aa": 87.37,
-       "posicao": 8,
+       "posicao": 6,
        "cod_congl": "C0080374",
+       "sr": "S3"
+      },
+      {
+       "cnpj8": "61186680",
+       "nome": "BCO BMG S.A.",
+       "taxa_am": 5.84,
+       "taxa_aa": 97.58,
+       "posicao": 7,
+       "cod_congl": "C0080178",
+       "sr": "S3"
+      },
+      {
+       "cnpj8": "58616418",
+       "nome": "BCO FIBRA S.A.",
+       "taxa_am": 6.27,
+       "taxa_aa": 107.42,
+       "posicao": 8,
+       "cod_congl": "C0081483",
        "sr": "S3"
       },
       {
        "cnpj8": "13009717",
        "nome": "BCO DO EST. DE SE S.A.",
-       "taxa_am": 7.03,
-       "taxa_aa": 125.89,
+       "taxa_am": 6.78,
+       "taxa_aa": 119.76,
        "posicao": 9,
        "cod_congl": "C0081634",
        "sr": "S4"
       },
       {
-       "cnpj8": "07237373",
-       "nome": "BCO DO NORDESTE DO BRASIL S.A.",
-       "taxa_am": 7.69,
-       "taxa_aa": 143.41,
-       "posicao": 10,
-       "cod_congl": "C0081593",
-       "sr": "S2"
-      },
-      {
        "cnpj8": "00000208",
        "nome": "BRB - BCO DE BRASILIA S.A.",
-       "taxa_am": 7.95,
-       "taxa_aa": 150.35,
-       "posicao": 11,
+       "taxa_am": 7.11,
+       "taxa_aa": 127.99,
+       "posicao": 10,
        "cod_congl": "C0080288",
        "sr": "S3"
       },
       {
+       "cnpj8": "07237373",
+       "nome": "BCO DO NORDESTE DO BRASIL S.A.",
+       "taxa_am": 7.59,
+       "taxa_aa": 140.66,
+       "posicao": 11,
+       "cod_congl": "C0081593",
+       "sr": "S2"
+      },
+      {
        "cnpj8": "28127603",
        "nome": "BCO BANESTES S.A.",
-       "taxa_am": 8.06,
-       "taxa_aa": 153.37,
+       "taxa_am": 7.79,
+       "taxa_aa": 145.93,
        "posicao": 12,
        "cod_congl": "C0080147",
        "sr": "S3"
@@ -31342,8 +30911,8 @@
       {
        "cnpj8": "17184037",
        "nome": "BCO MERCANTIL DO BRASIL S.A.",
-       "taxa_am": 8.22,
-       "taxa_aa": 158.01,
+       "taxa_am": 7.94,
+       "taxa_aa": 150.11,
        "posicao": 13,
        "cod_congl": "C0080123",
        "sr": "S3"
@@ -31367,73 +30936,73 @@
        "sr": "S4"
       },
       {
-       "cnpj8": "58616418",
-       "nome": "BCO FIBRA S.A.",
-       "taxa_am": 9.65,
-       "taxa_aa": 201.95,
+       "cnpj8": "28195667",
+       "nome": "BCO ABC BRASIL S.A.",
+       "taxa_am": 10.3,
+       "taxa_aa": 224.2,
        "posicao": 16,
-       "cod_congl": "C0081483",
+       "cod_congl": "C0080312",
        "sr": "S3"
       },
       {
-       "cnpj8": "28195667",
-       "nome": "BCO ABC BRASIL S.A.",
-       "taxa_am": 9.98,
-       "taxa_aa": 213.26,
+       "cnpj8": "04913711",
+       "nome": "BCO DO EST. DO PA S.A.",
+       "taxa_am": 11.39,
+       "taxa_aa": 264.96,
        "posicao": 17,
-       "cod_congl": "C0080312",
+       "cod_congl": "C0081586",
        "sr": "S3"
       },
       {
        "cnpj8": "58160789",
        "nome": "BCO SAFRA S.A.",
-       "taxa_am": 11.57,
-       "taxa_aa": 271.84,
+       "taxa_am": 11.62,
+       "taxa_aa": 273.9,
        "posicao": 18,
        "cod_congl": "C0080109",
        "sr": "S2"
-      },
-      {
-       "cnpj8": "04913711",
-       "nome": "BCO DO EST. DO PA S.A.",
-       "taxa_am": 11.66,
-       "taxa_aa": 275.64,
-       "posicao": 19,
-       "cod_congl": "C0081586",
-       "sr": "S3"
       },
       {
        "cnpj8": "59118133",
        "nome": "BCO LUSO BRASILEIRO S.A.",
        "taxa_am": 12.18,
        "taxa_aa": 297.38,
-       "posicao": 20,
+       "posicao": 19,
        "cod_congl": "C0081706",
        "sr": "S4"
       },
       {
        "cnpj8": "60889128",
        "nome": "BCO SOFISA S.A.",
-       "taxa_am": 13.89,
-       "taxa_aa": 376.29,
-       "posicao": 21,
+       "taxa_am": 13.14,
+       "taxa_aa": 339.96,
+       "posicao": 20,
        "cod_congl": "C0080271",
        "sr": "S3"
       },
       {
        "cnpj8": "00416968",
        "nome": "BANCO INTER",
-       "taxa_am": 14.3,
-       "taxa_aa": 397.45,
-       "posicao": 22,
+       "taxa_am": 14.26,
+       "taxa_aa": 395.27,
+       "posicao": 21,
        "cod_congl": "C0080996",
        "sr": "S3"
       },
       {
+       "cnpj8": "00000000",
+       "nome": "BCO DO BRASIL S.A.",
+       "taxa_am": 14.59,
+       "taxa_aa": 412.35,
+       "posicao": 22,
+       "cod_congl": "C0080329",
+       "sr": "S1"
+      },
+      {
        "cnpj8": "71027866",
        "nome": "BCO BS2 S.A.",
-       "taxa_am": 14.78,
-       "taxa_aa": 422.6,
+       "taxa_am": 14.7,
+       "taxa_aa": 418.69,
        "posicao": 23,
        "cod_congl": "C0080422",
        "sr": "S3"
@@ -31442,7 +31011,7 @@
        "cnpj8": "31872495",
        "nome": "BCO C6 S.A.",
        "taxa_am": 14.92,
-       "taxa_aa": 430.55,
+       "taxa_aa": 430.53,
        "posicao": 24,
        "cod_congl": "C0084844",
        "sr": "S3"
@@ -31450,8 +31019,8 @@
       {
        "cnpj8": "30306294",
        "nome": "BANCO BTG PACTUAL S.A.",
-       "taxa_am": 14.96,
-       "taxa_aa": 433.0,
+       "taxa_am": 14.97,
+       "taxa_aa": 433.43,
        "posicao": 25,
        "cod_congl": "C0080336",
        "sr": "S1"
@@ -31469,62 +31038,53 @@
        "cnpj8": "00360305",
        "nome": "CAIXA ECONOMICA FEDERAL",
        "taxa_am": 15.2,
-       "taxa_aa": 446.46,
+       "taxa_aa": 446.17,
        "posicao": 27,
        "cod_congl": "C0080738",
        "sr": "S1"
       },
       {
-       "cnpj8": "00000000",
-       "nome": "BCO DO BRASIL S.A.",
-       "taxa_am": 15.44,
-       "taxa_aa": 460.36,
+       "cnpj8": "92702067",
+       "nome": "BCO DO ESTADO DO RS S.A.",
+       "taxa_am": 15.2,
+       "taxa_aa": 446.24,
        "posicao": 28,
-       "cod_congl": "C0080329",
-       "sr": "S1"
+       "cod_congl": "C0080154",
+       "sr": "S2"
       },
       {
        "cnpj8": "60746948",
        "nome": "BCO BRADESCO S.A.",
-       "taxa_am": 15.7,
-       "taxa_aa": 475.35,
+       "taxa_am": 15.84,
+       "taxa_aa": 483.73,
        "posicao": 29,
        "cod_congl": "C0080075",
        "sr": "S1"
       },
       {
-       "cnpj8": "92702067",
-       "nome": "BCO DO ESTADO DO RS S.A.",
-       "taxa_am": 15.98,
-       "taxa_aa": 492.63,
-       "posicao": 30,
-       "cod_congl": "C0080154",
-       "sr": "S2"
-      },
-      {
        "cnpj8": "60701190",
        "nome": "ITAÚ UNIBANCO S.A.",
-       "taxa_am": 16.14,
-       "taxa_aa": 502.16,
-       "posicao": 31,
+       "taxa_am": 16.1,
+       "taxa_aa": 499.6,
+       "posicao": 30,
        "cod_congl": "C0080099",
        "sr": "S1"
       },
       {
        "cnpj8": "90400888",
        "nome": "BCO SANTANDER (BRASIL) S.A.",
-       "taxa_am": 16.23,
-       "taxa_aa": 508.19,
-       "posicao": 32,
+       "taxa_am": 16.24,
+       "taxa_aa": 508.26,
+       "posicao": 31,
        "cod_congl": "C0080185",
        "sr": "S1"
       },
       {
        "cnpj8": "62232889",
        "nome": "BCO DAYCOVAL S.A",
-       "taxa_am": 17.51,
-       "taxa_aa": 592.99,
-       "posicao": 33,
+       "taxa_am": 18.88,
+       "taxa_aa": 696.39,
+       "posicao": 32,
        "cod_congl": "C0081744",
        "sr": "S3"
       }

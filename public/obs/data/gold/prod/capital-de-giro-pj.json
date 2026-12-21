@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T15:39:42+00:00",
+ "gerado_em": "2026-12-21T20:10:54+00:00",
  "fonte": "BCB IF.data — carteiras por modalidade (relatórios 123/128), conglomerados prudenciais e instituições individuais",
  "frequencia": "trimestral",
  "anomes_list": [
@@ -209,10 +209,10 @@
     "npl_inst_pct": 2.35,
     "basileia_pct": 15.45,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 24.2,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 25.1,
-     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 17.38,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 18.22
+     "Capital de giro com prazo até 365 dias - Prefixado": 24.46,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 25.06,
+     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 18.24,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 18.45
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -264,10 +264,10 @@
     "npl_inst_pct": 4.26,
     "basileia_pct": 15.97,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 31.82,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 34.32,
+     "Capital de giro com prazo até 365 dias - Prefixado": 32.41,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 35.91,
      "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 22.4,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 18.26
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 18.1
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -394,9 +394,9 @@
     "npl_inst_pct": 0.55,
     "basileia_pct": 16.61,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -423,8 +423,8 @@
     "npl_inst_pct": 4.11,
     "basileia_pct": 15.09,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 27.69,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 28.37
+     "Capital de giro com prazo até 365 dias - Prefixado": 27.42,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 28.09
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -451,8 +451,8 @@
     "npl_inst_pct": 4.11,
     "basileia_pct": 15.09,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 27.69,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 28.37
+     "Capital de giro com prazo até 365 dias - Prefixado": 27.42,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 28.09
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -479,8 +479,8 @@
     "npl_inst_pct": 0.22,
     "basileia_pct": 13.67,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 246.88,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 44.33,
+     "Capital de giro com prazo até 365 dias - Prefixado": 255.56,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 47.15,
      "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 14.4
     },
     "taxa_casamento": "nome",
@@ -508,8 +508,8 @@
     "npl_inst_pct": 0.22,
     "basileia_pct": 13.67,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 246.88,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 44.33,
+     "Capital de giro com prazo até 365 dias - Prefixado": 255.56,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 47.15,
      "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 14.4
     },
     "taxa_casamento": "nome",
@@ -537,7 +537,7 @@
     "npl_inst_pct": 2.08,
     "basileia_pct": 20.05,
     "taxas_novas": {
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 65.87,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 61.73,
      "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 13.61
     },
     "taxa_casamento": "nome",
@@ -615,8 +615,8 @@
     "npl_inst_pct": 7.53,
     "basileia_pct": 15.73,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 5.08,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 16.43
+     "Capital de giro com prazo até 365 dias - Prefixado": 20.31,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 13.34
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -693,9 +693,9 @@
     "npl_inst_pct": 2.55,
     "basileia_pct": 14.33,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 29.71,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 35.24,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 27.17
+     "Capital de giro com prazo até 365 dias - Prefixado": 29.85,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 34.33,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 26.45
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -847,10 +847,10 @@
     "npl_inst_pct": 6.75,
     "basileia_pct": 16.35,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 58.69,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 28.03,
+     "Capital de giro com prazo até 365 dias - Prefixado": 34.58,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 59.03,
      "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 19.92,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 18.76
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 17.32
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -933,9 +933,9 @@
     "npl_inst_pct": 7.78,
     "basileia_pct": 12.88,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 36.73,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 29.3
+     "Capital de giro com prazo até 365 dias - Prefixado": 42.25,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 37.17,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 29.34
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -962,9 +962,9 @@
     "npl_inst_pct": 7.78,
     "basileia_pct": 12.88,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 36.73,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 29.3
+     "Capital de giro com prazo até 365 dias - Prefixado": 42.25,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 37.17,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 29.34
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -1117,9 +1117,8 @@
     "basileia_pct": 16.23,
     "taxas_novas": {
      "Capital de giro com prazo até 365 dias - Prefixado": 3.75,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 18.48,
-     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 19.37,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 19.66
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 21.33,
+     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 18.47
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1171,9 +1170,9 @@
     "npl_inst_pct": 2.88,
     "basileia_pct": 15.24,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 38.67,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 39.5,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 29.5
+     "Capital de giro com prazo até 365 dias - Prefixado": 77.75,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 39.65,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 28.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1378,9 +1377,9 @@
     "npl_inst_pct": 5.35,
     "basileia_pct": 15.64,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1407,10 +1406,10 @@
     "npl_inst_pct": 4.62,
     "basileia_pct": 22.36,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 36.61,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 24.18,
-     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 21.79,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 19.94
+     "Capital de giro com prazo até 365 dias - Prefixado": 43.18,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 27.56,
+     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 23.8,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 19.92
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1486,10 +1485,8 @@
     "pct_carteira_inst": 12.6,
     "npl_inst_pct": 0.65,
     "basileia_pct": 16.76,
-    "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 14.02
-    },
-    "taxa_casamento": "nome",
+    "taxas_novas": null,
+    "taxa_casamento": null,
     "npl_prod_est": {
      "pct": 1.26,
      "m_produto": 1.0,
@@ -1621,10 +1618,8 @@
     "pct_carteira_inst": 28.8,
     "npl_inst_pct": 0.08,
     "basileia_pct": 17.54,
-    "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 19.85
-    },
-    "taxa_casamento": "nome",
+    "taxas_novas": null,
+    "taxa_casamento": null,
     "npl_prod_est": {
      "pct": 0.0,
      "m_produto": 1.0,
@@ -1648,10 +1643,8 @@
     "pct_carteira_inst": 28.8,
     "npl_inst_pct": 0.08,
     "basileia_pct": 17.54,
-    "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 19.85
-    },
-    "taxa_casamento": "cnpj8",
+    "taxas_novas": null,
+    "taxa_casamento": null,
     "npl_prod_est": {
      "pct": 0.0,
      "m_produto": 1.0,
@@ -1704,8 +1697,8 @@
     "npl_inst_pct": 2.62,
     "basileia_pct": 20.96,
     "taxas_novas": {
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 22.28,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 21.1
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 22.49,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 21.25
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1732,8 +1725,8 @@
     "npl_inst_pct": 2.62,
     "basileia_pct": 20.96,
     "taxas_novas": {
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 22.28,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 21.1
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 22.49,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 21.25
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -2086,9 +2079,10 @@
     "npl_inst_pct": 1.86,
     "basileia_pct": 15.82,
     "taxas_novas": {
+     "Capital de giro com prazo até 365 dias - Prefixado": 16.59,
      "Capital de giro com prazo superior a 365 dias - Prefixado": 19.14,
      "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 23.17,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 21.72
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 21.78
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -2115,9 +2109,10 @@
     "npl_inst_pct": 1.86,
     "basileia_pct": 15.82,
     "taxas_novas": {
+     "Capital de giro com prazo até 365 dias - Prefixado": 16.59,
      "Capital de giro com prazo superior a 365 dias - Prefixado": 19.14,
      "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 23.17,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 21.72
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 21.78
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -2300,8 +2295,8 @@
     "npl_inst_pct": 8.49,
     "basileia_pct": 15.62,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 15.41,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 35.16
+     "Capital de giro com prazo até 365 dias - Prefixado": 34.32,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.16
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -2737,7 +2732,7 @@
     "npl_inst_pct": 10.09,
     "basileia_pct": 13.44,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 29.05,
+     "Capital de giro com prazo até 365 dias - Prefixado": 29.32,
      "Capital de giro com prazo superior a 365 dias - Prefixado": 28.9,
      "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 23.89
     },
@@ -2925,8 +2920,8 @@
     "npl_inst_pct": 13.8,
     "basileia_pct": 13.63,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 25.57,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.74
+     "Capital de giro com prazo até 365 dias - Prefixado": 0.25,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 0.29
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3125,10 +3120,10 @@
     "npl_inst_pct": null,
     "basileia_pct": 20.58,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 36.61,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 24.18,
-     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 21.79,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 19.94
+     "Capital de giro com prazo até 365 dias - Prefixado": 43.18,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 27.56,
+     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 23.8,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 19.92
     },
     "taxa_casamento": "nome"
    },
@@ -3374,9 +3369,10 @@
     "npl_inst_pct": 7.09,
     "basileia_pct": 15.31,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 30.17,
+     "Capital de giro com prazo até 365 dias - Prefixado": 35.27,
      "Capital de giro com prazo superior a 365 dias - Prefixado": 24.14,
-     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 22.9
+     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 21.86,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 21.68
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3691,7 +3687,7 @@
     "basileia_pct": 13.95,
     "taxas_novas": {
      "Capital de giro com prazo até 365 dias - Prefixado": 44.26,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 22.81
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.83
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3719,7 +3715,7 @@
     "basileia_pct": 13.95,
     "taxas_novas": {
      "Capital de giro com prazo até 365 dias - Prefixado": 44.26,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 22.81
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.83
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -3951,10 +3947,8 @@
     "pct_carteira_inst": 3.0,
     "npl_inst_pct": 4.94,
     "basileia_pct": 12.79,
-    "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 26.57
-    },
-    "taxa_casamento": "nome",
+    "taxas_novas": null,
+    "taxa_casamento": null,
     "npl_prod_est": {
      "pct": 7.26,
      "m_produto": 1.0,
@@ -4004,7 +3998,7 @@
     "npl_inst_pct": 2.97,
     "basileia_pct": 11.72,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 32.44
+     "Capital de giro com prazo até 365 dias - Prefixado": 33.39
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4031,7 +4025,7 @@
     "npl_inst_pct": 2.97,
     "basileia_pct": 11.72,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 32.44
+     "Capital de giro com prazo até 365 dias - Prefixado": 33.39
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -4113,10 +4107,8 @@
     "pct_carteira_inst": 1.8,
     "npl_inst_pct": 0.95,
     "basileia_pct": 15.54,
-    "taxas_novas": {
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 18.85
-    },
-    "taxa_casamento": "nome",
+    "taxas_novas": null,
+    "taxa_casamento": null,
     "npl_prod_est": {
      "pct": 0.44,
      "m_produto": 1.0,
@@ -4687,9 +4679,9 @@
     "npl_inst_pct": 5.82,
     "basileia_pct": 13.9,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4741,9 +4733,9 @@
     "npl_inst_pct": 5.17,
     "basileia_pct": 21.44,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -5188,9 +5180,9 @@
     "npl_inst_pct": 8.77,
     "basileia_pct": 18.07,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -5217,8 +5209,8 @@
     "npl_inst_pct": 16.73,
     "basileia_pct": 12.53,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 35.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 29.81
+     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 37.96,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 30.71
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -5245,8 +5237,8 @@
     "npl_inst_pct": 16.73,
     "basileia_pct": 12.53,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 35.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 29.81
+     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 37.96,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 30.71
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -5557,7 +5549,7 @@
     "npl_inst_pct": 5.84,
     "basileia_pct": 15.55,
     "taxas_novas": {
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 25.21
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 25.69
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -5584,7 +5576,7 @@
     "npl_inst_pct": 5.84,
     "basileia_pct": 15.55,
     "taxas_novas": {
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 25.21
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 25.69
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -5639,8 +5631,7 @@
     "npl_inst_pct": 10.33,
     "basileia_pct": 18.97,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 34.66,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 26.24,
+     "Capital de giro com prazo até 365 dias - Prefixado": 34.44,
      "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 4.24
     },
     "taxa_casamento": "nome",
@@ -5668,8 +5659,7 @@
     "npl_inst_pct": 10.33,
     "basileia_pct": 18.97,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 34.66,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 26.24,
+     "Capital de giro com prazo até 365 dias - Prefixado": 34.44,
      "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 4.24
     },
     "taxa_casamento": "cnpj8",
@@ -5805,10 +5795,8 @@
     "pct_carteira_inst": 5.4,
     "npl_inst_pct": 6.78,
     "basileia_pct": 14.16,
-    "taxas_novas": {
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 28.51
-    },
-    "taxa_casamento": "nome",
+    "taxas_novas": null,
+    "taxa_casamento": null,
     "npl_prod_est": {
      "pct": 7.88,
      "m_produto": 1.0,
@@ -5832,10 +5820,8 @@
     "pct_carteira_inst": 5.4,
     "npl_inst_pct": 6.78,
     "basileia_pct": 14.16,
-    "taxas_novas": {
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 28.51
-    },
-    "taxa_casamento": "cnpj8",
+    "taxas_novas": null,
+    "taxa_casamento": null,
     "npl_prod_est": {
      "pct": 7.88,
      "m_produto": 1.0,
@@ -6041,8 +6027,8 @@
     "npl_inst_pct": null,
     "basileia_pct": 23.93,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 25.8,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 21.99
+     "Capital de giro com prazo até 365 dias - Prefixado": 24.73,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 20.99
     },
     "taxa_casamento": "nome"
    },
@@ -6060,8 +6046,8 @@
     "npl_inst_pct": null,
     "basileia_pct": 23.93,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 25.8,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 21.99
+     "Capital de giro com prazo até 365 dias - Prefixado": 24.73,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 20.99
     },
     "taxa_casamento": "cnpj8"
    },
@@ -6157,9 +6143,9 @@
     "npl_inst_pct": 5.15,
     "basileia_pct": 14.75,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6285,10 +6271,8 @@
     "pct_carteira_inst": 92.7,
     "npl_inst_pct": 6.9,
     "basileia_pct": 49.2,
-    "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 31.8
-    },
-    "taxa_casamento": "nome",
+    "taxas_novas": null,
+    "taxa_casamento": null,
     "npl_prod_est": {
      "pct": 6.81,
      "m_produto": 1.0,
@@ -6312,10 +6296,8 @@
     "pct_carteira_inst": 92.7,
     "npl_inst_pct": 6.9,
     "basileia_pct": 49.2,
-    "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 31.8
-    },
-    "taxa_casamento": "cnpj8",
+    "taxas_novas": null,
+    "taxa_casamento": null,
     "npl_prod_est": {
      "pct": 6.81,
      "m_produto": 1.0,
@@ -6600,10 +6582,10 @@
     "npl_inst_pct": 4.1,
     "basileia_pct": 18.45,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 36.61,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 24.18,
-     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 21.79,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 19.94
+     "Capital de giro com prazo até 365 dias - Prefixado": 43.18,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 27.56,
+     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 23.8,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 19.92
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6655,9 +6637,9 @@
     "npl_inst_pct": 4.42,
     "basileia_pct": 24.49,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6762,7 +6744,7 @@
     "npl_inst_pct": 5.96,
     "basileia_pct": 19.56,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 67.13
+     "Capital de giro com prazo até 365 dias - Prefixado": 63.12
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6869,9 +6851,9 @@
     "npl_inst_pct": 5.63,
     "basileia_pct": 18.63,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7477,9 +7459,9 @@
     "npl_inst_pct": 5.75,
     "basileia_pct": 15.8,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7765,10 +7747,10 @@
     "npl_inst_pct": 8.79,
     "basileia_pct": 12.82,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 36.61,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 24.18,
-     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 21.79,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 19.94
+     "Capital de giro com prazo até 365 dias - Prefixado": 43.18,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 27.56,
+     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 23.8,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 19.92
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8082,9 +8064,9 @@
     "npl_inst_pct": 9.26,
     "basileia_pct": 17.25,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8273,9 +8255,9 @@
     "npl_inst_pct": 5.87,
     "basileia_pct": 17.42,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8436,9 +8418,9 @@
     "npl_inst_pct": 6.68,
     "basileia_pct": 14.68,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9053,9 +9035,9 @@
     "npl_inst_pct": 8.22,
     "basileia_pct": 14.99,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9245,9 +9227,9 @@
     "npl_inst_pct": 5.65,
     "basileia_pct": 15.5,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9561,9 +9543,9 @@
     "npl_inst_pct": 7.55,
     "basileia_pct": 15.22,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9824,9 +9806,9 @@
     "npl_inst_pct": 6.34,
     "basileia_pct": 15.79,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9934,9 +9916,9 @@
     "npl_inst_pct": 9.04,
     "basileia_pct": 14.91,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10138,9 +10120,9 @@
     "npl_inst_pct": 8.86,
     "basileia_pct": 14.87,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10167,9 +10149,9 @@
     "npl_inst_pct": 7.0,
     "basileia_pct": 17.38,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10224,9 +10206,9 @@
     "npl_inst_pct": 3.97,
     "basileia_pct": 15.53,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10278,7 +10260,8 @@
     "npl_inst_pct": 5.05,
     "basileia_pct": 13.87,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 82.19
+     "Capital de giro com prazo até 365 dias - Prefixado": 82.19,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 56.62
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10305,9 +10288,9 @@
     "npl_inst_pct": 6.9,
     "basileia_pct": 13.58,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10334,10 +10317,10 @@
     "npl_inst_pct": 6.98,
     "basileia_pct": 21.16,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 36.61,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 24.18,
-     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 21.79,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 19.94
+     "Capital de giro com prazo até 365 dias - Prefixado": 43.18,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 27.56,
+     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 23.8,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 19.92
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10476,9 +10459,9 @@
     "npl_inst_pct": 6.26,
     "basileia_pct": 19.2,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10633,8 +10616,8 @@
     "npl_inst_pct": 9.51,
     "basileia_pct": 29.15,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 25.13,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 79.04
+     "Capital de giro com prazo até 365 dias - Prefixado": 24.58,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 90.8
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10661,8 +10644,8 @@
     "npl_inst_pct": 9.51,
     "basileia_pct": 29.15,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 25.13,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 79.04
+     "Capital de giro com prazo até 365 dias - Prefixado": 24.58,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 90.8
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -10770,9 +10753,9 @@
     "npl_inst_pct": 4.23,
     "basileia_pct": 12.47,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10799,7 +10782,9 @@
     "npl_inst_pct": 2.89,
     "basileia_pct": 23.47,
     "taxas_novas": {
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 25.86
+     "Capital de giro com prazo até 365 dias - Prefixado": 41.51,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 24.94,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 14.74
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10826,7 +10811,9 @@
     "npl_inst_pct": 2.89,
     "basileia_pct": 23.47,
     "taxas_novas": {
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 25.86
+     "Capital de giro com prazo até 365 dias - Prefixado": 41.51,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 24.94,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 14.74
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -11099,9 +11086,9 @@
     "npl_inst_pct": 5.74,
     "basileia_pct": 19.93,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11153,9 +11140,9 @@
     "npl_inst_pct": 5.36,
     "basileia_pct": 12.69,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11182,9 +11169,9 @@
     "npl_inst_pct": 6.25,
     "basileia_pct": 17.32,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11351,9 +11338,9 @@
     "npl_inst_pct": 3.75,
     "basileia_pct": 14.45,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11561,9 +11548,9 @@
     "npl_inst_pct": 4.17,
     "basileia_pct": 13.04,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11590,9 +11577,9 @@
     "npl_inst_pct": 4.64,
     "basileia_pct": 13.44,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11619,9 +11606,9 @@
     "npl_inst_pct": 8.43,
     "basileia_pct": 15.6,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11730,9 +11717,9 @@
     "npl_inst_pct": 9.37,
     "basileia_pct": 12.23,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11786,10 +11773,8 @@
     "pct_carteira_inst": 2.5,
     "npl_inst_pct": 6.06,
     "basileia_pct": 13.62,
-    "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 25.34
-    },
-    "taxa_casamento": "nome",
+    "taxas_novas": null,
+    "taxa_casamento": null,
     "npl_prod_est": {
      "pct": 73.63,
      "m_produto": 1.0,
@@ -11813,10 +11798,8 @@
     "pct_carteira_inst": 2.5,
     "npl_inst_pct": 6.06,
     "basileia_pct": 13.62,
-    "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 25.34
-    },
-    "taxa_casamento": "cnpj8",
+    "taxas_novas": null,
+    "taxa_casamento": null,
     "npl_prod_est": {
      "pct": 73.63,
      "m_produto": 1.0,
@@ -12019,9 +12002,9 @@
     "npl_inst_pct": 4.26,
     "basileia_pct": 16.87,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -12176,9 +12159,9 @@
     "npl_inst_pct": 5.33,
     "basileia_pct": 16.31,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -12799,7 +12782,7 @@
     "npl_inst_pct": 15.12,
     "basileia_pct": 50.18,
     "taxas_novas": {
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 37.13
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 37.63
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -12826,7 +12809,7 @@
     "npl_inst_pct": 15.12,
     "basileia_pct": 50.18,
     "taxas_novas": {
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 37.13
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 37.63
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -13380,9 +13363,9 @@
     "npl_inst_pct": 4.59,
     "basileia_pct": 17.58,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13456,9 +13439,9 @@
     "npl_inst_pct": 5.72,
     "basileia_pct": 18.02,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13485,9 +13468,9 @@
     "npl_inst_pct": null,
     "basileia_pct": 19.71,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome"
    },
@@ -13557,10 +13540,8 @@
     "pct_carteira_inst": 55.6,
     "npl_inst_pct": 6.25,
     "basileia_pct": 14.99,
-    "taxas_novas": {
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.13
-    },
-    "taxa_casamento": "nome",
+    "taxas_novas": null,
+    "taxa_casamento": null,
     "npl_prod_est": {
      "pct": 3.93,
      "m_produto": 1.0,
@@ -13584,10 +13565,8 @@
     "pct_carteira_inst": 55.6,
     "npl_inst_pct": 6.25,
     "basileia_pct": 14.99,
-    "taxas_novas": {
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.13
-    },
-    "taxa_casamento": "cnpj8",
+    "taxas_novas": null,
+    "taxa_casamento": null,
     "npl_prod_est": {
      "pct": 3.93,
      "m_produto": 1.0,
@@ -13827,9 +13806,9 @@
     "npl_inst_pct": 6.06,
     "basileia_pct": 16.65,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13856,7 +13835,7 @@
     "npl_inst_pct": 34.76,
     "basileia_pct": 11.16,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 165.59
+     "Capital de giro com prazo até 365 dias - Prefixado": 181.78
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13883,7 +13862,7 @@
     "npl_inst_pct": 34.76,
     "basileia_pct": 11.16,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 165.59
+     "Capital de giro com prazo até 365 dias - Prefixado": 181.78
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -13987,10 +13966,8 @@
     "pct_carteira_inst": 3.6,
     "npl_inst_pct": 6.4,
     "basileia_pct": 14.01,
-    "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 30.92
-    },
-    "taxa_casamento": "nome",
+    "taxas_novas": null,
+    "taxa_casamento": null,
     "npl_prod_est": {
      "pct": 87.33,
      "m_produto": 1.0,
@@ -14014,10 +13991,8 @@
     "pct_carteira_inst": 3.6,
     "npl_inst_pct": 6.4,
     "basileia_pct": 14.01,
-    "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 30.92
-    },
-    "taxa_casamento": "cnpj8",
+    "taxas_novas": null,
+    "taxa_casamento": null,
     "npl_prod_est": {
      "pct": 87.33,
      "m_produto": 1.0,
@@ -14067,7 +14042,7 @@
     "npl_inst_pct": 20.4,
     "basileia_pct": 23.94,
     "taxas_novas": {
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 55.39
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 46.05
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -14150,9 +14125,9 @@
     "npl_inst_pct": 4.9,
     "basileia_pct": 14.17,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -14178,10 +14153,8 @@
     "pct_carteira_inst": 9.7,
     "npl_inst_pct": 8.07,
     "basileia_pct": 14.25,
-    "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 26.51
-    },
-    "taxa_casamento": "nome",
+    "taxas_novas": null,
+    "taxa_casamento": null,
     "npl_prod_est": {
      "pct": 5.29,
      "m_produto": 1.0,
@@ -14205,10 +14178,8 @@
     "pct_carteira_inst": 9.7,
     "npl_inst_pct": 8.07,
     "basileia_pct": 14.25,
-    "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 26.51
-    },
-    "taxa_casamento": "cnpj8",
+    "taxas_novas": null,
+    "taxa_casamento": null,
     "npl_prod_est": {
      "pct": 5.29,
      "m_produto": 1.0,
@@ -14436,10 +14407,10 @@
     "npl_inst_pct": null,
     "basileia_pct": 38.1,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 36.61,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 24.18,
-     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 21.79,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 19.94
+     "Capital de giro com prazo até 365 dias - Prefixado": 43.18,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 27.56,
+     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 23.8,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 19.92
     },
     "taxa_casamento": "nome"
    },
@@ -14485,9 +14456,9 @@
     "npl_inst_pct": 3.02,
     "basileia_pct": 15.32,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -14592,7 +14563,7 @@
     "npl_inst_pct": 4.13,
     "basileia_pct": 16.74,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 35.92
+     "Capital de giro com prazo até 365 dias - Prefixado": 35.86
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -14647,9 +14618,9 @@
     "npl_inst_pct": 5.91,
     "basileia_pct": 12.81,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -14732,9 +14703,9 @@
     "npl_inst_pct": 6.66,
     "basileia_pct": 23.01,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -14814,9 +14785,9 @@
     "npl_inst_pct": 6.65,
     "basileia_pct": 15.56,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -14921,9 +14892,9 @@
     "npl_inst_pct": 5.51,
     "basileia_pct": 14.32,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -14950,9 +14921,9 @@
     "npl_inst_pct": 8.08,
     "basileia_pct": 14.57,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -15007,9 +14978,9 @@
     "npl_inst_pct": 7.11,
     "basileia_pct": 14.9,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -15114,9 +15085,9 @@
     "npl_inst_pct": null,
     "basileia_pct": 24.43,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome"
    },
@@ -15409,9 +15380,9 @@
     "npl_inst_pct": 9.71,
     "basileia_pct": 18.7,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -15438,9 +15409,9 @@
     "npl_inst_pct": 22.6,
     "basileia_pct": 13.45,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -15650,10 +15621,8 @@
     "pct_carteira_inst": 0.2,
     "npl_inst_pct": 3.44,
     "basileia_pct": 25.26,
-    "taxas_novas": {
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 28.34
-    },
-    "taxa_casamento": "cnpj8",
+    "taxas_novas": null,
+    "taxa_casamento": null,
     "npl_prod_est": {
      "pct": 0.0,
      "m_produto": 1.0,
@@ -15678,9 +15647,9 @@
     "npl_inst_pct": 7.33,
     "basileia_pct": 22.69,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -15760,8 +15729,7 @@
     "npl_inst_pct": 10.35,
     "basileia_pct": 13.35,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 75.52,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 63.97
+     "Capital de giro com prazo até 365 dias - Prefixado": 75.52
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -15788,8 +15756,7 @@
     "npl_inst_pct": 10.35,
     "basileia_pct": 13.35,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 75.52,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 63.97
+     "Capital de giro com prazo até 365 dias - Prefixado": 75.52
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -15916,9 +15883,9 @@
     "npl_inst_pct": 5.75,
     "basileia_pct": 14.32,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -16276,10 +16243,10 @@
     "npl_inst_pct": 9.56,
     "basileia_pct": 43.46,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 36.61,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 24.18,
-     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 21.79,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 19.94
+     "Capital de giro com prazo até 365 dias - Prefixado": 43.18,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 27.56,
+     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 23.8,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 19.92
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -16306,9 +16273,9 @@
     "npl_inst_pct": 4.09,
     "basileia_pct": 18.79,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -16469,9 +16436,9 @@
     "npl_inst_pct": 5.85,
     "basileia_pct": 14.73,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -16498,10 +16465,10 @@
     "npl_inst_pct": 0.55,
     "basileia_pct": 13.44,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 36.61,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 24.18,
-     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 21.79,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 19.94
+     "Capital de giro com prazo até 365 dias - Prefixado": 43.18,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 27.56,
+     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 23.8,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 19.92
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -16528,10 +16495,10 @@
     "npl_inst_pct": 0.55,
     "basileia_pct": 13.44,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 36.61,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 24.18,
-     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 21.79,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 19.94
+     "Capital de giro com prazo até 365 dias - Prefixado": 43.18,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 27.56,
+     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 23.8,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 19.92
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -16614,9 +16581,9 @@
     "npl_inst_pct": 5.17,
     "basileia_pct": 13.33,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -16693,9 +16660,9 @@
     "npl_inst_pct": 6.8,
     "basileia_pct": 18.69,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -16878,9 +16845,9 @@
     "npl_inst_pct": 4.69,
     "basileia_pct": 12.06,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -16907,10 +16874,10 @@
     "npl_inst_pct": null,
     "basileia_pct": 64.61,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 36.61,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 24.18,
-     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 21.79,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 19.94
+     "Capital de giro com prazo até 365 dias - Prefixado": 43.18,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 27.56,
+     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 23.8,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 19.92
     },
     "taxa_casamento": "nome"
    },
@@ -16928,10 +16895,10 @@
     "npl_inst_pct": null,
     "basileia_pct": 64.61,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 36.61,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 24.18,
-     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 21.79,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 19.94
+     "Capital de giro com prazo até 365 dias - Prefixado": 43.18,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 27.56,
+     "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes": 23.8,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 19.92
     },
     "taxa_casamento": "nome"
    },
@@ -17433,9 +17400,9 @@
     "npl_inst_pct": 2.4,
     "basileia_pct": 21.63,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -17980,9 +17947,9 @@
     "npl_inst_pct": 5.5,
     "basileia_pct": 15.2,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -18116,9 +18083,9 @@
     "npl_inst_pct": 3.44,
     "basileia_pct": 16.83,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -18170,9 +18137,9 @@
     "npl_inst_pct": 10.04,
     "basileia_pct": 13.18,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -18533,9 +18500,9 @@
     "npl_inst_pct": 4.15,
     "basileia_pct": 16.9,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -18865,7 +18832,7 @@
     "npl_inst_pct": 7.03,
     "basileia_pct": 293.1,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 43.28
+     "Capital de giro com prazo até 365 dias - Prefixado": 45.18
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -18892,7 +18859,7 @@
     "npl_inst_pct": 7.03,
     "basileia_pct": 293.1,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 43.28
+     "Capital de giro com prazo até 365 dias - Prefixado": 45.18
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -19914,7 +19881,8 @@
     "npl_inst_pct": 3.77,
     "basileia_pct": 24.87,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 29.31
+     "Capital de giro com prazo até 365 dias - Prefixado": 29.31,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 45.16
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -20807,7 +20775,7 @@
     "npl_inst_pct": 30.44,
     "basileia_pct": 15.02,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 57.73,
+     "Capital de giro com prazo até 365 dias - Prefixado": 35.36,
      "Capital de giro com prazo superior a 365 dias - Prefixado": 54.88
     },
     "taxa_casamento": "cnpj8",
@@ -22924,7 +22892,8 @@
     "npl_inst_pct": 0.04,
     "basileia_pct": 125.59,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 202.11
+     "Capital de giro com prazo até 365 dias - Prefixado": 202.11,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 184.29
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -23051,9 +23020,9 @@
     "npl_inst_pct": 0.25,
     "basileia_pct": 17.46,
     "taxas_novas": {
-     "Capital de giro com prazo até 365 dias - Prefixado": 40.64,
-     "Capital de giro com prazo superior a 365 dias - Prefixado": 29.52,
-     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 37.02
+     "Capital de giro com prazo até 365 dias - Prefixado": 40.39,
+     "Capital de giro com prazo superior a 365 dias - Prefixado": 33.66,
+     "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes": 36.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -24131,14 +24100,14 @@
     {
      "segmento": "PESSOA JURÍDICA",
      "modalidade": "Capital de giro com prazo até 365 dias - Prefixado",
-     "inicio": "2026-11-30",
-     "fim": "2026-12-04",
-     "n_inst": 51,
-     "mediana_aa": 35.92,
-     "p25_aa": 26.68,
-     "p75_aa": 68.9,
-     "min_aa": 3.75,
-     "max_aa": 449.26,
+     "inicio": "2026-12-01",
+     "fim": "2026-12-07",
+     "n_inst": 49,
+     "mediana_aa": 40.2,
+     "p25_aa": 29.31,
+     "p75_aa": 75.52,
+     "min_aa": 0.25,
+     "max_aa": 449.32,
      "moeda_estrangeira": false,
      "serie": [
       {
@@ -24952,14 +24921,21 @@
        "p25_aa": 26.68,
        "p75_aa": 68.9,
        "n": 51
+      },
+      {
+       "inicio": "2026-12-01",
+       "mediana_aa": 40.2,
+       "p25_aa": 29.31,
+       "p75_aa": 75.52,
+       "n": 49
       }
      ],
      "por_segmento": {
       "S1": {
        "n": 6,
-       "mediana_aa": 31.82,
-       "p25_aa": 27.69,
-       "p75_aa": 36.61,
+       "mediana_aa": 32.41,
+       "p25_aa": 27.42,
+       "p75_aa": 40.2,
        "serie": [
         {
          "inicio": "2024-09-20",
@@ -25772,778 +25748,21 @@
          "p25_aa": 27.69,
          "p75_aa": 36.61,
          "n": 6
-        }
-       ]
-      },
-      "S2": {
-       "n": 5,
-       "mediana_aa": 19.9,
-       "p25_aa": 15.41,
-       "p75_aa": 56.63,
-       "serie": [
+        },
         {
-         "inicio": "2024-09-20",
-         "mediana_aa": 24.33,
-         "p25_aa": 16.76,
-         "p75_aa": 34.23,
+         "inicio": "2026-12-01",
+         "mediana_aa": 32.41,
+         "p25_aa": 27.42,
+         "p75_aa": 40.2,
          "n": 6
-        },
-        {
-         "inicio": "2024-09-26",
-         "mediana_aa": 23.1,
-         "p25_aa": 17.71,
-         "p75_aa": 50.54,
-         "n": 6
-        },
-        {
-         "inicio": "2024-10-02",
-         "mediana_aa": 23.14,
-         "p25_aa": 20.06,
-         "p75_aa": 54.45,
-         "n": 6
-        },
-        {
-         "inicio": "2024-10-08",
-         "mediana_aa": 22.8,
-         "p25_aa": 19.54,
-         "p75_aa": 33.64,
-         "n": 6
-        },
-        {
-         "inicio": "2024-10-14",
-         "mediana_aa": 21.2,
-         "p25_aa": 20.66,
-         "p75_aa": 40.32,
-         "n": 6
-        },
-        {
-         "inicio": "2024-10-21",
-         "mediana_aa": 20.06,
-         "p25_aa": 20.04,
-         "p75_aa": 31.51,
-         "n": 5
-        },
-        {
-         "inicio": "2024-10-28",
-         "mediana_aa": 21.55,
-         "p25_aa": 21.31,
-         "p75_aa": 31.29,
-         "n": 7
-        },
-        {
-         "inicio": "2024-11-04",
-         "mediana_aa": 26.7,
-         "p25_aa": 20.11,
-         "p75_aa": 43.85,
-         "n": 6
-        },
-        {
-         "inicio": "2024-11-11",
-         "mediana_aa": 32.85,
-         "p25_aa": 18.47,
-         "p75_aa": 43.27,
-         "n": 5
-        },
-        {
-         "inicio": "2024-11-18",
-         "mediana_aa": 22.19,
-         "p25_aa": 18.65,
-         "p75_aa": 24.13,
-         "n": 7
-        },
-        {
-         "inicio": "2024-11-25",
-         "mediana_aa": 22.39,
-         "p25_aa": 22.19,
-         "p75_aa": 24.08,
-         "n": 7
-        },
-        {
-         "inicio": "2024-12-02",
-         "mediana_aa": 22.54,
-         "p25_aa": 21.09,
-         "p75_aa": 32.18,
-         "n": 5
-        },
-        {
-         "inicio": "2024-12-09",
-         "mediana_aa": 27.04,
-         "p25_aa": 22.48,
-         "p75_aa": 29.03,
-         "n": 5
-        },
-        {
-         "inicio": "2024-12-16",
-         "mediana_aa": 37.02,
-         "p25_aa": 23.14,
-         "p75_aa": 38.0,
-         "n": 7
-        },
-        {
-         "inicio": "2024-12-23",
-         "mediana_aa": 20.11,
-         "p25_aa": 17.68,
-         "p75_aa": 23.38,
-         "n": 7
-        },
-        {
-         "inicio": "2024-12-30",
-         "mediana_aa": 23.14,
-         "p25_aa": 20.5,
-         "p75_aa": 70.56,
-         "n": 6
-        },
-        {
-         "inicio": "2025-01-14",
-         "mediana_aa": 30.33,
-         "p25_aa": 29.18,
-         "p75_aa": 44.51,
-         "n": 5
-        },
-        {
-         "inicio": "2025-01-20",
-         "mediana_aa": 22.48,
-         "p25_aa": 22.34,
-         "p75_aa": 25.69,
-         "n": 5
-        },
-        {
-         "inicio": "2025-01-27",
-         "mediana_aa": 28.04,
-         "p25_aa": 22.66,
-         "p75_aa": 36.0,
-         "n": 6
-        },
-        {
-         "inicio": "2025-02-03",
-         "mediana_aa": 25.64,
-         "p25_aa": 25.24,
-         "p75_aa": 45.72,
-         "n": 5
-        },
-        {
-         "inicio": "2025-02-10",
-         "mediana_aa": 31.17,
-         "p25_aa": 24.57,
-         "p75_aa": 35.16,
-         "n": 5
-        },
-        {
-         "inicio": "2025-02-17",
-         "mediana_aa": 26.84,
-         "p25_aa": 20.17,
-         "p75_aa": 41.42,
-         "n": 5
-        },
-        {
-         "inicio": "2025-03-06",
-         "mediana_aa": 40.41,
-         "p25_aa": 21.35,
-         "p75_aa": 65.82,
-         "n": 5
-        },
-        {
-         "inicio": "2025-03-12",
-         "mediana_aa": 37.57,
-         "p25_aa": 18.48,
-         "p75_aa": 49.6,
-         "n": 5
-        },
-        {
-         "inicio": "2025-03-18",
-         "mediana_aa": 25.37,
-         "p25_aa": 22.27,
-         "p75_aa": 43.56,
-         "n": 5
-        },
-        {
-         "inicio": "2025-03-24",
-         "mediana_aa": 31.34,
-         "p25_aa": 25.08,
-         "p75_aa": 61.64,
-         "n": 5
-        },
-        {
-         "inicio": "2025-03-31",
-         "mediana_aa": 25.37,
-         "p25_aa": 22.11,
-         "p75_aa": 26.56,
-         "n": 5
-        },
-        {
-         "inicio": "2025-04-07",
-         "mediana_aa": 37.61,
-         "p25_aa": 24.85,
-         "p75_aa": 39.36,
-         "n": 5
-        },
-        {
-         "inicio": "2025-04-14",
-         "mediana_aa": 26.77,
-         "p25_aa": 23.36,
-         "p75_aa": 53.82,
-         "n": 6
-        },
-        {
-         "inicio": "2025-04-22",
-         "mediana_aa": 27.38,
-         "p25_aa": 23.54,
-         "p75_aa": 36.3,
-         "n": 5
-        },
-        {
-         "inicio": "2025-04-28",
-         "mediana_aa": 40.63,
-         "p25_aa": 24.5,
-         "p75_aa": 42.72,
-         "n": 5
-        },
-        {
-         "inicio": "2025-05-05",
-         "mediana_aa": 32.63,
-         "p25_aa": 23.46,
-         "p75_aa": 61.01,
-         "n": 5
-        },
-        {
-         "inicio": "2025-05-12",
-         "mediana_aa": 25.26,
-         "p25_aa": 24.54,
-         "p75_aa": 31.56,
-         "n": 7
-        },
-        {
-         "inicio": "2025-05-19",
-         "mediana_aa": 31.94,
-         "p25_aa": 24.29,
-         "p75_aa": 57.07,
-         "n": 6
-        },
-        {
-         "inicio": "2025-05-26",
-         "mediana_aa": 32.93,
-         "p25_aa": 27.4,
-         "p75_aa": 61.16,
-         "n": 6
-        },
-        {
-         "inicio": "2025-06-02",
-         "mediana_aa": 36.29,
-         "p25_aa": 28.14,
-         "p75_aa": 64.66,
-         "n": 6
-        },
-        {
-         "inicio": "2025-06-09",
-         "mediana_aa": 33.97,
-         "p25_aa": 23.88,
-         "p75_aa": 53.65,
-         "n": 5
-        },
-        {
-         "inicio": "2025-06-16",
-         "mediana_aa": 26.43,
-         "p25_aa": 23.14,
-         "p75_aa": 59.84,
-         "n": 5
-        },
-        {
-         "inicio": "2025-07-08",
-         "mediana_aa": 30.27,
-         "p25_aa": 18.14,
-         "p75_aa": 48.64,
-         "n": 5
-        },
-        {
-         "inicio": "2025-07-14",
-         "mediana_aa": 32.56,
-         "p25_aa": 22.96,
-         "p75_aa": 57.78,
-         "n": 5
-        },
-        {
-         "inicio": "2025-07-21",
-         "mediana_aa": 27.75,
-         "p25_aa": 23.29,
-         "p75_aa": 62.08,
-         "n": 6
-        },
-        {
-         "inicio": "2025-07-29",
-         "mediana_aa": 29.96,
-         "p25_aa": 28.06,
-         "p75_aa": 62.86,
-         "n": 5
-        },
-        {
-         "inicio": "2025-08-04",
-         "mediana_aa": 27.97,
-         "p25_aa": 23.96,
-         "p75_aa": 38.78,
-         "n": 5
-        },
-        {
-         "inicio": "2025-08-11",
-         "mediana_aa": 25.38,
-         "p25_aa": 18.58,
-         "p75_aa": 62.15,
-         "n": 6
-        },
-        {
-         "inicio": "2025-08-18",
-         "mediana_aa": 23.93,
-         "p25_aa": 19.92,
-         "p75_aa": 29.8,
-         "n": 5
-        },
-        {
-         "inicio": "2025-08-25",
-         "mediana_aa": 23.54,
-         "p25_aa": 23.35,
-         "p75_aa": 46.73,
-         "n": 6
-        },
-        {
-         "inicio": "2025-09-01",
-         "mediana_aa": 25.21,
-         "p25_aa": 23.52,
-         "p75_aa": 26.84,
-         "n": 6
-        },
-        {
-         "inicio": "2025-09-08",
-         "mediana_aa": 23.41,
-         "p25_aa": 15.8,
-         "p75_aa": 56.33,
-         "n": 6
-        },
-        {
-         "inicio": "2025-09-15",
-         "mediana_aa": 26.01,
-         "p25_aa": 20.86,
-         "p75_aa": 56.26,
-         "n": 6
-        },
-        {
-         "inicio": "2025-09-22",
-         "mediana_aa": 25.16,
-         "p25_aa": 22.43,
-         "p75_aa": 51.85,
-         "n": 6
-        },
-        {
-         "inicio": "2025-09-29",
-         "mediana_aa": 25.16,
-         "p25_aa": 24.27,
-         "p75_aa": 54.98,
-         "n": 6
-        },
-        {
-         "inicio": "2025-10-07",
-         "mediana_aa": 30.24,
-         "p25_aa": 23.75,
-         "p75_aa": 49.72,
-         "n": 5
-        },
-        {
-         "inicio": "2025-10-20",
-         "mediana_aa": 26.02,
-         "p25_aa": 24.31,
-         "p75_aa": 42.76,
-         "n": 5
-        },
-        {
-         "inicio": "2025-10-27",
-         "mediana_aa": 25.01,
-         "p25_aa": 23.88,
-         "p75_aa": 39.0,
-         "n": 5
-        },
-        {
-         "inicio": "2025-11-04",
-         "mediana_aa": 25.47,
-         "p25_aa": 25.12,
-         "p75_aa": 35.65,
-         "n": 6
-        },
-        {
-         "inicio": "2025-11-10",
-         "mediana_aa": 24.0,
-         "p25_aa": 21.46,
-         "p75_aa": 40.08,
-         "n": 6
-        },
-        {
-         "inicio": "2025-11-17",
-         "mediana_aa": 25.61,
-         "p25_aa": 24.31,
-         "p75_aa": 29.32,
-         "n": 6
-        },
-        {
-         "inicio": "2025-11-24",
-         "mediana_aa": 25.66,
-         "p25_aa": 20.95,
-         "p75_aa": 32.58,
-         "n": 5
-        },
-        {
-         "inicio": "2025-12-01",
-         "mediana_aa": 27.81,
-         "p25_aa": 24.84,
-         "p75_aa": 38.98,
-         "n": 7
-        },
-        {
-         "inicio": "2025-12-08",
-         "mediana_aa": 24.62,
-         "p25_aa": 22.72,
-         "p75_aa": 38.19,
-         "n": 5
-        },
-        {
-         "inicio": "2025-12-15",
-         "mediana_aa": 26.8,
-         "p25_aa": 22.15,
-         "p75_aa": 36.46,
-         "n": 7
-        },
-        {
-         "inicio": "2025-12-22",
-         "mediana_aa": 29.84,
-         "p25_aa": 25.86,
-         "p75_aa": 37.61,
-         "n": 7
-        },
-        {
-         "inicio": "2025-12-29",
-         "mediana_aa": 28.62,
-         "p25_aa": 22.91,
-         "p75_aa": 36.79,
-         "n": 6
-        },
-        {
-         "inicio": "2026-01-09",
-         "mediana_aa": 24.58,
-         "p25_aa": 21.86,
-         "p75_aa": 27.44,
-         "n": 5
-        },
-        {
-         "inicio": "2026-01-15",
-         "mediana_aa": 20.71,
-         "p25_aa": 17.82,
-         "p75_aa": 92.12,
-         "n": 6
-        },
-        {
-         "inicio": "2026-01-21",
-         "mediana_aa": 51.0,
-         "p25_aa": 26.63,
-         "p75_aa": 93.28,
-         "n": 5
-        },
-        {
-         "inicio": "2026-02-05",
-         "mediana_aa": 33.92,
-         "p25_aa": 31.94,
-         "p75_aa": 95.08,
-         "n": 5
-        },
-        {
-         "inicio": "2026-02-11",
-         "mediana_aa": 48.87,
-         "p25_aa": 29.14,
-         "p75_aa": 56.54,
-         "n": 7
-        },
-        {
-         "inicio": "2026-02-18",
-         "mediana_aa": 46.06,
-         "p25_aa": 20.59,
-         "p75_aa": 94.87,
-         "n": 6
-        },
-        {
-         "inicio": "2026-02-24",
-         "mediana_aa": 29.76,
-         "p25_aa": 26.01,
-         "p75_aa": 54.7,
-         "n": 7
-        },
-        {
-         "inicio": "2026-03-02",
-         "mediana_aa": 45.96,
-         "p25_aa": 24.61,
-         "p75_aa": 54.7,
-         "n": 5
-        },
-        {
-         "inicio": "2026-03-09",
-         "mediana_aa": 59.94,
-         "p25_aa": 54.74,
-         "p75_aa": 93.91,
-         "n": 5
-        },
-        {
-         "inicio": "2026-03-16",
-         "mediana_aa": 47.63,
-         "p25_aa": 19.54,
-         "p75_aa": 55.0,
-         "n": 5
-        },
-        {
-         "inicio": "2026-03-23",
-         "mediana_aa": 35.04,
-         "p25_aa": 25.12,
-         "p75_aa": 99.78,
-         "n": 6
-        },
-        {
-         "inicio": "2026-03-30",
-         "mediana_aa": 97.12,
-         "p25_aa": 56.54,
-         "p75_aa": 135.5,
-         "n": 5
-        },
-        {
-         "inicio": "2026-04-06",
-         "mediana_aa": 25.23,
-         "p25_aa": 20.53,
-         "p75_aa": 97.14,
-         "n": 6
-        },
-        {
-         "inicio": "2026-04-13",
-         "mediana_aa": 25.39,
-         "p25_aa": 19.44,
-         "p75_aa": 97.33,
-         "n": 6
-        },
-        {
-         "inicio": "2026-04-20",
-         "mediana_aa": 38.26,
-         "p25_aa": 22.55,
-         "p75_aa": 96.02,
-         "n": 6
-        },
-        {
-         "inicio": "2026-04-27",
-         "mediana_aa": 37.97,
-         "p25_aa": 23.86,
-         "p75_aa": 53.08,
-         "n": 7
-        },
-        {
-         "inicio": "2026-05-04",
-         "mediana_aa": 35.46,
-         "p25_aa": 22.79,
-         "p75_aa": 97.05,
-         "n": 6
-        },
-        {
-         "inicio": "2026-05-11",
-         "mediana_aa": 18.77,
-         "p25_aa": 13.87,
-         "p75_aa": 97.76,
-         "n": 5
-        },
-        {
-         "inicio": "2026-05-25",
-         "mediana_aa": 18.54,
-         "p25_aa": 16.0,
-         "p75_aa": 19.03,
-         "n": 5
-        },
-        {
-         "inicio": "2026-06-05",
-         "mediana_aa": 26.59,
-         "p25_aa": 24.06,
-         "p75_aa": 27.13,
-         "n": 5
-        },
-        {
-         "inicio": "2026-06-11",
-         "mediana_aa": 27.02,
-         "p25_aa": 24.06,
-         "p75_aa": 65.88,
-         "n": 5
-        },
-        {
-         "inicio": "2026-06-17",
-         "mediana_aa": 97.21,
-         "p25_aa": 20.45,
-         "p75_aa": 103.1,
-         "n": 5
-        },
-        {
-         "inicio": "2026-06-23",
-         "mediana_aa": 21.39,
-         "p25_aa": 18.09,
-         "p75_aa": 58.3,
-         "n": 7
-        },
-        {
-         "inicio": "2026-06-29",
-         "mediana_aa": 28.93,
-         "p25_aa": 20.38,
-         "p75_aa": 40.16,
-         "n": 8
-        },
-        {
-         "inicio": "2026-07-06",
-         "mediana_aa": 43.92,
-         "p25_aa": 23.58,
-         "p75_aa": 96.23,
-         "n": 6
-        },
-        {
-         "inicio": "2026-07-13",
-         "mediana_aa": 34.89,
-         "p25_aa": 22.31,
-         "p75_aa": 96.7,
-         "n": 6
-        },
-        {
-         "inicio": "2026-07-20",
-         "mediana_aa": 25.35,
-         "p25_aa": 24.61,
-         "p75_aa": 96.21,
-         "n": 6
-        },
-        {
-         "inicio": "2026-07-30",
-         "mediana_aa": 38.75,
-         "p25_aa": 34.33,
-         "p75_aa": 68.16,
-         "n": 5
-        },
-        {
-         "inicio": "2026-08-05",
-         "mediana_aa": 26.43,
-         "p25_aa": 22.65,
-         "p75_aa": 34.33,
-         "n": 5
-        },
-        {
-         "inicio": "2026-08-17",
-         "mediana_aa": 69.21,
-         "p25_aa": 20.4,
-         "p75_aa": 98.3,
-         "n": 5
-        },
-        {
-         "inicio": "2026-08-24",
-         "mediana_aa": 22.7,
-         "p25_aa": 19.51,
-         "p75_aa": 61.35,
-         "n": 6
-        },
-        {
-         "inicio": "2026-08-31",
-         "mediana_aa": 14.97,
-         "p25_aa": 14.2,
-         "p75_aa": 21.09,
-         "n": 5
-        },
-        {
-         "inicio": "2026-09-10",
-         "mediana_aa": 26.18,
-         "p25_aa": 25.29,
-         "p75_aa": 98.37,
-         "n": 5
-        },
-        {
-         "inicio": "2026-09-16",
-         "mediana_aa": 24.12,
-         "p25_aa": 15.89,
-         "p75_aa": 97.47,
-         "n": 5
-        },
-        {
-         "inicio": "2026-09-22",
-         "mediana_aa": 15.81,
-         "p25_aa": 15.23,
-         "p75_aa": 80.64,
-         "n": 6
-        },
-        {
-         "inicio": "2026-09-28",
-         "mediana_aa": 25.98,
-         "p25_aa": 18.5,
-         "p75_aa": 76.33,
-         "n": 5
-        },
-        {
-         "inicio": "2026-10-05",
-         "mediana_aa": 30.15,
-         "p25_aa": 20.31,
-         "p75_aa": 96.89,
-         "n": 5
-        },
-        {
-         "inicio": "2026-10-13",
-         "mediana_aa": 22.17,
-         "p25_aa": 14.31,
-         "p75_aa": 97.22,
-         "n": 6
-        },
-        {
-         "inicio": "2026-10-19",
-         "mediana_aa": 35.65,
-         "p25_aa": 30.96,
-         "p75_aa": 45.7,
-         "n": 7
-        },
-        {
-         "inicio": "2026-10-26",
-         "mediana_aa": 19.48,
-         "p25_aa": 14.31,
-         "p75_aa": 95.57,
-         "n": 6
-        },
-        {
-         "inicio": "2026-11-03",
-         "mediana_aa": 19.64,
-         "p25_aa": 15.12,
-         "p75_aa": 97.81,
-         "n": 6
-        },
-        {
-         "inicio": "2026-11-10",
-         "mediana_aa": 38.48,
-         "p25_aa": 25.7,
-         "p75_aa": 96.62,
-         "n": 5
-        },
-        {
-         "inicio": "2026-11-16",
-         "mediana_aa": 34.52,
-         "p25_aa": 21.45,
-         "p75_aa": 96.1,
-         "n": 6
-        },
-        {
-         "inicio": "2026-11-23",
-         "mediana_aa": 24.34,
-         "p25_aa": 21.45,
-         "p75_aa": 40.38,
-         "n": 7
-        },
-        {
-         "inicio": "2026-11-30",
-         "mediana_aa": 19.9,
-         "p25_aa": 15.41,
-         "p75_aa": 56.63,
-         "n": 5
         }
        ]
       },
       "S3": {
-       "n": 14,
-       "mediana_aa": 38.67,
-       "p25_aa": 29.05,
-       "p75_aa": 156.16,
+       "n": 15,
+       "mediana_aa": 40.39,
+       "p25_aa": 29.32,
+       "p75_aa": 77.75,
        "serie": [
         {
          "inicio": "2024-09-19",
@@ -27356,14 +26575,21 @@
          "p25_aa": 29.05,
          "p75_aa": 156.16,
          "n": 14
+        },
+        {
+         "inicio": "2026-12-01",
+         "mediana_aa": 40.39,
+         "p25_aa": 29.32,
+         "p75_aa": 77.75,
+         "n": 15
         }
        ]
       },
       "S4": {
-       "n": 21,
-       "mediana_aa": 35.92,
-       "p25_aa": 29.31,
-       "p75_aa": 75.52,
+       "n": 19,
+       "mediana_aa": 41.51,
+       "p25_aa": 31.34,
+       "p75_aa": 82.19,
        "serie": [
         {
          "inicio": "2024-09-20",
@@ -28176,6 +27402,13 @@
          "p25_aa": 29.31,
          "p75_aa": 75.52,
          "n": 21
+        },
+        {
+         "inicio": "2026-12-01",
+         "mediana_aa": 41.51,
+         "p25_aa": 31.34,
+         "p75_aa": 82.19,
+         "n": 19
         }
        ]
       },
@@ -28183,7 +27416,7 @@
        "n": 5,
        "mediana_aa": 40.86,
        "p25_aa": 29.27,
-       "p75_aa": 68.9,
+       "p75_aa": 68.3,
        "serie": [
         {
          "inicio": "2026-06-19",
@@ -28270,10 +27503,10 @@
          "n": 5
         },
         {
-         "inicio": "2026-11-30",
+         "inicio": "2026-12-01",
          "mediana_aa": 40.86,
          "p25_aa": 29.27,
-         "p75_aa": 68.9,
+         "p75_aa": 68.3,
          "n": 5
         }
        ]
@@ -28281,39 +27514,39 @@
      },
      "ranking": [
       {
+       "cnpj8": "04862600",
+       "nome": "PORTOSEG S.A. CFI",
+       "taxa_am": 0.02,
+       "taxa_aa": 0.25,
+       "posicao": 1,
+       "cod_congl": "C0080642",
+       "sr": "S3"
+      },
+      {
        "cnpj8": "28195667",
        "nome": "BCO ABC BRASIL S.A.",
        "taxa_am": 0.31,
        "taxa_aa": 3.75,
-       "posicao": 1,
+       "posicao": 2,
        "cod_congl": "C0080312",
+       "sr": "S3"
+      },
+      {
+       "cnpj8": "92894922",
+       "nome": "BANCO ORIGINAL",
+       "taxa_am": 1.29,
+       "taxa_aa": 16.59,
+       "posicao": 3,
+       "cod_congl": "C0080903",
        "sr": "S3"
       },
       {
        "cnpj8": "07237373",
        "nome": "BCO DO NORDESTE DO BRASIL S.A.",
-       "taxa_am": 0.41,
-       "taxa_aa": 5.08,
-       "posicao": 2,
-       "cod_congl": "C0081593",
-       "sr": "S2"
-      },
-      {
-       "cnpj8": "59588111",
-       "nome": "BCO VOTORANTIM S.A.",
-       "taxa_am": 1.2,
-       "taxa_aa": 15.41,
-       "posicao": 3,
-       "cod_congl": "C0080484",
-       "sr": "S2"
-      },
-      {
-       "cnpj8": "33264668",
-       "nome": "BCO XP S.A.",
-       "taxa_am": 1.52,
-       "taxa_aa": 19.9,
+       "taxa_am": 1.55,
+       "taxa_aa": 20.31,
        "posicao": 4,
-       "cod_congl": "C0082475",
+       "cod_congl": "C0081593",
        "sr": "S2"
       },
       {
@@ -28329,7 +27562,7 @@
        "cnpj8": "10264663",
        "nome": "BANCOSEGURO S.A.",
        "taxa_am": 1.67,
-       "taxa_aa": 21.94,
+       "taxa_aa": 21.92,
        "posicao": 6,
        "cod_congl": "C0084813",
        "sr": "S3"
@@ -28337,8 +27570,8 @@
       {
        "cnpj8": "60701190",
        "nome": "ITAÚ UNIBANCO S.A.",
-       "taxa_am": 1.82,
-       "taxa_aa": 24.2,
+       "taxa_am": 1.84,
+       "taxa_aa": 24.46,
        "posicao": 7,
        "cod_congl": "C0080099",
        "sr": "S1"
@@ -28346,46 +27579,19 @@
       {
        "cnpj8": "37880206",
        "nome": "CORA SCFI",
-       "taxa_am": 1.89,
-       "taxa_aa": 25.13,
+       "taxa_am": 1.85,
+       "taxa_aa": 24.58,
        "posicao": 8,
        "cod_congl": "C0085317",
        "sr": "S5"
       },
       {
-       "cnpj8": "74828799",
-       "nome": "NOVO BCO CONTINENTAL S.A. - BM",
-       "taxa_am": 1.9,
-       "taxa_aa": 25.34,
-       "posicao": 9,
-       "cod_congl": "C0081768",
-       "sr": "S4"
-      },
-      {
-       "cnpj8": "04862600",
-       "nome": "PORTOSEG S.A. CFI",
-       "taxa_am": 1.92,
-       "taxa_aa": 25.57,
-       "posicao": 10,
-       "cod_congl": "C0080642",
-       "sr": "S3"
-      },
-      {
        "cnpj8": "62448932",
        "nome": "MULTIPLIKE FINANCEIRA S.A. SCFI",
-       "taxa_am": 1.93,
-       "taxa_aa": 25.8,
-       "posicao": 11,
+       "taxa_am": 1.86,
+       "taxa_aa": 24.73,
+       "posicao": 9,
        "cod_congl": "C0088651",
-       "sr": "S4"
-      },
-      {
-       "cnpj8": "54403563",
-       "nome": "BCO ARBI S.A.",
-       "taxa_am": 1.98,
-       "taxa_aa": 26.51,
-       "posicao": 12,
-       "cod_congl": "C0081201",
        "sr": "S4"
       },
       {
@@ -28393,34 +27599,25 @@
        "nome": "PLANTAE CFI",
        "taxa_am": 1.99,
        "taxa_aa": 26.68,
-       "posicao": 13,
+       "posicao": 10,
        "cod_congl": "C0085630",
        "sr": "S4"
       },
       {
        "cnpj8": "90400888",
        "nome": "BCO SANTANDER (BRASIL) S.A.",
-       "taxa_am": 2.06,
-       "taxa_aa": 27.69,
-       "posicao": 14,
+       "taxa_am": 2.04,
+       "taxa_aa": 27.42,
+       "posicao": 11,
        "cod_congl": "C0080185",
        "sr": "S1"
-      },
-      {
-       "cnpj8": "71027866",
-       "nome": "BCO BS2 S.A.",
-       "taxa_am": 2.15,
-       "taxa_aa": 29.05,
-       "posicao": 15,
-       "cod_congl": "C0080422",
-       "sr": "S3"
       },
       {
        "cnpj8": "11271860",
        "nome": "LEBES FINANCEIRA S.A. - CFI",
        "taxa_am": 2.16,
        "taxa_aa": 29.27,
-       "posicao": 16,
+       "posicao": 12,
        "cod_congl": "C0083656",
        "sr": "S5"
       },
@@ -28429,124 +27626,124 @@
        "nome": "BARU SCFI S/A",
        "taxa_am": 2.17,
        "taxa_aa": 29.31,
-       "posicao": 17,
+       "posicao": 13,
        "cod_congl": "C0085805",
        "sr": "S4"
       },
       {
+       "cnpj8": "71027866",
+       "nome": "BCO BS2 S.A.",
+       "taxa_am": 2.17,
+       "taxa_aa": 29.32,
+       "posicao": 14,
+       "cod_congl": "C0080422",
+       "sr": "S3"
+      },
+      {
        "cnpj8": "62232889",
        "nome": "BCO DAYCOVAL S.A",
-       "taxa_am": 2.19,
-       "taxa_aa": 29.71,
-       "posicao": 18,
+       "taxa_am": 2.2,
+       "taxa_aa": 29.85,
+       "posicao": 15,
        "cod_congl": "C0081744",
        "sr": "S3"
-      },
-      {
-       "cnpj8": "60889128",
-       "nome": "BCO SOFISA S.A.",
-       "taxa_am": 2.22,
-       "taxa_aa": 30.17,
-       "posicao": 19,
-       "cod_congl": "C0080271",
-       "sr": "S3"
-      },
-      {
-       "cnpj8": "17359351",
-       "nome": "STARA FINANCEIRA S.A. - CFI",
-       "taxa_am": 2.27,
-       "taxa_aa": 30.92,
-       "posicao": 20,
-       "cod_congl": "C0083711",
-       "sr": "S4"
       },
       {
        "cnpj8": "60850229",
        "nome": "OMNI BANCO S.A.",
        "taxa_am": 2.3,
        "taxa_aa": 31.34,
-       "posicao": 21,
+       "posicao": 16,
        "cod_congl": "C0080460",
        "sr": "S4"
       },
       {
        "cnpj8": "60746948",
        "nome": "BCO BRADESCO S.A.",
-       "taxa_am": 2.33,
-       "taxa_aa": 31.82,
-       "posicao": 22,
+       "taxa_am": 2.37,
+       "taxa_aa": 32.41,
+       "posicao": 17,
        "cod_congl": "C0080075",
        "sr": "S1"
       },
       {
        "cnpj8": "09313766",
        "nome": "CARUANA SCFI",
-       "taxa_am": 2.37,
-       "taxa_aa": 32.44,
-       "posicao": 23,
+       "taxa_am": 2.43,
+       "taxa_aa": 33.39,
+       "posicao": 18,
        "cod_congl": "C0083591",
        "sr": "S4"
       },
       {
+       "cnpj8": "59588111",
+       "nome": "BCO VOTORANTIM S.A.",
+       "taxa_am": 2.49,
+       "taxa_aa": 34.32,
+       "posicao": 19,
+       "cod_congl": "C0080484",
+       "sr": "S2"
+      },
+      {
        "cnpj8": "31880826",
        "nome": "BCO GUANABARA S.A.",
-       "taxa_am": 2.51,
-       "taxa_aa": 34.66,
-       "posicao": 24,
+       "taxa_am": 2.5,
+       "taxa_aa": 34.44,
+       "posicao": 20,
        "cod_congl": "C0081672",
        "sr": "S4"
       },
       {
-       "cnpj8": "00360305",
-       "nome": "CAIXA ECONOMICA FEDERAL",
-       "taxa_am": 2.52,
-       "taxa_aa": 34.78,
-       "posicao": 25,
-       "cod_congl": "C0080738",
+       "cnpj8": "30306294",
+       "nome": "BANCO BTG PACTUAL S.A.",
+       "taxa_am": 2.51,
+       "taxa_aa": 34.58,
+       "posicao": 21,
+       "cod_congl": "C0080336",
        "sr": "S1"
+      },
+      {
+       "cnpj8": "60889128",
+       "nome": "BCO SOFISA S.A.",
+       "taxa_am": 2.55,
+       "taxa_aa": 35.27,
+       "posicao": 22,
+       "cod_congl": "C0080271",
+       "sr": "S3"
+      },
+      {
+       "cnpj8": "05192316",
+       "nome": "VIA CERTA FINANCIADORA S.A. - CFI",
+       "taxa_am": 2.56,
+       "taxa_aa": 35.36,
+       "posicao": 23,
+       "cod_congl": "C0080831",
+       "sr": "S4"
       },
       {
        "cnpj8": "33603457",
        "nome": "BCO RODOBENS S.A.",
        "taxa_am": 2.59,
-       "taxa_aa": 35.92,
-       "posicao": 26,
+       "taxa_aa": 35.86,
+       "posicao": 24,
        "cod_congl": "C0080855",
        "sr": "S4"
       },
       {
-       "cnpj8": "00000000",
-       "nome": "BCO DO BRASIL S.A.",
-       "taxa_am": 2.63,
-       "taxa_aa": 36.61,
-       "posicao": 27,
-       "cod_congl": "C0080329",
+       "cnpj8": "00360305",
+       "nome": "CAIXA ECONOMICA FEDERAL",
+       "taxa_am": 2.86,
+       "taxa_aa": 40.2,
+       "posicao": 25,
+       "cod_congl": "C0080738",
        "sr": "S1"
-      },
-      {
-       "cnpj8": "28127603",
-       "nome": "BCO BANESTES S.A.",
-       "taxa_am": 2.76,
-       "taxa_aa": 38.67,
-       "posicao": 28,
-       "cod_congl": "C0080147",
-       "sr": "S3"
-      },
-      {
-       "cnpj8": "04902979",
-       "nome": "BCO DA AMAZONIA S.A.",
-       "taxa_am": 2.88,
-       "taxa_aa": 40.64,
-       "posicao": 29,
-       "cod_congl": "C0081249",
-       "sr": "S3"
       },
       {
        "cnpj8": "00416968",
        "nome": "BANCO INTER",
-       "taxa_am": 2.88,
-       "taxa_aa": 40.64,
-       "posicao": 30,
+       "taxa_am": 2.87,
+       "taxa_aa": 40.39,
+       "posicao": 26,
        "cod_congl": "C0080996",
        "sr": "S3"
       },
@@ -28555,79 +27752,88 @@
        "nome": "NEGRESCO S.A. - CFI",
        "taxa_am": 2.9,
        "taxa_aa": 40.86,
-       "posicao": 31,
+       "posicao": 27,
        "cod_congl": "C0083450",
        "sr": "S5"
       },
       {
-       "cnpj8": "33588252",
-       "nome": "BCO INDUSCRED DE INVESTIM. S/A",
-       "taxa_am": 3.04,
-       "taxa_aa": 43.28,
-       "posicao": 32,
-       "cod_congl": "C0081342",
+       "cnpj8": "07679404",
+       "nome": "BANCO TOPÁZIO S.A.",
+       "taxa_am": 2.94,
+       "taxa_aa": 41.51,
+       "posicao": 28,
+       "cod_congl": "C0081517",
        "sr": "S4"
+      },
+      {
+       "cnpj8": "04902979",
+       "nome": "BCO DA AMAZONIA S.A.",
+       "taxa_am": 2.98,
+       "taxa_aa": 42.25,
+       "posicao": 29,
+       "cod_congl": "C0081249",
+       "sr": "S3"
+      },
+      {
+       "cnpj8": "00000000",
+       "nome": "BCO DO BRASIL S.A.",
+       "taxa_am": 3.04,
+       "taxa_aa": 43.18,
+       "posicao": 30,
+       "cod_congl": "C0080329",
+       "sr": "S1"
       },
       {
        "cnpj8": "17351180",
        "nome": "BCO TRIANGULO S.A.",
        "taxa_am": 3.1,
        "taxa_aa": 44.26,
-       "posicao": 33,
+       "posicao": 31,
        "cod_congl": "C0081438",
+       "sr": "S4"
+      },
+      {
+       "cnpj8": "33588252",
+       "nome": "BCO INDUSCRED DE INVESTIM. S/A",
+       "taxa_am": 3.16,
+       "taxa_aa": 45.18,
+       "posicao": 32,
+       "cod_congl": "C0081342",
        "sr": "S4"
       },
       {
        "cnpj8": "31872495",
        "nome": "BCO C6 S.A.",
-       "taxa_am": 3.69,
-       "taxa_aa": 54.42,
-       "posicao": 34,
+       "taxa_am": 3.64,
+       "taxa_aa": 53.66,
+       "posicao": 33,
        "cod_congl": "C0084844",
        "sr": "S3"
       },
       {
        "cnpj8": "92702067",
        "nome": "BCO DO ESTADO DO RS S.A.",
-       "taxa_am": 3.81,
-       "taxa_aa": 56.63,
-       "posicao": 35,
+       "taxa_am": 3.82,
+       "taxa_aa": 56.72,
+       "posicao": 34,
        "cod_congl": "C0080154",
        "sr": "S2"
       },
       {
-       "cnpj8": "05192316",
-       "nome": "VIA CERTA FINANCIADORA S.A. - CFI",
-       "taxa_am": 3.87,
-       "taxa_aa": 57.73,
-       "posicao": 36,
-       "cod_congl": "C0080831",
-       "sr": "S4"
-      },
-      {
-       "cnpj8": "30306294",
-       "nome": "BANCO BTG PACTUAL S.A.",
-       "taxa_am": 3.92,
-       "taxa_aa": 58.69,
-       "posicao": 37,
-       "cod_congl": "C0080336",
-       "sr": "S1"
-      },
-      {
        "cnpj8": "03634220",
        "nome": "BCO HONDA S.A.",
-       "taxa_am": 4.37,
-       "taxa_aa": 67.13,
-       "posicao": 38,
+       "taxa_am": 4.16,
+       "taxa_aa": 63.12,
+       "posicao": 35,
        "cod_congl": "C0080611",
        "sr": "S4"
       },
       {
        "cnpj8": "37229413",
        "nome": "SCFI EFÍ S.A.",
-       "taxa_am": 4.46,
-       "taxa_aa": 68.9,
-       "posicao": 39,
+       "taxa_am": 4.43,
+       "taxa_aa": 68.3,
+       "posicao": 36,
        "cod_congl": "C0084978",
        "sr": "S5"
       },
@@ -28636,79 +27842,88 @@
        "nome": "RPW S.A. SCFI",
        "taxa_am": 4.8,
        "taxa_aa": 75.52,
-       "posicao": 40,
+       "posicao": 37,
        "cod_congl": "C0083209",
        "sr": "S4"
+      },
+      {
+       "cnpj8": "28127603",
+       "nome": "BCO BANESTES S.A.",
+       "taxa_am": 4.91,
+       "taxa_aa": 77.75,
+       "posicao": 38,
+       "cod_congl": "C0080147",
+       "sr": "S3"
       },
       {
        "cnpj8": "68900810",
        "nome": "BCO RENDIMENTO S.A.",
        "taxa_am": 5.13,
        "taxa_aa": 82.19,
-       "posicao": 41,
+       "posicao": 39,
        "cod_congl": "C0080659",
        "sr": "S4"
       },
       {
        "cnpj8": "30680829",
        "nome": "NU FINANCEIRA S.A. CFI",
-       "taxa_am": 5.85,
-       "taxa_aa": 97.72,
-       "posicao": 42,
+       "taxa_am": 5.8,
+       "taxa_aa": 96.77,
+       "posicao": 40,
        "cod_congl": "C0084693",
        "sr": "S2"
       },
       {
        "cnpj8": "48703388",
        "nome": "ASA SCFI S.A.",
-       "taxa_am": 6.38,
-       "taxa_aa": 109.97,
-       "posicao": 43,
+       "taxa_am": 6.94,
+       "taxa_aa": 123.71,
+       "posicao": 41,
        "cod_congl": "C0086608",
        "sr": "S5"
       },
       {
        "cnpj8": "37679449",
        "nome": "MERCADO CRÉDITO SCFI S.A.",
-       "taxa_am": 8.15,
-       "taxa_aa": 156.16,
-       "posicao": 44,
+       "taxa_am": 8.0,
+       "taxa_aa": 151.86,
+       "posicao": 42,
        "cod_congl": "C0084820",
        "sr": "S3"
-      },
-      {
-       "cnpj8": "04814563",
-       "nome": "BCO AFINZ S.A. - BM",
-       "taxa_am": 8.48,
-       "taxa_aa": 165.59,
-       "posicao": 45,
-       "cod_congl": "C0083539",
-       "sr": "S4"
       },
       {
        "cnpj8": "04913711",
        "nome": "BCO DO EST. DO PA S.A.",
        "taxa_am": 8.71,
        "taxa_aa": 172.4,
-       "posicao": 46,
+       "posicao": 43,
        "cod_congl": "C0081586",
        "sr": "S3"
+      },
+      {
+       "cnpj8": "04814563",
+       "nome": "BCO AFINZ S.A. - BM",
+       "taxa_am": 9.02,
+       "taxa_aa": 181.78,
+       "posicao": 44,
+       "cod_congl": "C0083539",
+       "sr": "S4"
       },
       {
        "cnpj8": "36947229",
        "nome": "COBUCCIO S.A. SCFI",
        "taxa_am": 9.65,
        "taxa_aa": 202.11,
-       "posicao": 47,
+       "posicao": 45,
        "cod_congl": "C0085173",
        "sr": "S4"
       },
       {
        "cnpj8": "09516419",
        "nome": "PICPAY BANK - BANCO MÚLTIPLO S.A",
-       "taxa_am": 10.01,
-       "taxa_aa": 214.13,
-       "posicao": 48,
+       "taxa_am": 9.66,
+       "taxa_aa": 202.54,
+       "posicao": 46,
        "cod_congl": "C0088022",
        "sr": "S3"
       },
@@ -28716,17 +27931,17 @@
        "cnpj8": "37241230",
        "nome": "SUMUP SCFI S.A",
        "taxa_am": 10.22,
-       "taxa_aa": 221.38,
-       "posicao": 49,
+       "taxa_aa": 221.44,
+       "posicao": 47,
        "cod_congl": "C0085238",
        "sr": "S4"
       },
       {
        "cnpj8": "53505601",
        "nome": "STONE CFI S.A.",
-       "taxa_am": 10.92,
-       "taxa_aa": 246.88,
-       "posicao": 50,
+       "taxa_am": 11.15,
+       "taxa_aa": 255.56,
+       "posicao": 48,
        "cod_congl": "C0084686",
        "sr": "S3"
       },
@@ -28734,8 +27949,8 @@
        "cnpj8": "05503849",
        "nome": "CLOUDWALK FINANCEIRA S.A. CFI",
        "taxa_am": 15.25,
-       "taxa_aa": 449.26,
-       "posicao": 51,
+       "taxa_aa": 449.32,
+       "posicao": 49,
        "cod_congl": "C0086581",
        "sr": "S4"
       }
@@ -28744,13 +27959,13 @@
     {
      "segmento": "PESSOA JURÍDICA",
      "modalidade": "Capital de giro com prazo superior a 365 dias - Prefixado",
-     "inicio": "2026-11-30",
-     "fim": "2026-12-04",
-     "n_inst": 55,
-     "mediana_aa": 28.51,
-     "p25_aa": 24.18,
-     "p75_aa": 39.5,
-     "min_aa": 4.06,
+     "inicio": "2026-12-01",
+     "fim": "2026-12-07",
+     "n_inst": 52,
+     "mediana_aa": 28.9,
+     "p25_aa": 24.54,
+     "p75_aa": 46.05,
+     "min_aa": 0.29,
      "max_aa": 450.04,
      "moeda_estrangeira": false,
      "serie": [
@@ -29516,14 +28731,21 @@
        "p25_aa": 24.18,
        "p75_aa": 39.5,
        "n": 55
+      },
+      {
+       "inicio": "2026-12-01",
+       "mediana_aa": 28.9,
+       "p25_aa": 24.54,
+       "p75_aa": 46.05,
+       "n": 52
       }
      ],
      "por_segmento": {
       "S1": {
        "n": 6,
-       "mediana_aa": 25.1,
-       "p25_aa": 24.58,
-       "p75_aa": 28.37,
+       "mediana_aa": 27.56,
+       "p25_aa": 25.06,
+       "p75_aa": 35.91,
        "serie": [
         {
          "inicio": "2024-11-06",
@@ -30287,14 +29509,21 @@
          "p25_aa": 24.58,
          "p75_aa": 28.37,
          "n": 6
+        },
+        {
+         "inicio": "2026-12-01",
+         "mediana_aa": 27.56,
+         "p25_aa": 25.06,
+         "p75_aa": 35.91,
+         "n": 6
         }
        ]
       },
       "S2": {
        "n": 7,
-       "mediana_aa": 18.12,
+       "mediana_aa": 17.78,
        "p25_aa": 16.92,
-       "p75_aa": 35.16,
+       "p75_aa": 29.16,
        "serie": [
         {
          "inicio": "2024-11-06",
@@ -31058,14 +30287,21 @@
          "p25_aa": 16.92,
          "p75_aa": 35.16,
          "n": 7
+        },
+        {
+         "inicio": "2026-12-01",
+         "mediana_aa": 17.78,
+         "p25_aa": 16.92,
+         "p75_aa": 29.16,
+         "n": 7
         }
        ]
       },
       "S3": {
-       "n": 21,
-       "mediana_aa": 29.52,
-       "p25_aa": 23.71,
-       "p75_aa": 39.5,
+       "n": 19,
+       "mediana_aa": 28.9,
+       "p25_aa": 22.49,
+       "p75_aa": 39.65,
        "serie": [
         {
          "inicio": "2024-11-06",
@@ -31829,14 +31065,21 @@
          "p25_aa": 23.71,
          "p75_aa": 39.5,
          "n": 21
+        },
+        {
+         "inicio": "2026-12-01",
+         "mediana_aa": 28.9,
+         "p25_aa": 22.49,
+         "p75_aa": 39.65,
+         "n": 19
         }
        ]
       },
       "S4": {
-       "n": 18,
-       "mediana_aa": 27.48,
-       "p25_aa": 24.79,
-       "p75_aa": 49.56,
+       "n": 17,
+       "mediana_aa": 29.83,
+       "p25_aa": 24.94,
+       "p75_aa": 49.89,
        "serie": [
         {
          "inicio": "2024-11-06",
@@ -32600,35 +31843,51 @@
          "p25_aa": 24.79,
          "p75_aa": 49.56,
          "n": 18
+        },
+        {
+         "inicio": "2026-12-01",
+         "mediana_aa": 29.83,
+         "p25_aa": 24.94,
+         "p75_aa": 49.89,
+         "n": 17
         }
        ]
       }
      },
      "ranking": [
       {
+       "cnpj8": "04862600",
+       "nome": "PORTOSEG S.A. CFI",
+       "taxa_am": 0.02,
+       "taxa_aa": 0.29,
+       "posicao": 1,
+       "cod_congl": "C0080642",
+       "sr": "S3"
+      },
+      {
        "cnpj8": "53518684",
        "nome": "BCO HSBC S.A.",
        "taxa_am": 0.33,
        "taxa_aa": 4.06,
-       "posicao": 1,
+       "posicao": 2,
        "cod_congl": "C0084741",
        "sr": "S3"
       },
       {
        "cnpj8": "92702067",
        "nome": "BCO DO ESTADO DO RS S.A.",
-       "taxa_am": 1.18,
-       "taxa_aa": 15.07,
-       "posicao": 2,
+       "taxa_am": 0.96,
+       "taxa_aa": 12.2,
+       "posicao": 3,
        "cod_congl": "C0080154",
        "sr": "S2"
       },
       {
        "cnpj8": "07237373",
        "nome": "BCO DO NORDESTE DO BRASIL S.A.",
-       "taxa_am": 1.28,
-       "taxa_aa": 16.43,
-       "posicao": 3,
+       "taxa_am": 1.05,
+       "taxa_aa": 13.34,
+       "posicao": 4,
        "cod_congl": "C0081593",
        "sr": "S2"
       },
@@ -32637,43 +31896,25 @@
        "nome": "BANCO SICOOB S.A.",
        "taxa_am": 1.31,
        "taxa_aa": 16.92,
-       "posicao": 4,
+       "posicao": 5,
        "cod_congl": "C0080879",
        "sr": "S2"
       },
       {
        "cnpj8": "33264668",
        "nome": "BCO XP S.A.",
-       "taxa_am": 1.4,
-       "taxa_aa": 18.12,
-       "posicao": 5,
+       "taxa_am": 1.37,
+       "taxa_aa": 17.78,
+       "posicao": 6,
        "cod_congl": "C0082475",
        "sr": "S2"
-      },
-      {
-       "cnpj8": "28195667",
-       "nome": "BCO ABC BRASIL S.A.",
-       "taxa_am": 1.42,
-       "taxa_aa": 18.48,
-       "posicao": 6,
-       "cod_congl": "C0080312",
-       "sr": "S3"
-      },
-      {
-       "cnpj8": "62237425",
-       "nome": "BCO STELLANTIS S.A.",
-       "taxa_am": 1.45,
-       "taxa_aa": 18.85,
-       "posicao": 7,
-       "cod_congl": "C0087298",
-       "sr": "S3"
       },
       {
        "cnpj8": "92894922",
        "nome": "BANCO ORIGINAL",
        "taxa_am": 1.47,
        "taxa_aa": 19.14,
-       "posicao": 8,
+       "posicao": 7,
        "cod_congl": "C0080903",
        "sr": "S3"
       },
@@ -32682,43 +31923,43 @@
        "nome": "BCO CATERPILLAR S.A.",
        "taxa_am": 1.48,
        "taxa_aa": 19.25,
-       "posicao": 9,
+       "posicao": 8,
        "cod_congl": "C0081397",
        "sr": "S4"
       },
       {
        "cnpj8": "62448932",
        "nome": "MULTIPLIKE FINANCEIRA S.A. SCFI",
-       "taxa_am": 1.67,
-       "taxa_aa": 21.99,
-       "posicao": 10,
+       "taxa_am": 1.6,
+       "taxa_aa": 20.99,
+       "posicao": 9,
        "cod_congl": "C0088651",
        "sr": "S4"
       },
       {
-       "cnpj8": "38486817",
-       "nome": "BCO DES. DE MG S.A.",
-       "taxa_am": 1.69,
-       "taxa_aa": 22.28,
-       "posicao": 11,
-       "cod_congl": "C0081328",
+       "cnpj8": "28195667",
+       "nome": "BCO ABC BRASIL S.A.",
+       "taxa_am": 1.62,
+       "taxa_aa": 21.33,
+       "posicao": 10,
+       "cod_congl": "C0080312",
        "sr": "S3"
       },
       {
-       "cnpj8": "17351180",
-       "nome": "BCO TRIANGULO S.A.",
-       "taxa_am": 1.73,
-       "taxa_aa": 22.81,
-       "posicao": 12,
-       "cod_congl": "C0081438",
-       "sr": "S4"
+       "cnpj8": "38486817",
+       "nome": "BCO DES. DE MG S.A.",
+       "taxa_am": 1.71,
+       "taxa_aa": 22.49,
+       "posicao": 11,
+       "cod_congl": "C0081328",
+       "sr": "S3"
       },
       {
        "cnpj8": "61186680",
        "nome": "BCO BMG S.A.",
        "taxa_am": 1.79,
        "taxa_aa": 23.71,
-       "posicao": 13,
+       "posicao": 12,
        "cod_congl": "C0080178",
        "sr": "S3"
       },
@@ -32727,25 +31968,25 @@
        "nome": "BCO SOFISA S.A.",
        "taxa_am": 1.82,
        "taxa_aa": 24.14,
-       "posicao": 14,
+       "posicao": 13,
        "cod_congl": "C0080271",
        "sr": "S3"
       },
       {
-       "cnpj8": "00000000",
-       "nome": "BCO DO BRASIL S.A.",
-       "taxa_am": 1.82,
-       "taxa_aa": 24.18,
-       "posicao": 15,
-       "cod_congl": "C0080329",
-       "sr": "S1"
+       "cnpj8": "31872495",
+       "nome": "BCO C6 S.A.",
+       "taxa_am": 1.85,
+       "taxa_aa": 24.54,
+       "posicao": 14,
+       "cod_congl": "C0084844",
+       "sr": "S3"
       },
       {
        "cnpj8": "00360305",
        "nome": "CAIXA ECONOMICA FEDERAL",
        "taxa_am": 1.85,
-       "taxa_aa": 24.58,
-       "posicao": 16,
+       "taxa_aa": 24.57,
+       "posicao": 15,
        "cod_congl": "C0080738",
        "sr": "S1"
       },
@@ -32754,7 +31995,7 @@
        "nome": "BANCO RANDON S.A.",
        "taxa_am": 1.85,
        "taxa_aa": 24.6,
-       "posicao": 17,
+       "posicao": 16,
        "cod_congl": "C0080800",
        "sr": "S4"
       },
@@ -32763,15 +32004,24 @@
        "nome": "OURIBANK S.A.",
        "taxa_am": 1.86,
        "taxa_aa": 24.79,
-       "posicao": 18,
+       "posicao": 17,
        "cod_congl": "C0081012",
+       "sr": "S4"
+      },
+      {
+       "cnpj8": "07679404",
+       "nome": "BANCO TOPÁZIO S.A.",
+       "taxa_am": 1.87,
+       "taxa_aa": 24.94,
+       "posicao": 18,
+       "cod_congl": "C0081517",
        "sr": "S4"
       },
       {
        "cnpj8": "60701190",
        "nome": "ITAÚ UNIBANCO S.A.",
        "taxa_am": 1.88,
-       "taxa_aa": 25.1,
+       "taxa_aa": 25.06,
        "posicao": 19,
        "cod_congl": "C0080099",
        "sr": "S1"
@@ -32779,28 +32029,10 @@
       {
        "cnpj8": "11970623",
        "nome": "BCO SENFF S.A.",
-       "taxa_am": 1.89,
-       "taxa_aa": 25.21,
+       "taxa_am": 1.92,
+       "taxa_aa": 25.69,
        "posicao": 20,
        "cod_congl": "C0083670",
-       "sr": "S4"
-      },
-      {
-       "cnpj8": "07679404",
-       "nome": "BANCO TOPÁZIO S.A.",
-       "taxa_am": 1.94,
-       "taxa_aa": 25.86,
-       "posicao": 21,
-       "cod_congl": "C0081517",
-       "sr": "S4"
-      },
-      {
-       "cnpj8": "31880826",
-       "nome": "BCO GUANABARA S.A.",
-       "taxa_am": 1.96,
-       "taxa_aa": 26.24,
-       "posicao": 22,
-       "cod_congl": "C0081672",
        "sr": "S4"
       },
       {
@@ -32808,61 +32040,52 @@
        "nome": "BCO DO EST. DO PA S.A.",
        "taxa_am": 1.97,
        "taxa_aa": 26.44,
-       "posicao": 23,
+       "posicao": 21,
        "cod_congl": "C0081586",
        "sr": "S3"
+      },
+      {
+       "cnpj8": "60850229",
+       "nome": "OMNI BANCO S.A.",
+       "taxa_am": 2.01,
+       "taxa_aa": 26.96,
+       "posicao": 22,
+       "cod_congl": "C0080460",
+       "sr": "S4"
       },
       {
        "cnpj8": "31895683",
        "nome": "BCO INDUSTRIAL DO BRASIL S.A.",
        "taxa_am": 2.04,
-       "taxa_aa": 27.48,
-       "posicao": 24,
+       "taxa_aa": 27.37,
+       "posicao": 23,
        "cod_congl": "C0080477",
        "sr": "S4"
       },
       {
-       "cnpj8": "30306294",
-       "nome": "BANCO BTG PACTUAL S.A.",
-       "taxa_am": 2.08,
-       "taxa_aa": 28.03,
-       "posicao": 25,
-       "cod_congl": "C0080336",
+       "cnpj8": "00000000",
+       "nome": "BCO DO BRASIL S.A.",
+       "taxa_am": 2.05,
+       "taxa_aa": 27.56,
+       "posicao": 24,
+       "cod_congl": "C0080329",
        "sr": "S1"
-      },
-      {
-       "cnpj8": "58017179",
-       "nome": "BCO VOLVO BRASIL S.A.",
-       "taxa_am": 2.1,
-       "taxa_aa": 28.34,
-       "posicao": 26,
-       "cod_congl": "C0080769",
-       "sr": "S3"
       },
       {
        "cnpj8": "90400888",
        "nome": "BCO SANTANDER (BRASIL) S.A.",
-       "taxa_am": 2.1,
-       "taxa_aa": 28.37,
-       "posicao": 27,
+       "taxa_am": 2.08,
+       "taxa_aa": 28.09,
+       "posicao": 25,
        "cod_congl": "C0080185",
        "sr": "S1"
-      },
-      {
-       "cnpj8": "13009717",
-       "nome": "BCO DO EST. DE SE S.A.",
-       "taxa_am": 2.11,
-       "taxa_aa": 28.51,
-       "posicao": 28,
-       "cod_congl": "C0081634",
-       "sr": "S4"
       },
       {
        "cnpj8": "00122327",
        "nome": "SANTINVEST S.A. - CFI",
        "taxa_am": 2.13,
        "taxa_aa": 28.73,
-       "posicao": 29,
+       "posicao": 26,
        "cod_congl": "C0080446",
        "sr": "S5"
       },
@@ -32871,142 +32094,133 @@
        "nome": "BCO BS2 S.A.",
        "taxa_am": 2.14,
        "taxa_aa": 28.9,
-       "posicao": 30,
+       "posicao": 27,
        "cod_congl": "C0080422",
        "sr": "S3"
       },
       {
-       "cnpj8": "60850229",
-       "nome": "OMNI BANCO S.A.",
-       "taxa_am": 2.15,
-       "taxa_aa": 29.04,
-       "posicao": 31,
-       "cod_congl": "C0080460",
+       "cnpj8": "59588111",
+       "nome": "BCO VOTORANTIM S.A.",
+       "taxa_am": 2.16,
+       "taxa_aa": 29.16,
+       "posicao": 28,
+       "cod_congl": "C0080484",
+       "sr": "S2"
+      },
+      {
+       "cnpj8": "17351180",
+       "nome": "BCO TRIANGULO S.A.",
+       "taxa_am": 2.2,
+       "taxa_aa": 29.83,
+       "posicao": 29,
+       "cod_congl": "C0081438",
        "sr": "S4"
       },
       {
        "cnpj8": "00416968",
        "nome": "BANCO INTER",
-       "taxa_am": 2.18,
-       "taxa_aa": 29.52,
-       "posicao": 32,
+       "taxa_am": 2.45,
+       "taxa_aa": 33.66,
+       "posicao": 30,
        "cod_congl": "C0080996",
        "sr": "S3"
       },
       {
-       "cnpj8": "04862600",
-       "nome": "PORTOSEG S.A. CFI",
-       "taxa_am": 2.19,
-       "taxa_aa": 29.74,
-       "posicao": 33,
-       "cod_congl": "C0080642",
-       "sr": "S3"
-      },
-      {
-       "cnpj8": "27214112",
-       "nome": "AL5 S.A. SCFI",
-       "taxa_am": 2.41,
-       "taxa_aa": 33.13,
-       "posicao": 34,
-       "cod_congl": "C0084734",
-       "sr": "S4"
-      },
-      {
-       "cnpj8": "60746948",
-       "nome": "BCO BRADESCO S.A.",
-       "taxa_am": 2.49,
-       "taxa_aa": 34.32,
-       "posicao": 35,
-       "cod_congl": "C0080075",
-       "sr": "S1"
-      },
-      {
-       "cnpj8": "59588111",
-       "nome": "BCO VOTORANTIM S.A.",
-       "taxa_am": 2.54,
-       "taxa_aa": 35.16,
-       "posicao": 36,
-       "cod_congl": "C0080484",
-       "sr": "S2"
-      },
-      {
        "cnpj8": "62232889",
        "nome": "BCO DAYCOVAL S.A",
-       "taxa_am": 2.55,
-       "taxa_aa": 35.24,
-       "posicao": 37,
+       "taxa_am": 2.49,
+       "taxa_aa": 34.33,
+       "posicao": 31,
        "cod_congl": "C0081744",
        "sr": "S3"
       },
       {
+       "cnpj8": "60746948",
+       "nome": "BCO BRADESCO S.A.",
+       "taxa_am": 2.59,
+       "taxa_aa": 35.91,
+       "posicao": 32,
+       "cod_congl": "C0080075",
+       "sr": "S1"
+      },
+      {
        "cnpj8": "04902979",
        "nome": "BCO DA AMAZONIA S.A.",
-       "taxa_am": 2.64,
-       "taxa_aa": 36.73,
-       "posicao": 38,
+       "taxa_am": 2.67,
+       "taxa_aa": 37.17,
+       "posicao": 33,
        "cod_congl": "C0081249",
        "sr": "S3"
       },
       {
        "cnpj8": "11760553",
        "nome": "GAZINCRED S.A. SCFI",
-       "taxa_am": 2.67,
-       "taxa_aa": 37.13,
-       "posicao": 39,
+       "taxa_am": 2.7,
+       "taxa_aa": 37.63,
+       "posicao": 34,
        "cod_congl": "C0080824",
        "sr": "S4"
       },
       {
        "cnpj8": "37679449",
        "nome": "MERCADO CRÉDITO SCFI S.A.",
-       "taxa_am": 2.79,
-       "taxa_aa": 39.15,
-       "posicao": 40,
+       "taxa_am": 2.81,
+       "taxa_aa": 39.37,
+       "posicao": 35,
        "cod_congl": "C0084820",
        "sr": "S3"
       },
       {
        "cnpj8": "28127603",
        "nome": "BCO BANESTES S.A.",
-       "taxa_am": 2.81,
-       "taxa_aa": 39.5,
-       "posicao": 41,
-       "cod_congl": "C0080147",
-       "sr": "S3"
-      },
-      {
-       "cnpj8": "31872495",
-       "nome": "BCO C6 S.A.",
        "taxa_am": 2.82,
-       "taxa_aa": 39.59,
-       "posicao": 42,
-       "cod_congl": "C0084844",
+       "taxa_aa": 39.65,
+       "posicao": 36,
+       "cod_congl": "C0080147",
        "sr": "S3"
       },
       {
        "cnpj8": "00000208",
        "nome": "BRB - BCO DE BRASILIA S.A.",
        "taxa_am": 2.95,
-       "taxa_aa": 41.66,
-       "posicao": 43,
+       "taxa_aa": 41.77,
+       "posicao": 37,
        "cod_congl": "C0080288",
        "sr": "S3"
       },
       {
+       "cnpj8": "42723848",
+       "nome": "BARU SCFI S/A",
+       "taxa_am": 3.15,
+       "taxa_aa": 45.16,
+       "posicao": 38,
+       "cod_congl": "C0085805",
+       "sr": "S4"
+      },
+      {
+       "cnpj8": "80271455",
+       "nome": "RNX S/A SCFI",
+       "taxa_am": 3.21,
+       "taxa_aa": 46.05,
+       "posicao": 39,
+       "cod_congl": "C0081775",
+       "sr": "S4"
+      },
+      {
        "cnpj8": "53505601",
        "nome": "STONE CFI S.A.",
-       "taxa_am": 3.11,
-       "taxa_aa": 44.33,
-       "posicao": 44,
+       "taxa_am": 3.27,
+       "taxa_aa": 47.15,
+       "posicao": 40,
        "cod_congl": "C0084686",
        "sr": "S3"
       },
       {
        "cnpj8": "92228410",
        "nome": "OMNI SA CFI",
-       "taxa_am": 3.41,
-       "taxa_aa": 49.56,
-       "posicao": 45,
+       "taxa_am": 3.43,
+       "taxa_aa": 49.89,
+       "posicao": 41,
        "cod_congl": "C0080460",
        "sr": "S4"
       },
@@ -33015,88 +32229,97 @@
        "nome": "VIA CERTA FINANCIADORA S.A. - CFI",
        "taxa_am": 3.71,
        "taxa_aa": 54.88,
-       "posicao": 46,
+       "posicao": 42,
        "cod_congl": "C0080831",
        "sr": "S4"
       },
       {
-       "cnpj8": "80271455",
-       "nome": "RNX S/A SCFI",
-       "taxa_am": 3.74,
-       "taxa_aa": 55.39,
-       "posicao": 47,
-       "cod_congl": "C0081775",
+       "cnpj8": "68900810",
+       "nome": "BCO RENDIMENTO S.A.",
+       "taxa_am": 3.81,
+       "taxa_aa": 56.62,
+       "posicao": 43,
+       "cod_congl": "C0080659",
        "sr": "S4"
       },
       {
-       "cnpj8": "10264663",
-       "nome": "BANCOSEGURO S.A.",
-       "taxa_am": 4.09,
-       "taxa_aa": 61.72,
-       "posicao": 48,
-       "cod_congl": "C0084813",
-       "sr": "S3"
+       "cnpj8": "30306294",
+       "nome": "BANCO BTG PACTUAL S.A.",
+       "taxa_am": 3.94,
+       "taxa_aa": 59.03,
+       "posicao": 44,
+       "cod_congl": "C0080336",
+       "sr": "S1"
       },
       {
        "cnpj8": "37229413",
        "nome": "SCFI EFÍ S.A.",
        "taxa_am": 4.09,
-       "taxa_aa": 61.76,
-       "posicao": 49,
+       "taxa_aa": 61.68,
+       "posicao": 45,
        "cod_congl": "C0084978",
        "sr": "S5"
       },
       {
-       "cnpj8": "06249129",
-       "nome": "RPW S.A. SCFI",
-       "taxa_am": 4.21,
-       "taxa_aa": 63.97,
-       "posicao": 50,
-       "cod_congl": "C0083209",
-       "sr": "S4"
-      },
-      {
        "cnpj8": "58160789",
        "nome": "BCO SAFRA S.A.",
-       "taxa_am": 4.31,
-       "taxa_aa": 65.87,
-       "posicao": 51,
+       "taxa_am": 4.09,
+       "taxa_aa": 61.73,
+       "posicao": 46,
        "cod_congl": "C0080109",
        "sr": "S2"
       },
       {
+       "cnpj8": "10264663",
+       "nome": "BANCOSEGURO S.A.",
+       "taxa_am": 4.13,
+       "taxa_aa": 62.58,
+       "posicao": 47,
+       "cod_congl": "C0084813",
+       "sr": "S3"
+      },
+      {
        "cnpj8": "30680829",
        "nome": "NU FINANCEIRA S.A. CFI",
-       "taxa_am": 4.89,
-       "taxa_aa": 77.32,
-       "posicao": 52,
+       "taxa_am": 4.87,
+       "taxa_aa": 76.91,
+       "posicao": 48,
        "cod_congl": "C0084693",
        "sr": "S2"
       },
       {
        "cnpj8": "37880206",
        "nome": "CORA SCFI",
-       "taxa_am": 4.97,
-       "taxa_aa": 79.04,
-       "posicao": 53,
+       "taxa_am": 5.53,
+       "taxa_aa": 90.8,
+       "posicao": 49,
        "cod_congl": "C0085317",
        "sr": "S5"
       },
       {
        "cnpj8": "09516419",
        "nome": "PICPAY BANK - BANCO MÚLTIPLO S.A",
-       "taxa_am": 5.84,
-       "taxa_aa": 97.64,
-       "posicao": 54,
+       "taxa_am": 5.82,
+       "taxa_aa": 97.17,
+       "posicao": 50,
        "cod_congl": "C0088022",
        "sr": "S3"
+      },
+      {
+       "cnpj8": "36947229",
+       "nome": "COBUCCIO S.A. SCFI",
+       "taxa_am": 9.1,
+       "taxa_aa": 184.29,
+       "posicao": 51,
+       "cod_congl": "C0085173",
+       "sr": "S4"
       },
       {
        "cnpj8": "05503849",
        "nome": "CLOUDWALK FINANCEIRA S.A. CFI",
        "taxa_am": 15.27,
        "taxa_aa": 450.04,
-       "posicao": 55,
+       "posicao": 52,
        "cod_congl": "C0086581",
        "sr": "S4"
       }
@@ -33105,14 +32328,14 @@
     {
      "segmento": "PESSOA JURÍDICA",
      "modalidade": "Capital de giro com prazo até 365 dias - Pós-fixado referenciado em juros flutuantes",
-     "inicio": "2026-11-30",
-     "fim": "2026-12-04",
-     "n_inst": 19,
-     "mediana_aa": 21.79,
-     "p25_aa": 19.37,
+     "inicio": "2026-12-01",
+     "fim": "2026-12-07",
+     "n_inst": 15,
+     "mediana_aa": 22.4,
+     "p25_aa": 19.7,
      "p75_aa": 23.17,
-     "min_aa": 14.02,
-     "max_aa": 35.52,
+     "min_aa": 14.4,
+     "max_aa": 37.96,
      "moeda_estrangeira": false,
      "serie": [
       {
@@ -34549,14 +33772,21 @@
        "p25_aa": 19.37,
        "p75_aa": 23.17,
        "n": 19
+      },
+      {
+       "inicio": "2026-12-01",
+       "mediana_aa": 22.4,
+       "p25_aa": 19.7,
+       "p75_aa": 23.17,
+       "n": 15
       }
      ],
      "por_segmento": {
       "S3": {
-       "n": 9,
-       "mediana_aa": 19.7,
+       "n": 6,
+       "mediana_aa": 18.47,
        "p25_aa": 17.47,
-       "p75_aa": 22.9,
+       "p75_aa": 21.86,
        "serie": [
         {
          "inicio": "2023-01-02",
@@ -35992,53 +35222,51 @@
          "p25_aa": 17.47,
          "p75_aa": 22.9,
          "n": 9
+        },
+        {
+         "inicio": "2026-12-01",
+         "mediana_aa": 18.47,
+         "p25_aa": 17.47,
+         "p75_aa": 21.86,
+         "n": 6
         }
        ]
       }
      },
      "ranking": [
       {
-       "cnpj8": "15114366",
-       "nome": "BCO BOCOM BBM S.A.",
-       "taxa_am": 1.1,
-       "taxa_aa": 14.02,
-       "posicao": 1,
-       "cod_congl": "C0084624",
-       "sr": "S3"
-      },
-      {
        "cnpj8": "53505601",
        "nome": "STONE CFI S.A.",
        "taxa_am": 1.13,
        "taxa_aa": 14.4,
-       "posicao": 2,
+       "posicao": 1,
        "cod_congl": "C0084686",
        "sr": "S3"
-      },
-      {
-       "cnpj8": "60701190",
-       "nome": "ITAÚ UNIBANCO S.A.",
-       "taxa_am": 1.34,
-       "taxa_aa": 17.38,
-       "posicao": 3,
-       "cod_congl": "C0080099",
-       "sr": "S1"
       },
       {
        "cnpj8": "62331228",
        "nome": "DEUTSCHE BANK S.A.BCO ALEMAO",
        "taxa_am": 1.35,
        "taxa_aa": 17.47,
-       "posicao": 4,
+       "posicao": 2,
        "cod_congl": "C0080532",
        "sr": "S3"
       },
       {
+       "cnpj8": "60701190",
+       "nome": "ITAÚ UNIBANCO S.A.",
+       "taxa_am": 1.41,
+       "taxa_aa": 18.24,
+       "posicao": 3,
+       "cod_congl": "C0080099",
+       "sr": "S1"
+      },
+      {
        "cnpj8": "28195667",
        "nome": "BCO ABC BRASIL S.A.",
-       "taxa_am": 1.49,
-       "taxa_aa": 19.37,
-       "posicao": 5,
+       "taxa_am": 1.42,
+       "taxa_aa": 18.47,
+       "posicao": 4,
        "cod_congl": "C0080312",
        "sr": "S3"
       },
@@ -36047,17 +35275,8 @@
        "nome": "BOFA MERRILL LYNCH BM S.A.",
        "taxa_am": 1.51,
        "taxa_aa": 19.7,
-       "posicao": 6,
+       "posicao": 5,
        "cod_congl": "C0080556",
-       "sr": "S3"
-      },
-      {
-       "cnpj8": "01522368",
-       "nome": "BCO BNP PARIBAS BRASIL S A",
-       "taxa_am": 1.52,
-       "taxa_aa": 19.85,
-       "posicao": 7,
-       "cod_congl": "C0080673",
        "sr": "S3"
       },
       {
@@ -36065,34 +35284,25 @@
        "nome": "BANCO BTG PACTUAL S.A.",
        "taxa_am": 1.53,
        "taxa_aa": 19.92,
-       "posicao": 8,
+       "posicao": 6,
        "cod_congl": "C0080336",
        "sr": "S1"
       },
       {
-       "cnpj8": "92702067",
-       "nome": "BCO DO ESTADO DO RS S.A.",
-       "taxa_am": 1.57,
-       "taxa_aa": 20.5,
-       "posicao": 9,
-       "cod_congl": "C0080154",
-       "sr": "S2"
-      },
-      {
-       "cnpj8": "00000000",
-       "nome": "BCO DO BRASIL S.A.",
+       "cnpj8": "60889128",
+       "nome": "BCO SOFISA S.A.",
        "taxa_am": 1.66,
-       "taxa_aa": 21.79,
-       "posicao": 10,
-       "cod_congl": "C0080329",
-       "sr": "S1"
+       "taxa_aa": 21.86,
+       "posicao": 7,
+       "cod_congl": "C0080271",
+       "sr": "S3"
       },
       {
        "cnpj8": "60746948",
        "nome": "BCO BRADESCO S.A.",
        "taxa_am": 1.7,
        "taxa_aa": 22.4,
-       "posicao": 11,
+       "posicao": 8,
        "cod_congl": "C0080075",
        "sr": "S1"
       },
@@ -36101,7 +35311,7 @@
        "nome": "BCO CITIBANK S.A.",
        "taxa_am": 1.73,
        "taxa_aa": 22.86,
-       "posicao": 12,
+       "posicao": 9,
        "cod_congl": "C0080192",
        "sr": "S2"
       },
@@ -36110,61 +35320,52 @@
        "nome": "BCO LUSO BRASILEIRO S.A.",
        "taxa_am": 1.73,
        "taxa_aa": 22.89,
-       "posicao": 13,
+       "posicao": 10,
        "cod_congl": "C0081706",
        "sr": "S4"
-      },
-      {
-       "cnpj8": "60889128",
-       "nome": "BCO SOFISA S.A.",
-       "taxa_am": 1.73,
-       "taxa_aa": 22.9,
-       "posicao": 14,
-       "cod_congl": "C0080271",
-       "sr": "S3"
       },
       {
        "cnpj8": "92894922",
        "nome": "BANCO ORIGINAL",
        "taxa_am": 1.75,
        "taxa_aa": 23.17,
-       "posicao": 15,
+       "posicao": 11,
        "cod_congl": "C0080903",
        "sr": "S3"
       },
       {
-       "cnpj8": "62144175",
-       "nome": "BCO PINE S.A.",
-       "taxa_am": 1.98,
-       "taxa_aa": 26.57,
-       "posicao": 16,
-       "cod_congl": "C0080374",
-       "sr": "S3"
+       "cnpj8": "00000000",
+       "nome": "BCO DO BRASIL S.A.",
+       "taxa_am": 1.8,
+       "taxa_aa": 23.8,
+       "posicao": 12,
+       "cod_congl": "C0080329",
+       "sr": "S1"
+      },
+      {
+       "cnpj8": "92702067",
+       "nome": "BCO DO ESTADO DO RS S.A.",
+       "taxa_am": 1.81,
+       "taxa_aa": 24.05,
+       "posicao": 13,
+       "cod_congl": "C0080154",
+       "sr": "S2"
       },
       {
        "cnpj8": "78632767",
        "nome": "OURIBANK S.A.",
        "taxa_am": 2.01,
        "taxa_aa": 27.04,
-       "posicao": 17,
+       "posicao": 14,
        "cod_congl": "C0081012",
-       "sr": "S4"
-      },
-      {
-       "cnpj8": "57839805",
-       "nome": "BCO TRICURY S.A.",
-       "taxa_am": 2.33,
-       "taxa_aa": 31.8,
-       "posicao": 18,
-       "cod_congl": "C0081696",
        "sr": "S4"
       },
       {
        "cnpj8": "00795423",
        "nome": "BANCO SEMEAR",
-       "taxa_am": 2.57,
-       "taxa_aa": 35.52,
-       "posicao": 19,
+       "taxa_am": 2.72,
+       "taxa_aa": 37.96,
+       "posicao": 15,
        "cod_congl": "C0081380",
        "sr": "S4"
       }
@@ -36173,14 +35374,14 @@
     {
      "segmento": "PESSOA JURÍDICA",
      "modalidade": "Capital de giro com prazo superior a 365 dias - Pós-fixado referenciado em juros flutuantes",
-     "inicio": "2026-11-30",
-     "fim": "2026-12-04",
-     "n_inst": 25,
-     "mediana_aa": 19.94,
-     "p25_aa": 18.55,
+     "inicio": "2026-12-01",
+     "fim": "2026-12-07",
+     "n_inst": 26,
+     "mediana_aa": 19.92,
+     "p25_aa": 18.07,
      "p75_aa": 23.89,
      "min_aa": 4.24,
-     "max_aa": 37.02,
+     "max_aa": 36.72,
      "moeda_estrangeira": false,
      "serie": [
       {
@@ -37526,14 +36727,21 @@
        "p25_aa": 18.55,
        "p75_aa": 23.89,
        "n": 25
+      },
+      {
+       "inicio": "2026-12-01",
+       "mediana_aa": 19.92,
+       "p25_aa": 18.07,
+       "p75_aa": 23.89,
+       "n": 26
       }
      ],
      "por_segmento": {
       "S1": {
        "n": 5,
-       "mediana_aa": 18.71,
-       "p25_aa": 18.26,
-       "p75_aa": 18.76,
+       "mediana_aa": 18.45,
+       "p25_aa": 18.1,
+       "p75_aa": 18.56,
        "serie": [
         {
          "inicio": "2023-04-05",
@@ -38864,14 +38072,21 @@
          "p25_aa": 18.26,
          "p75_aa": 18.76,
          "n": 5
+        },
+        {
+         "inicio": "2026-12-01",
+         "mediana_aa": 18.45,
+         "p25_aa": 18.1,
+         "p75_aa": 18.56,
+         "n": 5
         }
        ]
       },
       "S3": {
        "n": 9,
        "mediana_aa": 23.89,
-       "p25_aa": 21.72,
-       "p75_aa": 29.3,
+       "p25_aa": 21.78,
+       "p75_aa": 28.77,
        "serie": [
         {
          "inicio": "2023-04-05",
@@ -40216,13 +39431,20 @@
          "p25_aa": 21.72,
          "p75_aa": 29.3,
          "n": 9
+        },
+        {
+         "inicio": "2026-12-01",
+         "mediana_aa": 23.89,
+         "p25_aa": 21.78,
+         "p75_aa": 28.77,
+         "n": 9
         }
        ]
       },
       "S4": {
-       "n": 7,
+       "n": 8,
        "mediana_aa": 18.57,
-       "p25_aa": 17.42,
+       "p25_aa": 15.33,
        "p75_aa": 21.12,
        "serie": [
         {
@@ -41232,6 +40454,13 @@
          "p25_aa": 17.42,
          "p75_aa": 21.12,
          "n": 7
+        },
+        {
+         "inicio": "2026-12-01",
+         "mediana_aa": 18.57,
+         "p25_aa": 15.33,
+         "p75_aa": 21.12,
+         "n": 8
         }
        ]
       }
@@ -41256,128 +40485,137 @@
        "sr": "S2"
       },
       {
+       "cnpj8": "07679404",
+       "nome": "BANCO TOPÁZIO S.A.",
+       "taxa_am": 1.15,
+       "taxa_aa": 14.74,
+       "posicao": 3,
+       "cod_congl": "C0081517",
+       "sr": "S4"
+      },
+      {
        "cnpj8": "59118133",
        "nome": "BCO LUSO BRASILEIRO S.A.",
        "taxa_am": 1.2,
        "taxa_aa": 15.33,
-       "posicao": 3,
+       "posicao": 4,
        "cod_congl": "C0081706",
        "sr": "S4"
+      },
+      {
+       "cnpj8": "30306294",
+       "nome": "BANCO BTG PACTUAL S.A.",
+       "taxa_am": 1.34,
+       "taxa_aa": 17.32,
+       "posicao": 5,
+       "cod_congl": "C0080336",
+       "sr": "S1"
       },
       {
        "cnpj8": "45246410",
        "nome": "BANCO GENIAL",
        "taxa_am": 1.35,
        "taxa_aa": 17.42,
-       "posicao": 4,
+       "posicao": 6,
        "cod_congl": "C0080941",
        "sr": "S4"
       },
       {
-       "cnpj8": "60701190",
-       "nome": "ITAÚ UNIBANCO S.A.",
-       "taxa_am": 1.41,
-       "taxa_aa": 18.22,
-       "posicao": 5,
-       "cod_congl": "C0080099",
-       "sr": "S1"
+       "cnpj8": "92702067",
+       "nome": "BCO DO ESTADO DO RS S.A.",
+       "taxa_am": 1.39,
+       "taxa_aa": 18.07,
+       "posicao": 7,
+       "cod_congl": "C0080154",
+       "sr": "S2"
       },
       {
        "cnpj8": "60746948",
        "nome": "BCO BRADESCO S.A.",
-       "taxa_am": 1.41,
-       "taxa_aa": 18.26,
-       "posicao": 6,
+       "taxa_am": 1.4,
+       "taxa_aa": 18.1,
+       "posicao": 8,
        "cod_congl": "C0080075",
        "sr": "S1"
       },
       {
-       "cnpj8": "92702067",
-       "nome": "BCO DO ESTADO DO RS S.A.",
+       "cnpj8": "60701190",
+       "nome": "ITAÚ UNIBANCO S.A.",
+       "taxa_am": 1.42,
+       "taxa_aa": 18.45,
+       "posicao": 9,
+       "cod_congl": "C0080099",
+       "sr": "S1"
+      },
+      {
+       "cnpj8": "00360305",
+       "nome": "CAIXA ECONOMICA FEDERAL",
        "taxa_am": 1.43,
-       "taxa_aa": 18.55,
-       "posicao": 7,
-       "cod_congl": "C0080154",
-       "sr": "S2"
+       "taxa_aa": 18.56,
+       "posicao": 10,
+       "cod_congl": "C0080738",
+       "sr": "S1"
       },
       {
        "cnpj8": "15357060",
        "nome": "BCO WOORI BANK DO BRASIL S.A.",
        "taxa_am": 1.43,
        "taxa_aa": 18.57,
-       "posicao": 8,
+       "posicao": 11,
        "cod_congl": "C0081823",
        "sr": "S4"
-      },
-      {
-       "cnpj8": "00360305",
-       "nome": "CAIXA ECONOMICA FEDERAL",
-       "taxa_am": 1.44,
-       "taxa_aa": 18.71,
-       "posicao": 9,
-       "cod_congl": "C0080738",
-       "sr": "S1"
-      },
-      {
-       "cnpj8": "30306294",
-       "nome": "BANCO BTG PACTUAL S.A.",
-       "taxa_am": 1.44,
-       "taxa_aa": 18.76,
-       "posicao": 10,
-       "cod_congl": "C0080336",
-       "sr": "S1"
       },
       {
        "cnpj8": "33264668",
        "nome": "BCO XP S.A.",
        "taxa_am": 1.45,
        "taxa_aa": 18.79,
-       "posicao": 11,
+       "posicao": 12,
        "cod_congl": "C0082475",
        "sr": "S2"
-      },
-      {
-       "cnpj8": "28195667",
-       "nome": "BCO ABC BRASIL S.A.",
-       "taxa_am": 1.51,
-       "taxa_aa": 19.66,
-       "posicao": 12,
-       "cod_congl": "C0080312",
-       "sr": "S3"
       },
       {
        "cnpj8": "00000000",
        "nome": "BCO DO BRASIL S.A.",
        "taxa_am": 1.53,
-       "taxa_aa": 19.94,
+       "taxa_aa": 19.92,
        "posicao": 13,
        "cod_congl": "C0080329",
        "sr": "S1"
-      },
-      {
-       "cnpj8": "38486817",
-       "nome": "BCO DES. DE MG S.A.",
-       "taxa_am": 1.61,
-       "taxa_aa": 21.1,
-       "posicao": 14,
-       "cod_congl": "C0081328",
-       "sr": "S3"
       },
       {
        "cnpj8": "78632767",
        "nome": "OURIBANK S.A.",
        "taxa_am": 1.61,
        "taxa_aa": 21.12,
-       "posicao": 15,
+       "posicao": 14,
        "cod_congl": "C0081012",
        "sr": "S4"
       },
       {
+       "cnpj8": "38486817",
+       "nome": "BCO DES. DE MG S.A.",
+       "taxa_am": 1.62,
+       "taxa_aa": 21.25,
+       "posicao": 15,
+       "cod_congl": "C0081328",
+       "sr": "S3"
+      },
+      {
+       "cnpj8": "60889128",
+       "nome": "BCO SOFISA S.A.",
+       "taxa_am": 1.65,
+       "taxa_aa": 21.68,
+       "posicao": 16,
+       "cod_congl": "C0080271",
+       "sr": "S3"
+      },
+      {
        "cnpj8": "92894922",
        "nome": "BANCO ORIGINAL",
-       "taxa_am": 1.65,
-       "taxa_aa": 21.72,
-       "posicao": 16,
+       "taxa_am": 1.66,
+       "taxa_aa": 21.78,
+       "posicao": 17,
        "cod_congl": "C0080903",
        "sr": "S3"
       },
@@ -41386,7 +40624,7 @@
        "nome": "BCO INDUSTRIAL DO BRASIL S.A.",
        "taxa_am": 1.7,
        "taxa_aa": 22.38,
-       "posicao": 17,
+       "posicao": 18,
        "cod_congl": "C0080477",
        "sr": "S4"
       },
@@ -41395,7 +40633,7 @@
        "nome": "DAYCOVAL LEASING - BCO MÚLTIPLO S.A.",
        "taxa_am": 1.74,
        "taxa_aa": 23.0,
-       "posicao": 18,
+       "posicao": 19,
        "cod_congl": "C0081744",
        "sr": "S3"
       },
@@ -41404,43 +40642,43 @@
        "nome": "BCO BS2 S.A.",
        "taxa_am": 1.8,
        "taxa_aa": 23.89,
-       "posicao": 19,
+       "posicao": 20,
        "cod_congl": "C0080422",
        "sr": "S3"
       },
       {
        "cnpj8": "62232889",
        "nome": "BCO DAYCOVAL S.A",
-       "taxa_am": 2.02,
-       "taxa_aa": 27.17,
-       "posicao": 20,
-       "cod_congl": "C0081744",
-       "sr": "S3"
-      },
-      {
-       "cnpj8": "04902979",
-       "nome": "BCO DA AMAZONIA S.A.",
-       "taxa_am": 2.16,
-       "taxa_aa": 29.3,
+       "taxa_am": 1.98,
+       "taxa_aa": 26.45,
        "posicao": 21,
-       "cod_congl": "C0081249",
+       "cod_congl": "C0081744",
        "sr": "S3"
       },
       {
        "cnpj8": "28127603",
        "nome": "BCO BANESTES S.A.",
-       "taxa_am": 2.18,
-       "taxa_aa": 29.5,
+       "taxa_am": 2.13,
+       "taxa_aa": 28.77,
        "posicao": 22,
        "cod_congl": "C0080147",
        "sr": "S3"
       },
       {
+       "cnpj8": "04902979",
+       "nome": "BCO DA AMAZONIA S.A.",
+       "taxa_am": 2.17,
+       "taxa_aa": 29.34,
+       "posicao": 23,
+       "cod_congl": "C0081249",
+       "sr": "S3"
+      },
+      {
        "cnpj8": "00795423",
        "nome": "BANCO SEMEAR",
-       "taxa_am": 2.2,
-       "taxa_aa": 29.81,
-       "posicao": 23,
+       "taxa_am": 2.26,
+       "taxa_aa": 30.71,
+       "posicao": 24,
        "cod_congl": "C0081380",
        "sr": "S4"
       },
@@ -41449,16 +40687,16 @@
        "nome": "BANCO SICOOB S.A.",
        "taxa_am": 2.42,
        "taxa_aa": 33.24,
-       "posicao": 24,
+       "posicao": 25,
        "cod_congl": "C0080879",
        "sr": "S2"
       },
       {
        "cnpj8": "00416968",
        "nome": "BANCO INTER",
-       "taxa_am": 2.66,
-       "taxa_aa": 37.02,
-       "posicao": 25,
+       "taxa_am": 2.64,
+       "taxa_aa": 36.72,
+       "posicao": 26,
        "cod_congl": "C0080996",
        "sr": "S3"
       }
