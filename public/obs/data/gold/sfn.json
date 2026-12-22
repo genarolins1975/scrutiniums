@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-21T20:11:06+00:00",
+ "gerado_em": "2026-12-22T17:04:08+00:00",
  "fontes": {
   "cadastro": {
    "nome": "BCB — Relação de instituições em funcionamento (Unicad, API Olinda)",
@@ -24,11 +24,11 @@
    "nivel": "A — lista oficial vigente, diária"
   }
  },
- "sintese": "Em 2026-12-21, 1717 sedes estavam autorizadas e em funcionamento: 165 bancos, 734 cooperativas de crédito, 191 instituições de pagamento e 147 fintechs de crédito (SCD e SEP). No IF.data, 1406 instituições e conglomerados entregaram o resumo de 2T 2026 (52 constavam da lista sem balanço entregue); nos quatro trimestres fechados, 74 códigos apareceram pela primeira vez na lista (57 instituições novas, 9 já existentes que passaram a reportar ou mudaram de código) e 49 deixaram a lista (37 fora do cadastro do BCB hoje, 9 ainda autorizadas). 31 instituições estão sob regime de resolução, 25 decretados nos últimos 12 meses.",
+ "sintese": "Em 2026-12-22, 1716 sedes estavam autorizadas e em funcionamento: 165 bancos, 734 cooperativas de crédito, 191 instituições de pagamento e 147 fintechs de crédito (SCD e SEP). No IF.data, 1406 instituições e conglomerados entregaram o resumo de 2T 2026 (52 constavam da lista sem balanço entregue); nos quatro trimestres fechados, 74 códigos apareceram pela primeira vez na lista (57 instituições novas, 9 já existentes que passaram a reportar ou mudaram de código) e 49 deixaram a lista (37 fora do cadastro do BCB hoje, 9 ainda autorizadas). 31 instituições estão sob regime de resolução, 25 decretados nos últimos 12 meses.",
  "cadastro": {
   "disponivel": true,
-  "data": "2026-12-21",
-  "total": 1717,
+  "data": "2026-12-22",
+  "total": 1716,
   "grupos": [
    {
     "grupo": "Bancos",
@@ -68,7 +68,7 @@
       "n": 1
      }
     ],
-    "share": 9.61
+    "share": 9.62
    },
    {
     "grupo": "Cooperativas de crédito",
@@ -92,7 +92,7 @@
       "n": 3
      }
     ],
-    "share": 42.75
+    "share": 42.77
    },
    {
     "grupo": "Instituições de pagamento",
@@ -104,7 +104,7 @@
       "n": 191
      }
     ],
-    "share": 11.12
+    "share": 11.13
    },
    {
     "grupo": "Fintechs de crédito",
@@ -120,7 +120,7 @@
       "n": 10
      }
     ],
-    "share": 8.56
+    "share": 8.57
    },
    {
     "grupo": "Financeiras e crédito especializado",
@@ -168,7 +168,7 @@
       "n": 47
      }
     ],
-    "share": 11.94
+    "share": 11.95
    },
    {
     "grupo": "Fomento e desenvolvimento",
@@ -188,26 +188,26 @@
       "n": 1
      }
     ],
-    "share": 1.16
+    "share": 1.17
    },
    {
     "grupo": "Consórcios",
     "cor": "#9a3412",
-    "n": 130,
+    "n": 129,
     "segmentos": [
      {
       "segmento": "Administradora de consórcio",
-      "n": 130
+      "n": 129
      }
     ],
-    "share": 7.57
+    "share": 7.52
    }
   ],
   "ufs": [
    {
     "uf": "SP",
     "regiao": "Sudeste",
-    "n": 741,
+    "n": 740,
     "bancos": 116,
     "cooperativas": 150,
     "ips": 135,
@@ -451,17 +451,17 @@
   "regioes": [
    {
     "regiao": "Sudeste",
-    "n": 1071,
+    "n": 1070,
     "cooperativas": 357,
     "bancos": 138,
-    "share": 62.38
+    "share": 62.35
    },
    {
     "regiao": "Sul",
     "n": 416,
     "cooperativas": 238,
     "bancos": 17,
-    "share": 24.23
+    "share": 24.24
    },
    {
     "regiao": "Centro-Oeste",
@@ -726,6 +726,14 @@
     }
    ],
    "saidas": [
+    {
+     "cnpj8": "05349595",
+     "nome": "CNP CONSÓRCIO S.A. ADMINISTRADORA DE CONSÓRCIOS",
+     "grupo": "Consórcios",
+     "segmento": "Administradora de consórcio",
+     "uf": "SP",
+     "data": "2026-12-21"
+    },
     {
      "cnpj8": "16814330",
      "nome": "BK INSTITUIÇÃO DE PAGAMENTO S.A.",
@@ -1046,17 +1054,6 @@
     }
    ],
    "contagem": [
-    {
-     "data": "2026-10-20",
-     "Bancos": 165,
-     "Consórcios": 130,
-     "Cooperativas de crédito": 750,
-     "Financeiras e crédito especializado": 125,
-     "Fintechs de crédito": 150,
-     "Fomento e desenvolvimento": 20,
-     "Instituições de pagamento": 195,
-     "Mercado de capitais e câmbio": 204
-    },
     {
      "data": "2026-10-21",
      "Bancos": 165,
@@ -1705,6 +1702,17 @@
      "Fomento e desenvolvimento": 20,
      "Instituições de pagamento": 191,
      "Mercado de capitais e câmbio": 205
+    },
+    {
+     "data": "2026-12-22",
+     "Bancos": 165,
+     "Consórcios": 129,
+     "Cooperativas de crédito": 734,
+     "Financeiras e crédito especializado": 125,
+     "Fintechs de crédito": 147,
+     "Fomento e desenvolvimento": 20,
+     "Instituições de pagamento": 191,
+     "Mercado de capitais e câmbio": 205
     }
    ]
   },
@@ -1749,12 +1757,12 @@
     "ausencias": null,
     "por_tcb": {
      "B3S": 1091,
+     "N2": 170,
      "B1": 105,
      "B2": 35,
      "N1": 109,
-     "N2": 170,
-     "B4": 4,
-     "B3C": 37
+     "B3C": 37,
+     "B4": 4
     },
     "provisorio": false
    },
@@ -1769,12 +1777,12 @@
     "ausencias": 1,
     "por_tcb": {
      "B3S": 1070,
+     "N2": 170,
      "B1": 105,
      "B2": 35,
      "N1": 106,
-     "N2": 170,
-     "B4": 4,
-     "B3C": 37
+     "B3C": 37,
+     "B4": 4
     },
     "provisorio": false
    },
@@ -1789,12 +1797,12 @@
     "ausencias": 1,
     "por_tcb": {
      "B3S": 1064,
+     "N2": 160,
      "B1": 105,
      "B2": 34,
      "N1": 106,
-     "N2": 160,
-     "B4": 4,
-     "B3C": 37
+     "B3C": 37,
+     "B4": 4
     },
     "provisorio": false
    },
@@ -1809,12 +1817,12 @@
     "ausencias": 0,
     "por_tcb": {
      "B3S": 1057,
-     "N1": 106,
-     "B1": 104,
      "N2": 159,
-     "B4": 4,
+     "B1": 104,
+     "B2": 33,
+     "N1": 106,
      "B3C": 37,
-     "B2": 33
+     "B4": 4
     },
     "provisorio": false
    },
@@ -1829,12 +1837,12 @@
     "ausencias": 0,
     "por_tcb": {
      "B3S": 1050,
-     "N1": 105,
-     "B1": 104,
      "N2": 156,
-     "B4": 4,
+     "B1": 104,
+     "B2": 33,
+     "N1": 105,
      "B3C": 37,
-     "B2": 33
+     "B4": 4
     },
     "provisorio": false
    },
@@ -1849,12 +1857,12 @@
     "ausencias": 0,
     "por_tcb": {
      "B3S": 1043,
-     "N1": 104,
-     "B1": 104,
      "N2": 152,
-     "B4": 4,
+     "B1": 104,
+     "B2": 34,
+     "N1": 104,
      "B3C": 37,
-     "B2": 34
+     "B4": 4
     },
     "provisorio": false
    },
@@ -1869,12 +1877,12 @@
     "ausencias": 0,
     "por_tcb": {
      "B3S": 1034,
-     "N1": 103,
-     "B1": 105,
      "N2": 150,
-     "B4": 4,
+     "B1": 105,
+     "B2": 33,
+     "N1": 103,
      "B3C": 37,
-     "B2": 33
+     "B4": 4
     },
     "provisorio": false
    },
@@ -1889,12 +1897,12 @@
     "ausencias": 0,
     "por_tcb": {
      "B3S": 1014,
-     "N1": 103,
-     "B1": 105,
      "N2": 149,
-     "B4": 4,
+     "B1": 105,
+     "B2": 33,
+     "N1": 103,
      "B3C": 37,
-     "B2": 33
+     "B4": 4
     },
     "provisorio": false
    },
@@ -1909,12 +1917,12 @@
     "ausencias": 0,
     "por_tcb": {
      "B3S": 1000,
-     "N1": 102,
-     "B1": 104,
      "N2": 151,
-     "B4": 4,
+     "B1": 104,
+     "B2": 34,
+     "N1": 102,
      "B3C": 37,
-     "B2": 34
+     "B4": 4
     },
     "provisorio": false
    },
@@ -1929,12 +1937,12 @@
     "ausencias": 0,
     "por_tcb": {
      "B3S": 984,
-     "N1": 101,
-     "B1": 104,
      "N2": 148,
-     "B4": 4,
+     "B1": 104,
+     "B2": 34,
+     "N1": 101,
      "B3C": 36,
-     "B2": 34
+     "B4": 4
     },
     "provisorio": false
    },
@@ -1949,12 +1957,12 @@
     "ausencias": 0,
     "por_tcb": {
      "B3S": 971,
-     "N1": 102,
-     "B1": 104,
      "N2": 144,
-     "B4": 4,
+     "B1": 104,
+     "B2": 34,
+     "N1": 102,
      "B3C": 36,
-     "B2": 34
+     "B4": 4
     },
     "provisorio": false
    },
@@ -1969,13 +1977,13 @@
     "ausencias": 1,
     "por_tcb": {
      "B3S": 967,
-     "N1": 103,
-     "B1": 104,
      "N2": 144,
-     "B4": 4,
-     "B3C": 37,
+     "B1": 104,
      "B2": 34,
-     "N4": 6
+     "N1": 103,
+     "B3C": 37,
+     "N4": 6,
+     "B4": 4
     },
     "provisorio": false
    },
@@ -1990,13 +1998,13 @@
     "ausencias": 0,
     "por_tcb": {
      "B3S": 964,
-     "N1": 103,
-     "B1": 104,
      "N2": 143,
-     "B4": 4,
-     "B3C": 37,
+     "B1": 104,
      "B2": 35,
-     "N4": 6
+     "N1": 103,
+     "B3C": 37,
+     "N4": 6,
+     "B4": 4
     },
     "provisorio": false
    },
@@ -2011,13 +2019,13 @@
     "ausencias": 1,
     "por_tcb": {
      "B3S": 952,
-     "N1": 102,
-     "B1": 102,
      "N2": 143,
-     "B4": 4,
-     "B3C": 37,
+     "B1": 102,
      "B2": 35,
-     "N4": 7
+     "N1": 102,
+     "N4": 7,
+     "B3C": 37,
+     "B4": 4
     },
     "provisorio": false
    },
@@ -2032,13 +2040,13 @@
     "ausencias": 0,
     "por_tcb": {
      "B3S": 933,
-     "N1": 101,
-     "B1": 102,
      "N2": 143,
-     "B4": 4,
-     "B3C": 37,
+     "B1": 102,
      "B2": 35,
-     "N4": 8
+     "N1": 101,
+     "N4": 8,
+     "B3C": 37,
+     "B4": 4
     },
     "provisorio": false
    },
@@ -2053,13 +2061,13 @@
     "ausencias": 1,
     "por_tcb": {
      "B3S": 921,
-     "N1": 102,
-     "B1": 102,
      "N2": 141,
-     "B4": 4,
-     "B3C": 37,
+     "B1": 102,
      "B2": 35,
-     "N4": 10
+     "N1": 102,
+     "N4": 10,
+     "B3C": 37,
+     "B4": 4
     },
     "provisorio": false
    },
@@ -2074,13 +2082,13 @@
     "ausencias": 0,
     "por_tcb": {
      "B3S": 908,
-     "N1": 104,
-     "B1": 104,
      "N2": 137,
-     "B4": 4,
-     "B3C": 36,
+     "B1": 104,
      "B2": 35,
-     "N4": 11
+     "N1": 104,
+     "N4": 11,
+     "B3C": 36,
+     "B4": 4
     },
     "provisorio": false
    },
@@ -2095,13 +2103,13 @@
     "ausencias": 0,
     "por_tcb": {
      "B3S": 893,
-     "N1": 106,
-     "B1": 104,
      "N2": 135,
-     "B4": 4,
-     "B3C": 36,
+     "B1": 104,
      "B2": 36,
-     "N4": 13
+     "N1": 106,
+     "N4": 13,
+     "B3C": 36,
+     "B4": 4
     },
     "provisorio": false
    },
@@ -2116,14 +2124,14 @@
     "ausencias": 3,
     "por_tcb": {
      "B3S": 883,
-     "?": 1,
-     "N1": 107,
-     "B1": 104,
      "N2": 130,
-     "B4": 4,
-     "B3C": 36,
+     "B1": 104,
      "B2": 36,
-     "N4": 18
+     "N1": 107,
+     "N4": 18,
+     "B3C": 36,
+     "B4": 4,
+     "?": 1
     },
     "provisorio": false
    },
@@ -2138,14 +2146,14 @@
     "ausencias": 1,
     "por_tcb": {
      "B3S": 872,
-     "?": 1,
-     "N1": 108,
-     "B1": 103,
      "N2": 127,
-     "B4": 4,
-     "B3C": 36,
+     "B1": 103,
      "B2": 35,
-     "N4": 18
+     "N1": 108,
+     "N4": 18,
+     "B3C": 36,
+     "B4": 4,
+     "?": 1
     },
     "provisorio": false
    },
@@ -2160,14 +2168,14 @@
     "ausencias": 0,
     "por_tcb": {
      "B3S": 862,
-     "?": 1,
-     "N1": 109,
-     "B1": 104,
      "N2": 128,
-     "B4": 4,
-     "B3C": 36,
+     "B1": 104,
      "B2": 35,
-     "N4": 20
+     "N1": 109,
+     "N4": 20,
+     "B3C": 36,
+     "B4": 4,
+     "?": 1
     },
     "provisorio": false
    },
@@ -2182,14 +2190,14 @@
     "ausencias": 0,
     "por_tcb": {
      "B3S": 857,
-     "?": 1,
-     "N1": 113,
-     "B1": 104,
      "N2": 127,
-     "B4": 4,
-     "B3C": 36,
+     "B1": 104,
      "B2": 35,
-     "N4": 22
+     "N1": 113,
+     "N4": 22,
+     "B3C": 36,
+     "B4": 4,
+     "?": 1
     },
     "provisorio": false
    },
@@ -2204,14 +2212,14 @@
     "ausencias": 1,
     "por_tcb": {
      "B3S": 851,
-     "?": 1,
-     "N1": 123,
-     "B1": 102,
      "N2": 129,
-     "B4": 4,
+     "B1": 102,
+     "B2": 36,
+     "N1": 123,
      "N4": 24,
      "B3C": 36,
-     "B2": 36
+     "B4": 4,
+     "?": 1
     },
     "provisorio": false
    },
@@ -2226,14 +2234,14 @@
     "ausencias": 0,
     "por_tcb": {
      "B3S": 841,
-     "?": 1,
-     "N1": 131,
-     "B1": 102,
      "N2": 128,
-     "B4": 4,
+     "B1": 102,
+     "B2": 35,
+     "N1": 131,
      "N4": 26,
      "B3C": 36,
-     "B2": 35
+     "B4": 4,
+     "?": 1
     },
     "provisorio": false
    },
@@ -2248,14 +2256,14 @@
     "ausencias": 0,
     "por_tcb": {
      "B3S": 834,
-     "?": 1,
-     "N1": 134,
-     "B1": 102,
      "N2": 126,
-     "B4": 4,
+     "B1": 102,
+     "B2": 36,
+     "N1": 134,
      "N4": 28,
      "B3C": 36,
-     "B2": 36
+     "B4": 4,
+     "?": 1
     },
     "provisorio": false
    },
@@ -2270,14 +2278,14 @@
     "ausencias": 0,
     "por_tcb": {
      "B3S": 828,
-     "?": 1,
-     "N1": 141,
-     "B1": 100,
      "N2": 127,
-     "B4": 4,
+     "B1": 100,
+     "B2": 36,
+     "N1": 141,
      "N4": 31,
      "B3C": 36,
-     "B2": 36
+     "B4": 4,
+     "?": 1
     },
     "provisorio": false
    },
@@ -2292,14 +2300,14 @@
     "ausencias": 0,
     "por_tcb": {
      "B3S": 821,
-     "?": 1,
-     "N1": 145,
-     "B1": 102,
      "N2": 126,
-     "B4": 4,
+     "B1": 102,
+     "B2": 36,
+     "N1": 145,
      "N4": 33,
      "B3C": 35,
-     "B2": 36
+     "B4": 4,
+     "?": 1
     },
     "provisorio": false
    },
@@ -2314,14 +2322,14 @@
     "ausencias": 1,
     "por_tcb": {
      "B3S": 817,
-     "?": 1,
-     "N1": 158,
      "B1": 101,
+     "B2": 36,
      "N2": 130,
-     "B4": 4,
+     "N1": 158,
      "N4": 37,
      "B3C": 35,
-     "B2": 36
+     "B4": 4,
+     "?": 1
     },
     "provisorio": false
    },
@@ -2336,14 +2344,14 @@
     "ausencias": 1,
     "por_tcb": {
      "B3S": 815,
-     "?": 1,
-     "N1": 163,
      "B1": 103,
+     "B2": 36,
      "N2": 128,
-     "B4": 4,
+     "N1": 163,
      "N4": 44,
      "B3C": 35,
-     "B2": 36
+     "B4": 4,
+     "?": 1
     },
     "provisorio": false
    },
@@ -2358,14 +2366,14 @@
     "ausencias": 0,
     "por_tcb": {
      "B3S": 812,
-     "?": 1,
-     "N1": 165,
      "B1": 102,
+     "B2": 35,
      "N2": 127,
-     "B4": 4,
+     "N1": 165,
      "N4": 47,
      "B3C": 35,
-     "B2": 35
+     "B4": 4,
+     "?": 1
     },
     "provisorio": false
    },
@@ -2380,14 +2388,14 @@
     "ausencias": 0,
     "por_tcb": {
      "B3S": 803,
-     "?": 1,
-     "N1": 170,
      "B1": 101,
+     "B2": 34,
      "N2": 128,
-     "B4": 4,
+     "N1": 170,
      "N4": 55,
      "B3C": 35,
-     "B2": 34
+     "B4": 4,
+     "?": 1
     },
     "provisorio": false
    },
@@ -2402,14 +2410,14 @@
     "ausencias": 0,
     "por_tcb": {
      "B3S": 796,
-     "?": 1,
-     "N1": 184,
      "B1": 102,
+     "B2": 34,
      "N2": 127,
-     "B4": 4,
+     "N1": 184,
      "N4": 72,
      "B3C": 33,
-     "B2": 34
+     "B4": 4,
+     "?": 1
     },
     "provisorio": false
    },
@@ -2424,14 +2432,14 @@
     "ausencias": 0,
     "por_tcb": {
      "B3S": 788,
-     "?": 1,
      "B1": 101,
-     "N2": 128,
+     "B2": 34,
      "N1": 190,
-     "B4": 4,
+     "N2": 128,
      "N4": 83,
      "B3C": 32,
-     "B2": 34
+     "B4": 4,
+     "?": 1
     },
     "provisorio": false
    },
@@ -2446,14 +2454,14 @@
     "ausencias": 1,
     "por_tcb": {
      "B3S": 784,
-     "?": 1,
      "B1": 101,
-     "N2": 129,
+     "B2": 34,
      "N1": 195,
-     "B4": 4,
+     "N2": 129,
      "N4": 87,
      "B3C": 32,
-     "B2": 34
+     "B4": 4,
+     "?": 1
     },
     "provisorio": false
    },
@@ -2468,14 +2476,14 @@
     "ausencias": 3,
     "por_tcb": {
      "B3S": 777,
-     "?": 1,
      "B1": 100,
-     "N2": 133,
+     "B2": 34,
      "N1": 202,
-     "B4": 4,
+     "N2": 133,
      "N4": 96,
      "B3C": 32,
-     "B2": 34
+     "B4": 4,
+     "?": 1
     },
     "provisorio": false
    },
@@ -2490,14 +2498,14 @@
     "ausencias": 2,
     "por_tcb": {
      "B3S": 768,
-     "?": 1,
      "B1": 98,
-     "N2": 131,
+     "B2": 33,
      "N1": 212,
-     "B4": 4,
+     "N2": 131,
      "N4": 103,
      "B3C": 32,
-     "B2": 33
+     "B4": 4,
+     "?": 1
     },
     "provisorio": false
    },
@@ -2512,14 +2520,14 @@
     "ausencias": 0,
     "por_tcb": {
      "B3S": 767,
-     "?": 1,
      "B1": 99,
-     "N2": 131,
+     "B2": 33,
      "N1": 214,
-     "B4": 4,
+     "N2": 131,
      "N4": 114,
      "B3C": 32,
-     "B2": 33
+     "B4": 4,
+     "?": 1
     },
     "provisorio": false
    },
@@ -2534,14 +2542,14 @@
     "ausencias": 2,
     "por_tcb": {
      "B3S": 760,
-     "?": 1,
      "B1": 96,
-     "N2": 128,
+     "B2": 33,
      "N1": 218,
-     "B4": 4,
+     "N2": 128,
      "N4": 125,
      "B3C": 31,
-     "B2": 33
+     "B4": 4,
+     "?": 1
     },
     "provisorio": false
    },
@@ -2556,14 +2564,14 @@
     "ausencias": 1,
     "por_tcb": {
      "B3S": 757,
-     "?": 1,
-     "N4": 139,
      "B1": 96,
-     "N2": 130,
+     "B2": 32,
      "N1": 223,
-     "B4": 4,
+     "N2": 130,
+     "N4": 139,
      "B3C": 30,
-     "B2": 32
+     "B4": 4,
+     "?": 1
     },
     "provisorio": false
    },
@@ -2579,12 +2587,12 @@
     "por_tcb": {
      "B3S": 753,
      "B1": 97,
-     "N2": 133,
+     "B2": 33,
      "N1": 224,
-     "B4": 4,
+     "N2": 133,
      "N4": 144,
      "B3C": 27,
-     "B2": 33
+     "B4": 4
     },
     "provisorio": false
    },
@@ -2600,12 +2608,12 @@
     "por_tcb": {
      "B3S": 752,
      "B1": 96,
-     "N2": 128,
+     "B2": 33,
      "N1": 222,
-     "B4": 4,
+     "N2": 128,
      "N4": 152,
      "B3C": 29,
-     "B2": 33
+     "B4": 4
     },
     "provisorio": false
    },
@@ -2621,12 +2629,12 @@
     "por_tcb": {
      "B3S": 748,
      "B1": 96,
-     "N2": 128,
+     "B2": 32,
      "N1": 224,
-     "B4": 4,
+     "N2": 128,
      "N4": 157,
      "B3C": 29,
-     "B2": 32
+     "B4": 4
     },
     "provisorio": false
    },
@@ -2642,12 +2650,12 @@
     "por_tcb": {
      "B3S": 747,
      "B1": 95,
-     "N2": 127,
-     "N1": 227,
-     "B4": 4,
-     "N4": 161,
      "B2": 34,
-     "B3C": 29
+     "N1": 227,
+     "N2": 127,
+     "N4": 161,
+     "B3C": 29,
+     "B4": 4
     },
     "provisorio": false
    },
@@ -2662,13 +2670,13 @@
     "ausencias": 1,
     "por_tcb": {
      "B3S": 734,
-     "N4": 181,
      "B1": 92,
-     "N2": 124,
-     "N1": 232,
-     "B4": 4,
+     "N4": 181,
      "B2": 34,
-     "B3C": 29
+     "N1": 232,
+     "N2": 124,
+     "B3C": 29,
+     "B4": 4
     },
     "provisorio": false
    },
@@ -2683,13 +2691,13 @@
     "ausencias": 2,
     "por_tcb": {
      "B3S": 719,
-     "N4": 182,
      "B1": 93,
-     "N2": 125,
-     "N1": 236,
-     "B4": 4,
+     "N4": 182,
      "B2": 34,
-     "B3C": 29
+     "N1": 236,
+     "N2": 125,
+     "B3C": 29,
+     "B4": 4
     },
     "provisorio": false
    },
@@ -2704,13 +2712,13 @@
     "ausencias": 0,
     "por_tcb": {
      "B3S": 710,
-     "N4": 183,
      "B1": 93,
-     "N2": 120,
-     "N1": 233,
-     "B4": 4,
+     "N4": 183,
      "B2": 34,
-     "B3C": 29
+     "N1": 233,
+     "N2": 120,
+     "B3C": 29,
+     "B4": 4
     },
     "provisorio": false
    },
@@ -2726,12 +2734,12 @@
     "por_tcb": {
      "B3S": 718,
      "B1": 94,
-     "N2": 121,
-     "N1": 241,
      "N4": 202,
-     "B4": 4,
      "B2": 34,
-     "B3C": 29
+     "N1": 241,
+     "N2": 121,
+     "B3C": 29,
+     "B4": 4
     },
     "provisorio": true
    }
@@ -2788,13 +2796,13 @@
   ],
   "var_4t_por_tcb": {
    "B3S": -37,
-   "N4": 22,
    "B1": -2,
-   "N2": -7,
-   "N1": 6,
-   "B4": 0,
+   "N4": 22,
    "B2": 0,
-   "B3C": 0
+   "N1": 6,
+   "N2": -7,
+   "B3C": 0,
+   "B4": 0
   },
   "entradas": [
    {
@@ -4286,11 +4294,11 @@
     "leitura": "instituição nova: início de atividade em 08/2025"
    },
    {
-    "cod": "C0052657",
-    "nome": "PLENO",
-    "tcb": "B1",
-    "tcb_nome": "Banco comercial ou múltiplo com carteira comercial",
-    "uf": "SP",
+    "cod": "C0085520",
+    "nome": "OXY CH - PRUDENCIAL",
+    "tcb": "N1",
+    "tcb_nome": "Não bancário de crédito (SCFI, SCD, SAM, SCM...)",
+    "uf": "RS",
     "sr": "S4",
     "anomes": "202509",
     "ativo": null,
@@ -4302,11 +4310,11 @@
     "leitura": "início de atividade não informado no cadastro"
    },
    {
-    "cod": "C0085520",
-    "nome": "OXY CH - PRUDENCIAL",
-    "tcb": "N1",
-    "tcb_nome": "Não bancário de crédito (SCFI, SCD, SAM, SCM...)",
-    "uf": "RS",
+    "cod": "C0052657",
+    "nome": "PLENO",
+    "tcb": "B1",
+    "tcb_nome": "Banco comercial ou múltiplo com carteira comercial",
+    "uf": "SP",
     "sr": "S4",
     "anomes": "202509",
     "ativo": null,
@@ -6674,28 +6682,6 @@
   ],
   "retornos": [
    {
-    "cod": "17887874",
-    "nome": "ENTREPAY INSTITUICAO DE PAGAMENTO S.A",
-    "tcb": "N4",
-    "tcb_nome": "Instituição de pagamento",
-    "uf": "SP",
-    "sr": "S4",
-    "anomes": "202609",
-    "ausente_desde": "202603",
-    "ativo": null
-   },
-   {
-    "cod": "33171211",
-    "nome": "ACQIO ADQUIRENCIA INSTITUICAO DE PAGAMENTO S.A.",
-    "tcb": "N4",
-    "tcb_nome": "Instituição de pagamento",
-    "uf": "SP",
-    "sr": "S4",
-    "anomes": "202609",
-    "ausente_desde": "202603",
-    "ativo": null
-   },
-   {
     "cod": "02732968",
     "nome": "FORTBRASIL ADMINISTRADORA DE CARTOES DE CREDITO S/A",
     "tcb": "N4",
@@ -6707,6 +6693,17 @@
     "ativo": null
    },
    {
+    "cod": "17887874",
+    "nome": "ENTREPAY INSTITUICAO DE PAGAMENTO S.A",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "SP",
+    "sr": "S4",
+    "anomes": "202609",
+    "ausente_desde": "202603",
+    "ativo": null
+   },
+   {
     "cod": "32778350",
     "nome": "AME DIGITAL BRASIL INSTITUICAO DE PAGAMENTO LTDA",
     "tcb": "N4",
@@ -6715,6 +6712,17 @@
     "sr": "S5",
     "anomes": "202609",
     "ausente_desde": "202512",
+    "ativo": null
+   },
+   {
+    "cod": "33171211",
+    "nome": "ACQIO ADQUIRENCIA INSTITUICAO DE PAGAMENTO S.A.",
+    "tcb": "N4",
+    "tcb_nome": "Instituição de pagamento",
+    "uf": "SP",
+    "sr": "S4",
+    "anomes": "202609",
+    "ausente_desde": "202603",
     "ativo": null
    },
    {
@@ -6872,17 +6880,6 @@
     "ativo": 8085979.9
    },
    {
-    "cod": "21110927",
-    "nome": "COOPERATIVA DE CRÉDITO CLÁSSICA DOS FUNCIONÁRIOS E PRESTADORES DE SERVIÇOS DAS EMPRESAS LIGADAS AO GRUPO EUCATUR LTDA. - SICOOB EUCRED",
-    "tcb": "B3S",
-    "tcb_nome": "Cooperativa singular",
-    "uf": "RO",
-    "sr": null,
-    "anomes": "202503",
-    "ausente_desde": "202406",
-    "ativo": null
-   },
-   {
     "cod": "05428587",
     "nome": "COOPERATIVA DE CREDITO E ECONOMIA COM INTERAÇÃO SOLIDARIA - CRESOL OLIVEIRA DOS BREJINHOS",
     "tcb": "B3S",
@@ -6891,6 +6888,17 @@
     "sr": null,
     "anomes": "202503",
     "ausente_desde": "202309",
+    "ativo": null
+   },
+   {
+    "cod": "21110927",
+    "nome": "COOPERATIVA DE CRÉDITO CLÁSSICA DOS FUNCIONÁRIOS E PRESTADORES DE SERVIÇOS DAS EMPRESAS LIGADAS AO GRUPO EUCATUR LTDA. - SICOOB EUCRED",
+    "tcb": "B3S",
+    "tcb_nome": "Cooperativa singular",
+    "uf": "RO",
+    "sr": null,
+    "anomes": "202503",
+    "ausente_desde": "202406",
     "ativo": null
    },
    {
@@ -9051,7 +9059,7 @@
     "uf": "RS"
    }
   ],
-  "gerado_em": "2026-12-21T20:10:18+00:00"
+  "gerado_em": "2026-12-22T17:03:27+00:00"
  },
  "catalogo": [
   {

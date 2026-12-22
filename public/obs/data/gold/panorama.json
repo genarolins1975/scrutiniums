@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-21T20:10:49+00:00",
+ "gerado_em": "2026-12-22T17:03:53+00:00",
  "fonte": "BCB SCR.data v2 (dados abertos) — agregados públicos protegidos pelo BCB",
  "data_base": "2026-10",
  "data_base_anterior": "2026-09",
@@ -367,12 +367,12 @@
   },
   {
    "p": "2026-08",
-   "saldo": 7721140369219,
+   "saldo": 7721379546028,
    "inad": 5.01,
    "atraso15_90": 0.99,
    "ap": 8.58,
-   "pf": 4778947412184,
-   "pj": 2942192957035
+   "pf": 4778937255844,
+   "pj": 2942442290184
   },
   {
    "p": "2026-09",
@@ -3572,7 +3572,13 @@
    }
   }
  ],
- "alertas_suprimidos": [],
+ "alertas_suprimidos": [
+  {
+   "grupo": "Arrendamento · PJ",
+   "motivo": "carteira de R$ 1.7 bi abaixo do mínimo de R$ 20 bi: taxa volátil demais para manchete",
+   "delta_pp": 0.71
+  }
+ ],
  "melhoras": [
   {
    "uf": "PB",

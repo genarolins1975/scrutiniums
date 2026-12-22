@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-21T20:10:18+00:00",
+ "gerado_em": "2026-12-22T17:03:27+00:00",
  "titulo": "Quem banca a folha dos servidores",
  "leiloes": [
   {
@@ -1171,15 +1171,6 @@
     "url": "https://pncp.gov.br/compras/18675975000185/2026/166"
    },
    {
-    "ente": "MUNICIPIO DE PATO BRANCO",
-    "municipio": "Pato Branco",
-    "uf": "PR",
-    "modalidade": "Dispensa",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-17",
-    "url": "https://pncp.gov.br/compras/76995448000154/2026/208"
-   },
-   {
     "ente": "MUNICIPIO DE VALENTE",
     "municipio": "Valente",
     "uf": "BA",
@@ -1216,6 +1207,15 @@
     "url": "https://pncp.gov.br/compras/13782461000105/2026/53"
    },
    {
+    "ente": "MUNICIPIO DE PATO BRANCO",
+    "municipio": "Pato Branco",
+    "uf": "PR",
+    "modalidade": "Dispensa",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-17",
+    "url": "https://pncp.gov.br/compras/76995448000154/2026/208"
+   },
+   {
     "ente": "MUNICIPIO DE PINHAL DA SERRA",
     "municipio": "Pinhal da Serra",
     "uf": "RS",
@@ -1223,15 +1223,6 @@
     "situacao": "Divulgada no PNCP",
     "publicacao": "2026-12-16",
     "url": "https://pncp.gov.br/compras/04213870000108/2026/46"
-   },
-   {
-    "ente": "SERVICO AUTONOMO DE AGUA E ESGOTO",
-    "municipio": "Cruzeiro",
-    "uf": "SP",
-    "modalidade": "Pregão - Eletrônico",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-16",
-    "url": "https://pncp.gov.br/compras/48971139000109/2026/140"
    },
    {
     "ente": "MUNICIPIO DE CAPITAO LEONIDAS MARQUES",
@@ -1243,22 +1234,31 @@
     "url": "https://pncp.gov.br/compras/76208834000159/2026/487"
    },
    {
-    "ente": "DEFENSORIA PUBLICA DO ESTADO DE MATO GROSSO",
-    "municipio": "Cuiabá",
-    "uf": "MT",
+    "ente": "SERVICO AUTONOMO DE AGUA E ESGOTO",
+    "municipio": "Cruzeiro",
+    "uf": "SP",
     "modalidade": "Pregão - Eletrônico",
     "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-15",
-    "url": "https://pncp.gov.br/compras/02528193000183/2026/126"
+    "publicacao": "2026-12-16",
+    "url": "https://pncp.gov.br/compras/48971139000109/2026/140"
    },
    {
-    "ente": "MUNICIPIO DE ESPERANCA DO SUL",
-    "municipio": "Esperança do Sul",
+    "ente": "MUNICIPIO DE BARRA DO GUARITA",
+    "municipio": "Barra do Guarita",
     "uf": "RS",
     "modalidade": "Pregão - Eletrônico",
     "situacao": "Divulgada no PNCP",
     "publicacao": "2026-12-15",
-    "url": "https://pncp.gov.br/compras/01613464000136/2026/162"
+    "url": "https://pncp.gov.br/compras/94726312000120/2026/152"
+   },
+   {
+    "ente": "MUNICIPIO DE JEQUIA DA PRAIA",
+    "municipio": "Jequiá da Praia",
+    "uf": "AL",
+    "modalidade": "Pregão - Eletrônico",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-15",
+    "url": "https://pncp.gov.br/compras/02917132000108/2026/50"
    }
   ],
   "criterio_if": "Heurística declarada sobre a razão social do fornecedor (denominações do sistema financeiro + marcas bancárias); contratos de software/assessoria de folha ficam fora pelo objeto. Contagem por CNPJ-raiz do fornecedor, como registrado pelo próprio ente no PNCP.",

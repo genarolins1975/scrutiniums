@@ -14,38 +14,38 @@
   "licenca": "dados abertos do Tesouro Nacional",
   "nivel": "A — registro administrativo da STN, atualizado continuamente"
  },
- "gerado_em": "2026-12-21T20:11:05+00:00",
+ "gerado_em": "2026-12-22T17:04:07+00:00",
  "coleta": {
-  "linhas": 26890,
+  "linhas": 26898,
   "paginas": 6,
   "mb": 13.9,
-  "data_status_max": "2026-12-20",
-  "coletado_em": "2026-12-21T19:56:06+00:00"
+  "data_status_max": "2026-12-21",
+  "coletado_em": "2026-12-22T16:54:11+00:00"
  },
  "kpis": {
   "mes": "2026-11",
-  "deferidos_12m_n": 1223,
-  "deferidos_12m_valor": 69568359261.71,
+  "deferidos_12m_n": 1222,
+  "deferidos_12m_valor": 69566459261.71,
   "pgfn_12m_n": 249,
   "pgfn_12m_valor": 55470767280.78,
-  "var_12m_valor_pct": 36.12,
-  "var_12m_n_pct": 47.71,
-  "municipios_12m_valor": 31048920186.74,
+  "var_12m_valor_pct": 36.11,
+  "var_12m_n_pct": 47.58,
+  "municipios_12m_valor": 31047020186.74,
   "estados_12m_valor": 38519439074.97,
-  "municipios_12m_n": 1166,
+  "municipios_12m_n": 1165,
   "estados_12m_n": 57,
   "garantia_uniao_12m_n": 249,
   "garantia_uniao_12m_valor": 55470767280.78,
   "externas_12m_n": 47,
   "moeda_estrangeira_12m_n": 46,
   "taxa_deferimento_12m_pct": 94.66,
-  "concluidos_12m_n": 1292,
-  "em_tramitacao_n": 292,
-  "em_tramitacao_valor": 27769263982.56,
+  "concluidos_12m_n": 1291,
+  "em_tramitacao_n": 289,
+  "em_tramitacao_valor": 28229277745.21,
   "em_tramitacao_desde": "2023-12",
   "renegociacao_uniao_12m_n": 0,
   "renegociacao_uniao_12m_valor": 0,
-  "entes_12m": 862
+  "entes_12m": 861
  },
  "serie_anual": [
   {
@@ -284,13 +284,13 @@
   },
   {
    "ano": "2026",
-   "deferidos_n": 1192,
-   "deferidos_valor": 63517612090.82,
-   "municipios_valor": 30327519015.85,
+   "deferidos_n": 1203,
+   "deferidos_valor": 63887410299.82,
+   "municipios_valor": 30697317224.85,
    "estados_valor": 33190093074.97,
-   "garantia_uniao_valor": 49606433280.78,
+   "garantia_uniao_valor": 49652048880.78,
    "externas_n": 46,
-   "pgfn_valor": 49606433280.78,
+   "pgfn_valor": 49652048880.78,
    "renegociacao_uniao_valor": 0,
    "arquivados_n": 69,
    "parcial": true
@@ -502,9 +502,9 @@
   },
   {
    "mes": "2026-05",
-   "n": 177,
-   "valor": 11084538744.68,
-   "municipios_valor": 3866166999.94,
+   "n": 176,
+   "valor": 11082638744.68,
+   "municipios_valor": 3864266999.94,
    "parcial": false
   },
   {
@@ -551,21 +551,21 @@
   },
   {
    "mes": "2026-12",
-   "n": 59,
-   "valor": 954107587.39,
-   "municipios_valor": 954107587.39,
+   "n": 71,
+   "valor": 1325805796.39,
+   "municipios_valor": 1325805796.39,
    "parcial": true
   }
  ],
  "credores_12m": [
   {
    "nome": "Banco do Brasil S/A",
-   "n": 229,
-   "valor": 37069509956.8,
+   "n": 228,
+   "valor": 37067609956.8,
    "estados_n": 17,
-   "municipios_n": 212,
-   "share_valor_pct": 53.29,
-   "share_n_pct": 18.72
+   "municipios_n": 211,
+   "share_valor_pct": 53.28,
+   "share_n_pct": 18.66
   },
   {
    "nome": "Caixa Econômica Federal",
@@ -574,7 +574,7 @@
    "estados_n": 6,
    "municipios_n": 431,
    "share_valor_pct": 25.05,
-   "share_n_pct": 35.73
+   "share_n_pct": 35.76
   },
   {
    "nome": "Banco Nacional de Desenvolvimento Econômico e Social",
@@ -583,7 +583,7 @@
    "estados_n": 8,
    "municipios_n": 6,
    "share_valor_pct": 6.5,
-   "share_n_pct": 1.14
+   "share_n_pct": 1.15
   },
   {
    "nome": "Banco Itaú Unibanco S/A",
@@ -601,7 +601,7 @@
    "estados_n": 0,
    "municipios_n": 118,
    "share_valor_pct": 2.6,
-   "share_n_pct": 9.65
+   "share_n_pct": 9.66
   },
   {
    "nome": "Banco Interamericano de Desenvolvimento",
@@ -628,7 +628,7 @@
    "estados_n": 0,
    "municipios_n": 76,
    "share_valor_pct": 0.93,
-   "share_n_pct": 6.21
+   "share_n_pct": 6.22
   },
   {
    "nome": "Banco Regional de Desenvolvimento do Extremo Sul",
@@ -637,7 +637,7 @@
    "estados_n": 0,
    "municipios_n": 107,
    "share_valor_pct": 0.86,
-   "share_n_pct": 8.75
+   "share_n_pct": 8.76
   },
   {
    "nome": "Bank of China (Brasil) Banco Múltiplo S/A",
@@ -670,12 +670,12 @@
  "credores_60m": [
   {
    "nome": "Banco do Brasil S/A",
-   "n": 1398,
-   "valor": 96886867642.86998,
+   "n": 1397,
+   "valor": 96884967642.86998,
    "estados_n": 54,
-   "municipios_n": 1344,
+   "municipios_n": 1343,
    "share_valor_pct": 42.78,
-   "share_n_pct": 24.52
+   "share_n_pct": 24.51
   },
   {
    "nome": "Caixa Econômica Federal",
@@ -780,12 +780,12 @@
  "finalidades_12m": [
   {
    "nome": "Infraestrutura",
-   "n": 901,
-   "valor": 56343486661.85,
+   "n": 900,
+   "valor": 56341586661.85,
    "estados_n": 34,
-   "municipios_n": 867,
+   "municipios_n": 866,
    "share_valor_pct": 80.99,
-   "share_n_pct": 73.67
+   "share_n_pct": 73.65
   },
   {
    "nome": "Novo PAC",
@@ -794,7 +794,7 @@
    "estados_n": 1,
    "municipios_n": 47,
    "share_valor_pct": 5.99,
-   "share_n_pct": 3.92
+   "share_n_pct": 3.93
   },
   {
    "nome": "Amortização de dívida",
@@ -890,10 +890,10 @@
  "tipos_credor_12m": [
   {
    "nome": "Instituição Financeira Nacional",
-   "n": 1174,
-   "valor": 68763359261.71002,
+   "n": 1173,
+   "valor": 68761459261.71002,
    "estados_n": 35,
-   "municipios_n": 1139,
+   "municipios_n": 1138,
    "share_valor_pct": 98.84,
    "share_n_pct": 95.99
   },
@@ -904,7 +904,7 @@
    "estados_n": 22,
    "municipios_n": 25,
    "share_valor_pct": 1.08,
-   "share_n_pct": 3.84
+   "share_n_pct": 3.85
   },
   {
    "nome": "Outras Organizações",
@@ -920,23 +920,23 @@
   {
    "id": "deferido",
    "nome": "Deferido: limites verificados, operação liberada",
-   "n": 974,
-   "valor": 14097591980.93,
-   "share_n_pct": 67.97
+   "n": 973,
+   "valor": 14095691980.93,
+   "share_n_pct": 68.38
   },
   {
    "id": "pgfn",
    "nome": "Manifestação técnica favorável, encaminhado à PGFN (garantia da União)",
    "n": 249,
    "valor": 55470767280.78,
-   "share_n_pct": 17.38
+   "share_n_pct": 17.5
   },
   {
    "id": "arquivado",
    "nome": "Arquivado, indeferido ou cancelado",
    "n": 69,
    "valor": 4131114702.82,
-   "share_n_pct": 4.82
+   "share_n_pct": 4.85
   },
   {
    "id": "regularizado",
@@ -948,9 +948,9 @@
   {
    "id": "tramitacao",
    "nome": "Em análise ou em retificação",
-   "n": 138,
-   "valor": 8577935398.1,
-   "share_n_pct": 9.63
+   "n": 129,
+   "valor": 7913629574.96,
+   "share_n_pct": 9.07
   }
  ],
  "moedas_12m": [
@@ -1127,14 +1127,14 @@
    "uf": "GO",
    "nome": "Goiás",
    "regiao": "Centro-Oeste",
-   "n": 25,
-   "valor": 547368059.0,
-   "share_valor_pct": 0.79,
-   "municipios_n": 24,
+   "n": 24,
+   "valor": 545468059.0,
+   "share_valor_pct": 0.78,
+   "municipios_n": 23,
    "estado_n": 1,
    "estado_valor": 0,
-   "valor_hab": 73.73,
-   "entes": 23,
+   "valor_hab": 73.48,
+   "entes": 22,
    "credor_principal": "Banco do Brasil S/A",
    "posicoes": {
     "valor": 20,
@@ -4648,7 +4648,7 @@
   ],
   "nota": "Credores e maiores contratos consideram só estados, DF e municípios; estatais e bancos públicos garantidos pela União (Correios, BNDES, Caixa, Sabesp) entram nos totais como 'outros'. Só a concessão é publicada em dado aberto: o Tesouro não publica em formato estruturado as garantias honradas (o que a União pagou por inadimplência do ente) nem o saldo devedor por contrato. Valores externos ficam na moeda de origem; a soma em dólar cobre só os contratos em dólar."
  },
- "sintese": "Em 12 meses até 2026-11, a verificação de limites liberou 1.223 operações de crédito de mercado para 862 estados e municípios, R$ 69,6 bilhões (+36% sobre os 12 meses anteriores). Municípios são 45% do valor e 95% das operações. O maior credor é Banco do Brasil S/A (53% do valor) e a maior finalidade, infraestrutura (81%). São Paulo concentra 31% do valor liberado. A taxa de deferimento entre os pleitos concluídos foi de 95%. Operações com garantia da União, de estados na maior parte, respondem por R$ 55,5 bilhões (80% do valor). A dívida consolidada líquida dos estados somava R$ 941 bilhões (71% da receita corrente líquida) em 2026 · 2º quadrimestre; 62% da dívida bruta é a renegociada com a União e 1 UF está acima do limite do Senado. A União garante 1.074 contratos de estados e municípios desde 2010, R$ 197 bilhões nos internos; honras de garantia não são publicadas em dado aberto.",
+ "sintese": "Em 12 meses até 2026-11, a verificação de limites liberou 1.222 operações de crédito de mercado para 861 estados e municípios, R$ 69,6 bilhões (+36% sobre os 12 meses anteriores). Municípios são 45% do valor e 95% das operações. O maior credor é Banco do Brasil S/A (53% do valor) e a maior finalidade, infraestrutura (81%). São Paulo concentra 31% do valor liberado. A taxa de deferimento entre os pleitos concluídos foi de 95%. Operações com garantia da União, de estados na maior parte, respondem por R$ 55,5 bilhões (80% do valor). A dívida consolidada líquida dos estados somava R$ 941 bilhões (71% da receita corrente líquida) em 2026 · 2º quadrimestre; 62% da dívida bruta é a renegociada com a União e 1 UF está acima do limite do Senado. A União garante 1.074 contratos de estados e municípios desde 2010, R$ 197 bilhões nos internos; honras de garantia não são publicadas em dado aberto.",
  "metodo": "Base inteira de PVLs do Sadipem lida pela API do Tesouro Transparente e substituída a cada coleta. Data de referência é a data do status. Mês de referência é o último mês fechado; o mês corrente aparece como parcial. Operação liberada = status Deferido, Deferido (PVL-IF), Deferido (decisão judicial) ou Encaminhado à PGFN com manifestação técnica favorável (rito das operações com garantia da União: a STN conclui a verificação e a PGFN formaliza a garantia). Arquivado, indeferido e cancelado formam 'arquivado'; regularizado à parte; o restante é tramitação, contada só nos últimos 36 meses. Crédito de mercado exclui credor União e finalidade de renegociação de dívidas, que ficam numa linha própria. Valores em reais somados; moeda estrangeira contada e listada, nunca convertida. Taxa de deferimento = deferidos ÷ (deferidos + arquivados) concluídos na janela. Por UF, valor por habitante com a população do IBGE (SIDRA 6579); posições entre as 27 UFs. Dívida: RGF Anexo 02 do poder Executivo de cada estado e do DF, último período publicado por UF (API Siconfi); a série anual usa o 3º quadrimestre de cada exercício e, no corrente, o último quadrimestre comum a pelo menos 20 UFs. Garantias: contratos internos e externos com garantia da União desde 2010 (Tesouro Transparente); mutuário classificado em estado, DF, município e outros; UF pelo nome do estado, pelo sufixo do município ou pelo cadastro do IBGE quando o nome é único.",
  "limitacoes": "Deferimento não é contratação nem desembolso: o Sadipem registra a verificação de limites, não o contrato. Um pleito pode ser protocolado, deferido e arquivado em datas diferentes; só a data do status atual é publicada. Operações em moeda estrangeira não entram nas somas. Antes de 2017 a base é menos completa (o rito PVL-IF começou depois). Dívida e garantias não se somam ao fluxo de PVLs: são estoque declarado pelo ente (RGF) e contratos assinados com garantia da União (CODIV), cada um com a própria data. Garantias honradas e saldo devedor por contrato não existem em dado aberto estruturado; municípios homônimos ficam sem UF nos contratos garantidos.",
  "cautelas": [

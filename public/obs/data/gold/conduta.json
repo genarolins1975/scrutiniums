@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-21T20:11:01+00:00",
+ "gerado_em": "2026-12-22T17:04:03+00:00",
  "fontes": {
   "bcb": {
    "nome": "BCB — Processos administrativos sancionadores (Gepad, API Olinda)",
@@ -24,29 +24,29 @@
    "nivel": "A — divulgação oficial trimestral"
   }
  },
- "sintese": "Nos últimos 12 meses o BCB decidiu 1493 processos sancionadores em 1ª instância, com 1597 decisões por apenado: 1532 multas somando R$ 82.2 milhões (mediana R$ 25 mil), 8 inabilitações e 53 decisões sem penalidade; 184 apenados recorreram. 374 pessoas seguem inabilitadas. A CVM abriu 74 processos sancionadores em 12 meses (195 acusados); 273 seguem em curso, com idade mediana de 20 meses, e os finalizados levaram 32 meses em mediana. Índice mediano de reclamações no ranking do BCB: 70.03 em 2026-3.",
+ "sintese": "Nos últimos 12 meses o BCB decidiu 1495 processos sancionadores em 1ª instância, com 1599 decisões por apenado: 1534 multas somando R$ 82.2 milhões (mediana R$ 25 mil), 8 inabilitações e 53 decisões sem penalidade; 184 apenados recorreram. 374 pessoas seguem inabilitadas. A CVM abriu 74 processos sancionadores em 12 meses (195 acusados); 273 seguem em curso, com idade mediana de 20 meses, e os finalizados levaram 32 meses em mediana. Índice mediano de reclamações no ranking do BCB: 70.03 em 2026-3.",
  "bcb": {
   "disponivel": true,
-  "ultima_decisao": "2026-12-18",
+  "ultima_decisao": "2026-12-22",
   "primeira_decisao": "2013-01-16",
   "acervo": {
-   "decisoes": 17341,
-   "processos": 13391,
-   "apenados_distintos": 11618
+   "decisoes": 17343,
+   "processos": 13393,
+   "apenados_distintos": 11619
   },
   "janela_12m": {
-   "ini": "2025-12-21",
-   "decisoes": 1597,
-   "processos": 1493,
-   "multas_n": 1532,
-   "multas_valor": 82191600.0,
+   "ini": "2025-12-22",
+   "decisoes": 1599,
+   "processos": 1495,
+   "multas_n": 1534,
+   "multas_valor": 82229100.0,
    "multa_mediana": 25000.0,
    "multa_p90": 25000.0,
    "inabilitacoes": 8,
    "sem_penalidade": 53,
    "recursos": 184,
-   "pj": 434,
-   "pf": 1163
+   "pj": 435,
+   "pf": 1164
   },
   "janela_12m_anterior": {
    "decisoes": 853,
@@ -64,13 +64,13 @@
   "penas_12m": [
    {
     "pena": "MULTA",
-    "n": 1532,
+    "n": 1534,
     "share": 95.93
    },
    {
     "pena": "NÃO HOUVE PENALIDADE",
     "n": 53,
-    "share": 3.32
+    "share": 3.31
    },
    {
     "pena": "INABILITAÇÃO",
@@ -91,23 +91,23 @@
   "situacao_12m": [
    {
     "situacao": "MULTA PAGA",
-    "n": 910,
-    "share": 56.98
+    "n": 917,
+    "share": 57.35
    },
    {
     "situacao": "AGUARDANDO PAGAMENTO DA MULTA",
-    "n": 259,
-    "share": 16.22
+    "n": 257,
+    "share": 16.07
    },
    {
     "situacao": "MULTA TRANSFERIDA PARA COBRANÇA",
-    "n": 148,
-    "share": 9.27
+    "n": 145,
+    "share": 9.07
    },
    {
     "situacao": "AGUARDANDO JULGAMENTO DE RECURSO PELA 2ª INSTÂNCIA",
     "n": 104,
-    "share": 6.51
+    "share": 6.5
    },
    {
     "situacao": "MULTA VENCIDA E NÃO PAGA",
@@ -117,7 +117,7 @@
    {
     "situacao": "NÃO HOUVE PENALIDADE",
     "n": 53,
-    "share": 3.32
+    "share": 3.31
    },
    {
     "situacao": "MULTA ESTÁ EM RECEBIMENTO PARCELADO",
@@ -158,23 +158,23 @@
   "cobranca_multas": [
    {
     "situacao": "MULTA PAGA",
-    "n": 12106,
-    "share": 86.73
+    "n": 12114,
+    "share": 86.78
    },
    {
     "situacao": "MULTA TRANSFERIDA PARA COBRANÇA",
-    "n": 898,
-    "share": 6.43
+    "n": 892,
+    "share": 6.39
    },
    {
     "situacao": "PENALIDADE EXTINTA",
-    "n": 320,
-    "share": 2.29
+    "n": 321,
+    "share": 2.3
    },
    {
     "situacao": "AGUARDANDO PAGAMENTO DA MULTA",
-    "n": 273,
-    "share": 1.96
+    "n": 271,
+    "share": 1.94
    },
    {
     "situacao": "AGUARDANDO JULGAMENTO DE RECURSO PELA 2ª INSTÂNCIA",
@@ -183,8 +183,8 @@
    },
    {
     "situacao": "PENALIDADE ESTÁ SUSPENSA",
-    "n": 88,
-    "share": 0.63
+    "n": 89,
+    "share": 0.64
    },
    {
     "situacao": "MULTA VENCIDA E NÃO PAGA",
@@ -405,21 +405,41 @@
    },
    {
     "ano": "2026",
-    "decisoes": 1558,
-    "processos": 1454,
-    "multas_n": 1493,
-    "multas_valor": 81291600.0,
+    "decisoes": 1560,
+    "processos": 1456,
+    "multas_n": 1495,
+    "multas_valor": 81329100.0,
     "inabilitacoes": 8,
     "sem_penalidade": 53,
     "recursos": 178,
-    "pf": 1131,
-    "pj": 427,
+    "pf": 1132,
+    "pj": 428,
     "incompleto": true,
-    "recurso_share": 11.42,
+    "recurso_share": 11.41,
     "sem_penalidade_share": 3.4
    }
   ],
   "recentes": [
+   {
+    "pas": "316536",
+    "nome": "DELAVAL LTDA",
+    "pessoa": "PJ",
+    "decisao": "2026-12-22",
+    "pena": "MULTA",
+    "multa": 25000.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "316039",
+    "nome": "ROBERTO DONATO BARBOZA PIRES DOS REIS",
+    "pessoa": "PF",
+    "decisao": "2026-12-22",
+    "pena": "MULTA",
+    "multa": 12500.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
    {
     "pas": "316208",
     "nome": "ANTONIO RODRIGUES DE SOUZA NETO",
@@ -698,7 +718,7 @@
     "pena": "MULTA",
     "multa": 25000.0,
     "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+    "situacao": "MULTA PAGA"
    },
    {
     "pas": "316532",
@@ -799,26 +819,6 @@
     "multa": 25000.0,
     "recurso": "NÃO",
     "situacao": "MULTA PAGA"
-   },
-   {
-    "pas": "316106",
-    "nome": "AMERICANAS S.A.",
-    "pessoa": "PJ",
-    "decisao": "2026-12-10",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316293",
-    "nome": "ARMANDO ABAD FILHO",
-    "pessoa": "PF",
-    "decisao": "2026-12-10",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
    }
   ],
   "inabilitados": {
@@ -938,7 +938,7 @@
  "cvm": {
   "disponivel": true,
   "ultima_abertura": "2026-11-27",
-  "ultima_movimentacao": "2026-12-18",
+  "ultima_movimentacao": "2026-12-21",
   "acervo": {
    "processos": 606,
    "acusados": 2142,
@@ -946,7 +946,7 @@
    "finalizados": 333
   },
   "abertos_12m": {
-   "ini": "2025-12-21",
+   "ini": "2025-12-22",
    "processos": 74,
    "acusados": 195
   },
@@ -1443,7 +1443,7 @@
     "area": "GPS-1",
     "fase": "Citação e envio de defesas",
     "local": "Gerência de Controle de Processos Sancionadores",
-    "ultima_mov": "2026-12-17",
+    "ultima_mov": "2026-12-18",
     "acusados": 2,
     "objeto": "Processo instaurado para apuração das repercussões decorrentes da obstrução à realização de inspeção pela Comissão de Valores Mobiliários (CVM) sobre a Ambipar Participações e Empreendimentos S.A. - Em Recuperação Judici"
    },
