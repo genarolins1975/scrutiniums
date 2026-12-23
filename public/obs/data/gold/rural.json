@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-22T17:04:01+00:00",
+ "gerado_em": "2026-12-23T17:23:32+00:00",
  "fonte": {
   "nome": "BCB — Matriz de Dados do Crédito Rural (MDCR/Sicor)",
   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/",
@@ -2041,15 +2041,15 @@
   },
   {
    "mes": "2026-11",
-   "custeio": 9123090474.06,
-   "investimento": 5357847102.33,
-   "comercializacao": 1920171815.19,
+   "custeio": 9241645185.76,
+   "investimento": 5497471970.63,
+   "comercializacao": 1922701673.77,
    "industrializacao": 835352767.95,
-   "qtd": 143836,
-   "agricola": 10628348302.83,
-   "pecuaria": 6608113856.7,
+   "qtd": 149403,
+   "agricola": 10781381887.95,
+   "pecuaria": 6715789710.16,
    "parcial": true,
-   "valor": 17236462159.53
+   "valor": 17497171598.11
   }
  ],
  "safras": [
@@ -2209,11 +2209,11 @@
   },
   {
    "safra": "2026/27",
-   "valor": 128631576012.24,
-   "qtd": 987149,
-   "custeio": 74823195243.17,
-   "investimento": 31665254820.92,
-   "comercializacao": 13961166119.12,
+   "valor": 128892285450.82,
+   "qtd": 992716,
+   "custeio": 74941749954.87,
+   "investimento": 31804879689.22,
+   "comercializacao": 13963695977.7,
    "industrializacao": 8181959829.03,
    "meses": 5,
    "incompleta": true
@@ -2461,10 +2461,10 @@
    },
    {
     "safra": "2026/27",
-    "PRONAF": 34583851033.99,
-    "PRONAMP": 26101775150.6,
-    "Demais programas": 10597287337.35,
-    "Sem programa": 57348662490.3,
+    "PRONAF": 34673514118.44,
+    "PRONAMP": 26134808081.34,
+    "Demais programas": 10617481046.48,
+    "Sem programa": 57466482204.56,
     "incompleta": true
    }
   ],
@@ -2924,15 +2924,15 @@
    },
    {
     "safra": "2026/27",
-    "BNDES e Finame": 9137095252.84,
-    "Outras fontes": 749845889.67,
-    "Funcafé": 5302481396.04,
-    "Fundos constitucionais (FNE, FNO, FCO)": 14788149638.03,
-    "LCA": 48020933834.9,
-    "Exigibilidades (MCR 6.2)": 32107001484.62,
-    "Poupança rural": 14459002493.52,
-    "Recursos livres": 3709499655.23,
-    "Tesouro Nacional": 357566367.39,
+    "BNDES e Finame": 9179132200.27,
+    "Outras fontes": 757844950.23,
+    "Funcafé": 5303467860.04,
+    "Fundos constitucionais (FNE, FNO, FCO)": 14871609193.13,
+    "LCA": 48099756304.66,
+    "Exigibilidades (MCR 6.2)": 32114470719.37,
+    "Poupança rural": 14486193169.27,
+    "Recursos livres": 3720470686.46,
+    "Tesouro Nacional": 359340367.39,
     "incompleta": true
    }
   ],
@@ -3327,7 +3327,7 @@
    {
     "safra": "2026/27",
     "mulheres_share_valor": 21.07,
-    "mulheres_share_qtd": 35.18,
+    "mulheres_share_qtd": 35.21,
     "incompleta": true
    }
   ]

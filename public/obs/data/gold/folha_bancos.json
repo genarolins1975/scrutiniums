@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-22T17:03:27+00:00",
+ "gerado_em": "2026-12-23T17:23:06+00:00",
  "titulo": "Quem banca a folha dos servidores",
  "leiloes": [
   {
@@ -131,14 +131,14 @@
  },
  "pncp": {
   "disponivel": true,
-  "total_contratos_if": 339,
+  "total_contratos_if": 343,
   "total_editais": 1262,
   "backfill_completo": false,
   "ranking": [
    {
     "cnpj8": "00360305",
     "banco": "CAIXA ECONOMICA FEDERAL",
-    "contratos": 117,
+    "contratos": 118,
     "ufs": 20,
     "como_receita": 12
    },
@@ -159,9 +159,9 @@
    {
     "cnpj8": "00000000",
     "banco": "BANCO DO BRASIL SA",
-    "contratos": 16,
+    "contratos": 17,
     "ufs": 8,
-    "como_receita": 1
+    "como_receita": 2
    },
    {
     "cnpj8": "60701190",
@@ -176,6 +176,13 @@
     "contratos": 7,
     "ufs": 1,
     "como_receita": 1
+   },
+   {
+    "cnpj8": "87733770",
+    "banco": "COOPERATIVA DE CREDITO, POUPANCA E INVESTIMENTO CO",
+    "contratos": 4,
+    "ufs": 2,
+    "como_receita": 2
    },
    {
     "cnpj8": "81099491",
@@ -199,13 +206,6 @@
     "como_receita": 1
    },
    {
-    "cnpj8": "87733770",
-    "banco": "COOPERATIVA DE CREDITO, POUPANCA E INVESTIMENTO CO",
-    "contratos": 3,
-    "ufs": 1,
-    "como_receita": 2
-   },
-   {
     "cnpj8": "22724710",
     "banco": "COOP. DE CRÉD LTDA- SICOOB CREDIVERTENTES",
     "contratos": 3,
@@ -218,6 +218,13 @@
     "contratos": 2,
     "ufs": 2,
     "como_receita": 1
+   },
+   {
+    "cnpj8": "08624548",
+    "banco": "COOPERATIVA DE CREDITO COM INTERACAO SOLIDARIA DE MINAS GERAIS-CRESOL MINAS GERAIS",
+    "contratos": 2,
+    "ufs": 1,
+    "como_receita": 0
    },
    {
     "cnpj8": "81466286",
@@ -362,13 +369,6 @@
    {
     "cnpj8": "89468565",
     "banco": "COOPERATIVA DE CREDITO, POUPANCA E INVESTIMENTO DA REGIAO DA PRODUCAO - SICREDI REGIAO DA PRODUCAO RS/SC/MG",
-    "contratos": 1,
-    "ufs": 1,
-    "como_receita": 0
-   },
-   {
-    "cnpj8": "08624548",
-    "banco": "COOPERATIVA DE CREDITO E INVESTIMENTO COM INTERACAO SOLIDARIA DE MINAS GERAIS - CRESOL MINAS GERAIS",
     "contratos": 1,
     "ufs": 1,
     "como_receita": 0
@@ -551,6 +551,51 @@
   ],
   "recentes": [
    {
+    "controle": "82821190000172-2-001555/2026",
+    "ente": "MUNICIPIO DE MARAVILHA",
+    "esfera": "Municipal",
+    "municipio": "Maravilha",
+    "uf": "SC",
+    "modalidade": "Dispensa",
+    "assinatura": "2026-12-28",
+    "vig_fim": "2031-12-28",
+    "valor": 1420000.0,
+    "receita": false,
+    "banco": "CAIXA ECONOMICA FEDERAL",
+    "cnpj8": "00360305",
+    "url": "https://pncp.gov.br/contratos/82821190000172/2026/1555"
+   },
+   {
+    "controle": "92005545000109-2-000134/2026",
+    "ente": "MUNICIPIO DE CERRO GRANDE",
+    "esfera": "Municipal",
+    "municipio": "Cerro Grande",
+    "uf": "RS",
+    "modalidade": "Pregão - Eletrônico",
+    "assinatura": "2026-12-23",
+    "vig_fim": "2031-12-23",
+    "valor": 364000.0,
+    "receita": false,
+    "banco": "COOPERATIVA DE CREDITO POUPANCA E INVESTIMENTO CONEXAO",
+    "cnpj8": "87733770",
+    "url": "https://pncp.gov.br/contratos/92005545000109/2026/134"
+   },
+   {
+    "controle": "18675975000185-2-000316/2026",
+    "ente": "MUNICIPIO DE CAMBUI",
+    "esfera": "Municipal",
+    "municipio": "Cambuí",
+    "uf": "MG",
+    "modalidade": "Inexigibilidade",
+    "assinatura": "2026-12-21",
+    "vig_fim": "2027-12-21",
+    "valor": 0.01,
+    "receita": true,
+    "banco": "BANCO DO BRASIL SA",
+    "cnpj8": "00000000",
+    "url": "https://pncp.gov.br/contratos/18675975000185/2026/316"
+   },
+   {
     "controle": "82892308000153-2-001491/2026",
     "ente": "MUNICIPIO DE BIGUACU",
     "esfera": "Municipal",
@@ -594,6 +639,21 @@
     "banco": "COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO UNIÃO - SICREDI UNIÃO - RS/ES",
     "cnpj8": "88894548",
     "url": "https://pncp.gov.br/contratos/89971758000180/2026/193"
+   },
+   {
+    "controle": "18385146000168-2-000214/2026",
+    "ente": "MUNICIPIO DE SANTANA DO MANHUACU",
+    "esfera": "Municipal",
+    "municipio": "Santana do Manhuaçu",
+    "uf": "MG",
+    "modalidade": "Dispensa",
+    "assinatura": "2026-12-17",
+    "vig_fim": "2028-12-31",
+    "valor": 0.24,
+    "receita": false,
+    "banco": "COOPERATIVA DE CREDITO COM INTERACAO SOLIDARIA DE MINAS GERAIS-CRESOL MINAS GERAIS",
+    "cnpj8": "08624548",
+    "url": "https://pncp.gov.br/contratos/18385146000168/2026/214"
    },
    {
     "controle": "75359760000199-2-000145/2026",
@@ -1089,66 +1149,6 @@
     "banco": "CAIXA ECONOMICA FEDERAL",
     "cnpj8": "00360305",
     "url": "https://pncp.gov.br/contratos/87366159000102/2026/474"
-   },
-   {
-    "controle": "68020916000147-2-000054/2026",
-    "ente": "MUNICIPIO DE BERTIOGA",
-    "esfera": "Municipal",
-    "municipio": "Bertioga",
-    "uf": "SP",
-    "modalidade": "Pregão - Eletrônico",
-    "assinatura": "2026-10-06",
-    "vig_fim": "2031-10-05",
-    "valor": 4080400.0,
-    "receita": true,
-    "banco": "BANCO SANTANDER S/A",
-    "cnpj8": "90400888",
-    "url": "https://pncp.gov.br/contratos/68020916000147/2026/54"
-   },
-   {
-    "controle": "01612483000148-2-000057/2026",
-    "ente": "MUNICIPIO DE FRUTA DE LEITE",
-    "esfera": "Municipal",
-    "municipio": "Fruta de Leite",
-    "uf": "MG",
-    "modalidade": "Pregão - Eletrônico",
-    "assinatura": "2026-10-02",
-    "vig_fim": "2031-10-02",
-    "valor": 136000.0,
-    "receita": false,
-    "banco": "Banco Bradesco SA",
-    "cnpj8": "60746948",
-    "url": "https://pncp.gov.br/contratos/01612483000148/2026/57"
-   },
-   {
-    "controle": "18307462000111-2-000074/2026",
-    "ente": "MUNICIPIO DE SANTA EFIGENIA DE MINAS",
-    "esfera": "Municipal",
-    "municipio": "Santa Efigênia de Minas",
-    "uf": "MG",
-    "modalidade": "Credenciamento",
-    "assinatura": "2026-10-01",
-    "vig_fim": "2026-10-01",
-    "valor": 0.0,
-    "receita": false,
-    "banco": "Banco Bradesco SA",
-    "cnpj8": "60746948",
-    "url": "https://pncp.gov.br/contratos/18307462000111/2026/74"
-   },
-   {
-    "controle": "07598618000144-2-000217/2026",
-    "ente": "MUNICIPIO DE COREAU",
-    "esfera": "Municipal",
-    "municipio": "Coreaú",
-    "uf": "CE",
-    "modalidade": "Pregão - Eletrônico",
-    "assinatura": "2026-09-30",
-    "vig_fim": "2031-09-30",
-    "valor": 960010.0,
-    "receita": false,
-    "banco": "BANCO BRADESCO S.A.",
-    "cnpj8": "60746948",
-    "url": "https://pncp.gov.br/contratos/07598618000144/2026/217"
    }
   ],
   "editais_recentes": [

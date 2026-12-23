@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-22T17:04:03+00:00",
+ "gerado_em": "2026-12-23T17:23:34+00:00",
  "fontes": {
   "bcb": {
    "nome": "BCB — Processos administrativos sancionadores (Gepad, API Olinda)",
@@ -24,7 +24,7 @@
    "nivel": "A — divulgação oficial trimestral"
   }
  },
- "sintese": "Nos últimos 12 meses o BCB decidiu 1495 processos sancionadores em 1ª instância, com 1599 decisões por apenado: 1534 multas somando R$ 82.2 milhões (mediana R$ 25 mil), 8 inabilitações e 53 decisões sem penalidade; 184 apenados recorreram. 374 pessoas seguem inabilitadas. A CVM abriu 74 processos sancionadores em 12 meses (195 acusados); 273 seguem em curso, com idade mediana de 20 meses, e os finalizados levaram 32 meses em mediana. Índice mediano de reclamações no ranking do BCB: 70.03 em 2026-3.",
+ "sintese": "Nos últimos 12 meses o BCB decidiu 1492 processos sancionadores em 1ª instância, com 1596 decisões por apenado: 1531 multas somando R$ 82.2 milhões (mediana R$ 25 mil), 8 inabilitações e 53 decisões sem penalidade; 185 apenados recorreram. 374 pessoas seguem inabilitadas. A CVM abriu 75 processos sancionadores em 12 meses (203 acusados); 274 seguem em curso, com idade mediana de 20 meses, e os finalizados levaram 31 meses em mediana. Índice mediano de reclamações no ranking do BCB: 70.03 em 2026-3.",
  "bcb": {
   "disponivel": true,
   "ultima_decisao": "2026-12-22",
@@ -35,42 +35,42 @@
    "apenados_distintos": 11619
   },
   "janela_12m": {
-   "ini": "2025-12-22",
-   "decisoes": 1599,
-   "processos": 1495,
-   "multas_n": 1534,
-   "multas_valor": 82229100.0,
+   "ini": "2025-12-23",
+   "decisoes": 1596,
+   "processos": 1492,
+   "multas_n": 1531,
+   "multas_valor": 82191600.0,
    "multa_mediana": 25000.0,
    "multa_p90": 25000.0,
    "inabilitacoes": 8,
    "sem_penalidade": 53,
-   "recursos": 184,
+   "recursos": 185,
    "pj": 435,
-   "pf": 1164
+   "pf": 1161
   },
   "janela_12m_anterior": {
-   "decisoes": 853,
-   "processos": 691,
-   "multas_n": 729,
-   "multas_valor": 25118883.9,
+   "decisoes": 856,
+   "processos": 694,
+   "multas_n": 732,
+   "multas_valor": 25156383.9,
    "multa_mediana": 25000.0,
    "multa_p90": 25000.0,
    "inabilitacoes": 33,
    "sem_penalidade": 90,
-   "recursos": 134,
+   "recursos": 135,
    "pj": 261,
-   "pf": 592
+   "pf": 595
   },
   "penas_12m": [
    {
     "pena": "MULTA",
-    "n": 1534,
+    "n": 1531,
     "share": 95.93
    },
    {
     "pena": "NÃO HOUVE PENALIDADE",
     "n": 53,
-    "share": 3.31
+    "share": 3.32
    },
    {
     "pena": "INABILITAÇÃO",
@@ -91,33 +91,33 @@
   "situacao_12m": [
    {
     "situacao": "MULTA PAGA",
-    "n": 917,
-    "share": 57.35
+    "n": 923,
+    "share": 57.83
    },
    {
     "situacao": "AGUARDANDO PAGAMENTO DA MULTA",
-    "n": 257,
-    "share": 16.07
+    "n": 237,
+    "share": 14.85
    },
    {
     "situacao": "MULTA TRANSFERIDA PARA COBRANÇA",
     "n": 145,
-    "share": 9.07
+    "share": 9.09
    },
    {
     "situacao": "AGUARDANDO JULGAMENTO DE RECURSO PELA 2ª INSTÂNCIA",
-    "n": 104,
-    "share": 6.5
+    "n": 106,
+    "share": 6.64
    },
    {
     "situacao": "MULTA VENCIDA E NÃO PAGA",
-    "n": 78,
-    "share": 4.88
+    "n": 87,
+    "share": 5.45
    },
    {
     "situacao": "NÃO HOUVE PENALIDADE",
     "n": 53,
-    "share": 3.31
+    "share": 3.32
    },
    {
     "situacao": "MULTA ESTÁ EM RECEBIMENTO PARCELADO",
@@ -158,38 +158,38 @@
   "cobranca_multas": [
    {
     "situacao": "MULTA PAGA",
-    "n": 12114,
-    "share": 86.78
+    "n": 12123,
+    "share": 86.84
    },
    {
     "situacao": "MULTA TRANSFERIDA PARA COBRANÇA",
-    "n": 892,
-    "share": 6.39
+    "n": 891,
+    "share": 6.38
    },
    {
     "situacao": "PENALIDADE EXTINTA",
-    "n": 321,
-    "share": 2.3
+    "n": 322,
+    "share": 2.31
    },
    {
     "situacao": "AGUARDANDO PAGAMENTO DA MULTA",
-    "n": 271,
-    "share": 1.94
+    "n": 251,
+    "share": 1.8
    },
    {
     "situacao": "AGUARDANDO JULGAMENTO DE RECURSO PELA 2ª INSTÂNCIA",
-    "n": 105,
-    "share": 0.75
+    "n": 107,
+    "share": 0.77
+   },
+   {
+    "situacao": "MULTA VENCIDA E NÃO PAGA",
+    "n": 92,
+    "share": 0.66
    },
    {
     "situacao": "PENALIDADE ESTÁ SUSPENSA",
     "n": 89,
     "share": 0.64
-   },
-   {
-    "situacao": "MULTA VENCIDA E NÃO PAGA",
-    "n": 83,
-    "share": 0.59
    },
    {
     "situacao": "MULTA ESTÁ EM RECEBIMENTO PARCELADO",
@@ -205,7 +205,7 @@
   "tempo_citacao_decisao_meses": {
    "mediana": 2.6,
    "p90": 25.5,
-   "n": 3359
+   "n": 3357
   },
   "anual": [
    {
@@ -411,11 +411,11 @@
     "multas_valor": 81329100.0,
     "inabilitacoes": 8,
     "sem_penalidade": 53,
-    "recursos": 178,
+    "recursos": 180,
     "pf": 1132,
     "pj": 428,
     "incompleto": true,
-    "recurso_share": 11.41,
+    "recurso_share": 11.54,
     "sem_penalidade_share": 3.4
    }
   ],
@@ -548,7 +548,7 @@
     "pena": "MULTA",
     "multa": 12500.0,
     "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+    "situacao": "MULTA PAGA"
    },
    {
     "pas": "316553",
@@ -568,7 +568,7 @@
     "pena": "MULTA",
     "multa": 25000.0,
     "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+    "situacao": "MULTA PAGA"
    },
    {
     "pas": "316335",
@@ -598,7 +598,7 @@
     "pena": "MULTA",
     "multa": 25000.0,
     "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+    "situacao": "MULTA PAGA"
    },
    {
     "pas": "316613",
@@ -618,7 +618,7 @@
     "pena": "MULTA",
     "multa": 12500.0,
     "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+    "situacao": "MULTA PAGA"
    },
    {
     "pas": "316349",
@@ -767,8 +767,8 @@
     "decisao": "2026-12-14",
     "pena": "MULTA",
     "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+    "recurso": "SIM",
+    "situacao": "AGUARDANDO JULGAMENTO DE RECURSO PELA 2ª INSTÂNCIA"
    },
    {
     "pas": "316145",
@@ -937,106 +937,106 @@
  },
  "cvm": {
   "disponivel": true,
-  "ultima_abertura": "2026-11-27",
-  "ultima_movimentacao": "2026-12-21",
+  "ultima_abertura": "2026-12-11",
+  "ultima_movimentacao": "2026-12-22",
   "acervo": {
-   "processos": 606,
-   "acusados": 2142,
-   "em_curso": 273,
-   "finalizados": 333
+   "processos": 608,
+   "acusados": 2157,
+   "em_curso": 274,
+   "finalizados": 334
   },
   "abertos_12m": {
-   "ini": "2025-12-22",
-   "processos": 74,
-   "acusados": 195
+   "ini": "2025-12-23",
+   "processos": 75,
+   "acusados": 203
   },
   "fases": [
    {
     "fase": "Finalizado",
-    "n": 333,
-    "share": 54.95
+    "n": 334,
+    "share": 54.93
    },
    {
     "fase": "Citação e envio de defesas",
-    "n": 108,
-    "share": 17.82
+    "n": 110,
+    "share": 18.09
    },
    {
     "fase": "Julgamento",
     "n": 95,
-    "share": 15.68
+    "share": 15.62
    },
    {
     "fase": "Recurso CRSFN",
     "n": 41,
-    "share": 6.77
+    "share": 6.74
    },
    {
     "fase": "Intimação após julgamento",
-    "n": 29,
-    "share": 4.79
+    "n": 28,
+    "share": 4.61
    }
   ],
   "areas": [
    {
-    "area": "GEA-4",
+    "area": "GEA-3",
     "n": 95,
-    "share": 15.68
+    "share": 15.62
    },
    {
-    "area": "GEA-3",
-    "n": 94,
-    "share": 15.51
+    "area": "GEA-4",
+    "n": 95,
+    "share": 15.62
    },
    {
     "area": "GNA",
     "n": 81,
-    "share": 13.37
+    "share": 13.32
    },
    {
     "area": "GMA",
     "n": 58,
-    "share": 9.57
+    "share": 9.54
    },
    {
     "area": "GER-3",
     "n": 51,
-    "share": 8.42
+    "share": 8.39
    },
    {
     "area": "GSUI-2",
     "n": 40,
-    "share": 6.6
+    "share": 6.58
    },
    {
     "area": "GSAF",
     "n": 33,
-    "share": 5.45
+    "share": 5.43
    },
    {
     "area": "GPS-2",
     "n": 27,
-    "share": 4.46
+    "share": 4.44
+   },
+   {
+    "area": "GPS-3",
+    "n": 27,
+    "share": 4.44
    },
    {
     "area": "GAIN",
     "n": 26,
-    "share": 4.29
-   },
-   {
-    "area": "GPS-3",
-    "n": 26,
-    "share": 4.29
+    "share": 4.28
    },
    {
     "area": "GPS-1",
     "n": 16,
-    "share": 2.64
+    "share": 2.63
    },
    {
     "area": "GEA-5",
     "n": 9,
-    "share": 1.49
+    "share": 1.48
    },
    {
     "area": "GSEC-2",
@@ -1046,17 +1046,17 @@
    {
     "area": "SEFIS",
     "n": 7,
-    "share": 1.16
+    "share": 1.15
    },
    {
     "area": "GSR-1",
     "n": 7,
-    "share": 1.16
+    "share": 1.15
    },
    {
     "area": "GIMOR",
     "n": 7,
-    "share": 1.16
+    "share": 1.15
    },
    {
     "area": "GSUI-1",
@@ -1076,38 +1076,38 @@
    {
     "area": "GSEC-1",
     "n": 3,
-    "share": 0.5
+    "share": 0.49
    },
    {
     "area": "GCP",
     "n": 1,
-    "share": 0.17
+    "share": 0.16
    },
    {
     "area": "GIFI",
     "n": 1,
-    "share": 0.17
+    "share": 0.16
    },
    {
     "area": "GER-1",
     "n": 1,
-    "share": 0.17
+    "share": 0.16
    },
    {
     "area": "DSEC",
     "n": 1,
-    "share": 0.17
+    "share": 0.16
    }
   ],
   "duracao_finalizados_meses": {
-   "mediana": 31.6,
+   "mediana": 31.3,
    "p90": 65.9,
-   "n": 333
+   "n": 334
   },
   "idade_em_curso_meses": {
-   "mediana": 20,
+   "mediana": 20.0,
    "acima_36": 89,
-   "n": 273
+   "n": 274
   },
   "acusados_por_processo": 3.5,
   "anual": [
@@ -1193,30 +1193,40 @@
    },
    {
     "ano": "2024",
-    "processos": 66,
+    "processos": 67,
     "finalizados": 38,
-    "acusados": 195,
+    "acusados": 202,
     "incompleto": false,
-    "finalizados_share": 57.58
+    "finalizados_share": 56.72
    },
    {
     "ano": "2025",
     "processos": 86,
-    "finalizados": 7,
+    "finalizados": 8,
     "acusados": 261,
     "incompleto": false,
-    "finalizados_share": 8.14
+    "finalizados_share": 9.3
    },
    {
     "ano": "2026",
-    "processos": 73,
+    "processos": 74,
     "finalizados": 0,
-    "acusados": 187,
+    "acusados": 195,
     "incompleto": true,
     "finalizados_share": 0.0
    }
   ],
   "recentes": [
+   {
+    "nup": "19957020837202641",
+    "abertura": "2026-12-11",
+    "area": "GEA-3",
+    "fase": "Citação e envio de defesas",
+    "local": "Gerência de Controle de Processos Sancionadores",
+    "ultima_mov": "2026-12-21",
+    "acusados": 8,
+    "objeto": "O presente termo de acusação originou-se do Processo CVM nº 19957.009347/2026-94, instaurado em 18.05.2026, que teve por objetivo a análise da ausência ou atraso ne entrega, por parte da Rossi Residencial S.A. Em recuper"
+   },
    {
     "nup": "19957019727202637",
     "abertura": "2026-11-27",
@@ -1333,7 +1343,7 @@
     "area": "GEA-3",
     "fase": "Citação e envio de defesas",
     "local": "Gerência de Controle de Processos Sancionadores",
-    "ultima_mov": "2026-11-18",
+    "ultima_mov": "2026-12-22",
     "acusados": 1,
     "objeto": "Apurar infração por parte do Diretor de Relações com Investidores da AZEVEDO & TRAVASSOS ENERGIA S.A. ao art. 3º da Resolução CVM nº 44/2021 e ao art. 15 da Resolução CVM nº 80/2022, por falha na divulgação de informaçõe"
    },
@@ -1506,16 +1516,6 @@
     "ultima_mov": "2026-12-07",
     "acusados": 3,
     "objeto": "TERMO DE ACUSAÇÃO em face de EDUARDO FISCHER TEIXEIRA DE SOUZA, RAFAEL NAZARETH MENIN TEIXEIRA DE SOUZA E RICARDO PAIXÃO PINTO RODRIGUES, na qualidade de Diretores da MRV Engenharia e Participações S.A., por infração ao "
-   },
-   {
-    "nup": "19957011949202610",
-    "abertura": "2026-07-08",
-    "area": "GEA-5",
-    "fase": "Citação e envio de defesas",
-    "local": "Gerência de Controle de Processos Sancionadores",
-    "ultima_mov": "2026-12-02",
-    "acusados": 4,
-    "objeto": "Termo de Acusação por meio do qual são acusados, com base no que dispõe o art. 6º da Resolução CVM nº 45/2021, Guilherme Augusto Soares Benevides, Luiz Fernando Garzi Ortiz, Edmar Prado Lopes Neto e Sheyla Castro Resende"
    }
   ],
   "nota": "Processo a processo, com a fase atual e os acusados. A base não traz o resultado (absolvição, multa, termo de compromisso): 'finalizado' é o fim do rito. Objeto reproduzido como publicado pela CVM, truncado. Sem ranking por nome."

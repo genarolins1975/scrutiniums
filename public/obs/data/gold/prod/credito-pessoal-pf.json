@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-22T17:03:56+00:00",
+ "gerado_em": "2026-12-23T17:23:29+00:00",
  "fonte": "BCB IF.data — carteiras por modalidade (relatórios 123/128), conglomerados prudenciais e instituições individuais",
  "frequencia": "trimestral",
  "anomes_list": [
@@ -334,7 +334,7 @@
     "npl_inst_pct": 2.35,
     "basileia_pct": 15.45,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 66.44
+     "Crédito pessoal não consignado - Prefixado": 65.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -411,7 +411,7 @@
     "npl_inst_pct": 4.11,
     "basileia_pct": 15.09,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 48.71
+     "Crédito pessoal não consignado - Prefixado": 49.34
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -563,7 +563,7 @@
     "npl_inst_pct": 8.49,
     "basileia_pct": 15.62,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 40.06
+     "Crédito pessoal não consignado - Prefixado": 39.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -615,7 +615,7 @@
     "npl_inst_pct": 6.75,
     "basileia_pct": 16.35,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 35.74
+     "Crédito pessoal não consignado - Prefixado": 35.38
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -692,7 +692,7 @@
     "npl_inst_pct": 3.61,
     "basileia_pct": 12.75,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 170.92
+     "Crédito pessoal não consignado - Prefixado": 170.71
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -719,7 +719,7 @@
     "npl_inst_pct": 3.61,
     "basileia_pct": 12.75,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 170.92
+     "Crédito pessoal não consignado - Prefixado": 170.71
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -746,7 +746,7 @@
     "npl_inst_pct": 45.5,
     "basileia_pct": 47.09,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 309.32
+     "Crédito pessoal não consignado - Prefixado": 310.15
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -798,7 +798,7 @@
     "npl_inst_pct": 5.35,
     "basileia_pct": 15.64,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -925,7 +925,7 @@
     "npl_inst_pct": 1.12,
     "basileia_pct": 14.09,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 26.54
+     "Crédito pessoal não consignado - Prefixado": 26.58
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1102,7 +1102,7 @@
     "npl_inst_pct": 0.55,
     "basileia_pct": 16.61,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1154,7 +1154,7 @@
     "npl_inst_pct": 3.67,
     "basileia_pct": 16.72,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 125.56
+     "Crédito pessoal não consignado - Prefixado": 125.49
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1181,7 +1181,7 @@
     "npl_inst_pct": 3.67,
     "basileia_pct": 16.72,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 125.56
+     "Crédito pessoal não consignado - Prefixado": 125.49
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -1233,7 +1233,7 @@
     "npl_inst_pct": 7.78,
     "basileia_pct": 12.88,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 25.34
+     "Crédito pessoal não consignado - Prefixado": 28.91
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1260,7 +1260,7 @@
     "npl_inst_pct": 7.78,
     "basileia_pct": 12.88,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 25.34
+     "Crédito pessoal não consignado - Prefixado": 28.91
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -1412,7 +1412,7 @@
     "npl_inst_pct": 21.86,
     "basileia_pct": 13.97,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 142.74
+     "Crédito pessoal não consignado - Prefixado": 142.42
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1664,7 +1664,7 @@
     "npl_inst_pct": 26.66,
     "basileia_pct": 18.21,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 148.0
+     "Crédito pessoal não consignado - Prefixado": 121.6
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1691,7 +1691,7 @@
     "npl_inst_pct": 26.66,
     "basileia_pct": 18.21,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 148.0
+     "Crédito pessoal não consignado - Prefixado": 121.6
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -1872,7 +1872,7 @@
     "npl_inst_pct": 6.83,
     "basileia_pct": 13.84,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 408.02
+     "Crédito pessoal não consignado - Prefixado": 428.86
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -2149,7 +2149,7 @@
     "npl_inst_pct": 13.64,
     "basileia_pct": 13.98,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 56.62
+     "Crédito pessoal não consignado - Prefixado": 56.16
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -2376,7 +2376,7 @@
     "npl_inst_pct": 3.2,
     "basileia_pct": 24.61,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 53.71
+     "Crédito pessoal não consignado - Prefixado": 53.51
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -2403,7 +2403,7 @@
     "npl_inst_pct": 34.49,
     "basileia_pct": 17.9,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 220.08
+     "Crédito pessoal não consignado - Prefixado": 218.75
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -2430,7 +2430,7 @@
     "npl_inst_pct": 34.49,
     "basileia_pct": 17.9,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 220.08
+     "Crédito pessoal não consignado - Prefixado": 218.75
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -2482,7 +2482,7 @@
     "npl_inst_pct": 31.67,
     "basileia_pct": 26.43,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 355.16
+     "Crédito pessoal não consignado - Prefixado": 355.12
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -2509,7 +2509,7 @@
     "npl_inst_pct": 31.67,
     "basileia_pct": 26.43,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 355.16
+     "Crédito pessoal não consignado - Prefixado": 355.12
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -2577,7 +2577,7 @@
     "npl_inst_pct": 4.62,
     "basileia_pct": 22.36,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 53.71
+     "Crédito pessoal não consignado - Prefixado": 53.51
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -2854,7 +2854,7 @@
     "npl_inst_pct": 8.79,
     "basileia_pct": 12.82,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 53.71
+     "Crédito pessoal não consignado - Prefixado": 53.51
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -2881,7 +2881,7 @@
     "npl_inst_pct": 2.88,
     "basileia_pct": 15.24,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 72.97
+     "Crédito pessoal não consignado - Prefixado": 72.46
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3083,7 +3083,7 @@
     "npl_inst_pct": 22.57,
     "basileia_pct": 17.76,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 138.68
+     "Crédito pessoal não consignado - Prefixado": 137.57
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3110,7 +3110,7 @@
     "npl_inst_pct": 22.57,
     "basileia_pct": 17.76,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 138.68
+     "Crédito pessoal não consignado - Prefixado": 137.57
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -3162,7 +3162,7 @@
     "npl_inst_pct": 6.34,
     "basileia_pct": 15.79,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3239,7 +3239,7 @@
     "npl_inst_pct": 13.8,
     "basileia_pct": 13.63,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 84.08
+     "Crédito pessoal não consignado - Prefixado": 83.39
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3366,7 +3366,7 @@
     "npl_inst_pct": 5.82,
     "basileia_pct": 13.9,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3493,7 +3493,7 @@
     "npl_inst_pct": 6.39,
     "basileia_pct": 25.12,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 26.54
+     "Crédito pessoal não consignado - Prefixado": 26.58
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3595,7 +3595,7 @@
     "npl_inst_pct": 32.46,
     "basileia_pct": 24.52,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 255.64
+     "Crédito pessoal não consignado - Prefixado": 253.15
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3622,7 +3622,7 @@
     "npl_inst_pct": 32.46,
     "basileia_pct": 24.52,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 255.64
+     "Crédito pessoal não consignado - Prefixado": 253.15
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -3674,7 +3674,7 @@
     "npl_inst_pct": 5.75,
     "basileia_pct": 15.8,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3826,7 +3826,7 @@
     "npl_inst_pct": 30.44,
     "basileia_pct": 15.02,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 411.87
+     "Crédito pessoal não consignado - Prefixado": 421.96
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -3853,7 +3853,7 @@
     "npl_inst_pct": 5.63,
     "basileia_pct": 18.63,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3880,7 +3880,7 @@
     "npl_inst_pct": 11.03,
     "basileia_pct": 25.85,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 260.05
+     "Crédito pessoal não consignado - Prefixado": 273.29
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3907,7 +3907,7 @@
     "npl_inst_pct": 11.03,
     "basileia_pct": 25.85,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 260.05
+     "Crédito pessoal não consignado - Prefixado": 273.29
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -3984,7 +3984,7 @@
     "npl_inst_pct": 6.68,
     "basileia_pct": 14.68,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4086,7 +4086,7 @@
     "npl_inst_pct": 8.77,
     "basileia_pct": 18.07,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4363,7 +4363,7 @@
     "npl_inst_pct": 5.87,
     "basileia_pct": 17.42,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4390,7 +4390,7 @@
     "npl_inst_pct": 7.03,
     "basileia_pct": 14.94,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 26.54
+     "Crédito pessoal não consignado - Prefixado": 26.58
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4442,7 +4442,7 @@
     "npl_inst_pct": 2.55,
     "basileia_pct": 14.33,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 592.07
+     "Crédito pessoal não consignado - Prefixado": 592.75
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4469,7 +4469,7 @@
     "npl_inst_pct": 2.55,
     "basileia_pct": 14.33,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 592.07
+     "Crédito pessoal não consignado - Prefixado": 592.75
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4646,7 +4646,7 @@
     "npl_inst_pct": 4.42,
     "basileia_pct": 24.49,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4973,7 +4973,7 @@
     "npl_inst_pct": 6.25,
     "basileia_pct": 17.32,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -5025,7 +5025,7 @@
     "npl_inst_pct": 4.74,
     "basileia_pct": 19.35,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 26.54
+     "Crédito pessoal não consignado - Prefixado": 26.58
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -5077,7 +5077,7 @@
     "npl_inst_pct": 5.15,
     "basileia_pct": 14.75,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -5129,7 +5129,7 @@
     "npl_inst_pct": 4.26,
     "basileia_pct": 16.87,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -5156,7 +5156,7 @@
     "npl_inst_pct": 7.47,
     "basileia_pct": 18.59,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -5308,7 +5308,7 @@
     "npl_inst_pct": 3.75,
     "basileia_pct": 14.45,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -5460,7 +5460,7 @@
     "npl_inst_pct": 7.0,
     "basileia_pct": 17.38,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -5487,7 +5487,7 @@
     "npl_inst_pct": 5.65,
     "basileia_pct": 15.5,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -5718,7 +5718,7 @@
     "npl_inst_pct": 6.9,
     "basileia_pct": 13.58,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -5870,7 +5870,7 @@
     "npl_inst_pct": 8.22,
     "basileia_pct": 14.99,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -5997,7 +5997,7 @@
     "npl_inst_pct": 9.26,
     "basileia_pct": 17.25,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6024,7 +6024,7 @@
     "npl_inst_pct": 9.37,
     "basileia_pct": 12.23,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6051,7 +6051,7 @@
     "npl_inst_pct": 34.76,
     "basileia_pct": 11.16,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 117.41
+     "Crédito pessoal não consignado - Prefixado": 117.99
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6078,7 +6078,7 @@
     "npl_inst_pct": 34.76,
     "basileia_pct": 11.16,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 117.41
+     "Crédito pessoal não consignado - Prefixado": 117.99
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -6730,7 +6730,7 @@
     "npl_inst_pct": 7.55,
     "basileia_pct": 15.22,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -6757,7 +6757,7 @@
     "npl_inst_pct": 5.72,
     "basileia_pct": 18.02,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7034,7 +7034,7 @@
     "npl_inst_pct": 8.08,
     "basileia_pct": 14.57,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7061,7 +7061,7 @@
     "npl_inst_pct": 6.06,
     "basileia_pct": 16.65,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7463,7 +7463,7 @@
     "npl_inst_pct": 3.65,
     "basileia_pct": 18.68,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 53.71
+     "Crédito pessoal não consignado - Prefixado": 53.51
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7515,7 +7515,7 @@
     "npl_inst_pct": 9.04,
     "basileia_pct": 14.91,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7542,7 +7542,7 @@
     "npl_inst_pct": 5.36,
     "basileia_pct": 12.69,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7569,7 +7569,7 @@
     "npl_inst_pct": 5.74,
     "basileia_pct": 19.93,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7871,7 +7871,7 @@
     "npl_inst_pct": 5.17,
     "basileia_pct": 21.44,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7948,7 +7948,7 @@
     "npl_inst_pct": 14.62,
     "basileia_pct": 38.74,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 219.22
+     "Crédito pessoal não consignado - Prefixado": 219.4
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -7975,7 +7975,7 @@
     "npl_inst_pct": 14.62,
     "basileia_pct": 38.74,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 219.22
+     "Crédito pessoal não consignado - Prefixado": 219.4
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -8002,7 +8002,7 @@
     "npl_inst_pct": 14.87,
     "basileia_pct": 43.17,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 232.47
+     "Crédito pessoal não consignado - Prefixado": 227.21
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8029,7 +8029,7 @@
     "npl_inst_pct": 14.87,
     "basileia_pct": 43.17,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 232.47
+     "Crédito pessoal não consignado - Prefixado": 227.21
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -8056,7 +8056,7 @@
     "npl_inst_pct": 6.26,
     "basileia_pct": 19.2,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8158,7 +8158,7 @@
     "npl_inst_pct": 4.59,
     "basileia_pct": 17.58,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8210,7 +8210,7 @@
     "npl_inst_pct": 4.23,
     "basileia_pct": 12.47,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8437,7 +8437,7 @@
     "npl_inst_pct": 4.9,
     "basileia_pct": 14.17,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8464,7 +8464,7 @@
     "npl_inst_pct": 6.66,
     "basileia_pct": 23.01,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8591,7 +8591,7 @@
     "npl_inst_pct": 8.86,
     "basileia_pct": 14.87,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8670,7 +8670,7 @@
     "npl_inst_pct": 5.33,
     "basileia_pct": 16.31,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8822,7 +8822,7 @@
     "npl_inst_pct": 16.73,
     "basileia_pct": 12.53,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 398.62
+     "Crédito pessoal não consignado - Prefixado": 392.47
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -8849,7 +8849,7 @@
     "npl_inst_pct": 16.73,
     "basileia_pct": 12.53,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 398.62
+     "Crédito pessoal não consignado - Prefixado": 392.47
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -9001,7 +9001,7 @@
     "npl_inst_pct": 26.46,
     "basileia_pct": 12.63,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 235.41
+     "Crédito pessoal não consignado - Prefixado": 242.53
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -9128,7 +9128,7 @@
     "npl_inst_pct": 8.07,
     "basileia_pct": 14.25,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 300.1
+     "Crédito pessoal não consignado - Prefixado": 170.27
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9155,7 +9155,7 @@
     "npl_inst_pct": 8.07,
     "basileia_pct": 14.25,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 300.1
+     "Crédito pessoal não consignado - Prefixado": 170.27
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -9207,7 +9207,7 @@
     "npl_inst_pct": 1.65,
     "basileia_pct": 32.05,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 53.71
+     "Crédito pessoal não consignado - Prefixado": 53.51
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9234,7 +9234,7 @@
     "npl_inst_pct": 1.65,
     "basileia_pct": 32.05,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 53.71
+     "Crédito pessoal não consignado - Prefixado": 53.51
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9411,7 +9411,7 @@
     "npl_inst_pct": 7.11,
     "basileia_pct": 14.9,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9663,7 +9663,7 @@
     "npl_inst_pct": 3.02,
     "basileia_pct": 15.32,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9740,7 +9740,7 @@
     "npl_inst_pct": 3.97,
     "basileia_pct": 15.53,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9767,7 +9767,7 @@
     "npl_inst_pct": 10.85,
     "basileia_pct": 36.12,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 179.34
+     "Crédito pessoal não consignado - Prefixado": 176.17
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9794,7 +9794,7 @@
     "npl_inst_pct": 10.85,
     "basileia_pct": 36.12,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 179.34
+     "Crédito pessoal não consignado - Prefixado": 176.17
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -9846,7 +9846,7 @@
     "npl_inst_pct": 22.6,
     "basileia_pct": 13.45,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9898,7 +9898,7 @@
     "npl_inst_pct": 28.08,
     "basileia_pct": 13.79,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 345.05
+     "Crédito pessoal não consignado - Prefixado": 336.3
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -9925,7 +9925,7 @@
     "npl_inst_pct": 28.08,
     "basileia_pct": 13.79,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 345.05
+     "Crédito pessoal não consignado - Prefixado": 336.3
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -10102,7 +10102,7 @@
     "npl_inst_pct": 5.74,
     "basileia_pct": 31.81,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 26.54
+     "Crédito pessoal não consignado - Prefixado": 26.58
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10179,7 +10179,7 @@
     "npl_inst_pct": 4.64,
     "basileia_pct": 13.44,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10206,7 +10206,7 @@
     "npl_inst_pct": 5.85,
     "basileia_pct": 14.73,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10358,7 +10358,7 @@
     "npl_inst_pct": 5.51,
     "basileia_pct": 14.32,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10510,7 +10510,7 @@
     "npl_inst_pct": 7.33,
     "basileia_pct": 22.69,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10637,7 +10637,7 @@
     "npl_inst_pct": 6.65,
     "basileia_pct": 15.56,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -10789,7 +10789,7 @@
     "npl_inst_pct": 5.75,
     "basileia_pct": 14.32,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11066,7 +11066,7 @@
     "npl_inst_pct": 9.71,
     "basileia_pct": 18.7,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11368,7 +11368,7 @@
     "npl_inst_pct": 7.09,
     "basileia_pct": 15.31,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 35.16
+     "Crédito pessoal não consignado - Prefixado": 60.47
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11420,7 +11420,7 @@
     "npl_inst_pct": 6.8,
     "basileia_pct": 18.69,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11447,7 +11447,7 @@
     "npl_inst_pct": 2.4,
     "basileia_pct": 21.63,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11574,7 +11574,7 @@
     "npl_inst_pct": 5.91,
     "basileia_pct": 12.81,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -11676,7 +11676,7 @@
     "npl_inst_pct": 4.09,
     "basileia_pct": 18.79,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -12003,7 +12003,7 @@
     "npl_inst_pct": 6.98,
     "basileia_pct": 21.16,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 53.71
+     "Crédito pessoal não consignado - Prefixado": 53.51
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -12955,7 +12955,7 @@
     "npl_inst_pct": 5.5,
     "basileia_pct": 15.2,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13057,7 +13057,7 @@
     "npl_inst_pct": 0.14,
     "basileia_pct": 28.94,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 284.05
+     "Crédito pessoal não consignado - Prefixado": 283.61
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13184,7 +13184,7 @@
     "npl_inst_pct": 5.17,
     "basileia_pct": 13.33,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -13540,7 +13540,7 @@
     "npl_inst_pct": 7.53,
     "basileia_pct": 15.73,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 60.4
+     "Crédito pessoal não consignado - Prefixado": 58.54
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -13642,7 +13642,7 @@
     "npl_inst_pct": 4.69,
     "basileia_pct": 12.06,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -14501,7 +14501,7 @@
     "npl_inst_pct": 21.1,
     "basileia_pct": 18.26,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 74.47
+     "Crédito pessoal não consignado - Prefixado": 87.06
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -14528,7 +14528,7 @@
     "npl_inst_pct": 21.1,
     "basileia_pct": 18.26,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 74.47
+     "Crédito pessoal não consignado - Prefixado": 87.06
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -14555,7 +14555,7 @@
     "npl_inst_pct": 4.15,
     "basileia_pct": 16.9,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -14832,7 +14832,7 @@
     "npl_inst_pct": 10.04,
     "basileia_pct": 13.18,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -15084,7 +15084,7 @@
     "npl_inst_pct": 3.44,
     "basileia_pct": 16.83,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -15136,7 +15136,7 @@
     "npl_inst_pct": 5.05,
     "basileia_pct": 13.87,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 72.32
+     "Crédito pessoal não consignado - Prefixado": 86.61
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -15513,7 +15513,7 @@
     "npl_inst_pct": 27.23,
     "basileia_pct": 17.53,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 413.98
+     "Crédito pessoal não consignado - Prefixado": 414.12
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -15540,7 +15540,7 @@
     "npl_inst_pct": 27.23,
     "basileia_pct": 17.53,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 413.98
+     "Crédito pessoal não consignado - Prefixado": 414.12
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -15767,7 +15767,7 @@
     "npl_inst_pct": 8.52,
     "basileia_pct": 14.62,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 37.85
+     "Crédito pessoal não consignado - Prefixado": 215.87
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -15818,8 +15818,10 @@
     "pct_carteira_inst": 24.8,
     "npl_inst_pct": 3.77,
     "basileia_pct": 24.87,
-    "taxas_novas": null,
-    "taxa_casamento": null,
+    "taxas_novas": {
+     "Crédito pessoal não consignado - Prefixado": 36.46
+    },
+    "taxa_casamento": "nome",
     "npl_prod_est": {
      "pct": 1.47,
      "m_produto": 0.93,
@@ -16219,7 +16221,7 @@
     "npl_inst_pct": 5.36,
     "basileia_pct": 19.07,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 53.71
+     "Crédito pessoal não consignado - Prefixado": 53.51
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -16905,7 +16907,7 @@
     "npl_inst_pct": 5.84,
     "basileia_pct": 15.55,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 295.32
+     "Crédito pessoal não consignado - Prefixado": 325.5
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -16932,7 +16934,7 @@
     "npl_inst_pct": 5.84,
     "basileia_pct": 15.55,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 295.32
+     "Crédito pessoal não consignado - Prefixado": 325.5
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -17084,7 +17086,7 @@
     "npl_inst_pct": 1.82,
     "basileia_pct": 16.48,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 53.71
+     "Crédito pessoal não consignado - Prefixado": 53.51
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -17336,7 +17338,7 @@
     "npl_inst_pct": 9.56,
     "basileia_pct": 43.46,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 53.71
+     "Crédito pessoal não consignado - Prefixado": 53.51
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -17563,7 +17565,7 @@
     "npl_inst_pct": 10.35,
     "basileia_pct": 13.35,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 84.88
+     "Crédito pessoal não consignado - Prefixado": 84.89
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -17590,7 +17592,7 @@
     "npl_inst_pct": 10.35,
     "basileia_pct": 13.35,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 84.88
+     "Crédito pessoal não consignado - Prefixado": 84.89
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -18781,7 +18783,7 @@
     "npl_inst_pct": 17.34,
     "basileia_pct": 38.92,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 440.57
+     "Crédito pessoal não consignado - Prefixado": 440.22
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -19283,7 +19285,7 @@
     "npl_inst_pct": 3.58,
     "basileia_pct": 98.18,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 53.71
+     "Crédito pessoal não consignado - Prefixado": 53.51
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -19392,7 +19394,7 @@
     "npl_inst_pct": 15.38,
     "basileia_pct": 15.88,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 26.25
+     "Crédito pessoal não consignado - Prefixado": 26.19
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -19419,7 +19421,7 @@
     "npl_inst_pct": 15.38,
     "basileia_pct": 15.88,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 26.25
+     "Crédito pessoal não consignado - Prefixado": 26.19
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -19778,7 +19780,7 @@
     "npl_inst_pct": 0.55,
     "basileia_pct": 13.44,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 31.77
+     "Crédito pessoal não consignado - Prefixado": 32.66
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -20337,7 +20339,7 @@
     "npl_inst_pct": 0.94,
     "basileia_pct": 103.48,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 53.71
+     "Crédito pessoal não consignado - Prefixado": 53.51
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -20464,7 +20466,7 @@
     "npl_inst_pct": 2.7,
     "basileia_pct": 21.32,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 65.6
+     "Crédito pessoal não consignado - Prefixado": 65.83
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -20491,7 +20493,7 @@
     "npl_inst_pct": 2.7,
     "basileia_pct": 21.32,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 65.6
+     "Crédito pessoal não consignado - Prefixado": 65.83
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -20518,7 +20520,7 @@
     "npl_inst_pct": 0.25,
     "basileia_pct": 17.46,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -20995,7 +20997,7 @@
     "npl_inst_pct": 0.05,
     "basileia_pct": 108.4,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 53.71
+     "Crédito pessoal não consignado - Prefixado": 53.51
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -21229,7 +21231,7 @@
     "npl_inst_pct": 0.28,
     "basileia_pct": 15.78,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 23.42
+     "Crédito pessoal não consignado - Prefixado": 26.02
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -21256,7 +21258,7 @@
     "npl_inst_pct": 0.28,
     "basileia_pct": 15.78,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 23.42
+     "Crédito pessoal não consignado - Prefixado": 26.02
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -21549,7 +21551,7 @@
     "npl_inst_pct": 0.04,
     "basileia_pct": 125.59,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 660.56
+     "Crédito pessoal não consignado - Prefixado": 652.87
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -22433,7 +22435,7 @@
     "npl_inst_pct": null,
     "basileia_pct": 49.82,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 53.71
+     "Crédito pessoal não consignado - Prefixado": 53.51
     },
     "taxa_casamento": "nome"
    },
@@ -22451,7 +22453,7 @@
     "npl_inst_pct": null,
     "basileia_pct": 49.82,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 53.71
+     "Crédito pessoal não consignado - Prefixado": 53.51
     },
     "taxa_casamento": "nome"
    },
@@ -23260,7 +23262,7 @@
     "npl_inst_pct": 2.03,
     "basileia_pct": 100.14,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 53.71
+     "Crédito pessoal não consignado - Prefixado": 53.51
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -24658,7 +24660,7 @@
     "npl_inst_pct": 3.88,
     "basileia_pct": 117.9,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 40.06
+     "Crédito pessoal não consignado - Prefixado": 39.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -25117,7 +25119,7 @@
     "npl_inst_pct": 0.9,
     "basileia_pct": 117.16,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 53.71
+     "Crédito pessoal não consignado - Prefixado": 53.51
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -25169,7 +25171,7 @@
     "npl_inst_pct": 8.75,
     "basileia_pct": 15.86,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 53.71
+     "Crédito pessoal não consignado - Prefixado": 53.51
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -25196,7 +25198,7 @@
     "npl_inst_pct": 0.94,
     "basileia_pct": 111.73,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 40.06
+     "Crédito pessoal não consignado - Prefixado": 39.72
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -25496,7 +25498,7 @@
     "npl_inst_pct": 44.64,
     "basileia_pct": 15.51,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 22.98
+     "Crédito pessoal não consignado - Prefixado": 22.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -25673,7 +25675,7 @@
     "npl_inst_pct": 3.24,
     "basileia_pct": 93.66,
     "taxas_novas": {
-     "Crédito pessoal não consignado - Prefixado": 56.62
+     "Crédito pessoal não consignado - Prefixado": 56.16
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -26564,14 +26566,14 @@
     {
      "segmento": "PESSOA FÍSICA",
      "modalidade": "Crédito pessoal não consignado - Prefixado",
-     "inicio": "2026-12-02",
-     "fim": "2026-12-08",
-     "n_inst": 78,
-     "mediana_aa": 111.81,
-     "p25_aa": 40.06,
-     "p75_aa": 260.05,
+     "inicio": "2026-12-03",
+     "fim": "2026-12-09",
+     "n_inst": 79,
+     "mediana_aa": 117.99,
+     "p25_aa": 51.93,
+     "p75_aa": 253.15,
      "min_aa": 0.0,
-     "max_aa": 912.83,
+     "max_aa": 934.0,
      "moeda_estrangeira": false,
      "serie": [
       {
@@ -27093,19 +27095,19 @@
        "n": 79
       },
       {
-       "inicio": "2026-12-02",
-       "mediana_aa": 111.81,
-       "p25_aa": 40.06,
-       "p75_aa": 260.05,
-       "n": 78
+       "inicio": "2026-12-03",
+       "mediana_aa": 117.99,
+       "p25_aa": 51.93,
+       "p75_aa": 253.15,
+       "n": 79
       }
      ],
      "por_segmento": {
       "S1": {
        "n": 11,
-       "mediana_aa": 59.85,
-       "p25_aa": 38.4,
-       "p75_aa": 87.9,
+       "mediana_aa": 59.57,
+       "p25_aa": 37.95,
+       "p75_aa": 104.38,
        "serie": [
         {
          "inicio": "2025-07-08",
@@ -27626,19 +27628,19 @@
          "n": 11
         },
         {
-         "inicio": "2026-12-02",
-         "mediana_aa": 59.85,
-         "p25_aa": 38.4,
-         "p75_aa": 87.9,
+         "inicio": "2026-12-03",
+         "mediana_aa": 59.57,
+         "p25_aa": 37.95,
+         "p75_aa": 104.38,
          "n": 11
         }
        ]
       },
       "S2": {
        "n": 7,
-       "mediana_aa": 40.06,
-       "p25_aa": 39.96,
-       "p75_aa": 52.15,
+       "mediana_aa": 39.72,
+       "p25_aa": 38.1,
+       "p75_aa": 51.93,
        "serie": [
         {
          "inicio": "2025-07-08",
@@ -28159,19 +28161,19 @@
          "n": 7
         },
         {
-         "inicio": "2026-12-02",
-         "mediana_aa": 40.06,
-         "p25_aa": 39.96,
-         "p75_aa": 52.15,
+         "inicio": "2026-12-03",
+         "mediana_aa": 39.72,
+         "p25_aa": 38.1,
+         "p75_aa": 51.93,
          "n": 7
         }
        ]
       },
       "S3": {
        "n": 18,
-       "mediana_aa": 84.08,
-       "p25_aa": 31.77,
-       "p75_aa": 183.5,
+       "mediana_aa": 83.39,
+       "p25_aa": 32.66,
+       "p75_aa": 181.62,
        "serie": [
         {
          "inicio": "2025-07-08",
@@ -28692,19 +28694,19 @@
          "n": 18
         },
         {
-         "inicio": "2026-12-02",
-         "mediana_aa": 84.08,
-         "p25_aa": 31.77,
-         "p75_aa": 183.5,
+         "inicio": "2026-12-03",
+         "mediana_aa": 83.39,
+         "p25_aa": 32.66,
+         "p75_aa": 181.62,
          "n": 18
         }
        ]
       },
       "S4": {
-       "n": 32,
-       "mediana_aa": 255.2,
-       "p25_aa": 72.32,
-       "p75_aa": 345.05,
+       "n": 33,
+       "mediana_aa": 215.87,
+       "p25_aa": 84.89,
+       "p75_aa": 336.3,
        "serie": [
         {
          "inicio": "2025-07-08",
@@ -29225,19 +29227,19 @@
          "n": 33
         },
         {
-         "inicio": "2026-12-02",
-         "mediana_aa": 255.2,
-         "p25_aa": 72.32,
-         "p75_aa": 345.05,
-         "n": 32
+         "inicio": "2026-12-03",
+         "mediana_aa": 215.87,
+         "p25_aa": 84.89,
+         "p75_aa": 336.3,
+         "n": 33
         }
        ]
       },
       "S5": {
        "n": 10,
-       "mediana_aa": 219.22,
-       "p25_aa": 138.68,
-       "p75_aa": 284.68,
+       "mediana_aa": 218.75,
+       "p25_aa": 137.57,
+       "p75_aa": 283.44,
        "serie": [
         {
          "inicio": "2025-07-09",
@@ -29758,10 +29760,10 @@
          "n": 10
         },
         {
-         "inicio": "2026-12-02",
-         "mediana_aa": 219.22,
-         "p25_aa": 138.68,
-         "p75_aa": 284.68,
+         "inicio": "2026-12-03",
+         "mediana_aa": 218.75,
+         "p25_aa": 137.57,
+         "p75_aa": 283.44,
          "n": 10
         }
        ]
@@ -29789,8 +29791,8 @@
       {
        "cnpj8": "58160789",
        "nome": "BCO SAFRA S.A.",
-       "taxa_am": 1.61,
-       "taxa_aa": 21.06,
+       "taxa_am": 1.6,
+       "taxa_aa": 21.04,
        "posicao": 3,
        "cod_congl": "C0080109",
        "sr": "S2"
@@ -29808,26 +29810,17 @@
        "cnpj8": "00416968",
        "nome": "BANCO INTER",
        "taxa_am": 1.74,
-       "taxa_aa": 22.98,
+       "taxa_aa": 22.94,
        "posicao": 5,
        "cod_congl": "C0080996",
        "sr": "S3"
       },
       {
-       "cnpj8": "41498340",
-       "nome": "TENTOS S.A. CFI",
-       "taxa_am": 1.77,
-       "taxa_aa": 23.42,
-       "posicao": 6,
-       "cod_congl": "C0085788",
-       "sr": "S4"
-      },
-      {
        "cnpj8": "61348538",
        "nome": "BCO C6 CONSIG",
-       "taxa_am": 1.8,
-       "taxa_aa": 23.93,
-       "posicao": 7,
+       "taxa_am": 1.81,
+       "taxa_aa": 23.96,
+       "posicao": 6,
        "cod_congl": "C0084844",
        "sr": "S3"
       },
@@ -29836,25 +29829,25 @@
        "nome": "BANCO ORIGINAL",
        "taxa_am": 1.84,
        "taxa_aa": 24.48,
-       "posicao": 8,
+       "posicao": 7,
        "cod_congl": "C0080903",
        "sr": "S3"
       },
       {
-       "cnpj8": "04902979",
-       "nome": "BCO DA AMAZONIA S.A.",
-       "taxa_am": 1.9,
-       "taxa_aa": 25.34,
-       "posicao": 9,
-       "cod_congl": "C0081249",
-       "sr": "S3"
+       "cnpj8": "41498340",
+       "nome": "TENTOS S.A. CFI",
+       "taxa_am": 1.95,
+       "taxa_aa": 26.02,
+       "posicao": 8,
+       "cod_congl": "C0085788",
+       "sr": "S4"
       },
       {
        "cnpj8": "35551187",
        "nome": "PLANTAE CFI",
        "taxa_am": 1.96,
-       "taxa_aa": 26.25,
-       "posicao": 10,
+       "taxa_aa": 26.19,
+       "posicao": 9,
        "cod_congl": "C0085630",
        "sr": "S4"
       },
@@ -29862,145 +29855,154 @@
        "cnpj8": "14388334",
        "nome": "PARANA BCO S.A.",
        "taxa_am": 1.98,
-       "taxa_aa": 26.54,
-       "posicao": 11,
+       "taxa_aa": 26.58,
+       "posicao": 10,
        "cod_congl": "C0080233",
        "sr": "S4"
       },
       {
+       "cnpj8": "04902979",
+       "nome": "BCO DA AMAZONIA S.A.",
+       "taxa_am": 2.14,
+       "taxa_aa": 28.91,
+       "posicao": 11,
+       "cod_congl": "C0081249",
+       "sr": "S3"
+      },
+      {
        "cnpj8": "03215790",
        "nome": "BCO TOYOTA DO BRASIL S.A.",
-       "taxa_am": 2.33,
-       "taxa_aa": 31.77,
+       "taxa_am": 2.38,
+       "taxa_aa": 32.66,
        "posicao": 12,
        "cod_congl": "C0081562",
        "sr": "S3"
       },
       {
-       "cnpj8": "60889128",
-       "nome": "BCO SOFISA S.A.",
-       "taxa_am": 2.54,
-       "taxa_aa": 35.16,
-       "posicao": 13,
-       "cod_congl": "C0080271",
-       "sr": "S3"
-      },
-      {
        "cnpj8": "30306294",
        "nome": "BANCO BTG PACTUAL S.A.",
-       "taxa_am": 2.58,
-       "taxa_aa": 35.74,
-       "posicao": 14,
+       "taxa_am": 2.56,
+       "taxa_aa": 35.38,
+       "posicao": 13,
        "cod_congl": "C0080336",
        "sr": "S1"
       },
       {
-       "cnpj8": "31872495",
-       "nome": "BCO C6 S.A.",
-       "taxa_am": 2.63,
-       "taxa_aa": 36.55,
-       "posicao": 15,
-       "cod_congl": "C0084844",
-       "sr": "S3"
-      },
-      {
        "cnpj8": "07207996",
        "nome": "BCO BRADESCO FINANC. S.A.",
-       "taxa_am": 2.65,
-       "taxa_aa": 36.79,
-       "posicao": 16,
+       "taxa_am": 2.62,
+       "taxa_aa": 36.35,
+       "posicao": 14,
        "cod_congl": "C0080075",
        "sr": "S1"
       },
       {
-       "cnpj8": "22639377",
-       "nome": "SINOSSERRA S/A - SCFI",
-       "taxa_am": 2.71,
-       "taxa_aa": 37.85,
-       "posicao": 17,
-       "cod_congl": "C0084552",
+       "cnpj8": "42723848",
+       "nome": "BARU SCFI S/A",
+       "taxa_am": 2.62,
+       "taxa_aa": 36.46,
+       "posicao": 15,
+       "cod_congl": "C0085805",
        "sr": "S4"
+      },
+      {
+       "cnpj8": "31872495",
+       "nome": "BCO C6 S.A.",
+       "taxa_am": 2.64,
+       "taxa_aa": 36.74,
+       "posicao": 16,
+       "cod_congl": "C0084844",
+       "sr": "S3"
       },
       {
        "cnpj8": "07707650",
        "nome": "SANTANDER SCFI S.A.",
-       "taxa_am": 2.75,
-       "taxa_aa": 38.4,
-       "posicao": 18,
+       "taxa_am": 2.72,
+       "taxa_aa": 37.95,
+       "posicao": 17,
        "cod_congl": "C0080185",
        "sr": "S1"
       },
       {
        "cnpj8": "33264668",
        "nome": "BCO XP S.A.",
-       "taxa_am": 2.84,
-       "taxa_aa": 39.96,
-       "posicao": 19,
+       "taxa_am": 2.73,
+       "taxa_aa": 38.1,
+       "posicao": 18,
        "cod_congl": "C0082475",
        "sr": "S2"
       },
       {
        "cnpj8": "59588111",
        "nome": "BCO VOTORANTIM S.A.",
-       "taxa_am": 2.85,
-       "taxa_aa": 40.06,
-       "posicao": 20,
+       "taxa_am": 2.83,
+       "taxa_aa": 39.72,
+       "posicao": 19,
        "cod_congl": "C0080484",
        "sr": "S2"
       },
       {
        "cnpj8": "90400888",
        "nome": "BCO SANTANDER (BRASIL) S.A.",
-       "taxa_am": 3.36,
-       "taxa_aa": 48.71,
-       "posicao": 21,
+       "taxa_am": 3.4,
+       "taxa_aa": 49.34,
+       "posicao": 20,
        "cod_congl": "C0080185",
        "sr": "S1"
       },
       {
        "cnpj8": "92702067",
        "nome": "BCO DO ESTADO DO RS S.A.",
-       "taxa_am": 3.56,
-       "taxa_aa": 52.15,
-       "posicao": 22,
+       "taxa_am": 3.55,
+       "taxa_aa": 51.93,
+       "posicao": 21,
        "cod_congl": "C0080154",
        "sr": "S2"
       },
       {
        "cnpj8": "00000000",
        "nome": "BCO DO BRASIL S.A.",
-       "taxa_am": 3.65,
-       "taxa_aa": 53.71,
-       "posicao": 23,
+       "taxa_am": 3.64,
+       "taxa_aa": 53.51,
+       "posicao": 22,
        "cod_congl": "C0080329",
        "sr": "S1"
       },
       {
        "cnpj8": "92228410",
        "nome": "OMNI SA CFI",
-       "taxa_am": 3.81,
-       "taxa_aa": 56.62,
-       "posicao": 24,
+       "taxa_am": 3.78,
+       "taxa_aa": 56.16,
+       "posicao": 23,
        "cod_congl": "C0080460",
        "sr": "S4"
       },
       {
+       "cnpj8": "07237373",
+       "nome": "BCO DO NORDESTE DO BRASIL S.A.",
+       "taxa_am": 3.92,
+       "taxa_aa": 58.54,
+       "posicao": 24,
+       "cod_congl": "C0081593",
+       "sr": "S2"
+      },
+      {
        "cnpj8": "00360305",
        "nome": "CAIXA ECONOMICA FEDERAL",
-       "taxa_am": 3.99,
-       "taxa_aa": 59.85,
+       "taxa_am": 3.97,
+       "taxa_aa": 59.57,
        "posicao": 25,
        "cod_congl": "C0080738",
        "sr": "S1"
       },
       {
-       "cnpj8": "07237373",
-       "nome": "BCO DO NORDESTE DO BRASIL S.A.",
+       "cnpj8": "60889128",
+       "nome": "BCO SOFISA S.A.",
        "taxa_am": 4.02,
-       "taxa_aa": 60.4,
+       "taxa_aa": 60.47,
        "posicao": 26,
-       "cod_congl": "C0081593",
-       "sr": "S2"
+       "cod_congl": "C0080271",
+       "sr": "S3"
       },
       {
        "cnpj8": "13009717",
@@ -30012,109 +30014,109 @@
        "sr": "S4"
       },
       {
-       "cnpj8": "00556603",
-       "nome": "BANCO BARI S.A.",
-       "taxa_am": 4.29,
-       "taxa_aa": 65.6,
-       "posicao": 28,
-       "cod_congl": "C0080893",
-       "sr": "S4"
-      },
-      {
        "cnpj8": "60701190",
        "nome": "ITAÚ UNIBANCO S.A.",
-       "taxa_am": 4.34,
-       "taxa_aa": 66.44,
-       "posicao": 29,
+       "taxa_am": 4.28,
+       "taxa_aa": 65.27,
+       "posicao": 28,
        "cod_congl": "C0080099",
        "sr": "S1"
       },
       {
-       "cnpj8": "68900810",
-       "nome": "BCO RENDIMENTO S.A.",
-       "taxa_am": 4.64,
-       "taxa_aa": 72.32,
-       "posicao": 30,
-       "cod_congl": "C0080659",
+       "cnpj8": "00556603",
+       "nome": "BANCO BARI S.A.",
+       "taxa_am": 4.31,
+       "taxa_aa": 65.83,
+       "posicao": 29,
+       "cod_congl": "C0080893",
        "sr": "S4"
       },
       {
        "cnpj8": "28127603",
        "nome": "BCO BANESTES S.A.",
-       "taxa_am": 4.67,
-       "taxa_aa": 72.97,
-       "posicao": 31,
+       "taxa_am": 4.65,
+       "taxa_aa": 72.46,
+       "posicao": 30,
        "cod_congl": "C0080147",
        "sr": "S3"
       },
       {
-       "cnpj8": "00411939",
-       "nome": "FINAMAX S.A. CFI",
-       "taxa_am": 4.75,
-       "taxa_aa": 74.47,
-       "posicao": 32,
-       "cod_congl": "C0083436",
-       "sr": "S5"
-      },
-      {
-       "cnpj8": "02682287",
-       "nome": "PAN FINAN",
-       "taxa_am": 5.17,
-       "taxa_aa": 83.02,
-       "posicao": 33,
-       "cod_congl": "C0080336",
-       "sr": "S1"
-      },
-      {
        "cnpj8": "04862600",
        "nome": "PORTOSEG S.A. CFI",
-       "taxa_am": 5.22,
-       "taxa_aa": 84.08,
-       "posicao": 34,
+       "taxa_am": 5.18,
+       "taxa_aa": 83.39,
+       "posicao": 31,
        "cod_congl": "C0080642",
        "sr": "S3"
       },
       {
        "cnpj8": "06249129",
        "nome": "RPW S.A. SCFI",
-       "taxa_am": 5.25,
-       "taxa_aa": 84.88,
-       "posicao": 35,
+       "taxa_am": 5.26,
+       "taxa_aa": 84.89,
+       "posicao": 32,
        "cod_congl": "C0083209",
        "sr": "S4"
       },
       {
        "cnpj8": "60746948",
        "nome": "BCO BRADESCO S.A.",
-       "taxa_am": 5.4,
-       "taxa_aa": 87.9,
-       "posicao": 36,
+       "taxa_am": 5.33,
+       "taxa_aa": 86.58,
+       "posicao": 33,
        "cod_congl": "C0080075",
        "sr": "S1"
+      },
+      {
+       "cnpj8": "68900810",
+       "nome": "BCO RENDIMENTO S.A.",
+       "taxa_am": 5.34,
+       "taxa_aa": 86.61,
+       "posicao": 34,
+       "cod_congl": "C0080659",
+       "sr": "S4"
+      },
+      {
+       "cnpj8": "00411939",
+       "nome": "FINAMAX S.A. CFI",
+       "taxa_am": 5.36,
+       "taxa_aa": 87.06,
+       "posicao": 35,
+       "cod_congl": "C0083436",
+       "sr": "S5"
       },
       {
        "cnpj8": "00000208",
        "nome": "BRB - BCO DE BRASILIA S.A.",
        "taxa_am": 5.42,
-       "taxa_aa": 88.29,
-       "posicao": 37,
+       "taxa_aa": 88.46,
+       "posicao": 36,
        "cod_congl": "C0080288",
        "sr": "S3"
       },
       {
        "cnpj8": "10264663",
        "nome": "BANCOSEGURO S.A.",
-       "taxa_am": 5.45,
-       "taxa_aa": 88.94,
-       "posicao": 38,
+       "taxa_am": 5.48,
+       "taxa_aa": 89.69,
+       "posicao": 37,
        "cod_congl": "C0084813",
        "sr": "S3"
       },
       {
+       "cnpj8": "02682287",
+       "nome": "PAN FINAN",
+       "taxa_am": 6.14,
+       "taxa_aa": 104.38,
+       "posicao": 38,
+       "cod_congl": "C0080336",
+       "sr": "S1"
+      },
+      {
        "cnpj8": "30680829",
        "nome": "NU FINANCEIRA S.A. CFI",
-       "taxa_am": 6.45,
-       "taxa_aa": 111.81,
+       "taxa_am": 6.51,
+       "taxa_aa": 113.1,
        "posicao": 39,
        "cod_congl": "C0084693",
        "sr": "S2"
@@ -30122,18 +30124,27 @@
       {
        "cnpj8": "04814563",
        "nome": "BCO AFINZ S.A. - BM",
-       "taxa_am": 6.69,
-       "taxa_aa": 117.41,
+       "taxa_am": 6.71,
+       "taxa_aa": 117.99,
        "posicao": 40,
        "cod_congl": "C0083539",
        "sr": "S4"
       },
       {
+       "cnpj8": "09464032",
+       "nome": "MIDWAY S.A. - SCFI",
+       "taxa_am": 6.86,
+       "taxa_aa": 121.6,
+       "posicao": 41,
+       "cod_congl": "C0083553",
+       "sr": "S4"
+      },
+      {
        "cnpj8": "27098060",
        "nome": "BANCO DIGIO",
-       "taxa_am": 6.91,
-       "taxa_aa": 122.89,
-       "posicao": 41,
+       "taxa_am": 6.97,
+       "taxa_aa": 124.4,
+       "posicao": 42,
        "cod_congl": "C0080075",
        "sr": "S1"
       },
@@ -30141,43 +30152,34 @@
        "cnpj8": "04913711",
        "nome": "BCO DO EST. DO PA S.A.",
        "taxa_am": 7.01,
-       "taxa_aa": 125.56,
-       "posicao": 42,
+       "taxa_aa": 125.49,
+       "posicao": 43,
        "cod_congl": "C0081586",
        "sr": "S3"
       },
       {
        "cnpj8": "06040559",
        "nome": "KREDILIG S.A. - CFI",
-       "taxa_am": 7.52,
-       "taxa_aa": 138.68,
-       "posicao": 43,
+       "taxa_am": 7.48,
+       "taxa_aa": 137.57,
+       "posicao": 44,
        "cod_congl": "C0083498",
        "sr": "S5"
       },
       {
        "cnpj8": "11285104",
        "nome": "NEON FINANCEIRA - SCFI S.A.",
-       "taxa_am": 7.67,
-       "taxa_aa": 142.74,
-       "posicao": 44,
-       "cod_congl": "C0085702",
-       "sr": "S4"
-      },
-      {
-       "cnpj8": "09464032",
-       "nome": "MIDWAY S.A. - SCFI",
-       "taxa_am": 7.86,
-       "taxa_aa": 148.0,
+       "taxa_am": 7.66,
+       "taxa_aa": 142.42,
        "posicao": 45,
-       "cod_congl": "C0083553",
+       "cod_congl": "C0085702",
        "sr": "S4"
       },
       {
        "cnpj8": "59285411",
        "nome": "BANCO PAN",
-       "taxa_am": 8.2,
-       "taxa_aa": 157.45,
+       "taxa_am": 8.32,
+       "taxa_aa": 161.01,
        "posicao": 46,
        "cod_congl": "C0080336",
        "sr": "S1"
@@ -30192,236 +30194,245 @@
        "sr": "S4"
       },
       {
+       "cnpj8": "54403563",
+       "nome": "BCO ARBI S.A.",
+       "taxa_am": 8.64,
+       "taxa_aa": 170.27,
+       "posicao": 48,
+       "cod_congl": "C0081201",
+       "sr": "S4"
+      },
+      {
        "cnpj8": "10664513",
        "nome": "BCO AGIBANK S.A.",
-       "taxa_am": 8.66,
-       "taxa_aa": 170.92,
-       "posicao": 48,
+       "taxa_am": 8.65,
+       "taxa_aa": 170.71,
+       "posicao": 49,
        "cod_congl": "C0083694",
        "sr": "S3"
       },
       {
        "cnpj8": "20443996",
        "nome": "BECKER FINANCEIRA SA - CFI",
-       "taxa_am": 8.94,
-       "taxa_aa": 179.34,
-       "posicao": 49,
+       "taxa_am": 8.83,
+       "taxa_aa": 176.17,
+       "posicao": 50,
        "cod_congl": "C0084507",
        "sr": "S4"
       },
       {
        "cnpj8": "37679449",
        "nome": "MERCADO CRÉDITO SCFI S.A.",
-       "taxa_am": 9.07,
-       "taxa_aa": 183.5,
-       "posicao": 50,
+       "taxa_am": 9.01,
+       "taxa_aa": 181.62,
+       "posicao": 51,
        "cod_congl": "C0084820",
        "sr": "S3"
       },
       {
        "cnpj8": "09516419",
        "nome": "PICPAY BANK - BANCO MÚLTIPLO S.A",
-       "taxa_am": 9.69,
-       "taxa_aa": 203.26,
-       "posicao": 51,
+       "taxa_am": 9.49,
+       "taxa_aa": 196.94,
+       "posicao": 52,
        "cod_congl": "C0088022",
        "sr": "S3"
       },
       {
        "cnpj8": "59379565",
        "nome": "99PAY SCFI",
-       "taxa_am": 9.72,
-       "taxa_aa": 204.28,
-       "posicao": 52,
+       "taxa_am": 9.64,
+       "taxa_aa": 201.63,
+       "posicao": 53,
        "cod_congl": "C0087793",
+       "sr": "S5"
+      },
+      {
+       "cnpj8": "22639377",
+       "nome": "SINOSSERRA S/A - SCFI",
+       "taxa_am": 10.06,
+       "taxa_aa": 215.87,
+       "posicao": 54,
+       "cod_congl": "C0084552",
+       "sr": "S4"
+      },
+      {
+       "cnpj8": "36321990",
+       "nome": "AGORACRED S/A SCFI",
+       "taxa_am": 10.14,
+       "taxa_aa": 218.75,
+       "posicao": 55,
+       "cod_congl": "C0083618",
        "sr": "S5"
       },
       {
        "cnpj8": "06339468",
        "nome": "GRAZZIOTIN FINANCEIRA S/A",
        "taxa_am": 10.16,
-       "taxa_aa": 219.22,
-       "posicao": 53,
+       "taxa_aa": 219.4,
+       "posicao": 56,
        "cod_congl": "C0083481",
-       "sr": "S5"
-      },
-      {
-       "cnpj8": "36321990",
-       "nome": "AGORACRED S/A SCFI",
-       "taxa_am": 10.18,
-       "taxa_aa": 220.08,
-       "posicao": 54,
-       "cod_congl": "C0083618",
        "sr": "S5"
       },
       {
        "cnpj8": "26225776",
        "nome": "CENTROCRED S.A. CFI",
-       "taxa_am": 10.53,
-       "taxa_aa": 232.47,
-       "posicao": 55,
+       "taxa_am": 10.38,
+       "taxa_aa": 227.21,
+       "posicao": 57,
        "cod_congl": "C0084727",
        "sr": "S5"
       },
       {
        "cnpj8": "43180355",
        "nome": "PEFISA S.A. - C.F.I.",
-       "taxa_am": 10.61,
-       "taxa_aa": 235.41,
-       "posicao": 56,
+       "taxa_am": 10.8,
+       "taxa_aa": 242.53,
+       "posicao": 58,
        "cod_congl": "C0080305",
-       "sr": "S4"
-      },
-      {
-       "cnpj8": "37122487",
-       "nome": "CALCRED S.A.",
-       "taxa_am": 11.14,
-       "taxa_aa": 255.2,
-       "posicao": 57,
-       "cod_congl": "C0088170",
        "sr": "S4"
       },
       {
        "cnpj8": "05676026",
        "nome": "CREDIARE CFI S.A.",
-       "taxa_am": 11.15,
-       "taxa_aa": 255.64,
-       "posicao": 58,
+       "taxa_am": 11.09,
+       "taxa_aa": 253.15,
+       "posicao": 59,
        "cod_congl": "C0085427",
+       "sr": "S4"
+      },
+      {
+       "cnpj8": "37122487",
+       "nome": "CALCRED S.A.",
+       "taxa_am": 11.11,
+       "taxa_aa": 253.95,
+       "posicao": 60,
+       "cod_congl": "C0088170",
        "sr": "S4"
       },
       {
        "cnpj8": "05351887",
        "nome": "ZEMA CFI S/A",
-       "taxa_am": 11.27,
-       "taxa_aa": 260.05,
-       "posicao": 59,
+       "taxa_am": 11.6,
+       "taxa_aa": 273.29,
+       "posicao": 61,
        "cod_congl": "C0083584",
-       "sr": "S4"
-      },
-      {
-       "cnpj8": "63055668",
-       "nome": "MONEE CFI S.A.",
-       "taxa_am": 11.87,
-       "taxa_aa": 284.05,
-       "posicao": 60,
-       "cod_congl": "C0086275",
        "sr": "S4"
       },
       {
        "cnpj8": "11271860",
        "nome": "LEBES FINANCEIRA S.A. - CFI",
-       "taxa_am": 11.88,
-       "taxa_aa": 284.68,
-       "posicao": 61,
+       "taxa_am": 11.85,
+       "taxa_aa": 283.44,
+       "posicao": 62,
        "cod_congl": "C0083656",
        "sr": "S5"
       },
       {
-       "cnpj8": "11970623",
-       "nome": "BCO SENFF S.A.",
-       "taxa_am": 12.14,
-       "taxa_aa": 295.32,
-       "posicao": 62,
-       "cod_congl": "C0083670",
-       "sr": "S4"
-      },
-      {
-       "cnpj8": "54403563",
-       "nome": "BCO ARBI S.A.",
-       "taxa_am": 12.25,
-       "taxa_aa": 300.1,
+       "cnpj8": "63055668",
+       "nome": "MONEE CFI S.A.",
+       "taxa_am": 11.86,
+       "taxa_aa": 283.61,
        "posicao": 63,
-       "cod_congl": "C0081201",
+       "cod_congl": "C0086275",
        "sr": "S4"
       },
       {
        "cnpj8": "60779196",
        "nome": "CREFISA S.A. CFI",
-       "taxa_am": 12.46,
-       "taxa_aa": 309.32,
+       "taxa_am": 12.48,
+       "taxa_aa": 310.15,
        "posicao": 64,
        "cod_congl": "C0083632",
        "sr": "S4"
       },
       {
-       "cnpj8": "17184037",
-       "nome": "BCO MERCANTIL DO BRASIL S.A.",
-       "taxa_am": 12.57,
-       "taxa_aa": 313.98,
+       "cnpj8": "11970623",
+       "nome": "BCO SENFF S.A.",
+       "taxa_am": 12.83,
+       "taxa_aa": 325.5,
        "posicao": 65,
-       "cod_congl": "C0080123",
-       "sr": "S3"
+       "cod_congl": "C0083670",
+       "sr": "S4"
       },
       {
        "cnpj8": "07512441",
        "nome": "HS FINANCEIRA",
-       "taxa_am": 13.25,
-       "taxa_aa": 345.05,
+       "taxa_am": 13.06,
+       "taxa_aa": 336.3,
        "posicao": 66,
        "cod_congl": "C0083522",
        "sr": "S4"
       },
       {
+       "cnpj8": "17184037",
+       "nome": "BCO MERCANTIL DO BRASIL S.A.",
+       "taxa_am": 13.42,
+       "taxa_aa": 353.29,
+       "posicao": 67,
+       "cod_congl": "C0080123",
+       "sr": "S3"
+      },
+      {
        "cnpj8": "04379829",
        "nome": "NEGRESCO S.A. - CFI",
        "taxa_am": 13.46,
-       "taxa_aa": 355.16,
-       "posicao": 67,
+       "taxa_aa": 355.12,
+       "posicao": 68,
        "cod_congl": "C0083450",
        "sr": "S5"
       },
       {
        "cnpj8": "00795423",
        "nome": "BANCO SEMEAR",
-       "taxa_am": 14.33,
-       "taxa_aa": 398.62,
-       "posicao": 68,
-       "cod_congl": "C0081380",
-       "sr": "S4"
-      },
-      {
-       "cnpj8": "15581638",
-       "nome": "FACTA S.A. CFI",
-       "taxa_am": 14.5,
-       "taxa_aa": 408.02,
+       "taxa_am": 14.21,
+       "taxa_aa": 392.47,
        "posicao": 69,
-       "cod_congl": "C0083704",
-       "sr": "S4"
-      },
-      {
-       "cnpj8": "05192316",
-       "nome": "VIA CERTA FINANCIADORA S.A. - CFI",
-       "taxa_am": 14.58,
-       "taxa_aa": 411.87,
-       "posicao": 70,
-       "cod_congl": "C0080831",
+       "cod_congl": "C0081380",
        "sr": "S4"
       },
       {
        "cnpj8": "27351731",
        "nome": "REALIZE SCFI S.A.",
        "taxa_am": 14.62,
-       "taxa_aa": 413.98,
-       "posicao": 71,
+       "taxa_aa": 414.12,
+       "posicao": 70,
        "cod_congl": "C0084703",
+       "sr": "S4"
+      },
+      {
+       "cnpj8": "05192316",
+       "nome": "VIA CERTA FINANCIADORA S.A. - CFI",
+       "taxa_am": 14.76,
+       "taxa_aa": 421.96,
+       "posicao": 71,
+       "cod_congl": "C0080831",
        "sr": "S4"
       },
       {
        "cnpj8": "61186680",
        "nome": "BCO BMG S.A.",
-       "taxa_am": 14.74,
-       "taxa_aa": 420.67,
+       "taxa_am": 14.83,
+       "taxa_aa": 425.71,
        "posicao": 72,
        "cod_congl": "C0080178",
        "sr": "S3"
       },
       {
+       "cnpj8": "15581638",
+       "nome": "FACTA S.A. CFI",
+       "taxa_am": 14.89,
+       "taxa_aa": 428.86,
+       "posicao": 73,
+       "cod_congl": "C0083704",
+       "sr": "S4"
+      },
+      {
        "cnpj8": "07799277",
        "nome": "VALOR S/A SCFI",
-       "taxa_am": 15.1,
-       "taxa_aa": 440.57,
-       "posicao": 73,
+       "taxa_am": 15.09,
+       "taxa_aa": 440.22,
+       "posicao": 74,
        "cod_congl": "C0083223",
        "sr": "S5"
       },
@@ -30429,44 +30440,44 @@
        "cnpj8": "05503849",
        "nome": "CLOUDWALK FINANCEIRA S.A. CFI",
        "taxa_am": 15.27,
-       "taxa_aa": 450.23,
-       "posicao": 74,
-       "cod_congl": "C0086581",
-       "sr": "S4"
-      },
-      {
-       "cnpj8": "91669747",
-       "nome": "DM SCFI",
-       "taxa_am": 17.47,
-       "taxa_aa": 590.31,
+       "taxa_aa": 450.32,
        "posicao": 75,
-       "cod_congl": "C0083467",
+       "cod_congl": "C0086581",
        "sr": "S4"
       },
       {
        "cnpj8": "62232889",
        "nome": "BCO DAYCOVAL S.A",
-       "taxa_am": 17.49,
-       "taxa_aa": 592.07,
+       "taxa_am": 17.5,
+       "taxa_aa": 592.75,
        "posicao": 76,
        "cod_congl": "C0081744",
        "sr": "S3"
       },
       {
+       "cnpj8": "91669747",
+       "nome": "DM SCFI",
+       "taxa_am": 18.13,
+       "taxa_aa": 638.17,
+       "posicao": 77,
+       "cod_congl": "C0083467",
+       "sr": "S4"
+      },
+      {
        "cnpj8": "36947229",
        "nome": "COBUCCIO S.A. SCFI",
-       "taxa_am": 18.42,
-       "taxa_aa": 660.56,
-       "posicao": 77,
+       "taxa_am": 18.32,
+       "taxa_aa": 652.87,
+       "posicao": 78,
        "cod_congl": "C0085173",
        "sr": "S4"
       },
       {
        "cnpj8": "37241230",
        "nome": "SUMUP SCFI S.A",
-       "taxa_am": 21.28,
-       "taxa_aa": 912.83,
-       "posicao": 78,
+       "taxa_am": 21.49,
+       "taxa_aa": 934.0,
+       "posicao": 79,
        "cod_congl": "C0085238",
        "sr": "S4"
       }
