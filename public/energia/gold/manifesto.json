@@ -1,18 +1,18 @@
 {
  "dominio": "energia",
  "gold": "manifesto.json",
- "gerado_em": "2026-12-23T16:05:27Z",
+ "gerado_em": "2026-12-24T16:01:11Z",
  "versao_pipeline": "energia-0.1.0",
- "versao_codigo": "fcf091a0d99a",
+ "versao_codigo": "cc77889158ce",
  "disponivel": true,
- "id_publicacao": "9df54369d7c5ca8e735d0882a20c5299b7edc42a498e7de308f7361825662964",
+ "id_publicacao": "65b7ec84fe14a3735a3e82e3e407ea8f270d5f12e7f5afb394b8feedcf591547",
  "regra_id": "sha256 da lista JSON [caminho, bytes, sha256] de todos os arquivos listados, em ordem de caminho (separadores sem espaço, UTF-8): o mesmo conjunto de bytes tem o mesmo id.",
  "completo": true,
  "fora_do_manifesto": [],
  "repositorio": "https://github.com/genarolins1975/scrutiniums",
  "totais": {
   "arquivos": 292,
-  "bytes": 219731202,
+  "bytes": 219821605,
   "geometrias": 2,
   "golds": 33,
   "series": 232,
@@ -187,8 +187,8 @@
    "caminho": "/energia/gold/modelos.json",
    "tipo": "gold",
    "bytes": 28519,
-   "sha256": "278adb0d842a4e4e4e865bdc3920d468a566fb9c6171026c5150694aa5d14dcd",
-   "gerado_em": "2026-12-23T16:03:43Z",
+   "sha256": "b64c91a7c462ee2d1b6a0504353fe031e4627ec4b1023ccefc95a59c2c408384",
+   "gerado_em": "2026-12-24T15:59:30Z",
    "disponivel": true
   },
   {
@@ -218,17 +218,17 @@
   {
    "caminho": "/energia/gold/previsoes.json",
    "tipo": "gold",
-   "bytes": 68871,
-   "sha256": "8439f033386f2166fba0c39dc8cc10e69183453b1bef472d17cbd89c54d72b49",
-   "gerado_em": "2026-12-23T16:03:43Z",
+   "bytes": 68825,
+   "sha256": "fff34cccbe6b43033512a8ecf4a84e52cb3b3130ed012fc5ae0d330c0a2d2b22",
+   "gerado_em": "2026-12-24T15:59:30Z",
    "disponivel": true
   },
   {
    "caminho": "/energia/gold/previsoes_desempenho.json",
    "tipo": "gold",
-   "bytes": 444134,
-   "sha256": "0b340e766987eebbb09abf55e0b297cc566c76fea263a876922c4200810dc68a",
-   "gerado_em": "2026-12-23T16:04:59Z",
+   "bytes": 448629,
+   "sha256": "46d11b3c06ee144ca7afad86df402eb8bf220b2b34e312ac4f04692e8df6c82b",
+   "gerado_em": "2026-12-24T16:00:45Z",
    "disponivel": true
   },
   {
@@ -3872,7 +3872,7 @@
    "caminho": "/energia/series/previsoes_ajustes_c2.csv",
    "tipo": "serie",
    "bytes": 1364255,
-   "sha256": "0474ee03d6d7fe2900121570f705c013f86bca045668313c654f16e1e7b67190",
+   "sha256": "b96391e09a17282f47a0e1d367cb94c4a9094d7f54dddaa4451af9c9d09e46e4",
    "colunas": [
     "origem_ajuste",
     "modelo",
@@ -3902,8 +3902,8 @@
   {
    "caminho": "/energia/series/previsoes_emissoes.csv",
    "tipo": "serie",
-   "bytes": 954386,
-   "sha256": "7c3570be7175d294d91c0feecef7b124410548496683e41b6cf49ddc4b9e6f45",
+   "bytes": 967046,
+   "sha256": "356e22b040399424c7e0e9f9925ef3f2f757eebf94177c8ab1c70a2e1ab57fa6",
    "colunas": [
     "forecast_id",
     "run_id",
@@ -3935,7 +3935,7 @@
     "substitui",
     "anterior"
    ],
-   "linhas": 2156,
+   "linhas": 2184,
    "dicionario": true,
    "parquet": null
   },
@@ -3960,8 +3960,8 @@
   {
    "caminho": "/energia/series/previsoes_emissoes_2026-12.json",
    "tipo": "serie",
-   "bytes": 1995041,
-   "sha256": "90a574d5add5262f131ff37622f883b3641a6b62ad9937bd536356c9aa743340"
+   "bytes": 2068335,
+   "sha256": "15799385accc67c5c48571409408b3c39e7829fcd6e87dcfa3dd2d1add69396b"
   },
   {
    "caminho": "/energia/series/qualidade_atendimento.csv",
