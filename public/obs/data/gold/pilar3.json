@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-23T17:23:06+00:00",
+ "gerado_em": "2026-12-24T16:42:26+00:00",
  "titulo": "Liquidez e capital — Pilar 3 (KM1)",
  "metricas": {
   "icp_pct": {
@@ -2946,6 +2946,10 @@
      {
       "p": "2026-2",
       "v": 5.0
+     },
+     {
+      "p": "2026-3",
+      "v": 5.0
      }
     ],
     "alavancagem_pct": [
@@ -2968,6 +2972,10 @@
      {
       "p": "2026-2",
       "v": 16.97
+     },
+     {
+      "p": "2026-3",
+      "v": 17.09
      }
     ],
     "basileia_pct": [
@@ -2990,6 +2998,10 @@
      {
       "p": "2026-2",
       "v": 19.87
+     },
+     {
+      "p": "2026-3",
+      "v": 19.56
      }
     ],
     "icp_pct": [
@@ -3012,6 +3024,10 @@
      {
       "p": "2026-2",
       "v": 19.87
+     },
+     {
+      "p": "2026-3",
+      "v": 19.56
      }
     ],
     "margem_capital_principal_pct": [
@@ -3034,6 +3050,10 @@
      {
       "p": "2026-2",
       "v": 12.58
+     },
+     {
+      "p": "2026-3",
+      "v": 12.78
      }
     ],
     "nivel1_pct": [
@@ -3056,18 +3076,22 @@
      {
       "p": "2026-2",
       "v": 19.87
+     },
+     {
+      "p": "2026-3",
+      "v": 19.56
      }
     ]
    },
    "ultimo": {
     "acp_total_pct": 5.0,
-    "alavancagem_pct": 16.97,
-    "basileia_pct": 19.87,
-    "icp_pct": 19.87,
-    "margem_capital_principal_pct": 12.58,
-    "nivel1_pct": 19.87
+    "alavancagem_pct": 17.09,
+    "basileia_pct": 19.56,
+    "icp_pct": 19.56,
+    "margem_capital_principal_pct": 12.78,
+    "nivel1_pct": 19.56
    },
-   "periodo_ultimo": "2026-2"
+   "periodo_ultimo": "2026-3"
   },
   {
    "cnpj8": "53518684",

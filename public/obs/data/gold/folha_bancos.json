@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-23T17:23:06+00:00",
+ "gerado_em": "2026-12-24T16:42:26+00:00",
  "titulo": "Quem banca a folha dos servidores",
  "leiloes": [
   {
@@ -132,7 +132,7 @@
  "pncp": {
   "disponivel": true,
   "total_contratos_if": 343,
-  "total_editais": 1262,
+  "total_editais": 1267,
   "backfill_completo": false,
   "ranking": [
    {
@@ -1153,6 +1153,51 @@
   ],
   "editais_recentes": [
    {
+    "ente": "MUNICIPIO DE SAO VICENTE",
+    "municipio": "São Vicente",
+    "uf": "RN",
+    "modalidade": "Dispensa",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-24",
+    "url": "https://pncp.gov.br/compras/08308470000129/2026/54"
+   },
+   {
+    "ente": "MUNICIPIO DE DIVISOPOLIS",
+    "municipio": "Divisópolis",
+    "uf": "MG",
+    "modalidade": "Pregão - Eletrônico",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-23",
+    "url": "https://pncp.gov.br/compras/66234311000123/2026/24"
+   },
+   {
+    "ente": "MUNICIPIO DE SAO VICENTE FERRER",
+    "municipio": "São Vicente Férrer",
+    "uf": "PE",
+    "modalidade": "Pregão - Eletrônico",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-23",
+    "url": "https://pncp.gov.br/compras/11361896000150/2026/33"
+   },
+   {
+    "ente": "MUNICIPIO DE DIVINO DAS LARANJEIRAS",
+    "municipio": "Divino das Laranjeiras",
+    "uf": "MG",
+    "modalidade": "Pregão - Eletrônico",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-23",
+    "url": "https://pncp.gov.br/compras/18357079000178/2026/40"
+   },
+   {
+    "ente": "INSTITUTO DE PREVIDENCIA DO SERVIDOR MUNICIPAL DE TAQUARITIN",
+    "municipio": "Taquaritinga",
+    "uf": "SP",
+    "modalidade": "Pregão - Eletrônico",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-22",
+    "url": "https://pncp.gov.br/compras/03321503000157/2026/8"
+   },
+   {
     "ente": "MUNICIPIO DE CAMBUI",
     "municipio": "Cambuí",
     "uf": "MG",
@@ -1169,6 +1214,15 @@
     "situacao": "Divulgada no PNCP",
     "publicacao": "2026-12-21",
     "url": "https://pncp.gov.br/compras/18675975000185/2026/166"
+   },
+   {
+    "ente": "MUNICIPIO DE PATO BRANCO",
+    "municipio": "Pato Branco",
+    "uf": "PR",
+    "modalidade": "Dispensa",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-17",
+    "url": "https://pncp.gov.br/compras/76995448000154/2026/208"
    },
    {
     "ente": "MUNICIPIO DE VALENTE",
@@ -1205,60 +1259,6 @@
     "situacao": "Divulgada no PNCP",
     "publicacao": "2026-12-17",
     "url": "https://pncp.gov.br/compras/13782461000105/2026/53"
-   },
-   {
-    "ente": "MUNICIPIO DE PATO BRANCO",
-    "municipio": "Pato Branco",
-    "uf": "PR",
-    "modalidade": "Dispensa",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-17",
-    "url": "https://pncp.gov.br/compras/76995448000154/2026/208"
-   },
-   {
-    "ente": "MUNICIPIO DE PINHAL DA SERRA",
-    "municipio": "Pinhal da Serra",
-    "uf": "RS",
-    "modalidade": "Pregão - Eletrônico",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-16",
-    "url": "https://pncp.gov.br/compras/04213870000108/2026/46"
-   },
-   {
-    "ente": "MUNICIPIO DE CAPITAO LEONIDAS MARQUES",
-    "municipio": "Capitão Leônidas Marques",
-    "uf": "PR",
-    "modalidade": "Dispensa",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-16",
-    "url": "https://pncp.gov.br/compras/76208834000159/2026/487"
-   },
-   {
-    "ente": "SERVICO AUTONOMO DE AGUA E ESGOTO",
-    "municipio": "Cruzeiro",
-    "uf": "SP",
-    "modalidade": "Pregão - Eletrônico",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-16",
-    "url": "https://pncp.gov.br/compras/48971139000109/2026/140"
-   },
-   {
-    "ente": "MUNICIPIO DE BARRA DO GUARITA",
-    "municipio": "Barra do Guarita",
-    "uf": "RS",
-    "modalidade": "Pregão - Eletrônico",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-15",
-    "url": "https://pncp.gov.br/compras/94726312000120/2026/152"
-   },
-   {
-    "ente": "MUNICIPIO DE JEQUIA DA PRAIA",
-    "municipio": "Jequiá da Praia",
-    "uf": "AL",
-    "modalidade": "Pregão - Eletrônico",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-15",
-    "url": "https://pncp.gov.br/compras/02917132000108/2026/50"
    }
   ],
   "criterio_if": "Heurística declarada sobre a razão social do fornecedor (denominações do sistema financeiro + marcas bancárias); contratos de software/assessoria de folha ficam fora pelo objeto. Contagem por CNPJ-raiz do fornecedor, como registrado pelo próprio ente no PNCP.",

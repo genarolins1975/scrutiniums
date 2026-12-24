@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-23T17:23:34+00:00",
+ "gerado_em": "2026-12-24T16:43:04+00:00",
  "fontes": {
   "bcb": {
    "nome": "BCB — Processos administrativos sancionadores (Gepad, API Olinda)",
@@ -24,7 +24,7 @@
    "nivel": "A — divulgação oficial trimestral"
   }
  },
- "sintese": "Nos últimos 12 meses o BCB decidiu 1492 processos sancionadores em 1ª instância, com 1596 decisões por apenado: 1531 multas somando R$ 82.2 milhões (mediana R$ 25 mil), 8 inabilitações e 53 decisões sem penalidade; 185 apenados recorreram. 374 pessoas seguem inabilitadas. A CVM abriu 75 processos sancionadores em 12 meses (203 acusados); 274 seguem em curso, com idade mediana de 20 meses, e os finalizados levaram 31 meses em mediana. Índice mediano de reclamações no ranking do BCB: 70.03 em 2026-3.",
+ "sintese": "Nos últimos 12 meses o BCB decidiu 1482 processos sancionadores em 1ª instância, com 1586 decisões por apenado: 1521 multas somando R$ 82.0 milhões (mediana R$ 25 mil), 8 inabilitações e 53 decisões sem penalidade; 185 apenados recorreram. 374 pessoas seguem inabilitadas. A CVM abriu 76 processos sancionadores em 12 meses (205 acusados); 274 seguem em curso, com idade mediana de 20 meses, e os finalizados levaram 31 meses em mediana. Índice mediano de reclamações no ranking do BCB: 70.03 em 2026-3.",
  "bcb": {
   "disponivel": true,
   "ultima_decisao": "2026-12-22",
@@ -35,42 +35,42 @@
    "apenados_distintos": 11619
   },
   "janela_12m": {
-   "ini": "2025-12-23",
-   "decisoes": 1596,
-   "processos": 1492,
-   "multas_n": 1531,
-   "multas_valor": 82191600.0,
+   "ini": "2025-12-24",
+   "decisoes": 1586,
+   "processos": 1482,
+   "multas_n": 1521,
+   "multas_valor": 81954100.0,
    "multa_mediana": 25000.0,
    "multa_p90": 25000.0,
    "inabilitacoes": 8,
    "sem_penalidade": 53,
    "recursos": 185,
-   "pj": 435,
-   "pf": 1161
+   "pj": 432,
+   "pf": 1154
   },
   "janela_12m_anterior": {
-   "decisoes": 856,
-   "processos": 694,
-   "multas_n": 732,
-   "multas_valor": 25156383.9,
+   "decisoes": 865,
+   "processos": 703,
+   "multas_n": 741,
+   "multas_valor": 25381383.9,
    "multa_mediana": 25000.0,
    "multa_p90": 25000.0,
    "inabilitacoes": 33,
    "sem_penalidade": 90,
    "recursos": 135,
-   "pj": 261,
-   "pf": 595
+   "pj": 264,
+   "pf": 601
   },
   "penas_12m": [
    {
     "pena": "MULTA",
-    "n": 1531,
-    "share": 95.93
+    "n": 1521,
+    "share": 95.9
    },
    {
     "pena": "NÃO HOUVE PENALIDADE",
     "n": 53,
-    "share": 3.32
+    "share": 3.34
    },
    {
     "pena": "INABILITAÇÃO",
@@ -92,37 +92,37 @@
    {
     "situacao": "MULTA PAGA",
     "n": 923,
-    "share": 57.83
+    "share": 58.2
    },
    {
     "situacao": "AGUARDANDO PAGAMENTO DA MULTA",
-    "n": 237,
-    "share": 14.85
+    "n": 232,
+    "share": 14.63
    },
    {
     "situacao": "MULTA TRANSFERIDA PARA COBRANÇA",
-    "n": 145,
-    "share": 9.09
+    "n": 141,
+    "share": 8.89
    },
    {
     "situacao": "AGUARDANDO JULGAMENTO DE RECURSO PELA 2ª INSTÂNCIA",
     "n": 106,
-    "share": 6.64
+    "share": 6.68
    },
    {
     "situacao": "MULTA VENCIDA E NÃO PAGA",
-    "n": 87,
-    "share": 5.45
+    "n": 88,
+    "share": 5.55
    },
    {
     "situacao": "NÃO HOUVE PENALIDADE",
     "n": 53,
-    "share": 3.32
+    "share": 3.34
    },
    {
     "situacao": "MULTA ESTÁ EM RECEBIMENTO PARCELADO",
-    "n": 26,
-    "share": 1.63
+    "n": 25,
+    "share": 1.58
    },
    {
     "situacao": "AGUARDANDO INÍCIO DO CUMPRIMENTO",
@@ -131,8 +131,8 @@
    },
    {
     "situacao": "AGUARDANDO RETORNO DO PROCESSO AO BC APÓS JULGAMENTO DE 2ª INSTÂNCIA",
-    "n": 6,
-    "share": 0.38
+    "n": 5,
+    "share": 0.32
    },
    {
     "situacao": "PENALIDADE ENCAMINHADA PARA A STN",
@@ -158,13 +158,13 @@
   "cobranca_multas": [
    {
     "situacao": "MULTA PAGA",
-    "n": 12123,
-    "share": 86.84
+    "n": 12131,
+    "share": 86.9
    },
    {
     "situacao": "MULTA TRANSFERIDA PARA COBRANÇA",
-    "n": 891,
-    "share": 6.38
+    "n": 888,
+    "share": 6.36
    },
    {
     "situacao": "PENALIDADE EXTINTA",
@@ -173,8 +173,8 @@
    },
    {
     "situacao": "AGUARDANDO PAGAMENTO DA MULTA",
-    "n": 251,
-    "share": 1.8
+    "n": 246,
+    "share": 1.76
    },
    {
     "situacao": "AGUARDANDO JULGAMENTO DE RECURSO PELA 2ª INSTÂNCIA",
@@ -183,8 +183,8 @@
    },
    {
     "situacao": "MULTA VENCIDA E NÃO PAGA",
-    "n": 92,
-    "share": 0.66
+    "n": 93,
+    "share": 0.67
    },
    {
     "situacao": "PENALIDADE ESTÁ SUSPENSA",
@@ -198,8 +198,8 @@
    },
    {
     "situacao": "AGUARDANDO RETORNO DO PROCESSO AO BC APÓS JULGAMENTO DE 2ª INSTÂNCIA",
-    "n": 15,
-    "share": 0.11
+    "n": 14,
+    "share": 0.1
    }
   ],
   "tempo_citacao_decisao_meses": {
@@ -938,95 +938,95 @@
  "cvm": {
   "disponivel": true,
   "ultima_abertura": "2026-12-11",
-  "ultima_movimentacao": "2026-12-22",
+  "ultima_movimentacao": "2026-12-23",
   "acervo": {
-   "processos": 608,
-   "acusados": 2157,
+   "processos": 609,
+   "acusados": 2159,
    "em_curso": 274,
-   "finalizados": 334
+   "finalizados": 335
   },
   "abertos_12m": {
-   "ini": "2025-12-23",
-   "processos": 75,
-   "acusados": 203
+   "ini": "2025-12-24",
+   "processos": 76,
+   "acusados": 205
   },
   "fases": [
    {
     "fase": "Finalizado",
-    "n": 334,
-    "share": 54.93
+    "n": 335,
+    "share": 55.01
    },
    {
     "fase": "Citação e envio de defesas",
-    "n": 110,
-    "share": 18.09
+    "n": 109,
+    "share": 17.9
    },
    {
     "fase": "Julgamento",
-    "n": 95,
-    "share": 15.62
+    "n": 97,
+    "share": 15.93
    },
    {
     "fase": "Recurso CRSFN",
     "n": 41,
-    "share": 6.74
+    "share": 6.73
    },
    {
     "fase": "Intimação após julgamento",
-    "n": 28,
-    "share": 4.61
+    "n": 27,
+    "share": 4.43
    }
   ],
   "areas": [
    {
     "area": "GEA-3",
     "n": 95,
-    "share": 15.62
+    "share": 15.6
    },
    {
     "area": "GEA-4",
     "n": 95,
-    "share": 15.62
+    "share": 15.6
    },
    {
     "area": "GNA",
     "n": 81,
-    "share": 13.32
+    "share": 13.3
    },
    {
     "area": "GMA",
     "n": 58,
-    "share": 9.54
+    "share": 9.52
    },
    {
     "area": "GER-3",
     "n": 51,
-    "share": 8.39
+    "share": 8.37
    },
    {
     "area": "GSUI-2",
     "n": 40,
-    "share": 6.58
+    "share": 6.57
    },
    {
     "area": "GSAF",
     "n": 33,
-    "share": 5.43
+    "share": 5.42
    },
    {
     "area": "GPS-2",
     "n": 27,
-    "share": 4.44
+    "share": 4.43
    },
    {
     "area": "GPS-3",
     "n": 27,
-    "share": 4.44
+    "share": 4.43
    },
    {
     "area": "GAIN",
     "n": 26,
-    "share": 4.28
+    "share": 4.27
    },
    {
     "area": "GPS-1",
@@ -1041,7 +1041,7 @@
    {
     "area": "GSEC-2",
     "n": 8,
-    "share": 1.32
+    "share": 1.31
    },
    {
     "area": "SEFIS",
@@ -1079,6 +1079,11 @@
     "share": 0.49
    },
    {
+    "area": "GER-1",
+    "n": 2,
+    "share": 0.33
+   },
+   {
     "area": "GCP",
     "n": 1,
     "share": 0.16
@@ -1089,20 +1094,15 @@
     "share": 0.16
    },
    {
-    "area": "GER-1",
-    "n": 1,
-    "share": 0.16
-   },
-   {
     "area": "DSEC",
     "n": 1,
     "share": 0.16
    }
   ],
   "duracao_finalizados_meses": {
-   "mediana": 31.3,
+   "mediana": 31.1,
    "p90": 65.9,
-   "n": 334
+   "n": 335
   },
   "idade_em_curso_meses": {
    "mediana": 20.0,
@@ -1209,11 +1209,11 @@
    },
    {
     "ano": "2026",
-    "processos": 74,
-    "finalizados": 0,
-    "acusados": 195,
+    "processos": 75,
+    "finalizados": 1,
+    "acusados": 197,
     "incompleto": true,
-    "finalizados_share": 0.0
+    "finalizados_share": 1.33
    }
   ],
   "recentes": [
@@ -1228,12 +1228,22 @@
     "objeto": "O presente termo de acusação originou-se do Processo CVM nº 19957.009347/2026-94, instaurado em 18.05.2026, que teve por objetivo a análise da ausência ou atraso ne entrega, por parte da Rossi Residencial S.A. Em recuper"
    },
    {
+    "nup": "19957019664202619",
+    "abertura": "2026-12-07",
+    "area": "GER-1",
+    "fase": "Citação e envio de defesas",
+    "local": "Gerência de Controle de Processos Sancionadores",
+    "ultima_mov": "2026-12-23",
+    "acusados": 2,
+    "objeto": "Apuração de eventual responsabilidade de XP Investimentos CCTVM S.A. e Nomos Assessor de Investimentos Ltda. pela realização de oferta pública de distribuição secundária, sem prévio registro ou dispensa da CVM, de Certif"
+   },
+   {
     "nup": "19957019727202637",
     "abertura": "2026-11-27",
     "area": "GEA-3",
     "fase": "Citação e envio de defesas",
     "local": "Gerência de Controle de Processos Sancionadores",
-    "ultima_mov": "2026-12-15",
+    "ultima_mov": "2026-12-23",
     "acusados": 1,
     "objeto": "Termo de Acusação em face do Sr. Nelson Antônio de Souza, na qualidade de Diretor de Relações com Investidores do BRB - Banco de Brasília S.A pela divulgação incompleta do Comunicado ao Mercado de 28.01.2026."
    },
@@ -1243,7 +1253,7 @@
     "area": "GEA-4",
     "fase": "Citação e envio de defesas",
     "local": "Gerência de Controle de Processos Sancionadores",
-    "ultima_mov": "2026-12-15",
+    "ultima_mov": "2026-12-23",
     "acusados": 1,
     "objeto": "Trata-se da suspensão de ofício do registro de companhia aberta da SARAIVA LIVREIROS S.A. - FALIDA (\"Saraiva\" ou \"Companhia\"), comunicada à Companhia por meio do Ofício nº 25/2026/CVM/SEP, de 10.06.2026, em razão de sua "
    },
@@ -1381,9 +1391,9 @@
     "nup": "19957015326202616",
     "abertura": "2026-09-17",
     "area": "GEA-4",
-    "fase": "Citação e envio de defesas",
-    "local": "Gerência de Controle de Processos Sancionadores",
-    "ultima_mov": "2026-12-04",
+    "fase": "Julgamento",
+    "local": "Relator do processo",
+    "ultima_mov": "2026-12-22",
     "acusados": 1,
     "objeto": "Trata-se da suspensão de ofício do registro de companhia aberta da MASSA FALIDA DE POMIFRUTAS S.A. (\"Pomifrutas\" ou \"Companhia\"), comunicada à Companhia por meio do Ofício nº 24/2026/CVM/SEP, de 10.06.2026, em razão de s"
    },
@@ -1506,16 +1516,6 @@
     "ultima_mov": "2026-12-02",
     "acusados": 2,
     "objeto": "Termo de acusação em face da KPMG."
-   },
-   {
-    "nup": "19957012377202688",
-    "abertura": "2026-07-10",
-    "area": "GEA-5",
-    "fase": "Citação e envio de defesas",
-    "local": "Gerência de Controle de Processos Sancionadores",
-    "ultima_mov": "2026-12-07",
-    "acusados": 3,
-    "objeto": "TERMO DE ACUSAÇÃO em face de EDUARDO FISCHER TEIXEIRA DE SOUZA, RAFAEL NAZARETH MENIN TEIXEIRA DE SOUZA E RICARDO PAIXÃO PINTO RODRIGUES, na qualidade de Diretores da MRV Engenharia e Participações S.A., por infração ao "
    }
   ],
   "nota": "Processo a processo, com a fase atual e os acusados. A base não traz o resultado (absolvição, multa, termo de compromisso): 'finalizado' é o fim do rito. Objeto reproduzido como publicado pela CVM, truncado. Sem ranking por nome."
