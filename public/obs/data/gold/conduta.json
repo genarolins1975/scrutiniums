@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-24T16:43:04+00:00",
+ "gerado_em": "2026-12-25T16:54:14+00:00",
  "fontes": {
   "bcb": {
    "nome": "BCB — Processos administrativos sancionadores (Gepad, API Olinda)",
@@ -24,7 +24,7 @@
    "nivel": "A — divulgação oficial trimestral"
   }
  },
- "sintese": "Nos últimos 12 meses o BCB decidiu 1482 processos sancionadores em 1ª instância, com 1586 decisões por apenado: 1521 multas somando R$ 82.0 milhões (mediana R$ 25 mil), 8 inabilitações e 53 decisões sem penalidade; 185 apenados recorreram. 374 pessoas seguem inabilitadas. A CVM abriu 76 processos sancionadores em 12 meses (205 acusados); 274 seguem em curso, com idade mediana de 20 meses, e os finalizados levaram 31 meses em mediana. Índice mediano de reclamações no ranking do BCB: 70.03 em 2026-3.",
+ "sintese": "Nos últimos 12 meses o BCB decidiu 1477 processos sancionadores em 1ª instância, com 1581 decisões por apenado: 1516 multas somando R$ 81.8 milhões (mediana R$ 25 mil), 8 inabilitações e 53 decisões sem penalidade; 185 apenados recorreram. 374 pessoas seguem inabilitadas. A CVM abriu 76 processos sancionadores em 12 meses (205 acusados); 273 seguem em curso, com idade mediana de 20 meses, e os finalizados levaram 31 meses em mediana. Índice mediano de reclamações no ranking do BCB: 70.03 em 2026-3.",
  "bcb": {
   "disponivel": true,
   "ultima_decisao": "2026-12-22",
@@ -35,47 +35,47 @@
    "apenados_distintos": 11619
   },
   "janela_12m": {
-   "ini": "2025-12-24",
-   "decisoes": 1586,
-   "processos": 1482,
-   "multas_n": 1521,
-   "multas_valor": 81954100.0,
+   "ini": "2025-12-25",
+   "decisoes": 1581,
+   "processos": 1477,
+   "multas_n": 1516,
+   "multas_valor": 81829100.0,
    "multa_mediana": 25000.0,
    "multa_p90": 25000.0,
    "inabilitacoes": 8,
    "sem_penalidade": 53,
    "recursos": 185,
-   "pj": 432,
-   "pf": 1154
+   "pj": 430,
+   "pf": 1151
   },
   "janela_12m_anterior": {
-   "decisoes": 865,
-   "processos": 703,
-   "multas_n": 741,
-   "multas_valor": 25381383.9,
+   "decisoes": 870,
+   "processos": 708,
+   "multas_n": 746,
+   "multas_valor": 25506383.9,
    "multa_mediana": 25000.0,
    "multa_p90": 25000.0,
    "inabilitacoes": 33,
    "sem_penalidade": 90,
    "recursos": 135,
-   "pj": 264,
-   "pf": 601
+   "pj": 266,
+   "pf": 604
   },
   "penas_12m": [
    {
     "pena": "MULTA",
-    "n": 1521,
-    "share": 95.9
+    "n": 1516,
+    "share": 95.89
    },
    {
     "pena": "NÃO HOUVE PENALIDADE",
     "n": 53,
-    "share": 3.34
+    "share": 3.35
    },
    {
     "pena": "INABILITAÇÃO",
     "n": 8,
-    "share": 0.5
+    "share": 0.51
    },
    {
     "pena": "DEVOLVER SUBVENÇÃO",
@@ -91,33 +91,33 @@
   "situacao_12m": [
    {
     "situacao": "MULTA PAGA",
-    "n": 923,
-    "share": 58.2
+    "n": 920,
+    "share": 58.19
    },
    {
     "situacao": "AGUARDANDO PAGAMENTO DA MULTA",
-    "n": 232,
-    "share": 14.63
+    "n": 233,
+    "share": 14.74
    },
    {
     "situacao": "MULTA TRANSFERIDA PARA COBRANÇA",
-    "n": 141,
-    "share": 8.89
+    "n": 140,
+    "share": 8.86
    },
    {
     "situacao": "AGUARDANDO JULGAMENTO DE RECURSO PELA 2ª INSTÂNCIA",
     "n": 106,
-    "share": 6.68
+    "share": 6.7
    },
    {
     "situacao": "MULTA VENCIDA E NÃO PAGA",
-    "n": 88,
-    "share": 5.55
+    "n": 90,
+    "share": 5.69
    },
    {
     "situacao": "NÃO HOUVE PENALIDADE",
     "n": 53,
-    "share": 3.34
+    "share": 3.35
    },
    {
     "situacao": "MULTA ESTÁ EM RECEBIMENTO PARCELADO",
@@ -127,12 +127,7 @@
    {
     "situacao": "AGUARDANDO INÍCIO DO CUMPRIMENTO",
     "n": 8,
-    "share": 0.5
-   },
-   {
-    "situacao": "AGUARDANDO RETORNO DO PROCESSO AO BC APÓS JULGAMENTO DE 2ª INSTÂNCIA",
-    "n": 5,
-    "share": 0.32
+    "share": 0.51
    },
    {
     "situacao": "PENALIDADE ENCAMINHADA PARA A STN",
@@ -150,6 +145,11 @@
     "share": 0.06
    },
    {
+    "situacao": "AGUARDANDO RETORNO DO PROCESSO AO BC APÓS JULGAMENTO DE 2ª INSTÂNCIA",
+    "n": 1,
+    "share": 0.06
+   },
+   {
     "situacao": "PENALIDADE EXTINTA",
     "n": 1,
     "share": 0.06
@@ -158,13 +158,13 @@
   "cobranca_multas": [
    {
     "situacao": "MULTA PAGA",
-    "n": 12131,
-    "share": 86.9
+    "n": 12133,
+    "share": 86.91
    },
    {
     "situacao": "MULTA TRANSFERIDA PARA COBRANÇA",
-    "n": 888,
-    "share": 6.36
+    "n": 884,
+    "share": 6.33
    },
    {
     "situacao": "PENALIDADE EXTINTA",
@@ -173,8 +173,8 @@
    },
    {
     "situacao": "AGUARDANDO PAGAMENTO DA MULTA",
-    "n": 246,
-    "share": 1.76
+    "n": 247,
+    "share": 1.77
    },
    {
     "situacao": "AGUARDANDO JULGAMENTO DE RECURSO PELA 2ª INSTÂNCIA",
@@ -183,8 +183,8 @@
    },
    {
     "situacao": "MULTA VENCIDA E NÃO PAGA",
-    "n": 93,
-    "share": 0.67
+    "n": 95,
+    "share": 0.68
    },
    {
     "situacao": "PENALIDADE ESTÁ SUSPENSA",
@@ -193,13 +193,13 @@
    },
    {
     "situacao": "MULTA ESTÁ EM RECEBIMENTO PARCELADO",
-    "n": 70,
-    "share": 0.5
+    "n": 73,
+    "share": 0.52
    },
    {
     "situacao": "AGUARDANDO RETORNO DO PROCESSO AO BC APÓS JULGAMENTO DE 2ª INSTÂNCIA",
-    "n": 14,
-    "share": 0.1
+    "n": 10,
+    "share": 0.07
    }
   ],
   "tempo_citacao_decisao_meses": {
@@ -938,33 +938,33 @@
  "cvm": {
   "disponivel": true,
   "ultima_abertura": "2026-12-11",
-  "ultima_movimentacao": "2026-12-23",
+  "ultima_movimentacao": "2026-12-24",
   "acervo": {
    "processos": 609,
    "acusados": 2159,
-   "em_curso": 274,
-   "finalizados": 335
+   "em_curso": 273,
+   "finalizados": 336
   },
   "abertos_12m": {
-   "ini": "2025-12-24",
+   "ini": "2025-12-25",
    "processos": 76,
    "acusados": 205
   },
   "fases": [
    {
     "fase": "Finalizado",
-    "n": 335,
-    "share": 55.01
+    "n": 336,
+    "share": 55.17
    },
    {
     "fase": "Citação e envio de defesas",
-    "n": 109,
-    "share": 17.9
+    "n": 108,
+    "share": 17.73
    },
    {
     "fase": "Julgamento",
-    "n": 97,
-    "share": 15.93
+    "n": 96,
+    "share": 15.76
    },
    {
     "fase": "Recurso CRSFN",
@@ -973,8 +973,8 @@
    },
    {
     "fase": "Intimação após julgamento",
-    "n": 27,
-    "share": 4.43
+    "n": 28,
+    "share": 4.6
    }
   ],
   "areas": [
@@ -1102,12 +1102,12 @@
   "duracao_finalizados_meses": {
    "mediana": 31.1,
    "p90": 65.9,
-   "n": 335
+   "n": 336
   },
   "idade_em_curso_meses": {
-   "mediana": 20.0,
+   "mediana": 20,
    "acima_36": 89,
-   "n": 274
+   "n": 273
   },
   "acusados_por_processo": 3.5,
   "anual": [
@@ -1202,10 +1202,10 @@
    {
     "ano": "2025",
     "processos": 86,
-    "finalizados": 8,
+    "finalizados": 9,
     "acusados": 261,
     "incompleto": false,
-    "finalizados_share": 9.3
+    "finalizados_share": 10.47
    },
    {
     "ano": "2026",

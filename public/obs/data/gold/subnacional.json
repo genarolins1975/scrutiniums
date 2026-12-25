@@ -14,13 +14,13 @@
   "licenca": "dados abertos do Tesouro Nacional",
   "nivel": "A — registro administrativo da STN, atualizado continuamente"
  },
- "gerado_em": "2026-12-24T16:43:08+00:00",
+ "gerado_em": "2026-12-25T16:54:18+00:00",
  "coleta": {
-  "linhas": 26913,
+  "linhas": 26917,
   "paginas": 6,
   "mb": 13.9,
-  "data_status_max": "2026-12-23",
-  "coletado_em": "2026-12-24T16:35:02+00:00"
+  "data_status_max": "2026-12-24",
+  "coletado_em": "2026-12-25T16:45:18+00:00"
  },
  "kpis": {
   "mes": "2026-11",
@@ -41,7 +41,7 @@
   "taxa_deferimento_12m_pct": 94.64,
   "concluidos_12m_n": 1288,
   "em_tramitacao_n": 286,
-  "em_tramitacao_valor": 30018325018.55,
+  "em_tramitacao_valor": 30352895876.91,
   "em_tramitacao_desde": "2023-12",
   "renegociacao_uniao_12m_n": 0,
   "renegociacao_uniao_12m_valor": 0,
@@ -284,12 +284,12 @@
   },
   {
    "ano": "2026",
-   "deferidos_n": 1218,
-   "deferidos_valor": 64310107721.44,
-   "municipios_valor": 31120014646.47,
+   "deferidos_n": 1222,
+   "deferidos_valor": 64333811657.41,
+   "municipios_valor": 31143718582.44,
    "estados_valor": 33190093074.97,
    "garantia_uniao_valor": 49972048880.78,
-   "externas_n": 46,
+   "externas_n": 47,
    "pgfn_valor": 49972048880.78,
    "renegociacao_uniao_valor": 0,
    "arquivados_n": 72,
@@ -551,9 +551,9 @@
   },
   {
    "mes": "2026-12",
-   "n": 89,
-   "valor": 1812698330.94,
-   "municipios_valor": 1812698330.94,
+   "n": 93,
+   "valor": 1836402266.91,
+   "municipios_valor": 1836402266.91,
    "parcial": true
   }
  ],

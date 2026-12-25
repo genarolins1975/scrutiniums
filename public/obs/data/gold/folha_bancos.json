@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-24T16:42:26+00:00",
+ "gerado_em": "2026-12-25T16:53:32+00:00",
  "titulo": "Quem banca a folha dos servidores",
  "leiloes": [
   {
@@ -132,7 +132,7 @@
  "pncp": {
   "disponivel": true,
   "total_contratos_if": 343,
-  "total_editais": 1267,
+  "total_editais": 1269,
   "backfill_completo": false,
   "ranking": [
    {
@@ -1153,6 +1153,15 @@
   ],
   "editais_recentes": [
    {
+    "ente": "MUNICIPIO DE CABEDELO",
+    "municipio": "Cabedelo",
+    "uf": "PB",
+    "modalidade": "Dispensa",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-24",
+    "url": "https://pncp.gov.br/compras/09012493000154/2026/166"
+   },
+   {
     "ente": "MUNICIPIO DE SAO VICENTE",
     "municipio": "São Vicente",
     "uf": "RN",
@@ -1189,6 +1198,15 @@
     "url": "https://pncp.gov.br/compras/18357079000178/2026/40"
    },
    {
+    "ente": "MUNICIPIO DE FLORES DE GOIAS",
+    "municipio": "Flores de Goiás",
+    "uf": "GO",
+    "modalidade": "Credenciamento",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-23",
+    "url": "https://pncp.gov.br/compras/01740497000147/2026/114"
+   },
+   {
     "ente": "INSTITUTO DE PREVIDENCIA DO SERVIDOR MUNICIPAL DE TAQUARITIN",
     "municipio": "Taquaritinga",
     "uf": "SP",
@@ -1216,15 +1234,6 @@
     "url": "https://pncp.gov.br/compras/18675975000185/2026/166"
    },
    {
-    "ente": "MUNICIPIO DE PATO BRANCO",
-    "municipio": "Pato Branco",
-    "uf": "PR",
-    "modalidade": "Dispensa",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-17",
-    "url": "https://pncp.gov.br/compras/76995448000154/2026/208"
-   },
-   {
     "ente": "MUNICIPIO DE VALENTE",
     "municipio": "Valente",
     "uf": "BA",
@@ -1250,15 +1259,6 @@
     "situacao": "Divulgada no PNCP",
     "publicacao": "2026-12-17",
     "url": "https://pncp.gov.br/compras/95990198000104/2026/133"
-   },
-   {
-    "ente": "MUNICIPIO DE MACAUBAS",
-    "municipio": "Macaúbas",
-    "uf": "BA",
-    "modalidade": "Pregão - Eletrônico",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-17",
-    "url": "https://pncp.gov.br/compras/13782461000105/2026/53"
    }
   ],
   "criterio_if": "Heurística declarada sobre a razão social do fornecedor (denominações do sistema financeiro + marcas bancárias); contratos de software/assessoria de folha ficam fora pelo objeto. Contagem por CNPJ-raiz do fornecedor, como registrado pelo próprio ente no PNCP.",

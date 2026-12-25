@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T16:42:55+00:00",
+ "gerado_em": "2026-12-25T16:54:04+00:00",
  "aviso": "Plataforma acadêmica e analítica. Nada nesta área constitui recomendação de compra ou venda de valores mobiliários, rating ou aconselhamento de investimento.",
  "piloto": false,
  "universo": "bancos e holdings bancárias listados na B3 (18 companhias validadas em 2026-07; BDRs excluídos — demonstrações fora do padrão CVM DFP)",
@@ -37,9 +37,9 @@
    "main_ticker": "ITUB4",
    "congl_cod": "C0010069",
    "shares": {
-    "common": null,
-    "preferred": null,
-    "total": null
+    "common": 5617742977.0,
+    "preferred": 5409126215.0,
+    "total": 11026869192.0
    },
    "fin": [
     {
@@ -1053,9 +1053,9 @@
    "main_ticker": "BRSR6",
    "congl_cod": null,
    "shares": {
-    "common": null,
-    "preferred": null,
-    "total": null
+    "common": 205064841.0,
+    "preferred": 203909636.0,
+    "total": 408974477.0
    },
    "fin": [
     {
@@ -1199,9 +1199,9 @@
    "main_ticker": "BMGB4",
    "congl_cod": null,
    "shares": {
-    "common": null,
-    "preferred": null,
-    "total": null
+    "common": 414425631.0,
+    "preferred": 233858065.0,
+    "total": 648283696.0
    },
    "fin": [
     {
@@ -1305,9 +1305,9 @@
    "main_ticker": "PINE4",
    "congl_cod": null,
    "shares": {
-    "common": null,
-    "preferred": null,
-    "total": null
+    "common": 130170066.0,
+    "preferred": 124156878.0,
+    "total": 254326944.0
    },
    "fin": [
     {
@@ -100528,13 +100528,26 @@
    "ticker": "ITUB4",
    "preco": 39.23,
    "data_preco": "2026-12-23",
-   "mcap": null,
-   "nota_mcap": null,
+   "mcap": 460448083568.07996,
+   "nota_mcap": "ON×preço ITUB3 + PN×preço ITUB4",
    "shares": {
-    "common": null,
-    "preferred": null,
-    "total": null
+    "common": 5617742977.0,
+    "preferred": 5409126215.0,
+    "total": 11026869192.0
    },
+   "lucro_ref": 44857000000.0,
+   "exercicio_ref": "2025",
+   "stmt": "consolidado",
+   "pl_ratio": 10.264798884635173,
+   "lpa": 4.067972442490184,
+   "pvp": 1.9244513694948633,
+   "vpa": 21.698089986737553,
+   "pl_base": "2026-09-30",
+   "roe_cia": 20.55962966358053,
+   "dist_exercicio": 52181074718.65261,
+   "payout": 116.32760710402525,
+   "retencao": -16.327607104025248,
+   "g_sustentavel": -3.356895553512057,
    "prov_12m_por_acao": 0.9289,
    "yield_12m": 2.3679429008411934
   },
@@ -100683,13 +100696,26 @@
    "ticker": "BRSR6",
    "preco": 12.09,
    "data_preco": "2026-12-23",
-   "mcap": null,
-   "nota_mcap": null,
+   "mcap": 4944501426.93,
+   "nota_mcap": "total de ações × preço de BRSR6 (classes não negociadas avaliadas ao mesmo preço — aproximação declarada)",
    "shares": {
-    "common": null,
-    "preferred": null,
-    "total": null
+    "common": 205064841.0,
+    "preferred": 203909636.0,
+    "total": 408974477.0
    },
+   "lucro_ref": 1714551000.0,
+   "exercicio_ref": "2025",
+   "stmt": "consolidado",
+   "pl_ratio": 2.883846223839361,
+   "lpa": 4.19231784970288,
+   "pvp": 0.41523849916330874,
+   "vpa": 29.115797365516283,
+   "pl_base": "2026-09-30",
+   "roe_cia": 15.669516737050207,
+   "dist_exercicio": 1043055226.8416739,
+   "payout": 60.83547394283833,
+   "retencao": 39.16452605716167,
+   "g_sustentavel": 6.136891965513338,
    "prov_12m_por_acao": 1.1711,
    "yield_12m": 9.686460876757652
   },
@@ -100698,13 +100724,26 @@
    "ticker": "BMGB4",
    "preco": 4.93,
    "data_preco": "2026-12-23",
-   "mcap": null,
-   "nota_mcap": null,
+   "mcap": 3196038621.2799997,
+   "nota_mcap": "total de ações × preço de BMGB4 (classes não negociadas avaliadas ao mesmo preço — aproximação declarada)",
    "shares": {
-    "common": null,
-    "preferred": null,
-    "total": null
+    "common": 414425631.0,
+    "preferred": 233858065.0,
+    "total": 648283696.0
    },
+   "lucro_ref": 579466000.0,
+   "exercicio_ref": "2025",
+   "stmt": "consolidado",
+   "pl_ratio": 5.5154894700983315,
+   "lpa": 0.8938463261923527,
+   "pvp": 0.6205953257231712,
+   "vpa": 7.94398506668599,
+   "pl_base": "2026-09-30",
+   "roe_cia": 12.807418173588161,
+   "dist_exercicio": 354611181.712,
+   "payout": 61.196201625634636,
+   "retencao": 38.803798374365364,
+   "g_sustentavel": 4.969764725040977,
    "prov_12m_por_acao": 0.3,
    "yield_12m": 6.085192697768764
   },
@@ -100713,13 +100752,26 @@
    "ticker": "PINE4",
    "preco": 11.5,
    "data_preco": "2026-12-23",
-   "mcap": null,
-   "nota_mcap": null,
+   "mcap": 2924759856.0,
+   "nota_mcap": "total de ações × preço de PINE4 (classes não negociadas avaliadas ao mesmo preço — aproximação declarada)",
    "shares": {
-    "common": null,
-    "preferred": null,
-    "total": null
+    "common": 130170066.0,
+    "preferred": 124156878.0,
+    "total": 254326944.0
    },
+   "lucro_ref": 432878000.0,
+   "exercicio_ref": "2025",
+   "stmt": "consolidado",
+   "pl_ratio": 6.75654539154219,
+   "lpa": 1.7020532437176612,
+   "pvp": 1.5550789624937327,
+   "vpa": 7.395122869875714,
+   "pl_base": "2026-09-30",
+   "roe_cia": 34.512648504017115,
+   "dist_exercicio": 163429168.08250242,
+   "payout": 37.7540942442218,
+   "retencao": 62.2459057557782,
+   "g_sustentavel": 21.48271066163349,
    "prov_12m_por_acao": 0.8032,
    "yield_12m": 6.984668695652172
   },

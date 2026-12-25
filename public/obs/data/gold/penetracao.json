@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-24T16:42:58+00:00",
+ "gerado_em": "2026-12-25T16:54:07+00:00",
  "data_base_credito": "2026-09",
  "datas_credito": [
   "2026-09",
@@ -4882,169 +4882,169 @@
    {
     "uf": "DF",
     "estban": 419376799908.0,
-    "scr": 182069211034.08,
+    "scr": 182066584630.84,
     "razao": 2.303
    },
    {
     "uf": "SP",
     "estban": 3464766137687.0,
-    "scr": 2326028918776.01,
-    "razao": 1.49
+    "scr": 2326819872131.52,
+    "razao": 1.489
    },
    {
     "uf": "RJ",
     "estban": 399884096749.0,
-    "scr": 581439385196.21,
-    "razao": 0.688
+    "scr": 581688823947.84,
+    "razao": 0.687
    },
    {
     "uf": "RS",
     "estban": 343633559209.0,
-    "scr": 541907140750.64,
-    "razao": 0.634
+    "scr": 542800734656.37,
+    "razao": 0.633
    },
    {
     "uf": "RR",
     "estban": 10456932167.0,
-    "scr": 17119275258.61,
+    "scr": 17124682184.19,
     "razao": 0.611
    },
    {
     "uf": "TO",
     "estban": 35953279927.0,
-    "scr": 60314841648.11,
+    "scr": 60315426489.8,
     "razao": 0.596
    },
    {
     "uf": "SE",
     "estban": 27609200270.0,
-    "scr": 48394622073.88,
-    "razao": 0.571
+    "scr": 49039420539.43,
+    "razao": 0.563
    },
    {
     "uf": "MG",
     "estban": 380976468939.0,
-    "scr": 683298319224.19,
-    "razao": 0.558
+    "scr": 683695751056.58,
+    "razao": 0.557
    },
    {
     "uf": "RN",
     "estban": 37589351103.0,
-    "scr": 73804324655.86,
+    "scr": 73838043211.45,
     "razao": 0.509
    },
    {
     "uf": "PI",
     "estban": 34583965593.0,
-    "scr": 68521012334.53,
-    "razao": 0.505
+    "scr": 68551873547.17,
+    "razao": 0.504
    },
    {
     "uf": "GO",
     "estban": 170557324218.0,
-    "scr": 349812778758.17,
+    "scr": 349721559103.68,
     "razao": 0.488
    },
    {
     "uf": "RO",
     "estban": 31745992816.0,
-    "scr": 65198701123.78,
+    "scr": 65215501991.99,
     "razao": 0.487
    },
    {
     "uf": "AP",
     "estban": 9597767962.0,
-    "scr": 20026903637.74,
+    "scr": 20033918206.05,
     "razao": 0.479
    },
    {
     "uf": "AC",
     "estban": 9552894615.0,
-    "scr": 20102919224.74,
+    "scr": 20101884379.73,
     "razao": 0.475
    },
    {
     "uf": "PA",
     "estban": 78200215613.0,
-    "scr": 170268445605.95,
+    "scr": 170313909852.6,
     "razao": 0.459
    },
    {
     "uf": "PB",
     "estban": 36525742669.0,
-    "scr": 79819403576.07,
-    "razao": 0.458
+    "scr": 79884486912.91,
+    "razao": 0.457
    },
    {
     "uf": "CE",
     "estban": 80558928648.0,
-    "scr": 180070505489.91,
+    "scr": 180320614222.19,
     "razao": 0.447
    },
    {
     "uf": "MA",
     "estban": 51731098710.0,
-    "scr": 116097656908.28,
-    "razao": 0.446
+    "scr": 116136940297.37,
+    "razao": 0.445
    },
    {
     "uf": "MS",
     "estban": 63442446763.0,
-    "scr": 143773428527.39,
+    "scr": 143778455980.12,
     "razao": 0.441
    },
    {
     "uf": "PE",
     "estban": 78066159324.0,
-    "scr": 178010952713.12,
-    "razao": 0.439
+    "scr": 178077694060.21,
+    "razao": 0.438
    },
    {
     "uf": "AL",
     "estban": 26564266785.0,
-    "scr": 61439135048.0,
-    "razao": 0.432
+    "scr": 61612528089.02,
+    "razao": 0.431
    },
    {
     "uf": "PR",
     "estban": 244347934544.0,
-    "scr": 576674957514.05,
+    "scr": 576716274521.55,
     "razao": 0.424
    },
    {
     "uf": "MT",
     "estban": 109848721009.0,
-    "scr": 266089610807.91,
-    "razao": 0.413
+    "scr": 266332213987.03,
+    "razao": 0.412
    },
    {
     "uf": "AM",
     "estban": 32761612963.0,
-    "scr": 82232239805.12,
+    "scr": 82265114529.07,
     "razao": 0.398
    },
    {
     "uf": "BA",
     "estban": 118422923804.0,
-    "scr": 304166655396.02,
+    "scr": 304507952236.4,
     "razao": 0.389
    },
    {
     "uf": "ES",
     "estban": 46985847254.0,
-    "scr": 134806251619.04,
-    "razao": 0.349
+    "scr": 134857283904.24,
+    "razao": 0.348
    },
    {
     "uf": "SC",
     "estban": 129016565702.0,
-    "scr": 424630241275.48,
+    "scr": 424846070057.22,
     "razao": 0.304
    }
   ],
   "total_estban": 6472756234951.0,
-  "total_scr": 7756117837982.89,
-  "razao_br": 0.835,
+  "total_scr": 7760663614726.57,
+  "razao_br": 0.834,
   "nota": "Razão entre o saldo contabilizado no ESTBAN e a exposição de crédito do SCR na mesma UF. Não é erro de medição nem controle de qualidade: são conceitos diferentes. O ESTBAN registra onde o saldo foi contabilizado; o SCR, a exposição dos clientes daquela UF. Razão muito acima de 1 indica UF que contabiliza operações de tomadores de outros estados — é o mesmo fenômeno que, no nível municipal, gera o selo de confiabilidade.",
   "aviso_data": null
  },

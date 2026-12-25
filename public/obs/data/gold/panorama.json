@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-24T16:42:53+00:00",
+ "gerado_em": "2026-12-25T16:54:03+00:00",
  "fonte": "BCB SCR.data v2 (dados abertos) — agregados públicos protegidos pelo BCB",
  "data_base": "2026-10",
  "data_base_anterior": "2026-09",
@@ -376,12 +376,12 @@
   },
   {
    "p": "2026-09",
-   "saldo": 7756117837983,
+   "saldo": 7760663614727,
    "inad": 5.0,
    "atraso15_90": 1.02,
-   "ap": 8.42,
-   "pf": 4785396574711,
-   "pj": 2970721263272
+   "ap": 8.41,
+   "pf": 4789551373832,
+   "pj": 2971112240895
   },
   {
    "p": "2026-10",
@@ -438,7 +438,7 @@
    "cresc12": 6.89,
    "d_inad_3m": 0.41,
    "d_inad_12m": 1.22,
-   "z_inad": 1.97,
+   "z_inad": 1.96,
    "prod_dominante": "Imobiliário",
    "renda_dominante": "Mais de 1 a 2 salários mínimos"
   },
@@ -990,7 +990,7 @@
    "cresc12": -0.47,
    "d_inad_3m": 0.4,
    "d_inad_12m": 0.89,
-   "z_inad": 1.89,
+   "z_inad": 1.86,
    "prod_dominante": "Imobiliário",
    "renda_dominante": "Mais de 1 a 2 salários mínimos"
   },
@@ -3355,6 +3355,21 @@
   },
   {
    "tipo": "uf_deterioracao",
+   "grupo": "Rio Grande do Sul (RS)",
+   "indicador": "inadimplência (arrastada)",
+   "atual": 5.41,
+   "anterior": 4.91,
+   "delta_pp": 0.5,
+   "periodo": "2026-07 → 2026-10",
+   "vs_brasil": 0.31,
+   "regra": "alta em 2 datas-base consecutivas e Δ3m ≥ 0,30 p.p.",
+   "link": {
+    "view": "panorama",
+    "uf": "RS"
+   }
+  },
+  {
+   "tipo": "uf_deterioracao",
    "grupo": "Piauí (PI)",
    "indicador": "inadimplência (arrastada)",
    "atual": 5.46,
@@ -3561,8 +3576,8 @@
    "grupo": "Sergipe (SE)",
    "indicador": "carteira ativa (variação entre datas-base)",
    "atual": 43752255614,
-   "anterior": 48394622074,
-   "delta_pct": -9.6,
+   "anterior": 49039420539,
+   "delta_pct": -10.8,
    "periodo": "2026-09 → 2026-10",
    "nota": "Variação de carteira acima do usual entre duas datas-base do SCR.data: pode ser revisão ou reclassificação na fonte (UF do cliente, modalidade), não deterioração. Conferir antes de ler como fato econômico.",
    "regra": "|variação da carteira| ≥ 5% entre datas-base consecutivas, carteira ≥ R$ 20 bi",
@@ -3572,13 +3587,7 @@
    }
   }
  ],
- "alertas_suprimidos": [
-  {
-   "grupo": "Arrendamento · PJ",
-   "motivo": "carteira de R$ 1.7 bi abaixo do mínimo de R$ 20 bi: taxa volátil demais para manchete",
-   "delta_pp": 0.71
-  }
- ],
+ "alertas_suprimidos": [],
  "melhoras": [
   {
    "uf": "PB",
