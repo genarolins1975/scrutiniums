@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-25T16:54:14+00:00",
+ "gerado_em": "2026-12-26T16:14:40+00:00",
  "fontes": {
   "bcb": {
    "nome": "BCB — Processos administrativos sancionadores (Gepad, API Olinda)",
@@ -35,7 +35,7 @@
    "apenados_distintos": 11619
   },
   "janela_12m": {
-   "ini": "2025-12-25",
+   "ini": "2025-12-26",
    "decisoes": 1581,
    "processos": 1477,
    "multas_n": 1516,
@@ -946,7 +946,7 @@
    "finalizados": 336
   },
   "abertos_12m": {
-   "ini": "2025-12-25",
+   "ini": "2025-12-26",
    "processos": 76,
    "acusados": 205
   },
