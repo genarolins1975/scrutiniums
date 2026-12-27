@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-26T16:14:26+00:00",
+ "gerado_em": "2026-12-27T17:03:22+00:00",
  "versao_metodologica": "v1.0 (MVP Fase 1)",
  "principio": "Nenhum indicador isolado determina a conclusão. Coincidente ≠ antecedente ≠ contexto ≠ associação. 'Antecedente candidato' aqui NÃO é validação plena — a promoção usa o protocolo da aba Protocolo e regimes.",
  "sintese": {
-  "texto": "2 de 4 famílias de sinais estão em deterioração e 1 em melhora. As maiores pressões vêm de pressão financeira das famílias e crédito não bancário (fidcs, cri, cra e emissões). A inadimplência observada também já subiu no período — sinais e materialização caminham juntos.",
+  "texto": "2 de 4 famílias de sinais estão em deterioração e 1 em melhora. As maiores pressões vêm de crédito não bancário (fidcs, cri, cra e emissões) e pressão financeira das famílias. A inadimplência observada também já subiu no período — sinais e materialização caminham juntos.",
   "confianca": "moderada",
   "n_deteriorando": 2,
   "n_melhorando": 1,
@@ -777,15 +777,15 @@
   },
   "nao_bancario": {
    "nome": "Crédito Não Bancário (FIDCs, CRI, CRA e emissões)",
-   "z_atual": 0.67,
-   "delta_3m": 0.16,
+   "z_atual": 0.69,
+   "delta_3m": 0.18,
    "tendencia": "subindo",
    "cobertura": "3/4 componentes",
    "confianca": "baixa",
    "contribuicoes": {
     "fidc_inad_pct": 0.52,
     "cri_venc_pct": -2.32,
-    "cra_venc_pct": 3.25,
+    "cra_venc_pct": 3.29,
     "emissoes_divida_yoy": 1.28
    },
    "serie": [
@@ -916,7 +916,7 @@
     },
     {
      "p": "202412",
-     "z": -1.13,
+     "z": -1.14,
      "n_comp": 3
     },
     {
@@ -1001,7 +1001,7 @@
     },
     {
      "p": "202605",
-     "z": 0.33,
+     "z": 0.32,
      "n_comp": 4
     },
     {
@@ -1026,7 +1026,7 @@
     },
     {
      "p": "202610",
-     "z": 0.67,
+     "z": 0.69,
      "n_comp": 3
     }
    ],
@@ -3552,7 +3552,7 @@
    },
    {
     "p": "202610",
-    "v": 1.89
+    "v": 1.91
    }
   ],
   "emissoes_divida_yoy": [

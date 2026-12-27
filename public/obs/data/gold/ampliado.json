@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-26T16:14:40+00:00",
+ "gerado_em": "2026-12-27T17:03:42+00:00",
  "fontes": {
   "sgs": {
    "nome": "BCB — Estatísticas de crédito ampliado ao setor não financeiro (SGS)",
@@ -11481,25 +11481,25 @@
      },
      {
       "mes": "2026-03",
-      "n_cert": 2315,
-      "n_com_credito": 2305,
-      "creditos": 256575321198.0102,
+      "n_cert": 2316,
+      "n_com_credito": 2306,
+      "creditos": 256696047747.2702,
       "vencidos_pct": 2.08,
       "atraso_pct": 3.05,
-      "pdd_pct": 3.02,
-      "ativo": 257506884141.8303,
+      "pdd_pct": 3.01,
+      "ativo": 257633549424.0903,
       "excluidos_unidade": 10,
       "parcial": false
      },
      {
       "mes": "2026-04",
-      "n_cert": 2332,
-      "n_com_credito": 2318,
-      "creditos": 257812778358.18015,
+      "n_cert": 2333,
+      "n_com_credito": 2319,
+      "creditos": 257934404228.10016,
       "vencidos_pct": 1.62,
       "atraso_pct": 2.53,
       "pdd_pct": 2.29,
-      "ativo": 261764733113.63974,
+      "ativo": 261890105602.56973,
       "excluidos_unidade": 14,
       "parcial": false
      },
@@ -11577,14 +11577,14 @@
      },
      {
       "mes": "2026-11",
-      "n_cert": 348,
-      "n_com_credito": 348,
-      "creditos": 54531074382.16,
-      "vencidos_pct": 1.26,
-      "atraso_pct": 3.42,
-      "pdd_pct": 2.13,
-      "ativo": 55109965426.64996,
-      "excluidos_unidade": 0,
+      "n_cert": 1406,
+      "n_com_credito": 1383,
+      "creditos": 183554924287.6103,
+      "vencidos_pct": 0.72,
+      "atraso_pct": 1.07,
+      "pdd_pct": 1.73,
+      "ativo": 185982328225.33963,
+      "excluidos_unidade": 23,
       "parcial": true
      }
     ],
@@ -11628,16 +11628,16 @@
     "series_situacao": [
      {
       "situacao": "Adimplente",
-      "n": 2183,
-      "valor": 82552993215.11983,
-      "share_n": 87.85,
+      "n": 2188,
+      "valor": 82580589347.22986,
+      "share_n": 87.87,
       "share_valor": 79.58
      },
      {
       "situacao": "Em atraso",
       "n": 302,
       "valor": 21189348570.01001,
-      "share_n": 12.15,
+      "share_n": 12.13,
       "share_valor": 20.42
      }
     ],
@@ -11652,8 +11652,8 @@
     ],
     "kpis": {
      "n_cert": 615,
-     "creditos": 185723310979.66006,
-     "vencidos_pct": 1.89,
+     "creditos": 185756034364.80008,
+     "vencidos_pct": 1.91,
      "atraso_pct": 0.36,
      "pdd_pct": 0.44,
      "var_12m_pct": 1.5,
@@ -12683,32 +12683,32 @@
      {
       "mes": "2026-10",
       "n_cert": 615,
-      "n_com_credito": 603,
-      "creditos": 185723310979.66006,
-      "vencidos_pct": 1.89,
+      "n_com_credito": 604,
+      "creditos": 185756034364.80008,
+      "vencidos_pct": 1.91,
       "atraso_pct": 0.36,
       "pdd_pct": 0.44,
-      "ativo": 185989762727.27005,
-      "excluidos_unidade": 12,
+      "ativo": 186023859329.80005,
+      "excluidos_unidade": 11,
       "parcial": false
      },
      {
       "mes": "2026-11",
-      "n_cert": 33,
-      "n_com_credito": 33,
-      "creditos": 6105580816.919999,
-      "vencidos_pct": 0.0,
-      "atraso_pct": 0.06,
-      "pdd_pct": 0.2,
-      "ativo": 6156776868.320001,
-      "excluidos_unidade": 0,
+      "n_cert": 355,
+      "n_com_credito": 354,
+      "creditos": 94231485186.67986,
+      "vencidos_pct": 1.31,
+      "atraso_pct": 0.37,
+      "pdd_pct": 0.91,
+      "ativo": 93726582902.16992,
+      "excluidos_unidade": 1,
       "parcial": true
      }
     ],
     "segmentos": [
      {
       "segmento": "Produção",
-      "valor": 88666821587.87003,
+      "valor": 88666018173.80002,
       "share": 52.56
      },
      {
@@ -12773,7 +12773,7 @@
       "share_valor": 7.55
      }
     ],
-    "excluidos_unidade_ultimo_mes": 12
+    "excluidos_unidade_ultimo_mes": 11
    }
   },
   "nota": "Créditos vinculados por certificado (última versão do informe), agregados do sistema. 'Vencidos' são parcelas vencidas e não pagas; 'a vencer com atraso' são contratos com alguma parcela atrasada. Nenhuma das duas é perda: subordinação, sobrecolateral e coobrigação absorvem parte, e as estruturas não são comparáveis entre si."
