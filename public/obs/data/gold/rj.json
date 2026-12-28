@@ -17,20 +17,20 @@
      "url": "https://api-publica.datajud.cnj.jus.br",
      "segment": "pj",
      "category": "recuperacao_judicial",
-     "last_collected_at": "2026-11-26T19:56:54+00:00"
+     "last_collected_at": "2026-12-28T20:16:01+00:00"
     },
     "qualidade": {
-     "score": 53.0,
+     "score": 51.8,
      "componentes": {
       "completude": 98.9,
-      "atualidade": 8.9,
-      "historico": 77.5,
+      "atualidade": 4.4,
+      "historico": 78.3,
       "estabilidade": 0.0,
       "transparencia": 100.0
      },
-     "dias_sem_atualizar": 86,
-     "ultima_ref": "2026-09-01",
-     "n_obs": 93,
+     "dias_sem_atualizar": 88,
+     "ultima_ref": "2026-10-01",
+     "n_obs": 94,
      "n_revisoes": 638
     },
     "obs": [
@@ -405,6 +405,10 @@
      {
       "ref": "2026-09-01",
       "v": 54.0
+     },
+     {
+      "ref": "2026-10-01",
+      "v": 0.0
      }
     ],
     "yoy": [
@@ -731,6 +735,10 @@
      {
       "ref": "2026-09-01",
       "v": -51.351
+     },
+     {
+      "ref": "2026-10-01",
+      "v": -100.0
      }
     ]
    },
@@ -751,15 +759,15 @@
       "last_collected_at": "2026-11-02T19:59:34+00:00"
      },
      "qualidade": {
-      "score": 53.0,
+      "score": 50.1,
       "componentes": {
-       "completude": 98.9,
-       "atualidade": 8.9,
+       "completude": 97.9,
+       "atualidade": 0.0,
        "historico": 77.5,
        "estabilidade": 0.0,
        "transparencia": 100.0
       },
-      "dias_sem_atualizar": 86,
+      "dias_sem_atualizar": 118,
       "ultima_ref": "2026-09-01",
       "n_obs": 93,
       "n_revisoes": 188
@@ -1155,15 +1163,15 @@
       "last_collected_at": "2026-11-02T20:08:50+00:00"
      },
      "qualidade": {
-      "score": 53.0,
+      "score": 50.1,
       "componentes": {
-       "completude": 98.9,
-       "atualidade": 8.9,
+       "completude": 97.9,
+       "atualidade": 0.0,
        "historico": 77.5,
        "estabilidade": 0.0,
        "transparencia": 100.0
       },
-      "dias_sem_atualizar": 86,
+      "dias_sem_atualizar": 118,
       "ultima_ref": "2026-09-01",
       "n_obs": 93,
       "n_revisoes": 366
@@ -1559,15 +1567,15 @@
       "last_collected_at": "2026-11-07T16:18:35+00:00"
      },
      "qualidade": {
-      "score": 55.9,
+      "score": 53.0,
       "componentes": {
-       "completude": 98.9,
-       "atualidade": 8.9,
+       "completude": 97.9,
+       "atualidade": 0.0,
        "historico": 77.5,
        "estabilidade": 19.4,
        "transparencia": 100.0
       },
-      "dias_sem_atualizar": 86,
+      "dias_sem_atualizar": 118,
       "ultima_ref": "2026-09-01",
       "n_obs": 93,
       "n_revisoes": 15
@@ -1960,18 +1968,18 @@
       "url": "https://api-publica.datajud.cnj.jus.br/api_publica_tjrs/_search",
       "segment": "pj",
       "category": "recuperacao_judicial",
-      "last_collected_at": "2026-11-22T17:46:30+00:00"
+      "last_collected_at": "2026-11-29T18:26:38+00:00"
      },
      "qualidade": {
-      "score": 55.9,
+      "score": 53.0,
       "componentes": {
-       "completude": 98.9,
-       "atualidade": 8.9,
+       "completude": 97.9,
+       "atualidade": 0.0,
        "historico": 77.5,
        "estabilidade": 19.4,
        "transparencia": 100.0
       },
-      "dias_sem_atualizar": 86,
+      "dias_sem_atualizar": 118,
       "ultima_ref": "2026-09-01",
       "n_obs": 93,
       "n_revisoes": 15
@@ -2367,15 +2375,15 @@
       "last_collected_at": "2026-11-22T17:51:03+00:00"
      },
      "qualidade": {
-      "score": 53.0,
+      "score": 50.1,
       "componentes": {
-       "completude": 98.9,
-       "atualidade": 8.9,
+       "completude": 97.9,
+       "atualidade": 0.0,
        "historico": 77.5,
        "estabilidade": 0.0,
        "transparencia": 100.0
       },
-      "dias_sem_atualizar": 86,
+      "dias_sem_atualizar": 118,
       "ultima_ref": "2026-09-01",
       "n_obs": 93,
       "n_revisoes": 28
@@ -2768,20 +2776,20 @@
       "url": "https://api-publica.datajud.cnj.jus.br/api_publica_tjsc/_search",
       "segment": "pj",
       "category": "recuperacao_judicial",
-      "last_collected_at": "2026-11-09T20:41:55+00:00"
+      "last_collected_at": "2026-12-07T23:09:58+00:00"
      },
      "qualidade": {
-      "score": 63.1,
+      "score": 62.0,
       "componentes": {
        "completude": 98.9,
-       "atualidade": 8.9,
-       "historico": 77.5,
-       "estabilidade": 67.7,
+       "atualidade": 4.4,
+       "historico": 78.3,
+       "estabilidade": 68.1,
        "transparencia": 100.0
       },
-      "dias_sem_atualizar": 86,
-      "ultima_ref": "2026-09-01",
-      "n_obs": 93,
+      "dias_sem_atualizar": 88,
+      "ultima_ref": "2026-10-01",
+      "n_obs": 94,
       "n_revisoes": 6
      },
      "obs": [
@@ -3156,6 +3164,10 @@
       {
        "ref": "2026-09-01",
        "v": 7.0
+      },
+      {
+       "ref": "2026-10-01",
+       "v": 0.0
       }
      ]
     },
@@ -3172,20 +3184,20 @@
       "url": "https://api-publica.datajud.cnj.jus.br/api_publica_tjba/_search",
       "segment": "pj",
       "category": "recuperacao_judicial",
-      "last_collected_at": "2026-11-23T21:53:47+00:00"
+      "last_collected_at": "2026-12-08T21:35:57+00:00"
      },
      "qualidade": {
-      "score": 66.3,
+      "score": 65.2,
       "componentes": {
        "completude": 98.9,
-       "atualidade": 8.9,
-       "historico": 77.5,
-       "estabilidade": 89.2,
+       "atualidade": 4.4,
+       "historico": 78.3,
+       "estabilidade": 89.4,
        "transparencia": 100.0
       },
-      "dias_sem_atualizar": 86,
-      "ultima_ref": "2026-09-01",
-      "n_obs": 93,
+      "dias_sem_atualizar": 88,
+      "ultima_ref": "2026-10-01",
+      "n_obs": 94,
       "n_revisoes": 2
      },
      "obs": [
@@ -3560,6 +3572,10 @@
       {
        "ref": "2026-09-01",
        "v": 0.0
+      },
+      {
+       "ref": "2026-10-01",
+       "v": 0.0
       }
      ]
     },
@@ -3579,15 +3595,15 @@
       "last_collected_at": "2026-11-05T18:20:11+00:00"
      },
      "qualidade": {
-      "score": 57.5,
+      "score": 54.6,
       "componentes": {
-       "completude": 98.9,
-       "atualidade": 8.9,
+       "completude": 97.9,
+       "atualidade": 0.0,
        "historico": 77.5,
        "estabilidade": 30.1,
        "transparencia": 100.0
       },
-      "dias_sem_atualizar": 86,
+      "dias_sem_atualizar": 118,
       "ultima_ref": "2026-09-01",
       "n_obs": 93,
       "n_revisoes": 13
@@ -3974,56 +3990,56 @@
     "pontos": [
      {
       "h": 1,
-      "ref_date": "2026-10-01",
-      "p50": 69.5254,
-      "p10": 34.9237,
-      "p90": 105.0463
+      "ref_date": "2026-11-01",
+      "p50": 41.6041,
+      "p10": 6.2641,
+      "p90": 77.5057
      },
      {
       "h": 3,
-      "ref_date": "2026-12-01",
-      "p50": 64.6416,
-      "p10": 21.8978,
-      "p90": 104.5532
+      "ref_date": "2027-01-01",
+      "p50": 28.6851,
+      "p10": 0.0,
+      "p90": 69.0684
      },
      {
       "h": 6,
-      "ref_date": "2027-03-01",
-      "p50": 64.3568,
-      "p10": 30.467,
-      "p90": 106.5228
+      "ref_date": "2027-04-01",
+      "p50": 25.2977,
+      "p10": 0.0,
+      "p90": 67.4637
      },
      {
       "h": 9,
-      "ref_date": "2027-06-01",
-      "p50": 64.7425,
-      "p10": 32.0284,
-      "p90": 111.853
+      "ref_date": "2027-07-01",
+      "p50": 26.8806,
+      "p10": 0.0,
+      "p90": 70.7091
      },
      {
       "h": 12,
-      "ref_date": "2027-09-01",
-      "p50": 52.7226,
-      "p10": 27.1388,
-      "p90": 90.1431
+      "ref_date": "2027-10-01",
+      "p50": 6.2166,
+      "p10": 0.0,
+      "p90": 45.0746
      }
     ],
     "diagnostico": {
      "1": {
       "pesos": {
-       "ultimo_valor": 0.164,
-       "sazonal_ingenuo": 0.182,
-       "drift": 0.163,
+       "ultimo_valor": 0.167,
+       "sazonal_ingenuo": 0.174,
+       "drift": 0.166,
        "media_movel_6m": 0.157,
-       "ar1_diferencas": 0.171,
-       "holt": 0.162
+       "ar1_diferencas": 0.172,
+       "holt": 0.164
       },
-      "mae_ensemble_backtest": 19.9233,
-      "mae_naive_backtest": 20.2,
-      "ganho_vs_naive_pct": 1.4,
+      "mae_ensemble_backtest": 20.5856,
+      "mae_naive_backtest": 20.5143,
+      "ganho_vs_naive_pct": -0.3,
       "n_backtests": 35,
       "cobertura_banda": {
-       "cobertura_oos_pct": 72.2,
+       "cobertura_oos_pct": 88.9,
        "nominal_pct": 80.0,
        "n_calibracao": 17,
        "n_teste": 18,
@@ -4032,40 +4048,40 @@
      },
      "3": {
       "pesos": {
-       "ultimo_valor": 0.148,
-       "sazonal_ingenuo": 0.223,
-       "drift": 0.145,
-       "media_movel_6m": 0.179,
-       "ar1_diferencas": 0.158,
-       "holt": 0.147
+       "ultimo_valor": 0.151,
+       "sazonal_ingenuo": 0.207,
+       "drift": 0.148,
+       "media_movel_6m": 0.182,
+       "ar1_diferencas": 0.16,
+       "holt": 0.152
       },
-      "mae_ensemble_backtest": 25.8492,
-      "mae_naive_backtest": 29.0882,
-      "ganho_vs_naive_pct": 11.1,
+      "mae_ensemble_backtest": 28.2939,
+      "mae_naive_backtest": 31.2647,
+      "ganho_vs_naive_pct": 9.5,
       "n_backtests": 34,
       "cobertura_banda": {
-       "cobertura_oos_pct": 70.6,
+       "cobertura_oos_pct": 64.7,
        "nominal_pct": 80.0,
        "n_calibracao": 17,
        "n_teste": 17,
-       "leitura": "compatível com o nominal de 80%, dada a amostra pequena"
+       "leitura": "abaixo do nominal — a banda deve ser lida como indicativa, não como garantia"
       }
      },
      "6": {
       "pesos": {
-       "ultimo_valor": 0.159,
-       "sazonal_ingenuo": 0.212,
-       "drift": 0.152,
-       "media_movel_6m": 0.174,
-       "ar1_diferencas": 0.164,
-       "holt": 0.139
+       "ultimo_valor": 0.16,
+       "sazonal_ingenuo": 0.2,
+       "drift": 0.154,
+       "media_movel_6m": 0.177,
+       "ar1_diferencas": 0.165,
+       "holt": 0.145
       },
-      "mae_ensemble_backtest": 25.3928,
-      "mae_naive_backtest": 26.6774,
-      "ganho_vs_naive_pct": 4.8,
+      "mae_ensemble_backtest": 28.2375,
+      "mae_naive_backtest": 29.4839,
+      "ganho_vs_naive_pct": 4.2,
       "n_backtests": 31,
       "cobertura_banda": {
-       "cobertura_oos_pct": 87.5,
+       "cobertura_oos_pct": 81.2,
        "nominal_pct": 80.0,
        "n_calibracao": 15,
        "n_teste": 16,
@@ -4074,38 +4090,38 @@
      },
      "9": {
       "pesos": {
-       "ultimo_valor": 0.17,
-       "sazonal_ingenuo": 0.237,
-       "drift": 0.16,
-       "media_movel_6m": 0.26,
-       "ar1_diferencas": 0.173
+       "ultimo_valor": 0.18,
+       "sazonal_ingenuo": 0.223,
+       "drift": 0.168,
+       "media_movel_6m": 0.247,
+       "ar1_diferencas": 0.182
       },
-      "mae_ensemble_backtest": 24.8128,
-      "mae_naive_backtest": 29.1071,
-      "ganho_vs_naive_pct": 14.8,
+      "mae_ensemble_backtest": 26.5533,
+      "mae_naive_backtest": 29.5357,
+      "ganho_vs_naive_pct": 10.1,
       "n_backtests": 28,
       "cobertura_banda": {
-       "cobertura_oos_pct": 71.4,
+       "cobertura_oos_pct": 57.1,
        "nominal_pct": 80.0,
        "n_calibracao": 14,
        "n_teste": 14,
-       "leitura": "compatível com o nominal de 80%, dada a amostra pequena"
+       "leitura": "abaixo do nominal — a banda deve ser lida como indicativa, não como garantia"
       }
      },
      "12": {
       "pesos": {
-       "ultimo_valor": 0.196,
-       "sazonal_ingenuo": 0.196,
+       "ultimo_valor": 0.195,
+       "sazonal_ingenuo": 0.195,
        "drift": 0.176,
-       "media_movel_6m": 0.231,
-       "ar1_diferencas": 0.201
+       "media_movel_6m": 0.233,
+       "ar1_diferencas": 0.199
       },
-      "mae_ensemble_backtest": 20.7499,
-      "mae_naive_backtest": 21.16,
-      "ganho_vs_naive_pct": 1.9,
+      "mae_ensemble_backtest": 25.1795,
+      "mae_naive_backtest": 25.76,
+      "ganho_vs_naive_pct": 2.3,
       "n_backtests": 25,
       "cobertura_banda": {
-       "cobertura_oos_pct": 76.9,
+       "cobertura_oos_pct": 69.2,
        "nominal_pct": 80.0,
        "n_calibracao": 12,
        "n_teste": 13,
@@ -4113,124 +4129,124 @@
       },
       "trajetoria": [
        {
-        "ref": "2024-10-01",
-        "previsto": 120.1947,
-        "realizado": 111.0
-       },
-       {
         "ref": "2024-11-01",
-        "previsto": 93.9322,
+        "previsto": 94.0358,
         "realizado": 80.0
        },
        {
         "ref": "2024-12-01",
-        "previsto": 100.0559,
+        "previsto": 100.0915,
         "realizado": 84.0
        },
        {
         "ref": "2025-01-01",
-        "previsto": 61.4405,
+        "previsto": 61.5503,
         "realizado": 87.0
        },
        {
         "ref": "2025-02-01",
-        "previsto": 87.8344,
+        "previsto": 87.8666,
         "realizado": 95.0
        },
        {
         "ref": "2025-03-01",
-        "previsto": 98.3875,
+        "previsto": 98.3701,
         "realizado": 134.0
        },
        {
         "ref": "2025-04-01",
-        "previsto": 104.2531,
+        "previsto": 104.2114,
         "realizado": 93.0
        },
        {
         "ref": "2025-05-01",
-        "previsto": 99.3648,
+        "previsto": 99.3444,
         "realizado": 95.0
        },
        {
         "ref": "2025-06-01",
-        "previsto": 156.5091,
+        "previsto": 156.3643,
         "realizado": 90.0
        },
        {
         "ref": "2025-07-01",
-        "previsto": 129.8973,
+        "previsto": 129.8459,
         "realizado": 110.0
        },
        {
         "ref": "2025-08-01",
-        "previsto": 126.0372,
+        "previsto": 126.0302,
         "realizado": 98.0
        },
        {
         "ref": "2025-09-01",
-        "previsto": 121.1542,
+        "previsto": 121.1707,
         "realizado": 111.0
        },
        {
         "ref": "2025-10-01",
-        "previsto": 115.3635,
+        "previsto": 115.4001,
         "realizado": 122.0
        },
        {
         "ref": "2025-11-01",
-        "previsto": 90.4747,
+        "previsto": 90.5748,
         "realizado": 155.0
        },
        {
         "ref": "2025-12-01",
-        "previsto": 87.7581,
+        "previsto": 87.8288,
         "realizado": 86.0
        },
        {
         "ref": "2026-01-01",
-        "previsto": 88.8136,
+        "previsto": 88.8585,
         "realizado": 74.0
        },
        {
         "ref": "2026-02-01",
-        "previsto": 93.9598,
+        "previsto": 93.9726,
         "realizado": 82.0
        },
        {
         "ref": "2026-03-01",
-        "previsto": 124.7047,
+        "previsto": 124.6338,
         "realizado": 110.0
        },
        {
         "ref": "2026-04-01",
-        "previsto": 95.9216,
+        "previsto": 95.912,
         "realizado": 96.0
        },
        {
         "ref": "2026-05-01",
-        "previsto": 94.9357,
+        "previsto": 94.9505,
         "realizado": 108.0
        },
        {
         "ref": "2026-06-01",
-        "previsto": 91.5495,
+        "previsto": 91.5766,
         "realizado": 97.0
        },
        {
         "ref": "2026-07-01",
-        "previsto": 107.1571,
+        "previsto": 107.1527,
         "realizado": 85.0
        },
        {
         "ref": "2026-08-01",
-        "previsto": 99.7124,
+        "previsto": 99.7247,
         "realizado": 70.0
        },
        {
         "ref": "2026-09-01",
-        "previsto": 107.7292,
+        "previsto": 107.7096,
         "realizado": 54.0
+       },
+       {
+        "ref": "2026-10-01",
+        "previsto": 118.04,
+        "realizado": 0.0
        }
       ]
      }
@@ -4254,20 +4270,20 @@
      "url": "https://api-publica.datajud.cnj.jus.br",
      "segment": "pj",
      "category": "recuperacao_judicial",
-     "last_collected_at": "2026-11-26T19:56:54+00:00"
+     "last_collected_at": "2026-12-28T20:16:01+00:00"
     },
     "qualidade": {
-     "score": 53.0,
+     "score": 51.8,
      "componentes": {
       "completude": 98.9,
-      "atualidade": 8.9,
-      "historico": 77.5,
+      "atualidade": 4.4,
+      "historico": 78.3,
       "estabilidade": 0.0,
       "transparencia": 100.0
      },
-     "dias_sem_atualizar": 86,
-     "ultima_ref": "2026-09-01",
-     "n_obs": 93,
+     "dias_sem_atualizar": 88,
+     "ultima_ref": "2026-10-01",
+     "n_obs": 94,
      "n_revisoes": 713
     },
     "obs": [
@@ -4642,6 +4658,10 @@
      {
       "ref": "2026-09-01",
       "v": 41.0
+     },
+     {
+      "ref": "2026-10-01",
+      "v": 1.0
      }
     ],
     "yoy": [
@@ -4968,6 +4988,10 @@
      {
       "ref": "2026-09-01",
       "v": -44.595
+     },
+     {
+      "ref": "2026-10-01",
+      "v": -98.462
      }
     ]
    },
@@ -4988,15 +5012,15 @@
       "last_collected_at": "2026-10-22T15:12:55+00:00"
      },
      "qualidade": {
-      "score": 49.9,
+      "score": 49.7,
       "componentes": {
-       "completude": 97.9,
+       "completude": 96.8,
        "atualidade": 0.0,
        "historico": 76.7,
        "estabilidade": 0.0,
        "transparencia": 100.0
       },
-      "dias_sem_atualizar": 117,
+      "dias_sem_atualizar": 149,
       "ultima_ref": "2026-08-01",
       "n_obs": 92,
       "n_revisoes": 188
@@ -5388,15 +5412,15 @@
       "last_collected_at": "2026-10-31T15:53:22+00:00"
      },
      "qualidade": {
-      "score": 49.9,
+      "score": 49.7,
       "componentes": {
-       "completude": 97.9,
+       "completude": 96.8,
        "atualidade": 0.0,
        "historico": 76.7,
        "estabilidade": 0.0,
        "transparencia": 100.0
       },
-      "dias_sem_atualizar": 117,
+      "dias_sem_atualizar": 149,
       "ultima_ref": "2026-08-01",
       "n_obs": 92,
       "n_revisoes": 394
@@ -5788,15 +5812,15 @@
       "last_collected_at": "2026-10-31T15:59:34+00:00"
      },
      "qualidade": {
-      "score": 54.3,
+      "score": 54.1,
       "componentes": {
-       "completude": 97.9,
+       "completude": 96.8,
        "atualidade": 0.0,
        "historico": 76.7,
        "estabilidade": 29.3,
        "transparencia": 100.0
       },
-      "dias_sem_atualizar": 117,
+      "dias_sem_atualizar": 149,
       "ultima_ref": "2026-08-01",
       "n_obs": 92,
       "n_revisoes": 13
@@ -6188,15 +6212,15 @@
       "last_collected_at": "2026-11-22T17:50:06+00:00"
      },
      "qualidade": {
-      "score": 54.2,
+      "score": 51.4,
       "componentes": {
-       "completude": 98.9,
-       "atualidade": 8.9,
+       "completude": 97.9,
+       "atualidade": 0.0,
        "historico": 77.5,
        "estabilidade": 8.6,
        "transparencia": 100.0
       },
-      "dias_sem_atualizar": 86,
+      "dias_sem_atualizar": 118,
       "ultima_ref": "2026-09-01",
       "n_obs": 93,
       "n_revisoes": 17
@@ -6592,15 +6616,15 @@
       "last_collected_at": "2026-11-22T17:54:56+00:00"
      },
      "qualidade": {
-      "score": 54.2,
+      "score": 51.4,
       "componentes": {
-       "completude": 98.9,
-       "atualidade": 8.9,
+       "completude": 97.9,
+       "atualidade": 0.0,
        "historico": 77.5,
        "estabilidade": 8.6,
        "transparencia": 100.0
       },
-      "dias_sem_atualizar": 86,
+      "dias_sem_atualizar": 118,
       "ultima_ref": "2026-09-01",
       "n_obs": 93,
       "n_revisoes": 17
@@ -6996,15 +7020,15 @@
       "last_collected_at": "2026-11-09T20:44:09+00:00"
      },
      "qualidade": {
-      "score": 62.3,
+      "score": 59.4,
       "componentes": {
-       "completude": 98.9,
-       "atualidade": 8.9,
+       "completude": 97.9,
+       "atualidade": 0.0,
        "historico": 77.5,
        "estabilidade": 62.4,
        "transparencia": 100.0
       },
-      "dias_sem_atualizar": 86,
+      "dias_sem_atualizar": 118,
       "ultima_ref": "2026-09-01",
       "n_obs": 93,
       "n_revisoes": 7
@@ -7397,20 +7421,20 @@
       "url": "https://api-publica.datajud.cnj.jus.br/api_publica_tjba/_search",
       "segment": "pj",
       "category": "recuperacao_judicial",
-      "last_collected_at": "2026-11-05T18:17:13+00:00"
+      "last_collected_at": "2026-12-08T21:36:24+00:00"
      },
      "qualidade": {
-      "score": 66.3,
+      "score": 65.2,
       "componentes": {
        "completude": 98.9,
-       "atualidade": 8.9,
-       "historico": 77.5,
-       "estabilidade": 89.2,
+       "atualidade": 4.4,
+       "historico": 78.3,
+       "estabilidade": 89.4,
        "transparencia": 100.0
       },
-      "dias_sem_atualizar": 86,
-      "ultima_ref": "2026-09-01",
-      "n_obs": 93,
+      "dias_sem_atualizar": 88,
+      "ultima_ref": "2026-10-01",
+      "n_obs": 94,
       "n_revisoes": 2
      },
      "obs": [
@@ -7785,6 +7809,10 @@
       {
        "ref": "2026-09-01",
        "v": 0.0
+      },
+      {
+       "ref": "2026-10-01",
+       "v": 1.0
       }
      ]
     },
@@ -7804,15 +7832,15 @@
       "last_collected_at": "2026-11-20T18:31:35+00:00"
      },
      "qualidade": {
-      "score": 61.5,
+      "score": 58.6,
       "componentes": {
-       "completude": 98.9,
-       "atualidade": 8.9,
+       "completude": 97.9,
+       "atualidade": 0.0,
        "historico": 77.5,
        "estabilidade": 57.0,
        "transparencia": 100.0
       },
-      "dias_sem_atualizar": 86,
+      "dias_sem_atualizar": 118,
       "ultima_ref": "2026-09-01",
       "n_obs": 93,
       "n_revisoes": 8
@@ -8199,56 +8227,56 @@
     "pontos": [
      {
       "h": 1,
-      "ref_date": "2026-10-01",
-      "p50": 58.8356,
-      "p10": 33.5809,
-      "p90": 83.085
+      "ref_date": "2026-11-01",
+      "p50": 27.1223,
+      "p10": 0.0,
+      "p90": 52.1577
      },
      {
       "h": 3,
-      "ref_date": "2026-12-01",
-      "p50": 53.9607,
-      "p10": 29.794,
-      "p90": 83.7865
+      "ref_date": "2027-01-01",
+      "p50": 18.6883,
+      "p10": 0.0,
+      "p90": 49.5974
      },
      {
       "h": 6,
-      "ref_date": "2027-03-01",
-      "p50": 53.3887,
-      "p10": 32.3394,
-      "p90": 81.7525
+      "ref_date": "2027-04-01",
+      "p50": 22.8787,
+      "p10": 0.8787,
+      "p90": 51.4092
      },
      {
       "h": 9,
-      "ref_date": "2027-06-01",
-      "p50": 53.5457,
-      "p10": 30.1124,
-      "p90": 83.6272
+      "ref_date": "2027-07-01",
+      "p50": 14.973,
+      "p10": 0.0,
+      "p90": 46.1378
      },
      {
       "h": 12,
-      "ref_date": "2027-09-01",
-      "p50": 41.317,
-      "p10": 15.4362,
-      "p90": 59.917
+      "ref_date": "2027-10-01",
+      "p50": 5.164,
+      "p10": 0.0,
+      "p90": 28.2474
      }
     ],
     "diagnostico": {
      "1": {
       "pesos": {
        "ultimo_valor": 0.158,
-       "sazonal_ingenuo": 0.153,
+       "sazonal_ingenuo": 0.158,
        "drift": 0.157,
-       "media_movel_6m": 0.181,
-       "ar1_diferencas": 0.173,
-       "holt": 0.177
+       "media_movel_6m": 0.18,
+       "ar1_diferencas": 0.174,
+       "holt": 0.174
       },
-      "mae_ensemble_backtest": 14.9195,
-      "mae_naive_backtest": 15.7143,
-      "ganho_vs_naive_pct": 5.1,
+      "mae_ensemble_backtest": 15.9217,
+      "mae_naive_backtest": 16.8,
+      "ganho_vs_naive_pct": 5.2,
       "n_backtests": 35,
       "cobertura_banda": {
-       "cobertura_oos_pct": 77.8,
+       "cobertura_oos_pct": 72.2,
        "nominal_pct": 80.0,
        "n_calibracao": 17,
        "n_teste": 18,
@@ -8257,19 +8285,19 @@
      },
      "3": {
       "pesos": {
-       "ultimo_valor": 0.165,
-       "sazonal_ingenuo": 0.164,
-       "drift": 0.162,
-       "media_movel_6m": 0.181,
-       "ar1_diferencas": 0.169,
-       "holt": 0.16
+       "ultimo_valor": 0.167,
+       "sazonal_ingenuo": 0.163,
+       "drift": 0.164,
+       "media_movel_6m": 0.18,
+       "ar1_diferencas": 0.167,
+       "holt": 0.159
       },
-      "mae_ensemble_backtest": 16.69,
-      "mae_naive_backtest": 16.8529,
-      "ganho_vs_naive_pct": 1.0,
+      "mae_ensemble_backtest": 18.1725,
+      "mae_naive_backtest": 18.1176,
+      "ganho_vs_naive_pct": -0.3,
       "n_backtests": 34,
       "cobertura_banda": {
-       "cobertura_oos_pct": 64.7,
+       "cobertura_oos_pct": 58.8,
        "nominal_pct": 80.0,
        "n_calibracao": 17,
        "n_teste": 17,
@@ -8278,55 +8306,56 @@
      },
      "6": {
       "pesos": {
-       "ultimo_valor": 0.161,
-       "sazonal_ingenuo": 0.17,
-       "drift": 0.151,
-       "media_movel_6m": 0.203,
-       "ar1_diferencas": 0.168,
-       "holt": 0.148
+       "ultimo_valor": 0.156,
+       "sazonal_ingenuo": 0.175,
+       "drift": 0.147,
+       "media_movel_6m": 0.206,
+       "ar1_diferencas": 0.163,
+       "holt": 0.153
       },
-      "mae_ensemble_backtest": 17.9564,
-      "mae_naive_backtest": 18.6452,
-      "ganho_vs_naive_pct": 3.7,
+      "mae_ensemble_backtest": 19.4683,
+      "mae_naive_backtest": 20.7742,
+      "ganho_vs_naive_pct": 6.3,
       "n_backtests": 31,
       "cobertura_banda": {
-       "cobertura_oos_pct": 68.8,
+       "cobertura_oos_pct": 62.5,
        "nominal_pct": 80.0,
        "n_calibracao": 15,
        "n_teste": 16,
-       "leitura": "compatível com o nominal de 80%, dada a amostra pequena"
+       "leitura": "abaixo do nominal — a banda deve ser lida como indicativa, não como garantia"
       }
      },
      "9": {
       "pesos": {
-       "ultimo_valor": 0.162,
-       "sazonal_ingenuo": 0.178,
-       "drift": 0.152,
-       "media_movel_6m": 0.189,
-       "ar1_diferencas": 0.164,
-       "holt": 0.155
+       "ultimo_valor": 0.164,
+       "sazonal_ingenuo": 0.171,
+       "drift": 0.153,
+       "media_movel_6m": 0.186,
+       "ar1_diferencas": 0.163,
+       "holt": 0.163
       },
-      "mae_ensemble_backtest": 18.0924,
-      "mae_naive_backtest": 18.5714,
-      "ganho_vs_naive_pct": 2.6,
+      "mae_ensemble_backtest": 19.3008,
+      "mae_naive_backtest": 19.6429,
+      "ganho_vs_naive_pct": 1.7,
       "n_backtests": 28,
       "cobertura_banda": {
-       "cobertura_oos_pct": 71.4,
+       "cobertura_oos_pct": 64.3,
        "nominal_pct": 80.0,
        "n_calibracao": 14,
        "n_teste": 14,
-       "leitura": "compatível com o nominal de 80%, dada a amostra pequena"
+       "leitura": "abaixo do nominal — a banda deve ser lida como indicativa, não como garantia"
       }
      },
      "12": {
       "pesos": {
-       "ultimo_valor": 0.337,
-       "sazonal_ingenuo": 0.337,
-       "ar1_diferencas": 0.325
+       "ultimo_valor": 0.258,
+       "sazonal_ingenuo": 0.258,
+       "media_movel_6m": 0.229,
+       "ar1_diferencas": 0.254
       },
-      "mae_ensemble_backtest": 16.3143,
-      "mae_naive_backtest": 16.12,
-      "ganho_vs_naive_pct": -1.2,
+      "mae_ensemble_backtest": 19.2303,
+      "mae_naive_backtest": 18.6,
+      "ganho_vs_naive_pct": -3.4,
       "n_backtests": 25,
       "cobertura_banda": {
        "cobertura_oos_pct": 53.8,
@@ -8337,124 +8366,124 @@
       },
       "trajetoria": [
        {
-        "ref": "2024-10-01",
-        "previsto": 99.2405,
-        "realizado": 97.0
-       },
-       {
         "ref": "2024-11-01",
-        "previsto": 71.242,
+        "previsto": 76.7977,
         "realizado": 80.0
        },
        {
         "ref": "2024-12-01",
-        "previsto": 86.8311,
+        "previsto": 88.6268,
         "realizado": 59.0
        },
        {
         "ref": "2025-01-01",
-        "previsto": 55.8123,
+        "previsto": 62.189,
         "realizado": 41.0
        },
        {
         "ref": "2025-02-01",
-        "previsto": 73.5185,
+        "previsto": 73.9975,
         "realizado": 67.0
        },
        {
         "ref": "2025-03-01",
-        "previsto": 77.7374,
+        "previsto": 77.4604,
         "realizado": 55.0
        },
        {
         "ref": "2025-04-01",
-        "previsto": 77.9275,
+        "previsto": 76.7676,
         "realizado": 78.0
        },
        {
         "ref": "2025-05-01",
-        "previsto": 87.5245,
+        "previsto": 84.886,
         "realizado": 69.0
        },
        {
         "ref": "2025-06-01",
-        "previsto": 81.8023,
+        "previsto": 80.2204,
         "realizado": 52.0
        },
        {
         "ref": "2025-07-01",
-        "previsto": 105.9743,
+        "previsto": 100.8574,
         "realizado": 65.0
        },
        {
         "ref": "2025-08-01",
-        "previsto": 79.1329,
+        "previsto": 80.2109,
         "realizado": 64.0
        },
        {
         "ref": "2025-09-01",
-        "previsto": 74.7918,
+        "previsto": 76.72,
         "realizado": 74.0
        },
        {
         "ref": "2025-10-01",
-        "previsto": 96.6214,
+        "previsto": 94.2964,
         "realizado": 65.0
        },
        {
         "ref": "2025-11-01",
-        "previsto": 82.8227,
+        "previsto": 83.4246,
         "realizado": 59.0
        },
        {
         "ref": "2025-12-01",
-        "previsto": 60.9349,
+        "previsto": 65.7462,
         "realizado": 60.0
        },
        {
         "ref": "2026-01-01",
-        "previsto": 41.5255,
+        "previsto": 48.2909,
         "realizado": 39.0
        },
        {
         "ref": "2026-02-01",
-        "previsto": 64.6507,
+        "previsto": 65.7795,
         "realizado": 39.0
        },
        {
         "ref": "2026-03-01",
-        "previsto": 55.7876,
+        "previsto": 58.2519,
         "realizado": 67.0
        },
        {
         "ref": "2026-04-01",
-        "previsto": 76.4951,
+        "previsto": 73.4623,
         "realizado": 72.0
        },
        {
         "ref": "2026-05-01",
-        "previsto": 70.2607,
+        "previsto": 68.2629,
         "realizado": 82.0
        },
        {
         "ref": "2026-06-01",
-        "previsto": 53.1462,
+        "previsto": 54.8053,
         "realizado": 74.0
        },
        {
         "ref": "2026-07-01",
-        "previsto": 63.8183,
+        "previsto": 63.9255,
         "realizado": 59.0
        },
        {
         "ref": "2026-08-01",
-        "previsto": 64.1749,
+        "previsto": 64.0982,
         "realizado": 106.0
        },
        {
         "ref": "2026-09-01",
-        "previsto": 73.5778,
+        "previsto": 72.0651,
         "realizado": 41.0
+       },
+       {
+        "ref": "2026-10-01",
+        "previsto": 65.7626,
+        "realizado": 1.0
        }
       ]
      }
@@ -8493,15 +8522,15 @@
     "last_collected_at": "2026-07-28T11:48:09+00:00"
    },
    "qualidade": {
-    "score": 63.8,
+    "score": 63.6,
     "componentes": {
-     "completude": 94.7,
+     "completude": 93.7,
      "atualidade": 0.0,
      "historico": 74.2,
      "estabilidade": 100.0,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 209,
+    "dias_sem_atualizar": 241,
     "ultima_ref": "2026-05-01",
     "n_obs": 89,
     "n_revisoes": 0
@@ -9184,15 +9213,15 @@
     "last_collected_at": "2026-07-28T11:49:20+00:00"
    },
    "qualidade": {
-    "score": 63.8,
+    "score": 63.6,
     "componentes": {
-     "completude": 94.7,
+     "completude": 93.7,
      "atualidade": 0.0,
      "historico": 74.2,
      "estabilidade": 100.0,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 209,
+    "dias_sem_atualizar": 241,
     "ultima_ref": "2026-05-01",
     "n_obs": 89,
     "n_revisoes": 0

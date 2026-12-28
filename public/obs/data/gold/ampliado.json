@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-27T17:03:42+00:00",
+ "gerado_em": "2026-12-28T20:21:30+00:00",
  "fontes": {
   "sgs": {
    "nome": "BCB — Estatísticas de crédito ampliado ao setor não financeiro (SGS)",
@@ -24,178 +24,178 @@
    "nivel": "A — informe regulatório por certificado, mensal"
   }
  },
- "sintese": "Em 2026-10, empresas e famílias deviam R$ 12.4 tri (92% do PIB); 57% desse saldo está no SFN e 22% em títulos e securitização. Nas empresas, o SFN responde por 32% e os títulos privados por 21%. O mercado de capitais registrou R$ 886 bi em ofertas encerradas entre 2025-12 e 2026-11 (-12% sobre os 12 meses anteriores), dos quais R$ 342 bi em debêntures e notas comerciais. Securitização — CRI: R$ 266 bi de créditos vinculados em 2026-10, 1.0% vencidos; CRA: R$ 186 bi de créditos vinculados em 2026-10, 1.9% vencidos.",
+ "sintese": "Em 2026-11, empresas e famílias deviam R$ 12.6 tri (93% do PIB); 57% desse saldo está no SFN e 22% em títulos e securitização. Nas empresas, o SFN responde por 32% e os títulos privados por 20%. O mercado de capitais registrou R$ 886 bi em ofertas encerradas entre 2025-12 e 2026-11 (-12% sobre os 12 meses anteriores), dos quais R$ 342 bi em debêntures e notas comerciais. Securitização — CRI: R$ 266 bi de créditos vinculados em 2026-10, 1.0% vencidos; CRA: R$ 186 bi de créditos vinculados em 2026-10, 1.9% vencidos.",
  "saldo": {
   "disponivel": true,
-  "mes": "2026-10",
+  "mes": "2026-11",
   "unidade": "R$ milhões (saldo de fim de mês, nominal)",
-  "total_setor_nao_financeiro": 22300471.0,
-  "governo_geral": 9868276.0,
-  "total_pib_pct": 164.81,
+  "total_setor_nao_financeiro": 22661110.0,
+  "governo_geral": 10051356.0,
+  "total_pib_pct": 166.51,
   "kpis": {
    "ef": {
-    "saldo": 12432195.0,
-    "pib_pct": 91.88,
-    "var_12m_pct": 8.1,
-    "sfn_share": 56.99,
-    "mercado_share": 21.89,
-    "externo_share": 17.34,
+    "saldo": 12609754.0,
+    "pib_pct": 92.65,
+    "var_12m_pct": 8.8,
+    "sfn_share": 56.56,
+    "mercado_share": 21.72,
+    "externo_share": 17.82,
     "componentes": [
      {
       "id": "sfn",
       "nome": "Empréstimos do SFN",
       "cor": "#1d4e89",
-      "valor": 7084622.0,
-      "share": 56.99,
-      "var_12m_pct": 7.6
+      "valor": 7131863.0,
+      "share": 56.56,
+      "var_12m_pct": 7.1
      },
      {
       "id": "osf",
       "nome": "Outras sociedades financeiras",
       "cor": "#0e7c7b",
-      "valor": 231797.0,
-      "share": 1.86,
-      "var_12m_pct": 6.9
+      "valor": 252209.0,
+      "share": 2.0,
+      "var_12m_pct": 15.0
      },
      {
       "id": "fg",
       "nome": "Fundos governamentais",
       "cor": "#6b46a3",
-      "valor": 239446.0,
-      "share": 1.93,
-      "var_12m_pct": 5.4
+      "valor": 240228.0,
+      "share": 1.91,
+      "var_12m_pct": 5.1
      },
      {
       "id": "tit",
       "nome": "Títulos de dívida privados",
       "cor": "#b45309",
-      "valor": 1510430.0,
-      "share": 12.15,
-      "var_12m_pct": 11.4
+      "valor": 1515187.0,
+      "share": 12.02,
+      "var_12m_pct": 11.9
      },
      {
       "id": "sec",
       "nome": "Instrumentos de securitização",
       "cor": "#2f7d4f",
-      "valor": 1210475.0,
-      "share": 9.74,
-      "var_12m_pct": 12.4
+      "valor": 1223405.0,
+      "share": 9.7,
+      "var_12m_pct": 12.8
      },
      {
       "id": "ext",
       "nome": "Dívida externa",
       "cor": "#8d5a2b",
-      "valor": 2155425.0,
-      "share": 17.34,
-      "var_12m_pct": 5.5
+      "valor": 2246862.0,
+      "share": 17.82,
+      "var_12m_pct": 10.2
      }
     ]
    },
    "pj": {
-    "saldo": 7328814.0,
-    "pib_pct": 54.16,
-    "var_12m_pct": 7.1,
-    "sfn_share": 32.28,
-    "mercado_share": 35.44,
-    "externo_share": 28.98,
+    "saldo": 7451369.0,
+    "pib_pct": 54.75,
+    "var_12m_pct": 8.7,
+    "sfn_share": 31.87,
+    "mercado_share": 35.09,
+    "externo_share": 29.72,
     "componentes": [
      {
       "id": "sfn",
       "nome": "Empréstimos do SFN",
       "cor": "#1d4e89",
-      "valor": 2365849.0,
-      "share": 32.28,
-      "var_12m_pct": 4.8
+      "valor": 2375036.0,
+      "share": 31.87,
+      "var_12m_pct": 4.4
      },
      {
       "id": "osf",
       "nome": "Outras sociedades financeiras",
       "cor": "#0e7c7b",
-      "valor": 99920.0,
-      "share": 1.36,
-      "var_12m_pct": 8.9
+      "valor": 104472.0,
+      "share": 1.4,
+      "var_12m_pct": 12.9
      },
      {
       "id": "fg",
       "nome": "Fundos governamentais",
       "cor": "#6b46a3",
-      "valor": 142175.0,
-      "share": 1.94,
-      "var_12m_pct": 7.1
+      "valor": 142547.0,
+      "share": 1.91,
+      "var_12m_pct": 6.8
      },
      {
       "id": "tit",
       "nome": "Títulos de dívida privados",
       "cor": "#b45309",
-      "valor": 1510430.0,
-      "share": 20.61,
-      "var_12m_pct": 11.4
+      "valor": 1515187.0,
+      "share": 20.33,
+      "var_12m_pct": 11.9
      },
      {
       "id": "sec",
       "nome": "Instrumentos de securitização",
       "cor": "#2f7d4f",
-      "valor": 1086713.0,
-      "share": 14.83,
-      "var_12m_pct": 9.7
+      "valor": 1099412.0,
+      "share": 14.75,
+      "var_12m_pct": 10.7
      },
      {
       "id": "ext",
       "nome": "Dívida externa",
       "cor": "#8d5a2b",
-      "valor": 2123727.0,
-      "share": 28.98,
-      "var_12m_pct": 5.6
+      "valor": 2214715.0,
+      "share": 29.72,
+      "var_12m_pct": 10.3
      }
     ]
    },
    "pf": {
-    "saldo": 5103381.0,
-    "pib_pct": 37.72,
-    "var_12m_pct": 9.4,
-    "sfn_share": 92.46,
-    "mercado_share": 2.43,
+    "saldo": 5158385.0,
+    "pib_pct": 37.9,
+    "var_12m_pct": 9.0,
+    "sfn_share": 92.22,
+    "mercado_share": 2.4,
     "externo_share": 0.62,
     "componentes": [
      {
       "id": "sfn",
       "nome": "Empréstimos do SFN",
       "cor": "#1d4e89",
-      "valor": 4718773.0,
-      "share": 92.46,
-      "var_12m_pct": 9.1
+      "valor": 4756827.0,
+      "share": 92.22,
+      "var_12m_pct": 8.4
      },
      {
       "id": "osf",
       "nome": "Outras sociedades financeiras",
       "cor": "#0e7c7b",
-      "valor": 131877.0,
-      "share": 2.58,
-      "var_12m_pct": 5.4
+      "valor": 147737.0,
+      "share": 2.86,
+      "var_12m_pct": 16.6
      },
      {
       "id": "fg",
       "nome": "Fundos governamentais",
       "cor": "#6b46a3",
-      "valor": 97271.0,
-      "share": 1.91,
-      "var_12m_pct": 3.0
+      "valor": 97681.0,
+      "share": 1.89,
+      "var_12m_pct": 2.7
      },
      {
       "id": "sec",
       "nome": "Instrumentos de securitização",
       "cor": "#2f7d4f",
-      "valor": 123762.0,
-      "share": 2.43,
-      "var_12m_pct": 44.3
+      "valor": 123993.0,
+      "share": 2.4,
+      "var_12m_pct": 35.6
      },
      {
       "id": "ext",
       "nome": "Dívida externa",
       "cor": "#8d5a2b",
-      "valor": 31698.0,
+      "valor": 32147.0,
       "share": 0.62,
-      "var_12m_pct": 0.6
+      "var_12m_pct": 3.4
      }
     ]
    }
@@ -2160,38 +2160,50 @@
     },
     {
      "mes": "2026-08",
-     "total": 12299415.0,
-     "pib_pct": 91.66,
-     "sfn": 7036083.0,
-     "osf": 233619.0,
+     "total": 12313324.0,
+     "pib_pct": 91.76,
+     "sfn": 7036343.0,
+     "osf": 242179.0,
      "fg": 237076.0,
      "tit": 1510403.0,
-     "sec": 1190031.0,
+     "sec": 1195120.0,
      "ext": 2092203.0,
      "fecha_pct": 100.0
     },
     {
      "mes": "2026-09",
-     "total": 12350277.0,
-     "pib_pct": 91.64,
-     "sfn": 7058840.0,
-     "osf": 233302.0,
+     "total": 12369308.0,
+     "pib_pct": 91.78,
+     "sfn": 7060605.0,
+     "osf": 245143.0,
      "fg": 237784.0,
      "tit": 1514865.0,
-     "sec": 1196390.0,
+     "sec": 1201815.0,
      "ext": 2109096.0,
      "fecha_pct": 100.0
     },
     {
      "mes": "2026-10",
-     "total": 12432195.0,
-     "pib_pct": 91.88,
-     "sfn": 7084622.0,
-     "osf": 231797.0,
+     "total": 12446271.0,
+     "pib_pct": 91.98,
+     "sfn": 7073139.0,
+     "osf": 248424.0,
      "fg": 239446.0,
-     "tit": 1510430.0,
-     "sec": 1210475.0,
-     "ext": 2155425.0,
+     "tit": 1511001.0,
+     "sec": 1219359.0,
+     "ext": 2154902.0,
+     "fecha_pct": 100.0
+    },
+    {
+     "mes": "2026-11",
+     "total": 12609754.0,
+     "pib_pct": 92.65,
+     "sfn": 7131863.0,
+     "osf": 252209.0,
+     "fg": 240228.0,
+     "tit": 1515187.0,
+     "sec": 1223405.0,
+     "ext": 2246862.0,
      "fecha_pct": 100.0
     }
    ],
@@ -4154,38 +4166,50 @@
     },
     {
      "mes": "2026-08",
-     "total": 7237779.0,
-     "pib_pct": 53.94,
-     "sfn": 2355605.0,
-     "osf": 98695.0,
+     "total": 7242374.0,
+     "pib_pct": 53.97,
+     "sfn": 2355857.0,
+     "osf": 99836.0,
      "fg": 140247.0,
      "tit": 1510403.0,
-     "sec": 1071649.0,
+     "sec": 1074851.0,
      "ext": 2061180.0,
      "fecha_pct": 100.0
     },
     {
      "mes": "2026-09",
-     "total": 7280996.0,
-     "pib_pct": 54.02,
-     "sfn": 2370991.0,
-     "osf": 99408.0,
+     "total": 7289014.0,
+     "pib_pct": 54.08,
+     "sfn": 2371923.0,
+     "osf": 101119.0,
      "fg": 140809.0,
      "tit": 1514865.0,
-     "sec": 1076554.0,
+     "sec": 1081929.0,
      "ext": 2078369.0,
      "fecha_pct": 100.0
     },
     {
      "mes": "2026-10",
-     "total": 7328814.0,
-     "pib_pct": 54.16,
-     "sfn": 2365849.0,
-     "osf": 99920.0,
+     "total": 7331126.0,
+     "pib_pct": 54.18,
+     "sfn": 2356083.0,
+     "osf": 102679.0,
      "fg": 142175.0,
-     "tit": 1510430.0,
-     "sec": 1086713.0,
-     "ext": 2123727.0,
+     "tit": 1511001.0,
+     "sec": 1095984.0,
+     "ext": 2123204.0,
+     "fecha_pct": 100.0
+    },
+    {
+     "mes": "2026-11",
+     "total": 7451369.0,
+     "pib_pct": 54.75,
+     "sfn": 2375036.0,
+     "osf": 104472.0,
+     "fg": 142547.0,
+     "tit": 1515187.0,
+     "sec": 1099412.0,
+     "ext": 2214715.0,
      "fecha_pct": 100.0
     }
    ],
@@ -6148,38 +6172,50 @@
     },
     {
      "mes": "2026-08",
-     "total": 5061636.0,
-     "pib_pct": 37.72,
-     "sfn": 4680478.0,
-     "osf": 134924.0,
+     "total": 5070950.0,
+     "pib_pct": 37.79,
+     "sfn": 4680486.0,
+     "osf": 142343.0,
      "fg": 96829.0,
      "tit": null,
-     "sec": 118382.0,
+     "sec": 120269.0,
      "ext": 31023.0,
      "fecha_pct": 100.0
     },
     {
      "mes": "2026-09",
-     "total": 5069281.0,
-     "pib_pct": 37.61,
-     "sfn": 4687849.0,
-     "osf": 133894.0,
+     "total": 5080294.0,
+     "pib_pct": 37.69,
+     "sfn": 4688682.0,
+     "osf": 144024.0,
      "fg": 96975.0,
      "tit": null,
-     "sec": 119836.0,
+     "sec": 119886.0,
      "ext": 30727.0,
      "fecha_pct": 100.0
     },
     {
      "mes": "2026-10",
-     "total": 5103381.0,
-     "pib_pct": 37.72,
-     "sfn": 4718773.0,
-     "osf": 131877.0,
+     "total": 5115145.0,
+     "pib_pct": 37.8,
+     "sfn": 4717056.0,
+     "osf": 145745.0,
      "fg": 97271.0,
      "tit": null,
-     "sec": 123762.0,
+     "sec": 123375.0,
      "ext": 31698.0,
+     "fecha_pct": 100.0
+    },
+    {
+     "mes": "2026-11",
+     "total": 5158385.0,
+     "pib_pct": 37.9,
+     "sfn": 4756827.0,
+     "osf": 147737.0,
+     "fg": 97681.0,
+     "tit": null,
+     "sec": 123993.0,
+     "ext": 32147.0,
      "fecha_pct": 100.0
     }
    ]
@@ -6290,11 +6326,11 @@
     "parcial": false
    },
    {
-    "mes": "2026-10",
-    "sfn_share": 32.28,
-    "titulos_share": 20.61,
-    "sec_share": 14.83,
-    "externo_share": 28.98,
+    "mes": "2026-11",
+    "sfn_share": 31.87,
+    "titulos_share": 20.33,
+    "sec_share": 14.75,
+    "externo_share": 29.72,
     "parcial": true
    }
   ],
@@ -10307,8 +10343,8 @@
     "sustentaveis_n": 20
    },
    "em_andamento": {
-    "n": 1603,
-    "valor_registrado": 168803869971.56
+    "n": 1602,
+    "valor_registrado": 168511369971.56
    }
   },
   "divida_corporativa": {
@@ -10517,7 +10553,7 @@
    "n_lideres": 35
   },
   "coleta": {
-   "em": "2026-12-26T15:53:51+00:00",
+   "em": "2026-12-28T20:07:55+00:00",
    "ofertas_regime_anterior": 45702,
    "ofertas_res160": 15768
   },

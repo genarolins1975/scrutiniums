@@ -1289,50 +1289,50 @@
   },
   "grupos": {
     "alerts": {
-      "gerado_em": "2026-11-26T20:22:24+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "alerts.json"
       ],
       "vintages": {
-        "sgs": "2026-09",
-        "ifdata": "2026-06",
-        "scr": "2026-09",
-        "b3": "2026-11",
-        "fidc": "2026-10",
-        "datajud": "2026-09",
+        "sgs": "2026-11",
+        "ifdata": "2026-09",
+        "scr": "2026-10",
+        "b3": "2026-12",
+        "fidc": "2026-11",
+        "datajud": "2026-10",
         "trends": "2026-06",
-        "txjuros": "2026-11",
-        "susep": "2026-09",
-        "sadipem": "2026-11",
+        "txjuros": "2026-12",
+        "susep": "2026-10",
+        "sadipem": "2026-12",
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
-        "sicor": "2026-10",
-        "cvm_ofertas": "2026-11",
-        "securit": "2026-10",
-        "bndes": "2026-03",
-        "focus": "2026-11",
-        "sfn_cadastro": "2026-11",
-        "bcb_pas": "2026-11",
-        "cvm_pas": "2026-11",
-        "caged": "2026-09",
-        "cda": "2026-10",
+        "sicor": "2026-11",
+        "cvm_ofertas": "2026-12",
+        "securit": "2026-11",
+        "bndes": "2026-09",
+        "focus": "2026-12",
+        "sfn_cadastro": "2026-12",
+        "bcb_pas": "2026-12",
+        "cvm_pas": "2026-12",
+        "caged": "2026-10",
+        "cda": "2026-11",
         "consorcios": "2026-06",
         "cobranca": "2026-11",
-        "pix": "2026-10",
-        "estban": "2026-08",
-        "openfinance": "2026-11",
+        "pix": "2026-11",
+        "estban": "2026-09",
+        "openfinance": "2026-12",
         "pgfn": "2026-09",
-        "desenrola": "2026-09"
+        "desenrola": "2026-10"
       },
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "ampliado": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "ampliado.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -1365,12 +1365,12 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "antecedentes": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "antecedentes.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -1403,12 +1403,12 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "bets": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "bets.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -1441,12 +1441,12 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "bndes": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "bndes.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -1556,13 +1556,13 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "comparador": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "compare.json",
         "cmp/*.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -1595,12 +1595,12 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "conduta": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "conduta.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -1710,12 +1710,12 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "custos-ti": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "custos_ti.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -1748,12 +1748,12 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "desenrola": {
-      "gerado_em": "2026-12-26T16:14:44+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "desenrola.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -1826,12 +1826,12 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "epae": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "epae.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -1864,12 +1864,12 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "exposures": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "exposures.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -1902,12 +1902,12 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "fase2-observacoes": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "fase2_observacoes.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -1940,12 +1940,12 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "fidc": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "fidc.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -1978,14 +1978,14 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "folha": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "folha_bancos.json",
         "folha_balanco.json",
         "folha_leiloes.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -2018,12 +2018,12 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "fraudes": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "fraudes.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -2056,12 +2056,12 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "funding": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "funding.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -2094,12 +2094,12 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "guidance": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "guidance.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -2249,12 +2249,12 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "juros": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "juros.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -2287,12 +2287,12 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "leading": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "leading.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -2325,12 +2325,12 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "lineage": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "lineage.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -2363,12 +2363,12 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "market": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "market.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -2401,12 +2401,12 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "meta": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "meta.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -2477,13 +2477,13 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "moradia": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "moradia.json",
         "moradia_mun.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -2516,12 +2516,12 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "npl": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "npl.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -2592,12 +2592,12 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "operacional": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "operacional.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -2668,14 +2668,14 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "panorama": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "panorama.json",
         "explorer.json",
         "pano/*.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -2708,14 +2708,14 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "penetracao": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "penetracao.json",
         "penetracao_mun.json",
         "penetracao_malha.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -2748,12 +2748,12 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "pgfn": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "pgfn.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -2786,12 +2786,12 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "pilar3": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "pilar3.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -2901,12 +2901,12 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "presenca-mun": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "presenca_mun.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -2939,12 +2939,12 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "prestamista": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "prestamista.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -2977,13 +2977,13 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "produtos": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "products.json",
         "prod/*.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -3016,88 +3016,88 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "pulse": {
-      "gerado_em": "2026-11-25T20:22:53+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "pulse.json"
       ],
       "vintages": {
-        "sgs": "2026-09",
-        "ifdata": "2026-06",
-        "scr": "2026-09",
-        "b3": "2026-11",
-        "fidc": "2026-10",
-        "datajud": "2026-09",
+        "sgs": "2026-11",
+        "ifdata": "2026-09",
+        "scr": "2026-10",
+        "b3": "2026-12",
+        "fidc": "2026-11",
+        "datajud": "2026-10",
         "trends": "2026-06",
-        "txjuros": "2026-11",
-        "susep": "2026-09",
-        "sadipem": "2026-11",
+        "txjuros": "2026-12",
+        "susep": "2026-10",
+        "sadipem": "2026-12",
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
-        "sicor": "2026-10",
-        "cvm_ofertas": "2026-11",
-        "securit": "2026-10",
-        "bndes": "2026-03",
-        "focus": "2026-11",
-        "sfn_cadastro": "2026-11",
-        "bcb_pas": "2026-11",
-        "cvm_pas": "2026-11",
-        "caged": "2026-09",
-        "cda": "2026-10",
+        "sicor": "2026-11",
+        "cvm_ofertas": "2026-12",
+        "securit": "2026-11",
+        "bndes": "2026-09",
+        "focus": "2026-12",
+        "sfn_cadastro": "2026-12",
+        "bcb_pas": "2026-12",
+        "cvm_pas": "2026-12",
+        "caged": "2026-10",
+        "cda": "2026-11",
         "consorcios": "2026-06",
         "cobranca": "2026-11",
-        "pix": "2026-10",
-        "estban": "2026-08",
-        "openfinance": "2026-11",
+        "pix": "2026-11",
+        "estban": "2026-09",
+        "openfinance": "2026-12",
         "pgfn": "2026-09",
-        "desenrola": "2026-09"
+        "desenrola": "2026-10"
       },
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "quality": {
-      "gerado_em": "2026-11-26T20:22:24+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "quality.json"
       ],
       "vintages": {
-        "sgs": "2026-09",
-        "ifdata": "2026-06",
-        "scr": "2026-09",
-        "b3": "2026-11",
-        "fidc": "2026-10",
-        "datajud": "2026-09",
+        "sgs": "2026-11",
+        "ifdata": "2026-09",
+        "scr": "2026-10",
+        "b3": "2026-12",
+        "fidc": "2026-11",
+        "datajud": "2026-10",
         "trends": "2026-06",
-        "txjuros": "2026-11",
-        "susep": "2026-09",
-        "sadipem": "2026-11",
+        "txjuros": "2026-12",
+        "susep": "2026-10",
+        "sadipem": "2026-12",
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
-        "sicor": "2026-10",
-        "cvm_ofertas": "2026-11",
-        "securit": "2026-10",
-        "bndes": "2026-03",
-        "focus": "2026-11",
-        "sfn_cadastro": "2026-11",
-        "bcb_pas": "2026-11",
-        "cvm_pas": "2026-11",
-        "caged": "2026-09",
-        "cda": "2026-10",
+        "sicor": "2026-11",
+        "cvm_ofertas": "2026-12",
+        "securit": "2026-11",
+        "bndes": "2026-09",
+        "focus": "2026-12",
+        "sfn_cadastro": "2026-12",
+        "bcb_pas": "2026-12",
+        "cvm_pas": "2026-12",
+        "caged": "2026-10",
+        "cda": "2026-11",
         "consorcios": "2026-06",
         "cobranca": "2026-11",
-        "pix": "2026-10",
-        "estban": "2026-08",
-        "openfinance": "2026-11",
+        "pix": "2026-11",
+        "estban": "2026-09",
+        "openfinance": "2026-12",
         "pgfn": "2026-09",
-        "desenrola": "2026-09"
+        "desenrola": "2026-10"
       },
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "recordes": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "recordes.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -3130,12 +3130,12 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "regimes": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "regimes.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -3168,12 +3168,12 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "regimes-series": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "regimes_series.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -3206,13 +3206,13 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "regulacao": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "regulacao.json",
         "timeline_regulatoria.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -3283,51 +3283,51 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "rj": {
-      "gerado_em": "2026-11-26T20:22:24+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "rj.json"
       ],
       "vintages": {
-        "sgs": "2026-09",
-        "ifdata": "2026-06",
-        "scr": "2026-09",
-        "b3": "2026-11",
-        "fidc": "2026-10",
-        "datajud": "2026-09",
+        "sgs": "2026-11",
+        "ifdata": "2026-09",
+        "scr": "2026-10",
+        "b3": "2026-12",
+        "fidc": "2026-11",
+        "datajud": "2026-10",
         "trends": "2026-06",
-        "txjuros": "2026-11",
-        "susep": "2026-09",
-        "sadipem": "2026-11",
+        "txjuros": "2026-12",
+        "susep": "2026-10",
+        "sadipem": "2026-12",
         "siconfi": "2026-08",
         "tesouro_garantias": "2026-08",
-        "sicor": "2026-10",
-        "cvm_ofertas": "2026-11",
-        "securit": "2026-10",
-        "bndes": "2026-03",
-        "focus": "2026-11",
-        "sfn_cadastro": "2026-11",
-        "bcb_pas": "2026-11",
-        "cvm_pas": "2026-11",
-        "caged": "2026-09",
-        "cda": "2026-10",
+        "sicor": "2026-11",
+        "cvm_ofertas": "2026-12",
+        "securit": "2026-11",
+        "bndes": "2026-09",
+        "focus": "2026-12",
+        "sfn_cadastro": "2026-12",
+        "bcb_pas": "2026-12",
+        "cvm_pas": "2026-12",
+        "caged": "2026-10",
+        "cda": "2026-11",
         "consorcios": "2026-06",
         "cobranca": "2026-11",
-        "pix": "2026-10",
-        "estban": "2026-08",
-        "openfinance": "2026-11",
+        "pix": "2026-11",
+        "estban": "2026-09",
+        "openfinance": "2026-12",
         "pgfn": "2026-09",
-        "desenrola": "2026-09"
+        "desenrola": "2026-10"
       },
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "rural": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "rural.json",
         "rural_mun.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -3398,12 +3398,12 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "screener": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "screener.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -3436,12 +3436,12 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "sfn": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "sfn.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -3474,12 +3474,12 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "subnacional": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "subnacional.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -3512,12 +3512,12 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "trends": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "trends.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",
@@ -3550,12 +3550,12 @@
       "snapshot": "1a64fc523a840ad845ea1c0ea31184d64961e03b1939cf2ad4b2769c87632a75"
     },
     "lucro-banco": {
-      "gerado_em": "2026-12-27T17:03:48+00:00",
+      "gerado_em": "2026-12-28T20:21:35+00:00",
       "arquivos": [
         "lucro_banco.json"
       ],
       "vintages": {
-        "sgs": "2026-10",
+        "sgs": "2026-11",
         "ifdata": "2026-09",
         "scr": "2026-10",
         "b3": "2026-12",

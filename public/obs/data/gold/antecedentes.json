@@ -9,66 +9,66 @@
      "transformacao": "diff",
      "racional": "Spread embute expectativa de perda dos bancos; sobe antes da inadimplência realizada.",
      "melhor_defasagem_meses": 6,
-     "correlacao_melhor_defasagem": 0.52,
+     "correlacao_melhor_defasagem": 0.515,
      "ccf": [
       {
        "lag": 0,
-       "corr": 0.463
+       "corr": 0.459
       },
       {
        "lag": 1,
-       "corr": 0.133
+       "corr": 0.135
       },
       {
        "lag": 2,
-       "corr": 0.149
+       "corr": 0.151
       },
       {
        "lag": 3,
-       "corr": 0.436
+       "corr": 0.437
       },
       {
        "lag": 4,
-       "corr": 0.032
+       "corr": 0.03
       },
       {
        "lag": 5,
-       "corr": -0.111
+       "corr": -0.114
       },
       {
        "lag": 6,
-       "corr": 0.52
+       "corr": 0.515
       },
       {
        "lag": 7,
-       "corr": 0.17
+       "corr": 0.174
       },
       {
        "lag": 8,
-       "corr": -0.042
+       "corr": -0.045
       },
       {
        "lag": 9,
-       "corr": 0.242
+       "corr": 0.244
       },
       {
        "lag": 10,
-       "corr": -0.034
+       "corr": -0.029
       },
       {
        "lag": 11,
-       "corr": -0.088
+       "corr": -0.091
       },
       {
        "lag": 12,
-       "corr": 0.358
+       "corr": 0.359
       }
      ],
-     "granger_F": 9.95,
+     "granger_F": 9.92,
      "granger_significativo_5pct": true,
-     "ganho_oos_pct": 17.1,
+     "ganho_oos_pct": 15.0,
      "estabilidade_metade1": 0.602,
-     "estabilidade_metade2": 0.456,
+     "estabilidade_metade2": 0.447,
      "estavel": true,
      "criterios": {
       "lideranca_temporal": true,
@@ -78,14 +78,14 @@
      },
      "criterios_atendidos": "4/4",
      "status": "promovido",
-     "n_obs": 174
+     "n_obs": 175
     },
     {
      "candidato": "selic_meta",
      "transformacao": "mdiff",
      "racional": "Juros elevam serviço da dívida com defasagem de repactuação e novas concessões.",
      "melhor_defasagem_meses": 8,
-     "correlacao_melhor_defasagem": 0.341,
+     "correlacao_melhor_defasagem": 0.339,
      "ccf": [
       {
        "lag": 0,
@@ -93,58 +93,58 @@
       },
       {
        "lag": 1,
-       "corr": 0.206
+       "corr": 0.203
       },
       {
        "lag": 2,
-       "corr": 0.243
+       "corr": 0.241
       },
       {
        "lag": 3,
-       "corr": 0.274
+       "corr": 0.27
       },
       {
        "lag": 4,
-       "corr": 0.252
+       "corr": 0.249
       },
       {
        "lag": 5,
-       "corr": 0.264
+       "corr": 0.262
       },
       {
        "lag": 6,
-       "corr": 0.3
+       "corr": 0.296
       },
       {
        "lag": 7,
-       "corr": 0.273
+       "corr": 0.27
       },
       {
        "lag": 8,
-       "corr": 0.341
+       "corr": 0.339
       },
       {
        "lag": 9,
-       "corr": 0.32
+       "corr": 0.319
       },
       {
        "lag": 10,
-       "corr": 0.291
+       "corr": 0.29
       },
       {
        "lag": 11,
-       "corr": 0.277
+       "corr": 0.276
       },
       {
        "lag": 12,
-       "corr": 0.247
+       "corr": 0.246
       }
      ],
-     "granger_F": 3.53,
+     "granger_F": 3.54,
      "granger_significativo_5pct": true,
-     "ganho_oos_pct": 6.0,
-     "estabilidade_metade1": 0.296,
-     "estabilidade_metade2": 0.341,
+     "ganho_oos_pct": 4.8,
+     "estabilidade_metade1": 0.295,
+     "estabilidade_metade2": 0.336,
      "estavel": true,
      "criterios": {
       "lideranca_temporal": true,
@@ -154,7 +154,7 @@
      },
      "criterios_atendidos": "4/4",
      "status": "promovido",
-     "n_obs": 174
+     "n_obs": 175
     },
     {
      "candidato": "comprometimento",
@@ -165,7 +165,7 @@
      "ccf": [
       {
        "lag": 0,
-       "corr": 0.068
+       "corr": 0.067
       },
       {
        "lag": 1,
@@ -173,27 +173,27 @@
       },
       {
        "lag": 2,
-       "corr": 0.182
+       "corr": 0.183
       },
       {
        "lag": 3,
-       "corr": 0.113
+       "corr": 0.115
       },
       {
        "lag": 4,
-       "corr": 0.175
+       "corr": 0.177
       },
       {
        "lag": 5,
-       "corr": 0.149
+       "corr": 0.15
       },
       {
        "lag": 6,
-       "corr": 0.148
+       "corr": 0.149
       },
       {
        "lag": 7,
-       "corr": 0.232
+       "corr": 0.231
       },
       {
        "lag": 8,
@@ -201,26 +201,26 @@
       },
       {
        "lag": 9,
-       "corr": 0.123
+       "corr": 0.124
       },
       {
        "lag": 10,
-       "corr": 0.209
+       "corr": 0.211
       },
       {
        "lag": 11,
-       "corr": 0.166
+       "corr": 0.165
       },
       {
        "lag": 12,
-       "corr": 0.073
+       "corr": 0.075
       }
      ],
-     "granger_F": 6.42,
+     "granger_F": 6.44,
      "granger_significativo_5pct": true,
-     "ganho_oos_pct": 4.4,
-     "estabilidade_metade1": 0.003,
-     "estabilidade_metade2": 0.37,
+     "ganho_oos_pct": 3.8,
+     "estabilidade_metade1": -0.016,
+     "estabilidade_metade2": 0.382,
      "estavel": false,
      "criterios": {
       "lideranca_temporal": true,
@@ -230,7 +230,7 @@
      },
      "criterios_atendidos": "3/4",
      "status": "em triagem",
-     "n_obs": 173
+     "n_obs": 174
     },
     {
      "candidato": "desemprego",
@@ -261,11 +261,11 @@
       },
       {
        "lag": 5,
-       "corr": -0.178
+       "corr": -0.177
       },
       {
        "lag": 6,
-       "corr": -0.017
+       "corr": -0.016
       },
       {
        "lag": 7,
@@ -273,11 +273,11 @@
       },
       {
        "lag": 8,
-       "corr": -0.095
+       "corr": -0.096
       },
       {
        "lag": 9,
-       "corr": -0.21
+       "corr": -0.211
       },
       {
        "lag": 10,
@@ -292,7 +292,7 @@
        "corr": 0.105
       }
      ],
-     "granger_F": 12.0,
+     "granger_F": 11.97,
      "granger_significativo_5pct": true,
      "ganho_oos_pct": -0.6,
      "estabilidade_metade1": -0.075,
@@ -313,66 +313,66 @@
      "transformacao": "yoy",
      "racional": "Expedição de papelão antecipa produção e vendas; queda reduz renda e capacidade de pagamento.",
      "melhor_defasagem_meses": 6,
-     "correlacao_melhor_defasagem": -0.139,
+     "correlacao_melhor_defasagem": -0.141,
      "ccf": [
       {
        "lag": 0,
-       "corr": -0.171
+       "corr": -0.172
       },
       {
        "lag": 1,
-       "corr": -0.102
+       "corr": -0.104
       },
       {
        "lag": 2,
-       "corr": -0.102
+       "corr": -0.103
       },
       {
        "lag": 3,
-       "corr": -0.132
+       "corr": -0.134
       },
       {
        "lag": 4,
-       "corr": -0.117
+       "corr": -0.118
       },
       {
        "lag": 5,
-       "corr": -0.133
+       "corr": -0.131
       },
       {
        "lag": 6,
-       "corr": -0.139
+       "corr": -0.141
       },
       {
        "lag": 7,
-       "corr": -0.122
+       "corr": -0.119
       },
       {
        "lag": 8,
-       "corr": -0.092
+       "corr": -0.09
       },
       {
        "lag": 9,
-       "corr": -0.077
+       "corr": -0.078
       },
       {
        "lag": 10,
-       "corr": -0.066
+       "corr": -0.065
       },
       {
        "lag": 11,
-       "corr": 0.0
+       "corr": -0.001
       },
       {
        "lag": 12,
-       "corr": -0.058
+       "corr": -0.06
       }
      ],
      "granger_F": 0.28,
      "granger_significativo_5pct": false,
-     "ganho_oos_pct": 0.3,
+     "ganho_oos_pct": 0.4,
      "estabilidade_metade1": -0.218,
-     "estabilidade_metade2": -0.107,
+     "estabilidade_metade2": -0.113,
      "estavel": false,
      "criterios": {
       "lideranca_temporal": false,
@@ -382,7 +382,7 @@
      },
      "criterios_atendidos": "0/4",
      "status": "reprovado",
-     "n_obs": 174
+     "n_obs": 175
     },
     {
      "candidato": "ibc_br",
@@ -401,7 +401,7 @@
       },
       {
        "lag": 2,
-       "corr": 0.108
+       "corr": 0.109
       },
       {
        "lag": 3,
@@ -413,11 +413,11 @@
       },
       {
        "lag": 5,
-       "corr": 0.093
+       "corr": 0.094
       },
       {
        "lag": 6,
-       "corr": 0.05
+       "corr": 0.049
       },
       {
        "lag": 7,
@@ -441,7 +441,7 @@
       },
       {
        "lag": 12,
-       "corr": 0.027
+       "corr": 0.026
       }
      ],
      "granger_F": 1.55,
@@ -465,23 +465,23 @@
      "transformacao": "yoy",
      "racional": "Aperto de concessões antecipa restrição de refinanciamento e realização de atrasos.",
      "melhor_defasagem_meses": 7,
-     "correlacao_melhor_defasagem": 0.134,
+     "correlacao_melhor_defasagem": 0.133,
      "ccf": [
       {
        "lag": 0,
-       "corr": 0.032
+       "corr": 0.033
       },
       {
        "lag": 1,
-       "corr": 0.081
+       "corr": 0.078
       },
       {
        "lag": 2,
-       "corr": 0.05
+       "corr": 0.049
       },
       {
        "lag": 3,
-       "corr": 0.016
+       "corr": 0.018
       },
       {
        "lag": 4,
@@ -489,23 +489,23 @@
       },
       {
        "lag": 5,
-       "corr": 0.07
+       "corr": 0.074
       },
       {
        "lag": 6,
-       "corr": 0.058
+       "corr": 0.057
       },
       {
        "lag": 7,
-       "corr": 0.134
+       "corr": 0.133
       },
       {
        "lag": 8,
-       "corr": 0.108
+       "corr": 0.113
       },
       {
        "lag": 9,
-       "corr": 0.091
+       "corr": 0.089
       },
       {
        "lag": 10,
@@ -513,18 +513,18 @@
       },
       {
        "lag": 11,
-       "corr": 0.102
+       "corr": 0.105
       },
       {
        "lag": 12,
-       "corr": 0.072
+       "corr": 0.071
       }
      ],
      "granger_F": 1.35,
      "granger_significativo_5pct": false,
-     "ganho_oos_pct": 2.6,
-     "estabilidade_metade1": -0.095,
-     "estabilidade_metade2": 0.217,
+     "ganho_oos_pct": 3.2,
+     "estabilidade_metade1": -0.086,
+     "estabilidade_metade2": 0.219,
      "estavel": false,
      "criterios": {
       "lideranca_temporal": false,
@@ -534,14 +534,14 @@
      },
      "criterios_atendidos": "1/4",
      "status": "reprovado",
-     "n_obs": 163
+     "n_obs": 164
     },
     {
      "candidato": "cambio",
      "transformacao": "yoy",
      "racional": "Depreciação encarece insumos e dívidas indexadas; pressiona margens de empresas.",
-     "melhor_defasagem_meses": 12,
-     "correlacao_melhor_defasagem": 0.091,
+     "melhor_defasagem_meses": 1,
+     "correlacao_melhor_defasagem": -0.087,
      "ccf": [
       {
        "lag": 0,
@@ -549,58 +549,58 @@
       },
       {
        "lag": 1,
-       "corr": -0.084
+       "corr": -0.087
       },
       {
        "lag": 2,
-       "corr": -0.068
+       "corr": -0.072
       },
       {
        "lag": 3,
-       "corr": -0.036
+       "corr": -0.04
       },
       {
        "lag": 4,
-       "corr": -0.031
+       "corr": -0.035
       },
       {
        "lag": 5,
-       "corr": -0.03
+       "corr": -0.034
       },
       {
        "lag": 6,
-       "corr": -0.002
+       "corr": -0.007
       },
       {
        "lag": 7,
-       "corr": 0.027
+       "corr": 0.021
       },
       {
        "lag": 8,
-       "corr": 0.032
+       "corr": 0.026
       },
       {
        "lag": 9,
-       "corr": 0.061
+       "corr": 0.055
       },
       {
        "lag": 10,
-       "corr": 0.069
+       "corr": 0.063
       },
       {
        "lag": 11,
-       "corr": 0.081
+       "corr": 0.075
       },
       {
        "lag": 12,
-       "corr": 0.091
+       "corr": 0.086
       }
      ],
      "granger_F": 0.41,
      "granger_significativo_5pct": false,
-     "ganho_oos_pct": -0.4,
-     "estabilidade_metade1": 0.147,
-     "estabilidade_metade2": 0.092,
+     "ganho_oos_pct": 0.8,
+     "estabilidade_metade1": 0.196,
+     "estabilidade_metade2": -0.317,
      "estavel": false,
      "criterios": {
       "lideranca_temporal": false,
@@ -610,7 +610,7 @@
      },
      "criterios_atendidos": "0/4",
      "status": "reprovado",
-     "n_obs": 174
+     "n_obs": 175
     }
    ],
    "n_testes_executados": 8,
@@ -626,66 +626,66 @@
      "transformacao": "diff",
      "racional": "Spread embute expectativa de perda dos bancos; sobe antes da inadimplência realizada.",
      "melhor_defasagem_meses": 6,
-     "correlacao_melhor_defasagem": 0.473,
+     "correlacao_melhor_defasagem": 0.466,
      "ccf": [
       {
        "lag": 0,
-       "corr": 0.39
+       "corr": 0.386
       },
       {
        "lag": 1,
-       "corr": 0.118
+       "corr": 0.122
       },
       {
        "lag": 2,
-       "corr": 0.101
+       "corr": 0.106
       },
       {
        "lag": 3,
-       "corr": 0.361
+       "corr": 0.362
       },
       {
        "lag": 4,
-       "corr": 0.043
+       "corr": 0.039
       },
       {
        "lag": 5,
-       "corr": -0.087
+       "corr": -0.092
       },
       {
        "lag": 6,
-       "corr": 0.473
+       "corr": 0.466
       },
       {
        "lag": 7,
-       "corr": 0.094
+       "corr": 0.099
       },
       {
        "lag": 8,
-       "corr": -0.019
+       "corr": -0.022
       },
       {
        "lag": 9,
-       "corr": 0.158
+       "corr": 0.162
       },
       {
        "lag": 10,
-       "corr": -0.024
+       "corr": -0.019
       },
       {
        "lag": 11,
-       "corr": -0.067
+       "corr": -0.07
       },
       {
        "lag": 12,
-       "corr": 0.285
+       "corr": 0.287
       }
      ],
      "granger_F": 4.38,
      "granger_significativo_5pct": true,
-     "ganho_oos_pct": 14.6,
+     "ganho_oos_pct": 12.6,
      "estabilidade_metade1": 0.587,
-     "estabilidade_metade2": 0.403,
+     "estabilidade_metade2": 0.392,
      "estavel": true,
      "criterios": {
       "lideranca_temporal": true,
@@ -695,73 +695,73 @@
      },
      "criterios_atendidos": "4/4",
      "status": "promovido",
-     "n_obs": 174
+     "n_obs": 175
     },
     {
      "candidato": "selic_meta",
      "transformacao": "mdiff",
      "racional": "Juros elevam serviço da dívida com defasagem de repactuação e novas concessões.",
      "melhor_defasagem_meses": 8,
-     "correlacao_melhor_defasagem": 0.334,
+     "correlacao_melhor_defasagem": 0.331,
      "ccf": [
       {
        "lag": 0,
-       "corr": 0.152
+       "corr": 0.151
       },
       {
        "lag": 1,
-       "corr": 0.194
+       "corr": 0.19
       },
       {
        "lag": 2,
-       "corr": 0.261
+       "corr": 0.257
       },
       {
        "lag": 3,
-       "corr": 0.265
+       "corr": 0.26
       },
       {
        "lag": 4,
-       "corr": 0.234
+       "corr": 0.23
       },
       {
        "lag": 5,
-       "corr": 0.288
+       "corr": 0.284
       },
       {
        "lag": 6,
-       "corr": 0.301
+       "corr": 0.295
       },
       {
        "lag": 7,
-       "corr": 0.267
+       "corr": 0.263
       },
       {
        "lag": 8,
-       "corr": 0.334
+       "corr": 0.331
       },
       {
        "lag": 9,
-       "corr": 0.307
+       "corr": 0.305
       },
       {
        "lag": 10,
-       "corr": 0.256
+       "corr": 0.255
       },
       {
        "lag": 11,
-       "corr": 0.243
+       "corr": 0.242
       },
       {
        "lag": 12,
-       "corr": 0.189
+       "corr": 0.188
       }
      ],
-     "granger_F": 2.86,
+     "granger_F": 2.83,
      "granger_significativo_5pct": true,
-     "ganho_oos_pct": 4.5,
+     "ganho_oos_pct": 3.4,
      "estabilidade_metade1": 0.239,
-     "estabilidade_metade2": 0.341,
+     "estabilidade_metade2": 0.334,
      "estavel": true,
      "criterios": {
       "lideranca_temporal": true,
@@ -771,46 +771,46 @@
      },
      "criterios_atendidos": "4/4",
      "status": "promovido",
-     "n_obs": 174
+     "n_obs": 175
     },
     {
      "candidato": "comprometimento",
      "transformacao": "diff",
      "racional": "Comprometimento de renda alto precede incapacidade de pagamento das famílias.",
      "melhor_defasagem_meses": 1,
-     "correlacao_melhor_defasagem": 0.304,
+     "correlacao_melhor_defasagem": 0.303,
      "ccf": [
       {
        "lag": 0,
-       "corr": 0.15
+       "corr": 0.147
       },
       {
        "lag": 1,
-       "corr": 0.304
+       "corr": 0.303
       },
       {
        "lag": 2,
-       "corr": 0.175
-      },
-      {
-       "lag": 3,
-       "corr": 0.146
-      },
-      {
-       "lag": 4,
        "corr": 0.176
       },
       {
+       "lag": 3,
+       "corr": 0.148
+      },
+      {
+       "lag": 4,
+       "corr": 0.18
+      },
+      {
        "lag": 5,
-       "corr": 0.124
+       "corr": 0.125
       },
       {
        "lag": 6,
-       "corr": 0.145
+       "corr": 0.146
       },
       {
        "lag": 7,
-       "corr": 0.205
+       "corr": 0.203
       },
       {
        "lag": 8,
@@ -818,26 +818,26 @@
       },
       {
        "lag": 9,
-       "corr": 0.172
+       "corr": 0.174
       },
       {
        "lag": 10,
-       "corr": 0.252
+       "corr": 0.255
       },
       {
        "lag": 11,
-       "corr": 0.19
+       "corr": 0.188
       },
       {
        "lag": 12,
-       "corr": 0.108
+       "corr": 0.11
       }
      ],
-     "granger_F": 8.0,
+     "granger_F": 8.04,
      "granger_significativo_5pct": true,
-     "ganho_oos_pct": 3.9,
-     "estabilidade_metade1": 0.065,
-     "estabilidade_metade2": 0.388,
+     "ganho_oos_pct": 3.3,
+     "estabilidade_metade1": 0.057,
+     "estabilidade_metade2": 0.394,
      "estavel": false,
      "criterios": {
       "lideranca_temporal": true,
@@ -847,7 +847,7 @@
      },
      "criterios_atendidos": "3/4",
      "status": "em triagem",
-     "n_obs": 173
+     "n_obs": 174
     },
     {
      "candidato": "desemprego",
@@ -882,15 +882,15 @@
       },
       {
        "lag": 6,
-       "corr": -0.004
+       "corr": -0.005
       },
       {
        "lag": 7,
-       "corr": -0.067
+       "corr": -0.066
       },
       {
        "lag": 8,
-       "corr": -0.161
+       "corr": -0.16
       },
       {
        "lag": 9,
@@ -906,10 +906,10 @@
       },
       {
        "lag": 12,
-       "corr": 0.081
+       "corr": 0.08
       }
      ],
-     "granger_F": 8.2,
+     "granger_F": 8.22,
      "granger_significativo_5pct": true,
      "ganho_oos_pct": -0.5,
      "estabilidade_metade1": 0.007,
@@ -930,7 +930,7 @@
      "transformacao": "yoy",
      "racional": "Aperto de concessões antecipa restrição de refinanciamento e realização de atrasos.",
      "melhor_defasagem_meses": 4,
-     "correlacao_melhor_defasagem": 0.224,
+     "correlacao_melhor_defasagem": 0.226,
      "ccf": [
       {
        "lag": 0,
@@ -938,27 +938,27 @@
       },
       {
        "lag": 1,
-       "corr": 0.201
+       "corr": 0.196
       },
       {
        "lag": 2,
-       "corr": 0.167
+       "corr": 0.164
       },
       {
        "lag": 3,
-       "corr": 0.138
+       "corr": 0.14
       },
       {
        "lag": 4,
-       "corr": 0.224
+       "corr": 0.226
       },
       {
        "lag": 5,
-       "corr": 0.165
+       "corr": 0.168
       },
       {
        "lag": 6,
-       "corr": 0.152
+       "corr": 0.151
       },
       {
        "lag": 7,
@@ -966,11 +966,11 @@
       },
       {
        "lag": 8,
-       "corr": 0.184
+       "corr": 0.189
       },
       {
        "lag": 9,
-       "corr": 0.131
+       "corr": 0.128
       },
       {
        "lag": 10,
@@ -978,18 +978,18 @@
       },
       {
        "lag": 11,
-       "corr": 0.124
+       "corr": 0.127
       },
       {
        "lag": 12,
-       "corr": 0.092
+       "corr": 0.089
       }
      ],
-     "granger_F": 2.36,
+     "granger_F": 2.34,
      "granger_significativo_5pct": false,
-     "ganho_oos_pct": 2.8,
+     "ganho_oos_pct": 3.7,
      "estabilidade_metade1": -0.043,
-     "estabilidade_metade2": 0.293,
+     "estabilidade_metade2": 0.292,
      "estavel": false,
      "criterios": {
       "lideranca_temporal": true,
@@ -999,7 +999,7 @@
      },
      "criterios_atendidos": "2/4",
      "status": "em triagem",
-     "n_obs": 163
+     "n_obs": 164
     },
     {
      "candidato": "ibc_br",
@@ -1010,7 +1010,7 @@
      "ccf": [
       {
        "lag": 0,
-       "corr": 0.021
+       "corr": 0.02
       },
       {
        "lag": 1,
@@ -1026,7 +1026,7 @@
       },
       {
        "lag": 4,
-       "corr": 0.177
+       "corr": 0.178
       },
       {
        "lag": 5,
@@ -1065,7 +1065,7 @@
      "granger_significativo_5pct": false,
      "ganho_oos_pct": 4.2,
      "estabilidade_metade1": 0.029,
-     "estabilidade_metade2": 0.214,
+     "estabilidade_metade2": 0.213,
      "estavel": false,
      "criterios": {
       "lideranca_temporal": false,
@@ -1082,47 +1082,47 @@
      "transformacao": "yoy",
      "racional": "Expedição de papelão antecipa produção e vendas; queda reduz renda e capacidade de pagamento.",
      "melhor_defasagem_meses": 3,
-     "correlacao_melhor_defasagem": -0.117,
+     "correlacao_melhor_defasagem": -0.12,
      "ccf": [
       {
        "lag": 0,
-       "corr": -0.172
+       "corr": -0.174
       },
       {
        "lag": 1,
-       "corr": -0.079
+       "corr": -0.083
       },
       {
        "lag": 2,
-       "corr": -0.1
+       "corr": -0.101
       },
       {
        "lag": 3,
-       "corr": -0.117
+       "corr": -0.12
       },
       {
        "lag": 4,
-       "corr": -0.045
+       "corr": -0.046
       },
       {
        "lag": 5,
-       "corr": -0.115
+       "corr": -0.112
       },
       {
        "lag": 6,
-       "corr": -0.11
+       "corr": -0.112
       },
       {
        "lag": 7,
-       "corr": -0.071
+       "corr": -0.068
       },
       {
        "lag": 8,
-       "corr": -0.065
+       "corr": -0.063
       },
       {
        "lag": 9,
-       "corr": -0.059
+       "corr": -0.061
       },
       {
        "lag": 10,
@@ -1130,18 +1130,18 @@
       },
       {
        "lag": 11,
-       "corr": 0.061
+       "corr": 0.058
       },
       {
        "lag": 12,
-       "corr": 0.002
+       "corr": -0.001
       }
      ],
      "granger_F": 0.19,
      "granger_significativo_5pct": false,
-     "ganho_oos_pct": 1.0,
+     "ganho_oos_pct": 1.1,
      "estabilidade_metade1": -0.206,
-     "estabilidade_metade2": -0.099,
+     "estabilidade_metade2": -0.104,
      "estavel": false,
      "criterios": {
       "lideranca_temporal": false,
@@ -1151,73 +1151,73 @@
      },
      "criterios_atendidos": "0/4",
      "status": "reprovado",
-     "n_obs": 174
+     "n_obs": 175
     },
     {
      "candidato": "cambio",
      "transformacao": "yoy",
      "racional": "Depreciação encarece insumos e dívidas indexadas; pressiona margens de empresas.",
-     "melhor_defasagem_meses": 2,
-     "correlacao_melhor_defasagem": -0.087,
+     "melhor_defasagem_meses": 5,
+     "correlacao_melhor_defasagem": -0.093,
      "ccf": [
       {
        "lag": 0,
-       "corr": -0.088
+       "corr": -0.089
       },
       {
        "lag": 1,
-       "corr": -0.078
+       "corr": -0.083
       },
       {
        "lag": 2,
-       "corr": -0.087
+       "corr": -0.092
       },
       {
        "lag": 3,
-       "corr": -0.085
+       "corr": -0.09
       },
       {
        "lag": 4,
-       "corr": -0.084
+       "corr": -0.09
       },
       {
        "lag": 5,
-       "corr": -0.087
+       "corr": -0.093
       },
       {
        "lag": 6,
-       "corr": -0.07
+       "corr": -0.078
       },
       {
        "lag": 7,
-       "corr": -0.048
+       "corr": -0.056
       },
       {
        "lag": 8,
-       "corr": -0.047
+       "corr": -0.054
       },
       {
        "lag": 9,
-       "corr": -0.036
+       "corr": -0.043
       },
       {
        "lag": 10,
-       "corr": -0.022
+       "corr": -0.03
       },
       {
        "lag": 11,
-       "corr": 0.004
+       "corr": -0.004
       },
       {
        "lag": 12,
-       "corr": 0.014
+       "corr": 0.006
       }
      ],
      "granger_F": 0.19,
      "granger_significativo_5pct": false,
      "ganho_oos_pct": 0.4,
-     "estabilidade_metade1": 0.22,
-     "estabilidade_metade2": -0.281,
+     "estabilidade_metade1": 0.118,
+     "estabilidade_metade2": -0.198,
      "estavel": false,
      "criterios": {
       "lideranca_temporal": false,
@@ -1227,7 +1227,7 @@
      },
      "criterios_atendidos": "0/4",
      "status": "reprovado",
-     "n_obs": 174
+     "n_obs": 175
     }
    ],
    "n_testes_executados": 8,
@@ -1243,15 +1243,15 @@
      "transformacao": "diff",
      "racional": "Spread embute expectativa de perda dos bancos; sobe antes da inadimplência realizada.",
      "melhor_defasagem_meses": 6,
-     "correlacao_melhor_defasagem": 0.46,
+     "correlacao_melhor_defasagem": 0.458,
      "ccf": [
       {
        "lag": 0,
-       "corr": 0.409
+       "corr": 0.408
       },
       {
        "lag": 1,
-       "corr": 0.13
+       "corr": 0.131
       },
       {
        "lag": 2,
@@ -1263,19 +1263,19 @@
       },
       {
        "lag": 4,
-       "corr": 0.015
+       "corr": 0.014
       },
       {
        "lag": 5,
-       "corr": -0.109
+       "corr": -0.11
       },
       {
        "lag": 6,
-       "corr": 0.46
+       "corr": 0.458
       },
       {
        "lag": 7,
-       "corr": 0.22
+       "corr": 0.221
       },
       {
        "lag": 8,
@@ -1283,26 +1283,26 @@
       },
       {
        "lag": 9,
-       "corr": 0.275
+       "corr": 0.276
       },
       {
        "lag": 10,
-       "corr": -0.03
+       "corr": -0.029
       },
       {
        "lag": 11,
-       "corr": -0.089
+       "corr": -0.09
       },
       {
        "lag": 12,
        "corr": 0.362
       }
      ],
-     "granger_F": 12.66,
+     "granger_F": 12.64,
      "granger_significativo_5pct": true,
-     "ganho_oos_pct": 8.1,
-     "estabilidade_metade1": 0.497,
-     "estabilidade_metade2": 0.416,
+     "ganho_oos_pct": 5.7,
+     "estabilidade_metade1": 0.494,
+     "estabilidade_metade2": 0.415,
      "estavel": true,
      "criterios": {
       "lideranca_temporal": true,
@@ -1312,7 +1312,7 @@
      },
      "criterios_atendidos": "4/4",
      "status": "promovido",
-     "n_obs": 174
+     "n_obs": 175
     },
     {
      "candidato": "selic_meta",
@@ -1331,31 +1331,31 @@
       },
       {
        "lag": 2,
-       "corr": 0.157
+       "corr": 0.156
       },
       {
        "lag": 3,
-       "corr": 0.208
+       "corr": 0.207
       },
       {
        "lag": 4,
-       "corr": 0.211
+       "corr": 0.21
       },
       {
        "lag": 5,
-       "corr": 0.169
+       "corr": 0.168
       },
       {
        "lag": 6,
-       "corr": 0.222
+       "corr": 0.221
       },
       {
        "lag": 7,
-       "corr": 0.216
+       "corr": 0.215
       },
       {
        "lag": 8,
-       "corr": 0.265
+       "corr": 0.264
       },
       {
        "lag": 9,
@@ -1374,11 +1374,11 @@
        "corr": 0.268
       }
      ],
-     "granger_F": 2.29,
+     "granger_F": 2.3,
      "granger_significativo_5pct": false,
-     "ganho_oos_pct": 0.7,
-     "estabilidade_metade1": 0.238,
-     "estabilidade_metade2": 0.291,
+     "ganho_oos_pct": -0.2,
+     "estabilidade_metade1": 0.236,
+     "estabilidade_metade2": 0.29,
      "estavel": true,
      "criterios": {
       "lideranca_temporal": true,
@@ -1388,7 +1388,7 @@
      },
      "criterios_atendidos": "2/4",
      "status": "em triagem",
-     "n_obs": 174
+     "n_obs": 175
     },
     {
      "candidato": "comprometimento",
@@ -1403,7 +1403,7 @@
       },
       {
        "lag": 1,
-       "corr": 0.147
+       "corr": 0.148
       },
       {
        "lag": 2,
@@ -1411,7 +1411,7 @@
       },
       {
        "lag": 3,
-       "corr": 0.056
+       "corr": 0.057
       },
       {
        "lag": 4,
@@ -1423,7 +1423,7 @@
       },
       {
        "lag": 6,
-       "corr": 0.123
+       "corr": 0.124
       },
       {
        "lag": 7,
@@ -1435,7 +1435,7 @@
       },
       {
        "lag": 9,
-       "corr": 0.034
+       "corr": 0.035
       },
       {
        "lag": 10,
@@ -1452,9 +1452,9 @@
      ],
      "granger_F": 2.15,
      "granger_significativo_5pct": false,
-     "ganho_oos_pct": 2.2,
-     "estabilidade_metade1": 0.278,
-     "estabilidade_metade2": 0.18,
+     "ganho_oos_pct": 3.0,
+     "estabilidade_metade1": 0.27,
+     "estabilidade_metade2": 0.183,
      "estavel": true,
      "criterios": {
       "lideranca_temporal": true,
@@ -1464,7 +1464,7 @@
      },
      "criterios_atendidos": "3/4",
      "status": "em triagem",
-     "n_obs": 173
+     "n_obs": 174
     },
     {
      "candidato": "desemprego",
@@ -1551,7 +1551,7 @@
      "ccf": [
       {
        "lag": 0,
-       "corr": -0.128
+       "corr": -0.129
       },
       {
        "lag": 1,
@@ -1575,7 +1575,7 @@
       },
       {
        "lag": 6,
-       "corr": -0.13
+       "corr": -0.131
       },
       {
        "lag": 7,
@@ -1604,9 +1604,9 @@
      ],
      "granger_F": 0.63,
      "granger_significativo_5pct": false,
-     "ganho_oos_pct": -1.5,
-     "estabilidade_metade1": -0.325,
-     "estabilidade_metade2": -0.042,
+     "ganho_oos_pct": -2.0,
+     "estabilidade_metade1": -0.324,
+     "estabilidade_metade2": -0.044,
      "estavel": false,
      "criterios": {
       "lideranca_temporal": false,
@@ -1616,14 +1616,14 @@
      },
      "criterios_atendidos": "0/4",
      "status": "reprovado",
-     "n_obs": 174
+     "n_obs": 175
     },
     {
      "candidato": "cambio",
      "transformacao": "yoy",
      "racional": "Depreciação encarece insumos e dívidas indexadas; pressiona margens de empresas.",
      "melhor_defasagem_meses": 12,
-     "correlacao_melhor_defasagem": 0.138,
+     "correlacao_melhor_defasagem": 0.136,
      "ccf": [
       {
        "lag": 0,
@@ -1631,58 +1631,58 @@
       },
       {
        "lag": 1,
-       "corr": -0.064
+       "corr": -0.065
       },
       {
        "lag": 2,
-       "corr": -0.032
+       "corr": -0.033
       },
       {
        "lag": 3,
-       "corr": 0.024
+       "corr": 0.023
       },
       {
        "lag": 4,
-       "corr": 0.029
-      },
-      {
-       "lag": 5,
        "corr": 0.028
       },
       {
+       "lag": 5,
+       "corr": 0.026
+      },
+      {
        "lag": 6,
-       "corr": 0.054
+       "corr": 0.052
       },
       {
        "lag": 7,
-       "corr": 0.083
+       "corr": 0.081
       },
       {
        "lag": 8,
-       "corr": 0.092
+       "corr": 0.09
       },
       {
        "lag": 9,
-       "corr": 0.13
-      },
-      {
-       "lag": 10,
        "corr": 0.128
       },
       {
-       "lag": 11,
+       "lag": 10,
        "corr": 0.126
       },
       {
+       "lag": 11,
+       "corr": 0.124
+      },
+      {
        "lag": 12,
-       "corr": 0.138
+       "corr": 0.136
       }
      ],
-     "granger_F": 1.41,
+     "granger_F": 1.42,
      "granger_significativo_5pct": false,
-     "ganho_oos_pct": 0.0,
-     "estabilidade_metade1": 0.227,
-     "estabilidade_metade2": 0.039,
+     "ganho_oos_pct": -1.6,
+     "estabilidade_metade1": 0.223,
+     "estabilidade_metade2": 0.048,
      "estavel": false,
      "criterios": {
       "lideranca_temporal": false,
@@ -1692,14 +1692,14 @@
      },
      "criterios_atendidos": "0/4",
      "status": "reprovado",
-     "n_obs": 174
+     "n_obs": 175
     },
     {
      "candidato": "concessoes_total",
      "transformacao": "yoy",
      "racional": "Aperto de concessões antecipa restrição de refinanciamento e realização de atrasos.",
      "melhor_defasagem_meses": 3,
-     "correlacao_melhor_defasagem": -0.129,
+     "correlacao_melhor_defasagem": -0.128,
      "ccf": [
       {
        "lag": 0,
@@ -1707,7 +1707,7 @@
       },
       {
        "lag": 1,
-       "corr": -0.082
+       "corr": -0.083
       },
       {
        "lag": 2,
@@ -1715,15 +1715,15 @@
       },
       {
        "lag": 3,
-       "corr": -0.129
+       "corr": -0.128
       },
       {
        "lag": 4,
-       "corr": -0.073
+       "corr": -0.072
       },
       {
        "lag": 5,
-       "corr": -0.051
+       "corr": -0.05
       },
       {
        "lag": 6,
@@ -1731,15 +1731,15 @@
       },
       {
        "lag": 7,
-       "corr": 0.022
+       "corr": 0.021
       },
       {
        "lag": 8,
-       "corr": 0.008
+       "corr": 0.009
       },
       {
        "lag": 9,
-       "corr": 0.029
+       "corr": 0.028
       },
       {
        "lag": 10,
@@ -1756,19 +1756,19 @@
      ],
      "granger_F": 0.82,
      "granger_significativo_5pct": false,
-     "ganho_oos_pct": 2.3,
-     "estabilidade_metade1": -0.255,
-     "estabilidade_metade2": -0.086,
+     "ganho_oos_pct": 1.7,
+     "estabilidade_metade1": -0.246,
+     "estabilidade_metade2": -0.087,
      "estavel": false,
      "criterios": {
       "lideranca_temporal": false,
       "granger_5pct": false,
-      "ganho_oos": true,
+      "ganho_oos": false,
       "estabilidade": false
      },
-     "criterios_atendidos": "1/4",
+     "criterios_atendidos": "0/4",
      "status": "reprovado",
-     "n_obs": 163
+     "n_obs": 164
     },
     {
      "candidato": "ibc_br",
@@ -1852,5 +1852,5 @@
    "limitacoes": "Aproximação qui-quadrado no teste F; sem controle formal de múltiplos testes (mitigado por lista ex-ante pequena); ganho OOS medido em h=1 — horizontes longos na integração ao ensemble (Fase 2b); dados revisados podem diferir do vintage disponível em tempo real (nowcasting na Fase 2b)."
   }
  },
- "gerado_em": "2026-12-27T17:03:02+00:00"
+ "gerado_em": "2026-12-28T20:20:47+00:00"
 }

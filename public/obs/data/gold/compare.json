@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T17:03:21+00:00",
+ "gerado_em": "2026-12-28T20:21:09+00:00",
  "anomes_list": [
   "201503",
   "201506",
@@ -641,7 +641,7 @@
   },
   "sr:S4": {
    "label": "Segmento prudencial S4",
-   "n_insts": 658,
+   "n_insts": 660,
    "stats": {
     "ativo_total": {
      "n": 382,
@@ -692,19 +692,19 @@
      "q3": 38.1528704842847
     },
     "indice_capital_principal": {
-     "n": 544,
+     "n": 545,
      "mediana": 20.8508172416591,
      "q1": 14.746043154896599,
      "q3": 38.101671964196
     },
     "indice_capital_nivel1": {
-     "n": 544,
+     "n": 545,
      "mediana": 21.1354536971223,
      "q1": 14.756546272197802,
      "q3": 38.1528704842847
     },
     "patrimonio_referencia": {
-     "n": 548,
+     "n": 549,
      "mediana": 124970559.16,
      "q1": 14561194.33,
      "q3": 463025389.48
@@ -839,7 +839,7 @@
   },
   "sr:S5": {
    "label": "Segmento prudencial S5",
-   "n_insts": 1053,
+   "n_insts": 1054,
    "stats": {
     "ativo_total": {
      "n": 814,
@@ -884,8 +884,8 @@
      "q3": 3113716.84
     },
     "indice_basileia": {
-     "n": 975,
-     "mediana": 37.2701605222685,
+     "n": 976,
+     "mediana": 37.4263764112585,
      "q1": 20.4219500156444,
      "q3": 95.07361905110811
     },
@@ -902,15 +902,15 @@
      "q3": 27.2895674123041
     },
     "patrimonio_referencia": {
-     "n": 975,
+     "n": 976,
      "mediana": 24192447.83,
-     "q1": 5377638.13,
+     "q1": 5362895.36,
      "q3": 90946543.72
     },
     "rwa": {
-     "n": 975,
+     "n": 976,
      "mediana": 40525415.31,
-     "q1": 4767471.22,
+     "q1": 4715137.75,
      "q3": 337937983.51
     },
     "provisao_credito": {
@@ -1304,7 +1304,7 @@
    ],
    "first_reference": "201503",
    "last_reference": "202609",
-   "coverage_count": 1909,
+   "coverage_count": 1919,
    "quality_status": "observado regulatório",
    "economic_direction": "ambiguo",
    "direction_note": "mais folga de capital protege, mas capital ocioso reduz retorno; mínimos variam por segmento",
@@ -1333,7 +1333,7 @@
    ],
    "first_reference": "201503",
    "last_reference": "202609",
-   "coverage_count": 697,
+   "coverage_count": 698,
    "quality_status": "observado regulatório",
    "economic_direction": "ambiguo",
    "direction_note": "idem Basileia",
@@ -1362,7 +1362,7 @@
    ],
    "first_reference": "201503",
    "last_reference": "202609",
-   "coverage_count": 697,
+   "coverage_count": 698,
    "quality_status": "observado regulatório",
    "economic_direction": "ambiguo",
    "direction_note": "idem Basileia",
@@ -1391,7 +1391,7 @@
    ],
    "first_reference": "201503",
    "last_reference": "202609",
-   "coverage_count": 1912,
+   "coverage_count": 1923,
    "quality_status": "observado regulatório",
    "economic_direction": "neutro",
    "direction_note": "escala prudencial",
@@ -1420,7 +1420,7 @@
    ],
    "first_reference": "201503",
    "last_reference": "202609",
-   "coverage_count": 1908,
+   "coverage_count": 1917,
    "quality_status": "observado regulatório",
    "economic_direction": "neutro",
    "direction_note": "escala de risco ponderado",
@@ -4574,14 +4574,14 @@
     "dp": 9244.617976643494
    },
    "202609": {
-    "n": 1909,
-    "mediana": 26.911376865532198,
-    "q1": 16.859534244052803,
-    "q3": 75.4528978405804,
+    "n": 1919,
+    "mediana": 26.9358682895205,
+    "q1": 16.8685673251472,
+    "q3": 76.2289876406842,
     "p10": 13.4459764603854,
-    "p90": 117.461362910641,
-    "media": 76.85923677382462,
-    "dp": 472.4306021601144
+    "p90": 117.895993991917,
+    "media": 76.94369563970868,
+    "dp": 471.22558268908324
    }
   },
   "indice_capital_principal": {
@@ -4646,14 +4646,14 @@
     "dp": 419.2303059629322
    },
    "202609": {
-    "n": 697,
+    "n": 698,
     "mediana": 19.0128597389846,
     "q1": 13.753590674753799,
     "q3": 31.443463946669,
     "p10": 11.0288043113414,
     "p90": 69.9957297101452,
-    "media": 4304249.644008635,
-    "dp": 113551554.37807046
+    "media": 4298095.718590829,
+    "dp": 113470300.88090754
    }
   },
   "indice_capital_nivel1": {
@@ -4718,14 +4718,14 @@
     "dp": 419.2088584339912
    },
    "202609": {
-    "n": 697,
+    "n": 698,
     "mediana": 19.3446310898796,
     "q1": 14.0922295255521,
-    "q3": 31.6028157677762,
+    "q3": 31.791334955744198,
     "p10": 11.5104559941748,
     "p90": 69.9957297101452,
-    "media": 4304249.965910268,
-    "dp": 113551554.36586861
+    "media": 4298096.040031286,
+    "dp": 113470300.86873189
    }
   },
   "patrimonio_referencia": {
@@ -4790,14 +4790,14 @@
     "dp": 12865047316.206913
    },
    "202609": {
-    "n": 1912,
-    "mediana": 35590121.44,
-    "q1": 6446860.74,
-    "q3": 211877181.09,
-    "p10": 1908714.08,
-    "p90": 850766701.33,
-    "media": 1548325786.5984151,
-    "dp": 13966485100.861261
+    "n": 1923,
+    "mediana": 35083121.41,
+    "q1": 6197202.95,
+    "q3": 210490624.44,
+    "p10": 1876179.08,
+    "p90": 850399639.52,
+    "media": 1539544498.3273218,
+    "dp": 13926963368.464378
    }
   },
   "rwa": {
@@ -4862,14 +4862,14 @@
     "dp": 66331207369.55432
    },
    "202609": {
-    "n": 1908,
-    "mediana": 65644523.92,
-    "q1": 5956441.05,
-    "q3": 718007420.8,
+    "n": 1917,
+    "mediana": 63588288.73,
+    "q1": 5849129.74,
+    "q3": 713694891.94,
     "p10": 1387910.51,
-    "p90": 3256996757.87,
-    "media": 7275824082.78531,
-    "dp": 69353053456.1474
+    "p90": 3256788755.03,
+    "media": 7241773368.238394,
+    "dp": 69191837688.16595
    }
   },
   "razao_alavancagem": {
@@ -7114,8 +7114,8 @@
   }
  },
  "universo": {
-  "n_total": 2857,
-  "n_conglomerados": 663,
-  "n_individuais": 2194
+  "n_total": 2862,
+  "n_conglomerados": 666,
+  "n_individuais": 2196
  }
 }

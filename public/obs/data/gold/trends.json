@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-27T17:03:31+00:00",
+ "gerado_em": "2026-12-28T20:21:19+00:00",
  "selo": "ASSOCIAÇÃO EXPLORATÓRIA — índices relativos de busca (0–100 por consulta); não representam volume absoluto, não implicam causalidade e nenhum sinal é tratado como validado.",
  "disclaimer": "O índice do Google Trends mede o interesse RELATIVO de busca (0–100 dentro de cada consulta), não a quantidade absoluta de pessoas ou pesquisas, e não mede inadimplência efetiva.",
  "meta": {
@@ -41131,7 +41131,7 @@
     "familia": "Financiamentos",
     "melhor_lag": 12,
     "corr": 0.775,
-    "n": 166,
+    "n": 167,
     "perfil": [
      {
       "lag": 0,
@@ -41160,43 +41160,43 @@
      },
      {
       "lag": 5,
-      "corr": 0.644,
-      "n": 173
+      "corr": 0.648,
+      "n": 174
      },
      {
       "lag": 6,
-      "corr": 0.68,
-      "n": 172
+      "corr": 0.684,
+      "n": 173
      },
      {
       "lag": 7,
-      "corr": 0.696,
-      "n": 171
+      "corr": 0.7,
+      "n": 172
      },
      {
       "lag": 8,
-      "corr": 0.708,
-      "n": 170
+      "corr": 0.719,
+      "n": 171
      },
      {
       "lag": 9,
-      "corr": 0.71,
-      "n": 169
+      "corr": 0.724,
+      "n": 170
      },
      {
       "lag": 10,
-      "corr": 0.72,
-      "n": 168
+      "corr": 0.721,
+      "n": 169
      },
      {
       "lag": 11,
-      "corr": 0.759,
-      "n": 167
+      "corr": 0.749,
+      "n": 168
      },
      {
       "lag": 12,
       "corr": 0.775,
-      "n": 166
+      "n": 167
      }
     ],
     "classificacao_conceitual": "associação exploratória"
@@ -41205,7 +41205,7 @@
     "termo": "financiamento de carro",
     "familia": "Financiamentos",
     "melhor_lag": 4,
-    "corr": 0.71,
+    "corr": 0.711,
     "n": 174,
     "perfil": [
      {
@@ -41230,48 +41230,48 @@
      },
      {
       "lag": 4,
-      "corr": 0.71,
+      "corr": 0.711,
       "n": 174
      },
      {
       "lag": 5,
-      "corr": 0.693,
-      "n": 173
+      "corr": 0.71,
+      "n": 174
      },
      {
       "lag": 6,
-      "corr": 0.687,
-      "n": 172
+      "corr": 0.709,
+      "n": 173
      },
      {
       "lag": 7,
-      "corr": 0.677,
-      "n": 171
+      "corr": 0.695,
+      "n": 172
      },
      {
       "lag": 8,
-      "corr": 0.651,
-      "n": 170
+      "corr": 0.675,
+      "n": 171
      },
      {
       "lag": 9,
-      "corr": 0.631,
-      "n": 169
+      "corr": 0.656,
+      "n": 170
      },
      {
       "lag": 10,
-      "corr": 0.607,
-      "n": 168
+      "corr": 0.635,
+      "n": 169
      },
      {
       "lag": 11,
-      "corr": 0.592,
-      "n": 167
+      "corr": 0.61,
+      "n": 168
      },
      {
       "lag": 12,
-      "corr": 0.603,
-      "n": 166
+      "corr": 0.622,
+      "n": 167
      }
     ],
     "classificacao_conceitual": "associação exploratória"
@@ -41279,9 +41279,9 @@
    {
     "termo": "fui demitido",
     "familia": "Emprego e renda",
-    "melhor_lag": 12,
-    "corr": 0.511,
-    "n": 166,
+    "melhor_lag": 6,
+    "corr": 0.535,
+    "n": 173,
     "perfil": [
      {
       "lag": 0,
@@ -41310,43 +41310,43 @@
      },
      {
       "lag": 5,
-      "corr": 0.505,
-      "n": 173
+      "corr": 0.527,
+      "n": 174
      },
      {
       "lag": 6,
-      "corr": 0.509,
-      "n": 172
+      "corr": 0.535,
+      "n": 173
      },
      {
       "lag": 7,
-      "corr": 0.509,
-      "n": 171
+      "corr": 0.535,
+      "n": 172
      },
      {
       "lag": 8,
-      "corr": 0.494,
-      "n": 170
+      "corr": 0.533,
+      "n": 171
      },
      {
       "lag": 9,
-      "corr": 0.491,
-      "n": 169
+      "corr": 0.526,
+      "n": 170
      },
      {
       "lag": 10,
-      "corr": 0.489,
-      "n": 168
+      "corr": 0.524,
+      "n": 169
      },
      {
       "lag": 11,
-      "corr": 0.493,
-      "n": 167
+      "corr": 0.52,
+      "n": 168
      },
      {
       "lag": 12,
-      "corr": 0.511,
-      "n": 166
+      "corr": 0.532,
+      "n": 167
      }
     ],
     "classificacao_conceitual": "associação exploratória"
@@ -41355,8 +41355,8 @@
     "termo": "salário atrasado",
     "familia": "Emprego e renda",
     "melhor_lag": 7,
-    "corr": 0.42,
-    "n": 171,
+    "corr": 0.452,
+    "n": 172,
     "perfil": [
      {
       "lag": 0,
@@ -41380,48 +41380,48 @@
      },
      {
       "lag": 4,
-      "corr": 0.398,
+      "corr": 0.399,
       "n": 174
      },
      {
       "lag": 5,
-      "corr": 0.403,
-      "n": 173
+      "corr": 0.427,
+      "n": 174
      },
      {
       "lag": 6,
-      "corr": 0.414,
-      "n": 172
+      "corr": 0.441,
+      "n": 173
      },
      {
       "lag": 7,
-      "corr": 0.42,
-      "n": 171
+      "corr": 0.452,
+      "n": 172
      },
      {
       "lag": 8,
-      "corr": 0.41,
-      "n": 170
+      "corr": 0.445,
+      "n": 171
      },
      {
       "lag": 9,
-      "corr": 0.4,
-      "n": 169
+      "corr": 0.44,
+      "n": 170
      },
      {
       "lag": 10,
-      "corr": 0.383,
-      "n": 168
+      "corr": 0.428,
+      "n": 169
      },
      {
       "lag": 11,
-      "corr": 0.374,
-      "n": 167
+      "corr": 0.399,
+      "n": 168
      },
      {
       "lag": 12,
-      "corr": 0.377,
-      "n": 166
+      "corr": 0.415,
+      "n": 167
      }
     ],
     "classificacao_conceitual": "associação exploratória"
@@ -41429,9 +41429,9 @@
    {
     "termo": "cartão atrasado",
     "familia": "Dificuldade financeira",
-    "melhor_lag": 4,
-    "corr": 0.407,
-    "n": 174,
+    "melhor_lag": 6,
+    "corr": 0.443,
+    "n": 173,
     "perfil": [
      {
       "lag": 0,
@@ -41445,7 +41445,7 @@
      },
      {
       "lag": 2,
-      "corr": 0.335,
+      "corr": 0.336,
       "n": 174
      },
      {
@@ -41455,48 +41455,48 @@
      },
      {
       "lag": 4,
-      "corr": 0.407,
+      "corr": 0.408,
       "n": 174
      },
      {
       "lag": 5,
-      "corr": 0.405,
-      "n": 173
+      "corr": 0.437,
+      "n": 174
      },
      {
       "lag": 6,
-      "corr": 0.396,
-      "n": 172
+      "corr": 0.443,
+      "n": 173
      },
      {
       "lag": 7,
-      "corr": 0.381,
-      "n": 171
+      "corr": 0.423,
+      "n": 172
      },
      {
       "lag": 8,
-      "corr": 0.369,
-      "n": 170
+      "corr": 0.408,
+      "n": 171
      },
      {
       "lag": 9,
-      "corr": 0.356,
-      "n": 169
+      "corr": 0.404,
+      "n": 170
      },
      {
       "lag": 10,
-      "corr": 0.334,
-      "n": 168
+      "corr": 0.382,
+      "n": 169
      },
      {
       "lag": 11,
-      "corr": 0.333,
-      "n": 167
+      "corr": 0.365,
+      "n": 168
      },
      {
       "lag": 12,
-      "corr": 0.328,
-      "n": 166
+      "corr": 0.371,
+      "n": 167
      }
     ],
     "classificacao_conceitual": "associação exploratória"
@@ -41505,8 +41505,8 @@
     "termo": "falência",
     "familia": "Estresse empresarial",
     "melhor_lag": 5,
-    "corr": 0.402,
-    "n": 173,
+    "corr": 0.424,
+    "n": 174,
     "perfil": [
      {
       "lag": 0,
@@ -41530,48 +41530,123 @@
      },
      {
       "lag": 4,
-      "corr": 0.384,
+      "corr": 0.385,
       "n": 174
      },
      {
       "lag": 5,
-      "corr": 0.402,
-      "n": 173
+      "corr": 0.424,
+      "n": 174
      },
      {
       "lag": 6,
-      "corr": 0.376,
-      "n": 172
+      "corr": 0.414,
+      "n": 173
      },
      {
       "lag": 7,
-      "corr": 0.345,
-      "n": 171
+      "corr": 0.375,
+      "n": 172
      },
      {
       "lag": 8,
-      "corr": 0.329,
-      "n": 170
+      "corr": 0.355,
+      "n": 171
      },
      {
       "lag": 9,
-      "corr": 0.307,
-      "n": 169
+      "corr": 0.333,
+      "n": 170
      },
      {
       "lag": 10,
-      "corr": 0.298,
-      "n": 168
+      "corr": 0.347,
+      "n": 169
      },
      {
       "lag": 11,
-      "corr": 0.34,
-      "n": 167
+      "corr": 0.351,
+      "n": 168
      },
      {
       "lag": 12,
-      "corr": 0.275,
-      "n": 166
+      "corr": 0.323,
+      "n": 167
+     }
+    ],
+    "classificacao_conceitual": "associação exploratória"
+   },
+   {
+    "termo": "crédito consignado",
+    "familia": "Procura por crédito",
+    "melhor_lag": 5,
+    "corr": 0.385,
+    "n": 174,
+    "perfil": [
+     {
+      "lag": 0,
+      "corr": 0.186,
+      "n": 174
+     },
+     {
+      "lag": 1,
+      "corr": 0.233,
+      "n": 174
+     },
+     {
+      "lag": 2,
+      "corr": 0.279,
+      "n": 174
+     },
+     {
+      "lag": 3,
+      "corr": 0.318,
+      "n": 174
+     },
+     {
+      "lag": 4,
+      "corr": 0.355,
+      "n": 174
+     },
+     {
+      "lag": 5,
+      "corr": 0.385,
+      "n": 174
+     },
+     {
+      "lag": 6,
+      "corr": 0.37,
+      "n": 173
+     },
+     {
+      "lag": 7,
+      "corr": 0.351,
+      "n": 172
+     },
+     {
+      "lag": 8,
+      "corr": 0.351,
+      "n": 171
+     },
+     {
+      "lag": 9,
+      "corr": 0.361,
+      "n": 170
+     },
+     {
+      "lag": 10,
+      "corr": 0.37,
+      "n": 169
+     },
+     {
+      "lag": 11,
+      "corr": 0.361,
+      "n": 168
+     },
+     {
+      "lag": 12,
+      "corr": 0.367,
+      "n": 167
      }
     ],
     "classificacao_conceitual": "associação exploratória"
@@ -41579,8 +41654,8 @@
    {
     "termo": "recuperação judicial",
     "familia": "Estresse empresarial",
-    "melhor_lag": 5,
-    "corr": 0.377,
+    "melhor_lag": 6,
+    "corr": 0.383,
     "n": 173,
     "perfil": [
      {
@@ -41610,118 +41685,43 @@
      },
      {
       "lag": 5,
-      "corr": 0.377,
-      "n": 173
+      "corr": 0.376,
+      "n": 174
      },
      {
       "lag": 6,
-      "corr": 0.37,
-      "n": 172
+      "corr": 0.383,
+      "n": 173
      },
      {
       "lag": 7,
-      "corr": 0.362,
-      "n": 171
+      "corr": 0.367,
+      "n": 172
      },
      {
       "lag": 8,
-      "corr": 0.342,
-      "n": 170
+      "corr": 0.371,
+      "n": 171
      },
      {
       "lag": 9,
-      "corr": 0.34,
-      "n": 169
+      "corr": 0.351,
+      "n": 170
      },
      {
       "lag": 10,
-      "corr": 0.349,
-      "n": 168
-     },
-     {
-      "lag": 11,
-      "corr": 0.365,
-      "n": 167
-     },
-     {
-      "lag": 12,
       "corr": 0.348,
-      "n": 166
-     }
-    ],
-    "classificacao_conceitual": "associação exploratória"
-   },
-   {
-    "termo": "crédito consignado",
-    "familia": "Procura por crédito",
-    "melhor_lag": 4,
-    "corr": 0.354,
-    "n": 174,
-    "perfil": [
-     {
-      "lag": 0,
-      "corr": 0.186,
-      "n": 174
-     },
-     {
-      "lag": 1,
-      "corr": 0.233,
-      "n": 174
-     },
-     {
-      "lag": 2,
-      "corr": 0.278,
-      "n": 174
-     },
-     {
-      "lag": 3,
-      "corr": 0.317,
-      "n": 174
-     },
-     {
-      "lag": 4,
-      "corr": 0.354,
-      "n": 174
-     },
-     {
-      "lag": 5,
-      "corr": 0.33,
-      "n": 173
-     },
-     {
-      "lag": 6,
-      "corr": 0.315,
-      "n": 172
-     },
-     {
-      "lag": 7,
-      "corr": 0.324,
-      "n": 171
-     },
-     {
-      "lag": 8,
-      "corr": 0.33,
-      "n": 170
-     },
-     {
-      "lag": 9,
-      "corr": 0.337,
       "n": 169
      },
      {
-      "lag": 10,
-      "corr": 0.342,
+      "lag": 11,
+      "corr": 0.363,
       "n": 168
      },
      {
-      "lag": 11,
-      "corr": 0.346,
-      "n": 167
-     },
-     {
       "lag": 12,
-      "corr": 0.344,
-      "n": 166
+      "corr": 0.353,
+      "n": 167
      }
     ],
     "classificacao_conceitual": "associação exploratória"
@@ -41729,8 +41729,8 @@
    {
     "termo": "renegociar dívida",
     "familia": "Dificuldade financeira",
-    "melhor_lag": 4,
-    "corr": 0.338,
+    "melhor_lag": 5,
+    "corr": 0.366,
     "n": 174,
     "perfil": [
      {
@@ -41760,43 +41760,43 @@
      },
      {
       "lag": 5,
-      "corr": 0.336,
-      "n": 173
+      "corr": 0.366,
+      "n": 174
      },
      {
       "lag": 6,
-      "corr": 0.301,
-      "n": 172
+      "corr": 0.365,
+      "n": 173
      },
      {
       "lag": 7,
-      "corr": 0.291,
-      "n": 171
+      "corr": 0.322,
+      "n": 172
      },
      {
       "lag": 8,
-      "corr": 0.282,
-      "n": 170
+      "corr": 0.322,
+      "n": 171
      },
      {
       "lag": 9,
-      "corr": 0.267,
-      "n": 169
+      "corr": 0.306,
+      "n": 170
      },
      {
       "lag": 10,
-      "corr": 0.256,
-      "n": 168
+      "corr": 0.294,
+      "n": 169
      },
      {
       "lag": 11,
-      "corr": 0.25,
-      "n": 167
+      "corr": 0.28,
+      "n": 168
      },
      {
       "lag": 12,
-      "corr": 0.229,
-      "n": 166
+      "corr": 0.269,
+      "n": 167
      }
     ],
     "classificacao_conceitual": "associação exploratória"
@@ -41804,8 +41804,8 @@
    {
     "termo": "empréstimo",
     "familia": "Procura por crédito",
-    "melhor_lag": 9,
-    "corr": 0.314,
+    "melhor_lag": 10,
+    "corr": 0.345,
     "n": 169,
     "perfil": [
      {
@@ -41830,123 +41830,48 @@
      },
      {
       "lag": 4,
-      "corr": 0.258,
+      "corr": 0.259,
       "n": 174
      },
      {
       "lag": 5,
-      "corr": 0.271,
-      "n": 173
+      "corr": 0.294,
+      "n": 174
      },
      {
       "lag": 6,
-      "corr": 0.29,
-      "n": 172
-     },
-     {
-      "lag": 7,
-      "corr": 0.306,
-      "n": 171
-     },
-     {
-      "lag": 8,
-      "corr": 0.311,
-      "n": 170
-     },
-     {
-      "lag": 9,
-      "corr": 0.314,
-      "n": 169
-     },
-     {
-      "lag": 10,
       "corr": 0.313,
-      "n": 168
-     },
-     {
-      "lag": 11,
-      "corr": 0.313,
-      "n": 167
-     },
-     {
-      "lag": 12,
-      "corr": 0.314,
-      "n": 166
-     }
-    ],
-    "classificacao_conceitual": "associação exploratória"
-   },
-   {
-    "termo": "empréstimo pessoal",
-    "familia": "Procura por crédito",
-    "melhor_lag": 12,
-    "corr": 0.297,
-    "n": 166,
-    "perfil": [
-     {
-      "lag": 0,
-      "corr": 0.058,
-      "n": 174
-     },
-     {
-      "lag": 1,
-      "corr": 0.102,
-      "n": 174
-     },
-     {
-      "lag": 2,
-      "corr": 0.141,
-      "n": 174
-     },
-     {
-      "lag": 3,
-      "corr": 0.181,
-      "n": 174
-     },
-     {
-      "lag": 4,
-      "corr": 0.219,
-      "n": 174
-     },
-     {
-      "lag": 5,
-      "corr": 0.236,
       "n": 173
      },
      {
-      "lag": 6,
-      "corr": 0.26,
+      "lag": 7,
+      "corr": 0.329,
       "n": 172
      },
      {
-      "lag": 7,
-      "corr": 0.263,
+      "lag": 8,
+      "corr": 0.336,
       "n": 171
      },
      {
-      "lag": 8,
-      "corr": 0.267,
+      "lag": 9,
+      "corr": 0.343,
       "n": 170
      },
      {
-      "lag": 9,
-      "corr": 0.269,
+      "lag": 10,
+      "corr": 0.345,
       "n": 169
      },
      {
-      "lag": 10,
-      "corr": 0.268,
+      "lag": 11,
+      "corr": 0.334,
       "n": 168
      },
      {
-      "lag": 11,
-      "corr": 0.278,
-      "n": 167
-     },
-     {
       "lag": 12,
-      "corr": 0.297,
-      "n": 166
+      "corr": 0.335,
+      "n": 167
      }
     ],
     "classificacao_conceitual": "associação exploratória"
@@ -41955,8 +41880,8 @@
     "termo": "empréstimo para negativado",
     "familia": "Procura por crédito",
     "melhor_lag": 12,
-    "corr": 0.292,
-    "n": 166,
+    "corr": 0.318,
+    "n": 167,
     "perfil": [
      {
       "lag": 0,
@@ -41985,43 +41910,118 @@
      },
      {
       "lag": 5,
-      "corr": 0.215,
-      "n": 173
+      "corr": 0.235,
+      "n": 174
      },
      {
       "lag": 6,
-      "corr": 0.233,
-      "n": 172
+      "corr": 0.255,
+      "n": 173
      },
      {
       "lag": 7,
-      "corr": 0.247,
-      "n": 171
+      "corr": 0.273,
+      "n": 172
      },
      {
       "lag": 8,
-      "corr": 0.257,
-      "n": 170
+      "corr": 0.282,
+      "n": 171
      },
      {
       "lag": 9,
-      "corr": 0.268,
-      "n": 169
+      "corr": 0.294,
+      "n": 170
      },
      {
       "lag": 10,
-      "corr": 0.276,
-      "n": 168
+      "corr": 0.305,
+      "n": 169
      },
      {
       "lag": 11,
-      "corr": 0.282,
-      "n": 167
+      "corr": 0.31,
+      "n": 168
      },
      {
       "lag": 12,
-      "corr": 0.292,
-      "n": 166
+      "corr": 0.318,
+      "n": 167
+     }
+    ],
+    "classificacao_conceitual": "associação exploratória"
+   },
+   {
+    "termo": "empréstimo pessoal",
+    "familia": "Procura por crédito",
+    "melhor_lag": 12,
+    "corr": 0.314,
+    "n": 167,
+    "perfil": [
+     {
+      "lag": 0,
+      "corr": 0.058,
+      "n": 174
+     },
+     {
+      "lag": 1,
+      "corr": 0.102,
+      "n": 174
+     },
+     {
+      "lag": 2,
+      "corr": 0.141,
+      "n": 174
+     },
+     {
+      "lag": 3,
+      "corr": 0.182,
+      "n": 174
+     },
+     {
+      "lag": 4,
+      "corr": 0.219,
+      "n": 174
+     },
+     {
+      "lag": 5,
+      "corr": 0.254,
+      "n": 174
+     },
+     {
+      "lag": 6,
+      "corr": 0.278,
+      "n": 173
+     },
+     {
+      "lag": 7,
+      "corr": 0.297,
+      "n": 172
+     },
+     {
+      "lag": 8,
+      "corr": 0.298,
+      "n": 171
+     },
+     {
+      "lag": 9,
+      "corr": 0.304,
+      "n": 170
+     },
+     {
+      "lag": 10,
+      "corr": 0.303,
+      "n": 169
+     },
+     {
+      "lag": 11,
+      "corr": 0.3,
+      "n": 168
+     },
+     {
+      "lag": 12,
+      "corr": 0.314,
+      "n": 167
      }
     ],
     "classificacao_conceitual": "associação exploratória"
@@ -42029,9 +42029,9 @@
    {
     "termo": "seguro desemprego",
     "familia": "Emprego e renda",
-    "melhor_lag": 8,
-    "corr": -0.262,
-    "n": 170,
+    "melhor_lag": 5,
+    "corr": -0.274,
+    "n": 174,
     "perfil": [
      {
       "lag": 0,
@@ -42060,43 +42060,43 @@
      },
      {
       "lag": 5,
-      "corr": -0.261,
-      "n": 173
+      "corr": -0.274,
+      "n": 174
      },
      {
       "lag": 6,
-      "corr": -0.255,
-      "n": 172
+      "corr": -0.266,
+      "n": 173
      },
      {
       "lag": 7,
-      "corr": -0.259,
-      "n": 171
+      "corr": -0.27,
+      "n": 172
      },
      {
       "lag": 8,
-      "corr": -0.262,
-      "n": 170
+      "corr": -0.269,
+      "n": 171
      },
      {
       "lag": 9,
-      "corr": -0.242,
-      "n": 169
+      "corr": -0.25,
+      "n": 170
      },
      {
       "lag": 10,
-      "corr": -0.236,
-      "n": 168
+      "corr": -0.239,
+      "n": 169
      },
      {
       "lag": 11,
-      "corr": -0.226,
-      "n": 167
+      "corr": -0.241,
+      "n": 168
      },
      {
       "lag": 12,
-      "corr": -0.193,
-      "n": 166
+      "corr": -0.209,
+      "n": 167
      }
     ],
     "classificacao_conceitual": "associação exploratória"
@@ -42104,9 +42104,9 @@
    {
     "termo": "fatura atrasada",
     "familia": "Dificuldade financeira",
-    "melhor_lag": 8,
-    "corr": -0.256,
-    "n": 170,
+    "melhor_lag": 0,
+    "corr": -0.24,
+    "n": 174,
     "perfil": [
      {
       "lag": 0,
@@ -42125,7 +42125,7 @@
      },
      {
       "lag": 3,
-      "corr": -0.23,
+      "corr": -0.229,
       "n": 174
      },
      {
@@ -42135,43 +42135,43 @@
      },
      {
       "lag": 5,
-      "corr": -0.237,
-      "n": 173
+      "corr": -0.211,
+      "n": 174
      },
      {
       "lag": 6,
-      "corr": -0.25,
-      "n": 172
+      "corr": -0.221,
+      "n": 173
      },
      {
       "lag": 7,
-      "corr": -0.253,
-      "n": 171
+      "corr": -0.227,
+      "n": 172
      },
      {
       "lag": 8,
-      "corr": -0.256,
-      "n": 170
+      "corr": -0.23,
+      "n": 171
      },
      {
       "lag": 9,
-      "corr": -0.256,
-      "n": 169
+      "corr": -0.229,
+      "n": 170
      },
      {
       "lag": 10,
-      "corr": -0.253,
-      "n": 168
+      "corr": -0.225,
+      "n": 169
      },
      {
       "lag": 11,
-      "corr": -0.248,
-      "n": 167
+      "corr": -0.227,
+      "n": 168
      },
      {
       "lag": 12,
-      "corr": -0.239,
-      "n": 166
+      "corr": -0.218,
+      "n": 167
      }
     ],
     "classificacao_conceitual": "associação exploratória"
@@ -42180,7 +42180,7 @@
     "termo": "nome sujo",
     "familia": "Dificuldade financeira",
     "melhor_lag": 3,
-    "corr": 0.215,
+    "corr": 0.216,
     "n": 174,
     "perfil": [
      {
@@ -42200,203 +42200,53 @@
      },
      {
       "lag": 3,
-      "corr": 0.215,
+      "corr": 0.216,
       "n": 174
      },
      {
       "lag": 4,
-      "corr": 0.194,
+      "corr": 0.195,
       "n": 174
      },
      {
       "lag": 5,
-      "corr": 0.143,
-      "n": 173
+      "corr": 0.166,
+      "n": 174
      },
      {
       "lag": 6,
-      "corr": 0.116,
-      "n": 172
-     },
-     {
-      "lag": 7,
-      "corr": 0.079,
-      "n": 171
-     },
-     {
-      "lag": 8,
-      "corr": 0.026,
-      "n": 170
-     },
-     {
-      "lag": 9,
-      "corr": -0.022,
-      "n": 169
-     },
-     {
-      "lag": 10,
-      "corr": -0.097,
-      "n": 168
-     },
-     {
-      "lag": 11,
-      "corr": -0.119,
-      "n": 167
-     },
-     {
-      "lag": 12,
-      "corr": -0.118,
-      "n": 166
-     }
-    ],
-    "classificacao_conceitual": "associação exploratória"
-   },
-   {
-    "termo": "capital de giro",
-    "familia": "Estresse empresarial",
-    "melhor_lag": 9,
-    "corr": -0.188,
-    "n": 169,
-    "perfil": [
-     {
-      "lag": 0,
-      "corr": -0.014,
-      "n": 174
-     },
-     {
-      "lag": 1,
-      "corr": -0.08,
-      "n": 174
-     },
-     {
-      "lag": 2,
-      "corr": -0.101,
-      "n": 174
-     },
-     {
-      "lag": 3,
-      "corr": -0.143,
-      "n": 174
-     },
-     {
-      "lag": 4,
-      "corr": -0.135,
-      "n": 174
-     },
-     {
-      "lag": 5,
-      "corr": -0.096,
+      "corr": 0.152,
       "n": 173
      },
      {
-      "lag": 6,
-      "corr": -0.119,
+      "lag": 7,
+      "corr": 0.098,
       "n": 172
      },
      {
-      "lag": 7,
-      "corr": -0.162,
+      "lag": 8,
+      "corr": 0.057,
       "n": 171
      },
      {
-      "lag": 8,
-      "corr": -0.175,
+      "lag": 9,
+      "corr": 0.014,
       "n": 170
      },
      {
-      "lag": 9,
-      "corr": -0.188,
+      "lag": 10,
+      "corr": -0.053,
       "n": 169
      },
      {
-      "lag": 10,
-      "corr": -0.155,
+      "lag": 11,
+      "corr": -0.122,
       "n": 168
      },
      {
-      "lag": 11,
-      "corr": -0.092,
-      "n": 167
-     },
-     {
       "lag": 12,
-      "corr": -0.128,
-      "n": 166
-     }
-    ],
-    "classificacao_conceitual": "associação exploratória"
-   },
-   {
-    "termo": "limpar nome",
-    "familia": "Dificuldade financeira",
-    "melhor_lag": 12,
-    "corr": -0.183,
-    "n": 166,
-    "perfil": [
-     {
-      "lag": 0,
-      "corr": -0.043,
-      "n": 174
-     },
-     {
-      "lag": 1,
-      "corr": -0.084,
-      "n": 174
-     },
-     {
-      "lag": 2,
-      "corr": -0.091,
-      "n": 174
-     },
-     {
-      "lag": 3,
-      "corr": -0.092,
-      "n": 174
-     },
-     {
-      "lag": 4,
-      "corr": -0.095,
-      "n": 174
-     },
-     {
-      "lag": 5,
-      "corr": -0.088,
-      "n": 173
-     },
-     {
-      "lag": 6,
-      "corr": -0.092,
-      "n": 172
-     },
-     {
-      "lag": 7,
-      "corr": -0.126,
-      "n": 171
-     },
-     {
-      "lag": 8,
-      "corr": -0.148,
-      "n": 170
-     },
-     {
-      "lag": 9,
-      "corr": -0.157,
-      "n": 169
-     },
-     {
-      "lag": 10,
-      "corr": -0.173,
-      "n": 168
-     },
-     {
-      "lag": 11,
-      "corr": -0.18,
+      "corr": -0.112,
       "n": 167
-     },
-     {
-      "lag": 12,
-      "corr": -0.183,
-      "n": 166
      }
     ],
     "classificacao_conceitual": "associação exploratória"
@@ -42405,8 +42255,8 @@
     "termo": "crédito pessoal",
     "familia": "Procura por crédito",
     "melhor_lag": 12,
-    "corr": 0.18,
-    "n": 166,
+    "corr": 0.208,
+    "n": 167,
     "perfil": [
      {
       "lag": 0,
@@ -42435,43 +42285,268 @@
      },
      {
       "lag": 5,
-      "corr": 0.127,
-      "n": 173
+      "corr": 0.161,
+      "n": 174
      },
      {
       "lag": 6,
-      "corr": 0.129,
-      "n": 172
+      "corr": 0.168,
+      "n": 173
      },
      {
       "lag": 7,
-      "corr": 0.136,
-      "n": 171
+      "corr": 0.166,
+      "n": 172
      },
      {
       "lag": 8,
-      "corr": 0.147,
-      "n": 170
+      "corr": 0.178,
+      "n": 171
      },
      {
       "lag": 9,
-      "corr": 0.152,
-      "n": 169
+      "corr": 0.186,
+      "n": 170
      },
      {
       "lag": 10,
-      "corr": 0.163,
-      "n": 168
+      "corr": 0.19,
+      "n": 169
      },
      {
       "lag": 11,
-      "corr": 0.174,
-      "n": 167
+      "corr": 0.197,
+      "n": 168
      },
      {
       "lag": 12,
-      "corr": 0.18,
-      "n": 166
+      "corr": 0.208,
+      "n": 167
+     }
+    ],
+    "classificacao_conceitual": "associação exploratória"
+   },
+   {
+    "termo": "empréstimo para empresa",
+    "familia": "Estresse empresarial",
+    "melhor_lag": 5,
+    "corr": 0.198,
+    "n": 174,
+    "perfil": [
+     {
+      "lag": 0,
+      "corr": 0.05,
+      "n": 174
+     },
+     {
+      "lag": 1,
+      "corr": 0.074,
+      "n": 174
+     },
+     {
+      "lag": 2,
+      "corr": 0.1,
+      "n": 174
+     },
+     {
+      "lag": 3,
+      "corr": 0.12,
+      "n": 174
+     },
+     {
+      "lag": 4,
+      "corr": 0.16,
+      "n": 174
+     },
+     {
+      "lag": 5,
+      "corr": 0.198,
+      "n": 174
+     },
+     {
+      "lag": 6,
+      "corr": 0.19,
+      "n": 173
+     },
+     {
+      "lag": 7,
+      "corr": 0.184,
+      "n": 172
+     },
+     {
+      "lag": 8,
+      "corr": 0.187,
+      "n": 171
+     },
+     {
+      "lag": 9,
+      "corr": 0.177,
+      "n": 170
+     },
+     {
+      "lag": 10,
+      "corr": 0.185,
+      "n": 169
+     },
+     {
+      "lag": 11,
+      "corr": 0.19,
+      "n": 168
+     },
+     {
+      "lag": 12,
+      "corr": 0.185,
+      "n": 167
+     }
+    ],
+    "classificacao_conceitual": "associação exploratória"
+   },
+   {
+    "termo": "capital de giro",
+    "familia": "Estresse empresarial",
+    "melhor_lag": 9,
+    "corr": -0.191,
+    "n": 170,
+    "perfil": [
+     {
+      "lag": 0,
+      "corr": -0.014,
+      "n": 174
+     },
+     {
+      "lag": 1,
+      "corr": -0.08,
+      "n": 174
+     },
+     {
+      "lag": 2,
+      "corr": -0.101,
+      "n": 174
+     },
+     {
+      "lag": 3,
+      "corr": -0.143,
+      "n": 174
+     },
+     {
+      "lag": 4,
+      "corr": -0.134,
+      "n": 174
+     },
+     {
+      "lag": 5,
+      "corr": -0.094,
+      "n": 174
+     },
+     {
+      "lag": 6,
+      "corr": -0.109,
+      "n": 173
+     },
+     {
+      "lag": 7,
+      "corr": -0.164,
+      "n": 172
+     },
+     {
+      "lag": 8,
+      "corr": -0.171,
+      "n": 171
+     },
+     {
+      "lag": 9,
+      "corr": -0.191,
+      "n": 170
+     },
+     {
+      "lag": 10,
+      "corr": -0.165,
+      "n": 169
+     },
+     {
+      "lag": 11,
+      "corr": -0.102,
+      "n": 168
+     },
+     {
+      "lag": 12,
+      "corr": -0.12,
+      "n": 167
+     }
+    ],
+    "classificacao_conceitual": "associação exploratória"
+   },
+   {
+    "termo": "limpar nome",
+    "familia": "Dificuldade financeira",
+    "melhor_lag": 11,
+    "corr": -0.184,
+    "n": 168,
+    "perfil": [
+     {
+      "lag": 0,
+      "corr": -0.043,
+      "n": 174
+     },
+     {
+      "lag": 1,
+      "corr": -0.084,
+      "n": 174
+     },
+     {
+      "lag": 2,
+      "corr": -0.091,
+      "n": 174
+     },
+     {
+      "lag": 3,
+      "corr": -0.092,
+      "n": 174
+     },
+     {
+      "lag": 4,
+      "corr": -0.095,
+      "n": 174
+     },
+     {
+      "lag": 5,
+      "corr": -0.085,
+      "n": 174
+     },
+     {
+      "lag": 6,
+      "corr": -0.074,
+      "n": 173
+     },
+     {
+      "lag": 7,
+      "corr": -0.122,
+      "n": 172
+     },
+     {
+      "lag": 8,
+      "corr": -0.14,
+      "n": 171
+     },
+     {
+      "lag": 9,
+      "corr": -0.141,
+      "n": 170
+     },
+     {
+      "lag": 10,
+      "corr": -0.168,
+      "n": 169
+     },
+     {
+      "lag": 11,
+      "corr": -0.184,
+      "n": 168
+     },
+     {
+      "lag": 12,
+      "corr": -0.181,
+      "n": 167
      }
     ],
     "classificacao_conceitual": "associação exploratória"
@@ -42510,118 +42585,43 @@
      },
      {
       "lag": 5,
-      "corr": -0.058,
-      "n": 173
+      "corr": -0.06,
+      "n": 174
      },
      {
       "lag": 6,
-      "corr": -0.021,
-      "n": 172
-     },
-     {
-      "lag": 7,
-      "corr": -0.002,
-      "n": 171
-     },
-     {
-      "lag": 8,
-      "corr": 0.004,
-      "n": 170
-     },
-     {
-      "lag": 9,
-      "corr": 0.029,
-      "n": 169
-     },
-     {
-      "lag": 10,
-      "corr": 0.034,
-      "n": 168
-     },
-     {
-      "lag": 11,
-      "corr": 0.072,
-      "n": 167
-     },
-     {
-      "lag": 12,
-      "corr": 0.131,
-      "n": 166
-     }
-    ],
-    "classificacao_conceitual": "associação exploratória"
-   },
-   {
-    "termo": "empréstimo para empresa",
-    "familia": "Estresse empresarial",
-    "melhor_lag": 11,
-    "corr": 0.161,
-    "n": 167,
-    "perfil": [
-     {
-      "lag": 0,
-      "corr": 0.05,
-      "n": 174
-     },
-     {
-      "lag": 1,
-      "corr": 0.074,
-      "n": 174
-     },
-     {
-      "lag": 2,
-      "corr": 0.099,
-      "n": 174
-     },
-     {
-      "lag": 3,
-      "corr": 0.119,
-      "n": 174
-     },
-     {
-      "lag": 4,
-      "corr": 0.159,
-      "n": 174
-     },
-     {
-      "lag": 5,
-      "corr": 0.16,
+      "corr": -0.02,
       "n": 173
      },
      {
-      "lag": 6,
-      "corr": 0.149,
+      "lag": 7,
+      "corr": 0.001,
       "n": 172
      },
      {
-      "lag": 7,
-      "corr": 0.148,
+      "lag": 8,
+      "corr": 0.009,
       "n": 171
      },
      {
-      "lag": 8,
-      "corr": 0.144,
+      "lag": 9,
+      "corr": 0.033,
       "n": 170
      },
      {
-      "lag": 9,
-      "corr": 0.134,
+      "lag": 10,
+      "corr": 0.052,
       "n": 169
      },
      {
-      "lag": 10,
-      "corr": 0.144,
+      "lag": 11,
+      "corr": 0.057,
       "n": 168
      },
      {
-      "lag": 11,
-      "corr": 0.161,
-      "n": 167
-     },
-     {
       "lag": 12,
-      "corr": 0.149,
-      "n": 166
+      "corr": 0.121,
+      "n": 167
      }
     ],
     "classificacao_conceitual": "associação exploratória"
@@ -42630,8 +42630,8 @@
     "termo": "financiamento imobiliário",
     "familia": "Financiamentos",
     "melhor_lag": 12,
-    "corr": 0.128,
-    "n": 166,
+    "corr": 0.139,
+    "n": 167,
     "perfil": [
      {
       "lag": 0,
@@ -42660,43 +42660,43 @@
      },
      {
       "lag": 5,
-      "corr": -0.022,
-      "n": 173
+      "corr": -0.007,
+      "n": 174
      },
      {
       "lag": 6,
-      "corr": -0.001,
-      "n": 172
+      "corr": 0.019,
+      "n": 173
      },
      {
       "lag": 7,
-      "corr": 0.015,
-      "n": 171
+      "corr": 0.032,
+      "n": 172
      },
      {
       "lag": 8,
-      "corr": 0.026,
-      "n": 170
+      "corr": 0.043,
+      "n": 171
      },
      {
       "lag": 9,
-      "corr": 0.052,
-      "n": 169
+      "corr": 0.069,
+      "n": 170
      },
      {
       "lag": 10,
-      "corr": 0.067,
-      "n": 168
+      "corr": 0.09,
+      "n": 169
      },
      {
       "lag": 11,
-      "corr": 0.091,
-      "n": 167
+      "corr": 0.1,
+      "n": 168
      },
      {
       "lag": 12,
-      "corr": 0.128,
-      "n": 166
+      "corr": 0.139,
+      "n": 167
      }
     ],
     "classificacao_conceitual": "associação exploratória"

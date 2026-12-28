@@ -1,136 +1,128 @@
 {
- "gerado_em": "2026-11-26T20:21:54+00:00",
+ "gerado_em": "2026-12-28T20:20:47+00:00",
  "alertas": [
   {
-   "id": "inad_total_mom",
-   "nivel": "atencao",
-   "titulo": "Inadimplência total subiu mais de 0,3 p.p. em 3 meses",
-   "explicacao": "Inadimplência da carteira de crédito (>90 dias) - Total: delta_3m = 0.39 acima do limiar 0.3 (referência 2026-09-01, fonte BCB/SGS, série 21082).",
-   "serie": "inad_total",
-   "valor": 0.39,
-   "limiar": 0.3,
+   "id": "inad_pf_level",
+   "nivel": "relevante",
+   "titulo": "Inadimplência PF acima de 6%",
+   "explicacao": "Inadimplência (>90 dias) - Pessoas físicas: level = 6.26 acima do limiar 6.0 (referência 2026-11-01, fonte BCB/SGS, série 21084).",
+   "serie": "inad_pf",
+   "valor": 6.26,
+   "limiar": 6.0,
    "fonte": "BCB/SGS",
-   "ref": "2026-09-01",
+   "ref": "2026-11-01",
    "serie_recente": [
     {
-     "p": "2024-10-01",
-     "v": 3.3
-    },
-    {
-     "p": "2024-11-01",
-     "v": 3.27
-    },
-    {
      "p": "2024-12-01",
-     "v": 3.08
+     "v": 3.63
     },
     {
      "p": "2025-01-01",
-     "v": 3.34
+     "v": 3.89
     },
     {
      "p": "2025-02-01",
-     "v": 3.41
-    },
-    {
-     "p": "2025-03-01",
-     "v": 3.44
-    },
-    {
-     "p": "2025-04-01",
-     "v": 3.67
-    },
-    {
-     "p": "2025-05-01",
-     "v": 3.72
-    },
-    {
-     "p": "2025-06-01",
-     "v": 3.75
-    },
-    {
-     "p": "2025-07-01",
      "v": 3.96
     },
     {
+     "p": "2025-03-01",
+     "v": 4.03
+    },
+    {
+     "p": "2025-04-01",
+     "v": 4.25
+    },
+    {
+     "p": "2025-05-01",
+     "v": 4.36
+    },
+    {
+     "p": "2025-06-01",
+     "v": 4.41
+    },
+    {
+     "p": "2025-07-01",
+     "v": 4.66
+    },
+    {
      "p": "2025-08-01",
-     "v": 4.14
+     "v": 4.92
     },
     {
      "p": "2025-09-01",
-     "v": 4.09
+     "v": 4.89
     },
     {
      "p": "2025-10-01",
-     "v": 4.18
+     "v": 4.99
     },
     {
      "p": "2025-11-01",
-     "v": 4.24
+     "v": 5.12
     },
     {
      "p": "2025-12-01",
-     "v": 4.2
+     "v": 5.12
     },
     {
      "p": "2026-01-01",
-     "v": 4.44
+     "v": 5.38
     },
     {
      "p": "2026-02-01",
-     "v": 4.64
+     "v": 5.56
     },
     {
      "p": "2026-03-01",
-     "v": 4.52
+     "v": 5.39
     },
     {
      "p": "2026-04-01",
-     "v": 4.64
+     "v": 5.51
     },
     {
      "p": "2026-05-01",
-     "v": 4.75
+     "v": 5.63
     },
     {
      "p": "2026-06-01",
-     "v": 4.59
+     "v": 5.43
     },
     {
      "p": "2026-07-01",
-     "v": 4.88
+     "v": 5.8
     },
     {
      "p": "2026-08-01",
-     "v": 5.05
+     "v": 6.04
     },
     {
      "p": "2026-09-01",
-     "v": 4.98
+     "v": 5.99
+    },
+    {
+     "p": "2026-10-01",
+     "v": 6.14
+    },
+    {
+     "p": "2026-11-01",
+     "v": 6.26
     }
    ],
-   "disparos_anteriores": 28,
+   "disparos_anteriores": 45,
    "recorrente": true
   },
   {
    "id": "comprometimento_high",
    "nivel": "atencao",
    "titulo": "Comprometimento de renda acima de 28%",
-   "explicacao": "Comprometimento de renda das famílias com o serviço da dívida do SFN: level = 28.99 acima do limiar 28.0 (referência 2026-08-01, fonte BCB/SGS, série 29034).",
+   "explicacao": "Comprometimento de renda das famílias com o serviço da dívida do SFN: level = 28.92 acima do limiar 28.0 (referência 2026-10-01, fonte BCB/SGS, série 29034).",
    "serie": "comprometimento",
-   "valor": 28.99,
+   "valor": 28.92,
    "limiar": 28.0,
    "fonte": "BCB/SGS",
-   "ref": "2026-08-01",
+   "ref": "2026-10-01",
    "serie_recente": [
-    {
-     "p": "2024-09-01",
-     "v": 26.49
-    },
-    {
-     "p": "2024-10-01",
-     "v": 26.39
-    },
     {
      "p": "2024-11-01",
      "v": 26.39
@@ -213,589 +205,597 @@
     },
     {
      "p": "2026-07-01",
-     "v": 28.83
+     "v": 28.82
     },
     {
      "p": "2026-08-01",
+     "v": 28.93
+    },
+    {
+     "p": "2026-09-01",
      "v": 28.99
+    },
+    {
+     "p": "2026-10-01",
+     "v": 28.92
     }
    ],
-   "disparos_anteriores": 80,
+   "disparos_anteriores": 111,
    "recorrente": true
   },
   {
    "id": "stale_data",
    "nivel": "informativo",
-   "titulo": "7 séries mensais além do limiar de atualidade (100 dias desde a referência)",
-   "explicacao": "Defasagem conta a partir da data de referência (inclui o atraso normal de publicação da fonte). Mais defasadas: Convolações de RJ em falência (mov. 202) — agregado TJSP,TJRJ,TJMG,TJRS,TJPR,TJSC,TJBA,TJGO (209 dias); Extinções de processos de RJ (mov. 456) — agregado TJSP,TJRJ,TJMG,TJRS,TJPR,TJSC,TJBA,TJGO (209 dias); Comprometimento de renda das famílias com o serviço da dívida do SFN (117 dias). Ausência de dado novo NÃO foi interpretada como zero.",
+   "titulo": "36 séries mensais além do limiar de atualidade (100 dias desde a referência)",
+   "explicacao": "Defasagem conta a partir da data de referência (inclui o atraso normal de publicação da fonte). Mais defasadas: Convolações de RJ em falência (mov. 202) — agregado TJSP,TJRJ,TJMG,TJRS,TJPR,TJSC,TJBA,TJGO (241 dias); Extinções de processos de RJ (mov. 456) — agregado TJSP,TJRJ,TJMG,TJRS,TJPR,TJSC,TJBA,TJGO (241 dias); Falências ajuizadas — TJMG (novos processos/mês) (149 dias). Ausência de dado novo NÃO foi interpretada como zero.",
    "serie": "*",
-   "valor": 7,
+   "valor": 36,
    "limiar": 100,
    "fonte": "múltiplas",
-   "disparos_anteriores": 30,
+   "disparos_anteriores": 61,
    "recorrente": true
   }
  ],
  "historico": [
   {
-   "run_at": "2026-11-26T20:21:54+00:00",
-   "alert_id": "inad_total_mom",
-   "nivel": "atencao",
-   "titulo": "Inadimplência total subiu mais de 0,3 p.p. em 3 meses",
-   "valor": 0.39
+   "run_at": "2026-12-28T20:20:47+00:00",
+   "alert_id": "inad_pf_level",
+   "nivel": "relevante",
+   "titulo": "Inadimplência PF acima de 6%",
+   "valor": 6.26
   },
   {
-   "run_at": "2026-11-26T20:21:54+00:00",
+   "run_at": "2026-12-28T20:20:47+00:00",
    "alert_id": "comprometimento_high",
    "nivel": "atencao",
    "titulo": "Comprometimento de renda acima de 28%",
-   "valor": 28.99
+   "valor": 28.92
   },
   {
-   "run_at": "2026-11-26T20:21:54+00:00",
+   "run_at": "2026-12-28T20:20:47+00:00",
    "alert_id": "stale_data",
    "nivel": "informativo",
-   "titulo": "7 séries mensais além do limiar de atualidade (100 dias desde a referência)",
-   "valor": 7.0
+   "titulo": "36 séries mensais além do limiar de atualidade (100 dias desde a referência)",
+   "valor": 36.0
   },
   {
-   "run_at": "2026-11-25T20:22:22+00:00",
-   "alert_id": "inad_total_mom",
-   "nivel": "atencao",
-   "titulo": "Inadimplência total subiu mais de 0,3 p.p. em 3 meses",
-   "valor": 0.39
+   "run_at": "2026-12-27T17:03:02+00:00",
+   "alert_id": "inad_pf_level",
+   "nivel": "relevante",
+   "titulo": "Inadimplência PF acima de 6%",
+   "valor": 6.13
   },
   {
-   "run_at": "2026-11-25T20:22:22+00:00",
+   "run_at": "2026-12-27T17:03:02+00:00",
    "alert_id": "comprometimento_high",
    "nivel": "atencao",
    "titulo": "Comprometimento de renda acima de 28%",
-   "valor": 28.99
+   "valor": 29.02
   },
   {
-   "run_at": "2026-11-25T20:22:22+00:00",
+   "run_at": "2026-12-27T17:03:02+00:00",
    "alert_id": "stale_data",
    "nivel": "informativo",
-   "titulo": "7 séries mensais além do limiar de atualidade (100 dias desde a referência)",
-   "valor": 7.0
+   "titulo": "38 séries mensais além do limiar de atualidade (100 dias desde a referência)",
+   "valor": 38.0
   },
   {
-   "run_at": "2026-11-24T21:44:55+00:00",
-   "alert_id": "inad_total_mom",
-   "nivel": "atencao",
-   "titulo": "Inadimplência total subiu mais de 0,3 p.p. em 3 meses",
-   "valor": 0.39
+   "run_at": "2026-12-26T16:14:12+00:00",
+   "alert_id": "inad_pf_level",
+   "nivel": "relevante",
+   "titulo": "Inadimplência PF acima de 6%",
+   "valor": 6.13
   },
   {
-   "run_at": "2026-11-24T21:44:55+00:00",
+   "run_at": "2026-12-26T16:14:12+00:00",
    "alert_id": "comprometimento_high",
    "nivel": "atencao",
    "titulo": "Comprometimento de renda acima de 28%",
-   "valor": 28.99
+   "valor": 29.02
   },
   {
-   "run_at": "2026-11-24T21:44:55+00:00",
+   "run_at": "2026-12-26T16:14:12+00:00",
    "alert_id": "stale_data",
    "nivel": "informativo",
-   "titulo": "7 séries mensais além do limiar de atualidade (100 dias desde a referência)",
-   "valor": 7.0
+   "titulo": "38 séries mensais além do limiar de atualidade (100 dias desde a referência)",
+   "valor": 38.0
   },
   {
-   "run_at": "2026-11-23T22:35:28+00:00",
-   "alert_id": "inad_total_mom",
-   "nivel": "atencao",
-   "titulo": "Inadimplência total subiu mais de 0,3 p.p. em 3 meses",
-   "valor": 0.39
+   "run_at": "2026-12-25T16:53:33+00:00",
+   "alert_id": "inad_pf_level",
+   "nivel": "relevante",
+   "titulo": "Inadimplência PF acima de 6%",
+   "valor": 6.13
   },
   {
-   "run_at": "2026-11-23T22:35:28+00:00",
+   "run_at": "2026-12-25T16:53:33+00:00",
    "alert_id": "comprometimento_high",
    "nivel": "atencao",
    "titulo": "Comprometimento de renda acima de 28%",
-   "valor": 28.99
+   "valor": 29.02
   },
   {
-   "run_at": "2026-11-23T22:35:28+00:00",
+   "run_at": "2026-12-25T16:53:33+00:00",
    "alert_id": "stale_data",
    "nivel": "informativo",
-   "titulo": "7 séries mensais além do limiar de atualidade (100 dias desde a referência)",
-   "valor": 7.0
+   "titulo": "38 séries mensais além do limiar de atualidade (100 dias desde a referência)",
+   "valor": 38.0
   },
   {
-   "run_at": "2026-11-22T18:56:23+00:00",
-   "alert_id": "inad_total_mom",
-   "nivel": "atencao",
-   "titulo": "Inadimplência total subiu mais de 0,3 p.p. em 3 meses",
-   "valor": 0.39
+   "run_at": "2026-12-24T16:42:27+00:00",
+   "alert_id": "inad_pf_level",
+   "nivel": "relevante",
+   "titulo": "Inadimplência PF acima de 6%",
+   "valor": 6.13
   },
   {
-   "run_at": "2026-11-22T18:56:23+00:00",
+   "run_at": "2026-12-24T16:42:27+00:00",
    "alert_id": "comprometimento_high",
    "nivel": "atencao",
    "titulo": "Comprometimento de renda acima de 28%",
-   "valor": 28.99
+   "valor": 29.02
   },
   {
-   "run_at": "2026-11-22T18:56:23+00:00",
+   "run_at": "2026-12-24T16:42:27+00:00",
    "alert_id": "stale_data",
    "nivel": "informativo",
-   "titulo": "7 séries mensais além do limiar de atualidade (100 dias desde a referência)",
-   "valor": 7.0
+   "titulo": "38 séries mensais além do limiar de atualidade (100 dias desde a referência)",
+   "valor": 38.0
   },
   {
-   "run_at": "2026-11-21T18:31:08+00:00",
-   "alert_id": "inad_total_mom",
-   "nivel": "atencao",
-   "titulo": "Inadimplência total subiu mais de 0,3 p.p. em 3 meses",
-   "valor": 0.39
+   "run_at": "2026-12-23T17:23:06+00:00",
+   "alert_id": "inad_pf_level",
+   "nivel": "relevante",
+   "titulo": "Inadimplência PF acima de 6%",
+   "valor": 6.13
   },
   {
-   "run_at": "2026-11-21T18:31:08+00:00",
+   "run_at": "2026-12-23T17:23:06+00:00",
    "alert_id": "comprometimento_high",
    "nivel": "atencao",
    "titulo": "Comprometimento de renda acima de 28%",
-   "valor": 28.99
+   "valor": 29.02
   },
   {
-   "run_at": "2026-11-21T18:31:08+00:00",
+   "run_at": "2026-12-23T17:23:06+00:00",
    "alert_id": "stale_data",
    "nivel": "informativo",
-   "titulo": "7 séries mensais além do limiar de atualidade (100 dias desde a referência)",
-   "valor": 7.0
+   "titulo": "38 séries mensais além do limiar de atualidade (100 dias desde a referência)",
+   "valor": 38.0
   },
   {
-   "run_at": "2026-11-20T19:15:46+00:00",
-   "alert_id": "inad_total_mom",
-   "nivel": "atencao",
-   "titulo": "Inadimplência total subiu mais de 0,3 p.p. em 3 meses",
-   "valor": 0.39
+   "run_at": "2026-12-22T17:03:27+00:00",
+   "alert_id": "inad_pf_level",
+   "nivel": "relevante",
+   "titulo": "Inadimplência PF acima de 6%",
+   "valor": 6.13
   },
   {
-   "run_at": "2026-11-20T19:15:46+00:00",
+   "run_at": "2026-12-22T17:03:27+00:00",
    "alert_id": "comprometimento_high",
    "nivel": "atencao",
    "titulo": "Comprometimento de renda acima de 28%",
-   "valor": 28.99
+   "valor": 29.02
   },
   {
-   "run_at": "2026-11-20T19:15:46+00:00",
+   "run_at": "2026-12-22T17:03:27+00:00",
    "alert_id": "stale_data",
    "nivel": "informativo",
-   "titulo": "7 séries mensais além do limiar de atualidade (100 dias desde a referência)",
-   "valor": 7.0
+   "titulo": "38 séries mensais além do limiar de atualidade (100 dias desde a referência)",
+   "valor": 38.0
   },
   {
-   "run_at": "2026-11-19T19:52:05+00:00",
-   "alert_id": "inad_total_mom",
-   "nivel": "atencao",
-   "titulo": "Inadimplência total subiu mais de 0,3 p.p. em 3 meses",
-   "valor": 0.39
+   "run_at": "2026-12-21T20:10:19+00:00",
+   "alert_id": "inad_pf_level",
+   "nivel": "relevante",
+   "titulo": "Inadimplência PF acima de 6%",
+   "valor": 6.13
   },
   {
-   "run_at": "2026-11-19T19:52:05+00:00",
+   "run_at": "2026-12-21T20:10:19+00:00",
    "alert_id": "comprometimento_high",
    "nivel": "atencao",
    "titulo": "Comprometimento de renda acima de 28%",
-   "valor": 28.99
+   "valor": 29.02
   },
   {
-   "run_at": "2026-11-19T19:52:05+00:00",
+   "run_at": "2026-12-21T20:10:19+00:00",
    "alert_id": "stale_data",
    "nivel": "informativo",
-   "titulo": "7 séries mensais além do limiar de atualidade (100 dias desde a referência)",
-   "valor": 7.0
+   "titulo": "38 séries mensais além do limiar de atualidade (100 dias desde a referência)",
+   "valor": 38.0
   },
   {
-   "run_at": "2026-11-18T19:46:50+00:00",
-   "alert_id": "inad_total_mom",
-   "nivel": "atencao",
-   "titulo": "Inadimplência total subiu mais de 0,3 p.p. em 3 meses",
-   "valor": 0.39
+   "run_at": "2026-12-20T15:39:06+00:00",
+   "alert_id": "inad_pf_level",
+   "nivel": "relevante",
+   "titulo": "Inadimplência PF acima de 6%",
+   "valor": 6.13
   },
   {
-   "run_at": "2026-11-18T19:46:50+00:00",
+   "run_at": "2026-12-20T15:39:06+00:00",
    "alert_id": "comprometimento_high",
    "nivel": "atencao",
    "titulo": "Comprometimento de renda acima de 28%",
-   "valor": 28.99
+   "valor": 29.02
   },
   {
-   "run_at": "2026-11-18T19:46:50+00:00",
+   "run_at": "2026-12-20T15:39:06+00:00",
    "alert_id": "stale_data",
    "nivel": "informativo",
-   "titulo": "7 séries mensais além do limiar de atualidade (100 dias desde a referência)",
-   "valor": 7.0
+   "titulo": "38 séries mensais além do limiar de atualidade (100 dias desde a referência)",
+   "valor": 38.0
   },
   {
-   "run_at": "2026-11-17T19:41:54+00:00",
-   "alert_id": "inad_total_mom",
-   "nivel": "atencao",
-   "titulo": "Inadimplência total subiu mais de 0,3 p.p. em 3 meses",
-   "valor": 0.39
+   "run_at": "2026-12-19T15:54:31+00:00",
+   "alert_id": "inad_pf_level",
+   "nivel": "relevante",
+   "titulo": "Inadimplência PF acima de 6%",
+   "valor": 6.13
   },
   {
-   "run_at": "2026-11-17T19:41:54+00:00",
+   "run_at": "2026-12-19T15:54:31+00:00",
    "alert_id": "comprometimento_high",
    "nivel": "atencao",
    "titulo": "Comprometimento de renda acima de 28%",
-   "valor": 28.99
+   "valor": 29.02
   },
   {
-   "run_at": "2026-11-17T19:41:54+00:00",
+   "run_at": "2026-12-19T15:54:31+00:00",
    "alert_id": "stale_data",
    "nivel": "informativo",
-   "titulo": "7 séries mensais além do limiar de atualidade (100 dias desde a referência)",
-   "valor": 7.0
+   "titulo": "38 séries mensais além do limiar de atualidade (100 dias desde a referência)",
+   "valor": 38.0
   },
   {
-   "run_at": "2026-11-16T20:59:13+00:00",
-   "alert_id": "inad_total_mom",
-   "nivel": "atencao",
-   "titulo": "Inadimplência total subiu mais de 0,3 p.p. em 3 meses",
-   "valor": 0.39
+   "run_at": "2026-12-18T16:31:58+00:00",
+   "alert_id": "inad_pf_level",
+   "nivel": "relevante",
+   "titulo": "Inadimplência PF acima de 6%",
+   "valor": 6.13
   },
   {
-   "run_at": "2026-11-16T20:59:13+00:00",
+   "run_at": "2026-12-18T16:31:58+00:00",
    "alert_id": "comprometimento_high",
    "nivel": "atencao",
    "titulo": "Comprometimento de renda acima de 28%",
-   "valor": 28.99
+   "valor": 29.02
   },
   {
-   "run_at": "2026-11-16T20:59:13+00:00",
+   "run_at": "2026-12-18T16:31:58+00:00",
    "alert_id": "stale_data",
    "nivel": "informativo",
-   "titulo": "7 séries mensais além do limiar de atualidade (100 dias desde a referência)",
-   "valor": 7.0
+   "titulo": "38 séries mensais além do limiar de atualidade (100 dias desde a referência)",
+   "valor": 38.0
   },
   {
-   "run_at": "2026-11-15T18:04:27+00:00",
-   "alert_id": "inad_total_mom",
-   "nivel": "atencao",
-   "titulo": "Inadimplência total subiu mais de 0,3 p.p. em 3 meses",
-   "valor": 0.39
+   "run_at": "2026-12-17T16:06:23+00:00",
+   "alert_id": "inad_pf_level",
+   "nivel": "relevante",
+   "titulo": "Inadimplência PF acima de 6%",
+   "valor": 6.13
   },
   {
-   "run_at": "2026-11-15T18:04:27+00:00",
+   "run_at": "2026-12-17T16:06:23+00:00",
    "alert_id": "comprometimento_high",
    "nivel": "atencao",
    "titulo": "Comprometimento de renda acima de 28%",
-   "valor": 28.99
+   "valor": 29.02
   },
   {
-   "run_at": "2026-11-15T18:04:27+00:00",
+   "run_at": "2026-12-17T16:06:23+00:00",
    "alert_id": "stale_data",
    "nivel": "informativo",
-   "titulo": "8 séries mensais além do limiar de atualidade (100 dias desde a referência)",
-   "valor": 8.0
+   "titulo": "39 séries mensais além do limiar de atualidade (100 dias desde a referência)",
+   "valor": 39.0
   },
   {
-   "run_at": "2026-11-14T17:03:24+00:00",
-   "alert_id": "inad_total_mom",
-   "nivel": "atencao",
-   "titulo": "Inadimplência total subiu mais de 0,3 p.p. em 3 meses",
-   "valor": 0.39
+   "run_at": "2026-12-16T20:19:31+00:00",
+   "alert_id": "inad_pf_level",
+   "nivel": "relevante",
+   "titulo": "Inadimplência PF acima de 6%",
+   "valor": 6.13
   },
   {
-   "run_at": "2026-11-14T17:03:24+00:00",
+   "run_at": "2026-12-16T20:19:31+00:00",
    "alert_id": "comprometimento_high",
    "nivel": "atencao",
    "titulo": "Comprometimento de renda acima de 28%",
-   "valor": 28.99
+   "valor": 29.02
   },
   {
-   "run_at": "2026-11-14T17:03:24+00:00",
+   "run_at": "2026-12-16T20:19:31+00:00",
    "alert_id": "stale_data",
    "nivel": "informativo",
-   "titulo": "8 séries mensais além do limiar de atualidade (100 dias desde a referência)",
-   "valor": 8.0
+   "titulo": "39 séries mensais além do limiar de atualidade (100 dias desde a referência)",
+   "valor": 39.0
   },
   {
-   "run_at": "2026-11-13T18:27:55+00:00",
-   "alert_id": "inad_total_mom",
-   "nivel": "atencao",
-   "titulo": "Inadimplência total subiu mais de 0,3 p.p. em 3 meses",
-   "valor": 0.39
+   "run_at": "2026-12-16T04:21:13+00:00",
+   "alert_id": "inad_pf_level",
+   "nivel": "relevante",
+   "titulo": "Inadimplência PF acima de 6%",
+   "valor": 6.13
   },
   {
-   "run_at": "2026-11-13T18:27:55+00:00",
+   "run_at": "2026-12-16T04:21:13+00:00",
    "alert_id": "comprometimento_high",
    "nivel": "atencao",
    "titulo": "Comprometimento de renda acima de 28%",
-   "valor": 28.99
+   "valor": 29.02
   },
   {
-   "run_at": "2026-11-13T18:27:55+00:00",
+   "run_at": "2026-12-16T04:21:13+00:00",
    "alert_id": "stale_data",
    "nivel": "informativo",
-   "titulo": "8 séries mensais além do limiar de atualidade (100 dias desde a referência)",
-   "valor": 8.0
+   "titulo": "39 séries mensais além do limiar de atualidade (100 dias desde a referência)",
+   "valor": 39.0
   },
   {
-   "run_at": "2026-11-12T19:10:59+00:00",
-   "alert_id": "inad_total_mom",
-   "nivel": "atencao",
-   "titulo": "Inadimplência total subiu mais de 0,3 p.p. em 3 meses",
-   "valor": 0.39
+   "run_at": "2026-12-15T06:56:44+00:00",
+   "alert_id": "inad_pf_level",
+   "nivel": "relevante",
+   "titulo": "Inadimplência PF acima de 6%",
+   "valor": 6.13
   },
   {
-   "run_at": "2026-11-12T19:10:59+00:00",
+   "run_at": "2026-12-15T06:56:44+00:00",
    "alert_id": "comprometimento_high",
    "nivel": "atencao",
    "titulo": "Comprometimento de renda acima de 28%",
-   "valor": 28.99
+   "valor": 29.02
   },
   {
-   "run_at": "2026-11-12T19:10:59+00:00",
+   "run_at": "2026-12-15T06:56:44+00:00",
    "alert_id": "stale_data",
    "nivel": "informativo",
-   "titulo": "22 séries mensais além do limiar de atualidade (100 dias desde a referência)",
-   "valor": 22.0
+   "titulo": "39 séries mensais além do limiar de atualidade (100 dias desde a referência)",
+   "valor": 39.0
   },
   {
-   "run_at": "2026-11-11T18:33:54+00:00",
-   "alert_id": "inad_total_mom",
-   "nivel": "atencao",
-   "titulo": "Inadimplência total subiu mais de 0,3 p.p. em 3 meses",
-   "valor": 0.39
+   "run_at": "2026-12-14T01:20:01+00:00",
+   "alert_id": "inad_pf_level",
+   "nivel": "relevante",
+   "titulo": "Inadimplência PF acima de 6%",
+   "valor": 6.13
   },
   {
-   "run_at": "2026-11-11T18:33:54+00:00",
+   "run_at": "2026-12-14T01:20:01+00:00",
    "alert_id": "comprometimento_high",
    "nivel": "atencao",
    "titulo": "Comprometimento de renda acima de 28%",
-   "valor": 28.99
+   "valor": 29.02
   },
   {
-   "run_at": "2026-11-11T18:33:54+00:00",
+   "run_at": "2026-12-14T01:20:01+00:00",
    "alert_id": "stale_data",
    "nivel": "informativo",
-   "titulo": "23 séries mensais além do limiar de atualidade (100 dias desde a referência)",
-   "valor": 23.0
+   "titulo": "39 séries mensais além do limiar de atualidade (100 dias desde a referência)",
+   "valor": 39.0
   },
   {
-   "run_at": "2026-11-10T18:14:23+00:00",
-   "alert_id": "inad_total_mom",
-   "nivel": "atencao",
-   "titulo": "Inadimplência total subiu mais de 0,3 p.p. em 3 meses",
-   "valor": 0.39
+   "run_at": "2026-12-13T01:34:07+00:00",
+   "alert_id": "inad_pf_level",
+   "nivel": "relevante",
+   "titulo": "Inadimplência PF acima de 6%",
+   "valor": 6.13
   },
   {
-   "run_at": "2026-11-10T18:14:23+00:00",
+   "run_at": "2026-12-13T01:34:07+00:00",
    "alert_id": "comprometimento_high",
    "nivel": "atencao",
    "titulo": "Comprometimento de renda acima de 28%",
-   "valor": 28.99
+   "valor": 29.02
   },
   {
-   "run_at": "2026-11-10T18:14:23+00:00",
+   "run_at": "2026-12-13T01:34:07+00:00",
    "alert_id": "stale_data",
    "nivel": "informativo",
-   "titulo": "52 séries mensais além do limiar de atualidade (100 dias desde a referência)",
-   "valor": 52.0
+   "titulo": "39 séries mensais além do limiar de atualidade (100 dias desde a referência)",
+   "valor": 39.0
   },
   {
-   "run_at": "2026-11-09T21:38:06+00:00",
-   "alert_id": "inad_total_mom",
-   "nivel": "atencao",
-   "titulo": "Inadimplência total subiu mais de 0,3 p.p. em 3 meses",
-   "valor": 0.39
+   "run_at": "2026-12-12T02:56:32+00:00",
+   "alert_id": "inad_pf_level",
+   "nivel": "relevante",
+   "titulo": "Inadimplência PF acima de 6%",
+   "valor": 6.13
   },
   {
-   "run_at": "2026-11-09T21:38:06+00:00",
+   "run_at": "2026-12-12T02:56:32+00:00",
    "alert_id": "comprometimento_high",
    "nivel": "atencao",
    "titulo": "Comprometimento de renda acima de 28%",
-   "valor": 28.99
+   "valor": 29.02
   },
   {
-   "run_at": "2026-11-09T21:38:06+00:00",
-   "alert_id": "stale_data:convolacao_falencia_agregado",
+   "run_at": "2026-12-12T02:56:32+00:00",
+   "alert_id": "stale_data",
    "nivel": "informativo",
-   "titulo": "Série 'Convolações de RJ em falência (mov. 202) — agregado TJSP,TJRJ,TJMG,TJRS,TJPR,TJSC,TJBA,TJGO' sem atualização há 192 dias",
-   "valor": 192.0
+   "titulo": "39 séries mensais além do limiar de atualidade (100 dias desde a referência)",
+   "valor": 39.0
   },
   {
-   "run_at": "2026-11-09T21:38:06+00:00",
-   "alert_id": "stale_data:extincao_rj_agregado",
-   "nivel": "informativo",
-   "titulo": "Série 'Extinções de processos de RJ (mov. 456) — agregado TJSP,TJRJ,TJMG,TJRS,TJPR,TJSC,TJBA,TJGO' sem atualização há 192 dias",
-   "valor": 192.0
+   "run_at": "2026-12-11T02:51:07+00:00",
+   "alert_id": "inad_pf_level",
+   "nivel": "relevante",
+   "titulo": "Inadimplência PF acima de 6%",
+   "valor": 6.13
   },
   {
-   "run_at": "2026-11-08T17:28:24+00:00",
-   "alert_id": "inad_total_mom",
-   "nivel": "atencao",
-   "titulo": "Inadimplência total subiu mais de 0,3 p.p. em 3 meses",
-   "valor": 0.39
-  },
-  {
-   "run_at": "2026-11-08T17:28:24+00:00",
+   "run_at": "2026-12-11T02:51:07+00:00",
    "alert_id": "comprometimento_high",
    "nivel": "atencao",
    "titulo": "Comprometimento de renda acima de 28%",
-   "valor": 28.99
+   "valor": 29.02
   },
   {
-   "run_at": "2026-11-08T17:28:24+00:00",
-   "alert_id": "stale_data:convolacao_falencia_agregado",
+   "run_at": "2026-12-11T02:51:07+00:00",
+   "alert_id": "stale_data",
    "nivel": "informativo",
-   "titulo": "Série 'Convolações de RJ em falência (mov. 202) — agregado TJSP,TJRJ,TJMG,TJRS,TJPR,TJSC,TJBA,TJGO' sem atualização há 191 dias",
-   "valor": 191.0
+   "titulo": "40 séries mensais além do limiar de atualidade (100 dias desde a referência)",
+   "valor": 40.0
   },
   {
-   "run_at": "2026-11-08T17:28:24+00:00",
-   "alert_id": "stale_data:extincao_rj_agregado",
-   "nivel": "informativo",
-   "titulo": "Série 'Extinções de processos de RJ (mov. 456) — agregado TJSP,TJRJ,TJMG,TJRS,TJPR,TJSC,TJBA,TJGO' sem atualização há 191 dias",
-   "valor": 191.0
+   "run_at": "2026-12-10T00:24:55+00:00",
+   "alert_id": "inad_pf_level",
+   "nivel": "relevante",
+   "titulo": "Inadimplência PF acima de 6%",
+   "valor": 6.13
   },
   {
-   "run_at": "2026-11-07T17:16:06+00:00",
-   "alert_id": "inad_total_mom",
-   "nivel": "atencao",
-   "titulo": "Inadimplência total subiu mais de 0,3 p.p. em 3 meses",
-   "valor": 0.39
-  },
-  {
-   "run_at": "2026-11-07T17:16:06+00:00",
+   "run_at": "2026-12-10T00:24:55+00:00",
    "alert_id": "comprometimento_high",
    "nivel": "atencao",
    "titulo": "Comprometimento de renda acima de 28%",
-   "valor": 28.99
+   "valor": 29.02
   },
   {
-   "run_at": "2026-11-07T17:16:06+00:00",
-   "alert_id": "stale_data:convolacao_falencia_agregado",
+   "run_at": "2026-12-10T00:24:55+00:00",
+   "alert_id": "stale_data",
    "nivel": "informativo",
-   "titulo": "Série 'Convolações de RJ em falência (mov. 202) — agregado TJSP,TJRJ,TJMG,TJRS,TJPR,TJSC,TJBA,TJGO' sem atualização há 190 dias",
-   "valor": 190.0
+   "titulo": "5 séries mensais além do limiar de atualidade (100 dias desde a referência)",
+   "valor": 5.0
   },
   {
-   "run_at": "2026-11-07T17:16:06+00:00",
-   "alert_id": "stale_data:extincao_rj_agregado",
-   "nivel": "informativo",
-   "titulo": "Série 'Extinções de processos de RJ (mov. 456) — agregado TJSP,TJRJ,TJMG,TJRS,TJPR,TJSC,TJBA,TJGO' sem atualização há 190 dias",
-   "valor": 190.0
+   "run_at": "2026-12-08T22:36:30+00:00",
+   "alert_id": "inad_pf_level",
+   "nivel": "relevante",
+   "titulo": "Inadimplência PF acima de 6%",
+   "valor": 6.13
   },
   {
-   "run_at": "2026-11-06T18:17:59+00:00",
-   "alert_id": "inad_total_mom",
-   "nivel": "atencao",
-   "titulo": "Inadimplência total subiu mais de 0,3 p.p. em 3 meses",
-   "valor": 0.39
-  },
-  {
-   "run_at": "2026-11-06T18:17:59+00:00",
+   "run_at": "2026-12-08T22:36:30+00:00",
    "alert_id": "comprometimento_high",
    "nivel": "atencao",
    "titulo": "Comprometimento de renda acima de 28%",
-   "valor": 28.99
+   "valor": 29.02
   },
   {
-   "run_at": "2026-11-06T18:17:59+00:00",
-   "alert_id": "stale_data:convolacao_falencia_agregado",
+   "run_at": "2026-12-08T22:36:30+00:00",
+   "alert_id": "stale_data",
    "nivel": "informativo",
-   "titulo": "Série 'Convolações de RJ em falência (mov. 202) — agregado TJSP,TJRJ,TJMG,TJRS,TJPR,TJSC,TJBA,TJGO' sem atualização há 189 dias",
-   "valor": 189.0
+   "titulo": "5 séries mensais além do limiar de atualidade (100 dias desde a referência)",
+   "valor": 5.0
   },
   {
-   "run_at": "2026-11-06T18:17:59+00:00",
-   "alert_id": "stale_data:extincao_rj_agregado",
-   "nivel": "informativo",
-   "titulo": "Série 'Extinções de processos de RJ (mov. 456) — agregado TJSP,TJRJ,TJMG,TJRS,TJPR,TJSC,TJBA,TJGO' sem atualização há 189 dias",
-   "valor": 189.0
+   "run_at": "2026-12-08T00:06:28+00:00",
+   "alert_id": "inad_pf_level",
+   "nivel": "relevante",
+   "titulo": "Inadimplência PF acima de 6%",
+   "valor": 6.13
   },
   {
-   "run_at": "2026-11-05T19:13:25+00:00",
-   "alert_id": "inad_total_mom",
-   "nivel": "atencao",
-   "titulo": "Inadimplência total subiu mais de 0,3 p.p. em 3 meses",
-   "valor": 0.39
-  },
-  {
-   "run_at": "2026-11-05T19:13:25+00:00",
+   "run_at": "2026-12-08T00:06:28+00:00",
    "alert_id": "comprometimento_high",
    "nivel": "atencao",
    "titulo": "Comprometimento de renda acima de 28%",
-   "valor": 28.99
+   "valor": 29.02
   },
   {
-   "run_at": "2026-11-05T19:13:25+00:00",
-   "alert_id": "stale_data:convolacao_falencia_agregado",
+   "run_at": "2026-12-08T00:06:28+00:00",
+   "alert_id": "stale_data",
    "nivel": "informativo",
-   "titulo": "Série 'Convolações de RJ em falência (mov. 202) — agregado TJSP,TJRJ,TJMG,TJRS,TJPR,TJSC,TJBA,TJGO' sem atualização há 188 dias",
-   "valor": 188.0
+   "titulo": "5 séries mensais além do limiar de atualidade (100 dias desde a referência)",
+   "valor": 5.0
   },
   {
-   "run_at": "2026-11-05T19:13:25+00:00",
-   "alert_id": "stale_data:extincao_rj_agregado",
-   "nivel": "informativo",
-   "titulo": "Série 'Extinções de processos de RJ (mov. 456) — agregado TJSP,TJRJ,TJMG,TJRS,TJPR,TJSC,TJBA,TJGO' sem atualização há 188 dias",
-   "valor": 188.0
+   "run_at": "2026-12-06T19:25:22+00:00",
+   "alert_id": "inad_pf_level",
+   "nivel": "relevante",
+   "titulo": "Inadimplência PF acima de 6%",
+   "valor": 6.13
   },
   {
-   "run_at": "2026-11-04T18:31:22+00:00",
-   "alert_id": "inad_total_mom",
-   "nivel": "atencao",
-   "titulo": "Inadimplência total subiu mais de 0,3 p.p. em 3 meses",
-   "valor": 0.39
-  },
-  {
-   "run_at": "2026-11-04T18:31:22+00:00",
+   "run_at": "2026-12-06T19:25:22+00:00",
    "alert_id": "comprometimento_high",
    "nivel": "atencao",
    "titulo": "Comprometimento de renda acima de 28%",
-   "valor": 28.99
+   "valor": 29.02
   },
   {
-   "run_at": "2026-11-04T18:31:22+00:00",
-   "alert_id": "stale_data:convolacao_falencia_agregado",
+   "run_at": "2026-12-06T19:25:22+00:00",
+   "alert_id": "stale_data",
    "nivel": "informativo",
-   "titulo": "Série 'Convolações de RJ em falência (mov. 202) — agregado TJSP,TJRJ,TJMG,TJRS,TJPR,TJSC,TJBA,TJGO' sem atualização há 187 dias",
-   "valor": 187.0
+   "titulo": "5 séries mensais além do limiar de atualidade (100 dias desde a referência)",
+   "valor": 5.0
   },
   {
-   "run_at": "2026-11-04T18:31:22+00:00",
-   "alert_id": "stale_data:extincao_rj_agregado",
-   "nivel": "informativo",
-   "titulo": "Série 'Extinções de processos de RJ (mov. 456) — agregado TJSP,TJRJ,TJMG,TJRS,TJPR,TJSC,TJBA,TJGO' sem atualização há 187 dias",
-   "valor": 187.0
+   "run_at": "2026-12-05T19:17:51+00:00",
+   "alert_id": "inad_pf_level",
+   "nivel": "relevante",
+   "titulo": "Inadimplência PF acima de 6%",
+   "valor": 6.13
   },
   {
-   "run_at": "2026-11-03T18:44:30+00:00",
-   "alert_id": "inad_total_mom",
-   "nivel": "atencao",
-   "titulo": "Inadimplência total subiu mais de 0,3 p.p. em 3 meses",
-   "valor": 0.39
-  },
-  {
-   "run_at": "2026-11-03T18:44:30+00:00",
+   "run_at": "2026-12-05T19:17:51+00:00",
    "alert_id": "comprometimento_high",
    "nivel": "atencao",
    "titulo": "Comprometimento de renda acima de 28%",
-   "valor": 28.99
+   "valor": 29.02
   },
   {
-   "run_at": "2026-11-03T18:44:30+00:00",
-   "alert_id": "stale_data:convolacao_falencia_agregado",
+   "run_at": "2026-12-05T19:17:51+00:00",
+   "alert_id": "stale_data",
    "nivel": "informativo",
-   "titulo": "Série 'Convolações de RJ em falência (mov. 202) — agregado TJSP,TJRJ,TJMG,TJRS,TJPR,TJSC,TJBA,TJGO' sem atualização há 186 dias",
-   "valor": 186.0
+   "titulo": "5 séries mensais além do limiar de atualidade (100 dias desde a referência)",
+   "valor": 5.0
   },
   {
-   "run_at": "2026-11-03T18:44:30+00:00",
-   "alert_id": "stale_data:extincao_rj_agregado",
-   "nivel": "informativo",
-   "titulo": "Série 'Extinções de processos de RJ (mov. 456) — agregado TJSP,TJRJ,TJMG,TJRS,TJPR,TJSC,TJBA,TJGO' sem atualização há 186 dias",
-   "valor": 186.0
+   "run_at": "2026-12-04T19:24:58+00:00",
+   "alert_id": "inad_pf_level",
+   "nivel": "relevante",
+   "titulo": "Inadimplência PF acima de 6%",
+   "valor": 6.13
   },
   {
-   "run_at": "2026-11-02T20:47:24+00:00",
-   "alert_id": "inad_total_mom",
+   "run_at": "2026-12-04T19:24:58+00:00",
+   "alert_id": "comprometimento_high",
    "nivel": "atencao",
-   "titulo": "Inadimplência total subiu mais de 0,3 p.p. em 3 meses",
-   "valor": 0.39
+   "titulo": "Comprometimento de renda acima de 28%",
+   "valor": 29.02
+  },
+  {
+   "run_at": "2026-12-04T19:24:58+00:00",
+   "alert_id": "stale_data",
+   "nivel": "informativo",
+   "titulo": "5 séries mensais além do limiar de atualidade (100 dias desde a referência)",
+   "valor": 5.0
+  },
+  {
+   "run_at": "2026-12-03T12:29:19+00:00",
+   "alert_id": "inad_pf_level",
+   "nivel": "relevante",
+   "titulo": "Inadimplência PF acima de 6%",
+   "valor": 6.13
+  },
+  {
+   "run_at": "2026-12-03T12:29:19+00:00",
+   "alert_id": "comprometimento_high",
+   "nivel": "atencao",
+   "titulo": "Comprometimento de renda acima de 28%",
+   "valor": 29.02
+  },
+  {
+   "run_at": "2026-12-03T12:29:19+00:00",
+   "alert_id": "stale_data",
+   "nivel": "informativo",
+   "titulo": "5 séries mensais além do limiar de atualidade (100 dias desde a referência)",
+   "valor": 5.0
+  },
+  {
+   "run_at": "2026-12-02T08:06:27+00:00",
+   "alert_id": "inad_pf_level",
+   "nivel": "relevante",
+   "titulo": "Inadimplência PF acima de 6%",
+   "valor": 6.13
+  },
+  {
+   "run_at": "2026-12-02T08:06:27+00:00",
+   "alert_id": "comprometimento_high",
+   "nivel": "atencao",
+   "titulo": "Comprometimento de renda acima de 28%",
+   "valor": 29.02
   }
  ],
  "regras_configuradas": [

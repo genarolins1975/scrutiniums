@@ -25,124 +25,111 @@
   }
  },
  "sistema": {
-  "mes": "2026-10",
+  "mes": "2026-11",
   "componentes": [
    {
     "id": "vista",
     "nome": "Depósitos à vista",
     "cor": "#1d4e89",
-    "valor": 316565399000.0,
-    "share_m4": 1.96,
-    "var_12m_pct": 4.72,
-    "var_mes_pct": 0.1
+    "valor": 318950706000.0,
+    "share_m4": 1.97,
+    "var_12m_pct": 1.16,
+    "var_mes_pct": 1.7
    },
    {
     "id": "poupanca",
     "nome": "Poupança",
     "cor": "#0e7c7b",
-    "valor": 1019723036000.0,
-    "share_m4": 6.3,
-    "var_12m_pct": 0.79,
-    "var_mes_pct": -0.23
+    "valor": 1019192304000.0,
+    "share_m4": 6.29,
+    "var_12m_pct": 0.39,
+    "var_mes_pct": -0.05
    },
    {
     "id": "prazo",
     "nome": "Depósitos a prazo (CDB/RDB)",
     "cor": "#2f7d4f",
-    "valor": 4121378630000.0,
-    "share_m4": 25.48,
-    "var_12m_pct": 14.82,
-    "var_mes_pct": 0.88
+    "valor": 4132599634000.0,
+    "share_m4": 25.51,
+    "var_12m_pct": 14.46,
+    "var_mes_pct": 0.19
    },
    {
     "id": "lf",
     "nome": "Letras financeiras",
     "cor": "#6b46a3",
-    "valor": 761524272000.0,
-    "share_m4": 4.71,
-    "var_12m_pct": 13.06,
-    "var_mes_pct": 0.26
+    "valor": 760173614000.0,
+    "share_m4": 4.69,
+    "var_12m_pct": 12.81,
+    "var_mes_pct": -0.32
    },
    {
     "id": "letras_credito",
     "nome": "Letras de crédito (LCI e LCA)",
     "cor": "#b45309",
-    "valor": 1153470472000.0,
+    "valor": 1155879939000.0,
     "share_m4": 7.13,
-    "var_12m_pct": 4.04,
-    "var_mes_pct": -0.1
+    "var_12m_pct": 3.73,
+    "var_mes_pct": 0.2
    },
    {
     "id": "outros_titulos",
     "nome": "Outros títulos privados",
     "cor": "#8d5a2b",
-    "valor": 204164743000.0,
-    "share_m4": 1.26,
-    "var_12m_pct": 2.8,
-    "var_mes_pct": 0.41
+    "valor": 202788925000.0,
+    "share_m4": 1.25,
+    "var_12m_pct": 1.81,
+    "var_mes_pct": 0.24
    },
    {
     "id": "compromissadas",
     "nome": "Compromissadas com títulos privados",
     "cor": "#9aa3ad",
-    "valor": 139718719000.0,
-    "share_m4": 0.86,
-    "var_12m_pct": 6.15,
-    "var_mes_pct": -13.61
+    "valor": 144402298000.0,
+    "share_m4": 0.89,
+    "var_12m_pct": 4.18,
+    "var_mes_pct": 3.35
    },
    {
     "id": "fundos_monetarios",
     "nome": "Quotas de fundos monetários",
     "cor": "#c0392b",
-    "valor": 6054210968000.0,
-    "share_m4": 37.43,
-    "var_12m_pct": 6.67,
-    "var_mes_pct": 0.02
+    "valor": 6029901778000.0,
+    "share_m4": 37.22,
+    "var_12m_pct": 6.65,
+    "var_mes_pct": -0.3
    },
    {
     "id": "titulos_federais",
     "nome": "Títulos federais (Selic)",
     "cor": "#555",
-    "valor": 1907781389000.0,
-    "share_m4": 11.8,
-    "var_12m_pct": 29.16,
-    "var_mes_pct": 5.53
+    "valor": 1942424944000.0,
+    "share_m4": 11.99,
+    "var_12m_pct": 34.32,
+    "var_mes_pct": 2.01
    }
   ],
   "agregados": [
    {
     "id": "m2",
     "nome": "M2",
-    "valor": 7910949081000.0,
-    "var_12m_pct": 9.97
+    "valor": 7936297564000.0,
+    "var_12m_pct": 9.62
    },
    {
     "id": "m3",
     "nome": "M3",
-    "valor": 14266116876000.0,
-    "var_12m_pct": 8.69
+    "valor": 14258587167000.0,
+    "var_12m_pct": 8.34
    },
    {
     "id": "m4",
     "nome": "M4",
-    "valor": 16173898265000.0,
-    "var_12m_pct": 10.76
+    "valor": 16201012111000.0,
+    "var_12m_pct": 10.91
    }
   ],
   "serie": [
-   {
-    "ref": "2016-11",
-    "m4": 5743868110000.0,
-    "vista": 158865851000.0,
-    "poupanca": 652682548000.0,
-    "prazo": 683332084000.0,
-    "lf": 305605016000.0,
-    "letras_credito": 396349117000.0,
-    "outros_titulos": 16561190000.0,
-    "compromissadas": 333127019000.0,
-    "fundos_monetarios": 2350676740000.0,
-    "titulos_federais": 478912889000.0
-   },
    {
     "ref": "2016-12",
     "m4": 5831877727000.0,
@@ -1640,8 +1627,8 @@
    },
    {
     "ref": "2026-07",
-    "m4": 15821174202000.0,
-    "vista": 307882309000.0,
+    "m4": 15819574586000.0,
+    "vista": 306095652000.0,
     "poupanca": 1027876247000.0,
     "prazo": 3986941098000.0,
     "lf": 733306116000.0,
@@ -1653,42 +1640,55 @@
    },
    {
     "ref": "2026-08",
-    "m4": 15981462135000.0,
+    "m4": 15981921374000.0,
     "vista": 318480020000.0,
     "poupanca": 1023494219000.0,
-    "prazo": 4030840891000.0,
+    "prazo": 4031300136000.0,
     "lf": 746542451000.0,
-    "letras_credito": 1148640239000.0,
-    "outros_titulos": 202404126000.0,
+    "letras_credito": 1148640238000.0,
+    "outros_titulos": 202404125000.0,
     "compromissadas": 136774336000.0,
-    "fundos_monetarios": 6097612926000.0,
+    "fundos_monetarios": 6097612921000.0,
     "titulos_federais": 1791803892000.0
    },
    {
     "ref": "2026-09",
-    "m4": 16060175013000.0,
-    "vista": 316258160000.0,
+    "m4": 16060634105000.0,
+    "vista": 316258352000.0,
     "poupanca": 1022112010000.0,
-    "prazo": 4085337501000.0,
+    "prazo": 4085796510000.0,
     "lf": 759546859000.0,
-    "letras_credito": 1154651940000.0,
+    "letras_credito": 1154651941000.0,
     "outros_titulos": 203324908000.0,
     "compromissadas": 161721685000.0,
-    "fundos_monetarios": 6053248752000.0,
+    "fundos_monetarios": 6053248643000.0,
     "titulos_federais": 1807780482000.0
    },
    {
     "ref": "2026-10",
-    "m4": 16173898265000.0,
-    "vista": 316565399000.0,
-    "poupanca": 1019723036000.0,
-    "prazo": 4121378630000.0,
-    "lf": 761524272000.0,
-    "letras_credito": 1153470472000.0,
-    "outros_titulos": 204164743000.0,
+    "m4": 16164082202000.0,
+    "vista": 313604221000.0,
+    "poupanca": 1019730981000.0,
+    "prazo": 4124899060000.0,
+    "lf": 762601526000.0,
+    "letras_credito": 1153587035000.0,
+    "outros_titulos": 202312471000.0,
     "compromissadas": 139718719000.0,
-    "fundos_monetarios": 6054210968000.0,
-    "titulos_federais": 1907781389000.0
+    "fundos_monetarios": 6047803898000.0,
+    "titulos_federais": 1904224820000.0
+   },
+   {
+    "ref": "2026-11",
+    "m4": 16201012111000.0,
+    "vista": 318950706000.0,
+    "poupanca": 1019192304000.0,
+    "prazo": 4132599634000.0,
+    "lf": 760173614000.0,
+    "letras_credito": 1155879939000.0,
+    "outros_titulos": 202788925000.0,
+    "compromissadas": 144402298000.0,
+    "fundos_monetarios": 6029901778000.0,
+    "titulos_federais": 1942424944000.0
    }
   ],
   "poupanca_sbpe": {
@@ -5235,7 +5235,7 @@
   ],
   "nota": "Posições diretas das classes de fundos (a classe que compra a cota de outra classe aparece como cota, não como papel, então não há dupla contagem do título). 'Ligado' é a marcação da própria classe de que o emissor é ligado ao gestor. A razão CDA ÷ LF do IF.data cruza um mês com um trimestre e é indicativa."
  },
- "sintese": "O público tinha R$ 16,17 tri aplicados no sistema financeiro em 2026-10 (M4, +10,8% em 12 meses); o instrumento que mais cresceu foi títulos federais (selic) (+29,2%) e o que menos, poupança (+0,8%). Nos balanços de 2026-09, as 1.056 instituições do corte captavam R$ 14,55 tri: 54% em depósitos e letras de varejo, 33% em mercado e 13% em repasses; as cinco maiores respondem por 63% das captações. Os fundos carregavam R$ 473,8 bi em papéis bancários em 2026-11 (3,3% do PL das classes), 73% em letras financeiras; o maior emissor é BRADESCO (R$ 80,7 bi, 17% do total).",
+ "sintese": "O público tinha R$ 16,20 tri aplicados no sistema financeiro em 2026-11 (M4, +10,9% em 12 meses); o instrumento que mais cresceu foi títulos federais (selic) (+34,3%) e o que menos, poupança (+0,4%). Nos balanços de 2026-09, as 1.056 instituições do corte captavam R$ 14,55 tri: 54% em depósitos e letras de varejo, 33% em mercado e 13% em repasses; as cinco maiores respondem por 63% das captações. Os fundos carregavam R$ 473,8 bi em papéis bancários em 2026-11 (3,3% do PL das classes), 73% em letras financeiras; o maior emissor é BRADESCO (R$ 80,7 bi, 17% do total).",
  "metodo": "Sistema: saldos de fim de mês dos componentes de M4 (SGS), convertidos de R$ mil para R$; shares sobre M4; variações a/a. Bancos: relatório Passivo do IF.data por instituição; captações = depósitos + compromissadas + títulos emitidos + empréstimos e repasses; grupos varejo, mercado e repasses somam as captações; LTD = carteira de crédito ÷ depósitos; HHI sobre as captações das instituições do corte. Fundos: bloco 5 do CDA agregado por emissor (CNPJ raiz) e tipo de papel; nome pelo cadastro do IF.data; conglomerado prudencial quando o CNPJ pertence a um; mês com menos de 90% das classes com papel bancário do máximo dos três meses anteriores é parcial e fica fora (efeito do sigilo de até 90 dias que o gestor pode pedir para uma posição: nesse período a CVM publica o valor sem o emissor); vencimento em 12 meses a partir da data de competência.",
  "limitacoes": "As três fontes não fecham entre si por construção: o SGS mede o que está com o público, o IF.data o que está no balanço (inclui o que outras instituições financeiras carregam) e o CDA só o que está em fundos. O IF.data é trimestral com defasagem de um trimestre; o CDA é mensal com defasagem de um mês, e os dois ou três meses mais recentes carregam posições sob sigilo (valor publicado sem emissor), por isso o mês de referência é o último com cobertura plena. Não há custo de captação por instrumento nas fontes abertas por instituição.",
  "cautelas": [
