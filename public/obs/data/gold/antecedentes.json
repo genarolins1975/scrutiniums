@@ -237,65 +237,65 @@
      "transformacao": "diff",
      "racional": "Desemprego reduz renda das famílias; efeito defasado sobre atrasos e inadimplência.",
      "melhor_defasagem_meses": 4,
-     "correlacao_melhor_defasagem": -0.222,
+     "correlacao_melhor_defasagem": -0.223,
      "ccf": [
       {
        "lag": 0,
-       "corr": 0.082
+       "corr": 0.081
       },
       {
        "lag": 1,
-       "corr": 0.073
+       "corr": 0.072
       },
       {
        "lag": 2,
-       "corr": 0.07
+       "corr": 0.068
       },
       {
        "lag": 3,
-       "corr": -0.179
+       "corr": -0.178
       },
       {
        "lag": 4,
-       "corr": -0.222
+       "corr": -0.223
       },
       {
        "lag": 5,
-       "corr": -0.177
+       "corr": -0.179
       },
       {
        "lag": 6,
-       "corr": -0.016
+       "corr": -0.018
       },
       {
        "lag": 7,
-       "corr": -0.017
+       "corr": -0.021
       },
       {
        "lag": 8,
-       "corr": -0.096
+       "corr": -0.091
       },
       {
        "lag": 9,
-       "corr": -0.211
+       "corr": -0.203
       },
       {
        "lag": 10,
-       "corr": -0.133
+       "corr": -0.128
       },
       {
        "lag": 11,
-       "corr": -0.048
+       "corr": -0.049
       },
       {
        "lag": 12,
-       "corr": 0.105
+       "corr": 0.102
       }
      ],
-     "granger_F": 11.97,
+     "granger_F": 12.04,
      "granger_significativo_5pct": true,
-     "ganho_oos_pct": -0.6,
-     "estabilidade_metade1": -0.075,
+     "ganho_oos_pct": -0.2,
+     "estabilidade_metade1": -0.077,
      "estabilidade_metade2": -0.291,
      "estavel": false,
      "criterios": {
@@ -306,7 +306,7 @@
      },
      "criterios_atendidos": "2/4",
      "status": "em triagem",
-     "n_obs": 172
+     "n_obs": 173
     },
     {
      "candidato": "papelao",
@@ -854,66 +854,66 @@
      "transformacao": "diff",
      "racional": "Desemprego reduz renda das famílias; efeito defasado sobre atrasos e inadimplência.",
      "melhor_defasagem_meses": 3,
-     "correlacao_melhor_defasagem": -0.254,
+     "correlacao_melhor_defasagem": -0.253,
      "ccf": [
       {
        "lag": 0,
-       "corr": 0.03
+       "corr": 0.028
       },
       {
        "lag": 1,
-       "corr": -0.033
+       "corr": -0.035
       },
       {
        "lag": 2,
-       "corr": -0.049
+       "corr": -0.051
       },
       {
        "lag": 3,
-       "corr": -0.254
+       "corr": -0.253
       },
       {
        "lag": 4,
-       "corr": -0.236
+       "corr": -0.237
       },
       {
        "lag": 5,
-       "corr": -0.164
+       "corr": -0.167
       },
       {
        "lag": 6,
-       "corr": -0.005
+       "corr": -0.008
       },
       {
        "lag": 7,
-       "corr": -0.066
+       "corr": -0.071
       },
       {
        "lag": 8,
-       "corr": -0.16
+       "corr": -0.153
       },
       {
        "lag": 9,
-       "corr": -0.236
+       "corr": -0.225
       },
       {
        "lag": 10,
-       "corr": -0.127
+       "corr": -0.12
       },
       {
        "lag": 11,
-       "corr": -0.039
+       "corr": -0.04
       },
       {
        "lag": 12,
-       "corr": 0.08
+       "corr": 0.076
       }
      ],
-     "granger_F": 8.22,
+     "granger_F": 8.26,
      "granger_significativo_5pct": true,
-     "ganho_oos_pct": -0.5,
+     "ganho_oos_pct": -0.2,
      "estabilidade_metade1": 0.007,
-     "estabilidade_metade2": -0.371,
+     "estabilidade_metade2": -0.367,
      "estavel": false,
      "criterios": {
       "lideranca_temporal": true,
@@ -923,7 +923,7 @@
      },
      "criterios_atendidos": "2/4",
      "status": "em triagem",
-     "n_obs": 172
+     "n_obs": 173
     },
     {
      "candidato": "concessoes_total",
@@ -1475,7 +1475,7 @@
      "ccf": [
       {
        "lag": 0,
-       "corr": 0.122
+       "corr": 0.121
       },
       {
        "lag": 1,
@@ -1503,19 +1503,19 @@
       },
       {
        "lag": 7,
-       "corr": 0.037
+       "corr": 0.036
       },
       {
        "lag": 8,
-       "corr": -0.014
+       "corr": -0.013
       },
       {
        "lag": 9,
-       "corr": -0.146
+       "corr": -0.144
       },
       {
        "lag": 10,
-       "corr": -0.122
+       "corr": -0.12
       },
       {
        "lag": 11,
@@ -1523,14 +1523,14 @@
       },
       {
        "lag": 12,
-       "corr": 0.1
+       "corr": 0.099
       }
      ],
-     "granger_F": 9.62,
+     "granger_F": 9.65,
      "granger_significativo_5pct": true,
-     "ganho_oos_pct": -1.1,
-     "estabilidade_metade1": 0.427,
-     "estabilidade_metade2": -0.002,
+     "ganho_oos_pct": -1.9,
+     "estabilidade_metade1": 0.43,
+     "estabilidade_metade2": -0.007,
      "estavel": false,
      "criterios": {
       "lideranca_temporal": false,
@@ -1540,7 +1540,7 @@
      },
      "criterios_atendidos": "1/4",
      "status": "reprovado",
-     "n_obs": 172
+     "n_obs": 173
     },
     {
      "candidato": "papelao",
@@ -1852,5 +1852,5 @@
    "limitacoes": "Aproximação qui-quadrado no teste F; sem controle formal de múltiplos testes (mitigado por lista ex-ante pequena); ganho OOS medido em h=1 — horizontes longos na integração ao ensemble (Fase 2b); dados revisados podem diferir do vintage disponível em tempo real (nowcasting na Fase 2b)."
   }
  },
- "gerado_em": "2026-12-28T20:20:47+00:00"
+ "gerado_em": "2026-12-29T17:41:09+00:00"
 }

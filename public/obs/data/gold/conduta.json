@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-28T20:21:30+00:00",
+ "gerado_em": "2026-12-29T17:41:44+00:00",
  "fontes": {
   "bcb": {
    "nome": "BCB — Processos administrativos sancionadores (Gepad, API Olinda)",
@@ -24,7 +24,7 @@
    "nivel": "A — divulgação oficial trimestral"
   }
  },
- "sintese": "Nos últimos 12 meses o BCB decidiu 1470 processos sancionadores em 1ª instância, com 1573 decisões por apenado: 1508 multas somando R$ 81.6 milhões (mediana R$ 25 mil), 8 inabilitações e 53 decisões sem penalidade; 182 apenados recorreram. 375 pessoas seguem inabilitadas. A CVM abriu 75 processos sancionadores em 12 meses (197 acusados); 273 seguem em curso, com idade mediana de 20 meses, e os finalizados levaram 31 meses em mediana. Índice mediano de reclamações no ranking do BCB: 70.03 em 2026-3.",
+ "sintese": "Nos últimos 12 meses o BCB decidiu 1470 processos sancionadores em 1ª instância, com 1573 decisões por apenado: 1508 multas somando R$ 81.6 milhões (mediana R$ 25 mil), 8 inabilitações e 53 decisões sem penalidade; 183 apenados recorreram. 375 pessoas seguem inabilitadas. A CVM abriu 75 processos sancionadores em 12 meses (197 acusados); 271 seguem em curso, com idade mediana de 20 meses, e os finalizados levaram 31 meses em mediana. Índice mediano de reclamações no ranking do BCB: 70.03 em 2026-3.",
  "bcb": {
   "disponivel": true,
   "ultima_decisao": "2026-12-22",
@@ -35,7 +35,7 @@
    "apenados_distintos": 11619
   },
   "janela_12m": {
-   "ini": "2025-12-28",
+   "ini": "2025-12-29",
    "decisoes": 1573,
    "processos": 1470,
    "multas_n": 1508,
@@ -44,7 +44,7 @@
    "multa_p90": 25000.0,
    "inabilitacoes": 8,
    "sem_penalidade": 53,
-   "recursos": 182,
+   "recursos": 183,
    "pj": 428,
    "pf": 1145
   },
@@ -91,13 +91,13 @@
   "situacao_12m": [
    {
     "situacao": "MULTA PAGA",
-    "n": 916,
-    "share": 58.23
+    "n": 919,
+    "share": 58.42
    },
    {
     "situacao": "AGUARDANDO PAGAMENTO DA MULTA",
-    "n": 231,
-    "share": 14.69
+    "n": 227,
+    "share": 14.43
    },
    {
     "situacao": "MULTA TRANSFERIDA PARA COBRANÇA",
@@ -106,8 +106,8 @@
    },
    {
     "situacao": "AGUARDANDO JULGAMENTO DE RECURSO PELA 2ª INSTÂNCIA",
-    "n": 106,
-    "share": 6.74
+    "n": 103,
+    "share": 6.55
    },
    {
     "situacao": "MULTA VENCIDA E NÃO PAGA",
@@ -130,6 +130,11 @@
     "share": 0.45
    },
    {
+    "situacao": "AGUARDANDO RETORNO DO PROCESSO AO BC APÓS JULGAMENTO DE 2ª INSTÂNCIA",
+    "n": 5,
+    "share": 0.32
+   },
+   {
     "situacao": "PENALIDADE ESTÁ EM CUMPRIMENTO",
     "n": 2,
     "share": 0.13
@@ -145,11 +150,6 @@
     "share": 0.06
    },
    {
-    "situacao": "AGUARDANDO RETORNO DO PROCESSO AO BC APÓS JULGAMENTO DE 2ª INSTÂNCIA",
-    "n": 1,
-    "share": 0.06
-   },
-   {
     "situacao": "PENALIDADE EXTINTA",
     "n": 1,
     "share": 0.06
@@ -158,8 +158,8 @@
   "cobranca_multas": [
    {
     "situacao": "MULTA PAGA",
-    "n": 12134,
-    "share": 86.93
+    "n": 12137,
+    "share": 86.95
    },
    {
     "situacao": "MULTA TRANSFERIDA PARA COBRANÇA",
@@ -168,18 +168,18 @@
    },
    {
     "situacao": "PENALIDADE EXTINTA",
-    "n": 322,
-    "share": 2.31
+    "n": 321,
+    "share": 2.3
    },
    {
     "situacao": "AGUARDANDO PAGAMENTO DA MULTA",
-    "n": 245,
-    "share": 1.76
+    "n": 241,
+    "share": 1.73
    },
    {
     "situacao": "AGUARDANDO JULGAMENTO DE RECURSO PELA 2ª INSTÂNCIA",
-    "n": 107,
-    "share": 0.77
+    "n": 104,
+    "share": 0.75
    },
    {
     "situacao": "MULTA VENCIDA E NÃO PAGA",
@@ -198,14 +198,14 @@
    },
    {
     "situacao": "AGUARDANDO RETORNO DO PROCESSO AO BC APÓS JULGAMENTO DE 2ª INSTÂNCIA",
-    "n": 10,
-    "share": 0.07
+    "n": 15,
+    "share": 0.11
    }
   ],
   "tempo_citacao_decisao_meses": {
    "mediana": 2.6,
    "p90": 25.5,
-   "n": 3345
+   "n": 3344
   },
   "anual": [
    {
@@ -411,11 +411,11 @@
     "multas_valor": 81304100.0,
     "inabilitacoes": 8,
     "sem_penalidade": 53,
-    "recursos": 180,
+    "recursos": 181,
     "pf": 1132,
     "pj": 427,
     "incompleto": true,
-    "recurso_share": 11.55,
+    "recurso_share": 11.61,
     "sem_penalidade_share": 3.4
    }
   ],
@@ -938,23 +938,23 @@
  "cvm": {
   "disponivel": true,
   "ultima_abertura": "2026-12-11",
-  "ultima_movimentacao": "2026-12-24",
+  "ultima_movimentacao": "2026-12-28",
   "acervo": {
    "processos": 609,
    "acusados": 2159,
-   "em_curso": 273,
-   "finalizados": 336
+   "em_curso": 271,
+   "finalizados": 338
   },
   "abertos_12m": {
-   "ini": "2025-12-28",
+   "ini": "2025-12-29",
    "processos": 75,
    "acusados": 197
   },
   "fases": [
    {
     "fase": "Finalizado",
-    "n": 336,
-    "share": 55.17
+    "n": 338,
+    "share": 55.5
    },
    {
     "fase": "Citação e envio de defesas",
@@ -973,8 +973,8 @@
    },
    {
     "fase": "Intimação após julgamento",
-    "n": 28,
-    "share": 4.6
+    "n": 26,
+    "share": 4.27
    }
   ],
   "areas": [
@@ -1100,14 +1100,14 @@
    }
   ],
   "duracao_finalizados_meses": {
-   "mediana": 31.1,
+   "mediana": 30.7,
    "p90": 65.9,
-   "n": 336
+   "n": 338
   },
   "idade_em_curso_meses": {
    "mediana": 20,
    "acima_36": 89,
-   "n": 273
+   "n": 271
   },
   "acusados_por_processo": 3.5,
   "anual": [
@@ -1202,10 +1202,10 @@
    {
     "ano": "2025",
     "processos": 86,
-    "finalizados": 9,
+    "finalizados": 11,
     "acusados": 261,
     "incompleto": false,
-    "finalizados_share": 10.47
+    "finalizados_share": 12.79
    },
    {
     "ano": "2026",
@@ -1333,7 +1333,7 @@
     "area": "GEA-5",
     "fase": "Citação e envio de defesas",
     "local": "Gerência de Controle de Processos Sancionadores",
-    "ultima_mov": "2026-12-07",
+    "ultima_mov": "2026-12-23",
     "acusados": 3,
     "objeto": "TERMO DE ACUSAÇÃO CVM nº 19957.015926/2026-76, instaurado em 29.09.2026, por meio do qual são acusados, com fundamento no art. 6º da Resolução CVM nº 45/2021, a senhora ANDREA SZTAJN, na qualidade de Diretora de Relações"
    },

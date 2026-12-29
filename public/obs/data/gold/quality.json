@@ -1,14 +1,14 @@
 {
  "amp_ef": {
-  "score": 88.0,
+  "score": 87.3,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 73.1,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 167,
   "n_revisoes": 9,
@@ -16,15 +16,15 @@
   "fonte": "BCB/SGS"
  },
  "amp_ef_ext": {
-  "score": 90.6,
+  "score": 90.0,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 91.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 167,
   "n_revisoes": 3,
@@ -32,15 +32,15 @@
   "fonte": "BCB/SGS"
  },
  "amp_ef_fg": {
-  "score": 92.0,
+  "score": 91.3,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 100.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 167,
   "n_revisoes": 0,
@@ -48,15 +48,15 @@
   "fonte": "BCB/SGS"
  },
  "amp_ef_osf": {
-  "score": 88.0,
+  "score": 87.3,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 73.1,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 167,
   "n_revisoes": 9,
@@ -64,15 +64,15 @@
   "fonte": "BCB/SGS"
  },
  "amp_ef_pib": {
-  "score": 77.0,
+  "score": 76.3,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 167,
   "n_revisoes": 41,
@@ -80,15 +80,15 @@
   "fonte": "BCB/SGS"
  },
  "amp_ef_sec": {
-  "score": 88.0,
+  "score": 87.3,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 73.1,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 167,
   "n_revisoes": 9,
@@ -96,15 +96,15 @@
   "fonte": "BCB/SGS"
  },
  "amp_ef_sfn": {
-  "score": 88.0,
+  "score": 87.3,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 73.1,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 167,
   "n_revisoes": 9,
@@ -112,15 +112,15 @@
   "fonte": "BCB/SGS"
  },
  "amp_ef_tit": {
-  "score": 90.2,
+  "score": 89.5,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 88.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 167,
   "n_revisoes": 4,
@@ -128,15 +128,15 @@
   "fonte": "BCB/SGS"
  },
  "amp_gov": {
-  "score": 90.2,
+  "score": 89.5,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 88.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 167,
   "n_revisoes": 4,
@@ -144,15 +144,15 @@
   "fonte": "BCB/SGS"
  },
  "amp_pf": {
-  "score": 88.0,
+  "score": 87.3,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 73.1,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 167,
   "n_revisoes": 9,
@@ -160,15 +160,15 @@
   "fonte": "BCB/SGS"
  },
  "amp_pf_ext": {
-  "score": 92.0,
+  "score": 91.3,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 100.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 167,
   "n_revisoes": 0,
@@ -176,15 +176,15 @@
   "fonte": "BCB/SGS"
  },
  "amp_pf_fg": {
-  "score": 92.0,
+  "score": 91.3,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 100.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 167,
   "n_revisoes": 0,
@@ -192,15 +192,15 @@
   "fonte": "BCB/SGS"
  },
  "amp_pf_osf": {
-  "score": 88.0,
+  "score": 87.3,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 73.1,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 167,
   "n_revisoes": 9,
@@ -208,15 +208,15 @@
   "fonte": "BCB/SGS"
  },
  "amp_pf_pib": {
-  "score": 77.0,
+  "score": 76.3,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 167,
   "n_revisoes": 34,
@@ -224,15 +224,15 @@
   "fonte": "BCB/SGS"
  },
  "amp_pf_sec": {
-  "score": 88.0,
+  "score": 87.3,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 73.1,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 167,
   "n_revisoes": 9,
@@ -240,15 +240,15 @@
   "fonte": "BCB/SGS"
  },
  "amp_pf_sfn": {
-  "score": 88.8,
+  "score": 88.2,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 79.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 167,
   "n_revisoes": 7,
@@ -256,15 +256,15 @@
   "fonte": "BCB/SGS"
  },
  "amp_pib": {
-  "score": 77.0,
+  "score": 76.3,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 167,
   "n_revisoes": 47,
@@ -272,15 +272,15 @@
   "fonte": "BCB/SGS"
  },
  "amp_pj": {
-  "score": 88.0,
+  "score": 87.3,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 73.1,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 167,
   "n_revisoes": 9,
@@ -288,15 +288,15 @@
   "fonte": "BCB/SGS"
  },
  "amp_pj_ext": {
-  "score": 90.6,
+  "score": 90.0,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 91.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 167,
   "n_revisoes": 3,
@@ -304,15 +304,15 @@
   "fonte": "BCB/SGS"
  },
  "amp_pj_fg": {
-  "score": 92.0,
+  "score": 91.3,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 100.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 167,
   "n_revisoes": 0,
@@ -320,15 +320,15 @@
   "fonte": "BCB/SGS"
  },
  "amp_pj_osf": {
-  "score": 88.0,
+  "score": 87.3,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 73.1,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 167,
   "n_revisoes": 9,
@@ -336,15 +336,15 @@
   "fonte": "BCB/SGS"
  },
  "amp_pj_pib": {
-  "score": 77.0,
+  "score": 76.3,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 167,
   "n_revisoes": 39,
@@ -352,15 +352,15 @@
   "fonte": "BCB/SGS"
  },
  "amp_pj_sec": {
-  "score": 88.0,
+  "score": 87.3,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 73.1,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 167,
   "n_revisoes": 9,
@@ -368,15 +368,15 @@
   "fonte": "BCB/SGS"
  },
  "amp_pj_sfn": {
-  "score": 88.0,
+  "score": 87.3,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 73.1,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 167,
   "n_revisoes": 9,
@@ -384,15 +384,15 @@
   "fonte": "BCB/SGS"
  },
  "amp_pj_tit": {
-  "score": 90.2,
+  "score": 89.5,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 88.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 167,
   "n_revisoes": 4,
@@ -400,15 +400,15 @@
   "fonte": "BCB/SGS"
  },
  "amp_total": {
-  "score": 88.0,
+  "score": 87.3,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 73.1,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 167,
   "n_revisoes": 9,
@@ -416,15 +416,15 @@
   "fonte": "BCB/SGS"
  },
  "cambio": {
-  "score": 88.2,
+  "score": 87.5,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 74.6,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 887,
   "n_revisoes": 45,
@@ -432,15 +432,15 @@
   "fonte": "Ipeadata"
  },
  "cambio_ptax": {
-  "score": 92.0,
+  "score": 91.3,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 100.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 0,
@@ -448,15 +448,15 @@
   "fonte": "BCB/SGS"
  },
  "comprometimento": {
-  "score": 67.0,
+  "score": 66.3,
   "componentes": {
    "completude": 99.4,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 100.0,
    "estabilidade": 71.9,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 178,
   "n_revisoes": 10,
@@ -464,15 +464,15 @@
   "fonte": "BCB/SGS"
  },
  "concessoes_pf": {
-  "score": 85.7,
+  "score": 85.0,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 58.1,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 15,
@@ -480,15 +480,15 @@
   "fonte": "BCB/SGS"
  },
  "concessoes_pj": {
-  "score": 86.1,
+  "score": 85.5,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 60.9,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 14,
@@ -496,15 +496,15 @@
   "fonte": "BCB/SGS"
  },
  "concessoes_total": {
-  "score": 85.7,
+  "score": 85.0,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 58.1,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 15,
@@ -512,15 +512,15 @@
   "fonte": "BCB/SGS"
  },
  "consig_inss_atraso": {
-  "score": 91.6,
+  "score": 90.9,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 97.2,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 1,
@@ -528,15 +528,15 @@
   "fonte": "BCB/SGS"
  },
  "consig_inss_conc": {
-  "score": 89.9,
+  "score": 89.2,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 86.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 5,
@@ -544,15 +544,15 @@
   "fonte": "BCB/SGS"
  },
  "consig_inss_icc": {
-  "score": 91.5,
+  "score": 90.9,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 97.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 167,
   "n_revisoes": 1,
@@ -560,15 +560,15 @@
   "fonte": "BCB/SGS"
  },
  "consig_inss_inad": {
-  "score": 91.6,
+  "score": 90.9,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 97.2,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 1,
@@ -576,15 +576,15 @@
   "fonte": "BCB/SGS"
  },
  "consig_inss_prazo_cart": {
-  "score": 91.2,
+  "score": 90.5,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 94.4,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 2,
@@ -592,15 +592,15 @@
   "fonte": "BCB/SGS"
  },
  "consig_inss_prazo_conc": {
-  "score": 90.7,
+  "score": 90.1,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 91.6,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 3,
@@ -608,15 +608,15 @@
   "fonte": "BCB/SGS"
  },
  "consig_inss_saldo": {
-  "score": 90.7,
+  "score": 90.1,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 91.6,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 3,
@@ -624,15 +624,15 @@
   "fonte": "BCB/SGS"
  },
  "consig_inss_taxa": {
-  "score": 91.2,
+  "score": 90.5,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 94.4,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 2,
@@ -640,15 +640,15 @@
   "fonte": "BCB/SGS"
  },
  "consig_priv_inad": {
-  "score": 90.7,
+  "score": 90.1,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 91.6,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 3,
@@ -656,15 +656,15 @@
   "fonte": "BCB/SGS"
  },
  "consig_priv_saldo": {
-  "score": 89.0,
+  "score": 88.4,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 80.4,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 7,
@@ -672,15 +672,15 @@
   "fonte": "BCB/SGS"
  },
  "consig_pub_inad": {
-  "score": 91.2,
+  "score": 90.5,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 94.4,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 2,
@@ -688,15 +688,15 @@
   "fonte": "BCB/SGS"
  },
  "consig_pub_saldo": {
-  "score": 89.5,
+  "score": 88.8,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 83.2,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 6,
@@ -704,15 +704,15 @@
   "fonte": "BCB/SGS"
  },
  "consig_total_inad": {
-  "score": 91.6,
+  "score": 90.9,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 97.2,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 1,
@@ -720,15 +720,15 @@
   "fonte": "BCB/SGS"
  },
  "consig_total_saldo": {
-  "score": 89.0,
+  "score": 88.4,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 80.4,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 7,
@@ -736,15 +736,15 @@
   "fonte": "BCB/SGS"
  },
  "consig_total_taxa": {
-  "score": 90.3,
+  "score": 89.6,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 88.8,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 4,
@@ -760,7 +760,7 @@
    "estabilidade": 100.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 241,
+  "dias_sem_atualizar": 242,
   "ultima_ref": "2026-05-01",
   "n_obs": 89,
   "n_revisoes": 0,
@@ -768,15 +768,15 @@
   "fonte": "CNJ/DataJud"
  },
  "credito_pib": {
-  "score": 77.0,
+  "score": 76.3,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 40,
@@ -784,31 +784,31 @@
   "fonte": "BCB/SGS"
  },
  "desemprego": {
-  "score": 71.2,
+  "score": 91.3,
   "componentes": {
-   "completude": 99.4,
-   "atualidade": 4.4,
+   "completude": 100.0,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 100.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
-  "ultima_ref": "2026-10-01",
-  "n_obs": 176,
+  "dias_sem_atualizar": 58,
+  "ultima_ref": "2026-11-01",
+  "n_obs": 177,
   "n_revisoes": 0,
   "nome": "Taxa de desocupação (PNAD Contínua, trimestre móvel)",
   "fonte": "IBGE"
  },
  "dir_conc_pf": {
-  "score": 89.9,
+  "score": 89.2,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 86.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 5,
@@ -816,15 +816,15 @@
   "fonte": "BCB/SGS"
  },
  "dir_conc_pj": {
-  "score": 89.5,
+  "score": 88.8,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 83.2,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 6,
@@ -832,15 +832,15 @@
   "fonte": "BCB/SGS"
  },
  "dir_conc_pj_bndes": {
-  "score": 92.0,
+  "score": 91.3,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 100.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 0,
@@ -848,15 +848,15 @@
   "fonte": "BCB/SGS"
  },
  "dir_conc_total": {
-  "score": 89.5,
+  "score": 88.8,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 83.2,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 6,
@@ -864,15 +864,15 @@
   "fonte": "BCB/SGS"
  },
  "dir_inad_pf": {
-  "score": 91.6,
+  "score": 90.9,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 97.2,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 1,
@@ -880,15 +880,15 @@
   "fonte": "BCB/SGS"
  },
  "dir_inad_pj": {
-  "score": 91.6,
+  "score": 90.9,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 97.2,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 1,
@@ -896,15 +896,15 @@
   "fonte": "BCB/SGS"
  },
  "dir_inad_pj_bndes": {
-  "score": 91.6,
+  "score": 90.9,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 97.2,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 1,
@@ -912,15 +912,15 @@
   "fonte": "BCB/SGS"
  },
  "dir_inad_total": {
-  "score": 92.0,
+  "score": 91.3,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 100.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 0,
@@ -928,15 +928,15 @@
   "fonte": "BCB/SGS"
  },
  "dir_prazo_pj": {
-  "score": 90.3,
+  "score": 89.6,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 88.8,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 4,
@@ -944,15 +944,15 @@
   "fonte": "BCB/SGS"
  },
  "dir_prazo_pj_bndes": {
-  "score": 92.0,
+  "score": 91.3,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 100.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 0,
@@ -960,15 +960,15 @@
   "fonte": "BCB/SGS"
  },
  "dir_saldo_pf": {
-  "score": 89.0,
+  "score": 88.4,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 80.4,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 7,
@@ -976,15 +976,15 @@
   "fonte": "BCB/SGS"
  },
  "dir_saldo_pf_bndes": {
-  "score": 90.3,
+  "score": 89.6,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 88.8,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 4,
@@ -992,15 +992,15 @@
   "fonte": "BCB/SGS"
  },
  "dir_saldo_pj": {
-  "score": 89.5,
+  "score": 88.8,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 83.2,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 6,
@@ -1008,15 +1008,15 @@
   "fonte": "BCB/SGS"
  },
  "dir_saldo_pj_bndes": {
-  "score": 90.7,
+  "score": 90.1,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 91.6,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 3,
@@ -1024,15 +1024,15 @@
   "fonte": "BCB/SGS"
  },
  "dir_saldo_total": {
-  "score": 89.5,
+  "score": 88.8,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 83.2,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 6,
@@ -1040,15 +1040,15 @@
   "fonte": "BCB/SGS"
  },
  "dir_taxa_pf": {
-  "score": 89.9,
+  "score": 89.2,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 86.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 5,
@@ -1056,15 +1056,15 @@
   "fonte": "BCB/SGS"
  },
  "dir_taxa_pj": {
-  "score": 90.3,
+  "score": 89.6,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 88.8,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 4,
@@ -1072,15 +1072,15 @@
   "fonte": "BCB/SGS"
  },
  "dir_taxa_pj_bndes": {
-  "score": 92.0,
+  "score": 91.3,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 100.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 0,
@@ -1088,15 +1088,15 @@
   "fonte": "BCB/SGS"
  },
  "dir_taxa_total": {
-  "score": 90.7,
+  "score": 90.1,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 91.6,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 3,
@@ -1104,15 +1104,15 @@
   "fonte": "BCB/SGS"
  },
  "emp_A": {
-  "score": 56.2,
+  "score": 55.5,
   "componentes": {
    "completude": 99.4,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 100.0,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 178,
   "n_revisoes": 350,
@@ -1120,15 +1120,15 @@
   "fonte": "BCB/SGS"
  },
  "emp_B": {
-  "score": 56.2,
+  "score": 55.5,
   "componentes": {
    "completude": 99.4,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 100.0,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 178,
   "n_revisoes": 349,
@@ -1136,15 +1136,15 @@
   "fonte": "BCB/SGS"
  },
  "emp_C": {
-  "score": 56.2,
+  "score": 55.5,
   "componentes": {
    "completude": 99.4,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 100.0,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 178,
   "n_revisoes": 351,
@@ -1152,15 +1152,15 @@
   "fonte": "BCB/SGS"
  },
  "emp_D": {
-  "score": 56.2,
+  "score": 55.5,
   "componentes": {
    "completude": 99.4,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 100.0,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 178,
   "n_revisoes": 347,
@@ -1168,15 +1168,15 @@
   "fonte": "BCB/SGS"
  },
  "emp_E": {
-  "score": 56.2,
+  "score": 55.5,
   "componentes": {
    "completude": 99.4,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 100.0,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 178,
   "n_revisoes": 350,
@@ -1184,15 +1184,15 @@
   "fonte": "BCB/SGS"
  },
  "emp_F": {
-  "score": 56.2,
+  "score": 55.5,
   "componentes": {
    "completude": 99.4,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 100.0,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 178,
   "n_revisoes": 351,
@@ -1200,15 +1200,15 @@
   "fonte": "BCB/SGS"
  },
  "emp_G": {
-  "score": 56.2,
+  "score": 55.5,
   "componentes": {
    "completude": 99.4,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 100.0,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 178,
   "n_revisoes": 351,
@@ -1216,15 +1216,15 @@
   "fonte": "BCB/SGS"
  },
  "emp_H": {
-  "score": 56.2,
+  "score": 55.5,
   "componentes": {
    "completude": 99.4,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 100.0,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 178,
   "n_revisoes": 351,
@@ -1232,15 +1232,15 @@
   "fonte": "BCB/SGS"
  },
  "emp_I": {
-  "score": 56.2,
+  "score": 55.5,
   "componentes": {
    "completude": 99.4,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 100.0,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 178,
   "n_revisoes": 351,
@@ -1248,15 +1248,15 @@
   "fonte": "BCB/SGS"
  },
  "emp_J": {
-  "score": 56.2,
+  "score": 55.5,
   "componentes": {
    "completude": 99.4,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 100.0,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 178,
   "n_revisoes": 351,
@@ -1264,15 +1264,15 @@
   "fonte": "BCB/SGS"
  },
  "emp_K": {
-  "score": 56.2,
+  "score": 55.5,
   "componentes": {
    "completude": 99.4,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 100.0,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 178,
   "n_revisoes": 350,
@@ -1280,15 +1280,15 @@
   "fonte": "BCB/SGS"
  },
  "emp_L": {
-  "score": 56.2,
+  "score": 55.5,
   "componentes": {
    "completude": 99.4,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 100.0,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 178,
   "n_revisoes": 351,
@@ -1296,15 +1296,15 @@
   "fonte": "BCB/SGS"
  },
  "emp_M": {
-  "score": 56.2,
+  "score": 55.5,
   "componentes": {
    "completude": 99.4,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 100.0,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 178,
   "n_revisoes": 351,
@@ -1312,15 +1312,15 @@
   "fonte": "BCB/SGS"
  },
  "emp_N": {
-  "score": 56.2,
+  "score": 55.5,
   "componentes": {
    "completude": 99.4,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 100.0,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 178,
   "n_revisoes": 351,
@@ -1328,15 +1328,15 @@
   "fonte": "BCB/SGS"
  },
  "emp_O": {
-  "score": 56.2,
+  "score": 55.5,
   "componentes": {
    "completude": 99.4,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 100.0,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 178,
   "n_revisoes": 351,
@@ -1344,15 +1344,15 @@
   "fonte": "BCB/SGS"
  },
  "emp_P": {
-  "score": 56.2,
+  "score": 55.5,
   "componentes": {
    "completude": 99.4,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 100.0,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 178,
   "n_revisoes": 351,
@@ -1360,15 +1360,15 @@
   "fonte": "BCB/SGS"
  },
  "emp_Q": {
-  "score": 56.2,
+  "score": 55.5,
   "componentes": {
    "completude": 99.4,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 100.0,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 178,
   "n_revisoes": 351,
@@ -1376,15 +1376,15 @@
   "fonte": "BCB/SGS"
  },
  "emp_S": {
-  "score": 56.2,
+  "score": 55.5,
   "componentes": {
    "completude": 99.4,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 100.0,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 178,
   "n_revisoes": 349,
@@ -1392,15 +1392,15 @@
   "fonte": "BCB/SGS"
  },
  "emp_SERV": {
-  "score": 56.2,
+  "score": 55.5,
   "componentes": {
    "completude": 99.4,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 100.0,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 178,
   "n_revisoes": 351,
@@ -1408,15 +1408,15 @@
   "fonte": "BCB/SGS"
  },
  "emp_SIUP": {
-  "score": 56.2,
+  "score": 55.5,
   "componentes": {
    "completude": 99.4,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 100.0,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 178,
   "n_revisoes": 351,
@@ -1432,7 +1432,7 @@
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 118,
+  "dias_sem_atualizar": 119,
   "ultima_ref": "2026-09-01",
   "n_obs": 177,
   "n_revisoes": 175,
@@ -1448,7 +1448,7 @@
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 118,
+  "dias_sem_atualizar": 119,
   "ultima_ref": "2026-09-01",
   "n_obs": 177,
   "n_revisoes": 175,
@@ -1464,7 +1464,7 @@
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 118,
+  "dias_sem_atualizar": 119,
   "ultima_ref": "2026-09-01",
   "n_obs": 177,
   "n_revisoes": 175,
@@ -1480,7 +1480,7 @@
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 118,
+  "dias_sem_atualizar": 119,
   "ultima_ref": "2026-09-01",
   "n_obs": 177,
   "n_revisoes": 175,
@@ -1496,7 +1496,7 @@
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 118,
+  "dias_sem_atualizar": 119,
   "ultima_ref": "2026-09-01",
   "n_obs": 177,
   "n_revisoes": 175,
@@ -1512,7 +1512,7 @@
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 118,
+  "dias_sem_atualizar": 119,
   "ultima_ref": "2026-09-01",
   "n_obs": 177,
   "n_revisoes": 175,
@@ -1528,7 +1528,7 @@
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 118,
+  "dias_sem_atualizar": 119,
   "ultima_ref": "2026-09-01",
   "n_obs": 177,
   "n_revisoes": 175,
@@ -1544,7 +1544,7 @@
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 118,
+  "dias_sem_atualizar": 119,
   "ultima_ref": "2026-09-01",
   "n_obs": 177,
   "n_revisoes": 175,
@@ -1560,7 +1560,7 @@
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 118,
+  "dias_sem_atualizar": 119,
   "ultima_ref": "2026-09-01",
   "n_obs": 177,
   "n_revisoes": 175,
@@ -1576,7 +1576,7 @@
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 118,
+  "dias_sem_atualizar": 119,
   "ultima_ref": "2026-09-01",
   "n_obs": 177,
   "n_revisoes": 175,
@@ -1592,7 +1592,7 @@
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 118,
+  "dias_sem_atualizar": 119,
   "ultima_ref": "2026-09-01",
   "n_obs": 177,
   "n_revisoes": 175,
@@ -1608,7 +1608,7 @@
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 118,
+  "dias_sem_atualizar": 119,
   "ultima_ref": "2026-09-01",
   "n_obs": 177,
   "n_revisoes": 175,
@@ -1624,7 +1624,7 @@
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 118,
+  "dias_sem_atualizar": 119,
   "ultima_ref": "2026-09-01",
   "n_obs": 177,
   "n_revisoes": 175,
@@ -1640,7 +1640,7 @@
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 118,
+  "dias_sem_atualizar": 119,
   "ultima_ref": "2026-09-01",
   "n_obs": 177,
   "n_revisoes": 175,
@@ -1656,7 +1656,7 @@
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 118,
+  "dias_sem_atualizar": 119,
   "ultima_ref": "2026-09-01",
   "n_obs": 177,
   "n_revisoes": 175,
@@ -1672,7 +1672,7 @@
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 118,
+  "dias_sem_atualizar": 119,
   "ultima_ref": "2026-09-01",
   "n_obs": 177,
   "n_revisoes": 175,
@@ -1688,7 +1688,7 @@
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 118,
+  "dias_sem_atualizar": 119,
   "ultima_ref": "2026-09-01",
   "n_obs": 177,
   "n_revisoes": 175,
@@ -1704,7 +1704,7 @@
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 118,
+  "dias_sem_atualizar": 119,
   "ultima_ref": "2026-09-01",
   "n_obs": 177,
   "n_revisoes": 175,
@@ -1720,7 +1720,7 @@
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 118,
+  "dias_sem_atualizar": 119,
   "ultima_ref": "2026-09-01",
   "n_obs": 177,
   "n_revisoes": 175,
@@ -1736,7 +1736,7 @@
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 118,
+  "dias_sem_atualizar": 119,
   "ultima_ref": "2026-09-01",
   "n_obs": 177,
   "n_revisoes": 175,
@@ -1752,7 +1752,7 @@
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 118,
+  "dias_sem_atualizar": 119,
   "ultima_ref": "2026-09-01",
   "n_obs": 177,
   "n_revisoes": 175,
@@ -1760,15 +1760,15 @@
   "fonte": "BCB/SGS"
  },
  "emp_total": {
-  "score": 56.2,
+  "score": 55.5,
   "componentes": {
    "completude": 99.4,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 100.0,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 178,
   "n_revisoes": 351,
@@ -1776,15 +1776,15 @@
   "fonte": "BCB/SGS"
  },
  "endividamento": {
-  "score": 66.6,
+  "score": 65.9,
   "componentes": {
    "completude": 99.4,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 100.0,
    "estabilidade": 69.1,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 178,
   "n_revisoes": 11,
@@ -1800,7 +1800,7 @@
    "estabilidade": 100.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 241,
+  "dias_sem_atualizar": 242,
   "ultima_ref": "2026-05-01",
   "n_obs": 89,
   "n_revisoes": 0,
@@ -1808,15 +1808,15 @@
   "fonte": "CNJ/DataJud"
  },
  "falencia_agregado": {
-  "score": 51.8,
+  "score": 51.1,
   "componentes": {
    "completude": 98.9,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 78.3,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 94,
   "n_revisoes": 713,
@@ -1824,15 +1824,15 @@
   "fonte": "CNJ/DataJud"
  },
  "falencia_tjba": {
-  "score": 65.2,
+  "score": 64.5,
   "componentes": {
    "completude": 98.9,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 78.3,
    "estabilidade": 89.4,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 94,
   "n_revisoes": 2,
@@ -1848,7 +1848,7 @@
    "estabilidade": 57.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 118,
+  "dias_sem_atualizar": 119,
   "ultima_ref": "2026-09-01",
   "n_obs": 93,
   "n_revisoes": 8,
@@ -1864,7 +1864,7 @@
    "estabilidade": 29.3,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 149,
+  "dias_sem_atualizar": 150,
   "ultima_ref": "2026-08-01",
   "n_obs": 92,
   "n_revisoes": 13,
@@ -1880,7 +1880,7 @@
    "estabilidade": 8.6,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 118,
+  "dias_sem_atualizar": 119,
   "ultima_ref": "2026-09-01",
   "n_obs": 93,
   "n_revisoes": 17,
@@ -1896,7 +1896,7 @@
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 149,
+  "dias_sem_atualizar": 150,
   "ultima_ref": "2026-08-01",
   "n_obs": 92,
   "n_revisoes": 394,
@@ -1912,7 +1912,7 @@
    "estabilidade": 8.6,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 118,
+  "dias_sem_atualizar": 119,
   "ultima_ref": "2026-09-01",
   "n_obs": 93,
   "n_revisoes": 17,
@@ -1928,7 +1928,7 @@
    "estabilidade": 62.4,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 118,
+  "dias_sem_atualizar": 119,
   "ultima_ref": "2026-09-01",
   "n_obs": 93,
   "n_revisoes": 7,
@@ -1944,7 +1944,7 @@
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 149,
+  "dias_sem_atualizar": 150,
   "ultima_ref": "2026-08-01",
   "n_obs": 92,
   "n_revisoes": 188,
@@ -1952,15 +1952,15 @@
   "fonte": "CNJ/DataJud"
  },
  "fd_compromissadas": {
-  "score": 92.0,
+  "score": 91.3,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 100.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 0,
@@ -1968,15 +1968,15 @@
   "fonte": "BCB/SGS"
  },
  "fd_fundos_monetarios": {
-  "score": 88.2,
+  "score": 87.6,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 74.9,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 9,
@@ -1984,15 +1984,15 @@
   "fonte": "BCB/SGS"
  },
  "fd_letras_credito": {
-  "score": 89.9,
+  "score": 89.2,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 86.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 5,
@@ -2000,15 +2000,15 @@
   "fonte": "BCB/SGS"
  },
  "fd_lf": {
-  "score": 90.3,
+  "score": 89.6,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 88.8,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 4,
@@ -2016,15 +2016,15 @@
   "fonte": "BCB/SGS"
  },
  "fd_m2": {
-  "score": 87.4,
+  "score": 86.7,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 69.3,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 11,
@@ -2032,15 +2032,15 @@
   "fonte": "BCB/SGS"
  },
  "fd_m3": {
-  "score": 87.4,
+  "score": 86.7,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 69.3,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 11,
@@ -2048,15 +2048,15 @@
   "fonte": "BCB/SGS"
  },
  "fd_m4": {
-  "score": 87.4,
+  "score": 86.7,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 69.3,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 11,
@@ -2064,15 +2064,15 @@
   "fonte": "BCB/SGS"
  },
  "fd_nao_residentes": {
-  "score": 92.0,
+  "score": 91.3,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 100.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 0,
@@ -2080,15 +2080,15 @@
   "fonte": "BCB/SGS"
  },
  "fd_outros_titulos": {
-  "score": 90.3,
+  "score": 89.6,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 88.8,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 4,
@@ -2096,15 +2096,15 @@
   "fonte": "BCB/SGS"
  },
  "fd_papel_moeda": {
-  "score": 87.8,
+  "score": 87.1,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 72.1,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 10,
@@ -2112,15 +2112,15 @@
   "fonte": "BCB/SGS"
  },
  "fd_poupanca": {
-  "score": 90.7,
+  "score": 90.1,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 91.6,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 3,
@@ -2128,15 +2128,15 @@
   "fonte": "BCB/SGS"
  },
  "fd_poupanca_sbpe": {
-  "score": 90.7,
+  "score": 90.1,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 91.6,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 3,
@@ -2144,15 +2144,15 @@
   "fonte": "BCB/SGS"
  },
  "fd_prazo": {
-  "score": 88.2,
+  "score": 87.6,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 74.9,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 9,
@@ -2160,15 +2160,15 @@
   "fonte": "BCB/SGS"
  },
  "fd_titulos_federais": {
-  "score": 89.9,
+  "score": 89.2,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 86.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 5,
@@ -2176,15 +2176,15 @@
   "fonte": "BCB/SGS"
  },
  "fd_titulos_privados": {
-  "score": 88.2,
+  "score": 87.6,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 74.9,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 9,
@@ -2192,15 +2192,15 @@
   "fonte": "BCB/SGS"
  },
  "fd_vista": {
-  "score": 87.8,
+  "score": 87.1,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 72.1,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 10,
@@ -2208,15 +2208,15 @@
   "fonte": "BCB/SGS"
  },
  "ibc_br": {
-  "score": 56.2,
+  "score": 55.5,
   "componentes": {
    "completude": 99.4,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 100.0,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 178,
   "n_revisoes": 699,
@@ -2224,15 +2224,15 @@
   "fonte": "BCB/SGS"
  },
  "inad_pf": {
-  "score": 89.9,
+  "score": 89.2,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 86.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 5,
@@ -2240,15 +2240,15 @@
   "fonte": "BCB/SGS"
  },
  "inad_pj": {
-  "score": 89.5,
+  "score": 88.8,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 83.2,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 6,
@@ -2256,15 +2256,15 @@
   "fonte": "BCB/SGS"
  },
  "inad_total": {
-  "score": 88.2,
+  "score": 87.6,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 74.9,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 9,
@@ -2272,15 +2272,15 @@
   "fonte": "BCB/SGS"
  },
  "ipca": {
-  "score": 92.0,
+  "score": 91.3,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 100.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 0,
@@ -2288,15 +2288,15 @@
   "fonte": "BCB/SGS"
  },
  "ivgr": {
-  "score": 56.2,
+  "score": 55.5,
   "componentes": {
    "completude": 99.4,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 100.0,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 178,
   "n_revisoes": 348,
@@ -2312,7 +2312,7 @@
    "estabilidade": 100.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 10,
+  "dias_sem_atualizar": 11,
   "ultima_ref": "2026-12-18",
   "n_obs": 34,
   "n_revisoes": 0,
@@ -2328,7 +2328,7 @@
    "estabilidade": 82.8,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 31,
+  "dias_sem_atualizar": 32,
   "ultima_ref": "2026-11-27",
   "n_obs": 29,
   "n_revisoes": 1,
@@ -2344,7 +2344,7 @@
    "estabilidade": 100.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 31,
+  "dias_sem_atualizar": 32,
   "ultima_ref": "2026-11-27",
   "n_obs": 29,
   "n_revisoes": 0,
@@ -2360,7 +2360,7 @@
    "estabilidade": 82.8,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 31,
+  "dias_sem_atualizar": 32,
   "ultima_ref": "2026-11-27",
   "n_obs": 29,
   "n_revisoes": 1,
@@ -2376,7 +2376,7 @@
    "estabilidade": 65.5,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 31,
+  "dias_sem_atualizar": 32,
   "ultima_ref": "2026-11-27",
   "n_obs": 29,
   "n_revisoes": 2,
@@ -2392,7 +2392,7 @@
    "estabilidade": 100.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 10,
+  "dias_sem_atualizar": 11,
   "ultima_ref": "2026-12-18",
   "n_obs": 34,
   "n_revisoes": 0,
@@ -2408,7 +2408,7 @@
    "estabilidade": 82.8,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 31,
+  "dias_sem_atualizar": 32,
   "ultima_ref": "2026-11-27",
   "n_obs": 29,
   "n_revisoes": 1,
@@ -2424,7 +2424,7 @@
    "estabilidade": 100.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 31,
+  "dias_sem_atualizar": 32,
   "ultima_ref": "2026-11-27",
   "n_obs": 29,
   "n_revisoes": 0,
@@ -2432,15 +2432,15 @@
   "fonte": "Open Finance Brasil (Dashboard do Cidadão)"
  },
  "papelao": {
-  "score": 86.0,
+  "score": 85.3,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 60.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 563,
   "n_revisoes": 45,
@@ -2448,15 +2448,15 @@
   "fonte": "Ipeadata"
  },
  "pim_129314": {
-  "score": 48.9,
+  "score": 48.2,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 64.2,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 77,
   "n_revisoes": 22,
@@ -2464,15 +2464,15 @@
   "fonte": "IBGE"
  },
  "pim_129315": {
-  "score": 55.1,
+  "score": 54.5,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 64.2,
    "estabilidade": 41.6,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 77,
   "n_revisoes": 9,
@@ -2480,15 +2480,15 @@
   "fonte": "IBGE"
  },
  "pim_129316": {
-  "score": 48.9,
+  "score": 48.2,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 64.2,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 77,
   "n_revisoes": 22,
@@ -2496,15 +2496,15 @@
   "fonte": "IBGE"
  },
  "pim_129317": {
-  "score": 48.9,
+  "score": 48.2,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 64.2,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 77,
   "n_revisoes": 22,
@@ -2512,15 +2512,15 @@
   "fonte": "IBGE"
  },
  "pim_129318": {
-  "score": 57.1,
+  "score": 56.4,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 64.2,
    "estabilidade": 54.5,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 77,
   "n_revisoes": 7,
@@ -2528,15 +2528,15 @@
   "fonte": "IBGE"
  },
  "pim_129319": {
-  "score": 61.0,
+  "score": 60.3,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 64.2,
    "estabilidade": 80.5,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 77,
   "n_revisoes": 3,
@@ -2544,15 +2544,15 @@
   "fonte": "IBGE"
  },
  "pim_129320": {
-  "score": 48.9,
+  "score": 48.2,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 64.2,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 77,
   "n_revisoes": 16,
@@ -2560,15 +2560,15 @@
   "fonte": "IBGE"
  },
  "pim_129321": {
-  "score": 48.9,
+  "score": 48.2,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 64.2,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 77,
   "n_revisoes": 22,
@@ -2576,15 +2576,15 @@
   "fonte": "IBGE"
  },
  "pim_129322": {
-  "score": 57.1,
+  "score": 56.4,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 64.2,
    "estabilidade": 54.5,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 77,
   "n_revisoes": 7,
@@ -2592,15 +2592,15 @@
   "fonte": "IBGE"
  },
  "pim_129323": {
-  "score": 48.9,
+  "score": 48.2,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 64.2,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 77,
   "n_revisoes": 16,
@@ -2608,15 +2608,15 @@
   "fonte": "IBGE"
  },
  "pim_129324": {
-  "score": 52.2,
+  "score": 51.6,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 64.2,
    "estabilidade": 22.1,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 77,
   "n_revisoes": 12,
@@ -2624,15 +2624,15 @@
   "fonte": "IBGE"
  },
  "pim_129325": {
-  "score": 56.1,
+  "score": 55.5,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 64.2,
    "estabilidade": 48.1,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 77,
   "n_revisoes": 8,
@@ -2640,15 +2640,15 @@
   "fonte": "IBGE"
  },
  "pim_129326": {
-  "score": 55.1,
+  "score": 54.5,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 64.2,
    "estabilidade": 41.6,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 77,
   "n_revisoes": 9,
@@ -2656,15 +2656,15 @@
   "fonte": "IBGE"
  },
  "pim_129330": {
-  "score": 49.3,
+  "score": 48.6,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 64.2,
    "estabilidade": 2.6,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 77,
   "n_revisoes": 15,
@@ -2672,15 +2672,15 @@
   "fonte": "IBGE"
  },
  "pim_129331": {
-  "score": 48.9,
+  "score": 48.2,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 64.2,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 77,
   "n_revisoes": 18,
@@ -2688,15 +2688,15 @@
   "fonte": "IBGE"
  },
  "pim_129332": {
-  "score": 48.9,
+  "score": 48.2,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 64.2,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 77,
   "n_revisoes": 20,
@@ -2704,15 +2704,15 @@
   "fonte": "IBGE"
  },
  "pim_129333": {
-  "score": 49.3,
+  "score": 48.6,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 64.2,
    "estabilidade": 2.6,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 77,
   "n_revisoes": 15,
@@ -2720,15 +2720,15 @@
   "fonte": "IBGE"
  },
  "pim_129334": {
-  "score": 48.9,
+  "score": 48.2,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 64.2,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 77,
   "n_revisoes": 16,
@@ -2736,15 +2736,15 @@
   "fonte": "IBGE"
  },
  "pim_129335": {
-  "score": 58.1,
+  "score": 57.4,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 64.2,
    "estabilidade": 61.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 77,
   "n_revisoes": 6,
@@ -2752,15 +2752,15 @@
   "fonte": "IBGE"
  },
  "pim_129336": {
-  "score": 49.3,
+  "score": 48.6,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 64.2,
    "estabilidade": 2.6,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 77,
   "n_revisoes": 15,
@@ -2768,15 +2768,15 @@
   "fonte": "IBGE"
  },
  "pim_129337": {
-  "score": 48.9,
+  "score": 48.2,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 64.2,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 77,
   "n_revisoes": 19,
@@ -2784,15 +2784,15 @@
   "fonte": "IBGE"
  },
  "pim_129338": {
-  "score": 48.9,
+  "score": 48.2,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 64.2,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 77,
   "n_revisoes": 18,
@@ -2800,15 +2800,15 @@
   "fonte": "IBGE"
  },
  "pim_129339": {
-  "score": 59.0,
+  "score": 58.4,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 64.2,
    "estabilidade": 67.5,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 77,
   "n_revisoes": 5,
@@ -2816,15 +2816,15 @@
   "fonte": "IBGE"
  },
  "pim_129340": {
-  "score": 50.3,
+  "score": 49.6,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 64.2,
    "estabilidade": 9.1,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 77,
   "n_revisoes": 14,
@@ -2832,15 +2832,15 @@
   "fonte": "IBGE"
  },
  "pim_129341": {
-  "score": 48.9,
+  "score": 48.2,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 64.2,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 77,
   "n_revisoes": 21,
@@ -2848,15 +2848,15 @@
   "fonte": "IBGE"
  },
  "pim_129342": {
-  "score": 48.9,
+  "score": 48.2,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 64.2,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 77,
   "n_revisoes": 22,
@@ -2864,15 +2864,15 @@
   "fonte": "IBGE"
  },
  "pim_56689": {
-  "score": 48.9,
+  "score": 48.2,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 64.2,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 77,
   "n_revisoes": 18,
@@ -2880,15 +2880,15 @@
   "fonte": "IBGE"
  },
  "pmc_103154": {
-  "score": 61.4,
+  "score": 60.7,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 61.7,
    "estabilidade": 86.5,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 74,
   "n_revisoes": 2,
@@ -2896,15 +2896,15 @@
   "fonte": "IBGE"
  },
  "pmc_103155": {
-  "score": 61.4,
+  "score": 60.7,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 61.7,
    "estabilidade": 86.5,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 74,
   "n_revisoes": 2,
@@ -2912,15 +2912,15 @@
   "fonte": "IBGE"
  },
  "pmc_103156": {
-  "score": 61.4,
+  "score": 60.7,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 61.7,
    "estabilidade": 86.5,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 74,
   "n_revisoes": 2,
@@ -2928,15 +2928,15 @@
   "fonte": "IBGE"
  },
  "pmc_103157": {
-  "score": 61.4,
+  "score": 60.7,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 61.7,
    "estabilidade": 86.5,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 74,
   "n_revisoes": 2,
@@ -2944,15 +2944,15 @@
   "fonte": "IBGE"
  },
  "pmc_103158": {
-  "score": 61.4,
+  "score": 60.7,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 61.7,
    "estabilidade": 86.5,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 74,
   "n_revisoes": 2,
@@ -2960,15 +2960,15 @@
   "fonte": "IBGE"
  },
  "pmc_103159": {
-  "score": 48.4,
+  "score": 47.7,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 61.7,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 74,
   "n_revisoes": 22,
@@ -2976,15 +2976,15 @@
   "fonte": "IBGE"
  },
  "pmc_2759": {
-  "score": 58.3,
+  "score": 57.7,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 61.7,
    "estabilidade": 66.2,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 74,
   "n_revisoes": 5,
@@ -2992,15 +2992,15 @@
   "fonte": "IBGE"
  },
  "pmc_2762": {
-  "score": 58.3,
+  "score": 57.7,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 61.7,
    "estabilidade": 66.2,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 74,
   "n_revisoes": 5,
@@ -3008,15 +3008,15 @@
   "fonte": "IBGE"
  },
  "pmc_31555": {
-  "score": 58.3,
+  "score": 57.7,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 61.7,
    "estabilidade": 66.2,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 74,
   "n_revisoes": 5,
@@ -3024,15 +3024,15 @@
   "fonte": "IBGE"
  },
  "pmc_31556": {
-  "score": 58.3,
+  "score": 57.7,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 61.7,
    "estabilidade": 66.2,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 74,
   "n_revisoes": 5,
@@ -3040,15 +3040,15 @@
   "fonte": "IBGE"
  },
  "pmc_56741": {
-  "score": 58.1,
+  "score": 57.4,
   "componentes": {
    "completude": 98.3,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 48.3,
    "estabilidade": 82.8,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 58,
   "n_revisoes": 2,
@@ -3056,15 +3056,15 @@
   "fonte": "IBGE"
  },
  "pmc_90671": {
-  "score": 60.4,
+  "score": 59.7,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 61.7,
    "estabilidade": 79.7,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 74,
   "n_revisoes": 3,
@@ -3072,15 +3072,15 @@
   "fonte": "IBGE"
  },
  "pmc_90672": {
-  "score": 61.4,
+  "score": 60.7,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 61.7,
    "estabilidade": 86.5,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 74,
   "n_revisoes": 2,
@@ -3088,15 +3088,15 @@
   "fonte": "IBGE"
  },
  "pmc_90673": {
-  "score": 61.4,
+  "score": 60.7,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 61.7,
    "estabilidade": 86.5,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 74,
   "n_revisoes": 2,
@@ -3104,15 +3104,15 @@
   "fonte": "IBGE"
  },
  "pms_106869": {
-  "score": 48.4,
+  "score": 47.7,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 61.7,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 74,
   "n_revisoes": 17,
@@ -3120,15 +3120,15 @@
   "fonte": "IBGE"
  },
  "pms_106870": {
-  "score": 48.4,
+  "score": 47.7,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 61.7,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 74,
   "n_revisoes": 17,
@@ -3136,15 +3136,15 @@
   "fonte": "IBGE"
  },
  "pms_106874": {
-  "score": 48.4,
+  "score": 47.7,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 61.7,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 74,
   "n_revisoes": 24,
@@ -3152,15 +3152,15 @@
   "fonte": "IBGE"
  },
  "pms_106876": {
-  "score": 48.4,
+  "score": 47.7,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 61.7,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 74,
   "n_revisoes": 16,
@@ -3168,15 +3168,15 @@
   "fonte": "IBGE"
  },
  "pms_107071": {
-  "score": 48.4,
+  "score": 47.7,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 61.7,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 74,
   "n_revisoes": 24,
@@ -3184,15 +3184,15 @@
   "fonte": "IBGE"
  },
  "pms_31396": {
-  "score": 48.4,
+  "score": 47.7,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 61.7,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 74,
   "n_revisoes": 15,
@@ -3200,15 +3200,15 @@
   "fonte": "IBGE"
  },
  "pms_31397": {
-  "score": 48.4,
+  "score": 47.7,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 61.7,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 74,
   "n_revisoes": 21,
@@ -3216,15 +3216,15 @@
   "fonte": "IBGE"
  },
  "pms_31398": {
-  "score": 48.4,
+  "score": 47.7,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 61.7,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 74,
   "n_revisoes": 23,
@@ -3232,15 +3232,15 @@
   "fonte": "IBGE"
  },
  "pms_31399": {
-  "score": 48.4,
+  "score": 47.7,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 61.7,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 74,
   "n_revisoes": 23,
@@ -3248,15 +3248,15 @@
   "fonte": "IBGE"
  },
  "pms_31400": {
-  "score": 48.4,
+  "score": 47.7,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 61.7,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 74,
   "n_revisoes": 20,
@@ -3264,15 +3264,15 @@
   "fonte": "IBGE"
  },
  "pms_31421": {
-  "score": 48.4,
+  "score": 47.7,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 61.7,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 74,
   "n_revisoes": 23,
@@ -3280,15 +3280,15 @@
   "fonte": "IBGE"
  },
  "pms_31422": {
-  "score": 48.4,
+  "score": 47.7,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 61.7,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 74,
   "n_revisoes": 16,
@@ -3296,15 +3296,15 @@
   "fonte": "IBGE"
  },
  "pms_31423": {
-  "score": 57.3,
+  "score": 56.7,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 61.7,
    "estabilidade": 59.5,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 74,
   "n_revisoes": 6,
@@ -3312,15 +3312,15 @@
   "fonte": "IBGE"
  },
  "pms_31424": {
-  "score": 61.4,
+  "score": 60.7,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 61.7,
    "estabilidade": 86.5,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 74,
   "n_revisoes": 2,
@@ -3328,15 +3328,15 @@
   "fonte": "IBGE"
  },
  "pms_31425": {
-  "score": 55.3,
+  "score": 54.6,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 61.7,
    "estabilidade": 45.9,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 74,
   "n_revisoes": 8,
@@ -3344,15 +3344,15 @@
   "fonte": "IBGE"
  },
  "pms_31426": {
-  "score": 48.4,
+  "score": 47.7,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 61.7,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 74,
   "n_revisoes": 21,
@@ -3360,15 +3360,15 @@
   "fonte": "IBGE"
  },
  "pms_39321": {
-  "score": 48.4,
+  "score": 47.7,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 61.7,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 74,
   "n_revisoes": 19,
@@ -3376,15 +3376,15 @@
   "fonte": "IBGE"
  },
  "pms_39322": {
-  "score": 48.4,
+  "score": 47.7,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 61.7,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 74,
   "n_revisoes": 20,
@@ -3392,15 +3392,15 @@
   "fonte": "IBGE"
  },
  "pms_56692": {
-  "score": 58.1,
+  "score": 57.4,
   "componentes": {
    "completude": 98.3,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 48.3,
    "estabilidade": 82.8,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 58,
   "n_revisoes": 2,
@@ -3408,15 +3408,15 @@
   "fonte": "IBGE"
  },
  "pms_56693": {
-  "score": 45.6,
+  "score": 45.0,
   "componentes": {
    "completude": 98.3,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 48.3,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 58,
   "n_revisoes": 17,
@@ -3424,15 +3424,15 @@
   "fonte": "IBGE"
  },
  "pms_56694": {
-  "score": 48.4,
+  "score": 47.7,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 61.7,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 74,
   "n_revisoes": 23,
@@ -3440,15 +3440,15 @@
   "fonte": "IBGE"
  },
  "pms_56695": {
-  "score": 48.4,
+  "score": 47.7,
   "componentes": {
    "completude": 98.7,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 61.7,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 74,
   "n_revisoes": 16,
@@ -3456,15 +3456,15 @@
   "fonte": "IBGE"
  },
  "pms_56696": {
-  "score": 45.6,
+  "score": 45.0,
   "componentes": {
    "completude": 98.3,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 48.3,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 58,
   "n_revisoes": 16,
@@ -3472,15 +3472,15 @@
   "fonte": "IBGE"
  },
  "pms_56697": {
-  "score": 47.7,
+  "score": 47.0,
   "componentes": {
    "completude": 98.3,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 48.3,
    "estabilidade": 13.8,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 58,
   "n_revisoes": 10,
@@ -3488,15 +3488,15 @@
   "fonte": "IBGE"
  },
  "pms_56698": {
-  "score": 59.4,
+  "score": 58.7,
   "componentes": {
    "completude": 98.3,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 48.3,
    "estabilidade": 91.4,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 58,
   "n_revisoes": 1,
@@ -3504,15 +3504,15 @@
   "fonte": "IBGE"
  },
  "pms_56699": {
-  "score": 51.6,
+  "score": 50.9,
   "componentes": {
    "completude": 98.3,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 48.3,
    "estabilidade": 39.7,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 58,
   "n_revisoes": 7,
@@ -3520,15 +3520,15 @@
   "fonte": "IBGE"
  },
  "pms_56700": {
-  "score": 45.6,
+  "score": 45.0,
   "componentes": {
    "completude": 98.3,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 48.3,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 58,
   "n_revisoes": 15,
@@ -3536,15 +3536,15 @@
   "fonte": "IBGE"
  },
  "pms_56701": {
-  "score": 46.4,
+  "score": 45.8,
   "componentes": {
    "completude": 98.3,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 48.3,
    "estabilidade": 5.2,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 58,
   "n_revisoes": 11,
@@ -3552,15 +3552,15 @@
   "fonte": "IBGE"
  },
  "pms_56702": {
-  "score": 45.6,
+  "score": 45.0,
   "componentes": {
    "completude": 98.3,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 48.3,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 58,
   "n_revisoes": 21,
@@ -3568,15 +3568,15 @@
   "fonte": "IBGE"
  },
  "recuperacao_judicial_agregado": {
-  "score": 51.8,
+  "score": 51.1,
   "componentes": {
    "completude": 98.9,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 78.3,
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 94,
   "n_revisoes": 638,
@@ -3584,15 +3584,15 @@
   "fonte": "CNJ/DataJud"
  },
  "recuperacao_judicial_tjba": {
-  "score": 65.2,
+  "score": 64.5,
   "componentes": {
    "completude": 98.9,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 78.3,
    "estabilidade": 89.4,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 94,
   "n_revisoes": 2,
@@ -3608,7 +3608,7 @@
    "estabilidade": 30.1,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 118,
+  "dias_sem_atualizar": 119,
   "ultima_ref": "2026-09-01",
   "n_obs": 93,
   "n_revisoes": 13,
@@ -3624,7 +3624,7 @@
    "estabilidade": 19.4,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 118,
+  "dias_sem_atualizar": 119,
   "ultima_ref": "2026-09-01",
   "n_obs": 93,
   "n_revisoes": 15,
@@ -3640,7 +3640,7 @@
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 118,
+  "dias_sem_atualizar": 119,
   "ultima_ref": "2026-09-01",
   "n_obs": 93,
   "n_revisoes": 28,
@@ -3656,7 +3656,7 @@
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 118,
+  "dias_sem_atualizar": 119,
   "ultima_ref": "2026-09-01",
   "n_obs": 93,
   "n_revisoes": 366,
@@ -3672,7 +3672,7 @@
    "estabilidade": 19.4,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 118,
+  "dias_sem_atualizar": 119,
   "ultima_ref": "2026-09-01",
   "n_obs": 93,
   "n_revisoes": 15,
@@ -3680,15 +3680,15 @@
   "fonte": "CNJ/DataJud"
  },
  "recuperacao_judicial_tjsc": {
-  "score": 62.0,
+  "score": 61.3,
   "componentes": {
    "completude": 98.9,
-   "atualidade": 4.4,
+   "atualidade": 2.2,
    "historico": 78.3,
    "estabilidade": 68.1,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 88,
+  "dias_sem_atualizar": 89,
   "ultima_ref": "2026-10-01",
   "n_obs": 94,
   "n_revisoes": 6,
@@ -3704,7 +3704,7 @@
    "estabilidade": 0.0,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 118,
+  "dias_sem_atualizar": 119,
   "ultima_ref": "2026-09-01",
   "n_obs": 93,
   "n_revisoes": 188,
@@ -3712,15 +3712,15 @@
   "fonte": "CNJ/DataJud"
  },
  "saldo_pf": {
-  "score": 86.1,
+  "score": 85.5,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 60.9,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 14,
@@ -3728,15 +3728,15 @@
   "fonte": "BCB/SGS"
  },
  "saldo_pj": {
-  "score": 86.1,
+  "score": 85.5,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 60.9,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 14,
@@ -3744,15 +3744,15 @@
   "fonte": "BCB/SGS"
  },
  "saldo_total": {
-  "score": 86.1,
+  "score": 85.5,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 60.9,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 14,
@@ -3769,22 +3769,22 @@
    "transparencia": 100.0
   },
   "dias_sem_atualizar": 0,
-  "ultima_ref": "2026-12-28",
-  "n_obs": 5476,
+  "ultima_ref": "2026-12-29",
+  "n_obs": 5477,
   "n_revisoes": 0,
   "nome": "Meta para a taxa Selic",
   "fonte": "BCB/SGS"
  },
  "spread_pf": {
-  "score": 88.2,
+  "score": 87.6,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 74.9,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 9,
@@ -3792,15 +3792,15 @@
   "fonte": "BCB/SGS"
  },
  "spread_pj": {
-  "score": 86.1,
+  "score": 85.5,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 60.9,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 14,
@@ -3808,15 +3808,15 @@
   "fonte": "BCB/SGS"
  },
  "spread_total": {
-  "score": 86.5,
+  "score": 85.9,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 63.7,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 13,
@@ -3824,15 +3824,15 @@
   "fonte": "BCB/SGS"
  },
  "taxa_pf": {
-  "score": 88.6,
+  "score": 88.0,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 77.7,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 8,
@@ -3840,15 +3840,15 @@
   "fonte": "BCB/SGS"
  },
  "taxa_pj": {
-  "score": 86.5,
+  "score": 85.9,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 63.7,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 13,
@@ -3856,15 +3856,15 @@
   "fonte": "BCB/SGS"
  },
  "taxa_total": {
-  "score": 86.5,
+  "score": 85.9,
   "componentes": {
    "completude": 100.0,
-   "atualidade": 73.3,
+   "atualidade": 71.1,
    "historico": 100.0,
    "estabilidade": 63.7,
    "transparencia": 100.0
   },
-  "dias_sem_atualizar": 57,
+  "dias_sem_atualizar": 58,
   "ultima_ref": "2026-11-01",
   "n_obs": 179,
   "n_revisoes": 13,

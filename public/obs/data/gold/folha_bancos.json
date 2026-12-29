@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-28T20:20:46+00:00",
+ "gerado_em": "2026-12-29T17:41:09+00:00",
  "titulo": "Quem banca a folha dos servidores",
  "leiloes": [
   {
@@ -1234,6 +1234,15 @@
     "url": "https://pncp.gov.br/compras/18675975000185/2026/166"
    },
    {
+    "ente": "MUNICIPIO DE MACAUBAS",
+    "municipio": "Macaúbas",
+    "uf": "BA",
+    "modalidade": "Pregão - Eletrônico",
+    "situacao": "Divulgada no PNCP",
+    "publicacao": "2026-12-17",
+    "url": "https://pncp.gov.br/compras/13782461000105/2026/53"
+   },
+   {
     "ente": "MUNICIPIO DE VALENTE",
     "municipio": "Valente",
     "uf": "BA",
@@ -1250,15 +1259,6 @@
     "situacao": "Divulgada no PNCP",
     "publicacao": "2026-12-17",
     "url": "https://pncp.gov.br/compras/82892308000153/2026/276"
-   },
-   {
-    "ente": "MUNICIPIO DE CORDILHEIRA ALTA",
-    "municipio": "Cordilheira Alta",
-    "uf": "SC",
-    "modalidade": "Inexigibilidade",
-    "situacao": "Divulgada no PNCP",
-    "publicacao": "2026-12-17",
-    "url": "https://pncp.gov.br/compras/95990198000104/2026/133"
    }
   ],
   "criterio_if": "Heurística declarada sobre a razão social do fornecedor (denominações do sistema financeiro + marcas bancárias); contratos de software/assessoria de folha ficam fora pelo objeto. Contagem por CNPJ-raiz do fornecedor, como registrado pelo próprio ente no PNCP.",
