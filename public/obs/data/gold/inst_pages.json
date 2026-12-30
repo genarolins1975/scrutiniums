@@ -1,6 +1,6 @@
 {
  "ok": true,
- "gerado_em": "2026-11-26T20:21:55+00:00",
+ "gerado_em": "2026-12-30T19:52:15+00:00",
  "nota": "Entrega inicial (§22): 3 pilotos antes de escalar. Nível de consolidação disponível: conglomerado prudencial (IF.data tipo 2).",
  "paginas": [
   {
@@ -19,17 +19,17 @@
     "capital": "aberto",
     "modelo": "banco universal",
     "consolidacao": "Conglomerado prudencial (IF.data tipo 2) — visões 'instituição individual' e 'conglomerado financeiro' não integradas nesta versão (sem alternância simulada)",
-    "data_base": "2026-T2",
-    "atualizado_em": "2026-11-26T20:21:54+00:00",
+    "data_base": "2026-T3",
+    "atualizado_em": "2026-12-30T19:52:14+00:00",
     "aviso_pares": null
    },
    "indicadores": [
     {
      "nome": "Ativos totais",
-     "valor": 2845762304464.61,
-     "periodo": "2026-T2",
-     "d_tri": 13455899392.1299,
-     "d_ano": 256229614487.8198,
+     "valor": 2944047305786.75,
+     "periodo": "2026-T3",
+     "d_tri": 98285001322.1401,
+     "d_ano": 254590485486.2798,
      "unit": "R$",
      "fonte": "BCB IF.data (Olinda, conglomerado prudencial)",
      "status": "observado regulatório",
@@ -217,17 +217,21 @@
       {
        "p": "2026-T2",
        "v": 2845762304464.61
+      },
+      {
+       "p": "2026-T3",
+       "v": 2944047305786.75
       }
      ],
-     "mediana_pares": 2043928672730.85,
+     "mediana_pares": 1342605587502.21,
      "percentil_pares": 100.0
     },
     {
      "nome": "Patrimônio líquido",
-     "valor": 216426188543.37,
-     "periodo": "2026-T2",
-     "d_tri": 7915364070.52,
-     "d_ano": 7420848161.02,
+     "valor": 227486416452.92,
+     "periodo": "2026-T3",
+     "d_tri": 11060227909.55,
+     "d_ano": 12164722070.33,
      "unit": "R$",
      "fonte": "BCB IF.data (Olinda, conglomerado prudencial)",
      "status": "observado regulatório",
@@ -415,17 +419,21 @@
       {
        "p": "2026-T2",
        "v": 216426188543.37
+      },
+      {
+       "p": "2026-T3",
+       "v": 227486416452.92
       }
      ],
-     "mediana_pares": 118367792299.28,
+     "mediana_pares": 100963019985.76,
      "percentil_pares": 100.0
     },
     {
      "nome": "Carteira de crédito",
-     "valor": 1190712067284.91,
-     "periodo": "2026-T2",
-     "d_tri": 13745600764.3298,
-     "d_ano": 83732719693.96,
+     "valor": 1208213276708.73,
+     "periodo": "2026-T3",
+     "d_tri": 17501209423.8201,
+     "d_ano": 89145356951.72,
      "unit": "R$",
      "fonte": "BCB IF.data (Olinda, conglomerado prudencial)",
      "status": "observado regulatório",
@@ -613,17 +621,21 @@
       {
        "p": "2026-T2",
        "v": 1190712067284.91
+      },
+      {
+       "p": "2026-T3",
+       "v": 1208213276708.73
       }
      ],
-     "mediana_pares": 928041484636.07,
-     "percentil_pares": 85.7
+     "mediana_pares": 544610993107.72,
+     "percentil_pares": 87.5
     },
     {
      "nome": "Lucro líquido (acumulado no ano IF.data — não é 12m móvel)",
-     "valor": 24035566659.77,
-     "periodo": "2026-T2",
-     "d_tri": 11976552371.42,
-     "d_ano": 1746183022.6502,
+     "valor": 12204722418.68,
+     "periodo": "2026-T3",
+     "d_tri": -11830844241.09,
+     "d_ano": 243007444.8999,
      "unit": "R$",
      "fonte": "BCB IF.data (Olinda, conglomerado prudencial)",
      "status": "observado regulatório",
@@ -811,17 +823,21 @@
       {
        "p": "2026-T2",
        "v": 24035566659.77
+      },
+      {
+       "p": "2026-T3",
+       "v": 12204722418.68
       }
      ],
-     "mediana_pares": 7524653494.37,
+     "mediana_pares": 2620992518.72,
      "percentil_pares": 100.0
     },
     {
      "nome": "Índice de Basileia",
-     "valor": 15.3516,
-     "periodo": "2026-T2",
-     "d_tri": 0.5819,
-     "d_ano": -1.1802,
+     "valor": 15.4488,
+     "periodo": "2026-T3",
+     "d_tri": 0.0971,
+     "d_ano": -0.9467,
      "unit": "%",
      "fonte": "BCB IF.data (interface, Informações de Capital)",
      "status": "observado regulatório",
@@ -849,17 +865,21 @@
       {
        "p": "2026-T2",
        "v": 15.3516
+      },
+      {
+       "p": "2026-T3",
+       "v": 15.4488
       }
      ],
-     "mediana_pares": 15.4543,
+     "mediana_pares": 15.5286,
      "percentil_pares": 40.0
     },
     {
      "nome": "Capital principal",
-     "valor": 12.3087,
-     "periodo": "2026-T2",
-     "d_tri": 0.3424,
-     "d_ano": -0.8071,
+     "valor": 12.6662,
+     "periodo": "2026-T3",
+     "d_tri": 0.3575,
+     "d_ano": -0.8059,
      "unit": "%",
      "fonte": "BCB IF.data (interface, Informações de Capital)",
      "status": "observado regulatório",
@@ -887,9 +907,13 @@
       {
        "p": "2026-T2",
        "v": 12.3087
+      },
+      {
+       "p": "2026-T3",
+       "v": 12.6662
       }
      ],
-     "mediana_pares": 11.5869,
+     "mediana_pares": 12.1331,
      "percentil_pares": 80.0
     },
     {
@@ -928,14 +952,14 @@
       }
      ],
      "mediana_pares": 6.9719,
-     "percentil_pares": 20.0
+     "percentil_pares": 0.0
     },
     {
      "nome": "Ativos ponderados pelo risco (RWA)",
-     "valor": 1343828469030.03,
-     "periodo": "2026-T2",
-     "d_tri": 33170569553.6799,
-     "d_ano": 107333047518.1301,
+     "valor": 1375272927926.36,
+     "periodo": "2026-T3",
+     "d_tri": 31444458896.3301,
+     "d_ano": 125802174684.9702,
      "unit": "R$",
      "fonte": "BCB IF.data (interface, Informações de Capital)",
      "status": "observado regulatório",
@@ -963,16 +987,20 @@
       {
        "p": "2026-T2",
        "v": 1343828469030.03
+      },
+      {
+       "p": "2026-T3",
+       "v": 1375272927926.36
       }
      ],
-     "mediana_pares": 1027578063175.31,
+     "mediana_pares": 1050765697691.04,
      "percentil_pares": 100.0
     }
    ],
    "calculados": [
     {
      "nome": "ROE do período (lucro acumulado ÷ PL)",
-     "valor": 11.11,
+     "valor": 5.37,
      "unit": "%",
      "fonte": "BCB IF.data (Olinda, conglomerado prudencial)",
      "status": "calculado",
@@ -980,7 +1008,7 @@
     },
     {
      "nome": "Carteira ÷ captações",
-     "valor": 53.7,
+     "valor": 53.0,
      "unit": "%",
      "fonte": "BCB IF.data (Olinda, conglomerado prudencial)",
      "status": "calculado",
@@ -988,7 +1016,7 @@
     },
     {
      "nome": "Participação na carteira (universo top-30)",
-     "valor": 16.12,
+     "valor": 16.1,
      "unit": "%",
      "fonte": "BCB IF.data (Olinda, conglomerado prudencial)",
      "status": "calculado",
@@ -1014,16 +1042,16 @@
     }
    ],
    "carteira_perfil": {
-    "hhi_setorial": 1645,
+    "hhi_setorial": 1637,
     "hhi_cobertura_pct": 76.7,
     "top_cnae": [
      [
       "industrias_de_transformacao",
-      28.1
+      27.5
      ],
      [
       "comercio_reparacao_de_veiculos_automotores_e_mot",
-      26.7
+      27.0
      ],
      [
       "outros",
@@ -1031,26 +1059,26 @@
      ],
      [
       "transporte_armazenagem_e_correio",
-      9.9
+      10.1
      ],
      [
       "construcao",
-      6.2
+      6.3
      ]
     ],
-    "pme_share_pct": 19.7,
+    "pme_share_pct": 20.4,
     "top_mod_pf": [
      [
       "habitacao",
-      30.5
+      31.0
      ],
      [
       "cartao_de_credito",
-      30.4
+      30.1
      ],
      [
       "emprestimo_com_consignacao_em_folha",
-      16.3
+      16.4
      ],
      [
       "outros_creditos",
@@ -1060,19 +1088,19 @@
     "top_mod_pj": [
      [
       "capital_de_giro",
-      38.7
+      39.3
      ],
      [
       "comercio_exterior",
-      13.2
+      14.0
      ],
      [
       "operacoes_com_recebiveis",
-      9.7
+      9.1
      ],
      [
-      "financiamento_de_infraestrutura_desenvolvimento_",
-      9.1
+      "outros_creditos",
+      8.6
      ]
     ]
    },
@@ -1081,98 +1109,98 @@
      "tipo": "CENÁRIO",
      "cenario": "severamente adverso",
      "delta_inad_pp": [
-      0.54,
-      1.26
+      0.53,
+      1.27
      ],
      "impacto_basileia_pp": [
       -0.5,
       -0.21
      ],
-     "basileia_atual_pct": 15.35,
+     "basileia_atual_pct": 15.45,
      "basileia_pos_choque_pct": [
-      14.85,
-      15.14
+      14.95,
+      15.24
      ],
      "metodo": "Δinad agregada (elasticidades × choques severos; elasticidades com sinal contraintuitivo são excluídas) × carteira × LGD 45% ÷ RWA. Aproximação: choque agregado aplicado uniformemente; sem mitigação de garantias/hedge."
     },
     "dimensoes_disponiveis": "6/6",
     "captacao": {
      "tipo": "DADO CALCULADO",
-     "custo_aa_pct": 8.0,
-     "meses_dre": 6,
+     "custo_aa_pct": 8.08,
+     "meses_dre": 3,
      "media_pontas": true,
-     "captacoes_brl": 2136173349813.06,
-     "dep_total_brl": 1143007756249.48,
-     "dep_captacoes_pct": 53.5,
+     "captacoes_brl": 2202819762015.32,
+     "dep_total_brl": 1172732663760.56,
+     "dep_captacoes_pct": 53.2,
      "mix_depositos_pct": {
       "vista": 11.2,
-      "poupanca": 15.1,
-      "prazo": 72.7,
-      "interfinanceiro": 0.9,
+      "poupanca": 14.4,
+      "prazo": 73.7,
+      "interfinanceiro": 0.5,
       "outros": 0.1
      },
-     "formula": "|despesa de juros de captações acumulada em 6 meses (DRE IF.data)| × 12/6 ÷ média das captações totais nas pontas atual e anterior",
+     "formula": "|despesa de juros de captações acumulada em 3 meses (DRE IF.data)| × 12/3 ÷ média das captações totais nas pontas atual e anterior",
      "limitacoes": "Aproximação: estoque de pontas de trimestre, não saldo médio diário; mistura funding de varejo e mercado; a DRE do IF.data acumula por semestre."
     },
     "modelo_negocio": {
-     "receita_servicos_pct": 39.9,
+     "receita_servicos_pct": 46.0,
      "receita_servicos_conceito": "serviços (pagamentos + tarifas + outras rendas) ÷ (resultado de intermediação financeira + serviços); DRE IF.data acumulada por semestre — proxy do peso de receitas de serviço, omitida quando a intermediação é negativa",
-     "eficiencia_pct": 61.2,
+     "eficiencia_pct": 72.1,
      "eficiencia_conceito": "(|despesas de pessoal| + |despesas administrativas|) ÷ (resultado de intermediação financeira + rendas de serviços), DRE IF.data do mesmo período — quanto MENOR, mais eficiente; omitido quando a intermediação é negativa. Não inclui despesas tributárias nem outras operacionais.",
-     "despesas_pessoal_brl": -13136021505.11,
-     "despesas_admin_brl": -15449912592.86,
-     "credito_ativo_pct": 41.8,
-     "captacoes_ativo_pct": 77.9
+     "despesas_pessoal_brl": -6989344194.01,
+     "despesas_admin_brl": -8430850847.92,
+     "credito_ativo_pct": 41.0,
+     "captacoes_ativo_pct": 77.5
     },
     "dimensoes": {
      "capital_basileia": {
-      "valor": 15.35,
+      "valor": 15.45,
       "percentil_pares": 40.0,
-      "mediana_pares": 15.4,
-      "q1_pares": 15.34,
-      "q3_pares": 15.53
+      "mediana_pares": 15.49,
+      "q1_pares": 15.18,
+      "q3_pares": 15.86
      },
      "rentabilidade": {
-      "valor": 11.11,
-      "percentil_pares": 71.4,
-      "mediana_pares": 7.02,
-      "q1_pares": 5.08,
-      "q3_pares": 11.29
+      "valor": 5.37,
+      "percentil_pares": 75.0,
+      "mediana_pares": 2.6,
+      "q1_pares": 2.07,
+      "q3_pares": 5.37
      },
      "alavancagem": {
-      "valor": 13.15,
-      "percentil_pares": 42.9,
-      "mediana_pares": 13.16,
-      "q1_pares": 11.07,
-      "q3_pares": 15.46
+      "valor": 12.94,
+      "percentil_pares": 37.5,
+      "mediana_pares": 13.3,
+      "q1_pares": 11.28,
+      "q3_pares": 13.95
      },
      "concentracao_credito": {
-      "valor": 41.84,
-      "percentil_pares": 57.1,
-      "mediana_pares": 41.47,
-      "q1_pares": 14.85,
-      "q3_pares": 44.11
+      "valor": 41.04,
+      "percentil_pares": 50.0,
+      "mediana_pares": 41.04,
+      "q1_pares": 19.74,
+      "q3_pares": 45.52
      },
      "dependencia_captacoes": {
-      "valor": 77.88,
-      "percentil_pares": 57.1,
-      "mediana_pares": 77.63,
-      "q1_pares": 55.65,
-      "q3_pares": 78.74
+      "valor": 77.5,
+      "percentil_pares": 50.0,
+      "mediana_pares": 77.5,
+      "q1_pares": 9.49,
+      "q3_pares": 78.86
      },
      "concentracao_setorial": {
-      "valor": 1645,
+      "valor": 1637,
       "percentil_pares": 100.0,
-      "mediana_pares": 1576.0,
-      "q1_pares": 1437.0,
-      "q3_pares": 1597.0
+      "mediana_pares": 1507.0,
+      "q1_pares": 1399.75,
+      "q3_pares": 1602.25
      }
     },
     "regra_editorial": "regra_nominal_v1"
    },
    "openfinance": {
     "organisation": "ITAÚ UNIBANCO",
-    "chamadas_semana": 7528381956.0,
+    "chamadas_semana": 7147946058.0,
     "share_pct": 8.8,
     "familias_api": null,
     "papeis": null,
@@ -1220,7 +1248,7 @@
     {
      "severidade": "atencao",
      "indicador": "Crescimento da carteira (4 trim.)",
-     "valor": 154.4,
+     "valor": 158.1,
      "benchmark": 30,
      "periodo": "12m",
      "fonte": "BCB IF.data (Olinda, conglomerado prudencial)",
@@ -1229,42 +1257,42 @@
    ],
    "sintese": [
     {
-     "frase": "Itaú Unibanco é um conglomerado prudencial S1 — grandes (≥10% do PIB ou atividade internacional) com ativos de R$ 2845.8 bi e carteira de R$ 1190.7 bi (2026-T2).",
-     "base": "IF.data 202606; observado regulatório",
+     "frase": "Itaú Unibanco é um conglomerado prudencial S1 — grandes (≥10% do PIB ou atividade internacional) com ativos de R$ 2944.0 bi e carteira de R$ 1208.2 bi (2026-T3).",
+     "base": "IF.data 202609; observado regulatório",
      "status": "observado regulatório"
     },
     {
-     "frase": "Setores identificados na carteira PJ: industrias de transformacao (28.1%), comercio reparacao de veiculos automotores e mot (26.7%), transporte armazenagem e correio (9.9%) — 23.3% da carteira não é setorialmente individualizado pela fonte ('outros'); HHI setorial (piso) 1645.",
+     "frase": "Setores identificados na carteira PJ: industrias de transformacao (27.5%), comercio reparacao de veiculos automotores e mot (27.0%), transporte armazenagem e correio (10.1%) — 23.3% da carteira não é setorialmente individualizado pela fonte ('outros'); HHI setorial (piso) 1637.",
      "base": "IF.data carteiras por CNAE (observado); shares calculadas",
      "status": "calculado"
     },
     {
-     "frase": "Micro e pequenas empresas representam 19.7% da carteira PJ classificada por porte.",
+     "frase": "Micro e pequenas empresas representam 20.4% da carteira PJ classificada por porte.",
      "base": "IF.data carteira por porte (observado)",
      "status": "calculado"
     },
     {
-     "frase": "Basileia de 15.35% em 2026-T2 (alta vs. trimestre anterior).",
+     "frase": "Basileia de 15.45% em 2026-T3 (alta vs. trimestre anterior).",
      "base": "IF.data Informações de Capital (observado regulatório)",
      "status": "observado regulatório"
     },
     {
-     "frase": "Em cenário severamente adverso, a Basileia ficaria entre 14.85% e 15.14% (intervalo, condicional às hipóteses).",
+     "frase": "Em cenário severamente adverso, a Basileia ficaria entre 14.95% e 15.24% (intervalo, condicional às hipóteses).",
      "base": "Cenário do Observatório (elasticidades empíricas + LGD 45% ÷ RWA)",
      "status": "cenário"
     },
     {
-     "frase": "Custo de captação estimado em 8.0% a.a. (|despesa de juros de captações acumulada em 6 meses (DRE IF.data)| × 12/6 ÷ média das captações totais nas pontas atual e anterior) — estimativa sobre estoques de ponta, não saldo médio diário.",
+     "frase": "Custo de captação estimado em 8.08% a.a. (|despesa de juros de captações acumulada em 3 meses (DRE IF.data)| × 12/3 ÷ média das captações totais nas pontas atual e anterior) — estimativa sobre estoques de ponta, não saldo médio diário.",
      "base": "IF.data UI (passivo + DRE); cálculo do Observatório com fórmula declarada",
      "status": "calculado"
     },
     {
-     "frase": "Receitas de serviços respondem por 39.9% da receita operacional (serviços ÷ intermediação + serviços, DRE IF.data).",
+     "frase": "Receitas de serviços respondem por 46.0% da receita operacional (serviços ÷ intermediação + serviços, DRE IF.data).",
      "base": "IF.data UI (DRE); cálculo do Observatório",
      "status": "calculado"
     },
     {
-     "frase": "Índice de eficiência de 61.2% (pessoal + administrativas ÷ receita operacional do mesmo período — quanto menor, mais eficiente).",
+     "frase": "Índice de eficiência de 72.1% (pessoal + administrativas ÷ receita operacional do mesmo período — quanto menor, mais eficiente).",
      "base": "IF.data UI (DRE); cálculo do Observatório",
      "status": "calculado"
     },
@@ -1301,17 +1329,17 @@
     "capital": "fechado",
     "modelo": "banco médio (crédito a empresas e consignado)",
     "consolidacao": "Conglomerado prudencial (IF.data tipo 2) — visões 'instituição individual' e 'conglomerado financeiro' não integradas nesta versão (sem alternância simulada)",
-    "data_base": "2026-T2",
-    "atualizado_em": "2026-11-26T20:21:54+00:00",
+    "data_base": "2026-T3",
+    "atualizado_em": "2026-12-30T19:52:14+00:00",
     "aviso_pares": null
    },
    "indicadores": [
     {
      "nome": "Ativos totais",
-     "valor": 107666101778.98,
-     "periodo": "2026-T2",
-     "d_tri": 11065015570.16,
-     "d_ano": 21535751899.89,
+     "valor": 107712974088.65,
+     "periodo": "2026-T3",
+     "d_tri": 46872309.67,
+     "d_ano": 16920893447.64,
      "unit": "R$",
      "fonte": "BCB IF.data (Olinda, conglomerado prudencial)",
      "status": "observado regulatório",
@@ -1487,17 +1515,21 @@
       {
        "p": "2026-T2",
        "v": 107666101778.98
+      },
+      {
+       "p": "2026-T3",
+       "v": 107712974088.65
       }
      ],
-     "mediana_pares": 24178316109.3,
-     "percentil_pares": 96.8
+     "mediana_pares": 26948869839.23,
+     "percentil_pares": 95.2
     },
     {
      "nome": "Patrimônio líquido",
-     "valor": 7655721350.67,
-     "periodo": "2026-T2",
-     "d_tri": 299098906.33,
-     "d_ano": -11183749.75,
+     "valor": 8440042194.0,
+     "periodo": "2026-T3",
+     "d_tri": 784320843.33,
+     "d_ano": 459621757.62,
      "unit": "R$",
      "fonte": "BCB IF.data (Olinda, conglomerado prudencial)",
      "status": "observado regulatório",
@@ -1673,17 +1705,21 @@
       {
        "p": "2026-T2",
        "v": 7655721350.67
+      },
+      {
+       "p": "2026-T3",
+       "v": 8440042194.0
       }
      ],
-     "mediana_pares": 2922068874.27,
-     "percentil_pares": 95.2
+     "mediana_pares": 3013446934.53,
+     "percentil_pares": 96.8
     },
     {
      "nome": "Carteira de crédito",
-     "valor": 63321103247.21,
-     "periodo": "2026-T2",
-     "d_tri": 3211704594.7,
-     "d_ano": 8697153804.81,
+     "valor": 63952221960.91,
+     "periodo": "2026-T3",
+     "d_tri": 631118713.7,
+     "d_ano": 11694778946.14,
      "unit": "R$",
      "fonte": "BCB IF.data (Olinda, conglomerado prudencial)",
      "status": "observado regulatório",
@@ -1859,17 +1895,21 @@
       {
        "p": "2026-T2",
        "v": 63321103247.21
+      },
+      {
+       "p": "2026-T3",
+       "v": 63952221960.91
       }
      ],
-     "mediana_pares": 10633464861.61,
+     "mediana_pares": 9912824254.24,
      "percentil_pares": 98.4
     },
     {
      "nome": "Lucro líquido (acumulado no ano IF.data — não é 12m móvel)",
-     "valor": 901620603.12,
-     "periodo": "2026-T2",
-     "d_tri": 460335000.96,
-     "d_ano": 33899849.52,
+     "valor": 452786701.47,
+     "periodo": "2026-T3",
+     "d_tri": -448833901.65,
+     "d_ano": -20471589.3,
      "unit": "R$",
      "fonte": "BCB IF.data (Olinda, conglomerado prudencial)",
      "status": "observado regulatório",
@@ -2045,17 +2085,21 @@
       {
        "p": "2026-T2",
        "v": 901620603.12
+      },
+      {
+       "p": "2026-T3",
+       "v": 452786701.47
       }
      ],
-     "mediana_pares": 138158081.79,
+     "mediana_pares": 62162931.05,
      "percentil_pares": 96.8
     },
     {
      "nome": "Índice de Basileia",
-     "valor": 12.8353,
-     "periodo": "2026-T2",
-     "d_tri": -0.7102,
-     "d_ano": -1.0908,
+     "valor": 14.3275,
+     "periodo": "2026-T3",
+     "d_tri": 1.4922,
+     "d_ano": -0.7042,
      "unit": "%",
      "fonte": "BCB IF.data (interface, Informações de Capital)",
      "status": "observado regulatório",
@@ -2083,17 +2127,21 @@
       {
        "p": "2026-T2",
        "v": 12.8353
+      },
+      {
+       "p": "2026-T3",
+       "v": 14.3275
       }
      ],
-     "mediana_pares": 16.1796,
-     "percentil_pares": 8.5
+     "mediana_pares": 16.2265,
+     "percentil_pares": 31.0
     },
     {
      "nome": "Capital principal",
-     "valor": 9.3461,
-     "periodo": "2026-T2",
-     "d_tri": -0.4237,
-     "d_ano": -2.4818,
+     "valor": 10.584,
+     "periodo": "2026-T3",
+     "d_tri": 1.2379,
+     "d_ano": -2.1642,
      "unit": "%",
      "fonte": "BCB IF.data (interface, Informações de Capital)",
      "status": "observado regulatório",
@@ -2121,17 +2169,21 @@
       {
        "p": "2026-T2",
        "v": 9.3461
+      },
+      {
+       "p": "2026-T3",
+       "v": 10.584
       }
      ],
-     "mediana_pares": 14.9658,
-     "percentil_pares": 6.8
+     "mediana_pares": 15.1015,
+     "percentil_pares": 13.8
     },
     {
      "nome": "Razão de alavancagem",
-     "valor": 8.8563,
-     "periodo": "2026-T2",
-     "d_tri": -0.7262,
-     "d_ano": -0.9875,
+     "valor": 9.892,
+     "periodo": "2026-T3",
+     "d_tri": 1.0357,
+     "d_ano": 0.0224,
      "unit": "%",
      "fonte": "BCB IF.data (interface, Informações de Capital)",
      "status": "observado regulatório",
@@ -2159,17 +2211,21 @@
       {
        "p": "2026-T2",
        "v": 8.8563
+      },
+      {
+       "p": "2026-T3",
+       "v": 9.892
       }
      ],
-     "mediana_pares": 9.8646,
-     "percentil_pares": 39.6
+     "mediana_pares": 9.892,
+     "percentil_pares": 50.9
     },
     {
      "nome": "Ativos ponderados pelo risco (RWA)",
-     "valor": 64341903318.41,
-     "periodo": "2026-T2",
-     "d_tri": 3360553925.11,
-     "d_ano": 8796373805.65,
+     "valor": 65011004755.08,
+     "periodo": "2026-T3",
+     "d_tri": 669101436.67,
+     "d_ano": 11398034589.92,
      "unit": "R$",
      "fonte": "BCB IF.data (interface, Informações de Capital)",
      "status": "observado regulatório",
@@ -2197,16 +2253,20 @@
       {
        "p": "2026-T2",
        "v": 64341903318.41
+      },
+      {
+       "p": "2026-T3",
+       "v": 65011004755.08
       }
      ],
-     "mediana_pares": 12305166463.47,
+     "mediana_pares": 12376258062.63,
      "percentil_pares": 98.3
     }
    ],
    "calculados": [
     {
      "nome": "ROE do período (lucro acumulado ÷ PL)",
-     "valor": 11.78,
+     "valor": 5.36,
      "unit": "%",
      "fonte": "BCB IF.data (Olinda, conglomerado prudencial)",
      "status": "calculado",
@@ -2214,7 +2274,7 @@
     },
     {
      "nome": "Carteira ÷ captações",
-     "valor": 70.5,
+     "valor": 72.8,
      "unit": "%",
      "fonte": "BCB IF.data (Olinda, conglomerado prudencial)",
      "status": "calculado",
@@ -2222,7 +2282,7 @@
     },
     {
      "nome": "Participação na carteira (universo top-30)",
-     "valor": 0.86,
+     "valor": 0.85,
      "unit": "%",
      "fonte": "BCB IF.data (Olinda, conglomerado prudencial)",
      "status": "calculado",
@@ -2248,65 +2308,65 @@
     }
    ],
    "carteira_perfil": {
-    "hhi_setorial": 1508,
-    "hhi_cobertura_pct": 73.4,
+    "hhi_setorial": 1528,
+    "hhi_cobertura_pct": 72.8,
     "top_cnae": [
      [
       "comercio_reparacao_de_veiculos_automotores_e_mot",
-      28.0
+      27.9
      ],
      [
       "outros",
-      26.6
+      27.2
      ],
      [
       "industrias_de_transformacao",
-      25.4
+      26.0
      ],
      [
       "transporte_armazenagem_e_correio",
       6.2
      ],
      [
-      "administracao_publica_defesa_e_seguridade_social",
+      "construcao",
       4.4
      ]
     ],
-    "pme_share_pct": 8.4,
+    "pme_share_pct": 8.6,
     "top_mod_pf": [
      [
       "emprestimo_com_consignacao_em_folha",
-      62.2
+      62.6
      ],
      [
       "veiculos",
-      17.3
+      18.2
      ],
      [
       "cartao_de_credito",
-      10.6
+      10.1
      ],
      [
       "outros_creditos",
-      8.8
+      8.0
      ]
     ],
     "top_mod_pj": [
      [
       "operacoes_com_recebiveis",
-      45.3
-     ],
-     [
-      "capital_de_giro",
-      17.3
+      45.7
      ],
      [
       "investimento",
-      16.0
+      16.5
+     ],
+     [
+      "capital_de_giro",
+      16.1
      ],
      [
       "comercio_exterior",
-      10.0
+      9.5
      ]
     ]
    },
@@ -2315,91 +2375,68 @@
      "tipo": "CENÁRIO",
      "cenario": "severamente adverso",
      "delta_inad_pp": [
-      0.54,
-      1.26
+      0.53,
+      1.27
      ],
      "impacto_basileia_pp": [
       -0.56,
       -0.24
      ],
-     "basileia_atual_pct": 12.84,
+     "basileia_atual_pct": 14.33,
      "basileia_pos_choque_pct": [
-      12.28,
-      12.6
+      13.76,
+      14.09
      ],
      "metodo": "Δinad agregada (elasticidades × choques severos; elasticidades com sinal contraintuitivo são excluídas) × carteira × LGD 45% ÷ RWA. Aproximação: choque agregado aplicado uniformemente; sem mitigação de garantias/hedge."
     },
     "dimensoes_disponiveis": "6/6",
-    "captacao": {
-     "tipo": "DADO CALCULADO",
-     "custo_aa_pct": 10.32,
-     "meses_dre": 6,
-     "media_pontas": true,
-     "captacoes_brl": 89777746601.13,
-     "dep_total_brl": 30383020817.23,
-     "dep_captacoes_pct": 33.8,
-     "mix_depositos_pct": {
-      "vista": 9.7,
-      "poupanca": 0.0,
-      "prazo": 87.9,
-      "interfinanceiro": 2.4,
-      "outros": 0.0
-     },
-     "formula": "|despesa de juros de captações acumulada em 6 meses (DRE IF.data)| × 12/6 ÷ média das captações totais nas pontas atual e anterior",
-     "limitacoes": "Aproximação: estoque de pontas de trimestre, não saldo médio diário; mistura funding de varejo e mercado; a DRE do IF.data acumula por semestre."
-    },
+    "captacao": null,
     "modelo_negocio": {
-     "receita_servicos_pct": 18.0,
-     "receita_servicos_conceito": "serviços (pagamentos + tarifas + outras rendas) ÷ (resultado de intermediação financeira + serviços); DRE IF.data acumulada por semestre — proxy do peso de receitas de serviço, omitida quando a intermediação é negativa",
-     "eficiencia_pct": 62.5,
-     "eficiencia_conceito": "(|despesas de pessoal| + |despesas administrativas|) ÷ (resultado de intermediação financeira + rendas de serviços), DRE IF.data do mesmo período — quanto MENOR, mais eficiente; omitido quando a intermediação é negativa. Não inclui despesas tributárias nem outras operacionais.",
-     "despesas_pessoal_brl": -513813260.19,
-     "despesas_admin_brl": -569997094.23,
-     "credito_ativo_pct": 58.8,
-     "captacoes_ativo_pct": 83.4
+     "credito_ativo_pct": 59.4,
+     "captacoes_ativo_pct": 81.6
     },
     "dimensoes": {
      "capital_basileia": {
-      "valor": 12.84,
-      "percentil_pares": 8.6,
-      "mediana_pares": 16.18,
-      "q1_pares": 13.89,
-      "q3_pares": 22.02
+      "valor": 14.33,
+      "percentil_pares": 31.0,
+      "mediana_pares": 16.23,
+      "q1_pares": 13.8,
+      "q3_pares": 20.78
      },
      "rentabilidade": {
-      "valor": 11.78,
-      "percentil_pares": 90.5,
-      "mediana_pares": 5.44,
-      "q1_pares": 2.83,
-      "q3_pares": 8.11
+      "valor": 5.36,
+      "percentil_pares": 83.9,
+      "mediana_pares": 2.63,
+      "q1_pares": 1.17,
+      "q3_pares": 4.08
      },
      "alavancagem": {
-      "valor": 14.06,
-      "percentil_pares": 66.7,
-      "mediana_pares": 10.5,
-      "q1_pares": 6.51,
-      "q3_pares": 16.24
+      "valor": 12.76,
+      "percentil_pares": 61.3,
+      "mediana_pares": 10.95,
+      "q1_pares": 6.94,
+      "q3_pares": 16.32
      },
      "concentracao_credito": {
-      "valor": 58.81,
-      "percentil_pares": 69.8,
-      "mediana_pares": 47.09,
-      "q1_pares": 14.02,
-      "q3_pares": 68.16
+      "valor": 59.37,
+      "percentil_pares": 71.0,
+      "mediana_pares": 47.78,
+      "q1_pares": 10.96,
+      "q3_pares": 68.52
      },
      "dependencia_captacoes": {
-      "valor": 83.39,
-      "percentil_pares": 81.0,
-      "mediana_pares": 72.89,
-      "q1_pares": 47.62,
-      "q3_pares": 82.12
+      "valor": 81.59,
+      "percentil_pares": 77.4,
+      "mediana_pares": 73.48,
+      "q1_pares": 53.64,
+      "q3_pares": 81.16
      },
      "concentracao_setorial": {
-      "valor": 1508,
-      "percentil_pares": 2.9,
-      "mediana_pares": 2433.0,
-      "q1_pares": 2037.0,
-      "q3_pares": 3887.0
+      "valor": 1528,
+      "percentil_pares": 5.9,
+      "mediana_pares": 2400.0,
+      "q1_pares": 1961.0,
+      "q3_pares": 4340.0
      }
     },
     "regra_editorial": "regra_nominal_v1"
@@ -2446,17 +2483,8 @@
    "alertas": [
     {
      "severidade": "atencao",
-     "indicador": "Índice de Basileia",
-     "valor": 12.84,
-     "benchmark": 13.55,
-     "periodo": "2026-T2",
-     "fonte": "BCB IF.data (interface, Informações de Capital)",
-     "justificativa": "Queda superior a 0,5 p.p. no trimestre."
-    },
-    {
-     "severidade": "atencao",
      "indicador": "Crescimento da carteira (4 trim.)",
-     "valor": 362.9,
+     "valor": 367.5,
      "benchmark": 30,
      "periodo": "12m",
      "fonte": "BCB IF.data (Olinda, conglomerado prudencial)",
@@ -2465,44 +2493,29 @@
    ],
    "sintese": [
     {
-     "frase": "Banco Daycoval é um conglomerado prudencial S3 — porte entre 0,1% e 1% do PIB com ativos de R$ 107.7 bi e carteira de R$ 63.3 bi (2026-T2).",
-     "base": "IF.data 202606; observado regulatório",
+     "frase": "Banco Daycoval é um conglomerado prudencial S3 — porte entre 0,1% e 1% do PIB com ativos de R$ 107.7 bi e carteira de R$ 64.0 bi (2026-T3).",
+     "base": "IF.data 202609; observado regulatório",
      "status": "observado regulatório"
     },
     {
-     "frase": "Setores identificados na carteira PJ: comercio reparacao de veiculos automotores e mot (28.0%), industrias de transformacao (25.4%), transporte armazenagem e correio (6.2%) — 26.6% da carteira não é setorialmente individualizado pela fonte ('outros'); HHI setorial (piso) 1508.",
+     "frase": "Setores identificados na carteira PJ: comercio reparacao de veiculos automotores e mot (27.9%), industrias de transformacao (26.0%), transporte armazenagem e correio (6.2%) — 27.2% da carteira não é setorialmente individualizado pela fonte ('outros'); HHI setorial (piso) 1528.",
      "base": "IF.data carteiras por CNAE (observado); shares calculadas",
      "status": "calculado"
     },
     {
-     "frase": "Micro e pequenas empresas representam 8.4% da carteira PJ classificada por porte.",
+     "frase": "Micro e pequenas empresas representam 8.6% da carteira PJ classificada por porte.",
      "base": "IF.data carteira por porte (observado)",
      "status": "calculado"
     },
     {
-     "frase": "Basileia de 12.84% em 2026-T2 (queda vs. trimestre anterior).",
+     "frase": "Basileia de 14.33% em 2026-T3 (alta vs. trimestre anterior).",
      "base": "IF.data Informações de Capital (observado regulatório)",
      "status": "observado regulatório"
     },
     {
-     "frase": "Em cenário severamente adverso, a Basileia ficaria entre 12.28% e 12.6% (intervalo, condicional às hipóteses).",
+     "frase": "Em cenário severamente adverso, a Basileia ficaria entre 13.76% e 14.09% (intervalo, condicional às hipóteses).",
      "base": "Cenário do Observatório (elasticidades empíricas + LGD 45% ÷ RWA)",
      "status": "cenário"
-    },
-    {
-     "frase": "Custo de captação estimado em 10.32% a.a. (|despesa de juros de captações acumulada em 6 meses (DRE IF.data)| × 12/6 ÷ média das captações totais nas pontas atual e anterior) — estimativa sobre estoques de ponta, não saldo médio diário.",
-     "base": "IF.data UI (passivo + DRE); cálculo do Observatório com fórmula declarada",
-     "status": "calculado"
-    },
-    {
-     "frase": "Receitas de serviços respondem por 18.0% da receita operacional (serviços ÷ intermediação + serviços, DRE IF.data).",
-     "base": "IF.data UI (DRE); cálculo do Observatório",
-     "status": "calculado"
-    },
-    {
-     "frase": "Índice de eficiência de 62.5% (pessoal + administrativas ÷ receita operacional do mesmo período — quanto menor, mais eficiente).",
-     "base": "IF.data UI (DRE); cálculo do Observatório",
-     "status": "calculado"
     },
     {
      "frase": "No Ranking de Reclamações do BCB (2026-T3), índice 71.51 (posição 41 do arquivo) — indicador operacional/reputacional, não de solvência.",
@@ -2532,17 +2545,17 @@
     "capital": "fechado",
     "modelo": "financeira de montadora (financiamento de veículos)",
     "consolidacao": "Conglomerado prudencial (IF.data tipo 2) — visões 'instituição individual' e 'conglomerado financeiro' não integradas nesta versão (sem alternância simulada)",
-    "data_base": "2026-T2",
-    "atualizado_em": "2026-11-26T20:21:54+00:00",
+    "data_base": "2026-T3",
+    "atualizado_em": "2026-12-30T19:52:14+00:00",
     "aviso_pares": "Modelo de negócio de financeira de montadora: a comparação com o grupo prudencial S3 (bancos diversificados) tem limitações — usar a mediana dos pares com cautela."
    },
    "indicadores": [
     {
      "nome": "Ativos totais",
-     "valor": 61250495431.21,
-     "periodo": "2026-T2",
-     "d_tri": 2956593021.54,
-     "d_ano": null,
+     "valor": 60403383207.08,
+     "periodo": "2026-T3",
+     "d_tri": -847112224.13,
+     "d_ano": 3097852852.74,
      "unit": "R$",
      "fonte": "BCB IF.data (Olinda, conglomerado prudencial)",
      "status": "observado regulatório",
@@ -2726,17 +2739,21 @@
       {
        "p": "2026-T2",
        "v": 61250495431.21
+      },
+      {
+       "p": "2026-T3",
+       "v": 60403383207.08
       }
      ],
-     "mediana_pares": 24178316109.3,
-     "percentil_pares": 85.7
+     "mediana_pares": 26948869839.23,
+     "percentil_pares": 83.9
     },
     {
      "nome": "Patrimônio líquido",
-     "valor": 5264244028.71,
-     "periodo": "2026-T2",
-     "d_tri": 16136571.04,
-     "d_ano": null,
+     "valor": 5270049875.36,
+     "periodo": "2026-T3",
+     "d_tri": 5805846.65,
+     "d_ano": 159074592.29,
      "unit": "R$",
      "fonte": "BCB IF.data (Olinda, conglomerado prudencial)",
      "status": "observado regulatório",
@@ -2920,17 +2937,21 @@
       {
        "p": "2026-T2",
        "v": 5264244028.71
+      },
+      {
+       "p": "2026-T3",
+       "v": 5270049875.36
       }
      ],
-     "mediana_pares": 2922068874.27,
-     "percentil_pares": 77.8
+     "mediana_pares": 3013446934.53,
+     "percentil_pares": 79.0
     },
     {
      "nome": "Carteira de crédito",
-     "valor": 50345581739.39,
-     "periodo": "2026-T2",
-     "d_tri": 2029802489.82,
-     "d_ano": null,
+     "valor": 51094863982.33,
+     "periodo": "2026-T3",
+     "d_tri": 749282242.94,
+     "d_ano": 3867157179.18,
      "unit": "R$",
      "fonte": "BCB IF.data (Olinda, conglomerado prudencial)",
      "status": "observado regulatório",
@@ -3114,17 +3135,21 @@
       {
        "p": "2026-T2",
        "v": 50345581739.39
+      },
+      {
+       "p": "2026-T3",
+       "v": 51094863982.33
       }
      ],
-     "mediana_pares": 10633464861.61,
+     "mediana_pares": 9912824254.24,
      "percentil_pares": 96.8
     },
     {
      "nome": "Lucro líquido (acumulado no ano IF.data — não é 12m móvel)",
-     "valor": -203091130.15,
-     "periodo": "2026-T2",
-     "d_tri": -91209484.82,
-     "d_ano": null,
+     "valor": -21369097.64,
+     "periodo": "2026-T3",
+     "d_tri": 181722032.51,
+     "d_ano": -73495960.2,
      "unit": "R$",
      "fonte": "BCB IF.data (Olinda, conglomerado prudencial)",
      "status": "observado regulatório",
@@ -3308,17 +3333,21 @@
       {
        "p": "2026-T2",
        "v": -203091130.15
+      },
+      {
+       "p": "2026-T3",
+       "v": -21369097.64
       }
      ],
-     "mediana_pares": 138158081.79,
-     "percentil_pares": 1.6
+     "mediana_pares": 62162931.05,
+     "percentil_pares": 9.7
     },
     {
      "nome": "Índice de Basileia",
-     "valor": 12.4903,
-     "periodo": "2026-T2",
-     "d_tri": -0.326,
-     "d_ano": -0.3072,
+     "valor": 12.4642,
+     "periodo": "2026-T3",
+     "d_tri": -0.0261,
+     "d_ano": -0.5119,
      "unit": "%",
      "fonte": "BCB IF.data (interface, Informações de Capital)",
      "status": "observado regulatório",
@@ -3346,17 +3375,21 @@
       {
        "p": "2026-T2",
        "v": 12.4903
+      },
+      {
+       "p": "2026-T3",
+       "v": 12.4642
       }
      ],
-     "mediana_pares": 16.1796,
-     "percentil_pares": 3.4
+     "mediana_pares": 16.2265,
+     "percentil_pares": 1.7
     },
     {
      "nome": "Capital principal",
-     "valor": 10.9296,
-     "periodo": "2026-T2",
-     "d_tri": -0.5017,
-     "d_ano": -0.2655,
+     "valor": 10.8707,
+     "periodo": "2026-T3",
+     "d_tri": -0.0589,
+     "d_ano": -0.6577,
      "unit": "%",
      "fonte": "BCB IF.data (interface, Informações de Capital)",
      "status": "observado regulatório",
@@ -3384,17 +3417,21 @@
       {
        "p": "2026-T2",
        "v": 10.9296
+      },
+      {
+       "p": "2026-T3",
+       "v": 10.8707
       }
      ],
-     "mediana_pares": 14.9658,
-     "percentil_pares": 20.3
+     "mediana_pares": 15.1015,
+     "percentil_pares": 19.0
     },
     {
      "nome": "Razão de alavancagem",
-     "valor": 8.4208,
-     "periodo": "2026-T2",
-     "d_tri": -0.5613,
-     "d_ano": -0.5288,
+     "valor": 8.6038,
+     "periodo": "2026-T3",
+     "d_tri": 0.1829,
+     "d_ano": -0.3392,
      "unit": "%",
      "fonte": "BCB IF.data (interface, Informações de Capital)",
      "status": "observado regulatório",
@@ -3422,17 +3459,21 @@
       {
        "p": "2026-T2",
        "v": 8.4208
+      },
+      {
+       "p": "2026-T3",
+       "v": 8.6038
       }
      ],
-     "mediana_pares": 9.8646,
-     "percentil_pares": 35.8
+     "mediana_pares": 9.892,
+     "percentil_pares": 40.0
     },
     {
      "nome": "Ativos ponderados pelo risco (RWA)",
-     "valor": 43438113256.41,
-     "periodo": "2026-T2",
-     "d_tri": 1276670031.78,
-     "d_ano": 720198770.7,
+     "valor": 44105298302.62,
+     "periodo": "2026-T3",
+     "d_tri": 667185046.21,
+     "d_ano": 2629622925.07,
      "unit": "R$",
      "fonte": "BCB IF.data (interface, Informações de Capital)",
      "status": "observado regulatório",
@@ -3460,16 +3501,20 @@
       {
        "p": "2026-T2",
        "v": 43438113256.41
+      },
+      {
+       "p": "2026-T3",
+       "v": 44105298302.62
       }
      ],
-     "mediana_pares": 12305166463.47,
-     "percentil_pares": 91.5
+     "mediana_pares": 12376258062.63,
+     "percentil_pares": 87.9
     }
    ],
    "calculados": [
     {
      "nome": "ROE do período (lucro acumulado ÷ PL)",
-     "valor": -3.86,
+     "valor": -0.41,
      "unit": "%",
      "fonte": "BCB IF.data (Olinda, conglomerado prudencial)",
      "status": "calculado",
@@ -3477,7 +3522,7 @@
     },
     {
      "nome": "Carteira ÷ captações",
-     "valor": 105.1,
+     "valor": 107.4,
      "unit": "%",
      "fonte": "BCB IF.data (Olinda, conglomerado prudencial)",
      "status": "calculado",
@@ -3511,57 +3556,57 @@
     }
    ],
    "carteira_perfil": {
-    "hhi_setorial": 1746,
-    "hhi_cobertura_pct": 72.4,
+    "hhi_setorial": 1758,
+    "hhi_cobertura_pct": 72.3,
     "top_cnae": [
      [
       "comercio_reparacao_de_veiculos_automotores_e_mot",
-      29.2
+      30.2
      ],
      [
       "transporte_armazenagem_e_correio",
-      28.6
+      27.8
      ],
      [
       "outros",
-      27.6
+      27.7
      ],
      [
       "industrias_de_transformacao",
-      6.6
+      6.5
      ],
      [
       "construcao",
-      5.4
+      5.3
      ]
     ],
-    "pme_share_pct": 32.7,
+    "pme_share_pct": 33.1,
     "top_mod_pf": [
      [
       "veiculos",
       99.7
      ],
      [
-      "emprestimo_sem_consignacao_em_folha",
-      0.2
+      "emprestimo_com_consignacao_em_folha",
+      0.1
      ],
      [
-      "emprestimo_com_consignacao_em_folha",
+      "emprestimo_sem_consignacao_em_folha",
       0.1
      ]
     ],
     "top_mod_pj": [
      [
       "investimento",
-      71.6
+      71.0
      ],
      [
       "operacoes_com_recebiveis",
-      26.5
+      27.3
      ],
      [
       "financiamento_de_infraestrutura_desenvolvimento_",
-      1.3
+      1.2
      ],
      [
       "capital_de_giro",
@@ -3574,91 +3619,91 @@
      "tipo": "CENÁRIO",
      "cenario": "severamente adverso",
      "delta_inad_pp": [
-      0.54,
-      1.26
+      0.53,
+      1.27
      ],
      "impacto_basileia_pp": [
       -0.66,
       -0.28
      ],
-     "basileia_atual_pct": 12.49,
+     "basileia_atual_pct": 12.46,
      "basileia_pos_choque_pct": [
-      11.83,
-      12.21
+      11.8,
+      12.19
      ],
      "metodo": "Δinad agregada (elasticidades × choques severos; elasticidades com sinal contraintuitivo são excluídas) × carteira × LGD 45% ÷ RWA. Aproximação: choque agregado aplicado uniformemente; sem mitigação de garantias/hedge."
     },
     "dimensoes_disponiveis": "6/6",
     "captacao": {
      "tipo": "DADO CALCULADO",
-     "custo_aa_pct": 15.43,
-     "meses_dre": 6,
+     "custo_aa_pct": 13.2,
+     "meses_dre": 3,
      "media_pontas": true,
-     "captacoes_brl": 47526237078.92,
-     "dep_total_brl": 29619644870.93,
-     "dep_captacoes_pct": 62.3,
+     "captacoes_brl": 47563529566.72,
+     "dep_total_brl": 27941085197.46,
+     "dep_captacoes_pct": 58.7,
      "mix_depositos_pct": {
       "vista": 0.0,
       "poupanca": 0.0,
-      "prazo": 64.3,
-      "interfinanceiro": 35.7,
+      "prazo": 63.0,
+      "interfinanceiro": 37.0,
       "outros": 0.0
      },
-     "formula": "|despesa de juros de captações acumulada em 6 meses (DRE IF.data)| × 12/6 ÷ média das captações totais nas pontas atual e anterior",
+     "formula": "|despesa de juros de captações acumulada em 3 meses (DRE IF.data)| × 12/3 ÷ média das captações totais nas pontas atual e anterior",
      "limitacoes": "Aproximação: estoque de pontas de trimestre, não saldo médio diário; mistura funding de varejo e mercado; a DRE do IF.data acumula por semestre."
     },
     "modelo_negocio": {
-     "receita_servicos_pct": 31.0,
+     "receita_servicos_pct": 0.1,
      "receita_servicos_conceito": "serviços (pagamentos + tarifas + outras rendas) ÷ (resultado de intermediação financeira + serviços); DRE IF.data acumulada por semestre — proxy do peso de receitas de serviço, omitida quando a intermediação é negativa",
-     "eficiencia_pct": 76.8,
+     "eficiencia_pct": 38.5,
      "eficiencia_conceito": "(|despesas de pessoal| + |despesas administrativas|) ÷ (resultado de intermediação financeira + rendas de serviços), DRE IF.data do mesmo período — quanto MENOR, mais eficiente; omitido quando a intermediação é negativa. Não inclui despesas tributárias nem outras operacionais.",
-     "despesas_pessoal_brl": -4434254.56,
-     "despesas_admin_brl": -370090349.26,
-     "credito_ativo_pct": 82.2,
-     "captacoes_ativo_pct": 78.2
+     "despesas_pessoal_brl": -2529199.88,
+     "despesas_admin_brl": -213729210.24,
+     "credito_ativo_pct": 84.6,
+     "captacoes_ativo_pct": 78.7
     },
     "dimensoes": {
      "capital_basileia": {
-      "valor": 12.49,
-      "percentil_pares": 3.4,
-      "mediana_pares": 16.18,
-      "q1_pares": 13.89,
-      "q3_pares": 22.02
+      "valor": 12.46,
+      "percentil_pares": 1.7,
+      "mediana_pares": 16.23,
+      "q1_pares": 13.8,
+      "q3_pares": 20.78
      },
      "rentabilidade": {
-      "valor": -3.86,
-      "percentil_pares": 6.3,
-      "mediana_pares": 5.44,
-      "q1_pares": 2.83,
-      "q3_pares": 8.11
+      "valor": -0.41,
+      "percentil_pares": 11.3,
+      "mediana_pares": 2.63,
+      "q1_pares": 1.17,
+      "q3_pares": 4.08
      },
      "alavancagem": {
-      "valor": 11.64,
-      "percentil_pares": 55.6,
-      "mediana_pares": 10.5,
-      "q1_pares": 6.51,
-      "q3_pares": 16.24
+      "valor": 11.46,
+      "percentil_pares": 54.8,
+      "mediana_pares": 10.95,
+      "q1_pares": 6.94,
+      "q3_pares": 16.32
      },
      "concentracao_credito": {
-      "valor": 82.2,
-      "percentil_pares": 85.7,
-      "mediana_pares": 47.09,
-      "q1_pares": 14.02,
-      "q3_pares": 68.16
+      "valor": 84.59,
+      "percentil_pares": 88.7,
+      "mediana_pares": 47.78,
+      "q1_pares": 10.96,
+      "q3_pares": 68.52
      },
      "dependencia_captacoes": {
-      "valor": 78.23,
-      "percentil_pares": 66.7,
-      "mediana_pares": 72.89,
-      "q1_pares": 47.62,
-      "q3_pares": 82.12
+      "valor": 78.74,
+      "percentil_pares": 64.5,
+      "mediana_pares": 73.48,
+      "q1_pares": 53.64,
+      "q3_pares": 81.16
      },
      "concentracao_setorial": {
-      "valor": 1746,
+      "valor": 1758,
       "percentil_pares": 8.8,
-      "mediana_pares": 2433.0,
-      "q1_pares": 2037.0,
-      "q3_pares": 3887.0
+      "mediana_pares": 2400.0,
+      "q1_pares": 1961.0,
+      "q3_pares": 4340.0
      }
     },
     "regra_editorial": "regra_nominal_v1"
@@ -3706,7 +3751,7 @@
     {
      "severidade": "atencao",
      "indicador": "Crescimento da carteira (4 trim.)",
-     "valor": 131.4,
+     "valor": 134.9,
      "benchmark": 30,
      "periodo": "12m",
      "fonte": "BCB IF.data (Olinda, conglomerado prudencial)",
@@ -3715,42 +3760,42 @@
    ],
    "sintese": [
     {
-     "frase": "Banco Volkswagen é um conglomerado prudencial S3 — porte entre 0,1% e 1% do PIB com ativos de R$ 61.3 bi e carteira de R$ 50.3 bi (2026-T2).",
-     "base": "IF.data 202606; observado regulatório",
+     "frase": "Banco Volkswagen é um conglomerado prudencial S3 — porte entre 0,1% e 1% do PIB com ativos de R$ 60.4 bi e carteira de R$ 51.1 bi (2026-T3).",
+     "base": "IF.data 202609; observado regulatório",
      "status": "observado regulatório"
     },
     {
-     "frase": "Setores identificados na carteira PJ: comercio reparacao de veiculos automotores e mot (29.2%), transporte armazenagem e correio (28.6%), industrias de transformacao (6.6%) — 27.6% da carteira não é setorialmente individualizado pela fonte ('outros'); HHI setorial (piso) 1746.",
+     "frase": "Setores identificados na carteira PJ: comercio reparacao de veiculos automotores e mot (30.2%), transporte armazenagem e correio (27.8%), industrias de transformacao (6.5%) — 27.7% da carteira não é setorialmente individualizado pela fonte ('outros'); HHI setorial (piso) 1758.",
      "base": "IF.data carteiras por CNAE (observado); shares calculadas",
      "status": "calculado"
     },
     {
-     "frase": "Micro e pequenas empresas representam 32.7% da carteira PJ classificada por porte.",
+     "frase": "Micro e pequenas empresas representam 33.1% da carteira PJ classificada por porte.",
      "base": "IF.data carteira por porte (observado)",
      "status": "calculado"
     },
     {
-     "frase": "Basileia de 12.49% em 2026-T2 (queda vs. trimestre anterior).",
+     "frase": "Basileia de 12.46% em 2026-T3 (queda vs. trimestre anterior).",
      "base": "IF.data Informações de Capital (observado regulatório)",
      "status": "observado regulatório"
     },
     {
-     "frase": "Em cenário severamente adverso, a Basileia ficaria entre 11.83% e 12.21% (intervalo, condicional às hipóteses).",
+     "frase": "Em cenário severamente adverso, a Basileia ficaria entre 11.8% e 12.19% (intervalo, condicional às hipóteses).",
      "base": "Cenário do Observatório (elasticidades empíricas + LGD 45% ÷ RWA)",
      "status": "cenário"
     },
     {
-     "frase": "Custo de captação estimado em 15.43% a.a. (|despesa de juros de captações acumulada em 6 meses (DRE IF.data)| × 12/6 ÷ média das captações totais nas pontas atual e anterior) — estimativa sobre estoques de ponta, não saldo médio diário.",
+     "frase": "Custo de captação estimado em 13.2% a.a. (|despesa de juros de captações acumulada em 3 meses (DRE IF.data)| × 12/3 ÷ média das captações totais nas pontas atual e anterior) — estimativa sobre estoques de ponta, não saldo médio diário.",
      "base": "IF.data UI (passivo + DRE); cálculo do Observatório com fórmula declarada",
      "status": "calculado"
     },
     {
-     "frase": "Receitas de serviços respondem por 31.0% da receita operacional (serviços ÷ intermediação + serviços, DRE IF.data).",
+     "frase": "Receitas de serviços respondem por 0.1% da receita operacional (serviços ÷ intermediação + serviços, DRE IF.data).",
      "base": "IF.data UI (DRE); cálculo do Observatório",
      "status": "calculado"
     },
     {
-     "frase": "Índice de eficiência de 76.8% (pessoal + administrativas ÷ receita operacional do mesmo período — quanto menor, mais eficiente).",
+     "frase": "Índice de eficiência de 38.5% (pessoal + administrativas ÷ receita operacional do mesmo período — quanto menor, mais eficiente).",
      "base": "IF.data UI (DRE); cálculo do Observatório",
      "status": "calculado"
     },
@@ -3768,11 +3813,11 @@
   }
  ],
  "cobertura_top30": {
-  "basileia_pct": 93,
-  "carteira_detalhada_pct": 90,
-  "historico_5t_pct": 99,
+  "basileia_pct": 92,
+  "carteira_detalhada_pct": 92,
+  "historico_5t_pct": 98,
   "reclamacoes_match_pct": 31,
-  "openfinance_match_pct": 41
+  "openfinance_match_pct": 42
  },
  "hierarquia_fontes": [
   "Banco Central (IF.data/SGS/rdrweb)",

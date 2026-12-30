@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-29T17:41:09+00:00",
+ "gerado_em": "2026-12-30T19:52:13+00:00",
  "titulo": "Quem banca a folha dos servidores",
  "leiloes": [
   {
@@ -131,14 +131,14 @@
  },
  "pncp": {
   "disponivel": true,
-  "total_contratos_if": 343,
+  "total_contratos_if": 345,
   "total_editais": 1269,
   "backfill_completo": false,
   "ranking": [
    {
     "cnpj8": "00360305",
     "banco": "CAIXA ECONOMICA FEDERAL",
-    "contratos": 118,
+    "contratos": 119,
     "ufs": 20,
     "como_receita": 12
    },
@@ -173,9 +173,9 @@
    {
     "cnpj8": "92702067",
     "banco": "BANCO DO ESTADO DO RIO GRANDE DO SUL SA",
-    "contratos": 7,
+    "contratos": 8,
     "ufs": 1,
-    "como_receita": 1
+    "como_receita": 2
    },
    {
     "cnpj8": "87733770",
@@ -551,6 +551,21 @@
   ],
   "recentes": [
    {
+    "controle": "09012493000154-2-000183/2026",
+    "ente": "MUNICIPIO DE CABEDELO",
+    "esfera": "Municipal",
+    "municipio": "Cabedelo",
+    "uf": "PB",
+    "modalidade": "Dispensa",
+    "assinatura": "2026-12-29",
+    "vig_fim": "2031-12-29",
+    "valor": 8500000.0,
+    "receita": false,
+    "banco": "CAIXA ECONOMICA FEDERAL",
+    "cnpj8": "00360305",
+    "url": "https://pncp.gov.br/contratos/09012493000154/2026/183"
+   },
+   {
     "controle": "82821190000172-2-001555/2026",
     "ente": "MUNICIPIO DE MARAVILHA",
     "esfera": "Municipal",
@@ -579,6 +594,21 @@
     "banco": "COOPERATIVA DE CREDITO POUPANCA E INVESTIMENTO CONEXAO",
     "cnpj8": "87733770",
     "url": "https://pncp.gov.br/contratos/92005545000109/2026/134"
+   },
+   {
+    "controle": "92454800000109-2-000117/2026",
+    "ente": "MUNICIPIO DE PROGRESSO",
+    "esfera": "Municipal",
+    "municipio": "Progresso",
+    "uf": "RS",
+    "modalidade": "Pregão - Eletrônico",
+    "assinatura": "2026-12-22",
+    "vig_fim": "2031-12-21",
+    "valor": 277306.96,
+    "receita": true,
+    "banco": "BANCO DO ESTADO DO RIO GRANDE DO SUL S.A",
+    "cnpj8": "92702067",
+    "url": "https://pncp.gov.br/contratos/92454800000109/2026/117"
    },
    {
     "controle": "18675975000185-2-000316/2026",
@@ -1119,36 +1149,6 @@
     "banco": "CAIXA ECONOMICA FEDERAL",
     "cnpj8": "00360305",
     "url": "https://pncp.gov.br/contratos/87849923000109/2026/1153"
-   },
-   {
-    "controle": "02382836000123-2-000135/2026",
-    "ente": "MUNICIPIO DE RUBIATABA",
-    "esfera": "Municipal",
-    "municipio": "Rubiataba",
-    "uf": "GO",
-    "modalidade": "Dispensa",
-    "assinatura": "2026-10-08",
-    "vig_fim": "2031-10-08",
-    "valor": 1000000.0,
-    "receita": false,
-    "banco": "CAIXA ECONOMICA FEDERAL - (IMOVEL)",
-    "cnpj8": "00360305",
-    "url": "https://pncp.gov.br/contratos/02382836000123/2026/135"
-   },
-   {
-    "controle": "87366159000102-2-000474/2026",
-    "ente": "MUNICIPIO DE SAPIRANGA",
-    "esfera": "Municipal",
-    "municipio": "Sapiranga",
-    "uf": "RS",
-    "modalidade": "Dispensa",
-    "assinatura": "2026-10-06",
-    "vig_fim": "2031-10-05",
-    "valor": 5000000.0,
-    "receita": true,
-    "banco": "CAIXA ECONOMICA FEDERAL",
-    "cnpj8": "00360305",
-    "url": "https://pncp.gov.br/contratos/87366159000102/2026/474"
    }
   ],
   "editais_recentes": [

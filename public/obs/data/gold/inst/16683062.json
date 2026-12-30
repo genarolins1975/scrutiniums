@@ -9,15 +9,15 @@
   "sede": "Belo Horizonte/MG",
   "segmento": "S3",
   "grupo_pares": "S3 — porte entre 0,1% e 1% do PIB",
-  "n_pares": 70,
+  "n_pares": 74,
   "conglomerado_prudencial": "C0080123",
   "capital": "não classificado",
   "modelo": null,
   "consolidacao": "Conglomerado prudencial (IF.data tipo 2)",
-  "data_base": "2026-T2",
-  "data_base_universo": "2026-T2",
+  "data_base": "2026-T3",
+  "data_base_universo": "2026-T3",
   "sem_balanco_na_data_base": null,
-  "atualizado_em": "2026-11-26T20:22:04+00:00",
+  "atualizado_em": "2026-12-30T19:52:30+00:00",
   "aviso_pares": null,
   "cnpj": "raiz 16.683.062"
  },
@@ -26,15 +26,20 @@
    "texto": "Avaliação limitada: capital regulatório não reportado neste corte.",
    "base": "BCB IF.data (Informações de Capital) + medianas do grupo S3"
   },
-  "pontos_fortes": [],
-  "pontos_atencao": [
+  "pontos_fortes": [
    {
-    "tipo": "warn",
-    "texto": "ROE do período de -0.5% — resultado negativo no acumulado.",
+    "tipo": "ok",
+    "texto": "ROE do período de 0.7%.",
     "base": "calculado sobre IF.data"
    }
   ],
-  "mudancas_recentes": [],
+  "pontos_atencao": [],
+  "mudancas_recentes": [
+   {
+    "texto": "Carteira de crédito: +3.5% no trimestre.",
+    "base": "BCB IF.data (Olinda)"
+   }
+  ],
   "limitacoes_informacionais": [
    "Qualidade da carteira (inadimplência, atrasos, provisões, cobertura)",
    "LCR / NSFR e composição de funding",
@@ -47,7 +52,7 @@
  },
  "grupo_pares_composicao": {
   "criterio": "Segmento prudencial (Res. CMN 4.553) — corte por porte/relevância sistêmica; NÃO diferencia modelo de negócio",
-  "quantidade": 70,
+  "quantidade": 74,
   "maiores_membros": [
    {
     "cod": "C0052072",
@@ -58,12 +63,12 @@
     "nome": "JP MORGAN CHASE"
    },
    {
-    "cod": "C0051987",
-    "nome": "DAYCOVAL"
-   },
-   {
     "cod": "10573521",
     "nome": "MERCADO PAGO INSTITUIÇÃO DE PAGAMENTO LT"
+   },
+   {
+    "cod": "C0051987",
+    "nome": "DAYCOVAL"
    },
    {
     "cod": "C0051884",
@@ -74,105 +79,109 @@
     "nome": "STONE PAGAMENTOS S.A."
    },
    {
-    "cod": "08561701",
-    "nome": "PAGSEGURO INTERNET INSTITUIÇÃO DE PAGAME"
-   },
-   {
     "cod": "C0041856",
     "nome": "ABC-BRASIL"
+   },
+   {
+    "cod": "08561701",
+    "nome": "PAGSEGURO INTERNET INSTITUIÇÃO DE PAGAME"
    },
    {
     "cod": "04902979",
     "nome": "BANCO DA AMAZONIA S.A."
    },
    {
-    "cod": "59109165",
-    "nome": "BANCO VOLKSWAGEN S.A."
-   },
-   {
     "cod": "01522368",
     "nome": "BANCO BNP PARIBAS BRASIL S.A."
+   },
+   {
+    "cod": "59109165",
+    "nome": "BANCO VOLKSWAGEN S.A."
    },
    {
     "cod": "01023570",
     "nome": "BANCO RABOBANK INTERNATIONAL BRASIL S.A."
    },
    {
-    "cod": "C0052182",
-    "nome": "PAGBANK-PAGSEGURO"
+    "cod": "C0052632",
+    "nome": "PICPAY - FINANCEIRO"
    },
    {
     "cod": "C0051956",
     "nome": "AGIBANK"
    },
    {
-    "cod": "C0030290",
-    "nome": "BMG"
+    "cod": "C0051255",
+    "nome": "BOFA MERRILL LYNCH"
    }
   ],
   "quartis_basileia": {
-   "q1": 13.9,
-   "mediana": 16.5,
-   "q3": 22.0
+   "q1": 13.7,
+   "mediana": 16.2,
+   "q3": 21.2
   },
   "estabilidade": "Composição varia trimestralmente conforme entrada/saída de dados no IF.data."
  },
  "kpis": [
   {
    "label": "Ativos totais",
-   "v": 20121931.51,
+   "v": 20245836.42,
    "unit": "R$",
-   "d_tri": -0.4,
-   "periodo": "2026-T2",
+   "d_tri": 0.6,
+   "periodo": "2026-T3",
    "d_tri_tipo": "%",
    "hist": [
     20198367.66,
-    20121931.51
+    20121931.51,
+    20245836.42
    ],
    "fonte": "BCB IF.data (Olinda)"
   },
   {
    "label": "Patrimônio líquido",
-   "v": 18876222.37,
+   "v": 19009769.97,
    "unit": "R$",
-   "d_tri": 0.1,
-   "periodo": "2026-T2",
+   "d_tri": 0.7,
+   "periodo": "2026-T3",
    "d_tri_tipo": "%",
    "hist": [
     18848998.39,
-    18876222.37
+    18876222.37,
+    19009769.97
    ],
    "fonte": "BCB IF.data (Olinda)"
   },
   {
    "label": "Carteira de crédito",
-   "v": 9215485.83,
+   "v": 9534754.8,
    "unit": "R$",
-   "d_tri": null,
-   "periodo": "2026-T2",
+   "d_tri": 3.5,
+   "periodo": "2026-T3",
    "d_tri_tipo": "%",
    "hist": [
     0.0,
-    9215485.83
+    9215485.83,
+    9534754.8
    ],
    "fonte": "BCB IF.data (Olinda)"
   },
   {
    "label": "Lucro líquido (acum. ano IF.data)",
-   "v": -87786.8500000001,
+   "v": 133547.6,
    "unit": "R$",
    "d_tri": null,
-   "periodo": "2026-T2",
+   "periodo": "2026-T3",
    "d_tri_tipo": "%",
    "hist": [
     -115010.83,
-    -87786.85
+    -87786.85,
+    133547.6
    ],
    "fonte": "BCB IF.data (Olinda)"
   },
   {
    "label": "ROE do período (padronizado)",
-   "v": -0.47,
+   "v": 0.7,
    "unit": "%",
    "d_tri": null,
    "d_tri_tipo": "p.p.",
@@ -182,8 +191,8 @@
  ],
  "destaques": [
   {
-   "tipo": "warn",
-   "texto": "ROE do período de -0.5% — resultado negativo no acumulado.",
+   "tipo": "ok",
+   "texto": "ROE do período de 0.7%.",
    "base": "calculado sobre IF.data"
   }
  ],
@@ -194,17 +203,17 @@
    "unit": "×",
    "d_tri": null,
    "vs_pares": "abaixo",
-   "mediana_grupo": 9.6,
-   "percentil": 0.0
+   "mediana_grupo": 9.74,
+   "percentil": 1.4
   },
   {
    "indicador": "ROE do período",
-   "valor": -0.47,
+   "valor": 0.7,
    "unit": "%",
    "d_tri": null,
    "vs_pares": "abaixo",
-   "mediana_grupo": 5.01,
-   "percentil": 11.6
+   "mediana_grupo": 2.51,
+   "percentil": 23.3
   }
  ],
  "carteira": {
@@ -213,160 +222,197 @@
   "total_pf": null,
   "total_pj": null
  },
- "evolucao_base100": {},
+ "evolucao_base100": {
+  "Ativos": [
+   {
+    "p": "2026-T1",
+    "v": 100.0
+   },
+   {
+    "p": "2026-T2",
+    "v": 99.6
+   },
+   {
+    "p": "2026-T3",
+    "v": 100.2
+   }
+  ],
+  "PL": [
+   {
+    "p": "2026-T1",
+    "v": 100.0
+   },
+   {
+    "p": "2026-T2",
+    "v": 100.1
+   },
+   {
+    "p": "2026-T3",
+    "v": 100.9
+   }
+  ]
+ },
  "evolucao_nota": null,
  "comparacao_grupo": {
   "roe": {
    "valores": [
-    5.01,
-    5.43,
-    1.55,
-    4.76,
-    7.33,
-    -3.81,
-    9.9,
-    4.85,
-    4.49,
-    -5.33,
-    0.0,
-    8.73,
-    8.6,
-    -6.03,
-    6.52,
-    6.43,
-    0.25,
-    2.88,
-    4.44,
-    4.76,
-    10.62,
-    -3.86,
-    9.49,
-    2.65,
-    1.19,
-    6.65,
-    4.5,
-    2.36,
-    6.07,
-    4.81,
-    11.01,
-    5.46,
-    8.59,
-    17.52,
-    9.03,
-    7.05,
-    -4.93,
-    3.42,
-    0.04,
-    6.8,
-    17.51,
-    7.95,
-    1.63,
-    6.22,
-    -2.78,
-    11.7,
-    9.56,
-    11.78,
-    5.64,
-    4.89,
-    14.14,
-    3.29,
-    27.02,
-    7.69,
-    -6.35,
-    17.98,
-    -0.72,
-    12.46,
-    3.02,
-    4.8,
-    2.5,
     3.27,
+    0.88,
+    0.52,
+    2.22,
+    4.09,
+    -3.26,
+    4.82,
+    -0.67,
+    2.63,
+    -5.07,
+    -0.0,
+    3.06,
+    2.27,
+    -1.46,
+    2.98,
+    1.92,
+    0.25,
+    1.04,
+    1.99,
+    1.66,
+    4.69,
+    -0.41,
+    3.31,
+    0.48,
+    0.65,
+    3.81,
+    0.34,
+    1.0,
+    3.7,
+    3.0,
+    4.11,
+    2.18,
+    4.62,
+    8.37,
+    3.3,
+    3.22,
+    -1.13,
+    0.88,
+    -1.98,
+    3.68,
+    9.93,
+    4.06,
+    2.91,
+    2.52,
+    -2.62,
+    6.57,
+    5.6,
+    5.36,
     3.65,
-    1.84,
-    5.62,
-    6.72,
-    0.15,
-    7.01,
-    -0.47,
-    7.35
+    2.58,
+    6.84,
+    0.8,
+    5.43,
+    4.03,
+    6.7,
+    11.01,
+    -2.35,
+    5.97,
+    2.56,
+    1.29,
+    1.02,
+    2.18,
+    2.51,
+    1.3,
+    3.55,
+    1.58,
+    1.32,
+    1.65,
+    2.42,
+    0.7,
+    -0.52,
+    3.09,
+    -39.86,
+    6.65
    ],
-   "meu": -0.47,
-   "mediana": 5.01
+   "meu": 0.7,
+   "mediana": 2.51
   },
   "alav": {
    "valores": [
-    27.55,
-    22.72,
-    1.42,
-    9.6,
-    22.53,
-    9.26,
-    9.29,
-    9.26,
-    9.56,
-    8.25,
-    14.2,
-    6.93,
-    35.51,
-    12.0,
-    18.99,
-    6.61,
+    27.58,
+    23.0,
+    1.35,
+    9.74,
+    23.46,
+    8.79,
+    9.02,
+    9.24,
+    9.18,
+    8.28,
+    14.8,
+    7.27,
+    38.82,
+    12.04,
+    18.48,
+    6.81,
     1.88,
-    6.22,
-    5.09,
-    3.91,
-    15.58,
-    11.64,
-    6.17,
-    7.21,
-    4.62,
-    20.72,
-    8.98,
-    7.23,
-    10.76,
-    18.86,
-    4.76,
-    5.35,
-    8.73,
-    13.76,
-    17.0,
-    11.56,
-    3.42,
-    15.65,
-    11.75,
-    9.3,
-    20.85,
-    5.49,
-    8.56,
-    2.55,
-    19.08,
-    5.73,
-    13.62,
-    14.06,
-    10.24,
-    14.91,
-    20.0,
-    7.06,
-    27.8,
-    12.19,
-    35.37,
-    24.43,
-    3.12,
-    4.39,
-    11.27,
+    6.52,
     5.15,
-    1.34,
-    4.8,
-    29.6,
-    12.48,
-    6.79,
-    15.99,
-    18.67,
-    39.04,
+    3.91,
+    15.14,
+    11.46,
+    6.36,
+    8.26,
+    4.96,
+    21.27,
+    8.3,
+    7.19,
+    10.95,
+    18.3,
+    4.77,
+    5.02,
+    11.83,
+    13.01,
+    17.0,
+    10.18,
+    3.13,
+    15.64,
+    12.14,
+    9.37,
+    21.84,
+    6.82,
+    8.57,
+    3.04,
+    21.2,
+    7.38,
+    13.46,
+    12.76,
+    8.61,
+    15.42,
+    18.84,
+    6.72,
+    27.07,
+    11.11,
+    36.09,
+    23.09,
+    3.14,
+    4.51,
+    11.23,
+    6.77,
+    1.31,
+    4.6,
+    27.48,
+    13.46,
+    7.07,
+    14.13,
+    21.07,
+    17.91,
+    1.01,
     1.07,
-    5.76
+    4.59,
+    11.09,
+    15.6,
+    6.58
    ],
    "meu": 1.07,
-   "mediana": 9.6
+   "mediana": 9.74
   }
  },
  "comparacao_pares": {

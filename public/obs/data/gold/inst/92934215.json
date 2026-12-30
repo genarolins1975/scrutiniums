@@ -9,15 +9,15 @@
   "sede": "Porto Alegre/RS",
   "segmento": "S2",
   "grupo_pares": "S2 — porte entre 1% e 10% do PIB",
-  "n_pares": 14,
+  "n_pares": 15,
   "conglomerado_prudencial": "C0080154",
   "capital": "não classificado",
   "modelo": null,
   "consolidacao": "Conglomerado prudencial (IF.data tipo 2)",
-  "data_base": "2026-T2",
-  "data_base_universo": "2026-T2",
+  "data_base": "2026-T3",
+  "data_base_universo": "2026-T3",
   "sem_balanco_na_data_base": null,
-  "atualizado_em": "2026-11-26T20:22:03+00:00",
+  "atualizado_em": "2026-12-30T19:52:29+00:00",
   "aviso_pares": null,
   "cnpj": "raiz 92.934.215"
  },
@@ -29,19 +29,19 @@
   "pontos_fortes": [
    {
     "tipo": "ok",
-    "texto": "Carteira caiu 1.7% em 4 trimestres.",
+    "texto": "Carteira cresceu 0.8% em 4 trimestres.",
     "base": "BCB IF.data (Olinda)"
    },
    {
     "tipo": "ok",
-    "texto": "ROE do período de 7.8%.",
+    "texto": "ROE do período de 4.0%.",
     "base": "calculado sobre IF.data"
    }
   ],
   "pontos_atencao": [],
   "mudancas_recentes": [
    {
-    "texto": "Carteira de crédito: -14.4% no trimestre.",
+    "texto": "Carteira de crédito: +5.9% no trimestre.",
     "base": "BCB IF.data (Olinda)"
    }
   ],
@@ -57,7 +57,7 @@
  },
  "grupo_pares_composicao": {
   "criterio": "Segmento prudencial (Res. CMN 4.553) — corte por porte/relevância sistêmica; NÃO diferencia modelo de negócio",
-  "quantidade": 14,
+  "quantidade": 15,
   "maiores_membros": [
    {
     "cod": "33657248",
@@ -68,12 +68,12 @@
     "nome": "XP"
    },
    {
-    "cod": "C0010083",
-    "nome": "SAFRA"
-   },
-   {
     "cod": "C0052058",
     "nome": "NUBANK"
+   },
+   {
+    "cod": "C0010083",
+    "nome": "SAFRA"
    },
    {
     "cod": "01181521",
@@ -84,12 +84,12 @@
     "nome": "BANCO SICOOB"
    },
    {
-    "cod": "C0030403",
-    "nome": "CITIBANK"
-   },
-   {
     "cod": "C0030173",
     "nome": "BANRISUL"
+   },
+   {
+    "cod": "C0030403",
+    "nome": "CITIBANK"
    },
    {
     "cod": "C0051011",
@@ -112,85 +112,89 @@
     "nome": "ACESSO SOLUÇÕES DE PAGAMENTO S.A. - INST"
    },
    {
+    "cod": "32270608",
+    "nome": "SAFRAPAY INSTITUICAO DE PAGAMENTO LTDA."
+   },
+   {
     "cod": "32219232",
     "nome": "NUPAY FOR BUSINESS INSTITUICAO DE PAGAME"
    }
   ],
   "quartis_basileia": {
-   "q1": 15.4,
-   "mediana": 15.9,
-   "q3": 20.2
+   "q1": 15.6,
+   "mediana": 15.7,
+   "q3": 20.1
   },
   "estabilidade": "Composição varia trimestralmente conforme entrada/saída de dados no IF.data."
  },
  "kpis": [
   {
    "label": "Ativos totais",
-   "v": 5840338927.43,
+   "v": 5942521669.82,
    "unit": "R$",
-   "d_tri": 0.4,
-   "periodo": "2026-T2",
+   "d_tri": 1.7,
+   "periodo": "2026-T3",
    "d_tri_tipo": "%",
    "hist": [
-    5559007730.55,
     5725219961.15,
     6025716632.24,
     5818158171.53,
-    5840338927.43
+    5840338927.43,
+    5942521669.82
    ],
    "fonte": "BCB IF.data (Olinda)"
   },
   {
    "label": "Patrimônio líquido",
-   "v": 2997321080.36,
+   "v": 3052277478.61,
    "unit": "R$",
-   "d_tri": 1.6,
-   "periodo": "2026-T2",
+   "d_tri": 1.8,
+   "periodo": "2026-T3",
    "d_tri_tipo": "%",
    "hist": [
-    2734002209.13,
     2836094446.6,
     2893785335.81,
     2949394366.19,
-    2997321080.36
+    2997321080.36,
+    3052277478.61
    ],
    "fonte": "BCB IF.data (Olinda)"
   },
   {
    "label": "Carteira de crédito",
-   "v": 13421838.11,
+   "v": 14215653.71,
    "unit": "R$",
-   "d_tri": -14.4,
-   "periodo": "2026-T2",
+   "d_tri": 5.9,
+   "periodo": "2026-T3",
    "d_tri_tipo": "%",
    "hist": [
-    13659374.82,
     14098827.77,
     11793775.79,
     15676768.66,
-    13421838.11
+    13421838.11,
+    14215653.71
    ],
    "fonte": "BCB IF.data (Olinda)"
   },
   {
    "label": "Lucro líquido (acum. ano IF.data)",
-   "v": 234894917.94,
+   "v": 121648034.04,
    "unit": "R$",
    "d_tri": null,
-   "periodo": "2026-T2",
+   "periodo": "2026-T3",
    "d_tri_tipo": "%",
    "hist": [
-    195814695.4,
     102092237.47,
     209425267.78,
     122118844.06,
-    234894917.94
+    234894917.94,
+    121648034.04
    ],
    "fonte": "BCB IF.data (Olinda)"
   },
   {
    "label": "ROE do período (padronizado)",
-   "v": 7.84,
+   "v": 3.99,
    "unit": "%",
    "d_tri": null,
    "d_tri_tipo": "p.p.",
@@ -201,12 +205,12 @@
  "destaques": [
   {
    "tipo": "ok",
-   "texto": "Carteira caiu 1.7% em 4 trimestres.",
+   "texto": "Carteira cresceu 0.8% em 4 trimestres.",
    "base": "BCB IF.data (Olinda)"
   },
   {
    "tipo": "ok",
-   "texto": "ROE do período de 7.8%.",
+   "texto": "ROE do período de 4.0%.",
    "base": "calculado sobre IF.data"
   }
  ],
@@ -217,17 +221,17 @@
    "unit": "×",
    "d_tri": null,
    "vs_pares": "abaixo",
-   "mediana_grupo": 14.95,
-   "percentil": 7.7
+   "mediana_grupo": 13.85,
+   "percentil": 14.3
   },
   {
    "indicador": "ROE do período",
-   "valor": 7.84,
+   "valor": 3.99,
    "unit": "%",
    "d_tri": null,
    "vs_pares": "acima",
-   "mediana_grupo": 6.57,
-   "percentil": 69.2
+   "mediana_grupo": 3.08,
+   "percentil": 71.4
   }
  ],
  "carteira": {
@@ -285,6 +289,10 @@
    {
     "p": "2026-T2",
     "v": 120.0
+   },
+   {
+    "p": "2026-T3",
+    "v": 122.1
    }
   ],
   "PL": [
@@ -335,6 +343,10 @@
    {
     "p": "2026-T2",
     "v": 124.6
+   },
+   {
+    "p": "2026-T3",
+    "v": 126.9
    }
   ]
  },
@@ -342,43 +354,45 @@
  "comparacao_grupo": {
   "roe": {
    "valores": [
-    2.97,
-    6.29,
-    6.17,
-    10.24,
-    4.73,
-    11.39,
-    7.41,
-    6.57,
-    17.61,
-    -150.52,
-    2.95,
-    27.93,
-    5.22,
-    7.84
+    1.8,
+    3.08,
+    2.46,
+    4.49,
+    1.36,
+    7.44,
+    3.81,
+    2.98,
+    12.73,
+    -10.58,
+    3.27,
+    13.36,
+    1.94,
+    3.99,
+    0.83
    ],
-   "meu": 7.84,
-   "mediana": 6.57
+   "meu": 3.99,
+   "mediana": 3.08
   },
   "alav": {
    "valores": [
-    42.77,
-    4.82,
-    5.94,
-    14.8,
-    14.95,
-    15.5,
-    11.85,
-    31.95,
-    5.26,
-    58.06,
-    27.91,
-    17.84,
-    1.03,
-    1.95
+    42.49,
+    4.68,
+    5.79,
+    14.1,
+    15.02,
+    13.85,
+    12.08,
+    31.17,
+    5.11,
+    50.24,
+    24.19,
+    17.88,
+    1.02,
+    1.95,
+    1.02
    ],
    "meu": 1.95,
-   "mediana": 14.95
+   "mediana": 13.85
   }
  },
  "comparacao_pares": {

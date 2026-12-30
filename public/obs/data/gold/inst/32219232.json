@@ -9,15 +9,15 @@
   "sede": "São Paulo/SP",
   "segmento": "S2",
   "grupo_pares": "S2 — porte entre 1% e 10% do PIB",
-  "n_pares": 14,
+  "n_pares": 15,
   "conglomerado_prudencial": "C0084693",
   "capital": "não classificado",
   "modelo": null,
   "consolidacao": "Conglomerado prudencial (IF.data tipo 2)",
-  "data_base": "2026-T2",
-  "data_base_universo": "2026-T2",
+  "data_base": "2026-T3",
+  "data_base_universo": "2026-T3",
   "sem_balanco_na_data_base": null,
-  "atualizado_em": "2026-11-26T20:22:03+00:00",
+  "atualizado_em": "2026-12-30T19:52:29+00:00",
   "aviso_pares": null,
   "cnpj": "raiz 32.219.232"
  },
@@ -29,7 +29,7 @@
   "pontos_fortes": [
    {
     "tipo": "ok",
-    "texto": "ROE do período de 5.2%.",
+    "texto": "ROE do período de 1.9%.",
     "base": "calculado sobre IF.data"
    }
   ],
@@ -47,7 +47,7 @@
  },
  "grupo_pares_composicao": {
   "criterio": "Segmento prudencial (Res. CMN 4.553) — corte por porte/relevância sistêmica; NÃO diferencia modelo de negócio",
-  "quantidade": 14,
+  "quantidade": 15,
   "maiores_membros": [
    {
     "cod": "33657248",
@@ -58,12 +58,12 @@
     "nome": "XP"
    },
    {
-    "cod": "C0010083",
-    "nome": "SAFRA"
-   },
-   {
     "cod": "C0052058",
     "nome": "NUBANK"
+   },
+   {
+    "cod": "C0010083",
+    "nome": "SAFRA"
    },
    {
     "cod": "01181521",
@@ -74,12 +74,12 @@
     "nome": "BANCO SICOOB"
    },
    {
-    "cod": "C0030403",
-    "nome": "CITIBANK"
-   },
-   {
     "cod": "C0030173",
     "nome": "BANRISUL"
+   },
+   {
+    "cod": "C0030403",
+    "nome": "CITIBANK"
    },
    {
     "cod": "C0051011",
@@ -102,47 +102,51 @@
     "nome": "ACESSO SOLUÇÕES DE PAGAMENTO S.A. - INST"
    },
    {
+    "cod": "32270608",
+    "nome": "SAFRAPAY INSTITUICAO DE PAGAMENTO LTDA."
+   },
+   {
     "cod": "32219232",
     "nome": "NUPAY FOR BUSINESS INSTITUICAO DE PAGAME"
    }
   ],
   "quartis_basileia": {
-   "q1": 15.4,
-   "mediana": 15.9,
-   "q3": 20.2
+   "q1": 15.6,
+   "mediana": 15.7,
+   "q3": 20.1
   },
   "estabilidade": "Composição varia trimestralmente conforme entrada/saída de dados no IF.data."
  },
  "kpis": [
   {
    "label": "Ativos totais",
-   "v": 73122509.79,
+   "v": 74410574.17,
    "unit": "R$",
-   "d_tri": 2.0,
-   "periodo": "2026-T2",
+   "d_tri": 1.8,
+   "periodo": "2026-T3",
    "d_tri_tipo": "%",
    "hist": [
-    69488026.64,
     72129638.61,
     70662144.94,
     71690841.45,
-    73122509.79
+    73122509.79,
+    74410574.17
    ],
    "fonte": "BCB IF.data (Olinda)"
   },
   {
    "label": "Patrimônio líquido",
-   "v": 71099963.66,
+   "v": 72687208.37,
    "unit": "R$",
-   "d_tri": 2.5,
-   "periodo": "2026-T2",
+   "d_tri": 2.2,
+   "periodo": "2026-T3",
    "d_tri_tipo": "%",
    "hist": [
-    62613778.87,
     65208735.39,
     67165160.5,
     69370475.67,
-    71099963.66
+    71099963.66,
+    72687208.37
    ],
    "fonte": "BCB IF.data (Olinda)"
   },
@@ -151,7 +155,7 @@
    "v": 0.0,
    "unit": "R$",
    "d_tri": null,
-   "periodo": "2026-T2",
+   "periodo": "2026-T3",
    "d_tri_tipo": "%",
    "hist": [
     0.0,
@@ -164,23 +168,23 @@
   },
   {
    "label": "Lucro líquido (acum. ano IF.data)",
-   "v": 3707903.47,
+   "v": 1411060.36,
    "unit": "R$",
    "d_tri": null,
-   "periodo": "2026-T2",
+   "periodo": "2026-T3",
    "d_tri_tipo": "%",
    "hist": [
-    6362895.31,
     2531702.08,
     4452656.77,
     2126097.19,
-    3707903.47
+    3707903.47,
+    1411060.36
    ],
    "fonte": "BCB IF.data (Olinda)"
   },
   {
    "label": "ROE do período (padronizado)",
-   "v": 5.22,
+   "v": 1.94,
    "unit": "%",
    "d_tri": null,
    "d_tri_tipo": "p.p.",
@@ -191,28 +195,28 @@
  "destaques": [
   {
    "tipo": "ok",
-   "texto": "ROE do período de 5.2%.",
+   "texto": "ROE do período de 1.9%.",
    "base": "calculado sobre IF.data"
   }
  ],
  "capital_tabela": [
   {
    "indicador": "Ativo ÷ PL (alavancagem contábil)",
-   "valor": 1.03,
+   "valor": 1.02,
    "unit": "×",
    "d_tri": null,
    "vs_pares": "abaixo",
-   "mediana_grupo": 14.95,
-   "percentil": 0.0
+   "mediana_grupo": 13.85,
+   "percentil": 7.1
   },
   {
    "indicador": "ROE do período",
-   "valor": 5.22,
+   "valor": 1.94,
    "unit": "%",
    "d_tri": null,
    "vs_pares": "abaixo",
-   "mediana_grupo": 6.57,
-   "percentil": 30.8
+   "mediana_grupo": 3.08,
+   "percentil": 28.6
   }
  ],
  "carteira": {
@@ -270,6 +274,10 @@
    {
     "p": "2026-T2",
     "v": 31.5
+   },
+   {
+    "p": "2026-T3",
+    "v": 32.0
    }
   ],
   "PL": [
@@ -320,6 +328,10 @@
    {
     "p": "2026-T2",
     "v": 53.2
+   },
+   {
+    "p": "2026-T3",
+    "v": 54.4
    }
   ]
  },
@@ -327,43 +339,45 @@
  "comparacao_grupo": {
   "roe": {
    "valores": [
-    2.97,
-    6.29,
-    6.17,
-    10.24,
-    4.73,
-    11.39,
-    7.41,
-    6.57,
-    17.61,
-    -150.52,
-    2.95,
-    27.93,
-    5.22,
-    7.84
+    1.8,
+    3.08,
+    2.46,
+    4.49,
+    1.36,
+    7.44,
+    3.81,
+    2.98,
+    12.73,
+    -10.58,
+    3.27,
+    13.36,
+    1.94,
+    3.99,
+    0.83
    ],
-   "meu": 5.22,
-   "mediana": 6.57
+   "meu": 1.94,
+   "mediana": 3.08
   },
   "alav": {
    "valores": [
-    42.77,
-    4.82,
-    5.94,
-    14.8,
-    14.95,
-    15.5,
-    11.85,
-    31.95,
-    5.26,
-    58.06,
-    27.91,
-    17.84,
-    1.03,
-    1.95
+    42.49,
+    4.68,
+    5.79,
+    14.1,
+    15.02,
+    13.85,
+    12.08,
+    31.17,
+    5.11,
+    50.24,
+    24.19,
+    17.88,
+    1.02,
+    1.95,
+    1.02
    ],
-   "meu": 1.03,
-   "mediana": 14.95
+   "meu": 1.02,
+   "mediana": 13.85
   }
  },
  "comparacao_pares": {

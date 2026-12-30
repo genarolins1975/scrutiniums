@@ -1,0 +1,294 @@
+{
+ "cod_inst": "32270608",
+ "caso": null,
+ "cabecalho": {
+  "nome_comercial": "Safrapay Instituicao De Pagamento Ltda.",
+  "razao_social_fonte_bcb": "SAFRAPAY INSTITUICAO DE PAGAMENTO LTDA.",
+  "codigo_bcb": "32270608",
+  "tcb": "N4",
+  "sede": "São Paulo/SP",
+  "segmento": "S2",
+  "grupo_pares": "S2 — porte entre 1% e 10% do PIB",
+  "n_pares": 15,
+  "conglomerado_prudencial": "C0080109",
+  "capital": "não classificado",
+  "modelo": null,
+  "consolidacao": "Conglomerado prudencial (IF.data tipo 2)",
+  "data_base": "2026-T3",
+  "data_base_universo": "2026-T3",
+  "sem_balanco_na_data_base": null,
+  "atualizado_em": "2026-12-30T19:52:30+00:00",
+  "aviso_pares": null,
+  "cnpj": "raiz 32.270.608"
+ },
+ "resumo_executivo": {
+  "avaliacao_geral": {
+   "texto": "Avaliação limitada: capital regulatório não reportado neste corte.",
+   "base": "BCB IF.data (Informações de Capital) + medianas do grupo S2"
+  },
+  "pontos_fortes": [
+   {
+    "tipo": "ok",
+    "texto": "ROE do período de 0.8%.",
+    "base": "calculado sobre IF.data"
+   }
+  ],
+  "pontos_atencao": [],
+  "mudancas_recentes": [],
+  "limitacoes_informacionais": [
+   "Qualidade da carteira (inadimplência, atrasos, provisões, cobertura)",
+   "LCR / NSFR e composição de funding",
+   "Composição de receita, margem e eficiência",
+   "Notícias, ratings e documentos (ITR/DFP/Pilar 3)",
+   "Open Finance por instituição",
+   "Citações em listas de credores de RJ",
+   "Score composto e faixa de risco"
+  ]
+ },
+ "grupo_pares_composicao": {
+  "criterio": "Segmento prudencial (Res. CMN 4.553) — corte por porte/relevância sistêmica; NÃO diferencia modelo de negócio",
+  "quantidade": 15,
+  "maiores_membros": [
+   {
+    "cod": "33657248",
+    "nome": "BANCO NACIONAL DE DESENVOLVIMENTO ECONOM"
+   },
+   {
+    "cod": "C0052120",
+    "nome": "XP"
+   },
+   {
+    "cod": "C0052058",
+    "nome": "NUBANK"
+   },
+   {
+    "cod": "C0010083",
+    "nome": "SAFRA"
+   },
+   {
+    "cod": "01181521",
+    "nome": "BANCO COOPERATIVO SICREDI S.A."
+   },
+   {
+    "cod": "C0051750",
+    "nome": "BANCO SICOOB"
+   },
+   {
+    "cod": "C0030173",
+    "nome": "BANRISUL"
+   },
+   {
+    "cod": "C0030403",
+    "nome": "CITIBANK"
+   },
+   {
+    "cod": "C0051011",
+    "nome": "VOTORANTIM"
+   },
+   {
+    "cod": "18236120",
+    "nome": "NU PAGAMENTOS S.A. - INSTITUIÇÃO DE PAGA"
+   },
+   {
+    "cod": "07237373",
+    "nome": "BANCO DO NORDESTE DO BRASIL S.A."
+   },
+   {
+    "cod": "92934215",
+    "nome": "BANRISUL SOLUÇÕES EM PAGAMENTOS S.A. - I"
+   },
+   {
+    "cod": "13140088",
+    "nome": "ACESSO SOLUÇÕES DE PAGAMENTO S.A. - INST"
+   },
+   {
+    "cod": "32270608",
+    "nome": "SAFRAPAY INSTITUICAO DE PAGAMENTO LTDA."
+   },
+   {
+    "cod": "32219232",
+    "nome": "NUPAY FOR BUSINESS INSTITUICAO DE PAGAME"
+   }
+  ],
+  "quartis_basileia": {
+   "q1": 15.6,
+   "mediana": 15.7,
+   "q3": 20.1
+  },
+  "estabilidade": "Composição varia trimestralmente conforme entrada/saída de dados no IF.data."
+ },
+ "kpis": [
+  {
+   "label": "Ativos totais",
+   "v": 105297564.24,
+   "unit": "R$",
+   "d_tri": null,
+   "periodo": "2026-T3",
+   "d_tri_tipo": "%",
+   "hist": [
+    105297564.24
+   ],
+   "fonte": "BCB IF.data (Olinda)"
+  },
+  {
+   "label": "Patrimônio líquido",
+   "v": 103580533.39,
+   "unit": "R$",
+   "d_tri": null,
+   "periodo": "2026-T3",
+   "d_tri_tipo": "%",
+   "hist": [
+    103580533.39
+   ],
+   "fonte": "BCB IF.data (Olinda)"
+  },
+  {
+   "label": "Carteira de crédito",
+   "v": 0.0,
+   "unit": "R$",
+   "d_tri": null,
+   "periodo": "2026-T3",
+   "d_tri_tipo": "%",
+   "hist": [
+    0.0
+   ],
+   "fonte": "BCB IF.data (Olinda)"
+  },
+  {
+   "label": "Lucro líquido (acum. ano IF.data)",
+   "v": 858322.2,
+   "unit": "R$",
+   "d_tri": null,
+   "periodo": "2026-T3",
+   "d_tri_tipo": "%",
+   "hist": [
+    858322.2
+   ],
+   "fonte": "BCB IF.data (Olinda)"
+  },
+  {
+   "label": "ROE do período (padronizado)",
+   "v": 0.83,
+   "unit": "%",
+   "d_tri": null,
+   "d_tri_tipo": "p.p.",
+   "hist": [],
+   "fonte": "calculado"
+  }
+ ],
+ "destaques": [
+  {
+   "tipo": "ok",
+   "texto": "ROE do período de 0.8%.",
+   "base": "calculado sobre IF.data"
+  }
+ ],
+ "capital_tabela": [
+  {
+   "indicador": "Ativo ÷ PL (alavancagem contábil)",
+   "valor": 1.02,
+   "unit": "×",
+   "d_tri": null,
+   "vs_pares": "abaixo",
+   "mediana_grupo": 13.85,
+   "percentil": 0.0
+  },
+  {
+   "indicador": "ROE do período",
+   "valor": 0.83,
+   "unit": "%",
+   "d_tri": null,
+   "vs_pares": "abaixo",
+   "mediana_grupo": 3.08,
+   "percentil": 7.1
+  }
+ ],
+ "carteira": {
+  "donut_cliente": null,
+  "perfil": null,
+  "total_pf": null,
+  "total_pj": null
+ },
+ "evolucao_base100": {},
+ "evolucao_nota": null,
+ "comparacao_grupo": {
+  "roe": {
+   "valores": [
+    1.8,
+    3.08,
+    2.46,
+    4.49,
+    1.36,
+    7.44,
+    3.81,
+    2.98,
+    12.73,
+    -10.58,
+    3.27,
+    13.36,
+    1.94,
+    3.99,
+    0.83
+   ],
+   "meu": 0.83,
+   "mediana": 3.08
+  },
+  "alav": {
+   "valores": [
+    42.49,
+    4.68,
+    5.79,
+    14.1,
+    15.02,
+    13.85,
+    12.08,
+    31.17,
+    5.11,
+    50.24,
+    24.19,
+    17.88,
+    1.02,
+    1.95,
+    1.02
+   ],
+   "meu": 1.02,
+   "mediana": 13.85
+  }
+ },
+ "comparacao_pares": {
+  "indisponivel": "Comparação por dimensões calculada para o corte das 100 maiores IFs por ativo; esta instituição está fora do corte (sem valor, nunca zero).",
+  "regra_editorial": "regra_nominal_v1"
+ },
+ "atraso_produtos": null,
+ "reclamacoes": [],
+ "indisponiveis": [
+  {
+   "indicador": "Qualidade da carteira (inadimplência, atrasos, provisões, cobertura)",
+   "motivo": "Não exposta por instituição no corte público do IF.data."
+  },
+  {
+   "indicador": "LCR / NSFR e composição de funding",
+   "motivo": "Exigem Pilar 3 por instituição — não integrado."
+  },
+  {
+   "indicador": "Composição de receita, margem e eficiência",
+   "motivo": "Exigem o DRE detalhado (templates 116-118 do IF.data) — mapeado, não integrado."
+  },
+  {
+   "indicador": "Notícias, ratings e documentos (ITR/DFP/Pilar 3)",
+   "motivo": "Pipelines de CVM/RI/agências/imprensa não integrados."
+  },
+  {
+   "indicador": "Open Finance por instituição",
+   "motivo": "O ranking público não traz CNPJ; casamento por nome não é aceito pela regra editorial."
+  },
+  {
+   "indicador": "Citações em listas de credores de RJ",
+   "motivo": "As listas publicadas no DJEN não trazem CNPJ do credor; casamento por nome não é aceito pela regra editorial."
+  },
+  {
+   "indicador": "Score composto e faixa de risco",
+   "motivo": "Não publicados por instituição nomeada: faixas não calibradas contra desfechos (regra editorial de 24/09/2026)."
+  }
+ ]
+}
