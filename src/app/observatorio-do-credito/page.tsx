@@ -8,6 +8,7 @@ import { BotaoLink } from "@/components/home/BotaoLink";
 import { SeloFrescor } from "@/components/dados/SeloFrescor";
 import { ACESSO } from "@/lib/acesso";
 import { fmtRefMes, geradoEmPublicado, resumoDiario } from "@/lib/dadosPublicos";
+import { vintagesDoCredito } from "@/lib/frescor";
 import { metadadosPortuguesComAlternativas } from "@/lib/i18n-metadata";
 import { SeloComConta } from "@/components/acesso/SeloComConta";
 import { ConviteAperitivo } from "@/components/acesso/ConviteAperitivo";
@@ -102,7 +103,7 @@ function numerosVivos(): { numeros: NumeroPorta[]; vintages: Record<string, stri
       href: "/divida-das-familias/clientes-contra-bancos",
     });
   }
-  const vintages = meta?.vintages ?? {};
+  const vintages = vintagesDoCredito(meta);
   return { numeros: out.slice(0, 4), vintages };
 }
 
@@ -301,8 +302,8 @@ export default function ObservatorioPublicoPage() {
           <div id="acesso" className="space-y-4">
             <h3 className="font-serif text-xl text-carvao">Coleta diária, sem custo</h3>
             <p className="max-w-prose2 text-sm leading-relaxed text-carvao-muted">
-              O pipeline roda todos os dias e só publica a base inteira quando ela passa nos testes
-              de conteúdo; reprovada, a última publicação aprovada segue no ar. Cada fonte tem seu
+              O pipeline roda todos os dias e só publica cada grupo de dados quando ele passa nos testes
+              de conteúdo; reprovado, o grupo segue na última publicação aprovada. Cada fonte tem seu
               próprio calendário, e a plataforma mostra a data-base real de cada uma, em vez de uma
               data única de atualização que esconderia a diferença.
             </p>

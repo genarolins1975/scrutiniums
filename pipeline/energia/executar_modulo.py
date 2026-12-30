@@ -63,9 +63,9 @@ def main(argv):
         base.escreve_gold(reg["gold"], g)
     base.escreve_gold("metricas.json", {**c.cabecalho("metricas.json"), "metricas": metricas.todas()})
     arquivos = metadados.dicionario_historico() if os.path.isfile(os.path.join(base.SERIES, metadados.NOME_CSV)) else {}
-    for m in mods.values():
-        for url, desc in (m.REGISTRO.get("arquivos") or {}).items():
-            arquivos[url] = {"colunas": desc, "modulo": m.REGISTRO["id"], "gold": m.REGISTRO["gold"]}
+    # as golds retidas pela sentinela do run.py estão em meta.json; a recomposição da retenção por gold passa por aqui
+    retidas = {r["gold"] for r in (base.le_gold("meta.json") or {}).get("regressoes") or []}
+    arquivos.update(metadados.dicionario_dos_modulos(mods.values(), retidas))
     base.escreve_gold("arquivos.json", {**c.cabecalho("arquivos.json"), "arquivos": arquivos})
     # o manifesto acompanha os arquivos publicados: depois de reescrever uma gold, o sha256 dela muda
     modulo_dados.escreve_manifesto(final=True)

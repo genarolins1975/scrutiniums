@@ -127,7 +127,7 @@ export function ContaSimulador({ simulador: compacto, evidencia, dataReferencia,
   // da evidência do pipeline, e não o patamar da tabela de adicionais: nos meses em
   // que os dois recursos divergem, vale o acionado. O mês é o corrente de quem lê;
   // sem ele no arquivo, vale a última registrada e a nota diz que o corrente falta.
-  // Sem acionamento publicado, a bandeira fica fora da estimativa e isso é dito (nunca vira verde).
+  // Sem o mês corrente no arquivo, a bandeira fica fora da estimativa e isso é dito (nunca vira verde nem repete a anterior).
   const vig = s.bandeira_vigente;
   const mesCorrente = useMesCorrente(mesDaPagina ?? vig?.mes_referencia ?? dataReferencia.slice(0, 7));
   const situacao = situacaoBandeira(vig, mesCorrente);
@@ -136,7 +136,7 @@ export function ContaSimulador({ simulador: compacto, evidencia, dataReferencia,
   const adicional: number | null =
     v.bandeira === "vigente" ? (usada?.bandeira ? (usada.rs_mwh ?? null) : null) : (s.bandeiras.find((b) => b.bandeira === v.bandeira)?.rs_mwh ?? null);
   const semBandeira = nomeBandeira === null || adicional === null;
-  const rotuloBandeira = nomeBandeira === null ? tx("não publicada", "not published") : minuscula(bandeiraNoIdioma(nomeBandeira, idioma));
+  const rotuloBandeira = nomeBandeira === null ? tx("fora do arquivo lido", "not in the file read") : minuscula(bandeiraNoIdioma(nomeBandeira, idioma));
   const classe = s.classes.find((c) => c.id === v.classe) ?? s.classes[0];
   // o rótulo da classe vem da gold em português: a tabela exata dá a forma inglesa
   const rotuloClasse = dadoTexto(classe.rotulo, idioma);
@@ -329,7 +329,7 @@ export function ContaSimulador({ simulador: compacto, evidencia, dataReferencia,
             className={CLASSE_SELECT}
           >
             <option value="vigente">
-              {situacao.estado === "corrente" ? tx("Do mês corrente", "Current month's flag") : tx("Última registrada", "Latest recorded")}
+              {tx("Do mês corrente", "Current month's flag")}
               {usada?.bandeira
                 ? ` (${bandeiraNoIdioma(usada.bandeira, idioma)}, ${mesAno(`${usada.mes}-01`)}${
                     usada.rs_mwh === null
@@ -338,7 +338,7 @@ export function ContaSimulador({ simulador: compacto, evidencia, dataReferencia,
                         ? tx(", sem acréscimo", ", no surcharge")
                         : `, ${reais(usada.rs_mwh / 1000, 5)}/kWh`
                   })`
-                : tx(" (não publicada)", " (not published)")}
+                : tx(" (fora do arquivo lido)", " (not in the file read)")}
             </option>
             {s.bandeiras.map((b) => (
               <option key={b.bandeira} value={b.bandeira}>
@@ -384,12 +384,7 @@ export function ContaSimulador({ simulador: compacto, evidencia, dataReferencia,
       {v.bandeira === "vigente" && situacao.estado !== "corrente" && (
         <p role="status" className="text-sm text-carvao-muted" data-nota="bandeira-publicada" data-bandeira-estado={situacao.estado} data-bandeira-mes={mesCorrente}>
           {fraseBandeira(situacao, idioma)} {fonteBandeira(vig, idioma)}{" "}
-          {situacao.estado === "mes_ausente"
-            ? tx(
-                "A estimativa usa a última registrada, que não é a do mês corrente; para simular outra bandeira, escolha na lista.",
-                "The estimate uses the latest recorded one, which is not the current month's; to simulate another tariff flag, choose it in the list.",
-              )
-            : tx("A estimativa fica sem bandeira; para simular uma, escolha na lista.", "The estimate has no tariff flag; to simulate one, choose it in the list.")}
+          {tx("A estimativa fica sem bandeira; para simular uma, escolha na lista.", "The estimate has no tariff flag; to simulate one, choose it in the list.")}
         </p>
       )}
 
@@ -485,7 +480,7 @@ export function ContaSimulador({ simulador: compacto, evidencia, dataReferencia,
                 ...r.linhas.map((l) => [l.rotulo, l.kwh, l.rs_kwh, reais(l.valor)]),
                 [
                   semBandeira
-                    ? tx("Bandeira: adicional não publicado, fora da estimativa", "Tariff flag: surcharge not published, left out of the estimate")
+                    ? tx("Bandeira do mês: não está no arquivo lido, fora da estimativa", "Month's tariff flag: not in the file read, left out of the estimate")
                     : tx(`Bandeira ${rotuloBandeira} sobre o consumo sujeito`, `${rotuloBandeira} tariff flag on the consumption subject to it`),
                   r.kwh_bandeira,
                   adicional === null ? null : adicional / 1000,
@@ -540,7 +535,7 @@ export function ContaSimulador({ simulador: compacto, evidencia, dataReferencia,
           {
             id: "total", // i18n: dado
             rotulo: semBandeira
-              ? tx("Bandeira não publicada (igual à linha sem bandeira)", "Tariff flag not published (same as the line without the tariff flag)")
+              ? tx("Bandeira do mês fora do arquivo lido (igual à linha sem bandeira)", "Month's tariff flag not in the file read (same as the line without the tariff flag)")
               : tx(`Com bandeira ${rotuloBandeira}`, `With the ${rotuloBandeira} tariff flag`),
             cor: "var(--cor-energia)", // i18n: dado
           },

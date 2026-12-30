@@ -1,4 +1,4 @@
-import { describe, expect, it } from "vitest";
+import { afterAll, describe, expect, it, vi } from "vitest";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { gunzipSync } from "node:zlib";
 import { join } from "node:path";
@@ -158,6 +158,14 @@ import { bandeiraNoIdioma } from "@/lib/energia/i18n/conta-inclusao";
 const raiz = process.cwd();
 const ler = (p: string) => readFileSync(join(raiz, p), "utf-8");
 const gold = JSON.parse(ler("public/energia/gold/conta.json")) as ContaGold;
+
+// As páginas são lidas no mês da gold: fora dele a estimativa sai sem bandeira (energia-bandeira-tarifa-social.test.ts prova esse
+// estado), e o resultado destes testes mudaria na virada do mês sem mudança no código.
+vi.useFakeTimers({ toFake: ["Date"] });
+vi.setSystemTime(new Date(`${gold.simulador.bandeira_vigente?.mes ?? gold.data_referencia.slice(0, 7)}-15T15:00:00Z`));
+afterAll(() => {
+  vi.useRealTimers();
+});
 const disponivel = gold.disponivel === true;
 
 /** CSV com ";" (aspas duplas para campo com separador), como o pipeline e a tabela escrevem. */
@@ -918,7 +926,7 @@ describe.skipIf(!disponivel)("revisão da interface: defeitos corrigidos não vo
     const alvo = s.distribuidoras.find((d) => d.cnpj === s.casos_referencia.cnpj)!;
     const r = simular(alvo.tarifas, "residencial", 150, "monofasico", null, s.regras);
     const t = respostaSimulacao(r, "X", "Residencial (B1)", 150, null, s.rotulo);
-    expect(t).toContain("não está publicado");
+    expect(t).toContain("sem a bandeira do mês");
     expect(t).not.toContain("sem acréscimo");
     // e o rótulo de estimativa não ganha ponto duplo ao lado da vigência
     expect(html).not.toContain("iluminação pública.. ");
@@ -2031,7 +2039,7 @@ describe.skipIf(!disponivel)("segunda passada: o que as páginas dizem e mostram
     // registrada (com mês e cor); nunca chama a de um mês anterior de vigente. O HTML estático sai com o mês da geração da página.
     if (vig?.bandeira) {
       const frase = fraseBandeira(situacaoBandeira(vig, mesCorrenteBrasilia()), "pt");
-      expect(entender).toContain(frase);
+      expect(entender.replace(/\u00a0/g, " ")).toContain(frase.replace(/\u00a0/g, " "));
       expect(frase).toContain(minuscula(bandeiraNoIdioma(vig.bandeira, "pt")));
       expect(frase).toContain(mesAno(`${vig.mes}-01`));
       expect(html).toContain('data-nota="bandeira-publicada"');

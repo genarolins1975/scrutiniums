@@ -199,13 +199,7 @@ def main(argv):
     tem_csv_historico = os.path.isfile(os.path.join(base.SERIES, metadados.NOME_CSV))
     arquivos = metadados.dicionario_historico() if tem_csv_historico else {}
     retidas = {r["gold"] for r in regressoes}
-    for mod in modulos.descobrir():
-        for url, desc in (mod.REGISTRO.get("arquivos") or {}).items():
-            # módulo retido: a publicação mantida pode não ter um arquivo que o código atual declara (02/11/2026: a Água retida não
-            # tem agua_revisoes_conhecidas.csv); o dicionário descreve só o que está publicado
-            if mod.REGISTRO["gold"] in retidas and not os.path.isfile(os.path.join(base.RAIZ, "public", url.lstrip("/"))):
-                continue
-            arquivos[url] = {"colunas": desc, "modulo": mod.REGISTRO["id"], "gold": mod.REGISTRO["gold"]}
+    arquivos.update(metadados.dicionario_dos_modulos(modulos.descobrir(), retidas))
     base.escreve_gold("arquivos.json", {**c.cabecalho("arquivos.json"), "arquivos": arquivos})
     # catálogo único de métricas: a definição publicada é a mesma que o pipeline usa
     try:

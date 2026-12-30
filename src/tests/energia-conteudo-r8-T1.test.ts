@@ -1,7 +1,7 @@
 /* Trabalho de conteúdo r8, área T1 (Território, Perdas, Conta de luz, Qualidade e Inclusão energética): vereditos em duas
  * camadas, identificadores técnicos fora de Entender, regras de arredondamento e conciliações de contagens. Cada conciliação
  * relê o dado de outro artefato publicado (CSV ou JSON em public/energia), sem repetir a fórmula do código. */
-import { describe, expect, it } from "vitest";
+import { afterAll, describe, expect, it, vi } from "vitest";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { createElement } from "react";
@@ -40,6 +40,14 @@ const GP = json<PerdasGold>("public/energia/gold/perdas.json");
 const GC = json<ContaGold>("public/energia/gold/conta.json");
 const GQ = json<QualidadeGold>("public/energia/gold/qualidade.json");
 const GI = json<InclusaoGold>("public/energia/gold/inclusao.json");
+
+// As páginas são lidas no mês da gold: fora dele a estimativa sai sem bandeira (energia-bandeira-tarifa-social.test.ts prova esse
+// estado), e o resultado destes testes mudaria na virada do mês sem mudança no código.
+vi.useFakeTimers({ toFake: ["Date"] });
+vi.setSystemTime(new Date(`${GC.simulador.bandeira_vigente?.mes ?? GC.data_referencia.slice(0, 7)}-15T15:00:00Z`));
+afterAll(() => {
+  vi.useRealTimers();
+});
 
 const MESES_LONGOS = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];
 
