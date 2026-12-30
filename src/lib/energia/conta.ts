@@ -1935,17 +1935,20 @@ export type ResumoDoRanking = {
   ucsMediana: number | null;
 };
 
-/** Menor, maior e mediana do custo do perfil entre as linhas dadas (o ranking inteiro ou um grupo de pares). */
-export function resumoDoRanking(linhas: readonly LinhaRanking[]): ResumoDoRanking {
+/**
+ * Menor, maior e mediana do custo do perfil entre as linhas dadas (o ranking inteiro ou um grupo de pares). A mediana é a da tarifa
+ * convertida pela fórmula do perfil, como na gold: com número par de linhas, a média de dois custos já arredondados pode sair
+ * 1 centavo acima da publicada.
+ */
+export function resumoDoRanking(linhas: readonly LinhaRanking[], perfil: Perfil): ResumoDoRanking {
   const ord = [...linhas].filter((l) => l.custo !== null).sort((a, b) => (a.custo as number) - (b.custo as number) || a.posicao - b.posicao);
-  const m = mediana(ord.map((l) => l.custo as number));
   const mt = mediana(linhas.map((l) => l.total));
   const mu = mediana(linhas.map((l) => l.ucs).filter((x): x is number => x !== null));
   return {
     n: linhas.length,
     menor: ord[0] ?? null,
     maior: ord[ord.length - 1] ?? null,
-    mediana: m === null ? null : arredondar(m, 2),
+    mediana: custoDoPerfil(mt, perfil),
     medianaTarifa: mt === null ? null : arredondar(mt, 2),
     ucsMediana: mu === null ? null : Math.round(mu),
   };

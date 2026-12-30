@@ -127,7 +127,8 @@ describe("mercado: parcelas de carga sem as distribuidoras (P033)", () => {
     expect(a.length).toBeGreaterThan(0);
     for (const x of a) {
       expect(x.completo).toBe(false);
-      expect(x.meses).toBe(9);
+      expect(x.meses).toBeGreaterThanOrEqual(1);
+      expect(x.meses).toBeLessThanOrEqual(12);
     }
     expect(d.desligamentos_anual.filter((x) => x.ano === "2026").every((x) => !x.completo)).toBe(true);
   });

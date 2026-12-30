@@ -132,7 +132,11 @@ describe("alertas_central.json: integridade dos registros", () => {
   it("total bate com a soma das famílias e com as fontes de origem", () => {
     expect(C.total).toBe(C.alertas.length);
     expect(C.total).toBe(C.familias.reduce((s: number, f: any) => s + f.ativos, 0));
-    // guarda contra família que silenciosamente para de ser lida
+    // guarda contra família que silenciosamente para de ser lida. A conta só vale entre golds da mesma execução: cada uma é
+    // publicada ou retida por grupo, e a central de uma edição não resume as fontes de outra. A edição candidata, que decide a
+    // publicação, sai inteira de uma execução e é sempre conferida.
+    const fontes = ["alerts.json", "panorama.json", "leading.json", "operacional.json"].map((n) => Date.parse(load(G + n).gerado_em));
+    if (fontes.some((t) => Math.abs(Date.parse(C.gerado_em) - t) > 3_600_000)) return;
     const origem =
       load(G + "alerts.json").alertas.length +
       load(G + "panorama.json").alertas.length +

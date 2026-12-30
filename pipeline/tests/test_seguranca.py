@@ -147,11 +147,14 @@ class TestGold(unittest.TestCase):
     def test_hash_muda_quando_o_sim_promove_um_ano_a_final(self):
         s2 = copy.deepcopy(self.s)
         sim = s2["sim"]
-        preliminares = [a for a, st in sim["situacao"].items() if st == "preliminar"]
-        self.assertTrue(preliminares)
-        sim["situacao"][preliminares[0]] = "final"
-        sim["notas"]["final_ate"] = int(preliminares[0])
-        self.assertNotEqual(gold.construir(s2)["hash_dados"], self.g["hash_dados"])
+        # o último ano parte de preliminar mesmo quando a edição do SIM já traz todos finais (2025, na extração de 12/11/2026)
+        ultimo = max(sim["situacao"])
+        sim["situacao"][ultimo] = "preliminar"
+        sim["notas"]["final_ate"] = int(ultimo) - 1
+        antes = gold.construir(copy.deepcopy(s2))["hash_dados"]
+        sim["situacao"][ultimo] = "final"
+        sim["notas"]["final_ate"] = int(ultimo)
+        self.assertNotEqual(gold.construir(s2)["hash_dados"], antes)
 
     def test_hash_ignora_a_data_de_captura(self):
         s2 = copy.deepcopy(self.s)
@@ -295,6 +298,12 @@ class TestLeitoresDasFontes(unittest.TestCase):
         self.assertEqual(n["final_ate"], 2024)
         self.assertEqual(n["preliminares"], {"2025": "28/07/2026"})
         self.assertEqual(n["previas"]["2026"]["edicao"], 2)
+
+    def test_notas_do_tabnet_na_redacao_de_novembro_de_2026(self):
+        n = coleta.notas_sim("Dados finais dispon&iacute;veis at&eacute; 2025 e extra&iacute;dos em 12/11/2026.")
+        self.assertEqual((n["final_ate"], n["extracao_final"]), (2025, "12/11/2026"))
+        with self.assertRaises(ValueError):
+            coleta.notas_sim("Dados finais em breve.")
 
     def test_dca_com_os_dois_nomes_do_total(self):
         for total in F.CONTAS_TOTAL:

@@ -2,7 +2,8 @@ import copy
 import json
 import unittest
 import urllib.error
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
+from email.utils import format_datetime
 
 from scripts import vigilancia_saneamento as v
 
@@ -227,17 +228,20 @@ class VigiliaSaneamento(unittest.TestCase):
 
     def test_cvm_so_acusa_arquivo_atualizado_depois_da_captura_quando_ela_ja_tem_90_dias(self):
         cvm = self.meta["cvm"]
+        # datas contadas da captura do seed: fixas, reprovavam a cada recoleta da CVM
+        captura = date.fromisoformat(cvm["capturado_em"][:10])
+        trocado = datetime.combine(captura + timedelta(days=96), datetime.min.time(), tzinfo=timezone.utc).replace(hour=10)
         rede = self.novo()
-        rede.tamanhos[cvm["fonte"]] = (206, cvm["zip"]["bytes"] + 10, "Wed, 20 Jan 2027 10:00:00 GMT")
+        rede.tamanhos[cvm["fonte"]] = (206, cvm["zip"]["bytes"] + 10, format_datetime(trocado, usegmt=True))
         # 16 dias depois da captura: a CVM recebe versões o ano todo, sem acusar
-        self.assertEqual([l for l in self.rodar(rede, hoje=date(2026, 11, 1)) if "CVM" in l], [])
-        linhas = [l for l in self.rodar(rede, hoje=date(2027, 2, 1)) if "CVM" in l]
+        self.assertEqual([l for l in self.rodar(rede, hoje=captura + timedelta(days=16)) if "CVM" in l], [])
+        linhas = [l for l in self.rodar(rede, hoje=captura + timedelta(days=108)) if "CVM" in l]
         self.assertEqual(len(linhas), 1)
-        self.assertIn("20/01/2027", linhas[0])
+        self.assertIn(f"{trocado:%d/%m/%Y}", linhas[0])
         self.assertIn("defasada", linhas[0])
         # arquivo que não mudou depois da captura não acusa, por mais velha que ela esteja
         parado = self.novo()
-        self.assertEqual([l for l in self.rodar(parado, hoje=date(2027, 2, 1)) if "CVM" in l], [])
+        self.assertEqual([l for l in self.rodar(parado, hoje=captura + timedelta(days=108)) if "CVM" in l], [])
 
     def test_cvm_do_ano_seguinte_publicado_acusa_a_partir_de_junho(self):
         cvm = self.meta["cvm"]

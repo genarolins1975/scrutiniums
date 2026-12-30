@@ -2,8 +2,8 @@
  "dominio": "territorio",
  "gold": "queimadas_municipios",
  "versaoPipeline": "territorio-1.0.0",
- "capturadoEm": "2026-12-03T13:50:10+00:00",
- "dataReferencia": "2026-12-03",
+ "capturadoEm": "2026-12-16T20:25:53+00:00",
+ "dataReferencia": "2026-12-16",
  "fonte": {
   "nome": "INPE, Programa Queimadas, focos de calor (servidor de dados abertos COIDS)",
   "url": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/",

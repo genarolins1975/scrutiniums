@@ -8614,7 +8614,7 @@
   },
   {
    "cod": "22575466",
-   "nome": "SRM BANK INSTITUIÇÃO DE PAGAMENTO S/A",
+   "nome": "SRM INSTITUIÇÃO DE PAGAMENTO S.A.",
    "sr": "S4",
    "nivel": "indiv",
    "ativo": 249086424.28,
@@ -20208,11 +20208,11 @@
  "sem_balanco_na_data_base": [
   {
    "cod_inst": "C0031976",
-   "nome": "C0031976",
-   "tcb": null,
-   "uf": null,
-   "sr": null,
-   "situacao": null,
+   "nome": "BRB",
+   "tcb": "B1",
+   "uf": "DF",
+   "sr": "S3",
+   "situacao": "A",
    "ultima_entrega": "202509",
    "ativo_ultima_entrega": 81653987621.78,
    "nunca_entregou": false

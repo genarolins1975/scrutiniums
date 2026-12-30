@@ -148,11 +148,14 @@ describe("P067: catálogo e escada de estados", () => {
 
   it("recurso a recurso da CCEE: o CSV publicado fecha com a contagem do catálogo, estado por estado", () => {
     const csv = lerCsv(ler("public/energia/series/dados_recursos_ccee.csv"));
-    expect(csv.length).toBe(cat.recursos.CCEE.total);
+    // o catálogo conta os presentes na listagem; o que a CCEE removeu segue no CSV, marcado, e entra em "removidos"
+    const presentes = csv.filter((x) => x.presente === "1");
+    expect(presentes.length).toBe(cat.recursos.CCEE.total);
+    expect(csv.length - presentes.length).toBe(cat.recursos.CCEE.removidos);
     const l = linhasRecursos(csv);
     expect(new Set(l.map((x) => x.id)).size).toBe(csv.length);
     for (const e of ESTADOS_ESCADA) {
-      const n = csv.filter((x) => x.estado === e).length;
+      const n = presentes.filter((x) => x.estado === e).length;
       expect(n, e).toBe(cat.recursos.CCEE.por_estado[e] ?? 0);
     }
   });

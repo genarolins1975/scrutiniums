@@ -21,6 +21,16 @@ import type { GoldRegulacao } from "../tipos-regulacao";
 export type TrechoExemplo = { texto: string; natureza?: Natureza };
 export type Exemplo = { partes: TrechoExemplo[]; href: string } | null;
 
+const MESES_EN: Readonly<Record<string, string>> = {
+  Janeiro: "January", Fevereiro: "February", "Março": "March", Abril: "April", Maio: "May", Junho: "June",
+  Julho: "July", Agosto: "August", Setembro: "September", Outubro: "October", Novembro: "November", Dezembro: "December",
+};
+
+/** Estudo do ONS como publicado ("PMO Dezembro 2026 - Revisão 3") na forma inglesa ("PMO December 2026 - Revision 3"). */
+export function estudoEmIngles(estudo: string): string {
+  return estudo.replace(/[A-Za-zÀ-ÿ]+/g, (p) => MESES_EN[p] ?? (p === "Revisão" ? "Revision" : p));
+}
+
 const t = (texto: string, natureza?: Natureza): TrechoExemplo => ({ texto, natureza });
 
 /**
@@ -146,7 +156,7 @@ export function exemploDe(slug: string): Exemplo {
       if (!c || !gas || gas.p50 === null) return null;
       return {
         partes: [
-          t(tx(`Na semana operativa de ${dataBR(c.semana.inicio)}${c.semana.fim ? ` a ${dataBR(c.semana.fim)}` : ""}${c.semana.estudo ? ` (${c.semana.estudo})` : ""}, o CVU das ${num(gas.n, 0)} usinas a gás natural ia de `, `In the operating week of ${dataBR(c.semana.inicio)}${c.semana.fim ? ` to ${dataBR(c.semana.fim)}` : ""}${c.semana.estudo ? ` (${c.semana.estudo})` : ""}, the CVU of the ${num(gas.n, 0)} natural gas plants ranged from `)),
+          t(tx(`Na semana operativa de ${dataBR(c.semana.inicio)}${c.semana.fim ? ` a ${dataBR(c.semana.fim)}` : ""}${c.semana.estudo ? ` (${c.semana.estudo.replace(/ (\d{4})/, " de $1")})` : ""}, o CVU das ${num(gas.n, 0)} usinas a gás natural ia de `, `In the operating week of ${dataBR(c.semana.inicio)}${c.semana.fim ? ` to ${dataBR(c.semana.fim)}` : ""}${c.semana.estudo ? ` (${estudoEmIngles(c.semana.estudo)})` : ""}, the CVU of the ${num(gas.n, 0)} natural gas plants ranged from `)),
           t(tx(`${reais(gas.min)} a ${reais(gas.max)}/MWh`, `${reais(gas.min)} to ${reais(gas.max)}/MWh`), "OBSERVADO"),
           t(tx("; a mediana entre elas era ", "; the median among them was ")),
           t(`${reais(gas.p50)}/MWh`, "CALCULADO"),

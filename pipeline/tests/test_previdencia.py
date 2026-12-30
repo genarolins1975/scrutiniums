@@ -227,6 +227,13 @@ class TestValidacoesRetem(unittest.TestCase):
 
 
 class TestLeitura(unittest.TestCase):
+    def test_boletim_reenviado_com_sufixo_no_nome(self):
+        pagina = b'<a href="x/beps092026_final.xls"> <a href="x/beps102026_final.xls"> <a href="x/beps102026_final-2.xls"> <a href="x/beps102026_final-1.pdf">'
+        with mock.patch.object(coleta, "baixar", return_value=(pagina, {})):
+            url, ano, mes = coleta.localizar_beps(date(2026, 12, 30))
+        self.assertEqual((ano, mes), (2026, 10))
+        self.assertTrue(url.endswith("/2026/beps102026_final-2.xls"), url)
+
     def test_normalizar_tira_acento_nota_e_pontuacao(self):
         self.assertEqual(coleta.normalizar("Salário-Maternidade"), "salario maternidade")
         self.assertEqual(coleta.normalizar("Outros benefícios assistenciais(2)"), "outros beneficios assistenciais")

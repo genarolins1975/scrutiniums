@@ -20,6 +20,9 @@ class AgroDadosTest(unittest.TestCase):
         for name,data in a.items():self.assertEqual((run.OUT/name).read_bytes(),data,name)
         manifest=json.loads(a['manifesto.json'])
         for name,sha in manifest['arquivos'].items():self.assertEqual(hashlib.sha256(a[name]).hexdigest(),sha)
+    def test_data_da_edicao_acompanha_a_coleta_mais_recente(self):
+        capturas=[f['capturadoEm'][:10] for f in self.dados['fontes'] if f.get('capturadoEm')]
+        self.assertEqual(self.dados['geradoEm'],max(capturas+[self.manifest['preservadoEm']]))
     def test_credito_reconcilia_finalidades_ufs_programas_e_serie(self):
         c=self.dados['credito'];self.assertEqual(len(c['ufs']),27);self.assertAlmostEqual(c['nacional']['valor'],344411165460.75,places=2)
         for key in ['ufs','programas']:self.assertAlmostEqual(sum(r['valor'] for r in c[key]),c['nacional']['valor'],places=2)

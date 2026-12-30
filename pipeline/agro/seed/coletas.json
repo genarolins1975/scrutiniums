@@ -25,10 +25,10 @@
       "limite": "Estimativa mensal da safra do ano, revista a cada mês e depois substituída pela PAM. Anos anteriores usam a estimativa de dezembro. Brasil, sem recorte por UF nesta coleta.",
       "arquivoRepositorio": "pipeline/agro/seed/lspa.json.gz",
       "commitRepositorio": "",
-      "sha256Original": "f6b85fa18a0cd59a200ae00d359a8e6dadb5b483bcd62d7acbc609dfe52db709",
-      "sha256Arquivo": "b8116a90c86f4c3318307036419c6074d5e20d59778a6079f3a078f1a8396c4c",
+      "sha256Original": "146124d172116c8e7e968309c0c34519bf9e7d888d7dab936535a7d42eb3dcc2",
+      "sha256Arquivo": "a805373a73281e86d3b714f4defad8791ec4bb4d61832c66e315f385e4eb986b",
       "estadoAcesso": "COLETA_OFICIAL",
-      "capturadoEm": "2026-11-24T21:37:15+00:00"
+      "capturadoEm": "2026-12-24T18:02:15+00:00"
     },
     {
       "id": "censoagro",
@@ -67,10 +67,10 @@
       "limite": "Preços ao consumidor das famílias com renda de 1 a 40 salários mínimos, em 16 áreas urbanas. Mede o que a família paga, não o preço recebido pelo produtor.",
       "arquivoRepositorio": "pipeline/agro/seed/ipca.json.gz",
       "commitRepositorio": "",
-      "sha256Original": "de2174f9768efe51000e42f07ccc1c61e989b6a094966306b4ad16b1696ba1f6",
-      "sha256Arquivo": "aaa29632e981c5dc75e3a350267c134c0eac2b8fd69d02ed84287019ee7cc24c",
+      "sha256Original": "90485ec96bf1e749cd27eed37e59dd00fd1acb1f1e2aee8aaf0c48524ebd50c4",
+      "sha256Arquivo": "10c80fcff59c1db4694d499fa5b6b65a2e618fa6a0dad8c71d2f10d4af1dedfc",
       "estadoAcesso": "COLETA_OFICIAL",
-      "capturadoEm": "2026-11-24T21:37:15+00:00"
+      "capturadoEm": "2026-12-24T18:02:15+00:00"
     },
     {
       "id": "sicor",
@@ -81,10 +81,10 @@
       "limite": "Taxa contratada informada pela instituição, em % ao ano, média ponderada pelo valor de cada contrato. Só contratos sem indexador; os indexados (CDI, TLP, IPCA) ficam fora da média. O mês mais recente pode ser completado em revisões.",
       "arquivoRepositorio": "pipeline/agro/seed/sicor.json.gz",
       "commitRepositorio": "",
-      "sha256Original": "6a3c04485b38ddaaa757aa7d0e9ac7f3c149e3fb78561b093b2dc6fa2613a3f2",
-      "sha256Arquivo": "c9609967f6fc79330d6cc7a2d24247336112b3c03cbaf1f78647e33846d1ccc6",
+      "sha256Original": "65a4419e30e14e061e9ee4f72d58d41fc0978147e33cbfc565db65eb554a82ba",
+      "sha256Arquivo": "56bd5fc05c737e00ade6a6fa58eb2772e5d9e469adbfa26acc1b5af82fc8ff0c",
       "estadoAcesso": "COLETA_OFICIAL",
-      "capturadoEm": "2026-12-10T01:50:49+00:00"
+      "capturadoEm": "2026-12-24T18:02:15+00:00"
     },
     {
       "id": "tesouro",
@@ -95,10 +95,10 @@
       "limite": "Pagamentos do ano, em R$ correntes; referem-se a contratos de safras anteriores. Não inclui subvenção ao prêmio do seguro rural (PSR), renúncia tributária nem o custo dos fundos constitucionais.",
       "arquivoRepositorio": "pipeline/agro/seed/tesouro.json.gz",
       "commitRepositorio": "",
-      "sha256Original": "936e209d5acfb03c8b40c977b7a43b687ba76edac570c19e177021126478d0cb",
-      "sha256Arquivo": "fec6ed4bbfefda3abcb1fc380638f25f320d5d7f799f84bff538754beb28c11c",
+      "sha256Original": "9fdf471313f59426d95553b8fd95b163016388214eda990479cf508a6c9cceae",
+      "sha256Arquivo": "eca861147ed42053bc442719b2fdc9addf6b621f81adfa076851e2a7833f72d5",
       "estadoAcesso": "COLETA_OFICIAL",
-      "capturadoEm": "2026-11-24T21:37:15+00:00"
+      "capturadoEm": "2026-12-24T18:02:15+00:00"
     },
     {
       "id": "prodes",
@@ -151,10 +151,10 @@
       "limite": "Produção anual por estado; o abate é trimestral, só de estabelecimentos sob inspeção sanitária, e tem estados com dado sigiloso. Rebanho é estoque em 31 de dezembro, não produção. A PAM substitui a estimativa do LSPA quando sai, por volta de setembro do ano seguinte.",
       "arquivoRepositorio": "pipeline/agro/seed/producao.json.gz",
       "commitRepositorio": "",
-      "sha256Original": "566c110001240c3d4013d2e338b45da7d69e6aee20a3e37e4c2cf12c41cf069a",
-      "sha256Arquivo": "e173c2d820a8a7a83d9ecc952e9ba564f81bbeb27de7f17f2bafb3dc8c559065",
+      "sha256Original": "843890beaae6fcbb1a7ba64dcbb144b390d24a3ebeea75e2625aac7ba612318f",
+      "sha256Arquivo": "06f2e0e67876020aa46c6d17270886e06b465b153f80c85af64abc5bff9ddfef",
       "estadoAcesso": "COLETA_OFICIAL",
-      "capturadoEm": "2026-10-17T21:39:34+00:00"
+      "capturadoEm": "2026-12-24T18:02:15+00:00"
     },
     {
       "id": "comexcadeias",

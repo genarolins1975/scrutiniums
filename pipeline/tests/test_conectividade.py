@@ -141,6 +141,15 @@ def zip_cobertura() -> io.BytesIO:
 
 
 class TestLeitura(unittest.TestCase):
+    def test_lagoa_com_codigo_do_ibge_nao_vira_municipio(self):
+        base = {"Ano": "2026", "Mês": "10", "Grupo Econômico": "G", "CNPJ": "1", "UF": "RS", "Velocidade": "100", "Meio de Acesso": "Fibra",
+                "Tipo de Pessoa": "Pessoa Física", "Tipo de Produto": "INTERNET", "Acessos": "3"}
+        linhas = [{**base, "Município": "Porto Alegre", "Código IBGE Município": "4314902"},
+                  {**base, "Município": "Lagoa Mirim", "Código IBGE Município": "4300001"}]
+        _ref, mun, ufs = coleta._agregar_fixa(iter(linhas), "x.csv")
+        self.assertEqual(list(mun), ["4314902"])
+        self.assertEqual(ufs["RS"]["acessos"], 3)
+
     def test_numero_e_faixas(self):
         self.assertEqual(coleta.numero("27,026089688152"), 27.026089688152)
         self.assertEqual(coleta.numero("1.234,5"), 1234.5)

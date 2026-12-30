@@ -9,6 +9,8 @@ const goldPix = JSON.parse(readFileSync("public/obs/data/gold/pix.json", "utf8")
 const goldInst = JSON.parse(readFileSync("public/obs/data/gold/institutions.json", "utf8"));
 const fichaInst = JSON.parse(readFileSync("public/obs/data/gold/inst/C0010069.json", "utf8"));
 const basileia = ["S1","S2","S3","S4","S5","S?"].flatMap(g => (goldInst.instituicoes as Array<{grupo_pares:string;basileia_pct:number|null}>).filter(i=>i.grupo_pares===g&&i.basileia_pct!=null).map(i=>i.basileia_pct!));
+// O fim da régua acompanha o maior índice da edição, arredondado para a dezena de cima (instReguaBasileia).
+const tetoBasileia = Math.ceil(Math.max(...basileia)/10)*10;
 // "payroll-lending-aging" saiu da lista em 10/11/2026: decisão do dono de 10/11/2026: fechada a paridade (docs/familias/PARIDADE.md), /observatorio/payroll-lending-aging redireciona (308) para /divida-das-familias/consignado e a vista antiga não é mais desenhada.
 const rotas = ["credit","pix","sectors","subnational-credit","institutions"];
 const n = (v:number,dec=1) => v.toLocaleString("pt-BR",{minimumFractionDigits:dec,maximumFractionDigits:dec});
@@ -56,9 +58,9 @@ describe.skipIf(!temBuild&&!exigirBuild)("Gráficos: identificação, dados equi
    }
    if(rota==="institutions"){
     const svg=page.locator("#inst-regua-basileia svg");await expect.poll(()=>svg.evaluate(e=>Math.abs(e.getBoundingClientRect().width-Number((e as SVGSVGElement).dataset.reguaWidth)))).toBeLessThan(2);
-    const prova=await svg.evaluate(e=>{const r=e.getBoundingClientRect(),a=[...e.querySelectorAll("text")];const zero=a.find(t=>t.textContent==="0%")!,max=a.find(t=>t.textContent==="60%")!;return {domain:[zero?.textContent,max?.textContent],x0:Number(zero.getAttribute("x")),x1:Number(max.getAttribute("x")),points:[...e.querySelectorAll("circle")].map(c=>Number(c.getAttribute("cx"))),inside:[...e.querySelectorAll("circle,text")].every(c=>{const b=c.getBoundingClientRect();return b.left>=r.left-1&&b.right<=r.right+1;}),scroll:e.parentElement!.scrollWidth-e.parentElement!.clientWidth};});
-    expect(prova.domain).toEqual(["0%","60%"]);expect(prova.points).toHaveLength(basileia.length);expect(prova.inside).toBe(true);expect(prova.scroll).toBeLessThanOrEqual(2);
-    prova.points.forEach((x,i)=>expect((x-prova.x0)/(prova.x1-prova.x0)).toBeCloseTo(basileia[i]/60,6));
+    const prova=await svg.evaluate((e,tetoRotulo)=>{const r=e.getBoundingClientRect(),a=[...e.querySelectorAll("text")];const zero=a.find(t=>t.textContent==="0%")!,max=a.find(t=>t.textContent===tetoRotulo)!;return {domain:[zero?.textContent,max?.textContent],x0:Number(zero.getAttribute("x")),x1:Number(max.getAttribute("x")),points:[...e.querySelectorAll("circle")].map(c=>Number(c.getAttribute("cx"))),inside:[...e.querySelectorAll("circle,text")].every(c=>{const b=c.getBoundingClientRect();return b.left>=r.left-1&&b.right<=r.right+1;}),scroll:e.parentElement!.scrollWidth-e.parentElement!.clientWidth};},tetoBasileia+"%");
+    expect(prova.domain).toEqual(["0%",tetoBasileia+"%"]);expect(prova.points).toHaveLength(basileia.length);expect(prova.inside).toBe(true);expect(prova.scroll).toBeLessThanOrEqual(2);
+    prova.points.forEach((x,i)=>expect((x-prova.x0)/(prova.x1-prova.x0)).toBeCloseTo(basileia[i]/tetoBasileia,6));
    }
    // Asserções aposentadas em 10/11/2026: a pirâmide (.cgpirl) e os ticks da dispersão (#cg-circ .cgdisp) da vista antiga do consignado.
    // Motivo: decisão do dono de 10/11/2026: fechada a paridade (docs/familias/PARIDADE.md), /observatorio/payroll-lending-aging redireciona (308) para /divida-das-familias/consignado e a vista antiga não é mais desenhada.

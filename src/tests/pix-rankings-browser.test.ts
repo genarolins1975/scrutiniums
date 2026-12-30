@@ -145,6 +145,8 @@ describe.skipIf(!temBuild&&!exigirBuild)('Pix: identificação integral nos rank
         expect(cooperativas[0].textos).toHaveLength(4);
         expect(cooperativas.flatMap(g=>g.falhas)).toEqual([]);
         if(!instituicoesReferencia)instituicoesReferencia=cooperativas.map(g=>g.textos);else expect(cooperativas.map(g=>g.textos)).toEqual(instituicoesReferencia);
+        // a camada de apresentação troca "2026-T2" por "2º tri/2026" 120 ms depois do último render: lê as notas já convertidas
+        await expect.poll(()=>page.locator('#view-institutions .note').evaluateAll(ns=>ns.some(n=>/\b20\d{2}-T[1-4]\b/.test(n.textContent||'')))).toBe(false);
         const notas=await page.locator('#view-institutions .note').evaluateAll(nodes=>nodes.map(e=>{
           const area=e.getBoundingClientRect(),falhas:string[]=[];const walker=document.createTreeWalker(e,NodeFilter.SHOW_TEXT);let node;
           while(node=walker.nextNode()){

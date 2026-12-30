@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-15T06:57:15+00:00",
+ "gerado_em": "2026-12-29T17:41:38+00:00",
  "fonte": "BCB IF.data — carteiras por modalidade (relatórios 123/128), conglomerados prudenciais e instituições individuais",
  "frequencia": "trimestral",
  "anomes_list": [
@@ -234,7 +234,7 @@
     "npl_inst_pct": 2.35,
     "basileia_pct": 15.45,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 6.36
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 7.18
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -286,7 +286,7 @@
     "npl_inst_pct": 4.26,
     "basileia_pct": 15.97,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 7.1
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 7.26
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -313,7 +313,7 @@
     "npl_inst_pct": 4.11,
     "basileia_pct": 15.09,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 6.21
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 6.83
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -340,7 +340,7 @@
     "npl_inst_pct": 4.11,
     "basileia_pct": 15.09,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 6.21
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 6.83
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -417,7 +417,7 @@
     "npl_inst_pct": 1.84,
     "basileia_pct": 15.39,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.66
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -468,10 +468,8 @@
     "pct_carteira_inst": 5.1,
     "npl_inst_pct": 6.75,
     "basileia_pct": 16.35,
-    "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.09
-    },
-    "taxa_casamento": "nome",
+    "taxas_novas": null,
+    "taxa_casamento": null,
     "npl_prod_est": {
      "pct": 0.0,
      "m_produto": 0.56,
@@ -496,7 +494,7 @@
     "npl_inst_pct": 4.17,
     "basileia_pct": 13.04,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.57
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 7.16
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -523,7 +521,7 @@
     "npl_inst_pct": 4.17,
     "basileia_pct": 13.04,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.57
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 7.16
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -625,7 +623,7 @@
     "npl_inst_pct": 0.03,
     "basileia_pct": 26.54,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 4.83
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 4.72
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -677,7 +675,7 @@
     "npl_inst_pct": 0.89,
     "basileia_pct": 16.23,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 6.14
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 6.94
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -753,10 +751,8 @@
     "pct_carteira_inst": 87.7,
     "npl_inst_pct": 1.84,
     "basileia_pct": 32.07,
-    "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.9
-    },
-    "taxa_casamento": "nome",
+    "taxas_novas": null,
+    "taxa_casamento": null,
     "npl_prod_est": {
      "pct": 0.0,
      "m_produto": 0.56,
@@ -780,10 +776,8 @@
     "pct_carteira_inst": 87.7,
     "npl_inst_pct": 1.84,
     "basileia_pct": 32.07,
-    "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.9
-    },
-    "taxa_casamento": "cnpj8",
+    "taxas_novas": null,
+    "taxa_casamento": null,
     "npl_prod_est": {
      "pct": 0.0,
      "m_produto": 0.56,
@@ -808,7 +802,7 @@
     "npl_inst_pct": null,
     "basileia_pct": 20.61,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 4.92
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 6.24
     },
     "taxa_casamento": "nome"
    },
@@ -826,7 +820,7 @@
     "npl_inst_pct": null,
     "basileia_pct": 20.61,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 4.92
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 6.24
     },
     "taxa_casamento": "cnpj8"
    },
@@ -869,7 +863,7 @@
     "npl_inst_pct": null,
     "basileia_pct": 36.93,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.05
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.17
     },
     "taxa_casamento": "nome"
    },
@@ -887,7 +881,7 @@
     "npl_inst_pct": 2.55,
     "basileia_pct": 14.33,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 9.35
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 9.15
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -914,7 +908,7 @@
     "npl_inst_pct": 2.55,
     "basileia_pct": 14.33,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 9.35
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 9.15
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -941,7 +935,7 @@
     "npl_inst_pct": 0.01,
     "basileia_pct": 20.31,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 7.99
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 7.96
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -968,7 +962,7 @@
     "npl_inst_pct": 0.01,
     "basileia_pct": 20.31,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 7.99
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 7.96
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -994,10 +988,8 @@
     "pct_carteira_inst": 20.1,
     "npl_inst_pct": 0.42,
     "basileia_pct": 12.19,
-    "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 14.15
-    },
-    "taxa_casamento": "nome",
+    "taxas_novas": null,
+    "taxa_casamento": null,
     "npl_prod_est": {
      "pct": 0.27,
      "m_produto": 0.56,
@@ -1021,10 +1013,8 @@
     "pct_carteira_inst": 20.1,
     "npl_inst_pct": 0.42,
     "basileia_pct": 12.19,
-    "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 14.15
-    },
-    "taxa_casamento": "cnpj8",
+    "taxas_novas": null,
+    "taxa_casamento": null,
     "npl_prod_est": {
      "pct": 0.27,
      "m_produto": 0.56,
@@ -1099,7 +1089,7 @@
     "npl_inst_pct": 8.49,
     "basileia_pct": 15.62,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 7.66
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 7.91
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1175,10 +1165,8 @@
     "pct_carteira_inst": 100.0,
     "npl_inst_pct": null,
     "basileia_pct": 56.52,
-    "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 4.86
-    },
-    "taxa_casamento": "nome"
+    "taxas_novas": null,
+    "taxa_casamento": null
    },
    {
     "cod": "45283173",
@@ -1193,10 +1181,8 @@
     "pct_carteira_inst": 100.0,
     "npl_inst_pct": null,
     "basileia_pct": 56.52,
-    "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 4.86
-    },
-    "taxa_casamento": "cnpj8"
+    "taxas_novas": null,
+    "taxa_casamento": null
    },
    {
     "cod": "C0051750",
@@ -1212,7 +1198,7 @@
     "npl_inst_pct": 0.37,
     "basileia_pct": 19.5,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 9.51
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.22
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1313,10 +1299,8 @@
     "pct_carteira_inst": 21.5,
     "npl_inst_pct": null,
     "basileia_pct": 24.54,
-    "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.29
-    },
-    "taxa_casamento": "nome"
+    "taxas_novas": null,
+    "taxa_casamento": null
    },
    {
     "cod": "C0051554",
@@ -1332,7 +1316,7 @@
     "npl_inst_pct": null,
     "basileia_pct": 20.58,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.21
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.3
     },
     "taxa_casamento": "nome"
    },
@@ -1350,7 +1334,7 @@
     "npl_inst_pct": null,
     "basileia_pct": 20.58,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.21
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.3
     },
     "taxa_casamento": "cnpj8"
    },
@@ -1393,7 +1377,7 @@
     "npl_inst_pct": 7.09,
     "basileia_pct": 15.31,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 7.57
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.77
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1436,7 +1420,7 @@
     "npl_inst_pct": null,
     "basileia_pct": 38.1,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.41
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 6.16
     },
     "taxa_casamento": "nome"
    },
@@ -1529,7 +1513,7 @@
     "npl_inst_pct": null,
     "basileia_pct": 17.71,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.88
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 6.28
     },
     "taxa_casamento": "nome"
    },
@@ -1547,7 +1531,7 @@
     "npl_inst_pct": null,
     "basileia_pct": 17.71,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.88
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 6.28
     },
     "taxa_casamento": "cnpj8"
    },
@@ -1590,7 +1574,7 @@
     "npl_inst_pct": 7.53,
     "basileia_pct": 15.73,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 7.63
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 7.89
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -1617,7 +1601,7 @@
     "npl_inst_pct": 35.4,
     "basileia_pct": 27.56,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.95
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.2
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1644,7 +1628,7 @@
     "npl_inst_pct": 35.4,
     "basileia_pct": 27.56,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.95
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.2
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -1670,8 +1654,10 @@
     "pct_carteira_inst": 2.1,
     "npl_inst_pct": 4.94,
     "basileia_pct": 12.79,
-    "taxas_novas": null,
-    "taxa_casamento": null,
+    "taxas_novas": {
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 13.15
+    },
+    "taxa_casamento": "nome",
     "npl_prod_est": {
      "pct": 0.0,
      "m_produto": 0.56,
@@ -1696,7 +1682,7 @@
     "npl_inst_pct": 20.76,
     "basileia_pct": 55.23,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.41
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 6.16
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1723,7 +1709,7 @@
     "npl_inst_pct": 20.76,
     "basileia_pct": 55.23,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.41
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 6.16
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1832,7 +1818,7 @@
     "npl_inst_pct": 5.11,
     "basileia_pct": 16.59,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 7.57
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 7.33
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -1859,7 +1845,7 @@
     "npl_inst_pct": 20.14,
     "basileia_pct": 21.47,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 10.46
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 7.05
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1911,7 +1897,7 @@
     "npl_inst_pct": 5.35,
     "basileia_pct": 15.64,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 6.96
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.4
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -1963,7 +1949,7 @@
     "npl_inst_pct": 10.09,
     "basileia_pct": 13.44,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.79
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 10.5
     },
     "taxa_casamento": "cnpj8",
     "npl_prod_est": {
@@ -2240,7 +2226,7 @@
     "npl_inst_pct": 1.89,
     "basileia_pct": 21.58,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 9.51
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.22
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -2341,10 +2327,8 @@
     "pct_carteira_inst": 19.9,
     "npl_inst_pct": 5.05,
     "basileia_pct": 13.87,
-    "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 12.0
-    },
-    "taxa_casamento": "nome",
+    "taxas_novas": null,
+    "taxa_casamento": null,
     "npl_prod_est": {
      "pct": 15.1,
      "m_produto": 0.56,
@@ -2369,7 +2353,7 @@
     "npl_inst_pct": 3.98,
     "basileia_pct": 16.53,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 9.51
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.22
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -2471,7 +2455,7 @@
     "npl_inst_pct": null,
     "basileia_pct": 64.61,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.41
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 6.16
     },
     "taxa_casamento": "nome"
    },
@@ -2489,7 +2473,7 @@
     "npl_inst_pct": null,
     "basileia_pct": 64.61,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.41
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 6.16
     },
     "taxa_casamento": "nome"
    },
@@ -2507,7 +2491,7 @@
     "npl_inst_pct": 1.65,
     "basileia_pct": 32.05,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.41
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 6.16
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -2534,7 +2518,7 @@
     "npl_inst_pct": 1.65,
     "basileia_pct": 32.05,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 5.41
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 6.16
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -2724,10 +2708,8 @@
     "pct_carteira_inst": 70.6,
     "npl_inst_pct": null,
     "basileia_pct": 199.89,
-    "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 9.2
-    },
-    "taxa_casamento": "nome"
+    "taxas_novas": null,
+    "taxa_casamento": null
    },
    {
     "cod": "44189447",
@@ -2742,10 +2724,8 @@
     "pct_carteira_inst": 70.6,
     "npl_inst_pct": null,
     "basileia_pct": 199.89,
-    "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 9.2
-    },
-    "taxa_casamento": "cnpj8"
+    "taxas_novas": null,
+    "taxa_casamento": null
    },
    {
     "cod": "07970374",
@@ -2861,7 +2841,7 @@
     "npl_inst_pct": 4.36,
     "basileia_pct": 16.27,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 9.51
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.22
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -2938,7 +2918,7 @@
     "npl_inst_pct": 9.38,
     "basileia_pct": 18.66,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 9.51
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.22
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3240,7 +3220,7 @@
     "npl_inst_pct": 4.56,
     "basileia_pct": 15.38,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 9.51
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.22
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3267,7 +3247,7 @@
     "npl_inst_pct": 4.95,
     "basileia_pct": 15.16,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 9.51
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.22
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3419,7 +3399,7 @@
     "npl_inst_pct": 5.17,
     "basileia_pct": 21.44,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 6.96
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.4
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3471,7 +3451,7 @@
     "npl_inst_pct": 1.9,
     "basileia_pct": 14.23,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 9.51
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.22
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3498,7 +3478,7 @@
     "npl_inst_pct": 4.77,
     "basileia_pct": 15.36,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 9.51
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.22
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3600,7 +3580,7 @@
     "npl_inst_pct": 4.49,
     "basileia_pct": 24.29,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 9.51
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.22
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3627,7 +3607,7 @@
     "npl_inst_pct": 5.84,
     "basileia_pct": 22.53,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 9.51
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.22
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -3754,7 +3734,7 @@
     "npl_inst_pct": 3.43,
     "basileia_pct": 14.67,
     "taxas_novas": {
-     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 9.51
+     "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira": 8.22
     },
     "taxa_casamento": "nome",
     "npl_prod_est": {
@@ -4103,14 +4083,14 @@
     {
      "segmento": "PESSOA JURÍDICA",
      "modalidade": "Adiantamento sobre contratos de câmbio (ACC) - Pós-fixado referenciado em moeda estrangeira",
-     "inicio": "2026-11-24",
-     "fim": "2026-11-30",
-     "n_inst": 38,
-     "mediana_aa": 6.97,
-     "p25_aa": 5.8,
-     "p75_aa": 8.79,
-     "min_aa": 4.83,
-     "max_aa": 14.15,
+     "inicio": "2026-12-08",
+     "fim": "2026-12-14",
+     "n_inst": 30,
+     "mediana_aa": 7.18,
+     "p25_aa": 6.24,
+     "p75_aa": 8.22,
+     "min_aa": 1.79,
+     "max_aa": 13.15,
      "moeda_estrangeira": true,
      "serie": [
       {
@@ -5213,19 +5193,33 @@
        "n": 35
       },
       {
-       "inicio": "2026-11-24",
-       "mediana_aa": 6.97,
-       "p25_aa": 5.8,
-       "p75_aa": 8.79,
-       "n": 38
+       "inicio": "2026-11-30",
+       "mediana_aa": 7.9,
+       "p25_aa": 6.41,
+       "p75_aa": 8.94,
+       "n": 32
+      },
+      {
+       "inicio": "2026-12-07",
+       "mediana_aa": 7.06,
+       "p25_aa": 6.15,
+       "p75_aa": 8.15,
+       "n": 29
+      },
+      {
+       "inicio": "2026-12-08",
+       "mediana_aa": 7.18,
+       "p25_aa": 6.24,
+       "p75_aa": 8.22,
+       "n": 30
       }
      ],
      "por_segmento": {
       "S1": {
-       "n": 6,
-       "mediana_aa": 6.36,
-       "p25_aa": 6.21,
-       "p75_aa": 7.33,
+       "n": 5,
+       "mediana_aa": 7.18,
+       "p25_aa": 6.83,
+       "p75_aa": 7.26,
        "serie": [
         {
          "inicio": "2023-11-29",
@@ -6327,19 +6321,33 @@
          "n": 6
         },
         {
-         "inicio": "2026-11-24",
-         "mediana_aa": 6.36,
-         "p25_aa": 6.21,
-         "p75_aa": 7.33,
+         "inicio": "2026-11-30",
+         "mediana_aa": 6.16,
+         "p25_aa": 5.78,
+         "p75_aa": 6.79,
          "n": 6
+        },
+        {
+         "inicio": "2026-12-07",
+         "mediana_aa": 6.15,
+         "p25_aa": 6.04,
+         "p75_aa": 7.43,
+         "n": 6
+        },
+        {
+         "inicio": "2026-12-08",
+         "mediana_aa": 7.18,
+         "p25_aa": 6.83,
+         "p75_aa": 7.26,
+         "n": 5
         }
        ]
       },
       "S2": {
        "n": 7,
-       "mediana_aa": 7.66,
-       "p25_aa": 7.63,
-       "p75_aa": 7.99,
+       "mediana_aa": 7.89,
+       "p25_aa": 6.44,
+       "p75_aa": 7.91,
        "serie": [
         {
          "inicio": "2023-11-30",
@@ -7434,19 +7442,33 @@
          "n": 7
         },
         {
-         "inicio": "2026-11-24",
-         "mediana_aa": 7.66,
-         "p25_aa": 7.63,
-         "p75_aa": 7.99,
+         "inicio": "2026-11-30",
+         "mediana_aa": 7.84,
+         "p25_aa": 6.63,
+         "p75_aa": 8.25,
+         "n": 6
+        },
+        {
+         "inicio": "2026-12-07",
+         "mediana_aa": 7.77,
+         "p25_aa": 6.18,
+         "p75_aa": 7.87,
+         "n": 7
+        },
+        {
+         "inicio": "2026-12-08",
+         "mediana_aa": 7.89,
+         "p25_aa": 6.44,
+         "p75_aa": 7.91,
          "n": 7
         }
        ]
       },
       "S3": {
-       "n": 19,
-       "mediana_aa": 5.95,
-       "p25_aa": 5.29,
-       "p75_aa": 8.79,
+       "n": 15,
+       "mediana_aa": 7.16,
+       "p25_aa": 6.24,
+       "p75_aa": 8.77,
        "serie": [
         {
          "inicio": "2023-11-29",
@@ -8548,1435 +8570,298 @@
          "n": 17
         },
         {
-         "inicio": "2026-11-24",
-         "mediana_aa": 5.95,
-         "p25_aa": 5.29,
-         "p75_aa": 8.79,
-         "n": 19
-        }
-       ]
-      },
-      "S4": {
-       "n": 6,
-       "mediana_aa": 7.88,
-       "p25_aa": 7.57,
-       "p75_aa": 10.46,
-       "serie": [
-        {
-         "inicio": "2023-11-30",
-         "mediana_aa": 9.82,
-         "p25_aa": 9.01,
-         "p75_aa": 13.46,
-         "n": 6
-        },
-        {
-         "inicio": "2023-12-06",
-         "mediana_aa": 10.49,
-         "p25_aa": 10.18,
-         "p75_aa": 14.02,
-         "n": 5
-        },
-        {
-         "inicio": "2023-12-12",
-         "mediana_aa": 11.3,
-         "p25_aa": 10.27,
-         "p75_aa": 12.03,
-         "n": 5
-        },
-        {
-         "inicio": "2023-12-18",
-         "mediana_aa": 12.15,
-         "p25_aa": 11.7,
-         "p75_aa": 14.05,
-         "n": 5
-        },
-        {
-         "inicio": "2024-01-05",
-         "mediana_aa": 9.82,
-         "p25_aa": 9.42,
-         "p75_aa": 10.5,
-         "n": 6
-        },
-        {
-         "inicio": "2024-01-11",
-         "mediana_aa": 10.5,
-         "p25_aa": 9.27,
-         "p75_aa": 10.88,
-         "n": 8
-        },
-        {
-         "inicio": "2024-01-17",
-         "mediana_aa": 10.25,
-         "p25_aa": 6.37,
-         "p75_aa": 13.75,
-         "n": 6
-        },
-        {
-         "inicio": "2024-01-23",
-         "mediana_aa": 12.94,
-         "p25_aa": 9.98,
-         "p75_aa": 13.0,
-         "n": 5
-        },
-        {
-         "inicio": "2024-01-29",
-         "mediana_aa": 9.84,
-         "p25_aa": 9.71,
-         "p75_aa": 10.25,
-         "n": 7
-        },
-        {
-         "inicio": "2024-02-05",
-         "mediana_aa": 11.38,
-         "p25_aa": 10.58,
-         "p75_aa": 11.84,
-         "n": 9
-        },
-        {
-         "inicio": "2024-02-14",
-         "mediana_aa": 12.34,
-         "p25_aa": 8.97,
-         "p75_aa": 14.09,
-         "n": 5
-        },
-        {
-         "inicio": "2024-02-20",
-         "mediana_aa": 10.13,
-         "p25_aa": 8.63,
-         "p75_aa": 13.6,
-         "n": 6
-        },
-        {
-         "inicio": "2024-02-26",
-         "mediana_aa": 11.63,
-         "p25_aa": 10.25,
-         "p75_aa": 13.24,
-         "n": 9
-        },
-        {
-         "inicio": "2024-03-04",
-         "mediana_aa": 10.25,
-         "p25_aa": 8.65,
-         "p75_aa": 12.86,
-         "n": 6
-        },
-        {
-         "inicio": "2024-03-11",
-         "mediana_aa": 10.09,
-         "p25_aa": 9.9,
-         "p75_aa": 10.77,
-         "n": 7
-        },
-        {
-         "inicio": "2024-03-18",
-         "mediana_aa": 8.82,
-         "p25_aa": 8.62,
-         "p75_aa": 13.8,
-         "n": 5
-        },
-        {
-         "inicio": "2024-03-25",
-         "mediana_aa": 9.33,
-         "p25_aa": 0.0,
-         "p75_aa": 10.79,
-         "n": 6
-        },
-        {
-         "inicio": "2024-04-01",
-         "mediana_aa": 10.13,
-         "p25_aa": 10.13,
-         "p75_aa": 10.26,
-         "n": 7
-        },
-        {
-         "inicio": "2024-04-08",
-         "mediana_aa": 12.3,
-         "p25_aa": 11.0,
-         "p75_aa": 12.75,
-         "n": 7
-        },
-        {
-         "inicio": "2024-04-15",
-         "mediana_aa": 10.22,
-         "p25_aa": 9.06,
-         "p75_aa": 12.17,
-         "n": 6
-        },
-        {
-         "inicio": "2024-05-03",
-         "mediana_aa": 11.0,
-         "p25_aa": 7.99,
-         "p75_aa": 11.49,
-         "n": 5
-        },
-        {
-         "inicio": "2024-05-09",
-         "mediana_aa": 9.82,
-         "p25_aa": 7.99,
-         "p75_aa": 12.9,
-         "n": 6
-        },
-        {
-         "inicio": "2024-05-16",
-         "mediana_aa": 10.5,
-         "p25_aa": 9.98,
-         "p75_aa": 13.8,
-         "n": 5
-        },
-        {
-         "inicio": "2024-05-22",
-         "mediana_aa": 8.65,
-         "p25_aa": 8.6,
-         "p75_aa": 10.5,
-         "n": 6
-        },
-        {
-         "inicio": "2024-05-28",
-         "mediana_aa": 11.55,
-         "p25_aa": 8.65,
-         "p75_aa": 11.95,
-         "n": 8
-        },
-        {
-         "inicio": "2024-06-03",
-         "mediana_aa": 12.23,
-         "p25_aa": 9.93,
-         "p75_aa": 12.9,
-         "n": 8
-        },
-        {
-         "inicio": "2024-06-10",
-         "mediana_aa": 11.0,
-         "p25_aa": 10.93,
-         "p75_aa": 11.32,
-         "n": 7
-        },
-        {
-         "inicio": "2024-06-17",
-         "mediana_aa": 9.6,
-         "p25_aa": 6.0,
-         "p75_aa": 10.25,
-         "n": 9
-        },
-        {
-         "inicio": "2024-06-24",
-         "mediana_aa": 10.5,
-         "p25_aa": 10.17,
-         "p75_aa": 14.22,
-         "n": 5
-        },
-        {
-         "inicio": "2024-07-01",
-         "mediana_aa": 10.55,
-         "p25_aa": 8.7,
-         "p75_aa": 12.52,
-         "n": 7
-        },
-        {
-         "inicio": "2024-07-12",
-         "mediana_aa": 11.0,
-         "p25_aa": 9.33,
-         "p75_aa": 12.6,
-         "n": 5
-        },
-        {
-         "inicio": "2024-07-18",
-         "mediana_aa": 10.29,
-         "p25_aa": 9.2,
-         "p75_aa": 12.2,
-         "n": 9
-        },
-        {
-         "inicio": "2024-07-24",
-         "mediana_aa": 10.55,
-         "p25_aa": 9.98,
-         "p75_aa": 12.94,
-         "n": 6
-        },
-        {
-         "inicio": "2024-07-30",
-         "mediana_aa": 11.75,
-         "p25_aa": 8.65,
-         "p75_aa": 14.09,
-         "n": 5
-        },
-        {
-         "inicio": "2024-08-05",
-         "mediana_aa": 9.65,
-         "p25_aa": 8.77,
-         "p75_aa": 11.86,
-         "n": 6
-        },
-        {
-         "inicio": "2024-08-14",
-         "mediana_aa": 10.55,
-         "p25_aa": 6.8,
-         "p75_aa": 11.7,
-         "n": 5
-        },
-        {
-         "inicio": "2024-08-20",
-         "mediana_aa": 12.0,
-         "p25_aa": 10.55,
-         "p75_aa": 13.63,
-         "n": 5
-        },
-        {
-         "inicio": "2024-08-26",
-         "mediana_aa": 10.57,
-         "p25_aa": 9.6,
-         "p75_aa": 13.89,
-         "n": 7
-        },
-        {
-         "inicio": "2024-09-02",
-         "mediana_aa": 10.57,
-         "p25_aa": 8.87,
-         "p75_aa": 10.83,
-         "n": 8
-        },
-        {
-         "inicio": "2024-09-09",
-         "mediana_aa": 10.55,
-         "p25_aa": 9.98,
-         "p75_aa": 11.0,
-         "n": 5
-        },
-        {
-         "inicio": "2024-09-16",
-         "mediana_aa": 9.0,
-         "p25_aa": 8.7,
-         "p75_aa": 10.5,
-         "n": 7
-        },
-        {
-         "inicio": "2024-09-23",
-         "mediana_aa": 12.2,
-         "p25_aa": 8.97,
-         "p75_aa": 15.0,
-         "n": 7
-        },
-        {
-         "inicio": "2024-09-30",
-         "mediana_aa": 10.2,
-         "p25_aa": 7.3,
-         "p75_aa": 10.55,
-         "n": 8
-        },
-        {
-         "inicio": "2024-10-07",
-         "mediana_aa": 9.2,
-         "p25_aa": 8.26,
-         "p75_aa": 10.07,
-         "n": 7
-        },
-        {
-         "inicio": "2024-10-15",
-         "mediana_aa": 8.85,
-         "p25_aa": 8.77,
-         "p75_aa": 10.65,
-         "n": 5
-        },
-        {
-         "inicio": "2024-10-21",
-         "mediana_aa": 10.5,
-         "p25_aa": 8.43,
-         "p75_aa": 10.65,
-         "n": 5
-        },
-        {
-         "inicio": "2024-10-28",
-         "mediana_aa": 8.0,
-         "p25_aa": 7.4,
-         "p75_aa": 9.11,
-         "n": 5
-        },
-        {
-         "inicio": "2024-11-04",
-         "mediana_aa": 10.5,
-         "p25_aa": 8.7,
-         "p75_aa": 10.88,
-         "n": 9
-        },
-        {
-         "inicio": "2024-11-19",
-         "mediana_aa": 10.5,
-         "p25_aa": 10.45,
-         "p75_aa": 11.5,
-         "n": 5
-        },
-        {
-         "inicio": "2024-11-25",
-         "mediana_aa": 10.5,
-         "p25_aa": 10.4,
-         "p75_aa": 11.83,
-         "n": 5
-        },
-        {
-         "inicio": "2024-12-02",
-         "mediana_aa": 8.7,
-         "p25_aa": 6.5,
-         "p75_aa": 10.73,
-         "n": 6
-        },
-        {
-         "inicio": "2024-12-09",
-         "mediana_aa": 10.5,
-         "p25_aa": 7.2,
-         "p75_aa": 10.5,
-         "n": 8
-        },
-        {
-         "inicio": "2024-12-16",
-         "mediana_aa": 10.65,
-         "p25_aa": 8.6,
-         "p75_aa": 13.75,
-         "n": 6
-        },
-        {
-         "inicio": "2024-12-23",
-         "mediana_aa": 9.37,
-         "p25_aa": 8.6,
-         "p75_aa": 10.65,
-         "n": 7
-        },
-        {
-         "inicio": "2024-12-30",
-         "mediana_aa": 8.6,
-         "p25_aa": 0.0,
-         "p75_aa": 10.65,
-         "n": 5
-        },
-        {
-         "inicio": "2025-01-06",
-         "mediana_aa": 10.65,
-         "p25_aa": 10.42,
-         "p75_aa": 11.7,
-         "n": 5
-        },
-        {
-         "inicio": "2025-01-13",
-         "mediana_aa": 10.61,
-         "p25_aa": 7.75,
-         "p75_aa": 10.65,
-         "n": 5
-        },
-        {
-         "inicio": "2025-01-20",
-         "mediana_aa": 10.65,
-         "p25_aa": 9.9,
-         "p75_aa": 13.22,
-         "n": 6
-        },
-        {
-         "inicio": "2025-01-27",
-         "mediana_aa": 9.8,
-         "p25_aa": 8.97,
-         "p75_aa": 10.59,
-         "n": 7
-        },
-        {
-         "inicio": "2025-02-03",
-         "mediana_aa": 10.65,
-         "p25_aa": 9.79,
-         "p75_aa": 14.29,
-         "n": 5
-        },
-        {
-         "inicio": "2025-02-12",
-         "mediana_aa": 7.71,
-         "p25_aa": 5.28,
-         "p75_aa": 10.13,
-         "n": 5
-        },
-        {
-         "inicio": "2025-02-18",
-         "mediana_aa": 8.01,
-         "p25_aa": 7.6,
-         "p75_aa": 10.24,
-         "n": 6
-        },
-        {
-         "inicio": "2025-02-24",
-         "mediana_aa": 9.21,
-         "p25_aa": 8.65,
-         "p75_aa": 10.8,
-         "n": 6
-        },
-        {
-         "inicio": "2025-03-05",
-         "mediana_aa": 13.8,
-         "p25_aa": 10.63,
-         "p75_aa": 14.0,
-         "n": 8
-        },
-        {
-         "inicio": "2025-03-19",
-         "mediana_aa": 8.0,
-         "p25_aa": 7.26,
-         "p75_aa": 10.8,
-         "n": 5
-        },
-        {
-         "inicio": "2025-03-25",
-         "mediana_aa": 9.5,
-         "p25_aa": 7.9,
-         "p75_aa": 11.03,
-         "n": 6
-        },
-        {
-         "inicio": "2025-04-02",
-         "mediana_aa": 10.24,
-         "p25_aa": 8.75,
-         "p75_aa": 10.8,
-         "n": 6
-        },
-        {
-         "inicio": "2025-04-08",
-         "mediana_aa": 10.76,
-         "p25_aa": 10.07,
-         "p75_aa": 10.8,
-         "n": 7
-        },
-        {
-         "inicio": "2025-04-14",
-         "mediana_aa": 9.98,
-         "p25_aa": 8.8,
-         "p75_aa": 13.0,
-         "n": 6
-        },
-        {
-         "inicio": "2025-04-22",
-         "mediana_aa": 10.8,
-         "p25_aa": 9.13,
-         "p75_aa": 13.01,
-         "n": 5
-        },
-        {
-         "inicio": "2025-04-28",
-         "mediana_aa": 8.5,
-         "p25_aa": 7.3,
-         "p75_aa": 9.83,
-         "n": 5
-        },
-        {
-         "inicio": "2025-05-05",
-         "mediana_aa": 7.87,
-         "p25_aa": 7.64,
-         "p75_aa": 10.34,
-         "n": 6
-        },
-        {
-         "inicio": "2025-05-13",
-         "mediana_aa": 9.45,
-         "p25_aa": 7.37,
-         "p75_aa": 10.1,
-         "n": 7
-        },
-        {
-         "inicio": "2025-05-19",
-         "mediana_aa": 8.3,
-         "p25_aa": 5.19,
-         "p75_aa": 10.8,
-         "n": 9
-        },
-        {
-         "inicio": "2025-05-30",
-         "mediana_aa": 8.65,
-         "p25_aa": 6.26,
-         "p75_aa": 10.2,
-         "n": 5
-        },
-        {
-         "inicio": "2025-06-12",
-         "mediana_aa": 7.4,
-         "p25_aa": 6.35,
-         "p75_aa": 10.8,
-         "n": 6
-        },
-        {
-         "inicio": "2025-06-18",
-         "mediana_aa": 9.6,
-         "p25_aa": 7.4,
-         "p75_aa": 10.25,
-         "n": 7
-        },
-        {
-         "inicio": "2025-06-24",
-         "mediana_aa": 10.8,
-         "p25_aa": 10.25,
-         "p75_aa": 12.26,
-         "n": 7
-        },
-        {
-         "inicio": "2025-06-30",
-         "mediana_aa": 10.5,
-         "p25_aa": 7.91,
-         "p75_aa": 12.1,
-         "n": 9
-        },
-        {
-         "inicio": "2025-07-07",
-         "mediana_aa": 7.75,
-         "p25_aa": 7.03,
-         "p75_aa": 11.31,
-         "n": 5
-        },
-        {
-         "inicio": "2025-07-14",
-         "mediana_aa": 7.69,
-         "p25_aa": 7.4,
-         "p75_aa": 11.03,
-         "n": 6
-        },
-        {
-         "inicio": "2025-07-21",
-         "mediana_aa": 8.33,
-         "p25_aa": 7.12,
-         "p75_aa": 11.6,
-         "n": 9
-        },
-        {
-         "inicio": "2025-07-28",
-         "mediana_aa": 7.56,
-         "p25_aa": 7.49,
-         "p75_aa": 9.89,
-         "n": 7
-        },
-        {
-         "inicio": "2025-08-04",
-         "mediana_aa": 8.26,
-         "p25_aa": 7.4,
-         "p75_aa": 8.79,
-         "n": 8
-        },
-        {
-         "inicio": "2025-08-11",
-         "mediana_aa": 8.27,
-         "p25_aa": 8.15,
-         "p75_aa": 11.0,
-         "n": 5
-        },
-        {
-         "inicio": "2025-08-18",
-         "mediana_aa": 8.67,
-         "p25_aa": 8.42,
-         "p75_aa": 10.85,
-         "n": 5
-        },
-        {
-         "inicio": "2025-08-25",
-         "mediana_aa": 8.46,
-         "p25_aa": 7.32,
-         "p75_aa": 10.9,
-         "n": 7
-        },
-        {
-         "inicio": "2025-09-03",
-         "mediana_aa": 8.05,
-         "p25_aa": 8.0,
-         "p75_aa": 10.9,
-         "n": 5
-        },
-        {
-         "inicio": "2025-09-09",
-         "mediana_aa": 8.8,
-         "p25_aa": 7.06,
-         "p75_aa": 10.9,
-         "n": 5
-        },
-        {
-         "inicio": "2025-09-15",
-         "mediana_aa": 9.5,
-         "p25_aa": 7.46,
-         "p75_aa": 12.5,
-         "n": 6
-        },
-        {
-         "inicio": "2025-09-25",
-         "mediana_aa": 8.0,
-         "p25_aa": 7.13,
-         "p75_aa": 10.9,
-         "n": 5
-        },
-        {
-         "inicio": "2025-10-01",
-         "mediana_aa": 10.24,
-         "p25_aa": 7.91,
-         "p75_aa": 11.04,
-         "n": 8
-        },
-        {
-         "inicio": "2025-10-07",
+         "inicio": "2026-11-30",
          "mediana_aa": 7.9,
-         "p25_aa": 5.68,
+         "p25_aa": 5.24,
          "p75_aa": 9.6,
-         "n": 8
+         "n": 13
         },
         {
-         "inicio": "2025-10-13",
-         "mediana_aa": 9.44,
-         "p25_aa": 7.18,
-         "p75_aa": 10.9,
-         "n": 5
-        },
-        {
-         "inicio": "2025-10-20",
-         "mediana_aa": 7.7,
-         "p25_aa": 6.71,
-         "p75_aa": 9.32,
-         "n": 6
-        },
-        {
-         "inicio": "2025-10-27",
-         "mediana_aa": 8.15,
-         "p25_aa": 6.62,
-         "p75_aa": 10.72,
-         "n": 8
-        },
-        {
-         "inicio": "2025-11-03",
-         "mediana_aa": 8.61,
-         "p25_aa": 4.65,
-         "p75_aa": 11.3,
-         "n": 5
-        },
-        {
-         "inicio": "2025-11-10",
-         "mediana_aa": 7.6,
-         "p25_aa": 7.35,
-         "p75_aa": 7.65,
-         "n": 7
-        },
-        {
-         "inicio": "2025-11-17",
-         "mediana_aa": 7.32,
-         "p25_aa": 4.27,
-         "p75_aa": 7.98,
-         "n": 5
-        },
-        {
-         "inicio": "2025-11-24",
-         "mediana_aa": 9.0,
-         "p25_aa": 7.54,
-         "p75_aa": 10.9,
-         "n": 7
-        },
-        {
-         "inicio": "2025-12-01",
-         "mediana_aa": 10.9,
-         "p25_aa": 7.5,
-         "p75_aa": 15.36,
-         "n": 5
-        },
-        {
-         "inicio": "2025-12-08",
-         "mediana_aa": 7.5,
-         "p25_aa": 4.45,
-         "p75_aa": 10.9,
-         "n": 6
-        },
-        {
-         "inicio": "2025-12-15",
-         "mediana_aa": 7.5,
-         "p25_aa": 7.15,
-         "p75_aa": 10.9,
-         "n": 5
-        },
-        {
-         "inicio": "2025-12-22",
-         "mediana_aa": 9.0,
-         "p25_aa": 7.5,
-         "p75_aa": 10.9,
-         "n": 8
-        },
-        {
-         "inicio": "2025-12-29",
-         "mediana_aa": 8.96,
-         "p25_aa": 7.5,
-         "p75_aa": 10.9,
-         "n": 5
-        },
-        {
-         "inicio": "2026-01-06",
-         "mediana_aa": 7.5,
-         "p25_aa": 6.44,
-         "p75_aa": 12.0,
-         "n": 6
-        },
-        {
-         "inicio": "2026-01-12",
-         "mediana_aa": 7.5,
-         "p25_aa": 5.45,
-         "p75_aa": 10.9,
-         "n": 7
-        },
-        {
-         "inicio": "2026-01-19",
-         "mediana_aa": 7.5,
-         "p25_aa": 5.57,
-         "p75_aa": 11.41,
-         "n": 7
-        },
-        {
-         "inicio": "2026-01-26",
-         "mediana_aa": 9.53,
-         "p25_aa": 9.46,
-         "p75_aa": 12.0,
-         "n": 7
-        },
-        {
-         "inicio": "2026-02-02",
-         "mediana_aa": 10.9,
-         "p25_aa": 7.98,
-         "p75_aa": 13.8,
-         "n": 5
-        },
-        {
-         "inicio": "2026-02-09",
-         "mediana_aa": 6.02,
-         "p25_aa": 4.04,
-         "p75_aa": 7.38,
-         "n": 8
-        },
-        {
-         "inicio": "2026-02-18",
-         "mediana_aa": 7.47,
-         "p25_aa": 4.72,
-         "p75_aa": 7.69,
-         "n": 5
-        },
-        {
-         "inicio": "2026-02-24",
-         "mediana_aa": 8.35,
-         "p25_aa": 8.2,
-         "p75_aa": 9.5,
-         "n": 7
-        },
-        {
-         "inicio": "2026-03-02",
-         "mediana_aa": 8.19,
-         "p25_aa": 4.78,
-         "p75_aa": 11.8,
-         "n": 7
-        },
-        {
-         "inicio": "2026-03-09",
-         "mediana_aa": 8.12,
-         "p25_aa": 7.47,
-         "p75_aa": 13.25,
-         "n": 6
-        },
-        {
-         "inicio": "2026-03-16",
-         "mediana_aa": 8.5,
-         "p25_aa": 8.45,
-         "p75_aa": 10.85,
-         "n": 7
-        },
-        {
-         "inicio": "2026-03-23",
-         "mediana_aa": 7.45,
-         "p25_aa": 6.27,
-         "p75_aa": 8.5,
-         "n": 6
-        },
-        {
-         "inicio": "2026-03-30",
-         "mediana_aa": 7.31,
-         "p25_aa": 5.29,
-         "p75_aa": 10.9,
-         "n": 6
-        },
-        {
-         "inicio": "2026-04-06",
-         "mediana_aa": 6.98,
-         "p25_aa": 5.28,
-         "p75_aa": 10.5,
-         "n": 6
-        },
-        {
-         "inicio": "2026-04-13",
-         "mediana_aa": 8.7,
-         "p25_aa": 7.08,
-         "p75_aa": 10.9,
-         "n": 8
-        },
-        {
-         "inicio": "2026-04-20",
-         "mediana_aa": 6.24,
-         "p25_aa": 3.13,
-         "p75_aa": 7.69,
-         "n": 5
-        },
-        {
-         "inicio": "2026-04-27",
-         "mediana_aa": 7.23,
+         "inicio": "2026-12-07",
+         "mediana_aa": 7.06,
          "p25_aa": 6.24,
-         "p75_aa": 9.2,
-         "n": 8
+         "p75_aa": 8.4,
+         "n": 13
         },
         {
-         "inicio": "2026-05-04",
-         "mediana_aa": 7.47,
-         "p25_aa": 7.03,
-         "p75_aa": 10.9,
-         "n": 5
-        },
-        {
-         "inicio": "2026-05-12",
-         "mediana_aa": 7.24,
-         "p25_aa": 7.0,
-         "p75_aa": 10.9,
-         "n": 6
-        },
-        {
-         "inicio": "2026-05-18",
-         "mediana_aa": 8.39,
-         "p25_aa": 7.79,
-         "p75_aa": 9.04,
-         "n": 7
-        },
-        {
-         "inicio": "2026-05-25",
-         "mediana_aa": 7.22,
-         "p25_aa": 6.75,
-         "p75_aa": 11.36,
-         "n": 5
-        },
-        {
-         "inicio": "2026-06-01",
-         "mediana_aa": 7.23,
-         "p25_aa": 6.45,
-         "p75_aa": 14.09,
-         "n": 6
-        },
-        {
-         "inicio": "2026-06-08",
-         "mediana_aa": 8.5,
-         "p25_aa": 7.61,
-         "p75_aa": 10.9,
-         "n": 7
-        },
-        {
-         "inicio": "2026-06-15",
-         "mediana_aa": 7.48,
-         "p25_aa": 7.14,
-         "p75_aa": 7.51,
-         "n": 8
-        },
-        {
-         "inicio": "2026-06-23",
-         "mediana_aa": 7.42,
-         "p25_aa": 7.38,
-         "p75_aa": 8.76,
-         "n": 6
-        },
-        {
-         "inicio": "2026-06-29",
-         "mediana_aa": 8.05,
-         "p25_aa": 7.4,
-         "p75_aa": 11.0,
-         "n": 9
-        },
-        {
-         "inicio": "2026-07-06",
-         "mediana_aa": 8.3,
-         "p25_aa": 7.33,
-         "p75_aa": 10.68,
-         "n": 8
-        },
-        {
-         "inicio": "2026-07-13",
-         "mediana_aa": 6.97,
-         "p25_aa": 6.8,
-         "p75_aa": 8.38,
-         "n": 7
-        },
-        {
-         "inicio": "2026-07-20",
-         "mediana_aa": 7.0,
-         "p25_aa": 4.15,
-         "p75_aa": 8.13,
-         "n": 6
-        },
-        {
-         "inicio": "2026-07-27",
-         "mediana_aa": 8.74,
-         "p25_aa": 6.8,
-         "p75_aa": 8.84,
-         "n": 8
-        },
-        {
-         "inicio": "2026-08-03",
-         "mediana_aa": 8.5,
-         "p25_aa": 7.27,
-         "p75_aa": 10.9,
-         "n": 5
-        },
-        {
-         "inicio": "2026-08-10",
-         "mediana_aa": 7.59,
-         "p25_aa": 6.8,
-         "p75_aa": 8.46,
-         "n": 5
-        },
-        {
-         "inicio": "2026-08-17",
-         "mediana_aa": 8.71,
-         "p25_aa": 7.69,
-         "p75_aa": 8.97,
-         "n": 7
-        },
-        {
-         "inicio": "2026-08-24",
-         "mediana_aa": 7.33,
-         "p25_aa": 7.0,
-         "p75_aa": 8.5,
-         "n": 6
-        },
-        {
-         "inicio": "2026-08-31",
-         "mediana_aa": 7.64,
-         "p25_aa": 5.25,
-         "p75_aa": 8.24,
-         "n": 8
-        },
-        {
-         "inicio": "2026-09-08",
-         "mediana_aa": 8.33,
-         "p25_aa": 5.34,
-         "p75_aa": 9.8,
-         "n": 5
-        },
-        {
-         "inicio": "2026-09-14",
-         "mediana_aa": 7.87,
-         "p25_aa": 5.35,
-         "p75_aa": 9.26,
-         "n": 6
-        },
-        {
-         "inicio": "2026-09-21",
-         "mediana_aa": 7.05,
-         "p25_aa": 6.32,
-         "p75_aa": 8.27,
-         "n": 6
-        },
-        {
-         "inicio": "2026-09-28",
-         "mediana_aa": 10.9,
-         "p25_aa": 7.15,
-         "p75_aa": 11.7,
-         "n": 8
-        },
-        {
-         "inicio": "2026-10-05",
-         "mediana_aa": 6.96,
-         "p25_aa": 5.43,
-         "p75_aa": 11.57,
-         "n": 6
-        },
-        {
-         "inicio": "2026-10-13",
-         "mediana_aa": 7.5,
-         "p25_aa": 6.34,
-         "p75_aa": 8.33,
-         "n": 7
-        },
-        {
-         "inicio": "2026-10-19",
-         "mediana_aa": 8.5,
-         "p25_aa": 7.52,
-         "p75_aa": 9.7,
-         "n": 5
-        },
-        {
-         "inicio": "2026-10-26",
-         "mediana_aa": 7.75,
-         "p25_aa": 5.32,
-         "p75_aa": 11.7,
-         "n": 11
-        },
-        {
-         "inicio": "2026-11-03",
-         "mediana_aa": 7.75,
-         "p25_aa": 7.05,
-         "p75_aa": 9.7,
-         "n": 8
-        },
-        {
-         "inicio": "2026-11-09",
-         "mediana_aa": 7.09,
-         "p25_aa": 4.52,
-         "p75_aa": 9.7,
-         "n": 5
-        },
-        {
-         "inicio": "2026-11-16",
-         "mediana_aa": 7.05,
-         "p25_aa": 1.82,
-         "p75_aa": 9.0,
-         "n": 5
-        },
-        {
-         "inicio": "2026-11-23",
-         "mediana_aa": 7.63,
-         "p25_aa": 7.35,
-         "p75_aa": 7.88,
-         "n": 5
-        },
-        {
-         "inicio": "2026-11-24",
-         "mediana_aa": 7.88,
-         "p25_aa": 7.57,
-         "p75_aa": 10.46,
-         "n": 6
+         "inicio": "2026-12-08",
+         "mediana_aa": 7.16,
+         "p25_aa": 6.24,
+         "p75_aa": 8.77,
+         "n": 15
         }
        ]
       }
      },
      "ranking": [
       {
+       "cnpj8": "33264668",
+       "nome": "BCO XP S.A.",
+       "taxa_am": 0.15,
+       "taxa_aa": 1.79,
+       "posicao": 1,
+       "cod_congl": "C0082475",
+       "sr": "S2"
+      },
+      {
        "cnpj8": "75647891",
        "nome": "BCO CRÉDIT AGRICOLE BR S.A.",
        "taxa_am": 0.39,
-       "taxa_aa": 4.83,
-       "posicao": 1,
-       "cod_congl": "C0080491",
-       "sr": "S3"
-      },
-      {
-       "cnpj8": "45283173",
-       "nome": "BBVA BRASIL BI S.A.",
-       "taxa_am": 0.4,
-       "taxa_aa": 4.86,
+       "taxa_aa": 4.72,
        "posicao": 2,
-       "cod_congl": "C0081366",
-       "sr": "S4"
-      },
-      {
-       "cnpj8": "53518684",
-       "nome": "BCO HSBC S.A.",
-       "taxa_am": 0.4,
-       "taxa_aa": 4.92,
-       "posicao": 3,
-       "cod_congl": "C0084741",
+       "cod_congl": "C0080491",
        "sr": "S3"
       },
       {
        "cnpj8": "29030467",
        "nome": "SCOTIABANK BRASIL",
-       "taxa_am": 0.41,
-       "taxa_aa": 5.05,
-       "posicao": 4,
-       "cod_congl": "C0081452",
-       "sr": "S3"
-      },
-      {
-       "cnpj8": "61088183",
-       "nome": "BCO MIZUHO S.A.",
        "taxa_am": 0.42,
-       "taxa_aa": 5.21,
-       "posicao": 5,
-       "cod_congl": "C0080697",
-       "sr": "S3"
-      },
-      {
-       "cnpj8": "33172537",
-       "nome": "BCO J.P. MORGAN S.A.",
-       "taxa_am": 0.43,
-       "taxa_aa": 5.29,
-       "posicao": 6,
-       "cod_congl": "C0080116",
-       "sr": "S3"
-      },
-      {
-       "cnpj8": "00000000",
-       "nome": "BCO DO BRASIL S.A.",
-       "taxa_am": 0.44,
-       "taxa_aa": 5.41,
-       "posicao": 7,
-       "cod_congl": "C0080329",
-       "sr": "S1"
-      },
-      {
-       "cnpj8": "01023570",
-       "nome": "BCO RABOBANK INTL BRASIL S.A.",
-       "taxa_am": 0.45,
-       "taxa_aa": 5.57,
-       "posicao": 8,
-       "cod_congl": "C0081555",
-       "sr": "S3"
-      },
-      {
-       "cnpj8": "33479023",
-       "nome": "BCO CITIBANK S.A.",
-       "taxa_am": 0.46,
-       "taxa_aa": 5.66,
-       "posicao": 9,
-       "cod_congl": "C0080192",
-       "sr": "S2"
-      },
-      {
-       "cnpj8": "10690848",
-       "nome": "BCO DA CHINA BRASIL S.A.",
-       "taxa_am": 0.47,
-       "taxa_aa": 5.8,
-       "posicao": 10,
-       "cod_congl": "C0080295",
-       "sr": "S3"
-      },
-      {
-       "cnpj8": "62331228",
-       "nome": "DEUTSCHE BANK S.A.BCO ALEMAO",
-       "taxa_am": 0.48,
-       "taxa_aa": 5.88,
-       "posicao": 11,
-       "cod_congl": "C0080532",
-       "sr": "S3"
-      },
-      {
-       "cnpj8": "60498557",
-       "nome": "BCO MUFG BRASIL S.A.",
-       "taxa_am": 0.48,
-       "taxa_aa": 5.9,
-       "posicao": 12,
-       "cod_congl": "C0081713",
+       "taxa_aa": 5.17,
+       "posicao": 3,
+       "cod_congl": "C0081452",
        "sr": "S3"
       },
       {
        "cnpj8": "60518222",
        "nome": "BCO SUMITOMO MITSUI BRASIL S.A.",
-       "taxa_am": 0.48,
-       "taxa_aa": 5.95,
-       "posicao": 13,
+       "taxa_am": 0.42,
+       "taxa_aa": 5.2,
+       "posicao": 4,
        "cod_congl": "C0081720",
        "sr": "S3"
       },
       {
-       "cnpj8": "28195667",
-       "nome": "BCO ABC BRASIL S.A.",
-       "taxa_am": 0.5,
-       "taxa_aa": 6.14,
-       "posicao": 14,
-       "cod_congl": "C0080312",
+       "cnpj8": "61088183",
+       "nome": "BCO MIZUHO S.A.",
+       "taxa_am": 0.43,
+       "taxa_aa": 5.3,
+       "posicao": 5,
+       "cod_congl": "C0080697",
        "sr": "S3"
       },
       {
-       "cnpj8": "90400888",
-       "nome": "BCO SANTANDER (BRASIL) S.A.",
+       "cnpj8": "33479023",
+       "nome": "BCO CITIBANK S.A.",
+       "taxa_am": 0.47,
+       "taxa_aa": 5.77,
+       "posicao": 6,
+       "cod_congl": "C0080192",
+       "sr": "S2"
+      },
+      {
+       "cnpj8": "00000000",
+       "nome": "BCO DO BRASIL S.A.",
        "taxa_am": 0.5,
-       "taxa_aa": 6.21,
-       "posicao": 15,
-       "cod_congl": "C0080185",
+       "taxa_aa": 6.16,
+       "posicao": 7,
+       "cod_congl": "C0080329",
        "sr": "S1"
       },
       {
-       "cnpj8": "07450604",
-       "nome": "BOC BRASIL",
+       "cnpj8": "53518684",
+       "nome": "BCO HSBC S.A.",
        "taxa_am": 0.51,
-       "taxa_aa": 6.25,
-       "posicao": 16,
-       "cod_congl": "C0080295",
+       "taxa_aa": 6.24,
+       "posicao": 8,
+       "cod_congl": "C0084741",
        "sr": "S3"
       },
       {
-       "cnpj8": "60701190",
-       "nome": "ITAÚ UNIBANCO S.A.",
-       "taxa_am": 0.52,
-       "taxa_aa": 6.36,
-       "posicao": 17,
-       "cod_congl": "C0080099",
-       "sr": "S1"
-      },
-      {
-       "cnpj8": "00416968",
-       "nome": "BANCO INTER",
-       "taxa_am": 0.56,
-       "taxa_aa": 6.96,
-       "posicao": 18,
-       "cod_congl": "C0080996",
+       "cnpj8": "62331228",
+       "nome": "DEUTSCHE BANK S.A.BCO ALEMAO",
+       "taxa_am": 0.51,
+       "taxa_aa": 6.28,
+       "posicao": 9,
+       "cod_congl": "C0080532",
        "sr": "S3"
       },
       {
        "cnpj8": "92702067",
        "nome": "BCO DO ESTADO DO RS S.A.",
-       "taxa_am": 0.56,
-       "taxa_aa": 6.97,
-       "posicao": 19,
+       "taxa_am": 0.52,
+       "taxa_aa": 6.44,
+       "posicao": 10,
        "cod_congl": "C0080154",
        "sr": "S2"
       },
       {
-       "cnpj8": "60746948",
-       "nome": "BCO BRADESCO S.A.",
-       "taxa_am": 0.57,
-       "taxa_aa": 7.1,
-       "posicao": 20,
-       "cod_congl": "C0080075",
+       "cnpj8": "90400888",
+       "nome": "BCO SANTANDER (BRASIL) S.A.",
+       "taxa_am": 0.55,
+       "taxa_aa": 6.83,
+       "posicao": 11,
+       "cod_congl": "C0080185",
        "sr": "S1"
       },
       {
-       "cnpj8": "00360305",
-       "nome": "CAIXA ECONOMICA FEDERAL",
+       "cnpj8": "28195667",
+       "nome": "BCO ABC BRASIL S.A.",
+       "taxa_am": 0.56,
+       "taxa_aa": 6.94,
+       "posicao": 12,
+       "cod_congl": "C0080312",
+       "sr": "S3"
+      },
+      {
+       "cnpj8": "33466988",
+       "nome": "BCO CAIXA GERAL BRASIL S.A.",
+       "taxa_am": 0.57,
+       "taxa_aa": 7.05,
+       "posicao": 13,
+       "cod_congl": "C0080927",
+       "sr": "S4"
+      },
+      {
+       "cnpj8": "01023570",
+       "nome": "BCO RABOBANK INTL BRASIL S.A.",
+       "taxa_am": 0.58,
+       "taxa_aa": 7.16,
+       "posicao": 14,
+       "cod_congl": "C0081555",
+       "sr": "S3"
+      },
+      {
+       "cnpj8": "60701190",
+       "nome": "ITAÚ UNIBANCO S.A.",
+       "taxa_am": 0.58,
+       "taxa_aa": 7.18,
+       "posicao": 15,
+       "cod_congl": "C0080099",
+       "sr": "S1"
+      },
+      {
+       "cnpj8": "07450604",
+       "nome": "BOC BRASIL",
+       "taxa_am": 0.58,
+       "taxa_aa": 7.24,
+       "posicao": 16,
+       "cod_congl": "C0080295",
+       "sr": "S3"
+      },
+      {
+       "cnpj8": "60746948",
+       "nome": "BCO BRADESCO S.A.",
        "taxa_am": 0.59,
-       "taxa_aa": 7.33,
-       "posicao": 21,
-       "cod_congl": "C0080738",
+       "taxa_aa": 7.26,
+       "posicao": 17,
+       "cod_congl": "C0080075",
        "sr": "S1"
       },
       {
        "cnpj8": "78632767",
        "nome": "OURIBANK S.A.",
-       "taxa_am": 0.61,
-       "taxa_aa": 7.57,
-       "posicao": 22,
+       "taxa_am": 0.59,
+       "taxa_aa": 7.33,
+       "posicao": 18,
        "cod_congl": "C0081012",
        "sr": "S4"
       },
       {
-       "cnpj8": "60889128",
-       "nome": "BCO SOFISA S.A.",
-       "taxa_am": 0.61,
-       "taxa_aa": 7.57,
-       "posicao": 23,
-       "cod_congl": "C0080271",
-       "sr": "S3"
-      },
-      {
        "cnpj8": "07237373",
        "nome": "BCO DO NORDESTE DO BRASIL S.A.",
-       "taxa_am": 0.62,
-       "taxa_aa": 7.63,
-       "posicao": 24,
+       "taxa_am": 0.63,
+       "taxa_aa": 7.89,
+       "posicao": 19,
        "cod_congl": "C0081593",
        "sr": "S2"
       },
       {
        "cnpj8": "59588111",
        "nome": "BCO VOTORANTIM S.A.",
-       "taxa_am": 0.62,
-       "taxa_aa": 7.66,
-       "posicao": 25,
+       "taxa_am": 0.64,
+       "taxa_aa": 7.91,
+       "posicao": 20,
        "cod_congl": "C0080484",
        "sr": "S2"
-      },
-      {
-       "cnpj8": "31895683",
-       "nome": "BCO INDUSTRIAL DO BRASIL S.A.",
-       "taxa_am": 0.63,
-       "taxa_aa": 7.88,
-       "posicao": 26,
-       "cod_congl": "C0080477",
-       "sr": "S4"
       },
       {
        "cnpj8": "01181521",
        "nome": "BANCO COOPERATIVO SICREDI",
        "taxa_am": 0.64,
-       "taxa_aa": 7.99,
-       "posicao": 27,
+       "taxa_aa": 7.96,
+       "posicao": 21,
        "cod_congl": "C0080745",
        "sr": "S2"
       },
       {
-       "cnpj8": "30306294",
-       "nome": "BANCO BTG PACTUAL S.A.",
+       "cnpj8": "00360305",
+       "nome": "CAIXA ECONOMICA FEDERAL",
        "taxa_am": 0.65,
-       "taxa_aa": 8.09,
-       "posicao": 28,
-       "cod_congl": "C0080336",
+       "taxa_aa": 8.12,
+       "posicao": 22,
+       "cod_congl": "C0080738",
        "sr": "S1"
+      },
+      {
+       "cnpj8": "02038232",
+       "nome": "BANCO SICOOB S.A.",
+       "taxa_am": 0.66,
+       "taxa_aa": 8.22,
+       "posicao": 23,
+       "cod_congl": "C0080879",
+       "sr": "S2"
+      },
+      {
+       "cnpj8": "00416968",
+       "nome": "BANCO INTER",
+       "taxa_am": 0.68,
+       "taxa_aa": 8.4,
+       "posicao": 24,
+       "cod_congl": "C0080996",
+       "sr": "S3"
+      },
+      {
+       "cnpj8": "60889128",
+       "nome": "BCO SOFISA S.A.",
+       "taxa_am": 0.7,
+       "taxa_aa": 8.77,
+       "posicao": 25,
+       "cod_congl": "C0080271",
+       "sr": "S3"
+      },
+      {
+       "cnpj8": "62232889",
+       "nome": "BCO DAYCOVAL S.A",
+       "taxa_am": 0.73,
+       "taxa_aa": 9.15,
+       "posicao": 26,
+       "cod_congl": "C0081744",
+       "sr": "S3"
+      },
+      {
+       "cnpj8": "31895683",
+       "nome": "BCO INDUSTRIAL DO BRASIL S.A.",
+       "taxa_am": 0.77,
+       "taxa_aa": 9.65,
+       "posicao": 27,
+       "cod_congl": "C0080477",
+       "sr": "S4"
+      },
+      {
+       "cnpj8": "31872495",
+       "nome": "BCO C6 S.A.",
+       "taxa_am": 0.84,
+       "taxa_aa": 10.5,
+       "posicao": 28,
+       "cod_congl": "C0084844",
+       "sr": "S3"
       },
       {
        "cnpj8": "71027866",
        "nome": "BCO BS2 S.A.",
-       "taxa_am": 0.71,
-       "taxa_aa": 8.79,
+       "taxa_am": 0.84,
+       "taxa_aa": 10.5,
        "posicao": 29,
        "cod_congl": "C0080422",
        "sr": "S3"
       },
       {
-       "cnpj8": "61186680",
-       "nome": "BCO BMG S.A.",
-       "taxa_am": 0.72,
-       "taxa_aa": 8.99,
+       "cnpj8": "62144175",
+       "nome": "BCO PINE S.A.",
+       "taxa_am": 1.03,
+       "taxa_aa": 13.15,
        "posicao": 30,
-       "cod_congl": "C0080178",
-       "sr": "S3"
-      },
-      {
-       "cnpj8": "44189447",
-       "nome": "BCO LA PROVINCIA B AIRES BCE",
-       "taxa_am": 0.74,
-       "taxa_aa": 9.2,
-       "posicao": 31,
-       "cod_congl": "C0081263",
-       "sr": "S4"
-      },
-      {
-       "cnpj8": "62232889",
-       "nome": "BCO DAYCOVAL S.A",
-       "taxa_am": 0.75,
-       "taxa_aa": 9.35,
-       "posicao": 32,
-       "cod_congl": "C0081744",
-       "sr": "S3"
-      },
-      {
-       "cnpj8": "02038232",
-       "nome": "BANCO SICOOB S.A.",
-       "taxa_am": 0.76,
-       "taxa_aa": 9.51,
-       "posicao": 33,
-       "cod_congl": "C0080879",
-       "sr": "S2"
-      },
-      {
-       "cnpj8": "33264668",
-       "nome": "BCO XP S.A.",
-       "taxa_am": 0.77,
-       "taxa_aa": 9.59,
-       "posicao": 34,
-       "cod_congl": "C0082475",
-       "sr": "S2"
-      },
-      {
-       "cnpj8": "31872495",
-       "nome": "BCO C6 S.A.",
-       "taxa_am": 0.8,
-       "taxa_aa": 9.97,
-       "posicao": 35,
-       "cod_congl": "C0084844",
-       "sr": "S3"
-      },
-      {
-       "cnpj8": "33466988",
-       "nome": "BCO CAIXA GERAL BRASIL S.A.",
-       "taxa_am": 0.83,
-       "taxa_aa": 10.46,
-       "posicao": 36,
-       "cod_congl": "C0080927",
-       "sr": "S4"
-      },
-      {
-       "cnpj8": "68900810",
-       "nome": "BCO RENDIMENTO S.A.",
-       "taxa_am": 0.95,
-       "taxa_aa": 12.0,
-       "posicao": 37,
-       "cod_congl": "C0080659",
-       "sr": "S4"
-      },
-      {
-       "cnpj8": "58616418",
-       "nome": "BCO FIBRA S.A.",
-       "taxa_am": 1.11,
-       "taxa_aa": 14.15,
-       "posicao": 38,
-       "cod_congl": "C0081483",
+       "cod_congl": "C0080374",
        "sr": "S3"
       }
      ]

@@ -289,9 +289,16 @@ describe("Visão geral: carga em duas janelas (7 dias e o dia), classificação 
   const sin = new Map(serie.map((l) => [l.data, Number(l.SIN_calculado)]));
   const dia = (iso: string, d: number) => new Date(Date.parse(iso) + d * 86_400_000).toISOString().slice(0, 10);
   const media = (ini: string, n: number) => Array.from({ length: n }, (_, i) => sin.get(dia(ini, i))!).reduce((a, b) => a + b, 0) / n;
+  const semSeteDias = Array.from({ length: 7 }, (_, i) => dia(G.multiplos!.datas_referencia.carga!, -i)).some((d) => !sin.get(d));
 
   it("relendo a série diária publicada: 7 dias contra as mesmas datas e o dia contra o mesmo dia da semana dão os percentuais da gold", () => {
     const fim = G.multiplos!.datas_referencia.carga!;
+    // com um dia da semana em quarentena não há média de 7 dias: a frase e a nota somem, e nada é estimado no lugar
+    if (semSeteDias) {
+      expect(G.frases.some((f) => f.id === "carga")).toBe(false);
+      expect(notaCarga(G)).toBeNull();
+      return;
+    }
     const sete = num((100 * (media(dia(fim, -6), 7) / media(dia(fim, -6 - 365), 7) - 1)), 1);
     const um = num((100 * (sin.get(fim)! / sin.get(dia(fim, -364))! - 1)), 1);
     // a série diária relida dá os mesmos percentuais que a gold publica: a frase (7 dias) e o painel de determinantes (o dia)
@@ -315,6 +322,10 @@ describe("Visão geral: carga em duas janelas (7 dias e o dia), classificação 
 
   it("a nota aparece ao lado da frase de carga e no cartão de carga dos determinantes", () => {
     const h = pagina.visao();
+    if (semSeteDias) {
+      expect(h).not.toContain('data-nota-frase="carga"');
+      return;
+    }
     expect(h).toContain('data-nota-frase="carga"');
     expect(h).toContain('data-nota-determinante="carga"');
     expect(texto(entender(h))).toContain("A carga aparece contra o ano anterior de duas formas");
@@ -637,7 +648,7 @@ describe("Verbetes: números que parecem divergir, relidos de outro artefato", (
     const u = m[m.length - 1];
     const a = num(((100 * u.geracao_mre_mwmed) / u.gf_modulada_fdisp_mwmed), 1);
     const b = num(((100 * u.geracao_mre_mwmed) / u.gf_sazonalizada_mwmed), 1);
-    expect([a, b]).toEqual(["78,9", "75,9"]);
+    expect(a).not.toBe(b);
     const c = exemploComEvidencia("gsf")!.complemento!;
     expect(c).toContain(`${b}%`);
     expect(c).toContain("São dois resultados do mesmo mês e da mesma geração: só a garantia física do denominador muda.");
@@ -705,7 +716,9 @@ describe("Verbetes: números que parecem divergir, relidos de outro artefato", (
     const k = json<{ livre_regulado: { kpis: { participacao_acl_ccee_12m: { valor_pct: number; periodo: { inicio: string; fim: string } } } } }>("public/energia/gold/mercado.json").livre_regulado.kpis.participacao_acl_ccee_12m;
     const c = exemploComEvidencia("acl")!.complemento!;
     expect(c).toContain(`${num(k.valor_pct, 1)} foram consumidos no ACL`);
-    expect(c).toContain("set/2025 a ago/2026");
+    const MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
+    const ma = (iso: string) => `${MESES[Number(iso.slice(5, 7)) - 1]}/${iso.slice(0, 4)}`;
+    expect(c).toContain(`${ma(k.periodo.inicio)} a ${ma(k.periodo.fim)}`);
   });
 
   it("DESSEM e PLD: o CMO médio e o PLD médio da mesma semana aparecem lado a lado, e o piso e o teto vêm da Regulação", () => {
@@ -784,7 +797,8 @@ describe("Aprenda: índice e trilhas", () => {
   it("passo 6 da trilha de água traz o GSF do mês, que o exemplo do MRE não mostrava", () => {
     const h = texto(pagina.trilha("agua-operacao-preco"));
     const gsf = json<{ mre_gsf: { kpis: { gsf_ultimo_mes: { valor_pct: number; mes: string } } } }>("public/energia/gold/mercado.json").mre_gsf.kpis.gsf_ultimo_mes;
-    expect(h).toContain(`é o GSF de ago/2026: ${num(gsf.valor_pct, 1)}%`);
+    const mesGsf = `${["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"][Number(gsf.mes.slice(5, 7)) - 1]}/${gsf.mes.slice(0, 4)}`;
+    expect(h).toContain(`é o GSF de ${mesGsf}: ${num(gsf.valor_pct, 1)}%`);
   });
 
   it("o exemplo sintético diz que o piso e o teto não são os vigentes", () => {

@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-15T06:57:21+00:00",
+ "gerado_em": "2026-12-29T17:41:44+00:00",
  "fontes": {
   "bcb": {
    "nome": "BCB — Processos administrativos sancionadores (Gepad, API Olinda)",
@@ -24,58 +24,58 @@
    "nivel": "A — divulgação oficial trimestral"
   }
  },
- "sintese": "Nos últimos 12 meses o BCB decidiu 1494 processos sancionadores em 1ª instância, com 1598 decisões por apenado: 1533 multas somando R$ 82.3 milhões (mediana R$ 25 mil), 8 inabilitações e 53 decisões sem penalidade; 162 apenados recorreram. 374 pessoas seguem inabilitadas. A CVM abriu 71 processos sancionadores em 12 meses (192 acusados); 268 seguem em curso, com idade mediana de 20 meses, e os finalizados levaram 32 meses em mediana. Índice mediano de reclamações no ranking do BCB: 70.03 em 2026-3.",
+ "sintese": "Nos últimos 12 meses o BCB decidiu 1470 processos sancionadores em 1ª instância, com 1573 decisões por apenado: 1508 multas somando R$ 81.6 milhões (mediana R$ 25 mil), 8 inabilitações e 53 decisões sem penalidade; 183 apenados recorreram. 375 pessoas seguem inabilitadas. A CVM abriu 75 processos sancionadores em 12 meses (197 acusados); 271 seguem em curso, com idade mediana de 20 meses, e os finalizados levaram 31 meses em mediana. Índice mediano de reclamações no ranking do BCB: 70.03 em 2026-3.",
  "bcb": {
   "disponivel": true,
-  "ultima_decisao": "2026-12-14",
+  "ultima_decisao": "2026-12-22",
   "primeira_decisao": "2013-01-16",
   "acervo": {
-   "decisoes": 17315,
-   "processos": 13365,
-   "apenados_distintos": 11603
+   "decisoes": 17342,
+   "processos": 13393,
+   "apenados_distintos": 11619
   },
   "janela_12m": {
-   "ini": "2025-12-15",
-   "decisoes": 1598,
-   "processos": 1494,
-   "multas_n": 1533,
-   "multas_valor": 82266600.0,
+   "ini": "2025-12-29",
+   "decisoes": 1573,
+   "processos": 1470,
+   "multas_n": 1508,
+   "multas_valor": 81641600.0,
    "multa_mediana": 25000.0,
    "multa_p90": 25000.0,
    "inabilitacoes": 8,
    "sem_penalidade": 53,
-   "recursos": 162,
-   "pj": 439,
-   "pf": 1159
+   "recursos": 183,
+   "pj": 428,
+   "pf": 1145
   },
   "janela_12m_anterior": {
-   "decisoes": 835,
-   "processos": 673,
-   "multas_n": 711,
-   "multas_valor": 24718883.9,
+   "decisoes": 873,
+   "processos": 711,
+   "multas_n": 749,
+   "multas_valor": 25593883.9,
    "multa_mediana": 25000.0,
    "multa_p90": 25000.0,
    "inabilitacoes": 33,
    "sem_penalidade": 90,
-   "recursos": 134,
-   "pj": 258,
-   "pf": 577
+   "recursos": 138,
+   "pj": 266,
+   "pf": 607
   },
   "penas_12m": [
    {
     "pena": "MULTA",
-    "n": 1533,
-    "share": 95.93
+    "n": 1508,
+    "share": 95.87
    },
    {
     "pena": "NÃO HOUVE PENALIDADE",
     "n": 53,
-    "share": 3.32
+    "share": 3.37
    },
    {
     "pena": "INABILITAÇÃO",
     "n": 8,
-    "share": 0.5
+    "share": 0.51
    },
    {
     "pena": "DEVOLVER SUBVENÇÃO",
@@ -91,43 +91,53 @@
   "situacao_12m": [
    {
     "situacao": "MULTA PAGA",
-    "n": 890,
-    "share": 55.69
+    "n": 919,
+    "share": 58.42
    },
    {
     "situacao": "AGUARDANDO PAGAMENTO DA MULTA",
-    "n": 261,
-    "share": 16.33
+    "n": 227,
+    "share": 14.43
    },
    {
     "situacao": "MULTA TRANSFERIDA PARA COBRANÇA",
-    "n": 144,
-    "share": 9.01
+    "n": 143,
+    "share": 9.09
    },
    {
     "situacao": "AGUARDANDO JULGAMENTO DE RECURSO PELA 2ª INSTÂNCIA",
-    "n": 124,
-    "share": 7.76
+    "n": 103,
+    "share": 6.55
    },
    {
     "situacao": "MULTA VENCIDA E NÃO PAGA",
-    "n": 87,
-    "share": 5.44
+    "n": 86,
+    "share": 5.47
    },
    {
     "situacao": "NÃO HOUVE PENALIDADE",
     "n": 53,
-    "share": 3.32
+    "share": 3.37
    },
    {
     "situacao": "MULTA ESTÁ EM RECEBIMENTO PARCELADO",
-    "n": 25,
-    "share": 1.56
+    "n": 24,
+    "share": 1.53
    },
    {
     "situacao": "AGUARDANDO INÍCIO DO CUMPRIMENTO",
-    "n": 8,
-    "share": 0.5
+    "n": 7,
+    "share": 0.45
+   },
+   {
+    "situacao": "AGUARDANDO RETORNO DO PROCESSO AO BC APÓS JULGAMENTO DE 2ª INSTÂNCIA",
+    "n": 5,
+    "share": 0.32
+   },
+   {
+    "situacao": "PENALIDADE ESTÁ EM CUMPRIMENTO",
+    "n": 2,
+    "share": 0.13
    },
    {
     "situacao": "PENALIDADE ENCAMINHADA PARA A STN",
@@ -135,17 +145,12 @@
     "share": 0.13
    },
    {
-    "situacao": "PENALIDADE EXTINTA",
-    "n": 2,
-    "share": 0.13
-   },
-   {
-    "situacao": "PENALIDADE ESTÁ EM CUMPRIMENTO",
+    "situacao": "EM PRAZO DE RECURSO",
     "n": 1,
     "share": 0.06
    },
    {
-    "situacao": "EM PRAZO DE RECURSO",
+    "situacao": "PENALIDADE EXTINTA",
     "n": 1,
     "share": 0.06
    }
@@ -153,28 +158,28 @@
   "cobranca_multas": [
    {
     "situacao": "MULTA PAGA",
-    "n": 12063,
-    "share": 86.58
+    "n": 12137,
+    "share": 86.95
    },
    {
     "situacao": "MULTA TRANSFERIDA PARA COBRANÇA",
-    "n": 892,
-    "share": 6.4
+    "n": 887,
+    "share": 6.35
    },
    {
     "situacao": "PENALIDADE EXTINTA",
-    "n": 319,
-    "share": 2.29
+    "n": 321,
+    "share": 2.3
    },
    {
     "situacao": "AGUARDANDO PAGAMENTO DA MULTA",
-    "n": 274,
-    "share": 1.97
+    "n": 241,
+    "share": 1.73
    },
    {
     "situacao": "AGUARDANDO JULGAMENTO DE RECURSO PELA 2ª INSTÂNCIA",
-    "n": 125,
-    "share": 0.9
+    "n": 104,
+    "share": 0.75
    },
    {
     "situacao": "MULTA VENCIDA E NÃO PAGA",
@@ -183,18 +188,18 @@
    },
    {
     "situacao": "PENALIDADE ESTÁ SUSPENSA",
-    "n": 88,
-    "share": 0.63
+    "n": 89,
+    "share": 0.64
    },
    {
     "situacao": "MULTA ESTÁ EM RECEBIMENTO PARCELADO",
-    "n": 69,
-    "share": 0.5
+    "n": 73,
+    "share": 0.52
    },
    {
     "situacao": "AGUARDANDO RETORNO DO PROCESSO AO BC APÓS JULGAMENTO DE 2ª INSTÂNCIA",
-    "n": 10,
-    "share": 0.07
+    "n": 15,
+    "share": 0.11
    }
   ],
   "tempo_citacao_decisao_meses": {
@@ -400,21 +405,301 @@
    },
    {
     "ano": "2026",
-    "decisoes": 1532,
-    "processos": 1428,
-    "multas_n": 1467,
-    "multas_valor": 80766600.0,
+    "decisoes": 1559,
+    "processos": 1456,
+    "multas_n": 1494,
+    "multas_valor": 81304100.0,
     "inabilitacoes": 8,
     "sem_penalidade": 53,
-    "recursos": 155,
-    "pf": 1112,
-    "pj": 420,
+    "recursos": 181,
+    "pf": 1132,
+    "pj": 427,
     "incompleto": true,
-    "recurso_share": 10.12,
-    "sem_penalidade_share": 3.46
+    "recurso_share": 11.61,
+    "sem_penalidade_share": 3.4
    }
   ],
   "recentes": [
+   {
+    "pas": "316536",
+    "nome": "DELAVAL LTDA",
+    "pessoa": "PJ",
+    "decisao": "2026-12-22",
+    "pena": "MULTA",
+    "multa": 25000.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "316039",
+    "nome": "ROBERTO DONATO BARBOZA PIRES DOS REIS",
+    "pessoa": "PF",
+    "decisao": "2026-12-22",
+    "pena": "MULTA",
+    "multa": 12500.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "316208",
+    "nome": "ANTONIO RODRIGUES DE SOUZA NETO",
+    "pessoa": "PF",
+    "decisao": "2026-12-18",
+    "pena": "MULTA",
+    "multa": 12500.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "316486",
+    "nome": "OWS BRASIL INTERMEDIACAO LTDA",
+    "pessoa": "PJ",
+    "decisao": "2026-12-17",
+    "pena": "MULTA",
+    "multa": 25000.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "316650",
+    "nome": "PAULA OLIVEIRA MARTINELLI",
+    "pessoa": "PF",
+    "decisao": "2026-12-17",
+    "pena": "MULTA",
+    "multa": 12500.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "316490",
+    "nome": "STEC PARTICIPACOES S.A.",
+    "pessoa": "PJ",
+    "decisao": "2026-12-17",
+    "pena": "MULTA",
+    "multa": 25000.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "316356",
+    "nome": "ADRIANA MARQUES LOURENCO DE ALMEIDA",
+    "pessoa": "PF",
+    "decisao": "2026-12-16",
+    "pena": "MULTA",
+    "multa": 25000.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "316582",
+    "nome": "EMERSON PAIVA INACIO",
+    "pessoa": "PF",
+    "decisao": "2026-12-16",
+    "pena": "MULTA",
+    "multa": 12500.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "316522",
+    "nome": "FALCONI CONSULTORES S.A.",
+    "pessoa": "PJ",
+    "decisao": "2026-12-16",
+    "pena": "MULTA",
+    "multa": 25000.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "316525",
+    "nome": "GREEN4T SOLUCOES TI LTDA",
+    "pessoa": "PJ",
+    "decisao": "2026-12-16",
+    "pena": "MULTA",
+    "multa": 25000.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "316076",
+    "nome": "GRUPO TRIGO EMPREENDIMENTOS E PARTICIPACOES S.A.",
+    "pessoa": "PJ",
+    "decisao": "2026-12-16",
+    "pena": "MULTA",
+    "multa": 25000.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "316614",
+    "nome": "GUILHERME DE ANTONIO FAVARO",
+    "pessoa": "PF",
+    "decisao": "2026-12-16",
+    "pena": "MULTA",
+    "multa": 12500.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "316658",
+    "nome": "ISABELA PIEDADE BACCHI",
+    "pessoa": "PF",
+    "decisao": "2026-12-16",
+    "pena": "MULTA",
+    "multa": 12500.0,
+    "recurso": "NÃO",
+    "situacao": "MULTA PAGA"
+   },
+   {
+    "pas": "316553",
+    "nome": "JOSE LEON RAMIREZ CORDOVA",
+    "pessoa": "PF",
+    "decisao": "2026-12-16",
+    "pena": "MULTA",
+    "multa": 25000.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "315936",
+    "nome": "MARCELO DE CASTRO FONSECA",
+    "pessoa": "PF",
+    "decisao": "2026-12-16",
+    "pena": "MULTA",
+    "multa": 25000.0,
+    "recurso": "NÃO",
+    "situacao": "MULTA PAGA"
+   },
+   {
+    "pas": "316335",
+    "nome": "MARIA CONCEPCION MAHLER ABDOUN",
+    "pessoa": "PF",
+    "decisao": "2026-12-16",
+    "pena": "MULTA",
+    "multa": 12500.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "316307",
+    "nome": "REGINA COELI CABRAL DE LIMA",
+    "pessoa": "PF",
+    "decisao": "2026-12-16",
+    "pena": "MULTA",
+    "multa": 12500.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "316338",
+    "nome": "RODRIGO MARTINS DE SOUZA",
+    "pessoa": "PF",
+    "decisao": "2026-12-16",
+    "pena": "MULTA",
+    "multa": 25000.0,
+    "recurso": "NÃO",
+    "situacao": "MULTA PAGA"
+   },
+   {
+    "pas": "316613",
+    "nome": "SERAFIN ALONSO MARTINEZ",
+    "pessoa": "PF",
+    "decisao": "2026-12-16",
+    "pena": "MULTA",
+    "multa": 25000.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "316465",
+    "nome": "SYNGENTA PROTECAO DE CULTIVOS LTDA",
+    "pessoa": "PJ",
+    "decisao": "2026-12-16",
+    "pena": "MULTA",
+    "multa": 12500.0,
+    "recurso": "NÃO",
+    "situacao": "MULTA PAGA"
+   },
+   {
+    "pas": "316349",
+    "nome": "VICENTE DE TOMMASO NETO",
+    "pessoa": "PF",
+    "decisao": "2026-12-16",
+    "pena": "MULTA",
+    "multa": 25000.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "316403",
+    "nome": "ZEINA ABDEL LATIF",
+    "pessoa": "PF",
+    "decisao": "2026-12-16",
+    "pena": "MULTA",
+    "multa": 25000.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "316196",
+    "nome": "ALEXANDRE GUILHERME DE OLIVEIRA FARAH",
+    "pessoa": "PF",
+    "decisao": "2026-12-15",
+    "pena": "MULTA",
+    "multa": 25000.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "316564",
+    "nome": "ANIBAL CRUZ BORRA",
+    "pessoa": "PF",
+    "decisao": "2026-12-15",
+    "pena": "MULTA",
+    "multa": 25000.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "316680",
+    "nome": "MICHELLE FABRAO DE CARVALHO",
+    "pessoa": "PF",
+    "decisao": "2026-12-15",
+    "pena": "MULTA",
+    "multa": 25000.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "316275",
+    "nome": "MOISES ESCOBAR FILHO",
+    "pessoa": "PF",
+    "decisao": "2026-12-15",
+    "pena": "MULTA",
+    "multa": 12500.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "312866",
+    "nome": "OXITENO S A INDUSTRIA E COMERCIO",
+    "pessoa": "PJ",
+    "decisao": "2026-12-15",
+    "pena": "MULTA",
+    "multa": 25000.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
+   {
+    "pas": "316257",
+    "nome": "SILVIA CRISTINA DE MORAES DANTAS",
+    "pessoa": "PF",
+    "decisao": "2026-12-15",
+    "pena": "MULTA",
+    "multa": 12500.0,
+    "recurso": "NÃO",
+    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+   },
    {
     "pas": "316521",
     "nome": "CMSW PARTICIPACOES LTDA",
@@ -433,7 +718,7 @@
     "pena": "MULTA",
     "multa": 25000.0,
     "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+    "situacao": "MULTA PAGA"
    },
    {
     "pas": "316532",
@@ -482,8 +767,8 @@
     "decisao": "2026-12-14",
     "pena": "MULTA",
     "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+    "recurso": "SIM",
+    "situacao": "AGUARDANDO JULGAMENTO DE RECURSO PELA 2ª INSTÂNCIA"
    },
    {
     "pas": "316145",
@@ -533,291 +818,11 @@
     "pena": "MULTA",
     "multa": 25000.0,
     "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316106",
-    "nome": "AMERICANAS S.A.",
-    "pessoa": "PJ",
-    "decisao": "2026-12-10",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316293",
-    "nome": "ARMANDO ABAD FILHO",
-    "pessoa": "PF",
-    "decisao": "2026-12-10",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316256",
-    "nome": "BERNARDO ALONSO MARTINEZ",
-    "pessoa": "PF",
-    "decisao": "2026-12-10",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316168",
-    "nome": "DANIELE CESANO",
-    "pessoa": "PF",
-    "decisao": "2026-12-10",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316000",
-    "nome": "FREDERICO ARNAUD LACS",
-    "pessoa": "PF",
-    "decisao": "2026-12-10",
-    "pena": "MULTA",
-    "multa": 12500.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316670",
-    "nome": "GIULIANA NUNES VENANCIO ABAD",
-    "pessoa": "PF",
-    "decisao": "2026-12-10",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316191",
-    "nome": "HELENE STEPHANIE LUCIE DAPOTE",
-    "pessoa": "PF",
-    "decisao": "2026-12-10",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316169",
-    "nome": "IZABEL CRISTINA DA SILVEIRA BETTONI",
-    "pessoa": "PF",
-    "decisao": "2026-12-10",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316361",
-    "nome": "KLEBER DE ALENCAR",
-    "pessoa": "PF",
-    "decisao": "2026-12-10",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316764",
-    "nome": "MALBA CHRISTINE MACEDO BERTINO",
-    "pessoa": "PF",
-    "decisao": "2026-12-10",
-    "pena": "MULTA",
-    "multa": 12500.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316326",
-    "nome": "MARCO BOSONI",
-    "pessoa": "PF",
-    "decisao": "2026-12-10",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316505",
-    "nome": "METALSA BRASIL INDUSTRIA E COMERCIO DE AUTOPECAS LTDA.",
-    "pessoa": "PJ",
-    "decisao": "2026-12-10",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316537",
-    "nome": "NETAFIM BRASIL SISTEMAS E EQUIPAMENTOS DE IRRIGACAO LTDA.",
-    "pessoa": "PJ",
-    "decisao": "2026-12-10",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316594",
-    "nome": "PEDRO BARCELLOS JANOT MARINHO",
-    "pessoa": "PF",
-    "decisao": "2026-12-10",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "315994",
-    "nome": "PEDRO CESAR DE MELLO BARBEITO",
-    "pessoa": "PF",
-    "decisao": "2026-12-10",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316456",
-    "nome": "PROMAX PRODUTOS MAXIMOS S A INDUSTRIA E COMERCIO",
-    "pessoa": "PJ",
-    "decisao": "2026-12-10",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316657",
-    "nome": "RAFAEL DA SILVA OZAKI",
-    "pessoa": "PF",
-    "decisao": "2026-12-10",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316015",
-    "nome": "RICARDO ROLLIN PINHO",
-    "pessoa": "PF",
-    "decisao": "2026-12-10",
-    "pena": "MULTA",
-    "multa": 12500.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316684",
-    "nome": "ROGERIO FERREIRA DE FARIA",
-    "pessoa": "PF",
-    "decisao": "2026-12-10",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316401",
-    "nome": "SILVIO DOS SANTOS VERONESE",
-    "pessoa": "PF",
-    "decisao": "2026-12-10",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316643",
-    "nome": "TIAGO RINCK CAVEDEN",
-    "pessoa": "PF",
-    "decisao": "2026-12-10",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316046",
-    "nome": "ANA CAROLINA DE ALENCAR",
-    "pessoa": "PF",
-    "decisao": "2026-12-09",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "315905",
-    "nome": "AXIA ENERGIA S.A.",
-    "pessoa": "PJ",
-    "decisao": "2026-12-09",
-    "pena": "MULTA",
-    "multa": 12500.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316306",
-    "nome": "BETTY MIROCZNIK",
-    "pessoa": "PF",
-    "decisao": "2026-12-09",
-    "pena": "MULTA",
-    "multa": 12500.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316473",
-    "nome": "CORREIAS MERCURIO SA INDUSTRIA E COMERCIO",
-    "pessoa": "PJ",
-    "decisao": "2026-12-09",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316457",
-    "nome": "DIAGNOSTICOS DA AMERICA S.A .",
-    "pessoa": "PJ",
-    "decisao": "2026-12-09",
-    "pena": "MULTA",
-    "multa": 25000.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316366",
-    "nome": "EDUARDO SECCHI MUNHOZ",
-    "pessoa": "PF",
-    "decisao": "2026-12-09",
-    "pena": "MULTA",
-    "multa": 12500.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
-   },
-   {
-    "pas": "316365",
-    "nome": "FLAVIO JARDIM VARGAS",
-    "pessoa": "PF",
-    "decisao": "2026-12-09",
-    "pena": "MULTA",
-    "multa": 12500.0,
-    "recurso": "NÃO",
-    "situacao": "AGUARDANDO PAGAMENTO DA MULTA"
+    "situacao": "MULTA PAGA"
    }
   ],
   "inabilitados": {
-   "vigentes": 374,
+   "vigentes": 375,
    "por_prazo": [
     {
      "prazo_anos": 2.0,
@@ -911,7 +916,7 @@
     },
     {
      "prazo_anos": 18.0,
-     "n": 8,
+     "n": 9,
      "encerram_12m": 0
     },
     {
@@ -932,179 +937,179 @@
  },
  "cvm": {
   "disponivel": true,
-  "ultima_abertura": "2026-11-03",
-  "ultima_movimentacao": "2026-12-10",
+  "ultima_abertura": "2026-12-11",
+  "ultima_movimentacao": "2026-12-28",
   "acervo": {
-   "processos": 601,
-   "acusados": 2135,
-   "em_curso": 268,
-   "finalizados": 333
+   "processos": 609,
+   "acusados": 2159,
+   "em_curso": 271,
+   "finalizados": 338
   },
   "abertos_12m": {
-   "ini": "2025-12-15",
-   "processos": 71,
-   "acusados": 192
+   "ini": "2025-12-29",
+   "processos": 75,
+   "acusados": 197
   },
   "fases": [
    {
     "fase": "Finalizado",
-    "n": 333,
-    "share": 55.41
+    "n": 338,
+    "share": 55.5
    },
    {
     "fase": "Citação e envio de defesas",
-    "n": 104,
-    "share": 17.3
+    "n": 108,
+    "share": 17.73
    },
    {
     "fase": "Julgamento",
-    "n": 95,
-    "share": 15.81
+    "n": 96,
+    "share": 15.76
    },
    {
     "fase": "Recurso CRSFN",
     "n": 41,
-    "share": 6.82
+    "share": 6.73
    },
    {
     "fase": "Intimação após julgamento",
-    "n": 28,
-    "share": 4.66
+    "n": 26,
+    "share": 4.27
    }
   ],
   "areas": [
    {
-    "area": "GEA-4",
-    "n": 93,
-    "share": 15.47
+    "area": "GEA-3",
+    "n": 95,
+    "share": 15.6
    },
    {
-    "area": "GEA-3",
-    "n": 92,
-    "share": 15.31
+    "area": "GEA-4",
+    "n": 95,
+    "share": 15.6
    },
    {
     "area": "GNA",
     "n": 81,
-    "share": 13.48
+    "share": 13.3
    },
    {
     "area": "GMA",
     "n": 58,
-    "share": 9.65
+    "share": 9.52
    },
    {
     "area": "GER-3",
     "n": 51,
-    "share": 8.49
+    "share": 8.37
    },
    {
     "area": "GSUI-2",
     "n": 40,
-    "share": 6.66
+    "share": 6.57
    },
    {
     "area": "GSAF",
     "n": 33,
-    "share": 5.49
+    "share": 5.42
    },
    {
     "area": "GPS-2",
     "n": 27,
-    "share": 4.49
+    "share": 4.43
+   },
+   {
+    "area": "GPS-3",
+    "n": 27,
+    "share": 4.43
    },
    {
     "area": "GAIN",
     "n": 26,
-    "share": 4.33
-   },
-   {
-    "area": "GPS-3",
-    "n": 26,
-    "share": 4.33
+    "share": 4.27
    },
    {
     "area": "GPS-1",
-    "n": 15,
-    "share": 2.5
+    "n": 16,
+    "share": 2.63
    },
    {
     "area": "GEA-5",
     "n": 9,
-    "share": 1.5
+    "share": 1.48
    },
    {
     "area": "GSEC-2",
     "n": 8,
-    "share": 1.33
+    "share": 1.31
    },
    {
     "area": "SEFIS",
     "n": 7,
-    "share": 1.16
+    "share": 1.15
    },
    {
     "area": "GSR-1",
     "n": 7,
-    "share": 1.16
+    "share": 1.15
    },
    {
     "area": "GIMOR",
     "n": 7,
-    "share": 1.16
+    "share": 1.15
    },
    {
     "area": "GSUI-1",
     "n": 6,
-    "share": 1.0
+    "share": 0.99
    },
    {
     "area": "GSR-2",
     "n": 4,
-    "share": 0.67
+    "share": 0.66
    },
    {
     "area": "GRID",
     "n": 4,
-    "share": 0.67
+    "share": 0.66
    },
    {
     "area": "GSEC-1",
     "n": 3,
-    "share": 0.5
+    "share": 0.49
+   },
+   {
+    "area": "GER-1",
+    "n": 2,
+    "share": 0.33
    },
    {
     "area": "GCP",
     "n": 1,
-    "share": 0.17
+    "share": 0.16
    },
    {
     "area": "GIFI",
     "n": 1,
-    "share": 0.17
-   },
-   {
-    "area": "GER-1",
-    "n": 1,
-    "share": 0.17
+    "share": 0.16
    },
    {
     "area": "DSEC",
     "n": 1,
-    "share": 0.17
+    "share": 0.16
    }
   ],
   "duracao_finalizados_meses": {
-   "mediana": 31.6,
+   "mediana": 30.7,
    "p90": 65.9,
-   "n": 333
+   "n": 338
   },
   "idade_em_curso_meses": {
-   "mediana": 20.5,
+   "mediana": 20,
    "acima_36": 89,
-   "n": 268
+   "n": 271
   },
-  "acusados_por_processo": 3.6,
+  "acusados_por_processo": 3.5,
   "anual": [
    {
     "ano": "2013",
@@ -1188,30 +1193,80 @@
    },
    {
     "ano": "2024",
-    "processos": 66,
+    "processos": 67,
     "finalizados": 38,
-    "acusados": 195,
+    "acusados": 202,
     "incompleto": false,
-    "finalizados_share": 57.58
+    "finalizados_share": 56.72
    },
    {
     "ano": "2025",
     "processos": 86,
-    "finalizados": 7,
+    "finalizados": 11,
     "acusados": 261,
     "incompleto": false,
-    "finalizados_share": 8.14
+    "finalizados_share": 12.79
    },
    {
     "ano": "2026",
-    "processos": 68,
-    "finalizados": 0,
-    "acusados": 180,
+    "processos": 75,
+    "finalizados": 1,
+    "acusados": 197,
     "incompleto": true,
-    "finalizados_share": 0.0
+    "finalizados_share": 1.33
    }
   ],
   "recentes": [
+   {
+    "nup": "19957020837202641",
+    "abertura": "2026-12-11",
+    "area": "GEA-3",
+    "fase": "Citação e envio de defesas",
+    "local": "Gerência de Controle de Processos Sancionadores",
+    "ultima_mov": "2026-12-21",
+    "acusados": 8,
+    "objeto": "O presente termo de acusação originou-se do Processo CVM nº 19957.009347/2026-94, instaurado em 18.05.2026, que teve por objetivo a análise da ausência ou atraso ne entrega, por parte da Rossi Residencial S.A. Em recuper"
+   },
+   {
+    "nup": "19957019664202619",
+    "abertura": "2026-12-07",
+    "area": "GER-1",
+    "fase": "Citação e envio de defesas",
+    "local": "Gerência de Controle de Processos Sancionadores",
+    "ultima_mov": "2026-12-23",
+    "acusados": 2,
+    "objeto": "Apuração de eventual responsabilidade de XP Investimentos CCTVM S.A. e Nomos Assessor de Investimentos Ltda. pela realização de oferta pública de distribuição secundária, sem prévio registro ou dispensa da CVM, de Certif"
+   },
+   {
+    "nup": "19957019727202637",
+    "abertura": "2026-11-27",
+    "area": "GEA-3",
+    "fase": "Citação e envio de defesas",
+    "local": "Gerência de Controle de Processos Sancionadores",
+    "ultima_mov": "2026-12-23",
+    "acusados": 1,
+    "objeto": "Termo de Acusação em face do Sr. Nelson Antônio de Souza, na qualidade de Diretor de Relações com Investidores do BRB - Banco de Brasília S.A pela divulgação incompleta do Comunicado ao Mercado de 28.01.2026."
+   },
+   {
+    "nup": "19957017832202631",
+    "abertura": "2026-11-05",
+    "area": "GEA-4",
+    "fase": "Citação e envio de defesas",
+    "local": "Gerência de Controle de Processos Sancionadores",
+    "ultima_mov": "2026-12-23",
+    "acusados": 1,
+    "objeto": "Trata-se da suspensão de ofício do registro de companhia aberta da SARAIVA LIVREIROS S.A. - FALIDA (\"Saraiva\" ou \"Companhia\"), comunicada à Companhia por meio do Ofício nº 25/2026/CVM/SEP, de 10.06.2026, em razão de sua "
+   },
+   {
+    "nup": "19957017836202610",
+    "abertura": "2026-11-05",
+    "area": "GEA-4",
+    "fase": "Citação e envio de defesas",
+    "local": "Gerência de Controle de Processos Sancionadores",
+    "ultima_mov": "2026-12-15",
+    "acusados": 1,
+    "objeto": "Trata-se da apuração de responsabilidade pelo não envio dos Formulários Cadastrais relativos aos exercícios de 2024 e 2025 pela BLUE TECH SOLUTIONS EQI S.A. (\"Blue Tech\" ou \"Companhia\"), obrigação que subsistia apesar da"
+   },
    {
     "nup": "19957017678202606",
     "abertura": "2026-11-03",
@@ -1221,6 +1276,16 @@
     "ultima_mov": "2026-11-24",
     "acusados": 1,
     "objeto": "O presente Termo de Acusação originou-se do Processo CVM n.º 19957.002755/2026-15 (anexado ao PAS), instaurado pela SEP - Superintendência de Relações com Empresas com o objetivo de analisar a conformidade de divulgação "
+   },
+   {
+    "nup": "19957017087202621",
+    "abertura": "2026-10-26",
+    "area": "GEA-3",
+    "fase": "Citação e envio de defesas",
+    "local": "Gerência de Controle de Processos Sancionadores",
+    "ultima_mov": "2026-12-14",
+    "acusados": 2,
+    "objeto": "Trata-se de análise de reclamação em face do Banco de Brasília S.A (\"Companhia\" ou \"BRB\"), referente a eventuais irregularidades ocorridas na convocação e condução da 845ª Reunião Extraordinária do Conselho de Administra"
    },
    {
     "nup": "19957016787202606",
@@ -1268,7 +1333,7 @@
     "area": "GEA-5",
     "fase": "Citação e envio de defesas",
     "local": "Gerência de Controle de Processos Sancionadores",
-    "ultima_mov": "2026-12-07",
+    "ultima_mov": "2026-12-23",
     "acusados": 3,
     "objeto": "TERMO DE ACUSAÇÃO CVM nº 19957.015926/2026-76, instaurado em 29.09.2026, por meio do qual são acusados, com fundamento no art. 6º da Resolução CVM nº 45/2021, a senhora ANDREA SZTAJN, na qualidade de Diretora de Relações"
    },
@@ -1288,7 +1353,7 @@
     "area": "GEA-3",
     "fase": "Citação e envio de defesas",
     "local": "Gerência de Controle de Processos Sancionadores",
-    "ultima_mov": "2026-11-18",
+    "ultima_mov": "2026-12-22",
     "acusados": 1,
     "objeto": "Apurar infração por parte do Diretor de Relações com Investidores da AZEVEDO & TRAVASSOS ENERGIA S.A. ao art. 3º da Resolução CVM nº 44/2021 e ao art. 15 da Resolução CVM nº 80/2022, por falha na divulgação de informaçõe"
    },
@@ -1326,9 +1391,9 @@
     "nup": "19957015326202616",
     "abertura": "2026-09-17",
     "area": "GEA-4",
-    "fase": "Citação e envio de defesas",
-    "local": "Gerência de Controle de Processos Sancionadores",
-    "ultima_mov": "2026-12-04",
+    "fase": "Julgamento",
+    "local": "Relator do processo",
+    "ultima_mov": "2026-12-22",
     "acusados": 1,
     "objeto": "Trata-se da suspensão de ofício do registro de companhia aberta da MASSA FALIDA DE POMIFRUTAS S.A. (\"Pomifrutas\" ou \"Companhia\"), comunicada à Companhia por meio do Ofício nº 24/2026/CVM/SEP, de 10.06.2026, em razão de s"
    },
@@ -1388,9 +1453,19 @@
     "area": "GMA",
     "fase": "Citação e envio de defesas",
     "local": "Gerência de Controle de Processos Sancionadores",
-    "ultima_mov": "2026-12-10",
+    "ultima_mov": "2026-12-17",
     "acusados": 3,
     "objeto": "Apurar responsabilidades por infração ao art. 3° da Resolução CVM n° 62/22, nos termos descritos no inciso II do art. 2° dessa Resolução, em razão da prática de manipulação de preços."
+   },
+   {
+    "nup": "19957014122202650",
+    "abertura": "2026-08-19",
+    "area": "GPS-1",
+    "fase": "Citação e envio de defesas",
+    "local": "Gerência de Controle de Processos Sancionadores",
+    "ultima_mov": "2026-12-18",
+    "acusados": 2,
+    "objeto": "Processo instaurado para apuração das repercussões decorrentes da obstrução à realização de inspeção pela Comissão de Valores Mobiliários (CVM) sobre a Ambipar Participações e Empreendimentos S.A. - Em Recuperação Judici"
    },
    {
     "nup": "19957013934202688",
@@ -1408,7 +1483,7 @@
     "area": "GMA",
     "fase": "Citação e envio de defesas",
     "local": "Gerência de Controle de Processos Sancionadores",
-    "ultima_mov": "2026-11-27",
+    "ultima_mov": "2026-12-17",
     "acusados": 2,
     "objeto": "Operações fraudulentas por meio de coordenação de ofertas."
    },
@@ -1441,76 +1516,6 @@
     "ultima_mov": "2026-12-02",
     "acusados": 2,
     "objeto": "Termo de acusação em face da KPMG."
-   },
-   {
-    "nup": "19957012377202688",
-    "abertura": "2026-07-10",
-    "area": "GEA-5",
-    "fase": "Citação e envio de defesas",
-    "local": "Gerência de Controle de Processos Sancionadores",
-    "ultima_mov": "2026-12-07",
-    "acusados": 3,
-    "objeto": "TERMO DE ACUSAÇÃO em face de EDUARDO FISCHER TEIXEIRA DE SOUZA, RAFAEL NAZARETH MENIN TEIXEIRA DE SOUZA E RICARDO PAIXÃO PINTO RODRIGUES, na qualidade de Diretores da MRV Engenharia e Participações S.A., por infração ao "
-   },
-   {
-    "nup": "19957011949202610",
-    "abertura": "2026-07-08",
-    "area": "GEA-5",
-    "fase": "Citação e envio de defesas",
-    "local": "Gerência de Controle de Processos Sancionadores",
-    "ultima_mov": "2026-12-02",
-    "acusados": 4,
-    "objeto": "Termo de Acusação por meio do qual são acusados, com base no que dispõe o art. 6º da Resolução CVM nº 45/2021, Guilherme Augusto Soares Benevides, Luiz Fernando Garzi Ortiz, Edmar Prado Lopes Neto e Sheyla Castro Resende"
-   },
-   {
-    "nup": "19957011866202612",
-    "abertura": "2026-07-06",
-    "area": "GEA-3",
-    "fase": "Citação e envio de defesas",
-    "local": "Gerência de Controle de Processos Sancionadores",
-    "ultima_mov": "2026-10-21",
-    "acusados": 5,
-    "objeto": "O presente termo de acusação se originou dos Processos nº 19957.001770/2025-65, 19957.002950/2025-64, 19957.004133/2025-41 e 19957.008464/2025-50, instaurados em 18.02.2025, 27.03.2025, 30.04.2025 e 10.07.2025, respectiv"
-   },
-   {
-    "nup": "19957012036202611",
-    "abertura": "2026-07-06",
-    "area": "GEA-4",
-    "fase": "Citação e envio de defesas",
-    "local": "Gerência de Controle de Processos Sancionadores",
-    "ultima_mov": "2026-12-10",
-    "acusados": 5,
-    "objeto": "O presente Termo de Acusação originou-se dos Processos Administrativos CVM no 19957.003516/2025-00 e 19957.010677/2025-41, instaurados pela Superintendência de Relações com Empresas - SEP para apurar possíveis irregulari"
-   },
-   {
-    "nup": "19957018585202518",
-    "abertura": "2026-07-06",
-    "area": "GNA",
-    "fase": "Julgamento",
-    "local": "Relator do processo",
-    "ultima_mov": "2026-11-17",
-    "acusados": 2,
-    "objeto": "Apurar a atuação da PricewaterhouseCoopers Auditores Independentes Ltda. na auditoria das  demonstrações financeiras do Santander Renda de Aluguéis Fundo de Investimento Imobiliário, referentes ao exercício social encerr"
-   },
-   {
-    "nup": "19957008467202674",
-    "abertura": "2026-07-02",
-    "area": "GEA-3",
-    "fase": "Citação e envio de defesas",
-    "local": "Gerência de Controle de Processos Sancionadores",
-    "ultima_mov": "2026-11-26",
-    "acusados": 5,
-    "objeto": "O presente termo de acusação se originou do Processo nº 19957.011579/2024-41, instaurado em 19/8/2024, para analisar reclamação apresentada em face da Construtora Adolpho Lindenberg S.A. (\"CAL\" ou \"Companhia\"), questiona"
-   },
-   {
-    "nup": "19957008154202616",
-    "abertura": "2026-07-01",
-    "area": "GSEC-2",
-    "fase": "Citação e envio de defesas",
-    "local": "Gerência de Controle de Processos Sancionadores",
-    "ultima_mov": "2026-10-29",
-    "acusados": 5,
-    "objeto": "Apurar irregularidades no FUNDO DE INVESTIMENTO IMOBILIÁRIO VBI PRIME PROPERTIES, em operação relativa à aquisição de fração ideal de 50% do imóvel Edifício Faria Lima 4.440."
    }
   ],
   "nota": "Processo a processo, com a fase atual e os acusados. A base não traz o resultado (absolvição, multa, termo de compromisso): 'finalizado' é o fim do rito. Objeto reproduzido como publicado pela CVM, truncado. Sem ranking por nome."

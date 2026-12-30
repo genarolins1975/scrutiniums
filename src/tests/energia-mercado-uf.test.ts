@@ -175,8 +175,15 @@ describe("mercado por UF: as duas visões no servidor", () => {
     expect(volume).toContain(", em GWh");
     expect(volume).toContain("Valores em GWh");
     expect(volume).not.toContain("Participação do livre por UF, 12 meses");
-    expect(volume.match(/data-serie="livre"/g) ?? []).toHaveLength(26);
-    expect(volume.match(/data-serie="cativo"/g) ?? []).toHaveLength(26);
+    // uma marca de cada parte por UF; só fica sem retângulo a parte menor que meio pixel (abaixo de 0,2% da maior barra), e a UF
+    // continua na tabela com o número
+    const barras = props.volume;
+    const maior = Math.max(...barras.map((b) => b.livre + b.cativo));
+    for (const parte of ["livre", "cativo"] as const) {
+      const comMarca = new Set(Array.from(volume.matchAll(new RegExp(`data-serie="${parte}" data-categoria="([A-Z]{2})"`, "g"))).map((m) => m[1]));
+      expect(comMarca.size, parte).toBeGreaterThan(20);
+      for (const b of barras) if (!comMarca.has(b.uf)) expect(b[parte] / maior, `${b.uf}: ${parte} sem barra`).toBeLessThan(0.002);
+    }
     expect(volume).toContain("Total (GWh)");
     // ordem das categorias no gráfico = ordem do volume livre
     const ids = Array.from(volume.matchAll(/<g[^>]*data-id="([A-Z]{2})"/g)).map((m) => m[1]);

@@ -170,6 +170,8 @@ export function ConteudoFaixaFrescor({ dados, variante, idioma = "pt", conteiner
   }
 
   // uma linha só, logo abaixo da navegação: entra no orçamento de cromo (Iniciativa 2 do parecer de UX de 21/10/2026)
+  // com mouse, a linha com aviso tem a mesma altura da linha em dia (35 px); no toque o alvo continua com 44 px
+  const alvo = "[@media(hover:hover)_and_(pointer:fine)]:!min-h-0";
   const linhaBase = "flex flex-wrap items-baseline gap-x-4 gap-y-1 py-2 text-[0.8125rem] leading-snug text-carvao-muted";
   const alternar = (rotulo: string) => (
     // a linha inteira é o alvo de toque do <summary>; o rótulo não aumenta a altura da linha
@@ -197,7 +199,7 @@ export function ConteudoFaixaFrescor({ dados, variante, idioma = "pt", conteiner
         </p>
         {/* no celular: a data e a situação; a fonte, a referência e a cadência ficam em "Fontes e referência" */}
         <details className={`group/frescor border-b border-linha ${comAviso ? "" : "sm:hidden"}`}>
-          <summary className={`${linhaBase} cursor-pointer list-none [&::-webkit-details-marker]:hidden`}>
+          <summary className={`${linhaBase} ${alvo} cursor-pointer list-none [&::-webkit-details-marker]:hidden`}>
             {/* com atraso, só a frase do atraso; a data fica em "Fontes e referência" */}
             <span className={situacoes[0] && situacoes[0].estado !== "em-dia" ? "hidden" : undefined}>
               <span className="text-mineral">{t.atualizadoEm}</span> <span className="tabular-nums text-carvao">{dataPublicacao(d.publicadoEm, idioma) ?? t.naoInformada}</span>
@@ -238,21 +240,22 @@ export function ConteudoFaixaFrescor({ dados, variante, idioma = "pt", conteiner
   return (
     <div className={`${conteiner} ${className}`} data-frescor-faixa="linha" data-frescor-geral={estadoGeral}>
       <details className="group/frescor border-b border-linha">
-        <summary className={`${linhaBase} cursor-pointer list-none [&::-webkit-details-marker]:hidden`}>
+        <summary className={`${linhaBase} ${alvo} cursor-pointer list-none [&::-webkit-details-marker]:hidden`}>
           {/* no celular ficam só as datas e a situação; o rótulo e a contagem de fontes voltam de 640 px em diante */}
           <span className="rotulo hidden text-mineral sm:inline">{t.rotulo}</span>
           <span className="hidden text-carvao sm:inline">{t.fontes(dados.length)}</span>
           {/* com atraso, o celular mostra só a frase do atraso (as datas de cada fonte estão na lista); sem atraso, as datas e "Todas em dia" */}
           <span className={fora.length > 0 ? "hidden tabular-nums sm:inline" : "tabular-nums"}>{maisAntiga && maisRecente ? t.entre(maisAntiga, maisRecente) : t.naoInformada}</span>
           {agora && fora.length === 0 && <span data-frescor-estado="em-dia">{t.todas}</span>}
+          {/* uma fonte fora do prazo é nomeada; com duas ou mais, a frase única evita que a faixa quebre em duas linhas */}
           {fora.map(({ d, s }) => (
-            <span key={d.id} className="hidden sm:contents">
+            <span key={d.id} className={fora.length > 1 ? "hidden" : "hidden sm:contents"}>
               <Situacao s={s} idioma={idioma} prefixo={textosDominio(d.id, idioma).nome} />
             </span>
           ))}
-          {/* no celular, uma frase só para os atrasos; quais e há quanto tempo ficam na lista por fonte */}
+          {/* no celular e com mais de uma fonte, uma frase só para os atrasos; quais e há quanto tempo ficam na lista por fonte */}
           {fora.length > 0 && (
-            <span data-frescor-estado="resumo" className="inline-flex items-baseline gap-1.5 font-medium text-carvao sm:hidden">
+            <span data-frescor-estado="resumo" className={`inline-flex items-baseline gap-1.5 font-medium text-carvao ${fora.length > 1 ? "" : "sm:hidden"}`}>
               <Marcador />
               <span>{t.atrasadasDe(fora.length, dados.length)}</span>
             </span>
