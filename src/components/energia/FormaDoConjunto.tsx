@@ -36,12 +36,13 @@ function granularidadeNoIdioma(g: string): string {
     semanal: "weekly",
     trimestral: "quarterly",
     "semi-horária": "half-hourly",
-    "a cada 365 dias": "every 365 days",
     vigências: "validity periods",
     "sem referência temporal": "no time reference",
     "cadastro (sem período de referência)": "register (no reference period)",
   };
-  return tx(g, en[g] ?? g);
+  // o pipeline escreve o intervalo medido entre as referências ("a cada 33 dias"): qualquer número de dias tem tradução
+  const dias = /^a cada (\d+) dias$/.exec(g);
+  return tx(g, dias ? `every ${dias[1]} days` : (en[g] ?? g));
 }
 
 function rotuloDaMarca(m: MarcaDoEixo): string {

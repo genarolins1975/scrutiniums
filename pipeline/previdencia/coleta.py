@@ -276,16 +276,18 @@ def _valores(folha, r, col):
 def localizar_beps(hoje: date | None = None) -> tuple[str, int, int]:
     """O BEPS mais recente: o maior mês listado na página dos boletins; sem a página, tenta os últimos seis meses."""
     hoje = hoje or date.today()
-    candidatos: list[tuple[int, int, str]] = []
+    candidatos: list[tuple[int, int, int, str]] = []
     try:
         pagina, _ = baixar(F.PAGINA_BEPS, tentativas=2, timeout=120)
-        for m, a in re.findall(r"beps(\d{2})(\d{4})_final\.xls\b", pagina.decode("utf-8", "replace")):
+        # reenvio do mesmo mês ganha sufixo no nome (beps102026_final-2.xls, visto em 30/12/2026): vale o endereço listado na
+        # página, e entre versões do mesmo mês a de maior sufixo
+        for m, a, v in re.findall(r"beps(\d{2})(\d{4})_final(?:-(\d+))?\.xls\b", pagina.decode("utf-8", "replace")):
             url = F.URL_BEPS.format(ano=int(a), mes=int(m))
-            candidatos.append((int(a), int(m), url))
+            candidatos.append((int(a), int(m), int(v or 0), url.replace("_final.xls", f"_final-{v}.xls") if v else url))
     except RuntimeError:
         pass
     if candidatos:
-        a, m, url = max(candidatos)
+        a, m, _versao, url = max(candidatos)
         return url, a, m
     a, m = hoje.year, hoje.month
     for _ in range(6):

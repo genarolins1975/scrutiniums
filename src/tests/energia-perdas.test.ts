@@ -129,7 +129,8 @@ describe("contrato da gold de perdas", () => {
     expect(ref).toBe(2025);
     expect(g.referencia.ano_parcial).toBe(2026);
     expect(g.referencia.tarifa_consultada_em).toMatch(/^\d{4}-\d{2}-\d{2}$/);
-    expect(g.referencia.ultima_competencia <= "2026-09").toBe(true);
+    expect(g.referencia.ultima_competencia).toMatch(/^\d{4}-\d{2}$/);
+    expect(g.referencia.ultima_competencia <= g.gerado_em.slice(0, 7), "competência nunca posterior à geração").toBe(true);
     for (const u of [...Object.values(g.series), ...g.downloads.map((d) => d.url)]) expect(existsSync(join(raiz, "public", u)), u).toBe(true);
   });
 
@@ -179,7 +180,8 @@ describe("contrato da gold de perdas", () => {
   it("toda resolução homologatória da gold tem nome curto reconhecido", () => {
     const textos = g.distribuidoras.flatMap((d) => [d.tarifa?.resolucao, ...(d.tecnica_regulatoria?.segmentos.map((s) => s.reh?.resolucao) ?? [])]).filter((x): x is string => !!x);
     expect(textos.length).toBeGreaterThan(100);
-    for (const t of textos) expect(rotuloResolucao(t), t).toMatch(/^REH nº [\d.]+\/\d{4}$/);
+    for (const t of textos) expect(rotuloResolucao(t), t).toMatch(/^(REH|Despacho) nº [\d.]+\/\d{4}$/);
+    expect(rotuloResolucao("DESPACHO Nº 1.901, DE 26 DE MAIO DE 2026")).toBe("Despacho nº 1.901/2026");
     expect(rotuloResolucao("RESOLUÇÃO HOMOLOGATÓRIA Nº 2.396, DE 22 DE MAIO DE 2018")).toBe("REH nº 2.396/2018");
     expect(rotuloResolucao(null)).toBeNull();
   });

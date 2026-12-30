@@ -28,7 +28,10 @@ describe.skipIf(!comDado)("scenario.json: expectativas do Focus", () => {
     for (const ind of ["Selic", "IPCA", "PIB Total", "Câmbio", "Taxa de desocupação"]) {
       const t = E.tabela[ind];
       expect(t, ind).toBeTruthy();
-      for (const a of E.anos.slice(0, 2)) {
+      // depois da última reunião do Copom do ano, o Focus deixa de coletar a Selic do ano corrente: só ela, e só nesse caso, pode faltar
+      const semCorrente = ind === "Selic" && !t[E.anos[0]];
+      if (semCorrente) expect(E.data.slice(5, 7), "Selic do ano corrente ausente antes de dezembro").toBe("12");
+      for (const a of semCorrente ? E.anos.slice(1) : E.anos.slice(0, 2)) {
         expect(typeof t[a].mediana, `${ind} ${a}`).toBe("number");
         expect(t[a].n, `${ind} ${a}`).toBeGreaterThan(20);
         expect(t[a].dp).toBeGreaterThanOrEqual(0);

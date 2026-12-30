@@ -911,13 +911,17 @@ describe("r2: Visão geral", () => {
   it("Carga: o destaque é de um dia e as janelas de 7 dias, 28 dias e 52 semanas vêm com o mesmo critério; o outro critério (mesmas datas) vem explicado", () => {
     const c = JSON.parse(ler("public/energia/gold/carga_detalhe.json"));
     const sin = c.p025.comparacoes.subsistemas.find((x: { sm: string }) => x.sm === "SIN").janelas;
-    const f = (v: number) => `${num(Math.abs(v), 1)}% ${v >= 0 ? "acima" : "abaixo"}`;
+    // janela com dia em quarentena vem nula na gold: a página diz "sem dado" e a comparação por mesmas datas some, sem número inventado
+    const v = (j: "7d" | "28d" | "52_semanas"): number | null => sin[j].equivalente?.variacao_pct ?? null;
+    const f = (x: number | null) => (x === null ? "sem dado" : `${num(Math.abs(x), 1)}% ${x >= 0 ? "acima" : "abaixo"}`);
+    const mesmas: number | null = sin["7d"].mesmas_datas?.variacao_pct ?? null;
     expect(T).toContain("O destaque compara um dia.");
-    expect(T).toContain(`7 dias ${f(sin["7d"].equivalente.variacao_pct)}`);
-    expect(T).toContain(`28 dias ${f(sin["28d"].equivalente.variacao_pct)}`);
-    expect(T).toContain(`52 semanas ${f(sin["52_semanas"].equivalente.variacao_pct)}`);
-    expect(T).toContain(`Com as mesmas datas do ano anterior, em vez do mesmo dia da semana, os 7 dias ficam em ${f(sin["7d"].mesmas_datas.variacao_pct)}`);
-    expect(ctx.cargaJanelas).toMatchObject({ semana7: sin["7d"].equivalente.variacao_pct, dias28: sin["28d"].equivalente.variacao_pct, semanas52: sin["52_semanas"].equivalente.variacao_pct });
+    expect(T).toContain(`7 dias ${f(v("7d"))}`);
+    expect(T).toContain(`28 dias ${f(v("28d"))}`);
+    expect(T).toContain(`52 semanas ${f(v("52_semanas"))}`);
+    if (mesmas === null) expect(T).not.toContain("Com as mesmas datas do ano anterior");
+    else expect(T).toContain(`Com as mesmas datas do ano anterior, em vez do mesmo dia da semana, os 7 dias ficam em ${f(mesmas)}`);
+    expect(ctx.cargaJanelas).toMatchObject({ semana7: v("7d"), dias28: v("28d"), semanas52: v("52_semanas") });
   });
 
   it("Geração: a faixa térmica diz que são 365 janelas de 7 dias que terminam de 7 a 371 dias antes e não se sobrepõem à atual", () => {

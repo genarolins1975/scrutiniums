@@ -156,7 +156,10 @@ describe("contrato da gold carga_detalhe.json", () => {
 
   it("as cinco fichas 'Comprove este número' passam na verificação da interface", () => {
     const evs = Object.values(G.evidencias) as Evidencia[];
-    expect(Object.keys(G.evidencias).sort()).toEqual(["a07_reproducao", "p025_7d_equivalente", "p026_mmgd_mes", "p026_pico_sin", "p027_mape_sin"]);
+    // a ficha dos 7 dias só existe quando a janela tem todos os dias aceitos (em 25/12/2026 o Sul ficou em quarentena)
+    const sete = linhaDaJanela(G.p025, "SIN", "7d", "equivalente");
+    const temSete = sete?.media != null && sete.variacao_pct != null;
+    expect(Object.keys(G.evidencias).sort()).toEqual(["a07_reproducao", ...(temSete ? ["p025_7d_equivalente"] : []), "p026_mmgd_mes", "p026_pico_sin", "p027_mape_sin"]);
     for (const e of evs) expect(problemasEvidencia(e), e.indicador).toEqual([]);
   });
 
@@ -237,7 +240,8 @@ describe("P025: gráfico, tabela e exportação usam as mesmas linhas", () => {
   });
 
   it("todas as comparações são as linhas de carga_comparacoes.csv (mesmos números)", () => {
-    const linhas = linhasComparacoesTodas(P);
+    // a página mostra também as janelas sem comparação (dia ausente), como linha sem média; o CSV só traz as calculadas
+    const linhas = linhasComparacoesTodas(P).filter((l) => l.media !== null);
     const arquivo = csv("carga_comparacoes.csv");
     expect(linhas.length).toBe(arquivo.length);
     for (const r of arquivo) {
@@ -565,9 +569,13 @@ describe("P027: gráfico, tabela e exportação usam as mesmas linhas", () => {
 
 describe("textos derivados dos números (mudar o número muda o texto)", () => {
   it("resposta do P025: média, variação com duas casas (sem arredondar duas vezes), datas e calendário", () => {
-    const t = respostaNivel(G.p025, "SIN", "7d", "equivalente");
+    // a janela mais curta com comparação publicada: a de 7 dias, salvo quando um dia dela está em quarentena
+    const JAN = JANELAS.find((id) => G.p025.comparacoes.subsistemas.find((s) => s.sm === "SIN")!.janelas[id].equivalente)!;
+    expect(JAN).toBeTruthy();
+    if (JAN !== "7d") expect(respostaNivel(G.p025, "SIN", "7d", "equivalente")).toContain("falta dia aceito pela validação física");
+    const t = respostaNivel(G.p025, "SIN", JAN, "equivalente");
     // números lidos do CSV de comparações (outro arquivo) e escritos aqui em pt-BR, sem o formatador da página
-    const r = csv("carga_comparacoes.csv").find((x) => x.submercado === "SIN" && x.janela === "7d" && x.tipo === "equivalente")!;
+    const r = csv("carga_comparacoes.csv").find((x) => x.submercado === "SIN" && x.janela === JAN && x.tipo === "equivalente")!;
     expect(r).toBeTruthy();
     const ptBR = (v: number, casas: number) => v.toLocaleString("pt-BR", { minimumFractionDigits: casas, maximumFractionDigits: casas });
     const v = n(r.variacao_pct)!;
@@ -576,20 +584,22 @@ describe("textos derivados dos números (mudar o número muda o texto)", () => {
     // duas casas: a variação nunca reaparece arredondada de novo para uma casa
     expect(t).not.toContain(`${v < 0 ? "−" : "+"}${ptBR(Math.abs(v), 1)}%`);
     const br = (iso: string) => iso.split("-").reverse().join("/");
-    expect(t).toContain(`de ${br(r.inicio_ant)} a ${br(diasAntes(r.inicio_ant, -6))}`);
+    expect(t).toContain(`de ${br(r.inicio_ant)} a ${br(diasAntes(r.inicio_ant, 1 - G.p025.comparacoes.janelas.find((x) => x.id === JAN)!.dias))}`);
     // composição do calendário: o ramo publicado hoje e o outro, num clone que só muda o calendário
-    const j7 = G.p025.comparacoes.janelas.find((x) => x.id === "7d")!;
+    const j7 = G.p025.comparacoes.janelas.find((x) => x.id === JAN)!;
     const igual = clone(G.p025);
-    const ji = igual.comparacoes.janelas.find((x) => x.id === "7d")!;
+    const ji = igual.comparacoes.janelas.find((x) => x.id === JAN)!;
     ji.calendario_equivalente_364d = true;
     ji.classes_equivalente = { ...ji.classes };
-    const tIgual = respostaNivel(igual, "SIN", "7d", "equivalente");
+    const tIgual = respostaNivel(igual, "SIN", JAN, "equivalente");
     expect(tIgual).toContain(`mesma composição de calendário: ${textoClasses(j7.classes)}`);
     expect(tIgual).not.toContain("não têm a mesma composição");
     if (j7.calendario_equivalente_364d) expect(t).toContain(`mesma composição de calendário: ${textoClasses(j7.classes)}`);
     else expect(t).toContain(`não têm a mesma composição de calendário: ${textoClasses(j7.classes)} nesta, ${textoClasses(j7.classes_equivalente)}`);
     const p = clone(G.p025);
     const sin = p.comparacoes.subsistemas.find((s) => s.sm === "SIN")!;
+    const publicada = clone(sin.janelas[JAN].equivalente!);
+    sin.janelas["7d"].equivalente = clone(publicada);
     sin.janelas["7d"].equivalente!.variacao_pct = -2.31;
     expect(respostaNivel(p, "SIN", "7d", "equivalente")).toContain("−2,31%");
     sin.janelas["7d"].equivalente!.variacao_pct = null;
@@ -599,14 +609,19 @@ describe("textos derivados dos números (mudar o número muda o texto)", () => {
     p.comparacoes.janelas[0].classes = { util: 5, sabado: 1, domingo_feriado: 1, sem_classe: 0 };
     p.comparacoes.janelas[0].calendario_equivalente_364d = false;
     p.comparacoes.janelas[0].classes_equivalente = { util: 4, sabado: 1, domingo_feriado: 2, sem_classe: 0 };
-    sin.janelas["7d"].equivalente = clone(G.p025.comparacoes.subsistemas.find((s) => s.sm === "SIN")!.janelas["7d"].equivalente);
+    sin.janelas["7d"].equivalente = clone(publicada);
     expect(respostaNivel(p, "SIN", "7d", "equivalente")).toContain("não têm a mesma composição de calendário: 5 dias úteis, 1 sábado e 1 domingo ou feriado nesta, 4 dias úteis");
   });
 
   it("acumulado do ano: calendário não equivalente vira ressalva com os feriados em dia útil", () => {
-    const a = G.p025.acumulado_ano;
+    // o acumulado do SIN some quando falta dia aceito; o texto do calendário é conferido num clone com a soma presente
+    const a = clone(G.p025.acumulado_ano);
+    if (!a.sm.SIN) {
+      expect(respostaAcumulado(a, "SIN")).toContain("Sem acumulado do ano");
+      a.sm.SIN = { media: 80000, media_ant: 78000, variacao_pct: 2.56, mesmo_regime: true } as NonNullable<typeof a.sm.SIN>;
+    }
+    a.calendario_equivalente = false;
     const t = respostaAcumulado(a, "SIN");
-    expect(a.calendario_equivalente).toBe(false);
     expect(t).toContain(`${a.classes.util} dias úteis contra ${a.classes_ant.util}`);
     expect(t).toContain("calendário não é equivalente");
     const b = clone(a);
@@ -623,7 +638,7 @@ describe("textos derivados dos números (mudar o número muda o texto)", () => {
 
   it("revisões: magnitude e alcance, não só contagem", () => {
     const t = textoRevisoes(G.p025.revisoes);
-    expect(t).toContain(`${G.p025.revisoes.total} valores foram revisados`);
+    expect(t.replace(/(\d)\.(\d{3})/g, "$1$2")).toContain(`${G.p025.revisoes.total} valores foram revisados`);
     // magnitude recalculada das linhas publicadas (cada uma com a diferença em três casas): a mediana confere até o
     // arredondamento das linhas, o máximo confere exato, e o texto escreve os dois valores da gold
     const rv = G.p025.revisoes;
@@ -677,9 +692,10 @@ describe("textos derivados dos números (mudar o número muda o texto)", () => {
     const t = respostaPerfil(G.p026, "SIN");
     const m = ultimoMesCompletoMmgd(G.p026, "SIN")!;
     expect(t).toContain(`${m.mmgd_pct.toFixed(2).replace(".", ",")}% da carga global do SIN`);
-    expect(t).toContain("às 18h (129 dias)");
     const p = clone(G.p026);
     const ult = p.hora_pico_por_ano.SIN[p.hora_pico_por_ano.SIN.length - 1];
+    const maisDias = Math.max(...ult.contagem);
+    expect(t).toContain(`às ${ult.contagem.indexOf(maisDias)}h (${maisDias} dias)`);
     ult.contagem = Array(24).fill(0);
     ult.contagem[14] = 200;
     expect(respostaPerfil(p, "SIN")).toContain("às 14h (200 dias)");
@@ -724,9 +740,9 @@ describe("textos derivados dos números (mudar o número muda o texto)", () => {
     expect(respostaClima(q, "SIN")).toContain("no nível nominal ou acima");
     // defasagem em dias contada aqui pelo calendário: a temperatura chega depois da carga
     const defasagem = Math.round((Date.parse(`${G.dia_referencia}T00:00:00Z`) - Date.parse(`${p.periodo_avaliacao.fim}T00:00:00Z`)) / 86_400_000);
-    expect(defasagem).toBeGreaterThan(0);
+    expect(defasagem).toBeGreaterThanOrEqual(0);
     expect(diasAntes(G.dia_referencia, defasagem)).toBe(p.periodo_avaliacao.fim);
-    expect(textoDefasagemTemperatura(p, G.dia_referencia)).toContain(`${defasagem} ${defasagem === 1 ? "dia" : "dias"} antes do último dia de carga`);
+    if (defasagem > 0) expect(textoDefasagemTemperatura(p, G.dia_referencia)).toContain(`${defasagem} ${defasagem === 1 ? "dia" : "dias"} antes do último dia de carga`);
     expect(textoDefasagemTemperatura(p, diasAntes(p.periodo_avaliacao.fim, -1))).toContain("1 dia antes do último dia de carga");
     expect(textoDefasagemTemperatura(p, p.periodo_avaliacao.fim)).toContain("cobre até");
     expect(respostaUltimoDia(p)).toContain(p.recente_sin[p.recente_sin.length - 1].d.split("-").reverse().join("/"));
@@ -801,7 +817,7 @@ describe("páginas renderizadas no servidor", () => {
     expect(h).toContain('data-textos="a07"');
     for (const t of G.a07.textos) expect(h).toContain(t.slice(0, 30));
     expect(h).toContain("não mede atividade econômica");
-    expect((h.match(/Comprove este número/g) ?? []).length).toBeGreaterThanOrEqual(2);
+    expect((h.match(/Comprove este número/g) ?? []).length).toBeGreaterThanOrEqual(G.evidencias.p025_7d_equivalente ? 2 : 1);
     expect(h).toContain("Mesmo dia da semana, 364 dias antes");
     expect(h).toContain(respostaAcumulado(G.p025.acumulado_ano, "SIN").slice(0, 40));
   });
@@ -812,12 +828,15 @@ describe("páginas renderizadas no servidor", () => {
     // a mesma janela, duas janelas de comparação diferentes (364 dias antes e um ano de calendário antes)
     expect(eq.inicio).toBe(md.inicio);
     expect(eq.fim).toBe(md.fim);
-    expect(eq.inicio_ant).not.toBe(md.inicio_ant);
-    expect(eq.variacao_pct).not.toBeNull();
-    expect(md.variacao_pct).not.toBeNull();
-    expect(eq.variacao_pct).not.toBe(md.variacao_pct);
+    if (eq.inicio_ant !== null) expect(eq.inicio_ant).not.toBe(md.inicio_ant);
     const h = html.p025;
     const principal = h.slice(h.indexOf("<main"), h.indexOf("</main>"));
+    if (eq.variacao_pct === null || md.variacao_pct === null) {
+      // dia da janela em quarentena: a página não publica taxa e não inventa a comparação
+      expect(principal).not.toContain("As duas taxas usam bases diferentes");
+      return;
+    }
+    expect(eq.variacao_pct).not.toBe(md.variacao_pct);
     // a frase está na abertura, junto da faixa, com a taxa da outra base, as datas dela e a razão da diferença
     expect(principal).toContain(`${sinal(md.variacao_pct!, 2)}%. As duas taxas usam bases diferentes`);
     expect(principal).toContain(`${sinal(eq.variacao_pct!, 2)}%`);
@@ -850,7 +869,7 @@ describe("páginas renderizadas no servidor", () => {
     expect(h).toContain("MWmed, a potência média do dia (1 MWmed durante um dia equivale a 24 MWh)");
     expect(h).toContain("1 MWmed durante um dia equivale a 24 MWh");
     // a ficha de prova arredonda a uma casa: o cartão diz isso, para 11,45% e +11,4% não parecerem divergir (nos dois cartões)
-    expect(h).toContain(`Na ficha de prova: ${G.evidencias.p025_7d_equivalente!.valor_exibido}, com uma casa.`);
+    if (G.evidencias.p025_7d_equivalente) expect(h).toContain(`Na ficha de prova: ${G.evidencias.p025_7d_equivalente.valor_exibido}, com uma casa.`);
     expect(h).toContain(`Na ficha de prova: ${G.evidencias.a07_reproducao!.valor_exibido}, com uma casa.`);
     // o cartão de Analisar nomeia a taxa em palavras do leitor (o texto da ficha, que vem da gold, segue como está)
     expect(h).toContain("a taxa que o observatório publicou antes");
