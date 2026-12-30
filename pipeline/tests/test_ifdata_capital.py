@@ -50,6 +50,14 @@ class CapitalIfdataTest(unittest.TestCase):
         self.coleta(b"Erro interno")
         self.assertEqual(self.donos(), ["C0052182"])
 
+    def test_valor_ou_entidade_invalida_preserva_a_edicao_anterior(self):
+        self.coleta()
+        antes = self.con.execute("SELECT * FROM institution_metrics ORDER BY 1, 3").fetchall()
+        bom = {"e": 12345678, "v": [{"i": 79650, "v": 99.0}]}
+        for ruim in ({"e": 87654321, "v": [{"i": 79650, "v": "n/d"}]}, {"e": "x", "v": []}):
+            self.assertFalse(self.coleta(json.dumps({"values": [bom, ruim]}).encode())[0]["ok"])
+            self.assertEqual(self.con.execute("SELECT * FROM institution_metrics ORDER BY 1, 3").fetchall(), antes)
+
 
 if __name__ == "__main__":
     unittest.main()

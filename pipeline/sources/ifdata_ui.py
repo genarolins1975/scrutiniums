@@ -71,8 +71,8 @@ def collect(con, cfg):
             # A entidade que representa o conglomerado pode mudar entre coletas do mesmo período: o capital costuma sair antes
             # do Resumo e, sem ativo, a escolha é outra. O arquivo é a fotografia completa do período, então substitui a anterior;
             # sem isso, o capital do conglomerado ficava em duas instituições (PagSeguro em 202609, RWA repetido no PagBank).
-            con.execute("DELETE FROM institution_metrics WHERE anomes = ? AND source_report = ?", (anomes, RELATORIO))
-            n = 0
+            # Tudo é lido antes de apagar: valor ou entidade inválida interrompe aqui e preserva a edição anterior.
+            linhas = []
             for ent in values:
                 e = int(ent["e"])
                 if e >= 1_000_000_000:
@@ -86,14 +86,14 @@ def collect(con, cfg):
                     v = m.get(lid)
                     if v is None or v == 0:
                         continue  # zero neste arquivo indica não reportado — ausência, não valor
-                    con.execute(
-                        """INSERT OR REPLACE INTO institution_metrics(cod_inst, anomes, metric, value, source_report, bronze_sha)
-                           VALUES(?,?,?,?,?,?)""",
-                        (cod_inst, anomes, metric, float(v), RELATORIO, sha))
-                    n += 1
+                    linhas.append((cod_inst, anomes, metric, float(v), RELATORIO, sha))
+            con.execute("DELETE FROM institution_metrics WHERE anomes = ? AND source_report = ?", (anomes, RELATORIO))
+            con.executemany(
+                """INSERT OR REPLACE INTO institution_metrics(cod_inst, anomes, metric, value, source_report, bronze_sha)
+                   VALUES(?,?,?,?,?,?)""", linhas)
             common.record_lineage(con, f"institutions_capital:{anomes}", bronze_file, sha,
                                   "IF.data UI dados_5.json; lids 79649/50/59/60/61/62/64 -> métricas de capital; zeros tratados como ausência")
-            results.append({"key": f"ifdata_capital:{anomes}", "ok": True, "metricas": n})
+            results.append({"key": f"ifdata_capital:{anomes}", "ok": True, "metricas": len(linhas)})
         except json.JSONDecodeError:
             # o REST do IF.data responde HTTP 200 com o texto 'Erro interno' para
             # período ainda não publicado (202606 em 06/09/2026): ausência, não pane
