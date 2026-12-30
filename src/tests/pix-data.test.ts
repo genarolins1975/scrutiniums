@@ -113,6 +113,10 @@ describe("pix.json: matriz setor-pagador × setor-recebedor (tabela especial EPA
     readFileSync(join(process.cwd(), "public/obs/data/gold/epae.json"), "utf-8"),
   );
 
+  // cada gold é publicada (ou retida) por grupo: pix.json e epae.json podem vir de execuções diferentes
+  const mesmaEdicao = Math.abs(Date.parse(X.gerado_em) - Date.parse(epaeGold.gerado_em)) < 3_600_000;
+  const pontoDoMes = () => epaeGold.serie.obs.find((o: any) => o.ref === EM.mes);
+
   it("a matriz existe, cobre as 23 categorias e declara o próprio universo", () => {
     expect(EM).toBeTruthy();
     expect(Object.keys(EM.matriz).length).toBe(23);
@@ -123,16 +127,18 @@ describe("pix.json: matriz setor-pagador × setor-recebedor (tabela especial EPA
   });
 
   it("o cruzamento com o gold de bets fecha ao centavo (mesma fonte, mesmo mês)", () => {
-    // PF→seção R na matriz == último ponto da série publicada no painel de bets
-    const u = epaeGold.serie.obs.at(-1);
-    expect(EM.mes).toBe(u.ref);
+    // PF→seção R na matriz == o ponto do mesmo mês na série publicada no painel de bets
+    const u = pontoDoMes();
+    expect(u, `série sem o mês ${EM.mes} da matriz`).toBeTruthy();
+    // na mesma execução os dois saem no mesmo mês; com uma edição retida, a mais nova pode ter um mês a mais
+    if (mesmaEdicao) expect(EM.mes).toBe(epaeGold.serie.obs.at(-1).ref);
     expect(EM.matriz["Pessoa Fisica"]["Artes, cultura, esporte e recreacao"])
       .toBeCloseTo(u.pf_para_secao, 2);
   });
 
   it("participação usa o denominador PF→PJ — o mesmo conceito publicado no epae.json", () => {
     const artes = EM.recebedores_pf.find((r: any) => r.setor.startsWith("Artes"));
-    const u = epaeGold.serie.obs.at(-1);
+    const u = pontoDoMes();
     expect(artes.part).toBeCloseTo(u.participacao, 1);
     // e as participações PF→PJ somam ~100 sobre os setores listados
     const soma = EM.recebedores_pf.reduce((s: number, r: any) => s + r.part, 0);

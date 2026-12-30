@@ -289,7 +289,7 @@ describe("painel completo", () => {
     expect(linhaEstado(g, null).universo).toBe(`fixa ${num(g.destaques.municipios_por_fonte.fixa)} · móvel ${num(g.destaques.municipios_por_fonte.movel)} · 4G e 5G: número nacional da Anatel`);
     expect(t).toContain("na linha do Brasil, a cobertura 4G e 5G é o número nacional publicado pela Anatel");
     expect(html).toContain(`<td>fixa ${num(mtFontes.municipios)} · móvel ${num(mtFontes.municipios - 1)} · 4G ${num(mtFontes.municipios - 1)} · 5G ${num(mtFontes.municipios - 1)}</td>`);
-    expect(t).toContain("nos municípios que a Anatel publica (nesta edição, 1 sem telefonia móvel e 1 sem cobertura)");
+    expect(t).toContain(`nos municípios que a Anatel publica (nesta edição, ${num(g.destaques.sem_dado.movel.length)} sem telefonia móvel e ${num(g.destaques.sem_dado.cobertura.length)} sem cobertura)`);
     expect(t).not.toContain("Para cada um dos");
     expect(t).toContain("se duas das bases diferirem entre si em mais de três municípios (fixa e móvel, fixa e cobertura, móvel e cobertura");
     expect(t).not.toContain("se faltar município");

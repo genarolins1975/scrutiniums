@@ -18,6 +18,8 @@ import json
 
 from pipeline import common
 
+RELATORIO = "InformacoesCapital(UI)"
+
 CAPITAL_LIDS = {
     79649: "patrimonio_referencia",
     79650: "rwa",
@@ -66,6 +68,10 @@ def collect(con, cfg):
                 continue
             bronze_file, sha = common.save_bronze("ifdata_ui", f"capital_{anomes}", body, meta)
             congl_map = _entity_translation(con, anomes)
+            # A entidade que representa o conglomerado pode mudar entre coletas do mesmo período: o capital costuma sair antes
+            # do Resumo e, sem ativo, a escolha é outra. O arquivo é a fotografia completa do período, então substitui a anterior;
+            # sem isso, o capital do conglomerado ficava em duas instituições (PagSeguro em 202609, RWA repetido no PagBank).
+            con.execute("DELETE FROM institution_metrics WHERE anomes = ? AND source_report = ?", (anomes, RELATORIO))
             n = 0
             for ent in values:
                 e = int(ent["e"])
@@ -83,7 +89,7 @@ def collect(con, cfg):
                     con.execute(
                         """INSERT OR REPLACE INTO institution_metrics(cod_inst, anomes, metric, value, source_report, bronze_sha)
                            VALUES(?,?,?,?,?,?)""",
-                        (cod_inst, anomes, metric, float(v), "InformacoesCapital(UI)", sha))
+                        (cod_inst, anomes, metric, float(v), RELATORIO, sha))
                     n += 1
             common.record_lineage(con, f"institutions_capital:{anomes}", bronze_file, sha,
                                   "IF.data UI dados_5.json; lids 79649/50/59/60/61/62/64 -> métricas de capital; zeros tratados como ausência")

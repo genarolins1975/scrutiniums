@@ -224,7 +224,7 @@ def notas_sim(formulario: str) -> dict:
     """Situação de cada ano, lida das notas do formulário do TabNet."""
     t = html.unescape(re.sub(r"<[^>]+>", " ", formulario))
     t = re.sub(r"\s+", " ", t)
-    m = re.search(r"Dados finais dispon\w+ até (\d{4}) - data de extra\w+ (\d{2}/\d{2}/\d{4})", t)
+    m = re.search(r"Dados finais dispon\w+ até (\d{4}) (?:- data de extra\w+|e extra\w+ em) (\d{2}/\d{2}/\d{4})", t)
     if not m:
         raise ValueError("notas do TabNet sem o último ano de dados finais")
     notas = {"final_ate": int(m.group(1)), "extracao_final": m.group(2), "preliminares": {}, "previas": {}}

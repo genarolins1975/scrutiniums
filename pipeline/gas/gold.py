@@ -906,8 +906,8 @@ def mercado_e_infraestrutura(s):
         eh_gnl = "gnl" in t or "regaseif" in t or "liquefeito" in t
         if not eh_gnl or not a["TipoDaAutorizacao"].startswith("Operação"):
             continue
-        if any(x in t for x in ("liquefação", "acondicionamento", "central de distribuição")):
-            continue  # liquefação e distribuição de GNL em pequena escala não são terminais de regaseificação
+        if any(x in t for x in ("liquefação", "acondicionamento", "central de distribuição", "compessão", "compressão")):
+            continue  # liquefação, compressão (a ANP grafa também "compessão") e distribuição de GNL em pequena escala não são terminais de regaseificação
         ident = terminal_de(nome)
         if ident is None:
             raise validacoes.ErroValidacao(f"ato de operação de GNL sem terminal identificado: {nome[:80]}")

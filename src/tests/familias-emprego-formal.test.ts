@@ -96,7 +96,10 @@ describe("Emprego formal das Famílias", () => {
     const B = gold.brasil;
     const sinal = (v: number) => (v > 0 ? `+${n(v)}` : v < 0 ? `−${n(Math.abs(v))}` : n(v));
     // os números da abertura e a nota da faixa
-    for (const v of [n(B.estoque), sinal(B.saldo_mes), sinal(B.saldo_mes_sa), sinal(B.saldo_12m), sinal(B.saldo_12m_anterior), n(B.admissoes_mes), n(B.desligamentos_mes)]) expect(texto, v).toContain(v);
+    for (const v of [n(B.estoque), sinal(B.saldo_mes), sinal(B.saldo_12m), sinal(B.saldo_12m_anterior), n(B.admissoes_mes), n(B.desligamentos_mes)]) expect(texto, v).toContain(v);
+    // o ajuste sazonal do BCB (SGS 28784) sai depois do saldo: sem ele, a página diz que falta, sem traço nem zero no lugar
+    if (B.saldo_mes_sa !== null) expect(texto).toContain(sinal(B.saldo_mes_sa));
+    else expect(texto).toContain("Banco Central ainda não publicou");
     const total = gold.setores.find((s: { key: string }) => s.key === "total");
     expect(texto).toContain(`${total.yoy_pct > 0 ? "+" : "−"}${n(Math.abs(total.yoy_pct), 2)}%`);
     // toda seção e toda UF aparecem com o estoque e o saldo publicados

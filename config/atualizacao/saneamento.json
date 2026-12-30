@@ -25,6 +25,11 @@
       "timeout_min": 15
     },
     {
+      "nome": "build das páginas (o vitest confere o HTML publicado)",
+      "comando": ["npm", "run", "build"],
+      "timeout_min": 30
+    },
+    {
       "nome": "contratos da gold e das páginas (vitest)",
       "comando": ["npx", "vitest", "run", "--testTimeout=60000", "src/tests/saneamento-", "src/tests/obee-saneamento.test.ts", "src/tests/entradas-estado.test.ts", "src/tests/observatorios-entradas.test.ts", "src/tests/perguntas-portas.test.ts"],
       "timeout_min": 20

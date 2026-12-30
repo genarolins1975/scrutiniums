@@ -13,7 +13,7 @@ import { SecaoDoPainel } from "@/components/energia/SecaoDoPainel";
 import { ModoProfundidade } from "@/components/evidencia/ModoProfundidade";
 import { gold } from "@/lib/energia/gold";
 import { capturasDoConjunto } from "@/lib/energia/capturas-servidor";
-import { carimbo, dataBR, plural } from "@/lib/energia/formato";
+import { carimbo, dataBR, num, plural } from "@/lib/energia/formato";
 import { tx } from "@/lib/energia/idioma";
 import { LICENCA_EN, PAINEIS_EN, codigo, identificadorDaFicha, marcado, rotuloDado, traduzido } from "@/lib/energia/i18n/regulacao-dados-metodo";
 import { COLUNAS_ARQUIVO, DATASETS_INTEGRADOS, catalogoDados, datasetPorSlug, urlDoConjunto } from "@/lib/energia/datasets";
@@ -41,6 +41,9 @@ import { separaIdentificadores } from "@/lib/energia/dados-leitor";
 import { formaDoConjunto } from "@/lib/energia/forma-conjunto";
 import { descricoesCompletas, manifestoDados, metricasPublicadas, publicacaoDados } from "@/lib/energia/dados-servidor";
 import { MarcaVisita } from "@/components/telemetria/MarcaVisita";
+
+/** Linhas da tabela de capturas na página; o histórico inteiro está no CSV. */
+const MAXIMO_CAPTURAS_NA_PAGINA = 200;
 
 export const dynamic = "force-static";
 export const dynamicParams = false;
@@ -115,6 +118,12 @@ export default function DatasetPage({ params }: { params: { dataset: string } })
   } catch {
     capturasIndisponiveis = true;
   }
+  // conjunto coletado todo dia por cidade passa de mil registros e a tabela sozinha pesava 790 KB: a página mostra os mais
+  // recentes, diz quantos são e leva ao CSV completo, publicado ao lado do resumo
+  const capturasNaPagina = capturas.length > MAXIMO_CAPTURAS_NA_PAGINA
+    ? [...capturas].sort((a, b) => b.capturado_em.localeCompare(a.capturado_em)).slice(0, MAXIMO_CAPTURAS_NA_PAGINA)
+    : capturas;
+  const capturasCortadas = capturasNaPagina.length < capturas.length;
   const notasDeQuebra = integr.length ? notasDeQuebraPosterior(e.quebras, integr[0]) : [];
   const quebrasEn = integr.length ? quebrasPosteriores(e.quebras, integr[0]) : [];
   // indicadores publicados que listam este conjunto entre as fontes (metricas.json)
@@ -582,6 +591,14 @@ export default function DatasetPage({ params }: { params: { dataset: string } })
                       </a>
                     </p>
                   )}
+                  {capturasCortadas && (
+                    <p className="max-w-prose2 text-sm text-carvao-muted" data-capturas-cortadas="true">
+                      {tx(
+                        `A tabela mostra os ${num(capturasNaPagina.length, 0)} registros mais recentes de ${num(capturas.length, 0)}; os demais estão no histórico completo em CSV.`,
+                        `The table shows the ${num(capturasNaPagina.length, 0)} most recent of ${num(capturas.length, 0)} records; the others are in the full CSV history.`,
+                      )}
+                    </p>
+                  )}
                   {capturasIndisponiveis ? (
                     <p className="border border-linha bg-papel p-3 text-sm text-carvao" data-capturas-indisponiveis="true">
                       {tx(
@@ -604,7 +621,9 @@ export default function DatasetPage({ params }: { params: { dataset: string } })
                   ) : (
                     <div className="tabela-scroll" tabIndex={0} role="region" aria-label={tx("Capturas do conjunto (tabela rolável)", "Captures of the dataset (scrollable table)")}>
                       <table className="w-full min-w-[60rem] border-collapse text-xs">
-                        <caption className="sr-only">{tx("Todos os registros de captura, por família e recurso", "All capture records, by family and resource")}</caption>
+                        <caption className="sr-only">{capturasCortadas
+                          ? tx("Registros de captura mais recentes, por família e recurso", "Most recent capture records, by family and resource")
+                          : tx("Todos os registros de captura, por família e recurso", "All capture records, by family and resource")}</caption>
                         <thead>
                           <tr className="text-left text-mineral">
                             {tx(
@@ -618,7 +637,7 @@ export default function DatasetPage({ params }: { params: { dataset: string } })
                           </tr>
                         </thead>
                         <tbody>
-                          {capturas.map((cpt) => (
+                          {capturasNaPagina.map((cpt) => (
                             <tr key={`${cpt.familia}:${cpt.recurso}:${cpt.sha256}`} className="border-b border-linha">
                               <td className="px-2 py-1.5 text-carvao">{codigo(cpt.familia ?? "energia")}</td>
                               <td className="px-2 py-1.5 text-carvao">{codigo(cpt.recurso)}</td>

@@ -297,6 +297,8 @@ def _agregar_fixa(linhas, membro: str) -> tuple[str, dict, dict]:
             continue
         a = inteiro(x["Acessos"])
         cod = x["Código IBGE Município"]
+        if cod in F.NAO_MUNICIPIOS:
+            continue  # lagoa com código próprio no IBGE não é município (9 acessos fixos em 2026-10); a mesma regra da cobertura
         if a is None or a < 0:
             raise ValueError(f"{membro}: linha de {m} sem o número de acessos ou com acessos negativos ({a}, município {cod}); a fonte fica retida")
         d = mun.get(cod)
@@ -402,6 +404,8 @@ def _agregar_movel(linhas, membro: str) -> tuple[str, dict, dict]:
             continue
         a = inteiro(x["Acessos"])
         cod = x["Código IBGE Município"]
+        if cod in F.NAO_MUNICIPIOS:
+            continue  # lagoa com código próprio no IBGE não é município (9 acessos fixos em 2026-10); a mesma regra da cobertura
         if a is None or a < 0:
             raise ValueError(f"{membro}: linha de {m} sem o número de acessos ou com acessos negativos ({a}, município {cod}); a fonte fica retida")
         d = mun.get(cod)

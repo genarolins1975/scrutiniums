@@ -790,7 +790,9 @@ class GoldPublicada(unittest.TestCase):
         i = ms["meses"].index("2023-03")
         self.assertIsNone(ms["solar_mmgd"][i])                     # sem linha 'Pequenas Usinas (MMGD)' antes de 29/04/2023
         self.assertIsNone(ms["termica_sem_combustivel"][ms["meses"].index("2021-01")])
-        self.assertEqual(ms["dias_com_linha"]["solar_mmgd"], {"2023-04": 2})  # abril/2023: só 29 e 30
+        # abril/2023: só 29 e 30; o último mês da série pode estar em curso
+        encerrados = {m: d for m, d in ms["dias_com_linha"]["solar_mmgd"].items() if m != ms["meses"][-1]}
+        self.assertEqual(encerrados, {"2023-04": 2})
         anos = {a["ano"]: a for a in self.g["matriz"]["anual_sin"]}
         self.assertIsNone(anos[2021]["mwmed"]["solar_mmgd"])
         self.assertIsNone(anos[2022]["mwmed"]["solar_mmgd"])
@@ -909,7 +911,11 @@ class GoldPublicada(unittest.TestCase):
     def test_cvu_pareado_por_parcela(self):
         cv = self.g["termica"]["cvu"]
         self.assertEqual(cv["cobertura"]["codigos_ambiguos"], [])
-        self.assertEqual(sorted(cv["cobertura"]["sem_par"]), sorted(["UTE MANAUS", "ST.CRUZ 34", "BARCARENA", "AZULAO", "PALMAPLAN"]))
+        # a lista muda com as usinas do deck do PMO; a conta fecha com o universo e as sem par são minoria
+        cob = cv["cobertura"]
+        self.assertEqual(len(cob["sem_par"]), len(set(cob["sem_par"])))
+        self.assertEqual(cob["pareadas_com_termica"] + len(cob["sem_par"]), cob["usinas_com_cvu"])
+        self.assertLessEqual(len(cob["sem_par"]), 0.1 * cob["usinas_com_cvu"])
         m4 = next(u for u in self.g["termica"]["usinas_12m"] if u["id"] == "UTE.GN.MA.030202-3.01")
         p0 = next(p_ for p_ in m4["parcelas"] if p_["cod"] == 36)
         # o CVU da parcela é o da semana vigente no CSV semanal (código 36), e com uma parcela só a usina tem o mesmo CVU

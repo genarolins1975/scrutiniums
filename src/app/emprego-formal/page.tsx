@@ -147,7 +147,7 @@ export default function EmpregoFormalPage() {
             (v) => num(v, 0),
           ),
           numero(
-            { rotulo: "Saldo do mês", unidade: "vínculos", periodo: mesRotulo, recorte: "Brasil", fonte: `${fonteSgs} (SGS 28763 e 28784)`, natureza: "OBSERVADO", tamanho: "m", nota: `${sn(B.saldo_mes_sa)} com o ajuste sazonal do Banco Central.` },
+            { rotulo: "Saldo do mês", unidade: "vínculos", periodo: mesRotulo, recorte: "Brasil", fonte: `${fonteSgs} (SGS 28763 e 28784)`, natureza: "OBSERVADO", tamanho: "m", nota: typeof B.saldo_mes_sa === "number" ? `${sn(B.saldo_mes_sa)} com o ajuste sazonal do Banco Central.` : `O Banco Central ainda não publicou ${mes} com ajuste sazonal.` },
             B.saldo_mes,
             (v) => sn(v),
           ),
@@ -217,7 +217,7 @@ export default function EmpregoFormalPage() {
               })}
               leitura={
                 <LeituraGuiada>
-                  Em {mes}, o saldo foi de {sn(B.saldo_mes)} vínculos; com o ajuste sazonal do Banco Central, {sn(B.saldo_mes_sa)}. Nos 12 meses até {mes}, {sn(B.saldo_12m)}.
+                  Em {mes}, o saldo foi de {sn(B.saldo_mes)} vínculos{typeof B.saldo_mes_sa === "number" ? `; com o ajuste sazonal do Banco Central, ${sn(B.saldo_mes_sa)}` : ". O Banco Central ainda não publicou o mês com ajuste sazonal"}. Nos 12 meses até {mes}, {sn(B.saldo_12m)}.
                 </LeituraGuiada>
               }
               comoInterpretar="Saldo é a variação do estoque no mês. Dezembro concentra desligamentos todos os anos; a linha com ajuste sazonal desconta esse calendário."

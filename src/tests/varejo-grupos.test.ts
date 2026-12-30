@@ -680,7 +680,14 @@ describe("segmentos e método", () => {
     expect(blocos(html, "data-lacuna").filter((x) => x === "sem-demonstracao")).toHaveLength(semAno.length);
     for (const f of semAno) expect(lacuna("sem-demonstracao")).toContain(f.grupo);
     expect(blocos(html, "data-lacuna").filter((x) => x === "conferencia")).toHaveLength((c.ranking!.conferencias ?? []).filter((x) => x.nao_acessado).length);
-    expect(blocos(html, "data-lacuna")).toContain("trimestre");
+    // companhia com o último ano na base e o último trimestre atrás das demais: um item por ficha; com todas em dia, nenhum item
+    const bases = Object.values(e.empresas).map((x) => x.ultimo_trimestre?.data_base ?? "").sort();
+    const atrasadas = Object.values(c.fichas).filter((f) => {
+      const emp = f.empresa_gold ? e.empresas[f.empresa_gold] : undefined;
+      return Boolean(emp?.ultimo_trimestre?.data_base && emp.ultimo_trimestre.data_base < bases.at(-1)! && emp.anuais.some((a) => a.exercicio === ultimo));
+    });
+    expect(blocos(html, "data-lacuna").filter((x) => x === "trimestre")).toHaveLength(atrasadas.length);
+    for (const f of atrasadas) expect(texto(html)).toContain(`${f.grupo} com último trimestre em`);
   });
 });
 

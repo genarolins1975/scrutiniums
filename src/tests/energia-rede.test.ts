@@ -208,7 +208,8 @@ describe("números das respostas conferidos nos CSV publicados (outro artefato, 
       expect(Math.abs(soma - j.horas_violacao), f.fluxo).toBeLessThanOrEqual(0.01);
       const linha = R.linhasAtls([f])[0];
       expect(linha.horas_12m).toBe(j.horas_violacao);
-      if (soma > 0) expect(resposta, f.fluxo).toContain(`${f.fluxo} ${num(soma, 1)} h`);
+      // o texto arredonda o total publicado; a soma refeita difere dele em até 0,01 h, o que pode trocar a última casa
+      if (soma > 0) expect(resposta, f.fluxo).toContain(`${f.fluxo} ${num(j.horas_violacao, 1)} h`);
     }
     const sem = R.fluxosAtivos(G.restricoes.atls).filter((f) => f.ultimos_12_meses!.horas_violacao === 0);
     for (const f of sem) expect(resposta).toMatch(new RegExp(`${f.fluxo.replace("+", "\\+")}[^.]*não ficou|não ficaram`));

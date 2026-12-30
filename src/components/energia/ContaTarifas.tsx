@@ -126,7 +126,7 @@ export function ContaTarifas({ vigentes: compactos, resumo, dataReferencia, font
   const grupo = v.grupo as GrupoRanking;
   const linhas = useMemo(() => filtrarRanking(todas, grupo, uf), [todas, grupo, uf]);
   const filtrado = linhas.length !== todas.length;
-  const resumoGrupo = useMemo(() => resumoDoRanking(linhas), [linhas]);
+  const resumoGrupo = useMemo(() => resumoDoRanking(linhas, perfil), [linhas, perfil]);
   const regua = useMemo(() => reguaDoRanking(todas), [todas]);
   const linhaFora = useMemo(() => textoForaDoRankingLinha(resumoForaDoRanking(fora), idioma), [fora, idioma]);
   const referencias = useMemo(() => referenciasDoPerfil(vigentes, resumo, perfil), [vigentes, resumo, perfil]);

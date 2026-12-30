@@ -978,9 +978,11 @@ describe.skipIf(!disponivel)("abertura: referências do perfil, faixa de métric
       expect(r.n, `${p} kWh`).toBe(csvVigentes.length);
       expect(r.menor!.valor, `${p} kWh`).toBe(custos[0]);
       expect(r.maior!.valor, `${p} kWh`).toBe(custos[custos.length - 1]);
-      // n ímpar: a mediana é o elemento do meio; com n par, a média dos dois do meio
-      const meio = custos.length % 2 ? custos[(custos.length - 1) / 2] : (custos[custos.length / 2 - 1] + custos[custos.length / 2]) / 2;
-      expect(r.mediana!, `${p} kWh`).toBeCloseTo(meio, 2);
+      // n ímpar: a mediana é o elemento do meio; com n par, a média dos dois do meio, feita sobre a tarifa e só depois convertida em
+      // custo (a média de dois custos já arredondados pode diferir 1 centavo da publicada)
+      const tarifas = csvVigentes.map((l) => Number(l.total_rs_mwh)).sort((a, b) => a - b);
+      const meio = tarifas.length % 2 ? tarifas[(tarifas.length - 1) / 2] : (tarifas[tarifas.length / 2 - 1] + tarifas[tarifas.length / 2]) / 2;
+      expect(r.mediana!, `${p} kWh`).toBe(custoDoPerfil(meio, p));
       // os nomes são os das linhas de menor e maior posição
       const porPosicao = [...csvVigentes].sort((a, b) => Number(a.posicao) - Number(b.posicao));
       expect(r.menor!.sigla).toBe(porPosicao[0].sigla);
@@ -1217,7 +1219,7 @@ describe.skipIf(!disponivel)("redesenho: primeira tela, níveis de profundidade 
     dentro("Variação mediana da tarifa B1 em 12 meses", "reajustes", "bandeiras");
     const vig = gold.bandeiras.vigente;
     dentro(vig?.bandeira ? `Adicional de ${minuscula(vig.bandeira)} em ${mesAno(`${vig.mes}-01`)}` : "Adicional de bandeira em mês não publicado", "bandeiras", "subsidios");
-    dentro("Subsídios tarifários em 2025", "subsidios", null);
+    dentro(`Subsídios tarifários em ${gold.subsidios.ultimo_ano_completo}`, "subsidios", null);
     dentro("Quotas nas receitas da CDE, orçamento de 2026", "subsidios", null);
     // o resumo da página principal é o caminho até a página filha (capítulos), uma vez só
     expect((html.match(/data-navegacao-local="capitulos"/g) ?? []).length).toBe(1);
@@ -1522,19 +1524,19 @@ describe.skipIf(!disponivel)("UF, tipo e UCs de cada distribuidora, grupos de pa
 
   it("resumo do ranking: a mediana do conjunto inteiro é a publicada em cada perfil", () => {
     for (const p of [100, 200, 300] as const) {
-      const r = resumoDoRanking(linhasRanking(gold.tarifas.vigentes, p, info));
+      const r = resumoDoRanking(linhasRanking(gold.tarifas.vigentes, p, info), p);
       expect(r.n).toBe(gold.tarifas.resumo.n);
       expect(r.mediana, `${p}`).toBe(gold.tarifas.resumo.perfis_mediana[String(p) as "100"]);
       expect(r.medianaTarifa).toBe(gold.tarifas.resumo.mediana);
       expect(r.menor!.posicao).toBe(1);
       expect(r.maior!.posicao).toBe(gold.tarifas.resumo.n);
     }
-    const per = resumoDoRanking(filtrarRanking(linhasRanking(gold.tarifas.vigentes, 200, info), "permissionaria", ""));
-    expect(per.mediana).toBe(arredondar(medianaDeFora(gold.tarifas.vigentes.filter((v) => info[v.cnpj].tipo === "permissionaria").map((v) => v.perfis["200"] as number)), 2));
+    const per = resumoDoRanking(filtrarRanking(linhasRanking(gold.tarifas.vigentes, 200, info), "permissionaria", ""), 200);
+    expect(per.mediana).toBe(custoDoPerfil(medianaDeFora(gold.tarifas.vigentes.filter((v) => info[v.cnpj].tipo === "permissionaria").map((v) => v.total)), 200));
     const t = textoResumoDoRanking(per, 200, "permissionaria", "");
     expect(t).toContain(`Entre as ${per.n} permissionárias`);
     expect(t).toContain(reais(per.mediana));
-    expect(textoResumoDoRanking(resumoDoRanking([]), 200, "todas", "")).toMatch(/Nenhuma das distribuidoras/);
+    expect(textoResumoDoRanking(resumoDoRanking([], 200), 200, "todas", "")).toMatch(/Nenhuma das distribuidoras/);
   });
 
   it("os parâmetros da URL do grupo e da UF existem e têm padrão", () => {
