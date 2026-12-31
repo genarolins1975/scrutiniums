@@ -1,7 +1,7 @@
 {
  "id": "queimadas_focos_referencia",
- "capturadoEm": "2026-12-03T13:50:10+00:00",
- "dataReferencia": "2026-12-03",
+ "capturadoEm": "2026-12-16T20:25:53+00:00",
+ "dataReferencia": "2026-12-16",
  "fonte": {
   "nome": "INPE, Programa Queimadas, focos de calor (servidor de dados abertos COIDS)",
   "url": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/",
@@ -248,10 +248,10 @@
   },
   {
    "ano": 2026,
-   "focos": 138009,
+   "focos": 146754,
    "parcial": true,
    "primeiroDia": "2026-01-01",
-   "ultimoDia": "2026-12-02",
+   "ultimoDia": "2026-12-15",
    "origem": "mensal_todos_sats_filtrado",
    "nota": "Ano em curso: soma dos meses disponíveis, inclusive o mês corrente incompleto. Não comparar com anos fechados."
   }
@@ -422,9 +422,9 @@
    },
    {
     "mes": "2026-12",
-    "focos": 2028,
+    "focos": 10773,
     "parcial": true,
-    "ultimoDiaComFoco": "2026-12-02",
+    "ultimoDiaComFoco": "2026-12-15",
     "origem": "mensal_todos_sats_filtrado",
     "arquivo": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/mensal/Brasil/focos_mensal_br_202612.csv"
    }
@@ -42658,16 +42658,16 @@
    "AQUA_M-T": 33177
   },
   "2026-12": {
-   "GOES-19": 9147,
-   "METOP-B": 3079,
-   "MSG-03": 170,
-   "METOP-C": 1812,
+   "GOES-19": 40885,
+   "METOP-B": 6972,
+   "MSG-03": 934,
+   "METOP-C": 4358,
    "TERRA_M-M": 217,
-   "NOAA-21": 12690,
-   "NOAA-20": 12648,
-   "AQUA_M-M": 242,
+   "NOAA-21": 46138,
+   "NOAA-20": 49617,
+   "AQUA_M-M": 708,
    "TERRA_M-T": 10,
-   "AQUA_M-T": 2028
+   "AQUA_M-T": 10773
   }
  },
  "originais": {
@@ -42842,9 +42842,9 @@
    "lastModified": "Tue, 01 Dec 2026 23:56:26 GMT"
   },
   "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/mensal/Brasil/focos_mensal_br_202612.csv": {
-   "sha256": "283141ead1f2b10bd7ba4151ff1495ed7bc7c0584323dec8491b08ec2a85a726",
-   "bytes": 6517648,
-   "lastModified": "Thu, 03 Dec 2026 11:56:03 GMT"
+   "sha256": "e1ca18fd36138d0b6dd7f0045c2173bda36f6107aca50736ef8c599e0d0cc9d8",
+   "bytes": 24984753,
+   "lastModified": "Wed, 16 Dec 2026 17:56:13 GMT"
   }
  },
  "ressalvas": [
@@ -42859,9 +42859,9 @@
   "id": "aq1km_colecao2_biomas",
   "url": "https://dataserver-coids.inpe.br/queimadas/queimadas/area_queimada/colecao2/csv/aq1km_biomas_v2.csv",
   "original": {
-   "sha256": "3cc010921f93a59a317d8ce7d325b4f53539307b5282426e70f297ac28ceb499",
-   "bytes": 13775,
-   "lastModified": "Tue, 03 Nov 2026 19:47:07 GMT"
+   "sha256": "e97afdb26afc7b77d67fa2867900fcedb7246f8215c19c6804943d4144a182bb",
+   "bytes": 13820,
+   "lastModified": "Thu, 03 Dec 2026 16:28:31 GMT"
   },
   "unidade": "km² de área queimada mapeada (pixel de 1 km, MODIS AQUA e TERRA)",
   "maturidade": "Provisório (INPE): sujeito a revisão; publicações devem indicar a qualidade provisória",
@@ -46345,6 +46345,18 @@
      "Pantanal": 43.0
     },
     "totalKm2": 110006.0
+   },
+   {
+    "mes": "2026-11",
+    "km2": {
+     "Amazônia": 50094.0,
+     "Caatinga": 14445.0,
+     "Cerrado": 16210.0,
+     "Mata Atlântica": 2883.0,
+     "Pampa": 45.0,
+     "Pantanal": 236.0
+    },
+    "totalKm2": 83913.0
    }
   ],
   "anual": [
@@ -46687,16 +46699,16 @@
    {
     "ano": 2026,
     "km2": {
-     "Amazônia": 136309.0,
-     "Caatinga": 44541.0,
-     "Cerrado": 147056.0,
-     "Mata Atlântica": 16302.0,
-     "Pampa": 387.0,
-     "Pantanal": 1585.0
+     "Amazônia": 186403.0,
+     "Caatinga": 58986.0,
+     "Cerrado": 163266.0,
+     "Mata Atlântica": 19185.0,
+     "Pampa": 432.0,
+     "Pantanal": 1821.0
     },
-    "totalKm2": 346180.0,
+    "totalKm2": 430093.0,
     "parcial": true,
-    "meses": 10
+    "meses": 11
    }
   ],
   "ressalvas": [

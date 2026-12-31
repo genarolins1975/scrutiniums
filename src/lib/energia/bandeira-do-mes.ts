@@ -48,9 +48,12 @@ export function situacaoBandeira(v: BandeiraVigente | null | undefined, mesCorre
   return { estado: "sem_dado", mesCorrente, anunciada };
 }
 
-/** O mês que o simulador usa em "bandeira do mês": o corrente, ou a última registrada quando o corrente ainda não está no arquivo. */
+/**
+ * O mês que o simulador usa em "bandeira do mês": só o corrente. Com ele ausente do arquivo, a estimativa sai sem bandeira e a última
+ * registrada fica como informação: de outubro a dezembro de 2026 a conta somou a amarela de setembro em meses de bandeira verde.
+ */
 export function bandeiraUsada(s: SituacaoBandeira): MesBandeira | null {
-  return s.estado === "corrente" ? s.atual : s.estado === "mes_ausente" ? s.ultima : null;
+  return s.estado === "corrente" ? s.atual : null;
 }
 
 function nomeMinusculo(b: string | null, idioma: Idioma): string {

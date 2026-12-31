@@ -1445,7 +1445,10 @@ export function linhasRegulatorio(distribuidoras: readonly Distribuidora[]): Lin
 export function rotuloResolucao(t: string | null | undefined): string | null {
   if (!t) return null;
   const m = /RESOLU[ÇC][ÃA]O\s+HOMOLOGAT[ÓO]RIA\s+N[º°O.]*\s*([\d.]+)\s*,?\s*DE\s+\d{1,2}\s+DE\s+[A-ZÇÃÉÊÍÓÔÚ]+\s+DE\s+(\d{4})/i.exec(t);
-  return m ? `REH nº ${m[1]}/${m[2]}` : t;
+  if (m) return `REH nº ${m[1]}/${m[2]}`;
+  // tarifa fixada por despacho da ANEEL (ex.: "DESPACHO Nº 1.901, DE 26 DE MAIO DE 2026")
+  const d = /^DESPACHO\s+N[º°O.]*\s*([\d.]+)\s*,?\s*DE\s+\d{1,2}\s+DE\s+[A-ZÇÃÉÊÍÓÔÚ]+\s+DE\s+(\d{4})/i.exec(t);
+  return d ? `Despacho nº ${d[1]}/${d[2]}` : t;
 }
 
 /** Meses AAAA-MM de início a fim, inclusive. */

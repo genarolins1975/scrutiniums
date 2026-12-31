@@ -240,12 +240,17 @@ describe.skipIf(!disponivel)("gold regulacao.json", () => {
       if (x.resultado?.ato_suspeito) expect([x.id, x.resultado.ato, !!x.resultado.motivo_ato_suspeito]).toEqual([x.id, null, true]);
     }
     // CP 1/2026: 2ª fase instaurada em 30/06/2026 pelo prazo de 45 dias, sem datas: entra na janela pela fase atual
-    expect(gold.consultas.itens.find((x) => x.id === "CP-1-2026")?.situacao).toBe("prazo_nao_datado");
+    // até sair decisão com data, nunca é "aberta" nem "encerrada" (faltam as datas); depois, só "decidida"
+    const cp1 = gold.consultas.itens.find((x) => x.id === "CP-1-2026");
+    if (cp1) expect(cp1.situacao).toBe(cp1.resultado ? "decidida" : "prazo_nao_datado");
   });
 
   it("PRORET: versão da página conferida com a REN nº 1.114/2025 lida (Submódulo 4.3: página 1.3, ato 1.1)", () => {
     const sub = (m: string) => gold.procedimentos.itens.find((i) => i.conjunto === "PRORET" && i.modulo === m);
-    expect([sub("Submódulo 4.3")?.versao_na_pagina, sub("Submódulo 4.3")?.versao_no_ato, sub("Submódulo 4.3")?.conferencia_versao]).toEqual(["1.3", "1.1", "diverge"]);
+    // a divergência é da versão 1.3; em 01/12/2026 a página passou à 1.4 (REN nº 1.183/2026), ainda sem ato lido
+    const s43 = sub("Submódulo 4.3")!;
+    if (s43.ato_na_pagina === "Resolução Normativa nº 1.114/2025") expect([s43.versao_na_pagina, s43.versao_no_ato, s43.conferencia_versao]).toEqual(["1.3", "1.1", "diverge"]);
+    else expect(s43.conferencia_versao === null, "sem ato lido, sem conferência").toBe(s43.versao_no_ato === null);
     expect([sub("Submódulo 2.1")?.conferencia, sub("Submódulo 2.1")?.conferencia_versao]).toEqual(["confirmada_por_ato_integrado", "confere"]);
     expect([sub("Submódulo 3.1 A")?.versao_na_pagina, sub("Submódulo 3.1 A")?.ato_na_pagina]).toEqual(["1.2", "Resolução Normativa nº 1.114/2025"]);
     expect(sub("Submódulo 12.1")?.ato_na_pagina).toBe("Despacho nº 3.606/2025");
@@ -497,9 +502,13 @@ describe.skipIf(!disponivel)("interface: linhas do gráfico, da tabela e da expo
       }
     }
     // CP 30/2026, "no período de 3 de setembro a 2 de outubro de 2026" (ata de 01/09/2026): aberta em 02/10, encerrada em 03/10
-    expect(respostaConsultas(gold.consultas, "2026-10-02")).toContain("a primeira a fechar é a Consulta Pública nº 30/2026, até 02/10/2026");
+    const cp30 = gold.consultas.itens.find((c) => c.id === "CP-30-2026");
+    if (cp30 && !cp30.resultado) {
+      expect(cp30.fim).toBe("2026-10-02");
+      expect(consultasNaData(gold.consultas.itens, "2026-10-02").find((c) => c.id === "CP-30-2026")?.situacao_na_data).toBe("aberta");
+      expect(consultasNaData(gold.consultas.itens, "2026-10-03").find((c) => c.id === "CP-30-2026")?.situacao_na_data).toBe("encerrada_aguardando");
+    }
     expect(respostaConsultas(gold.consultas, "2026-10-03")).not.toContain("Consulta Pública nº 30/2026, até");
-    expect(consultasNaData(gold.consultas.itens, "2026-10-03").find((c) => c.id === "CP-30-2026")?.situacao_na_data).toBe("encerrada_aguardando");
   });
 
   it("P046: agenda com as mesmas linhas na tabela e contagens que fecham com a portaria", () => {

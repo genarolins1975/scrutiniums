@@ -3,6 +3,8 @@
 Não limita snapshot_de: builders continuam recebendo todas as vintages. A redução
 acontece na representação pública, depois das coletas e antes da validação de Dados.
 """
+import os
+
 from pipeline.energia import base
 from pipeline.energia.gold import comum as c
 
@@ -24,6 +26,21 @@ COLUNAS = {
 def dicionario_historico():
     descricao = '; '.join(f'{nome}: {texto}' for nome, texto in COLUNAS.items())
     return {URL_CSV: {'colunas': descricao, 'modulo': 'dados', 'gold': 'meta.json'}}
+
+
+def dicionario_dos_modulos(mods, retidas):
+    """Entradas de arquivos.json declaradas pelos módulos. `retidas`: golds mantidas na publicação anterior, que pode não ter um
+    arquivo que o código atual declara (a Água retida não tem agua_revisoes_conhecidas.csv); o dicionário descreve só o que está
+    publicado. run.py e executar_modulo.py usam esta função: em 30/12/2026 só o primeiro aplicava a regra, a recomposição da
+    retenção por gold recolocou a entrada e o Setor Elétrico inteiro ficou retido."""
+    arquivos = {}
+    for mod in mods:
+        reg = mod.REGISTRO
+        for url, desc in (reg.get('arquivos') or {}).items():
+            if reg['gold'] in retidas and not os.path.isfile(os.path.join(base.RAIZ, 'public', url.lstrip('/'))):
+                continue
+            arquivos[url] = {'colunas': desc, 'modulo': reg['id'], 'gold': reg['gold']}
+    return arquivos
 
 
 def fonte_de(con, dataset, *, familia, **atributos):

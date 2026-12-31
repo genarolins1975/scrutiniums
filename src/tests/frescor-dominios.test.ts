@@ -153,6 +153,8 @@ describe("faixa renderizada", () => {
     const h = html([{ ...CREDITO, publicadoEm: "2026-09-24T15:25:15+00:00", parteMaisRecente: "2026-10-18T15:09:35+00:00" }], AGORA);
     expect(h).toContain('data-frescor-estado="retida"');
     expect(h).toContain("Publicação retida em parte há 17 dias");
+    // a data mais antiga não vale pela página inteira: as duas pontas aparecem
+    expect(h).toContain("24/09/2026 e 18/10/2026");
   });
 
   it("várias fontes: resumo numa linha com o domínio atrasado nomeado e a lista por fonte recolhida", () => {

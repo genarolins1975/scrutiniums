@@ -49,6 +49,10 @@
       "referencia": [
         {
           "arquivo": "public/obs/data/gold/meta.json",
+          "campo": "grupos.pulse.vintages.sgs"
+        },
+        {
+          "arquivo": "public/obs/data/gold/meta.json",
           "campo": "vintages.sgs"
         }
       ],

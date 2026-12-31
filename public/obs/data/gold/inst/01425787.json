@@ -9,15 +9,15 @@
   "sede": "São Paulo/SP",
   "segmento": "S1",
   "grupo_pares": "S1 — grandes (≥10% do PIB ou atividade internacional)",
-  "n_pares": 10,
+  "n_pares": 12,
   "conglomerado_prudencial": "C0080099",
   "capital": "não classificado",
   "modelo": null,
   "consolidacao": "Conglomerado prudencial (IF.data tipo 2)",
-  "data_base": "2026-T2",
-  "data_base_universo": "2026-T2",
+  "data_base": "2026-T3",
+  "data_base_universo": "2026-T3",
   "sem_balanco_na_data_base": null,
-  "atualizado_em": "2026-11-26T20:22:02+00:00",
+  "atualizado_em": "2026-12-30T19:52:27+00:00",
   "aviso_pares": null,
   "cnpj": "raiz 01.425.787"
  },
@@ -29,14 +29,14 @@
   "pontos_fortes": [
    {
     "tipo": "ok",
-    "texto": "ROE do período de 3.6%.",
+    "texto": "ROE do período de 1.6%.",
     "base": "calculado sobre IF.data"
    }
   ],
   "pontos_atencao": [],
   "mudancas_recentes": [
    {
-    "texto": "Ativos totais: +6.9% no trimestre.",
+    "texto": "Ativos totais: +4.0% no trimestre.",
     "base": "BCB IF.data (Olinda)"
    }
   ],
@@ -52,7 +52,7 @@
  },
  "grupo_pares_composicao": {
   "criterio": "Segmento prudencial (Res. CMN 4.553) — corte por porte/relevância sistêmica; NÃO diferencia modelo de negócio",
-  "quantidade": 10,
+  "quantidade": 12,
   "maiores_membros": [
    {
     "cod": "C0010069",
@@ -87,12 +87,20 @@
     "nome": "GETNET ADQUIRÊNCIA E SERVIÇOS PARA MEIOS"
    },
    {
+    "cod": "32356381",
+    "nome": "CAIXA CARTÕES INSTITUIÇÃO DE PAGAMENTO S"
+   },
+   {
     "cod": "15011719",
     "nome": "BITZ INSTITUICAO DE PAGAMENTO S.A."
    },
    {
     "cod": "40473435",
     "nome": "REPASSES FINANCEIROS E SOLUCOES TECNOLOG"
+   },
+   {
+    "cod": "31591399",
+    "nome": "BB ADMINISTRADORA DE CARTOES DE CREDITO "
    }
   ],
   "quartis_basileia": null,
@@ -101,33 +109,33 @@
  "kpis": [
   {
    "label": "Ativos totais",
-   "v": 178389094071.71,
+   "v": 185607046613.5,
    "unit": "R$",
-   "d_tri": 6.9,
-   "periodo": "2026-T2",
+   "d_tri": 4.0,
+   "periodo": "2026-T3",
    "d_tri_tipo": "%",
    "hist": [
-    126186818522.7,
     137122969077.08,
     159478485793.27,
     166877544460.02,
-    178389094071.71
+    178389094071.71,
+    185607046613.5
    ],
    "fonte": "BCB IF.data (Olinda)"
   },
   {
    "label": "Patrimônio líquido",
-   "v": 41207873155.25,
+   "v": 41881244945.89,
    "unit": "R$",
    "d_tri": 1.6,
-   "periodo": "2026-T2",
+   "periodo": "2026-T3",
    "d_tri_tipo": "%",
    "hist": [
-    37862003683.46,
     38779890627.98,
     39711196548.37,
     40551511248.73,
-    41207873155.25
+    41207873155.25,
+    41881244945.89
    ],
    "fonte": "BCB IF.data (Olinda)"
   },
@@ -136,7 +144,7 @@
    "v": 0.0,
    "unit": "R$",
    "d_tri": null,
-   "periodo": "2026-T2",
+   "periodo": "2026-T3",
    "d_tri_tipo": "%",
    "hist": [
     0.0,
@@ -149,23 +157,23 @@
   },
   {
    "label": "Lucro líquido (acum. ano IF.data)",
-   "v": 1497264078.11,
+   "v": 673366178.93,
    "unit": "R$",
    "d_tri": null,
-   "periodo": "2026-T2",
+   "periodo": "2026-T3",
    "d_tri_tipo": "%",
    "hist": [
-    1833036912.68,
     917239660.95,
     1888089112.75,
     840834334.32,
-    1497264078.11
+    1497264078.11,
+    673366178.93
    ],
    "fonte": "BCB IF.data (Olinda)"
   },
   {
    "label": "ROE do período (padronizado)",
-   "v": 3.63,
+   "v": 1.61,
    "unit": "%",
    "d_tri": null,
    "d_tri_tipo": "p.p.",
@@ -176,28 +184,28 @@
  "destaques": [
   {
    "tipo": "ok",
-   "texto": "ROE do período de 3.6%.",
+   "texto": "ROE do período de 1.6%.",
    "base": "calculado sobre IF.data"
   }
  ],
  "capital_tabela": [
   {
    "indicador": "Ativo ÷ PL (alavancagem contábil)",
-   "valor": 4.33,
+   "valor": 4.43,
    "unit": "×",
    "d_tri": null,
    "vs_pares": "abaixo",
-   "mediana_grupo": 13.15,
-   "percentil": 11.1
+   "mediana_grupo": 12.94,
+   "percentil": 27.3
   },
   {
    "indicador": "ROE do período",
-   "valor": 3.63,
+   "valor": 1.61,
    "unit": "%",
    "d_tri": null,
    "vs_pares": "abaixo",
-   "mediana_grupo": 6.53,
-   "percentil": 33.3
+   "mediana_grupo": 2.6,
+   "percentil": 18.2
   }
  ],
  "carteira": {
@@ -347,6 +355,10 @@
    {
     "p": "2026-T2",
     "v": 277.5
+   },
+   {
+    "p": "2026-T3",
+    "v": 288.8
    }
   ],
   "PL": [
@@ -489,6 +501,10 @@
    {
     "p": "2026-T2",
     "v": 263.9
+   },
+   {
+    "p": "2026-T3",
+    "v": 268.3
    }
   ]
  },
@@ -496,66 +512,70 @@
  "comparacao_grupo": {
   "roe": {
    "valores": [
-    6.53,
-    11.11,
-    7.52,
-    3.57,
-    11.85,
-    3.63,
-    13.83,
-    5.56,
-    2.09,
-    -81.74
+    3.41,
+    5.37,
+    2.6,
+    0.72,
+    6.21,
+    1.61,
+    2.07,
+    2.57,
+    1.99,
+    -37.45,
+    18.07,
+    12.07
    ],
-   "meu": 3.63,
-   "mediana": 6.53
+   "meu": 1.61,
+   "mediana": 2.6
   },
   "alav": {
    "valores": [
-    11.0,
-    13.15,
-    13.16,
-    14.15,
-    11.1,
-    4.33,
-    19.4,
-    20.01,
-    1.0,
-    4.38
+    10.37,
+    12.94,
+    13.3,
+    13.95,
+    11.28,
+    4.43,
+    19.49,
+    19.88,
+    1.01,
+    3.45,
+    2.13,
+    13.64
    ],
-   "meu": 4.33,
-   "mediana": 13.15
+   "meu": 4.43,
+   "mediana": 12.94
   }
  },
  "comparacao_pares": {
   "dimensoes": {
    "rentabilidade": {
-    "valor": 3.63,
-    "percentil_pares": 14.3,
-    "mediana_pares": 7.02,
-    "q1_pares": 5.08,
-    "q3_pares": 11.29
+    "valor": 1.61,
+    "percentil_pares": 12.5,
+    "mediana_pares": 2.6,
+    "q1_pares": 2.07,
+    "q3_pares": 5.37
    },
    "alavancagem": {
-    "valor": 4.33,
+    "valor": 4.43,
     "percentil_pares": 0.0,
-    "mediana_pares": 13.16,
-    "q1_pares": 11.07,
-    "q3_pares": 15.46
+    "mediana_pares": 13.3,
+    "q1_pares": 11.28,
+    "q3_pares": 13.95
    },
    "concentracao_credito": {
     "valor": 0.0,
     "percentil_pares": 0.0,
-    "mediana_pares": 41.47,
-    "q1_pares": 14.85,
-    "q3_pares": 44.11
+    "mediana_pares": 41.04,
+    "q1_pares": 19.74,
+    "q3_pares": 45.52
    },
    "dependencia_captacoes": {
-    "valor": 9.43,
-    "percentil_pares": 14.3,
-    "mediana_pares": 77.63,
-    "q1_pares": 55.65,
-    "q3_pares": 78.74
+    "valor": 9.49,
+    "percentil_pares": 25.0,
+    "mediana_pares": 77.5,
+    "q1_pares": 9.49,
+    "q3_pares": 78.86
    }
   },
   "dimensoes_disponiveis": "4/6",

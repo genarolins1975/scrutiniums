@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-15T06:57:15+00:00",
+ "gerado_em": "2026-12-30T19:52:49+00:00",
  "fonte": "BCB IF.data — carteiras por modalidade (relatórios 123/128), conglomerados prudenciais e instituições individuais",
  "frequencia": "trimestral",
  "anomes_list": [
@@ -232,7 +232,7 @@
     "d1t_pct": null,
     "pct_carteira_inst": 3.0,
     "npl_inst_pct": 3.97,
-    "basileia_pct": 15.53,
+    "basileia_pct": null,
     "taxas_novas": null,
     "taxa_casamento": null,
     "npl_prod_est": {
@@ -282,7 +282,7 @@
     "d1t_pct": null,
     "pct_carteira_inst": 3.8,
     "npl_inst_pct": 4.26,
-    "basileia_pct": 15.97,
+    "basileia_pct": null,
     "taxas_novas": null,
     "taxa_casamento": null,
     "npl_prod_est": {
@@ -332,7 +332,7 @@
     "d1t_pct": null,
     "pct_carteira_inst": 64.4,
     "npl_inst_pct": 0.01,
-    "basileia_pct": 20.31,
+    "basileia_pct": null,
     "taxas_novas": null,
     "taxa_casamento": null,
     "npl_prod_est": {
@@ -382,7 +382,7 @@
     "d1t_pct": null,
     "pct_carteira_inst": 49.0,
     "npl_inst_pct": 7.78,
-    "basileia_pct": 12.88,
+    "basileia_pct": null,
     "taxas_novas": null,
     "taxa_casamento": null,
     "npl_prod_est": {
@@ -482,7 +482,7 @@
     "d1t_pct": null,
     "pct_carteira_inst": 49.4,
     "npl_inst_pct": 12.61,
-    "basileia_pct": 15.25,
+    "basileia_pct": null,
     "taxas_novas": null,
     "taxa_casamento": null,
     "npl_prod_est": {
@@ -532,7 +532,7 @@
     "d1t_pct": null,
     "pct_carteira_inst": 70.4,
     "npl_inst_pct": 12.33,
-    "basileia_pct": 13.12,
+    "basileia_pct": null,
     "taxas_novas": null,
     "taxa_casamento": null,
     "npl_prod_est": {
@@ -582,7 +582,7 @@
     "d1t_pct": null,
     "pct_carteira_inst": 1.4,
     "npl_inst_pct": 4.11,
-    "basileia_pct": 15.09,
+    "basileia_pct": null,
     "taxas_novas": null,
     "taxa_casamento": null,
     "npl_prod_est": {
@@ -657,7 +657,7 @@
     "d1t_pct": null,
     "pct_carteira_inst": 21.2,
     "npl_inst_pct": 1.8,
-    "basileia_pct": 20.6,
+    "basileia_pct": null,
     "taxas_novas": null,
     "taxa_casamento": null,
     "npl_prod_est": {
@@ -807,7 +807,7 @@
     "d1t_pct": null,
     "pct_carteira_inst": 6.8,
     "npl_inst_pct": 4.17,
-    "basileia_pct": 13.04,
+    "basileia_pct": null,
     "taxas_novas": null,
     "taxa_casamento": null,
     "npl_prod_est": {
@@ -982,7 +982,7 @@
     "d1t_pct": null,
     "pct_carteira_inst": 9.9,
     "npl_inst_pct": 1.86,
-    "basileia_pct": 15.82,
+    "basileia_pct": null,
     "taxas_novas": null,
     "taxa_casamento": null,
     "npl_prod_est": {
@@ -1357,7 +1357,7 @@
     "d1t_pct": null,
     "pct_carteira_inst": 73.4,
     "npl_inst_pct": 6.4,
-    "basileia_pct": 14.01,
+    "basileia_pct": null,
     "taxas_novas": null,
     "taxa_casamento": null,
     "npl_prod_est": {
@@ -1407,7 +1407,7 @@
     "d1t_pct": null,
     "pct_carteira_inst": 31.0,
     "npl_inst_pct": 7.53,
-    "basileia_pct": 28.06,
+    "basileia_pct": null,
     "taxas_novas": null,
     "taxa_casamento": null,
     "npl_prod_est": {
@@ -2057,7 +2057,7 @@
     "d1t_pct": null,
     "pct_carteira_inst": 3.7,
     "npl_inst_pct": 7.53,
-    "basileia_pct": 15.73,
+    "basileia_pct": null,
     "taxas_novas": null,
     "taxa_casamento": null,
     "npl_prod_est": {
@@ -3532,7 +3532,7 @@
     "d1t_pct": null,
     "pct_carteira_inst": 6.5,
     "npl_inst_pct": 6.78,
-    "basileia_pct": 14.16,
+    "basileia_pct": null,
     "taxas_novas": null,
     "taxa_casamento": null,
     "npl_prod_est": {
@@ -3632,7 +3632,7 @@
     "d1t_pct": null,
     "pct_carteira_inst": 4.9,
     "npl_inst_pct": 2.62,
-    "basileia_pct": 20.96,
+    "basileia_pct": null,
     "taxas_novas": null,
     "taxa_casamento": null,
     "npl_prod_est": {
@@ -4082,7 +4082,7 @@
     "d1t_pct": null,
     "pct_carteira_inst": 0.2,
     "npl_inst_pct": 6.75,
-    "basileia_pct": 16.35,
+    "basileia_pct": null,
     "taxas_novas": null,
     "taxa_casamento": null,
     "npl_prod_est": {
@@ -5532,7 +5532,7 @@
     "d1t_pct": null,
     "pct_carteira_inst": 24.5,
     "npl_inst_pct": 9.5,
-    "basileia_pct": 82.78,
+    "basileia_pct": null,
     "taxas_novas": null,
     "taxa_casamento": null,
     "npl_prod_est": {
@@ -7357,7 +7357,7 @@
     "d1t_pct": null,
     "pct_carteira_inst": 0.5,
     "npl_inst_pct": 3.67,
-    "basileia_pct": 16.72,
+    "basileia_pct": null,
     "taxas_novas": null,
     "taxa_casamento": null,
     "npl_prod_est": {
@@ -8257,7 +8257,7 @@
     "d1t_pct": null,
     "pct_carteira_inst": 0.1,
     "npl_inst_pct": 5.35,
-    "basileia_pct": 15.64,
+    "basileia_pct": null,
     "taxas_novas": null,
     "taxa_casamento": null,
     "npl_prod_est": {
@@ -8457,7 +8457,7 @@
     "d1t_pct": null,
     "pct_carteira_inst": 58.3,
     "npl_inst_pct": 0.28,
-    "basileia_pct": 15.78,
+    "basileia_pct": null,
     "taxas_novas": null,
     "taxa_casamento": null,
     "npl_prod_est": {
@@ -8507,7 +8507,7 @@
     "d1t_pct": null,
     "pct_carteira_inst": 6.5,
     "npl_inst_pct": 1.47,
-    "basileia_pct": 17.99,
+    "basileia_pct": null,
     "taxas_novas": null,
     "taxa_casamento": null,
     "npl_prod_est": {
@@ -8582,7 +8582,7 @@
     "d1t_pct": null,
     "pct_carteira_inst": 5.8,
     "npl_inst_pct": 6.83,
-    "basileia_pct": 49.48,
+    "basileia_pct": null,
     "taxas_novas": null,
     "taxa_casamento": null,
     "npl_prod_est": {
@@ -8682,7 +8682,7 @@
     "d1t_pct": null,
     "pct_carteira_inst": 6.5,
     "npl_inst_pct": 6.42,
-    "basileia_pct": 14.56,
+    "basileia_pct": null,
     "taxas_novas": null,
     "taxa_casamento": null,
     "npl_prod_est": {
@@ -9698,7 +9698,7 @@
     "d1t_pct": null,
     "pct_carteira_inst": 13.3,
     "npl_inst_pct": 8.67,
-    "basileia_pct": 53.59,
+    "basileia_pct": null,
     "taxas_novas": null,
     "taxa_casamento": null,
     "npl_prod_est": {
@@ -10523,7 +10523,7 @@
     "d1t_pct": null,
     "pct_carteira_inst": 5.6,
     "npl_inst_pct": 6.25,
-    "basileia_pct": 14.99,
+    "basileia_pct": null,
     "taxas_novas": null,
     "taxa_casamento": null,
     "npl_prod_est": {
@@ -10639,7 +10639,7 @@
     "d1t_pct": null,
     "pct_carteira_inst": 0.0,
     "npl_inst_pct": 2.55,
-    "basileia_pct": 14.33,
+    "basileia_pct": null,
     "taxas_novas": null,
     "taxa_casamento": null,
     "npl_prod_est": {
@@ -10689,7 +10689,7 @@
     "d1t_pct": null,
     "pct_carteira_inst": 0.3,
     "npl_inst_pct": 7.6,
-    "basileia_pct": 14.17,
+    "basileia_pct": null,
     "taxas_novas": null,
     "taxa_casamento": null,
     "npl_prod_est": {
@@ -10914,7 +10914,7 @@
     "d1t_pct": null,
     "pct_carteira_inst": 1.8,
     "npl_inst_pct": 12.17,
-    "basileia_pct": 64.91,
+    "basileia_pct": null,
     "taxas_novas": null,
     "taxa_casamento": null,
     "npl_prod_est": {
@@ -10964,7 +10964,7 @@
     "d1t_pct": null,
     "pct_carteira_inst": 3.0,
     "npl_inst_pct": 7.04,
-    "basileia_pct": 28.53,
+    "basileia_pct": null,
     "taxas_novas": null,
     "taxa_casamento": null,
     "npl_prod_est": {
@@ -11339,7 +11339,7 @@
     "d1t_pct": null,
     "pct_carteira_inst": 0.0,
     "npl_inst_pct": 3.96,
-    "basileia_pct": 70.06,
+    "basileia_pct": null,
     "taxas_novas": null,
     "taxa_casamento": null,
     "npl_prod_est": {

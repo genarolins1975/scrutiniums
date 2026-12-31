@@ -8,15 +8,15 @@
   "licenca": "dados abertos do CNJ (chave pública)",
   "nivel": "B — metadados processuais com cobertura desigual entre tribunais e atraso de remessa"
  },
- "mes": "2026-08",
+ "mes": "2026-09",
  "meses_parciais": [
-  "2026-09",
   "2026-10",
-  "2026-11"
+  "2026-11",
+  "2026-12"
  ],
  "janela_12m": {
-  "inicio": "2025-09",
-  "fim": "2026-08"
+  "inicio": "2025-10",
+  "fim": "2026-09"
  },
  "cobertura_n": 27,
  "cobertura": {
@@ -51,18 +51,18 @@
    "TO"
   ],
   "faltam": [],
-  "coletado_em": "2026-11-23T22:22:49+00:00",
+  "coletado_em": "2026-12-08T22:04:25+00:00",
   "populacao_coberta_pct": 100.0
  },
  "brasil": {
-  "casos_12m": 820943,
-  "casos_12m_anterior": 714127,
-  "var_12m_pct": 14.96,
-  "casos_12m_todos": 1780124,
-  "var_12m_todos_pct": 9.36,
-  "bancario_share": 46.12,
-  "por_mil_hab": 3.85,
-  "por_bi_carteira": 105.8
+  "casos_12m": 812814,
+  "casos_12m_anterior": 720886,
+  "var_12m_pct": 12.75,
+  "casos_12m_todos": 1742998,
+  "var_12m_todos_pct": 6.14,
+  "bancario_share": 46.63,
+  "por_mil_hab": 3.81,
+  "por_bi_carteira": 104.2
  },
  "grupos": [
   {
@@ -73,18 +73,18 @@
     159
    ],
    "todos": {
-    "casos_12m": 1068607,
-    "casos_12m_anterior": 1021931,
-    "var_12m_pct": 4.57,
-    "registros_12m": 1072246
+    "casos_12m": 1038926,
+    "casos_12m_anterior": 1029691,
+    "var_12m_pct": 0.9,
+    "registros_12m": 1042372
    },
    "bancario": {
-    "casos_12m": 231973,
-    "casos_12m_anterior": 213745,
-    "var_12m_pct": 8.53,
-    "registros_12m": 232093
+    "casos_12m": 227259,
+    "casos_12m_anterior": 215269,
+    "var_12m_pct": 5.57,
+    "registros_12m": 227375
    },
-   "bancario_share": 21.71,
+   "bancario_share": 21.87,
    "serie": [
     {
      "mes": "2019-01",
@@ -642,7 +642,7 @@
      "mes": "2026-09",
      "todos": 63783,
      "bancario": 15120,
-     "parcial": true
+     "parcial": false
     },
     {
      "mes": "2026-10",
@@ -655,6 +655,12 @@
      "todos": 2301,
      "bancario": 471,
      "parcial": true
+    },
+    {
+     "mes": "2026-12",
+     "todos": 0,
+     "bancario": 0,
+     "parcial": true
     }
    ]
   },
@@ -665,18 +671,18 @@
     81
    ],
    "todos": {
-    "casos_12m": 527631,
-    "casos_12m_anterior": 461833,
-    "var_12m_pct": 14.25,
-    "registros_12m": 527651
+    "casos_12m": 523161,
+    "casos_12m_anterior": 466119,
+    "var_12m_pct": 12.24,
+    "registros_12m": 523184
    },
    "bancario": {
-    "casos_12m": 518061,
-    "casos_12m_anterior": 452593,
-    "var_12m_pct": 14.47,
-    "registros_12m": 518079
+    "casos_12m": 513615,
+    "casos_12m_anterior": 457016,
+    "var_12m_pct": 12.38,
+    "registros_12m": 513636
    },
-   "bancario_share": 98.19,
+   "bancario_share": 98.18,
    "serie": [
     {
      "mes": "2019-01",
@@ -1234,7 +1240,7 @@
      "mes": "2026-09",
      "todos": 37439,
      "bancario": 36770,
-     "parcial": true
+     "parcial": false
     },
     {
      "mes": "2026-10",
@@ -1247,6 +1253,12 @@
      "todos": 483,
      "bancario": 469,
      "parcial": true
+    },
+    {
+     "mes": "2026-12",
+     "todos": 0,
+     "bancario": 0,
+     "parcial": true
     }
    ]
   },
@@ -1257,18 +1269,18 @@
     40
    ],
    "todos": {
-    "casos_12m": 183783,
-    "casos_12m_anterior": 143863,
-    "var_12m_pct": 27.75,
-    "registros_12m": 183808
+    "casos_12m": 180808,
+    "casos_12m_anterior": 146298,
+    "var_12m_pct": 23.59,
+    "registros_12m": 180831
    },
    "bancario": {
-    "casos_12m": 70861,
-    "casos_12m_anterior": 47749,
-    "var_12m_pct": 48.4,
-    "registros_12m": 70864
+    "casos_12m": 71890,
+    "casos_12m_anterior": 48559,
+    "var_12m_pct": 48.05,
+    "registros_12m": 71892
    },
-   "bancario_share": 38.56,
+   "bancario_share": 39.76,
    "serie": [
     {
      "mes": "2019-01",
@@ -1826,7 +1838,7 @@
      "mes": "2026-09",
      "todos": 11866,
      "bancario": 5993,
-     "parcial": true
+     "parcial": false
     },
     {
      "mes": "2026-10",
@@ -1839,6 +1851,12 @@
      "todos": 341,
      "bancario": 150,
      "parcial": true
+    },
+    {
+     "mes": "2026-12",
+     "todos": 0,
+     "bancario": 0,
+     "parcial": true
     }
    ]
   },
@@ -1850,17 +1868,17 @@
    ],
    "todos": {
     "casos_12m": 103,
-    "casos_12m_anterior": 100,
-    "var_12m_pct": 3.0,
+    "casos_12m_anterior": 99,
+    "var_12m_pct": 4.04,
     "registros_12m": 103
    },
    "bancario": {
-    "casos_12m": 48,
-    "casos_12m_anterior": 40,
-    "var_12m_pct": 20.0,
-    "registros_12m": 48
+    "casos_12m": 50,
+    "casos_12m_anterior": 42,
+    "var_12m_pct": 19.05,
+    "registros_12m": 50
    },
-   "bancario_share": 46.6,
+   "bancario_share": 48.54,
    "serie": [
     {
      "mes": "2019-01",
@@ -2418,7 +2436,7 @@
      "mes": "2026-09",
      "todos": 11,
      "bancario": 8,
-     "parcial": true
+     "parcial": false
     },
     {
      "mes": "2026-10",
@@ -2428,6 +2446,12 @@
     },
     {
      "mes": "2026-11",
+     "todos": 0,
+     "bancario": 0,
+     "parcial": true
+    },
+    {
+     "mes": "2026-12",
      "todos": 0,
      "bancario": 0,
      "parcial": true
@@ -3358,7 +3382,7 @@
   },
   {
    "mes": "2026-09",
-   "parcial": true,
+   "parcial": false,
    "todos": 113099,
    "bancario": 57891,
    "execucao": 15120,
@@ -3385,6 +3409,16 @@
    "busca_apreensao": 469,
    "monitoria": 150,
    "exec_hipotecaria": 0
+  },
+  {
+   "mes": "2026-12",
+   "parcial": true,
+   "todos": 0,
+   "bancario": 0,
+   "execucao": 0,
+   "busca_apreensao": 0,
+   "monitoria": 0,
+   "exec_hipotecaria": 0
   }
  ],
  "ufs": [
@@ -3393,26 +3427,26 @@
    "nome": "São Paulo",
    "regiao": "Sudeste",
    "tribunal": "TJSP",
-   "casos_12m": 186264,
-   "casos_12m_anterior": 152213,
-   "var_12m_pct": 22.37,
-   "casos_12m_todos": 426186,
-   "bancario_share": 43.7,
-   "por_mil_hab": 4.04,
-   "por_bi_carteira": 80.1,
-   "inad_scr": 3.99,
-   "carteira_scr": 2325888648906,
-   "data_scr": "2026-09",
+   "casos_12m": 170448,
+   "casos_12m_anterior": 154329,
+   "var_12m_pct": 10.44,
+   "casos_12m_todos": 387987,
+   "bancario_share": 43.93,
+   "por_mil_hab": 3.7,
+   "por_bi_carteira": 72.7,
+   "inad_scr": 4.02,
+   "carteira_scr": 2343319057009,
+   "data_scr": "2026-10",
    "grupos": {
-    "execucao": 43850,
-    "busca_apreensao": 129914,
-    "monitoria": 12499,
-    "exec_hipotecaria": 1
+    "execucao": 39781,
+    "busca_apreensao": 119226,
+    "monitoria": 11441,
+    "exec_hipotecaria": 0
    },
    "posicoes": {
     "casos_12m": 1,
-    "por_mil_hab": 10,
-    "por_bi_carteira": 25
+    "por_mil_hab": 11,
+    "por_bi_carteira": 26
    }
   },
   {
@@ -3420,21 +3454,21 @@
    "nome": "Santa Catarina",
    "regiao": "Sul",
    "tribunal": "TJSC",
-   "casos_12m": 81134,
-   "casos_12m_anterior": 65105,
-   "var_12m_pct": 24.62,
-   "casos_12m_todos": 149607,
-   "bancario_share": 54.23,
-   "por_mil_hab": 9.91,
-   "por_bi_carteira": 191.1,
-   "inad_scr": 3.88,
-   "carteira_scr": 424589769844,
-   "data_scr": "2026-09",
+   "casos_12m": 83367,
+   "casos_12m_anterior": 66371,
+   "var_12m_pct": 25.61,
+   "casos_12m_todos": 151994,
+   "bancario_share": 54.85,
+   "por_mil_hab": 10.18,
+   "por_bi_carteira": 194.2,
+   "inad_scr": 3.96,
+   "carteira_scr": 429268790597,
+   "data_scr": "2026-10",
    "grupos": {
-    "execucao": 27921,
-    "busca_apreensao": 45782,
-    "monitoria": 7424,
-    "exec_hipotecaria": 7
+    "execucao": 28076,
+    "busca_apreensao": 47735,
+    "monitoria": 7550,
+    "exec_hipotecaria": 6
    },
    "posicoes": {
     "casos_12m": 2,
@@ -3447,26 +3481,26 @@
    "nome": "Paraná",
    "regiao": "Sul",
    "tribunal": "TJPR",
-   "casos_12m": 79799,
-   "casos_12m_anterior": 61851,
-   "var_12m_pct": 29.02,
-   "casos_12m_todos": 169443,
-   "bancario_share": 47.09,
-   "por_mil_hab": 6.71,
-   "por_bi_carteira": 138.4,
-   "inad_scr": 4.67,
-   "carteira_scr": 576671234618,
-   "data_scr": "2026-09",
+   "casos_12m": 82896,
+   "casos_12m_anterior": 63110,
+   "var_12m_pct": 31.35,
+   "casos_12m_todos": 173033,
+   "bancario_share": 47.91,
+   "por_mil_hab": 6.97,
+   "por_bi_carteira": 142.6,
+   "inad_scr": 4.74,
+   "carteira_scr": 581273638685,
+   "data_scr": "2026-10",
    "grupos": {
-    "execucao": 23336,
-    "busca_apreensao": 48455,
-    "monitoria": 7988,
-    "exec_hipotecaria": 20
+    "execucao": 23592,
+    "busca_apreensao": 50267,
+    "monitoria": 9015,
+    "exec_hipotecaria": 22
    },
    "posicoes": {
     "casos_12m": 3,
     "por_mil_hab": 4,
-    "por_bi_carteira": 5
+    "por_bi_carteira": 6
    }
   },
   {
@@ -3474,26 +3508,26 @@
    "nome": "Rio Grande do Sul",
    "regiao": "Sul",
    "tribunal": "TJRS",
-   "casos_12m": 69644,
-   "casos_12m_anterior": 57176,
-   "var_12m_pct": 21.81,
-   "casos_12m_todos": 145160,
-   "bancario_share": 47.98,
-   "por_mil_hab": 6.2,
-   "por_bi_carteira": 128.5,
-   "inad_scr": 5.12,
-   "carteira_scr": 542053507397,
-   "data_scr": "2026-09",
+   "casos_12m": 68600,
+   "casos_12m_anterior": 58664,
+   "var_12m_pct": 16.94,
+   "casos_12m_todos": 143083,
+   "bancario_share": 47.94,
+   "por_mil_hab": 6.11,
+   "por_bi_carteira": 125.7,
+   "inad_scr": 5.41,
+   "carteira_scr": 545641440102,
+   "data_scr": "2026-10",
    "grupos": {
-    "execucao": 25056,
-    "busca_apreensao": 38466,
-    "monitoria": 6110,
+    "execucao": 24882,
+    "busca_apreensao": 37556,
+    "monitoria": 6150,
     "exec_hipotecaria": 12
    },
    "posicoes": {
     "casos_12m": 4,
     "por_mil_hab": 5,
-    "por_bi_carteira": 9
+    "por_bi_carteira": 12
    }
   },
   {
@@ -3501,26 +3535,26 @@
    "nome": "Minas Gerais",
    "regiao": "Sudeste",
    "tribunal": "TJMG",
-   "casos_12m": 63270,
-   "casos_12m_anterior": 79732,
-   "var_12m_pct": -20.65,
-   "casos_12m_todos": 146895,
-   "bancario_share": 43.07,
-   "por_mil_hab": 2.96,
-   "por_bi_carteira": 92.6,
-   "inad_scr": 4.93,
-   "carteira_scr": 683286991193,
-   "data_scr": "2026-09",
+   "casos_12m": 58007,
+   "casos_12m_anterior": 79990,
+   "var_12m_pct": -27.48,
+   "casos_12m_todos": 138494,
+   "bancario_share": 41.88,
+   "por_mil_hab": 2.71,
+   "por_bi_carteira": 84.8,
+   "inad_scr": 5.08,
+   "carteira_scr": 683687587109,
+   "data_scr": "2026-10",
    "grupos": {
-    "execucao": 23643,
-    "busca_apreensao": 33771,
-    "monitoria": 5853,
+    "execucao": 21971,
+    "busca_apreensao": 30479,
+    "monitoria": 5554,
     "exec_hipotecaria": 3
    },
    "posicoes": {
     "casos_12m": 5,
-    "por_mil_hab": 14,
-    "por_bi_carteira": 22
+    "por_mil_hab": 19,
+    "por_bi_carteira": 24
    }
   },
   {
@@ -3528,25 +3562,25 @@
    "nome": "Bahia",
    "regiao": "Nordeste",
    "tribunal": "TJBA",
-   "casos_12m": 39950,
-   "casos_12m_anterior": 37285,
-   "var_12m_pct": 7.15,
-   "casos_12m_todos": 71133,
-   "bancario_share": 56.16,
-   "por_mil_hab": 2.69,
-   "por_bi_carteira": 131.3,
-   "inad_scr": 6.13,
-   "carteira_scr": 304163073546,
-   "data_scr": "2026-09",
+   "casos_12m": 41891,
+   "casos_12m_anterior": 37184,
+   "var_12m_pct": 12.66,
+   "casos_12m_todos": 73368,
+   "bancario_share": 57.1,
+   "por_mil_hab": 2.82,
+   "por_bi_carteira": 137.2,
+   "inad_scr": 6.29,
+   "carteira_scr": 305323250366,
+   "data_scr": "2026-10",
    "grupos": {
-    "execucao": 8469,
-    "busca_apreensao": 27946,
-    "monitoria": 3533,
-    "exec_hipotecaria": 2
+    "execucao": 8679,
+    "busca_apreensao": 29537,
+    "monitoria": 3672,
+    "exec_hipotecaria": 3
    },
    "posicoes": {
     "casos_12m": 6,
-    "por_mil_hab": 18,
+    "por_mil_hab": 17,
     "por_bi_carteira": 8
    }
   },
@@ -3555,25 +3589,52 @@
    "nome": "Goiás",
    "regiao": "Centro-Oeste",
    "tribunal": "TJGO",
-   "casos_12m": 37819,
-   "casos_12m_anterior": 28699,
-   "var_12m_pct": 31.78,
-   "casos_12m_todos": 112353,
-   "bancario_share": 33.66,
-   "por_mil_hab": 5.09,
-   "por_bi_carteira": 108.1,
-   "inad_scr": 7.29,
-   "carteira_scr": 349851865867,
-   "data_scr": "2026-09",
+   "casos_12m": 39173,
+   "casos_12m_anterior": 28976,
+   "var_12m_pct": 35.19,
+   "casos_12m_todos": 114665,
+   "bancario_share": 34.16,
+   "por_mil_hab": 5.28,
+   "por_bi_carteira": 111.2,
+   "inad_scr": 7.54,
+   "carteira_scr": 352361526655,
+   "data_scr": "2026-10",
    "grupos": {
-    "execucao": 10334,
-    "busca_apreensao": 24189,
-    "monitoria": 3296,
-    "exec_hipotecaria": 0
+    "execucao": 10664,
+    "busca_apreensao": 25061,
+    "monitoria": 3447,
+    "exec_hipotecaria": 1
    },
    "posicoes": {
     "casos_12m": 7,
     "por_mil_hab": 7,
+    "por_bi_carteira": 20
+   }
+  },
+  {
+   "uf": "MT",
+   "nome": "Mato Grosso",
+   "regiao": "Centro-Oeste",
+   "tribunal": "TJMT",
+   "casos_12m": 29136,
+   "casos_12m_anterior": 25214,
+   "var_12m_pct": 15.55,
+   "casos_12m_todos": 57415,
+   "bancario_share": 50.75,
+   "por_mil_hab": 7.48,
+   "por_bi_carteira": 108.6,
+   "inad_scr": 6.32,
+   "carteira_scr": 268359788249,
+   "data_scr": "2026-10",
+   "grupos": {
+    "execucao": 10503,
+    "busca_apreensao": 14981,
+    "monitoria": 3652,
+    "exec_hipotecaria": 0
+   },
+   "posicoes": {
+    "casos_12m": 8,
+    "por_mil_hab": 2,
     "por_bi_carteira": 21
    }
   },
@@ -3582,80 +3643,26 @@
    "nome": "Rio de Janeiro",
    "regiao": "Sudeste",
    "tribunal": "TJRJ",
-   "casos_12m": 29554,
-   "casos_12m_anterior": 38645,
-   "var_12m_pct": -23.52,
-   "casos_12m_todos": 67461,
-   "bancario_share": 43.81,
-   "por_mil_hab": 1.72,
-   "por_bi_carteira": 50.8,
-   "inad_scr": 4.58,
-   "carteira_scr": 581441023434,
-   "data_scr": "2026-09",
+   "casos_12m": 27581,
+   "casos_12m_anterior": 37603,
+   "var_12m_pct": -26.65,
+   "casos_12m_todos": 62447,
+   "bancario_share": 44.17,
+   "por_mil_hab": 1.6,
+   "por_bi_carteira": 47.2,
+   "inad_scr": 4.61,
+   "carteira_scr": 584851748352,
+   "data_scr": "2026-10",
    "grupos": {
-    "execucao": 6393,
-    "busca_apreensao": 21072,
-    "monitoria": 2089,
-    "exec_hipotecaria": 0
-   },
-   "posicoes": {
-    "casos_12m": 8,
-    "por_mil_hab": 26,
-    "por_bi_carteira": 27
-   }
-  },
-  {
-   "uf": "MT",
-   "nome": "Mato Grosso",
-   "regiao": "Centro-Oeste",
-   "tribunal": "TJMT",
-   "casos_12m": 28996,
-   "casos_12m_anterior": 25012,
-   "var_12m_pct": 15.93,
-   "casos_12m_todos": 57562,
-   "bancario_share": 50.37,
-   "por_mil_hab": 7.45,
-   "por_bi_carteira": 109.0,
-   "inad_scr": 6.23,
-   "carteira_scr": 266046870582,
-   "data_scr": "2026-09",
-   "grupos": {
-    "execucao": 10817,
-    "busca_apreensao": 14529,
-    "monitoria": 3650,
+    "execucao": 5961,
+    "busca_apreensao": 19643,
+    "monitoria": 1977,
     "exec_hipotecaria": 0
    },
    "posicoes": {
     "casos_12m": 9,
-    "por_mil_hab": 2,
-    "por_bi_carteira": 20
-   }
-  },
-  {
-   "uf": "CE",
-   "nome": "Ceará",
-   "regiao": "Nordeste",
-   "tribunal": "TJCE",
-   "casos_12m": 22360,
-   "casos_12m_anterior": 16736,
-   "var_12m_pct": 33.6,
-   "casos_12m_todos": 38029,
-   "bancario_share": 58.8,
-   "por_mil_hab": 2.41,
-   "por_bi_carteira": 124.2,
-   "inad_scr": 5.35,
-   "carteira_scr": 180064523705,
-   "data_scr": "2026-09",
-   "grupos": {
-    "execucao": 3742,
-    "busca_apreensao": 17340,
-    "monitoria": 1278,
-    "exec_hipotecaria": 0
-   },
-   "posicoes": {
-    "casos_12m": 10,
-    "por_mil_hab": 20,
-    "por_bi_carteira": 12
+    "por_mil_hab": 26,
+    "por_bi_carteira": 27
    }
   },
   {
@@ -3663,26 +3670,26 @@
    "nome": "Pernambuco",
    "regiao": "Nordeste",
    "tribunal": "TJPE",
-   "casos_12m": 21188,
-   "casos_12m_anterior": 20425,
-   "var_12m_pct": 3.74,
-   "casos_12m_todos": 45034,
-   "bancario_share": 47.05,
-   "por_mil_hab": 2.22,
-   "por_bi_carteira": 119.0,
-   "inad_scr": 5.68,
-   "carteira_scr": 178008725359,
-   "data_scr": "2026-09",
+   "casos_12m": 22156,
+   "casos_12m_anterior": 20176,
+   "var_12m_pct": 9.81,
+   "casos_12m_todos": 46623,
+   "bancario_share": 47.52,
+   "por_mil_hab": 2.32,
+   "por_bi_carteira": 122.6,
+   "inad_scr": 5.65,
+   "carteira_scr": 180706893501,
+   "data_scr": "2026-10",
    "grupos": {
-    "execucao": 3153,
-    "busca_apreensao": 16549,
-    "monitoria": 1486,
+    "execucao": 3317,
+    "busca_apreensao": 17230,
+    "monitoria": 1609,
     "exec_hipotecaria": 0
    },
    "posicoes": {
-    "casos_12m": 11,
+    "casos_12m": 10,
     "por_mil_hab": 23,
-    "por_bi_carteira": 13
+    "por_bi_carteira": 14
    }
   },
   {
@@ -3690,26 +3697,53 @@
    "nome": "Pará",
    "regiao": "Norte",
    "tribunal": "TJPA",
-   "casos_12m": 20090,
-   "casos_12m_anterior": 17419,
-   "var_12m_pct": 15.33,
-   "casos_12m_todos": 37290,
-   "bancario_share": 53.88,
-   "por_mil_hab": 2.31,
-   "por_bi_carteira": 118.0,
-   "inad_scr": 6.74,
-   "carteira_scr": 170287658558,
-   "data_scr": "2026-09",
+   "casos_12m": 21217,
+   "casos_12m_anterior": 17475,
+   "var_12m_pct": 21.41,
+   "casos_12m_todos": 38606,
+   "bancario_share": 54.96,
+   "por_mil_hab": 2.44,
+   "por_bi_carteira": 123.9,
+   "inad_scr": 7.08,
+   "carteira_scr": 171245448300,
+   "data_scr": "2026-10",
    "grupos": {
-    "execucao": 4921,
-    "busca_apreensao": 13481,
-    "monitoria": 1688,
+    "execucao": 5127,
+    "busca_apreensao": 14292,
+    "monitoria": 1798,
+    "exec_hipotecaria": 0
+   },
+   "posicoes": {
+    "casos_12m": 11,
+    "por_mil_hab": 22,
+    "por_bi_carteira": 13
+   }
+  },
+  {
+   "uf": "CE",
+   "nome": "Ceará",
+   "regiao": "Nordeste",
+   "tribunal": "TJCE",
+   "casos_12m": 21184,
+   "casos_12m_anterior": 16550,
+   "var_12m_pct": 28.0,
+   "casos_12m_todos": 35584,
+   "bancario_share": 59.53,
+   "por_mil_hab": 2.29,
+   "por_bi_carteira": 116.8,
+   "inad_scr": 5.38,
+   "carteira_scr": 181369149213,
+   "data_scr": "2026-10",
+   "grupos": {
+    "execucao": 3513,
+    "busca_apreensao": 16464,
+    "monitoria": 1207,
     "exec_hipotecaria": 0
    },
    "posicoes": {
     "casos_12m": 12,
-    "por_mil_hab": 22,
-    "por_bi_carteira": 14
+    "por_mil_hab": 24,
+    "por_bi_carteira": 18
    }
   },
   {
@@ -3717,26 +3751,26 @@
    "nome": "Mato Grosso do Sul",
    "regiao": "Centro-Oeste",
    "tribunal": "TJMS",
-   "casos_12m": 15967,
-   "casos_12m_anterior": 13678,
-   "var_12m_pct": 16.73,
-   "casos_12m_todos": 37608,
-   "bancario_share": 42.46,
-   "por_mil_hab": 5.46,
-   "por_bi_carteira": 111.1,
-   "inad_scr": 7.53,
-   "carteira_scr": 143754098933,
-   "data_scr": "2026-09",
+   "casos_12m": 16944,
+   "casos_12m_anterior": 13720,
+   "var_12m_pct": 23.5,
+   "casos_12m_todos": 38797,
+   "bancario_share": 43.67,
+   "por_mil_hab": 5.79,
+   "por_bi_carteira": 117.7,
+   "inad_scr": 7.75,
+   "carteira_scr": 143925973238,
+   "data_scr": "2026-10",
    "grupos": {
-    "execucao": 5210,
-    "busca_apreensao": 8497,
-    "monitoria": 2260,
+    "execucao": 5384,
+    "busca_apreensao": 9092,
+    "monitoria": 2468,
     "exec_hipotecaria": 0
    },
    "posicoes": {
     "casos_12m": 13,
     "por_mil_hab": 6,
-    "por_bi_carteira": 18
+    "por_bi_carteira": 16
    }
   },
   {
@@ -3744,53 +3778,26 @@
    "nome": "Espírito Santo",
    "regiao": "Sudeste",
    "tribunal": "TJES",
-   "casos_12m": 15250,
-   "casos_12m_anterior": 12278,
-   "var_12m_pct": 24.21,
-   "casos_12m_todos": 30989,
-   "bancario_share": 49.21,
-   "por_mil_hab": 3.7,
-   "por_bi_carteira": 113.1,
-   "inad_scr": 4.27,
-   "carteira_scr": 134834452621,
-   "data_scr": "2026-09",
+   "casos_12m": 15986,
+   "casos_12m_anterior": 12223,
+   "var_12m_pct": 30.79,
+   "casos_12m_todos": 31728,
+   "bancario_share": 50.38,
+   "por_mil_hab": 3.87,
+   "por_bi_carteira": 117.3,
+   "inad_scr": 4.38,
+   "carteira_scr": 136232295888,
+   "data_scr": "2026-10",
    "grupos": {
-    "execucao": 5097,
-    "busca_apreensao": 8866,
-    "monitoria": 1287,
+    "execucao": 5317,
+    "busca_apreensao": 9362,
+    "monitoria": 1307,
     "exec_hipotecaria": 0
    },
    "posicoes": {
     "casos_12m": 14,
-    "por_mil_hab": 11,
-    "por_bi_carteira": 16
-   }
-  },
-  {
-   "uf": "MA",
-   "nome": "Maranhão",
-   "regiao": "Nordeste",
-   "tribunal": "TJMA",
-   "casos_12m": 14572,
-   "casos_12m_anterior": 11019,
-   "var_12m_pct": 32.24,
-   "casos_12m_todos": 30506,
-   "bancario_share": 47.77,
-   "por_mil_hab": 2.08,
-   "por_bi_carteira": 125.5,
-   "inad_scr": 9.05,
-   "carteira_scr": 116102897503,
-   "data_scr": "2026-09",
-   "grupos": {
-    "execucao": 4828,
-    "busca_apreensao": 8162,
-    "monitoria": 1582,
-    "exec_hipotecaria": 0
-   },
-   "posicoes": {
-    "casos_12m": 15,
-    "por_mil_hab": 25,
-    "por_bi_carteira": 11
+    "por_mil_hab": 10,
+    "por_bi_carteira": 17
    }
   },
   {
@@ -3798,53 +3805,53 @@
    "nome": "Distrito Federal",
    "regiao": "Centro-Oeste",
    "tribunal": "TJDFT",
-   "casos_12m": 14139,
-   "casos_12m_anterior": 6393,
-   "var_12m_pct": 121.16,
-   "casos_12m_todos": 31084,
-   "bancario_share": 45.49,
-   "por_mil_hab": 4.72,
-   "por_bi_carteira": 77.7,
-   "inad_scr": 3.54,
-   "carteira_scr": 182050050524,
-   "data_scr": "2026-09",
+   "casos_12m": 15545,
+   "casos_12m_anterior": 6655,
+   "var_12m_pct": 133.58,
+   "casos_12m_todos": 33441,
+   "bancario_share": 46.48,
+   "por_mil_hab": 5.19,
+   "por_bi_carteira": 85.0,
+   "inad_scr": 3.57,
+   "carteira_scr": 182845549461,
+   "data_scr": "2026-10",
    "grupos": {
-    "execucao": 3524,
-    "busca_apreensao": 8985,
-    "monitoria": 1630,
+    "execucao": 3753,
+    "busca_apreensao": 9984,
+    "monitoria": 1808,
     "exec_hipotecaria": 0
    },
    "posicoes": {
-    "casos_12m": 16,
+    "casos_12m": 15,
     "por_mil_hab": 8,
-    "por_bi_carteira": 26
+    "por_bi_carteira": 23
    }
   },
   {
-   "uf": "RO",
-   "nome": "Rondônia",
-   "regiao": "Norte",
-   "tribunal": "TJRO",
-   "casos_12m": 12832,
-   "casos_12m_anterior": 12175,
-   "var_12m_pct": 5.4,
-   "casos_12m_todos": 35880,
-   "bancario_share": 35.76,
-   "por_mil_hab": 7.32,
-   "por_bi_carteira": 196.8,
-   "inad_scr": 6.94,
-   "carteira_scr": 65197963582,
-   "data_scr": "2026-09",
+   "uf": "MA",
+   "nome": "Maranhão",
+   "regiao": "Nordeste",
+   "tribunal": "TJMA",
+   "casos_12m": 14960,
+   "casos_12m_anterior": 11188,
+   "var_12m_pct": 33.71,
+   "casos_12m_todos": 31117,
+   "bancario_share": 48.08,
+   "por_mil_hab": 2.13,
+   "por_bi_carteira": 128.3,
+   "inad_scr": 9.55,
+   "carteira_scr": 116581029125,
+   "data_scr": "2026-10",
    "grupos": {
-    "execucao": 7021,
-    "busca_apreensao": 4232,
-    "monitoria": 1577,
-    "exec_hipotecaria": 2
+    "execucao": 4986,
+    "busca_apreensao": 8266,
+    "monitoria": 1707,
+    "exec_hipotecaria": 1
    },
    "posicoes": {
-    "casos_12m": 17,
-    "por_mil_hab": 3,
-    "por_bi_carteira": 1
+    "casos_12m": 16,
+    "por_mil_hab": 25,
+    "por_bi_carteira": 11
    }
   },
   {
@@ -3852,26 +3859,53 @@
    "nome": "Amazonas",
    "regiao": "Norte",
    "tribunal": "TJAM",
-   "casos_12m": 12759,
-   "casos_12m_anterior": 10416,
-   "var_12m_pct": 22.49,
-   "casos_12m_todos": 24399,
-   "bancario_share": 52.29,
-   "por_mil_hab": 2.95,
-   "por_bi_carteira": 155.1,
-   "inad_scr": 6.01,
-   "carteira_scr": 82237469132,
-   "data_scr": "2026-09",
+   "casos_12m": 13694,
+   "casos_12m_anterior": 10559,
+   "var_12m_pct": 29.69,
+   "casos_12m_todos": 25651,
+   "bancario_share": 53.39,
+   "por_mil_hab": 3.17,
+   "por_bi_carteira": 161.9,
+   "inad_scr": 5.96,
+   "carteira_scr": 84576510535,
+   "data_scr": "2026-10",
    "grupos": {
-    "execucao": 1805,
-    "busca_apreensao": 10306,
-    "monitoria": 648,
+    "execucao": 1828,
+    "busca_apreensao": 11182,
+    "monitoria": 684,
     "exec_hipotecaria": 0
    },
    "posicoes": {
-    "casos_12m": 18,
-    "por_mil_hab": 15,
+    "casos_12m": 17,
+    "por_mil_hab": 14,
     "por_bi_carteira": 4
+   }
+  },
+  {
+   "uf": "RO",
+   "nome": "Rondônia",
+   "regiao": "Norte",
+   "tribunal": "TJRO",
+   "casos_12m": 12770,
+   "casos_12m_anterior": 12281,
+   "var_12m_pct": 3.98,
+   "casos_12m_todos": 35599,
+   "bancario_share": 35.87,
+   "por_mil_hab": 7.29,
+   "por_bi_carteira": 195.4,
+   "inad_scr": 7.31,
+   "carteira_scr": 65344564616,
+   "data_scr": "2026-10",
+   "grupos": {
+    "execucao": 6824,
+    "busca_apreensao": 4252,
+    "monitoria": 1693,
+    "exec_hipotecaria": 1
+   },
+   "posicoes": {
+    "casos_12m": 18,
+    "por_mil_hab": 3,
+    "por_bi_carteira": 1
    }
   },
   {
@@ -3879,20 +3913,20 @@
    "nome": "Alagoas",
    "regiao": "Nordeste",
    "tribunal": "TJAL",
-   "casos_12m": 11228,
-   "casos_12m_anterior": 9959,
-   "var_12m_pct": 12.74,
-   "casos_12m_todos": 18995,
-   "bancario_share": 59.11,
-   "por_mil_hab": 3.49,
-   "por_bi_carteira": 182.7,
-   "inad_scr": 6.22,
-   "carteira_scr": 61441546550,
-   "data_scr": "2026-09",
+   "casos_12m": 11860,
+   "casos_12m_anterior": 10167,
+   "var_12m_pct": 16.65,
+   "casos_12m_todos": 19512,
+   "bancario_share": 60.78,
+   "por_mil_hab": 3.68,
+   "por_bi_carteira": 193.8,
+   "inad_scr": 6.28,
+   "carteira_scr": 61211226703,
+   "data_scr": "2026-10",
    "grupos": {
-    "execucao": 1109,
-    "busca_apreensao": 9696,
-    "monitoria": 423,
+    "execucao": 1139,
+    "busca_apreensao": 10271,
+    "monitoria": 450,
     "exec_hipotecaria": 0
    },
    "posicoes": {
@@ -3902,84 +3936,57 @@
    }
   },
   {
-   "uf": "PI",
-   "nome": "Piauí",
-   "regiao": "Nordeste",
-   "tribunal": "TJPI",
-   "casos_12m": 9435,
-   "casos_12m_anterior": 8432,
-   "var_12m_pct": 11.9,
-   "casos_12m_todos": 17617,
-   "bancario_share": 53.56,
-   "por_mil_hab": 2.79,
-   "por_bi_carteira": 137.7,
-   "inad_scr": 5.38,
-   "carteira_scr": 68522250671,
-   "data_scr": "2026-09",
-   "grupos": {
-    "execucao": 2058,
-    "busca_apreensao": 6815,
-    "monitoria": 562,
-    "exec_hipotecaria": 0
-   },
-   "posicoes": {
-    "casos_12m": 20,
-    "por_mil_hab": 16,
-    "por_bi_carteira": 6
-   }
-  },
-  {
    "uf": "RN",
    "nome": "Rio Grande do Norte",
    "regiao": "Nordeste",
    "tribunal": "TJRN",
-   "casos_12m": 9342,
-   "casos_12m_anterior": 7702,
-   "var_12m_pct": 21.29,
-   "casos_12m_todos": 21433,
-   "bancario_share": 43.59,
-   "por_mil_hab": 2.7,
-   "por_bi_carteira": 126.6,
-   "inad_scr": 5.67,
-   "carteira_scr": 73799608347,
-   "data_scr": "2026-09",
+   "casos_12m": 9935,
+   "casos_12m_anterior": 7798,
+   "var_12m_pct": 27.4,
+   "casos_12m_todos": 21912,
+   "bancario_share": 45.34,
+   "por_mil_hab": 2.88,
+   "por_bi_carteira": 133.7,
+   "inad_scr": 5.66,
+   "carteira_scr": 74293283657,
+   "data_scr": "2026-10",
    "grupos": {
-    "execucao": 1831,
-    "busca_apreensao": 6757,
-    "monitoria": 754,
+    "execucao": 1918,
+    "busca_apreensao": 7216,
+    "monitoria": 801,
+    "exec_hipotecaria": 0
+   },
+   "posicoes": {
+    "casos_12m": 20,
+    "por_mil_hab": 15,
+    "por_bi_carteira": 9
+   }
+  },
+  {
+   "uf": "PI",
+   "nome": "Piauí",
+   "regiao": "Nordeste",
+   "tribunal": "TJPI",
+   "casos_12m": 9710,
+   "casos_12m_anterior": 8520,
+   "var_12m_pct": 13.97,
+   "casos_12m_todos": 17866,
+   "bancario_share": 54.35,
+   "por_mil_hab": 2.87,
+   "por_bi_carteira": 140.9,
+   "inad_scr": 5.46,
+   "carteira_scr": 68933532773,
+   "data_scr": "2026-10",
+   "grupos": {
+    "execucao": 2128,
+    "busca_apreensao": 6960,
+    "monitoria": 622,
     "exec_hipotecaria": 0
    },
    "posicoes": {
     "casos_12m": 21,
-    "por_mil_hab": 17,
-    "por_bi_carteira": 10
-   }
-  },
-  {
-   "uf": "PB",
-   "nome": "Paraíba",
-   "regiao": "Nordeste",
-   "tribunal": "TJPB",
-   "casos_12m": 6886,
-   "casos_12m_anterior": 6172,
-   "var_12m_pct": 11.57,
-   "casos_12m_todos": 19856,
-   "bancario_share": 34.68,
-   "por_mil_hab": 1.65,
-   "por_bi_carteira": 86.3,
-   "inad_scr": 5.84,
-   "carteira_scr": 79818122295,
-   "data_scr": "2026-09",
-   "grupos": {
-    "execucao": 1697,
-    "busca_apreensao": 4360,
-    "monitoria": 829,
-    "exec_hipotecaria": 0
-   },
-   "posicoes": {
-    "casos_12m": 22,
-    "por_mil_hab": 27,
-    "por_bi_carteira": 24
+    "por_mil_hab": 16,
+    "por_bi_carteira": 7
    }
   },
   {
@@ -3987,26 +3994,53 @@
    "nome": "Tocantins",
    "regiao": "Norte",
    "tribunal": "TJTO",
-   "casos_12m": 6660,
-   "casos_12m_anterior": 5091,
-   "var_12m_pct": 30.82,
-   "casos_12m_todos": 15626,
-   "bancario_share": 42.62,
-   "por_mil_hab": 4.2,
-   "por_bi_carteira": 110.4,
-   "inad_scr": 9.01,
-   "carteira_scr": 60313232873,
-   "data_scr": "2026-09",
+   "casos_12m": 6924,
+   "casos_12m_anterior": 5167,
+   "var_12m_pct": 34.0,
+   "casos_12m_todos": 15806,
+   "bancario_share": 43.81,
+   "por_mil_hab": 4.36,
+   "por_bi_carteira": 114.0,
+   "inad_scr": 9.51,
+   "carteira_scr": 60731064338,
+   "data_scr": "2026-10",
    "grupos": {
-    "execucao": 2625,
-    "busca_apreensao": 2957,
-    "monitoria": 1077,
+    "execucao": 2774,
+    "busca_apreensao": 2999,
+    "monitoria": 1150,
     "exec_hipotecaria": 1
    },
    "posicoes": {
-    "casos_12m": 23,
+    "casos_12m": 22,
     "por_mil_hab": 9,
     "por_bi_carteira": 19
+   }
+  },
+  {
+   "uf": "PB",
+   "nome": "Paraíba",
+   "regiao": "Nordeste",
+   "tribunal": "TJPB",
+   "casos_12m": 6162,
+   "casos_12m_anterior": 6411,
+   "var_12m_pct": -3.88,
+   "casos_12m_todos": 18081,
+   "bancario_share": 34.08,
+   "por_mil_hab": 1.48,
+   "por_bi_carteira": 76.4,
+   "inad_scr": 5.79,
+   "carteira_scr": 80608800696,
+   "data_scr": "2026-10",
+   "grupos": {
+    "execucao": 1493,
+    "busca_apreensao": 3970,
+    "monitoria": 699,
+    "exec_hipotecaria": 0
+   },
+   "posicoes": {
+    "casos_12m": 23,
+    "por_mil_hab": 27,
+    "por_bi_carteira": 25
    }
   },
   {
@@ -4014,53 +4048,26 @@
    "nome": "Sergipe",
    "regiao": "Nordeste",
    "tribunal": "TJSE",
-   "casos_12m": 5456,
-   "casos_12m_anterior": 5496,
-   "var_12m_pct": -0.73,
-   "casos_12m_todos": 12037,
-   "bancario_share": 45.33,
-   "por_mil_hab": 2.37,
-   "por_bi_carteira": 112.7,
-   "inad_scr": 5.86,
-   "carteira_scr": 48399610765,
-   "data_scr": "2026-09",
+   "casos_12m": 5731,
+   "casos_12m_anterior": 5512,
+   "var_12m_pct": 3.97,
+   "casos_12m_todos": 11917,
+   "bancario_share": 48.09,
+   "por_mil_hab": 2.49,
+   "por_bi_carteira": 131.0,
+   "inad_scr": 6.09,
+   "carteira_scr": 43752255614,
+   "data_scr": "2026-10",
    "grupos": {
-    "execucao": 1871,
-    "busca_apreensao": 2910,
-    "monitoria": 675,
+    "execucao": 1855,
+    "busca_apreensao": 3203,
+    "monitoria": 673,
     "exec_hipotecaria": 0
    },
    "posicoes": {
     "casos_12m": 24,
-    "por_mil_hab": 21,
-    "por_bi_carteira": 17
-   }
-  },
-  {
-   "uf": "AC",
-   "nome": "Acre",
-   "regiao": "Norte",
-   "tribunal": "TJAC",
-   "casos_12m": 2295,
-   "casos_12m_anterior": 1822,
-   "var_12m_pct": 25.96,
-   "casos_12m_todos": 4636,
-   "bancario_share": 49.5,
-   "por_mil_hab": 2.6,
-   "por_bi_carteira": 114.1,
-   "inad_scr": 6.85,
-   "carteira_scr": 20106547553,
-   "data_scr": "2026-09",
-   "grupos": {
-    "execucao": 902,
-    "busca_apreensao": 1187,
-    "monitoria": 206,
-    "exec_hipotecaria": 0
-   },
-   "posicoes": {
-    "casos_12m": 25,
-    "por_mil_hab": 19,
-    "por_bi_carteira": 15
+    "por_mil_hab": 20,
+    "por_bi_carteira": 10
    }
   },
   {
@@ -4068,26 +4075,53 @@
    "nome": "Roraima",
    "regiao": "Norte",
    "tribunal": "TJRR",
-   "casos_12m": 2291,
-   "casos_12m_anterior": 1772,
-   "var_12m_pct": 29.29,
-   "casos_12m_todos": 4070,
-   "bancario_share": 56.29,
-   "por_mil_hab": 3.1,
-   "por_bi_carteira": 133.8,
-   "inad_scr": 6.72,
-   "carteira_scr": 17120992545,
-   "data_scr": "2026-09",
+   "casos_12m": 2495,
+   "casos_12m_anterior": 1804,
+   "var_12m_pct": 38.3,
+   "casos_12m_todos": 4275,
+   "bancario_share": 58.36,
+   "por_mil_hab": 3.38,
+   "por_bi_carteira": 144.8,
+   "inad_scr": 6.84,
+   "carteira_scr": 17232499691,
+   "data_scr": "2026-10",
    "grupos": {
-    "execucao": 423,
-    "busca_apreensao": 1607,
-    "monitoria": 261,
+    "execucao": 448,
+    "busca_apreensao": 1758,
+    "monitoria": 289,
+    "exec_hipotecaria": 0
+   },
+   "posicoes": {
+    "casos_12m": 25,
+    "por_mil_hab": 13,
+    "por_bi_carteira": 5
+   }
+  },
+  {
+   "uf": "AC",
+   "nome": "Acre",
+   "regiao": "Norte",
+   "tribunal": "TJAC",
+   "casos_12m": 2461,
+   "casos_12m_anterior": 1847,
+   "var_12m_pct": 33.24,
+   "casos_12m_todos": 4797,
+   "bancario_share": 51.3,
+   "por_mil_hab": 2.78,
+   "por_bi_carteira": 121.8,
+   "inad_scr": 7.3,
+   "carteira_scr": 20204540004,
+   "data_scr": "2026-10",
+   "grupos": {
+    "execucao": 965,
+    "busca_apreensao": 1258,
+    "monitoria": 238,
     "exec_hipotecaria": 0
    },
    "posicoes": {
     "casos_12m": 26,
-    "por_mil_hab": 13,
-    "por_bi_carteira": 7
+    "por_mil_hab": 18,
+    "por_bi_carteira": 15
    }
   },
   {
@@ -4095,26 +4129,26 @@
    "nome": "Amapá",
    "regiao": "Norte",
    "tribunal": "TJAP",
-   "casos_12m": 1763,
-   "casos_12m_anterior": 1424,
-   "var_12m_pct": 23.81,
-   "casos_12m_todos": 9235,
-   "bancario_share": 19.09,
-   "por_mil_hab": 2.19,
-   "por_bi_carteira": 88.0,
-   "inad_scr": 6.4,
-   "carteira_scr": 20026987951,
-   "data_scr": "2026-09",
+   "casos_12m": 1981,
+   "casos_12m_anterior": 1392,
+   "var_12m_pct": 42.31,
+   "casos_12m_todos": 9200,
+   "bancario_share": 21.53,
+   "por_mil_hab": 2.46,
+   "por_bi_carteira": 98.6,
+   "inad_scr": 6.35,
+   "carteira_scr": 20096007788,
+   "data_scr": "2026-10",
    "grupos": {
-    "execucao": 337,
-    "busca_apreensao": 1230,
-    "monitoria": 196,
+    "execucao": 381,
+    "busca_apreensao": 1371,
+    "monitoria": 229,
     "exec_hipotecaria": 0
    },
    "posicoes": {
     "casos_12m": 27,
-    "por_mil_hab": 24,
-    "por_bi_carteira": 23
+    "por_mil_hab": 21,
+    "por_bi_carteira": 22
    }
   }
  ],
@@ -4160,7 +4194,7 @@
    "nome": "Empréstimo consignado"
   }
  ],
- "sintese": "Nos 12 meses até 2026-08, 820.943 ações de cobrança de crédito bancário foram ajuizadas nos 27 tribunais estaduais cobertos (+15,0% contra os 12 meses anteriores), 46% das 1.780.124 ações das mesmas classes com qualquer credor. A via mais usada é busca e apreensão em alienação fiduciária (518.061 casos, 63% do total); a maior intensidade por habitante está em Santa Catarina (9,9 por mil).",
+ "sintese": "Nos 12 meses até 2026-09, 812.814 ações de cobrança de crédito bancário foram ajuizadas nos 27 tribunais estaduais cobertos (+12,8% contra os 12 meses anteriores), 47% das 1.742.998 ações das mesmas classes com qualquer credor. A via mais usada é busca e apreensão em alienação fiduciária (513.615 casos, 63% do total); a maior intensidade por habitante está em Santa Catarina (10,2 por mil).",
  "metodo": "Contagem de casos únicos (cardinalidade do número CNJ) por mês de ajuizamento, por classe TPU e tribunal, via agregação na API pública do DataJud; o mês é lido em dois espaços de data (documentos migrados em 'yyyyMMddHHmmss' e documentos em ISO-8601) e somado. Recorte bancário = assuntos TPU listados; total = qualquer credor. Os três últimos meses são parciais e ficam fora. Janela de 12 meses até o último mês fechado, comparada com os 12 meses anteriores. Por UF: casos bancários ÷ população (Censo 2022) e ÷ carteira de crédito do SCR em R$ bilhões; posições entre as UFs cobertas.",
  "limitacoes": "Cobertura do DataJud varia entre tribunais e ao longo do tempo (remessa atrasada e migrações de sistema); a série é mais fraca antes de 2020. Cardinalidade é estimativa (HyperLogLog++, erro típico abaixo de 1%). Execução e monitória cobram qualquer título: o recorte bancário depende do assunto cadastrado pelo tribunal, que nem sempre existe. Não há valor da causa nem identificação do credor na API pública.",
  "cautelas": [

@@ -830,8 +830,10 @@ describe("o que mudou, notas de universo e referências ao lado do dado", () => 
 
   it("a MMGD em abril de 2023 tem presença parcial dita (2 de 30 dias), e o mês incompleto leva a marca no rótulo do eixo", () => {
     const p = mesesComPresencaParcial(G.matriz.mensal_sin, "solar_mmgd");
-    expect(p).toEqual([{ mes: "2023-04", dias: 2, diasDoMes: 30 }]);
-    expect(mesesComPresencaParcial(G.matriz.mensal_sin, "hidraulica")).toEqual([]);
+    // o último mês da série pode estar em curso, em qualquer categoria; nos meses encerrados, só abril de 2023
+    const ultimo = G.matriz.mensal_sin.meses.at(-1);
+    expect(p.filter((x) => x.mes !== ultimo)).toEqual([{ mes: "2023-04", dias: 2, diasDoMes: 30 }]);
+    expect(mesesComPresencaParcial(G.matriz.mensal_sin, "hidraulica").filter((x) => x.mes !== ultimo)).toEqual([]);
   });
 
   it("capacidade: a potência fiscalizada pela ANEEL e a do ONS divergem em mais de 25% em categorias nomeadas, e o fator que usa parte da potência diz qual parte", () => {

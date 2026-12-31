@@ -434,8 +434,9 @@ function GraficoBarrasLargo({
 
   const cursorEfetivo = Math.min(cursor, n - 1);
   // largura do maior rótulo curto (até 9 caracteres: "set/26", "2026-S1"): o passo é o menor que o mostra inteiro;
+  // o apóstrofo de "Apr ’24" quase não ocupa largura: sem contá-lo, o inglês mostra os mesmos meses do português;
   // rótulos mais longos seguem encurtados com reticências, mas com mais espaço por rótulo
-  const larguraRotulo = vertical ? Math.min(Math.max(0, ...nomes.map((t) => t.length)), 9) * pxc + 4 : 0;
+  const larguraRotulo = vertical ? Math.min(Math.max(0, ...nomes.map((t) => t.replace("\u2019", "").length)), 9) * pxc + 4 : 0;
   const passoRotulo = vertical ? Math.max(1, Math.ceil(Math.max(36, larguraRotulo) / ((plot.x1 - plot.x0) / n))) : 1;
 
   // retângulos dos rótulos de valor: a base e as linhas de referência passam ao largo deles
@@ -563,7 +564,7 @@ function GraficoBarrasLargo({
         {vertical
           ? i % passoRotulo === 0 &&
             (() => {
-              const texto = cabe(nomes[i], b.w * passoRotulo - 4, pxc);
+              const texto = cabe(nomes[i], b.w * passoRotulo - 4 + (nomes[i].includes("\u2019") ? pxc : 0), pxc);
               const centro = b.x + b.w / 2;
               const meia = (texto.length * pxc) / 2;
               // o último rótulo (por exemplo "set/2026") não passa da borda do gráfico: ancora na borda quando o centro não deixa espaço

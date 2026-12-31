@@ -100,9 +100,25 @@ class Decisao(unittest.TestCase):
         # sem gold nova a reter, a rodada seguinte não resolveria: tudo retido
         d = R.expandir(resultado(("energia-carga.test.ts", ["y"])), CODIGOS, MAPA, DEPENDENCIAS, retidas)
         self.assertEqual(d["modo"], "tudo")
-        # a síntese nunca entra; o teste de interface não amplia
+        # teste de interface não amplia nem retém (decisão do dono de 03/11/2026): a publicação recomposta segue com a mesma retenção
         d = R.expandir(resultado(("energia-i18n-html.test.ts", ["z"])), CODIGOS, MAPA, DEPENDENCIAS, retidas)
+        self.assertEqual((d["modo"], d["estavel"], set(d["golds"])), ("parcial", True, set(retidas)))
+        # com um teste de dado sem gold nova junto, continua retendo tudo
+        d = R.expandir(resultado(("energia-i18n-html.test.ts", ["z"]), ("energia-carga.test.ts", ["y"])), CODIGOS, MAPA, DEPENDENCIAS, retidas)
         self.assertEqual(d["modo"], "tudo")
+
+    def test_dicionario_nao_cita_arquivo_ausente_de_gold_retida(self):
+        from types import SimpleNamespace
+        from unittest import mock
+        from pipeline.energia import metadados
+        mod = lambda i, url: SimpleNamespace(REGISTRO={"id": i, "gold": f"{i}.json", "arquivos": {url: "c"}})
+        mods = [mod("agua_detalhe", "/x/ausente.csv"), mod("carga", "/x/outro.csv")]
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(metadados.base, "RAIZ", t):
+            # ausente numa gold retida sai; numa gold publicada fica, para o contrato acusar a falta
+            self.assertEqual(set(metadados.dicionario_dos_modulos(mods, {"agua_detalhe.json"})), {"/x/outro.csv"})
+            os.makedirs(os.path.join(t, "public", "x"))
+            open(os.path.join(t, "public", "x", "ausente.csv"), "w").close()
+            self.assertEqual(set(metadados.dicionario_dos_modulos(mods, {"agua_detalhe.json"})), {"/x/ausente.csv", "/x/outro.csv"})
 
     def test_codigos(self):
         self.assertEqual(R.codigos("vitest=1 pipeline=0 build=0"), {"vitest": 1, "pipeline": 0, "build": 0})

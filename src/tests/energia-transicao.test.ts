@@ -513,8 +513,9 @@ describe("textos derivados dos números (mudar o número muda o texto)", () => {
     const prov = G.mmgd.mensal.filter((x) => x.provisorio);
     expect(t).toContain(`Os ${prov.length} meses depois de`);
     expect(t).toContain(`${num(prov[0].potencia_mw, 1)} MW`);
-    expect(t).toContain("caem");
-    expect(t).toContain(G.mmgd.revisoes.nota!);
+    const [ini, fim] = [prov[0].potencia_mw!, prov.at(-1)!.potencia_mw!];
+    expect(t).toContain(num(fim, 1) === num(ini, 1) ? "ficam iguais" : fim < ini ? "caem" : "sobem");
+    if (G.mmgd.revisoes.capturas_comparadas < 2) expect(t).toContain(G.mmgd.revisoes.nota!);
     const g2 = gold();
     g2.mmgd.revisoes = { capturas_comparadas: 2, primeira_captura: "2026-09-30", ultima_captura: "2026-10-30", meses: [{ m: "2026-08", unidades_primeira: 1, unidades_ultima: 2, potencia_mw_primeira: 1, potencia_mw_ultima: 2 }] };
     expect(mudancaMmgd(g2.mmgd)).toContain("1 meses de conexão mudaram");

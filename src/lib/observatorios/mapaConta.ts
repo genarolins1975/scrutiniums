@@ -134,7 +134,7 @@ export function diretorioDoMapa(agora: Date = new Date()): { secoes: SecaoObserv
           paginas: c.paginas,
           dadosAte: principal ? rotuloReferencia(principal.referencia) : null,
           atraso: sit && (sit.estado === "atrasado" || sit.estado === "retida")
-            ? textoSituacao(sit).replace("Publicação retida em parte", "Parte dos dados está com atualização atrasada")
+            ? textoSituacao(sit).replace("Publicação retida em parte", "Parte dos dados atrasada")
             : null,
           prontidao,
           fontes,

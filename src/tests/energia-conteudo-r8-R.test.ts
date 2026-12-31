@@ -564,7 +564,13 @@ describe("números que parecem divergir: causa, classificação e explicação n
   });
 
   it("Carga, 11,4% e 11,45% (classe 1, mesmas casas para a mesma medida): o cartão, o veredito, a resposta e a tabela mostram 11,45%, como o CSV de comparações", () => {
-    const linha = comparacao.find((r) => r.submercado === "SIN" && r.janela === "7d" && r.tipo === "equivalente")!;
+    const linha = comparacao.find((r) => r.submercado === "SIN" && r.janela === "7d" && r.tipo === "equivalente");
+    if (!linha) {
+      // dia da janela em quarentena: sem linha no CSV, nenhuma taxa de 7 dias na página nem na gold
+      expect(GC.evidencias.p025_7d_equivalente).toBeUndefined();
+      expect(C.respostaNivel(GC.p025, "SIN", "7d", "equivalente")).toContain("falta dia aceito pela validação física");
+      return;
+    }
     const v = Number(linha.variacao_pct);
     expect(Number.isFinite(v) && linha.variacao_pct !== "").toBe(true);
     const variacao = Math.abs(v).toFixed(2).replace(".", ",");
@@ -583,12 +589,14 @@ describe("números que parecem divergir: causa, classificação e explicação n
   });
 
   it("Carga, 'últimos 28 dias' e 'mês corrente' (classe 2, mesma janela): o CSV mostra as duas com os mesmos dias e a mesma média, e a página diz isso", () => {
-    const a = comparacao.find((r) => r.submercado === "SIN" && r.janela === "28d" && r.tipo === "equivalente")!;
-    const b = comparacao.find((r) => r.submercado === "SIN" && r.janela === "mes_corrente" && r.tipo === "equivalente")!;
+    const a = comparacao.find((r) => r.submercado === "SIN" && r.janela === "28d" && r.tipo === "equivalente") ?? null;
+    const b = comparacao.find((r) => r.submercado === "SIN" && r.janela === "mes_corrente" && r.tipo === "equivalente") ?? null;
     const br = (iso: string) => iso.split("-").reverse().join("/");
     const frase = C.textoJanelasIguais(GC.p025.comparacoes.janelas);
     // as duas janelas só coincidem quando o último dia é o 28º do mês; o CSV decide qual ramo a página publica
-    if (a.inicio === b.inicio && a.fim === b.fim) {
+    if (!a || !b) {
+      // sem comparação publicada (dia em quarentena), a coincidência das janelas é conferida só nos clones abaixo
+    } else if (a.inicio === b.inicio && a.fim === b.fim) {
       expect(a.media_mwmed).toBe(b.media_mwmed);
       expect(frase).toContain("são a mesma janela e têm a mesma média");
       expect(frase).toContain(`${br(a.inicio)} a ${br(a.fim)}`);

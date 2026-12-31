@@ -13,6 +13,7 @@ import { metaEducacao } from "@/lib/eficiencia/dados";
 import { carimbo, dataBR, mesAno } from "@/lib/energia/formato";
 import primariosEstaduais from "@/lib/contas-estaduais/primarios.json";
 import custos from "@/lib/contas-publicas/snapshots/custos.json";
+import { vintagesDoCredito } from "@/lib/frescor";
 import { goldGas } from "@/lib/gas/gold";
 import { mesExtenso } from "@/lib/gas/formato";
 
@@ -23,7 +24,7 @@ export function atualizacaoObservatorio(id: OpcaoObservatorioId): { rotulo: stri
       return { rotulo: "Fontes e cobertura", linhas: [
         `Crédito rural: ${s.credito.janela.ini} a ${s.credito.janela.fim}; snapshot original de ${s.credito.capturaOriginal.slice(0, 10)}.`,
         `Emprego formal nacional, seção A: ${s.trabalho.formal.periodo}. Grupo ocupacional por UF: Censo 2022.`,
-        "Cobertura parcial. Produção, comércio e ambiente sem bases validadas; cenários não são medições.",
+        "Produção, comércio exterior e desmatamento têm período próprio em cada painel. Faltam, entre outros, custos de produção e seguro rural.",
       ] };
     } catch { return { rotulo: "Fontes e cobertura", linhas: ["Dados indisponíveis no momento."] }; }
   }
@@ -89,8 +90,9 @@ export function atualizacaoObservatorio(id: OpcaoObservatorioId): { rotulo: stri
     try {
       const meta = JSON.parse(readFileSync(join(process.cwd(), "public", "obs", "data", "gold", "meta.json"), "utf-8"));
       const linhas = [];
-      if (meta?.vintages?.sgs) linhas.push(`Crédito do SFN (BCB/SGS): data-base ${mesAno(meta.vintages.sgs)}`);
-      if (meta?.vintages?.ifdata) linhas.push(`Instituições (IF.data): data-base ${mesAno(meta.vintages.ifdata)}`);
+      const v = vintagesDoCredito(meta);
+      if (v.sgs) linhas.push(`Crédito do SFN (BCB/SGS): data-base ${mesAno(v.sgs)}`);
+      if (v.ifdata) linhas.push(`Instituições (IF.data): data-base ${mesAno(v.ifdata)}`);
       if (meta?.gerado_em) linhas.push(`${meta.grupos ? "Processamento mais antigo entre os grupos" : "Processado em"}: ${carimbo(meta.gerado_em)}`);
       return { rotulo: "Último dado disponível", linhas: linhas.length ? linhas : ["Data-base indisponível no momento."] };
     } catch {

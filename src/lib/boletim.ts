@@ -4,6 +4,7 @@ import { and, eq, gte } from "drizzle-orm";
 import { getDb, schema } from "./db";
 import { assinarToken, verificarToken } from "./tokenAssinado";
 import { ABAS_OBSERVATORIO, enderecoDaAba } from "./data/observatorioAbas";
+import { vintagesDoCredito } from "./frescor";
 
 /**
  * Boletim mensal por e-mail — o mecanismo de retorno do usuário cadastrado.
@@ -104,7 +105,7 @@ export function montarBoletim(agora: Date): Boletim | null {
     return `- [${nivel}] ${a.titulo}${fonte}\n  ${urlDaView(a.link?.view)}`;
   });
 
-  const vintages: Record<string, string> = meta?.vintages ?? {};
+  const vintages = vintagesDoCredito(meta);
   const linhasVintages = [
     ["sgs", "Banco Central (séries mensais)"],
     ["scr", "SCR (crédito por estado)"],

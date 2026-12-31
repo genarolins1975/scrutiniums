@@ -15,7 +15,7 @@
     "url": "https://dashboard.openfinancebrasil.org.br/api/consents",
     "segment": "of",
     "category": "openfinance",
-    "last_collected_at": "2026-11-26T18:54:27+00:00"
+    "last_collected_at": "2026-12-30T19:21:00+00:00"
    },
    "obs": [
     {
@@ -117,20 +117,36 @@
     {
      "ref": "2026-10-30",
      "v": 299537718.0
+    },
+    {
+     "ref": "2026-11-06",
+     "v": 303485580.0
+    },
+    {
+     "ref": "2026-11-13",
+     "v": 303513993.0
+    },
+    {
+     "ref": "2026-11-20",
+     "v": 306755503.0
+    },
+    {
+     "ref": "2026-11-27",
+     "v": 310694177.0
     }
    ],
    "qualidade": {
-    "score": 78.2,
+    "score": 79.7,
     "componentes": {
      "completude": 100.0,
      "atualidade": 100.0,
-     "historico": 20.8,
-     "estabilidade": 60.0,
+     "historico": 24.2,
+     "estabilidade": 65.5,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 27,
-    "ultima_ref": "2026-10-30",
-    "n_obs": 25,
+    "dias_sem_atualizar": 33,
+    "ultima_ref": "2026-11-27",
+    "n_obs": 29,
     "n_revisoes": 2
    }
   },
@@ -146,7 +162,7 @@
     "url": "https://dashboard.openfinancebrasil.org.br/api/consents",
     "segment": "of",
     "category": "openfinance",
-    "last_collected_at": "2026-11-26T18:54:27+00:00"
+    "last_collected_at": "2026-12-30T19:21:00+00:00"
    },
    "obs": [
     {
@@ -248,20 +264,36 @@
     {
      "ref": "2026-10-30",
      "v": 288157672.0
+    },
+    {
+     "ref": "2026-11-06",
+     "v": 292305540.0
+    },
+    {
+     "ref": "2026-11-13",
+     "v": 297686153.0
+    },
+    {
+     "ref": "2026-11-20",
+     "v": 300539862.0
+    },
+    {
+     "ref": "2026-11-27",
+     "v": 304754480.0
     }
    ],
    "qualidade": {
-    "score": 81.2,
+    "score": 82.3,
     "componentes": {
      "completude": 100.0,
      "atualidade": 100.0,
-     "historico": 20.8,
-     "estabilidade": 80.0,
+     "historico": 24.2,
+     "estabilidade": 82.8,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 27,
-    "ultima_ref": "2026-10-30",
-    "n_obs": 25,
+    "dias_sem_atualizar": 33,
+    "ultima_ref": "2026-11-27",
+    "n_obs": 29,
     "n_revisoes": 1
    }
   },
@@ -277,7 +309,7 @@
     "url": "https://dashboard.openfinancebrasil.org.br/api/api-requests",
     "segment": "of",
     "category": "openfinance",
-    "last_collected_at": "2026-11-26T18:54:29+00:00"
+    "last_collected_at": "2026-12-30T19:21:02+00:00"
    },
    "obs": [
     {
@@ -379,20 +411,36 @@
     {
      "ref": "2026-10-30",
      "v": 8982979727.0
+    },
+    {
+     "ref": "2026-11-06",
+     "v": 9265543217.0
+    },
+    {
+     "ref": "2026-11-13",
+     "v": 9368005267.0
+    },
+    {
+     "ref": "2026-11-20",
+     "v": 9316563206.0
+    },
+    {
+     "ref": "2026-11-27",
+     "v": 8870399250.0
     }
    ],
    "qualidade": {
-    "score": 81.2,
+    "score": 82.3,
     "componentes": {
      "completude": 100.0,
      "atualidade": 100.0,
-     "historico": 20.8,
-     "estabilidade": 80.0,
+     "historico": 24.2,
+     "estabilidade": 82.8,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 27,
-    "ultima_ref": "2026-10-30",
-    "n_obs": 25,
+    "dias_sem_atualizar": 33,
+    "ultima_ref": "2026-11-27",
+    "n_obs": 29,
     "n_revisoes": 1
    }
   },
@@ -408,7 +456,7 @@
     "url": "https://dashboard.openfinancebrasil.org.br/api/api-requests",
     "segment": "of",
     "category": "openfinance",
-    "last_collected_at": "2026-11-26T18:54:35+00:00"
+    "last_collected_at": "2026-12-30T19:21:07+00:00"
    },
    "obs": [
     {
@@ -530,20 +578,36 @@
     {
      "ref": "2026-11-20",
      "v": 781833.0
+    },
+    {
+     "ref": "2026-11-27",
+     "v": 820359.0
+    },
+    {
+     "ref": "2026-12-04",
+     "v": 787773.0
+    },
+    {
+     "ref": "2026-12-11",
+     "v": 745104.0
+    },
+    {
+     "ref": "2026-12-18",
+     "v": 840429.0
     }
    ],
    "qualidade": {
-    "score": 85.0,
+    "score": 85.7,
     "componentes": {
      "completude": 100.0,
      "atualidade": 100.0,
-     "historico": 25.0,
+     "historico": 28.3,
      "estabilidade": 100.0,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 6,
-    "ultima_ref": "2026-11-20",
-    "n_obs": 30,
+    "dias_sem_atualizar": 12,
+    "ultima_ref": "2026-12-18",
+    "n_obs": 34,
     "n_revisoes": 0
    }
   },
@@ -559,7 +623,7 @@
     "url": "https://dashboard.openfinancebrasil.org.br/api/api-requests",
     "segment": "of",
     "category": "openfinance",
-    "last_collected_at": "2026-11-26T18:54:37+00:00"
+    "last_collected_at": "2026-12-30T19:21:10+00:00"
    },
    "obs": [
     {
@@ -661,20 +725,36 @@
     {
      "ref": "2026-10-30",
      "v": 148507044.0
+    },
+    {
+     "ref": "2026-11-06",
+     "v": 149625236.0
+    },
+    {
+     "ref": "2026-11-13",
+     "v": 155707977.0
+    },
+    {
+     "ref": "2026-11-20",
+     "v": 149313784.0
+    },
+    {
+     "ref": "2026-11-27",
+     "v": 159342593.0
     }
    ],
    "qualidade": {
-    "score": 84.2,
+    "score": 84.8,
     "componentes": {
      "completude": 100.0,
      "atualidade": 100.0,
-     "historico": 20.8,
+     "historico": 24.2,
      "estabilidade": 100.0,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 27,
-    "ultima_ref": "2026-10-30",
-    "n_obs": 25,
+    "dias_sem_atualizar": 33,
+    "ultima_ref": "2026-11-27",
+    "n_obs": 29,
     "n_revisoes": 0
    }
   },
@@ -690,7 +770,7 @@
     "url": "https://dashboard.openfinancebrasil.org.br/api/api-requests",
     "segment": "of",
     "category": "openfinance",
-    "last_collected_at": "2026-11-26T18:54:33+00:00"
+    "last_collected_at": "2026-12-30T19:21:06+00:00"
    },
    "obs": [
     {
@@ -792,20 +872,36 @@
     {
      "ref": "2026-10-30",
      "v": 97.35838116959384
+    },
+    {
+     "ref": "2026-11-06",
+     "v": 97.51726751888722
+    },
+    {
+     "ref": "2026-11-13",
+     "v": 97.4151183619312
+    },
+    {
+     "ref": "2026-11-20",
+     "v": 97.62170696317176
+    },
+    {
+     "ref": "2026-11-27",
+     "v": 97.42695037092045
     }
    ],
    "qualidade": {
-    "score": 81.2,
+    "score": 82.3,
     "componentes": {
      "completude": 100.0,
      "atualidade": 100.0,
-     "historico": 20.8,
-     "estabilidade": 80.0,
+     "historico": 24.2,
+     "estabilidade": 82.8,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 27,
-    "ultima_ref": "2026-10-30",
-    "n_obs": 25,
+    "dias_sem_atualizar": 33,
+    "ultima_ref": "2026-11-27",
+    "n_obs": 29,
     "n_revisoes": 1
    }
   },
@@ -821,7 +917,7 @@
     "url": "https://dashboard.openfinancebrasil.org.br/api/api-requests",
     "segment": "of",
     "category": "openfinance",
-    "last_collected_at": "2026-11-26T18:54:36+00:00"
+    "last_collected_at": "2026-12-30T19:21:09+00:00"
    },
    "obs": [
     {
@@ -943,20 +1039,36 @@
     {
      "ref": "2026-11-20",
      "v": 99.93272220538145
+    },
+    {
+     "ref": "2026-11-27",
+     "v": 99.74316122575604
+    },
+    {
+     "ref": "2026-12-04",
+     "v": 98.88318081477786
+    },
+    {
+     "ref": "2026-12-11",
+     "v": 99.55590092121368
+    },
+    {
+     "ref": "2026-12-18",
+     "v": 99.7157404135269
     }
    ],
    "qualidade": {
-    "score": 85.0,
+    "score": 85.7,
     "componentes": {
      "completude": 100.0,
      "atualidade": 100.0,
-     "historico": 25.0,
+     "historico": 28.3,
      "estabilidade": 100.0,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 6,
-    "ultima_ref": "2026-11-20",
-    "n_obs": 30,
+    "dias_sem_atualizar": 12,
+    "ultima_ref": "2026-12-18",
+    "n_obs": 34,
     "n_revisoes": 0
    }
   },
@@ -972,7 +1084,7 @@
     "url": "https://dashboard.openfinancebrasil.org.br/api/api-requests",
     "segment": "of",
     "category": "openfinance",
-    "last_collected_at": "2026-11-26T18:54:39+00:00"
+    "last_collected_at": "2026-12-30T19:21:12+00:00"
    },
    "obs": [
     {
@@ -1074,20 +1186,36 @@
     {
      "ref": "2026-10-30",
      "v": 88.92901201373317
+    },
+    {
+     "ref": "2026-11-06",
+     "v": 93.88778441091314
+    },
+    {
+     "ref": "2026-11-13",
+     "v": 93.11566484483964
+    },
+    {
+     "ref": "2026-11-20",
+     "v": 93.26990802135187
+    },
+    {
+     "ref": "2026-11-27",
+     "v": 92.58201728899942
     }
    ],
    "qualidade": {
-    "score": 84.2,
+    "score": 84.8,
     "componentes": {
      "completude": 100.0,
      "atualidade": 100.0,
-     "historico": 20.8,
+     "historico": 24.2,
      "estabilidade": 100.0,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 27,
-    "ultima_ref": "2026-10-30",
-    "n_obs": 25,
+    "dias_sem_atualizar": 33,
+    "ultima_ref": "2026-11-27",
+    "n_obs": 29,
     "n_revisoes": 0
    }
   }
@@ -1095,16 +1223,16 @@
  "ranking": [
   {
    "organisation": "NUBANK",
-   "chamadas_semana": 20430483891.0,
-   "share_pct": 23.8,
+   "chamadas_semana": 18816028476.0,
+   "share_pct": 23.1,
    "familias_api": null,
    "papeis": null,
    "match_diretorio": false
   },
   {
    "organisation": "MERCADO PAGO",
-   "chamadas_semana": 8792806871.0,
-   "share_pct": 10.2,
+   "chamadas_semana": 8387968228.0,
+   "share_pct": 10.3,
    "familias_api": 34,
    "papeis": [
     "CONTA",
@@ -1114,9 +1242,17 @@
    "match_diretorio": true
   },
   {
+   "organisation": "ITAÚ UNIBANCO",
+   "chamadas_semana": 7147946058.0,
+   "share_pct": 8.8,
+   "familias_api": null,
+   "papeis": null,
+   "match_diretorio": false
+  },
+  {
    "organisation": "SANTANDER BRASIL",
-   "chamadas_semana": 7688563596.0,
-   "share_pct": 9.0,
+   "chamadas_semana": 7100955056.0,
+   "share_pct": 8.7,
    "familias_api": 51,
    "papeis": [
     "CCORR",
@@ -1127,17 +1263,9 @@
    "match_diretorio": true
   },
   {
-   "organisation": "ITAÚ UNIBANCO",
-   "chamadas_semana": 7528381956.0,
-   "share_pct": 8.8,
-   "familias_api": null,
-   "papeis": null,
-   "match_diretorio": false
-  },
-  {
    "organisation": "PICPAY",
-   "chamadas_semana": 7375705519.0,
-   "share_pct": 8.6,
+   "chamadas_semana": 6945686393.0,
+   "share_pct": 8.5,
    "familias_api": 32,
    "papeis": [
     "CONTA",
@@ -1148,8 +1276,8 @@
   },
   {
    "organisation": "BANCO DO BRASIL",
-   "chamadas_semana": 6229632640.0,
-   "share_pct": 7.3,
+   "chamadas_semana": 5795410127.0,
+   "share_pct": 7.1,
    "familias_api": 0,
    "papeis": [
     "CONTA"
@@ -1158,8 +1286,8 @@
   },
   {
    "organisation": "BRADESCO",
-   "chamadas_semana": 5609422448.0,
-   "share_pct": 6.5,
+   "chamadas_semana": 5236629224.0,
+   "share_pct": 6.4,
    "familias_api": 15,
    "papeis": [
     "CCORR",
@@ -1169,8 +1297,8 @@
   },
   {
    "organisation": "CAIXA ECONOMICA FEDERAL",
-   "chamadas_semana": 5274570552.0,
-   "share_pct": 6.1,
+   "chamadas_semana": 5099938299.0,
+   "share_pct": 6.3,
    "familias_api": 55,
    "papeis": [
     "CCORR",
@@ -1182,8 +1310,8 @@
   },
   {
    "organisation": "BANCO INTER",
-   "chamadas_semana": 3800474965.0,
-   "share_pct": 4.4,
+   "chamadas_semana": 3806524180.0,
+   "share_pct": 4.7,
    "familias_api": 48,
    "papeis": [
     "CONTA",
@@ -1194,8 +1322,8 @@
   },
   {
    "organisation": "BANCO BTG PACTUAL",
-   "chamadas_semana": 2756103831.0,
-   "share_pct": 3.2,
+   "chamadas_semana": 2662753703.0,
+   "share_pct": 3.3,
    "familias_api": 43,
    "papeis": [
     "CONTA",
@@ -1206,16 +1334,16 @@
   },
   {
    "organisation": "BANCO XP",
-   "chamadas_semana": 1655045761.0,
-   "share_pct": 1.9,
+   "chamadas_semana": 1633378684.0,
+   "share_pct": 2.0,
    "familias_api": null,
    "papeis": null,
    "match_diretorio": false
   },
   {
    "organisation": "PAGSEGURO",
-   "chamadas_semana": 1340724846.0,
-   "share_pct": 1.6,
+   "chamadas_semana": 1374775539.0,
+   "share_pct": 1.7,
    "familias_api": 37,
    "papeis": [
     "CONTA",
@@ -1226,7 +1354,7 @@
   },
   {
    "organisation": "BANCO C6",
-   "chamadas_semana": 1254905299.0,
+   "chamadas_semana": 1232019293.0,
    "share_pct": 1.5,
    "familias_api": null,
    "papeis": null,
@@ -1234,7 +1362,7 @@
   },
   {
    "organisation": "SICREDI",
-   "chamadas_semana": 1101734048.0,
+   "chamadas_semana": 1049860642.0,
    "share_pct": 1.3,
    "familias_api": 51,
    "papeis": [
@@ -1246,8 +1374,8 @@
   },
   {
    "organisation": "SHOPEE",
-   "chamadas_semana": 968552459.0,
-   "share_pct": 1.1,
+   "chamadas_semana": 1023307229.0,
+   "share_pct": 1.3,
    "familias_api": 24,
    "papeis": [
     "CONTA",
@@ -1257,20 +1385,8 @@
    "match_diretorio": true
   },
   {
-   "organisation": "SICOOB",
-   "chamadas_semana": 781098935.0,
-   "share_pct": 0.9,
-   "familias_api": 52,
-   "papeis": [
-    "CONTA",
-    "DADOS",
-    "PAGTO"
-   ],
-   "match_diretorio": true
-  },
-  {
    "organisation": "NEON PAGAMENTOS",
-   "chamadas_semana": 757219929.0,
+   "chamadas_semana": 768732552.0,
    "share_pct": 0.9,
    "familias_api": 27,
    "papeis": [
@@ -1281,9 +1397,21 @@
    "match_diretorio": true
   },
   {
+   "organisation": "SICOOB",
+   "chamadas_semana": 751899760.0,
+   "share_pct": 0.9,
+   "familias_api": 52,
+   "papeis": [
+    "CONTA",
+    "DADOS",
+    "PAGTO"
+   ],
+   "match_diretorio": true
+  },
+  {
    "organisation": "CLOUDWALK",
-   "chamadas_semana": 698019780.0,
-   "share_pct": 0.8,
+   "chamadas_semana": 718822512.0,
+   "share_pct": 0.9,
    "familias_api": 28,
    "papeis": [
     "CONTA",
@@ -1294,7 +1422,7 @@
   },
   {
    "organisation": "NUBANK",
-   "chamadas_semana": 302562847.0,
+   "chamadas_semana": 309166873.0,
    "share_pct": 0.4,
    "familias_api": null,
    "papeis": null,
@@ -1302,8 +1430,8 @@
   },
   {
    "organisation": "RECARGAPAY",
-   "chamadas_semana": 282265372.0,
-   "share_pct": 0.3,
+   "chamadas_semana": 291550352.0,
+   "share_pct": 0.4,
    "familias_api": 22,
    "papeis": [
     "CONTA",
@@ -1314,7 +1442,7 @@
   },
   {
    "organisation": "BANCO BMG",
-   "chamadas_semana": 248266396.0,
+   "chamadas_semana": 223594060.0,
    "share_pct": 0.3,
    "familias_api": null,
    "papeis": null,
@@ -1322,7 +1450,7 @@
   },
   {
    "organisation": "ITAÚ UNIBANCO",
-   "chamadas_semana": 158068284.0,
+   "chamadas_semana": 160741102.0,
    "share_pct": 0.2,
    "familias_api": null,
    "papeis": null,
@@ -1330,7 +1458,7 @@
   },
   {
    "organisation": "SANTANDER BRASIL",
-   "chamadas_semana": 151513329.0,
+   "chamadas_semana": 141979790.0,
    "share_pct": 0.2,
    "familias_api": 51,
    "papeis": [
@@ -1343,7 +1471,7 @@
   },
   {
    "organisation": "BRADESCO",
-   "chamadas_semana": 108734761.0,
+   "chamadas_semana": 114932797.0,
    "share_pct": 0.1,
    "familias_api": 15,
    "papeis": [
@@ -1354,7 +1482,7 @@
   },
   {
    "organisation": "CAIXA ECONOMICA FEDERAL",
-   "chamadas_semana": 97723496.0,
+   "chamadas_semana": 94880715.0,
    "share_pct": 0.1,
    "familias_api": 55,
    "papeis": [
@@ -1367,7 +1495,7 @@
   },
   {
    "organisation": "PICPAY",
-   "chamadas_semana": 87399238.0,
+   "chamadas_semana": 88190097.0,
    "share_pct": 0.1,
    "familias_api": 32,
    "papeis": [
@@ -1379,7 +1507,7 @@
   },
   {
    "organisation": "MERCADO PAGO",
-   "chamadas_semana": 87382959.0,
+   "chamadas_semana": 87554323.0,
    "share_pct": 0.1,
    "familias_api": 34,
    "papeis": [
@@ -1391,7 +1519,7 @@
   },
   {
    "organisation": "BANCO DO BRASIL",
-   "chamadas_semana": 69915082.0,
+   "chamadas_semana": 73061467.0,
    "share_pct": 0.1,
    "familias_api": 0,
    "papeis": [
@@ -1401,7 +1529,7 @@
   },
   {
    "organisation": "BANCO INTER",
-   "chamadas_semana": 54333398.0,
+   "chamadas_semana": 52386710.0,
    "share_pct": 0.1,
    "familias_api": 48,
    "papeis": [
@@ -1413,7 +1541,7 @@
   },
   {
    "organisation": "PAGSEGURO",
-   "chamadas_semana": 26166329.0,
+   "chamadas_semana": 22047705.0,
    "share_pct": 0.0,
    "familias_api": 37,
    "papeis": [
@@ -1425,27 +1553,15 @@
   },
   {
    "organisation": "BANCO C6",
-   "chamadas_semana": 16828793.0,
+   "chamadas_semana": 18170017.0,
    "share_pct": 0.0,
    "familias_api": null,
    "papeis": null,
    "match_diretorio": false
   },
   {
-   "organisation": "CLOUDWALK",
-   "chamadas_semana": 13580804.0,
-   "share_pct": 0.0,
-   "familias_api": 28,
-   "papeis": [
-    "CONTA",
-    "DADOS",
-    "PAGTO"
-   ],
-   "match_diretorio": true
-  },
-  {
    "organisation": "SHOPEE",
-   "chamadas_semana": 10808944.0,
+   "chamadas_semana": 16099816.0,
    "share_pct": 0.0,
    "familias_api": 24,
    "papeis": [
@@ -1456,8 +1572,20 @@
    "match_diretorio": true
   },
   {
+   "organisation": "CLOUDWALK",
+   "chamadas_semana": 13741511.0,
+   "share_pct": 0.0,
+   "familias_api": 28,
+   "papeis": [
+    "CONTA",
+    "DADOS",
+    "PAGTO"
+   ],
+   "match_diretorio": true
+  },
+  {
    "organisation": "BANCO BTG PACTUAL",
-   "chamadas_semana": 10749454.0,
+   "chamadas_semana": 11442286.0,
    "share_pct": 0.0,
    "familias_api": 43,
    "papeis": [
@@ -1469,7 +1597,7 @@
   },
   {
    "organisation": "SICREDI",
-   "chamadas_semana": 10526224.0,
+   "chamadas_semana": 10760889.0,
    "share_pct": 0.0,
    "familias_api": 51,
    "papeis": [
@@ -1481,7 +1609,7 @@
   },
   {
    "organisation": "NEON PAGAMENTOS",
-   "chamadas_semana": 9337464.0,
+   "chamadas_semana": 9547751.0,
    "share_pct": 0.0,
    "familias_api": 27,
    "papeis": [
@@ -1493,7 +1621,7 @@
   },
   {
    "organisation": "99PAY INSTITUICAO DE PAGAMENTO S.A.",
-   "chamadas_semana": 4212743.0,
+   "chamadas_semana": 5654481.0,
    "share_pct": 0.0,
    "familias_api": 17,
    "papeis": [
@@ -1505,7 +1633,7 @@
   },
   {
    "organisation": "STONE",
-   "chamadas_semana": 3908613.0,
+   "chamadas_semana": 4938286.0,
    "share_pct": 0.0,
    "familias_api": 27,
    "papeis": [
@@ -1517,7 +1645,7 @@
   },
   {
    "organisation": "SICOOB",
-   "chamadas_semana": 3522353.0,
+   "chamadas_semana": 3797271.0,
    "share_pct": 0.0,
    "familias_api": 52,
    "papeis": [
@@ -1529,7 +1657,7 @@
   },
   {
    "organisation": "RECARGAPAY",
-   "chamadas_semana": 3287980.0,
+   "chamadas_semana": 3210691.0,
    "share_pct": 0.0,
    "familias_api": 22,
    "papeis": [
@@ -1540,8 +1668,16 @@
    "match_diretorio": true
   },
   {
+   "organisation": "BANCO XP",
+   "chamadas_semana": 1737802.0,
+   "share_pct": 0.0,
+   "familias_api": null,
+   "papeis": null,
+   "match_diretorio": false
+  },
+  {
    "organisation": "BANCO VOTORANTIM",
-   "chamadas_semana": 1780000.0,
+   "chamadas_semana": 1540000.0,
    "share_pct": 0.0,
    "familias_api": 41,
    "papeis": [
@@ -1553,16 +1689,8 @@
    "match_diretorio": true
   },
   {
-   "organisation": "BANCO XP",
-   "chamadas_semana": 1546484.0,
-   "share_pct": 0.0,
-   "familias_api": null,
-   "papeis": null,
-   "match_diretorio": false
-  },
-  {
    "organisation": "SICOOB",
-   "chamadas_semana": 1299513.0,
+   "chamadas_semana": 1388162.0,
    "share_pct": 0.0,
    "familias_api": 52,
    "papeis": [
@@ -1574,7 +1702,7 @@
   },
   {
    "organisation": "SANTANDER BRASIL",
-   "chamadas_semana": 1229888.0,
+   "chamadas_semana": 1308301.0,
    "share_pct": 0.0,
    "familias_api": 51,
    "papeis": [
@@ -1587,7 +1715,7 @@
   },
   {
    "organisation": "SICREDI",
-   "chamadas_semana": 674964.0,
+   "chamadas_semana": 690503.0,
    "share_pct": 0.0,
    "familias_api": 51,
    "papeis": [
@@ -1599,15 +1727,39 @@
   },
   {
    "organisation": "BANRISUL",
-   "chamadas_semana": 600951.0,
+   "chamadas_semana": 617254.0,
    "share_pct": 0.0,
    "familias_api": null,
    "papeis": null,
    "match_diretorio": false
   },
   {
+   "organisation": "BANCO GUANABARA",
+   "chamadas_semana": 382567.0,
+   "share_pct": 0.0,
+   "familias_api": 45,
+   "papeis": [
+    "CCORR",
+    "CONTA",
+    "DADOS",
+    "PAGTO"
+   ],
+   "match_diretorio": true
+  },
+  {
+   "organisation": "BRADESCO",
+   "chamadas_semana": 340350.0,
+   "share_pct": 0.0,
+   "familias_api": 15,
+   "papeis": [
+    "CCORR",
+    "DADOS"
+   ],
+   "match_diretorio": true
+  },
+  {
    "organisation": "BANCO MERCANTIL DO BRASIL",
-   "chamadas_semana": 289972.0,
+   "chamadas_semana": 279502.0,
    "share_pct": 0.0,
    "familias_api": 43,
    "papeis": [
@@ -1619,19 +1771,8 @@
    "match_diretorio": true
   },
   {
-   "organisation": "BRADESCO",
-   "chamadas_semana": 182044.0,
-   "share_pct": 0.0,
-   "familias_api": 15,
-   "papeis": [
-    "CCORR",
-    "DADOS"
-   ],
-   "match_diretorio": true
-  },
-  {
    "organisation": "INFINIA BRASIL INSTITUICAO DE PAGAMENTO LTDA",
-   "chamadas_semana": 159261.0,
+   "chamadas_semana": 162557.0,
    "share_pct": 0.0,
    "familias_api": 7,
    "papeis": [
@@ -1642,7 +1783,7 @@
   },
   {
    "organisation": "CITIBANK",
-   "chamadas_semana": 115836.0,
+   "chamadas_semana": 114457.0,
    "share_pct": 0.0,
    "familias_api": 26,
    "papeis": [
@@ -1653,21 +1794,8 @@
    "match_diretorio": true
   },
   {
-   "organisation": "BANCO GUANABARA",
-   "chamadas_semana": 108073.0,
-   "share_pct": 0.0,
-   "familias_api": 42,
-   "papeis": [
-    "CCORR",
-    "CONTA",
-    "DADOS",
-    "PAGTO"
-   ],
-   "match_diretorio": true
-  },
-  {
    "organisation": "BANCO CSF S/A",
-   "chamadas_semana": 49440.0,
+   "chamadas_semana": 47297.0,
    "share_pct": 0.0,
    "familias_api": 17,
    "papeis": [
@@ -1676,20 +1804,8 @@
    "match_diretorio": true
   },
   {
-   "organisation": "STONE",
-   "chamadas_semana": 35879.0,
-   "share_pct": 0.0,
-   "familias_api": 27,
-   "papeis": [
-    "CONTA",
-    "DADOS",
-    "PAGTO"
-   ],
-   "match_diretorio": true
-  },
-  {
    "organisation": "BANCO SOFISA",
-   "chamadas_semana": 20214.0,
+   "chamadas_semana": 26844.0,
    "share_pct": 0.0,
    "familias_api": 33,
    "papeis": [
@@ -1700,10 +1816,10 @@
    "match_diretorio": true
   },
   {
-   "organisation": "RECARGAPAY",
-   "chamadas_semana": 18313.0,
+   "organisation": "STONE",
+   "chamadas_semana": 22523.0,
    "share_pct": 0.0,
-   "familias_api": 22,
+   "familias_api": 27,
    "papeis": [
     "CONTA",
     "DADOS",
@@ -1713,7 +1829,7 @@
   },
   {
    "organisation": "SHOPEE",
-   "chamadas_semana": 14986.0,
+   "chamadas_semana": 21460.0,
    "share_pct": 0.0,
    "familias_api": 24,
    "papeis": [
@@ -1725,7 +1841,7 @@
   },
   {
    "organisation": "CREFISA",
-   "chamadas_semana": 12097.0,
+   "chamadas_semana": 20049.0,
    "share_pct": 0.0,
    "familias_api": 0,
    "papeis": [
@@ -1735,8 +1851,20 @@
    "match_diretorio": true
   },
   {
+   "organisation": "RECARGAPAY",
+   "chamadas_semana": 17329.0,
+   "share_pct": 0.0,
+   "familias_api": 22,
+   "papeis": [
+    "CONTA",
+    "DADOS",
+    "PAGTO"
+   ],
+   "match_diretorio": true
+  },
+  {
    "organisation": "BANCO DO NORDESTE",
-   "chamadas_semana": 8129.0,
+   "chamadas_semana": 7757.0,
    "share_pct": 0.0,
    "familias_api": 41,
    "papeis": [
@@ -1748,7 +1876,7 @@
   },
   {
    "organisation": "INICIADOR",
-   "chamadas_semana": 6842.0,
+   "chamadas_semana": 6153.0,
    "share_pct": 0.0,
    "familias_api": 12,
    "papeis": [
@@ -1759,7 +1887,7 @@
   },
   {
    "organisation": "CAIXA ECONOMICA FEDERAL",
-   "chamadas_semana": 5729.0,
+   "chamadas_semana": 5715.0,
    "share_pct": 0.0,
    "familias_api": 55,
    "papeis": [
@@ -1775,333 +1903,333 @@
   "dados_transacionais": [
    {
     "organisation": "NUBANK",
-    "chamadas": 20430483891.0,
-    "share_pct": 24.2
+    "chamadas": 18816028476.0,
+    "share_pct": 23.5
    },
    {
     "organisation": "MERCADO PAGO",
-    "chamadas": 8792806871.0,
-    "share_pct": 10.4
-   },
-   {
-    "organisation": "SANTANDER BRASIL",
-    "chamadas": 7688563596.0,
-    "share_pct": 9.1
+    "chamadas": 8387968228.0,
+    "share_pct": 10.5
    },
    {
     "organisation": "ITAÚ UNIBANCO",
-    "chamadas": 7528381956.0,
+    "chamadas": 7147946058.0,
+    "share_pct": 8.9
+   },
+   {
+    "organisation": "SANTANDER BRASIL",
+    "chamadas": 7100955056.0,
     "share_pct": 8.9
    },
    {
     "organisation": "PICPAY",
-    "chamadas": 7375705519.0,
+    "chamadas": 6945686393.0,
     "share_pct": 8.7
    },
    {
     "organisation": "BANCO DO BRASIL",
-    "chamadas": 6229632640.0,
-    "share_pct": 7.4
+    "chamadas": 5795410127.0,
+    "share_pct": 7.2
    },
    {
     "organisation": "BRADESCO",
-    "chamadas": 5609422448.0,
-    "share_pct": 6.6
+    "chamadas": 5236629224.0,
+    "share_pct": 6.5
    },
    {
     "organisation": "CAIXA ECONOMICA FEDERAL",
-    "chamadas": 5274570552.0,
-    "share_pct": 6.2
+    "chamadas": 5099938299.0,
+    "share_pct": 6.4
    },
    {
     "organisation": "BANCO INTER",
-    "chamadas": 3800474965.0,
-    "share_pct": 4.5
+    "chamadas": 3806524180.0,
+    "share_pct": 4.8
    },
    {
     "organisation": "BANCO BTG PACTUAL",
-    "chamadas": 2756103831.0,
+    "chamadas": 2662753703.0,
     "share_pct": 3.3
    },
    {
     "organisation": "BANCO XP",
-    "chamadas": 1655045761.0,
+    "chamadas": 1633378684.0,
     "share_pct": 2.0
    },
    {
     "organisation": "PAGSEGURO",
-    "chamadas": 1340724846.0,
-    "share_pct": 1.6
+    "chamadas": 1374775539.0,
+    "share_pct": 1.7
    },
    {
     "organisation": "BANCO C6",
-    "chamadas": 1254905299.0,
+    "chamadas": 1232019293.0,
     "share_pct": 1.5
    },
    {
     "organisation": "SICREDI",
-    "chamadas": 1101734048.0,
+    "chamadas": 1049860642.0,
     "share_pct": 1.3
    },
    {
     "organisation": "SHOPEE",
-    "chamadas": 968552459.0,
-    "share_pct": 1.1
-   },
-   {
-    "organisation": "SICOOB",
-    "chamadas": 781098935.0,
-    "share_pct": 0.9
+    "chamadas": 1023307229.0,
+    "share_pct": 1.3
    },
    {
     "organisation": "NEON PAGAMENTOS",
-    "chamadas": 757219929.0,
+    "chamadas": 768732552.0,
+    "share_pct": 1.0
+   },
+   {
+    "organisation": "SICOOB",
+    "chamadas": 751899760.0,
     "share_pct": 0.9
    },
    {
     "organisation": "CLOUDWALK",
-    "chamadas": 698019780.0,
-    "share_pct": 0.8
+    "chamadas": 718822512.0,
+    "share_pct": 0.9
    },
    {
     "organisation": "RECARGAPAY",
-    "chamadas": 282265372.0,
-    "share_pct": 0.3
+    "chamadas": 291550352.0,
+    "share_pct": 0.4
    },
    {
     "organisation": "BANCO BMG",
-    "chamadas": 248266396.0,
+    "chamadas": 223594060.0,
     "share_pct": 0.3
    }
   ],
   "dados_abertos": [
    {
-    "organisation": "BANCO VOTORANTIM",
-    "chamadas": 1780000.0,
-    "share_pct": 21.8
+    "organisation": "BANCO XP",
+    "chamadas": 1737802.0,
+    "share_pct": 19.9
    },
    {
-    "organisation": "BANCO XP",
-    "chamadas": 1546484.0,
-    "share_pct": 19.0
+    "organisation": "BANCO VOTORANTIM",
+    "chamadas": 1540000.0,
+    "share_pct": 17.6
    },
    {
     "organisation": "SICOOB",
-    "chamadas": 1299513.0,
+    "chamadas": 1388162.0,
     "share_pct": 15.9
    },
    {
     "organisation": "SANTANDER BRASIL",
-    "chamadas": 1229888.0,
-    "share_pct": 15.1
+    "chamadas": 1308301.0,
+    "share_pct": 15.0
    },
    {
     "organisation": "SICREDI",
-    "chamadas": 674964.0,
-    "share_pct": 8.3
+    "chamadas": 690503.0,
+    "share_pct": 7.9
    },
    {
     "organisation": "BANRISUL",
-    "chamadas": 600951.0,
-    "share_pct": 7.4
-   },
-   {
-    "organisation": "BANCO MERCANTIL DO BRASIL",
-    "chamadas": 289972.0,
-    "share_pct": 3.6
-   },
-   {
-    "organisation": "BRADESCO",
-    "chamadas": 182044.0,
-    "share_pct": 2.2
-   },
-   {
-    "organisation": "INFINIA BRASIL INSTITUICAO DE PAGAMENTO LTDA",
-    "chamadas": 159261.0,
-    "share_pct": 2.0
-   },
-   {
-    "organisation": "CITIBANK",
-    "chamadas": 115836.0,
-    "share_pct": 1.4
+    "chamadas": 617254.0,
+    "share_pct": 7.1
    },
    {
     "organisation": "BANCO GUANABARA",
-    "chamadas": 108073.0,
+    "chamadas": 382567.0,
+    "share_pct": 4.4
+   },
+   {
+    "organisation": "BRADESCO",
+    "chamadas": 340350.0,
+    "share_pct": 3.9
+   },
+   {
+    "organisation": "BANCO MERCANTIL DO BRASIL",
+    "chamadas": 279502.0,
+    "share_pct": 3.2
+   },
+   {
+    "organisation": "INFINIA BRASIL INSTITUICAO DE PAGAMENTO LTDA",
+    "chamadas": 162557.0,
+    "share_pct": 1.9
+   },
+   {
+    "organisation": "CITIBANK",
+    "chamadas": 114457.0,
     "share_pct": 1.3
    },
    {
     "organisation": "BANCO CSF S/A",
-    "chamadas": 49440.0,
-    "share_pct": 0.6
-   },
-   {
-    "organisation": "STONE",
-    "chamadas": 35879.0,
-    "share_pct": 0.4
+    "chamadas": 47297.0,
+    "share_pct": 0.5
    },
    {
     "organisation": "BANCO SOFISA",
-    "chamadas": 20214.0,
-    "share_pct": 0.2
+    "chamadas": 26844.0,
+    "share_pct": 0.3
    },
    {
-    "organisation": "RECARGAPAY",
-    "chamadas": 18313.0,
-    "share_pct": 0.2
+    "organisation": "STONE",
+    "chamadas": 22523.0,
+    "share_pct": 0.3
    },
    {
     "organisation": "SHOPEE",
-    "chamadas": 14986.0,
+    "chamadas": 21460.0,
     "share_pct": 0.2
    },
    {
     "organisation": "CREFISA",
-    "chamadas": 12097.0,
-    "share_pct": 0.1
+    "chamadas": 20049.0,
+    "share_pct": 0.2
+   },
+   {
+    "organisation": "RECARGAPAY",
+    "chamadas": 17329.0,
+    "share_pct": 0.2
    },
    {
     "organisation": "BANCO DO NORDESTE",
-    "chamadas": 8129.0,
+    "chamadas": 7757.0,
     "share_pct": 0.1
    },
    {
     "organisation": "INICIADOR",
-    "chamadas": 6842.0,
+    "chamadas": 6153.0,
     "share_pct": 0.1
    },
    {
     "organisation": "CAIXA ECONOMICA FEDERAL",
-    "chamadas": 5729.0,
+    "chamadas": 5715.0,
     "share_pct": 0.1
    }
   ],
   "iniciacao_pagamento": [
    {
     "organisation": "NUBANK",
-    "chamadas": 302562847.0,
-    "share_pct": 24.6
+    "chamadas": 309166873.0,
+    "share_pct": 24.9
    },
    {
     "organisation": "ITAÚ UNIBANCO",
-    "chamadas": 158068284.0,
-    "share_pct": 12.8
+    "chamadas": 160741102.0,
+    "share_pct": 12.9
    },
    {
     "organisation": "SANTANDER BRASIL",
-    "chamadas": 151513329.0,
-    "share_pct": 12.3
+    "chamadas": 141979790.0,
+    "share_pct": 11.4
    },
    {
     "organisation": "BRADESCO",
-    "chamadas": 108734761.0,
-    "share_pct": 8.8
+    "chamadas": 114932797.0,
+    "share_pct": 9.3
    },
    {
     "organisation": "CAIXA ECONOMICA FEDERAL",
-    "chamadas": 97723496.0,
-    "share_pct": 7.9
+    "chamadas": 94880715.0,
+    "share_pct": 7.6
    },
    {
     "organisation": "PICPAY",
-    "chamadas": 87399238.0,
+    "chamadas": 88190097.0,
     "share_pct": 7.1
    },
    {
     "organisation": "MERCADO PAGO",
-    "chamadas": 87382959.0,
-    "share_pct": 7.1
+    "chamadas": 87554323.0,
+    "share_pct": 7.0
    },
    {
     "organisation": "BANCO DO BRASIL",
-    "chamadas": 69915082.0,
-    "share_pct": 5.7
+    "chamadas": 73061467.0,
+    "share_pct": 5.9
    },
    {
     "organisation": "BANCO INTER",
-    "chamadas": 54333398.0,
-    "share_pct": 4.4
+    "chamadas": 52386710.0,
+    "share_pct": 4.2
    },
    {
     "organisation": "PAGSEGURO",
-    "chamadas": 26166329.0,
-    "share_pct": 2.1
+    "chamadas": 22047705.0,
+    "share_pct": 1.8
    },
    {
     "organisation": "BANCO C6",
-    "chamadas": 16828793.0,
-    "share_pct": 1.4
-   },
-   {
-    "organisation": "CLOUDWALK",
-    "chamadas": 13580804.0,
-    "share_pct": 1.1
+    "chamadas": 18170017.0,
+    "share_pct": 1.5
    },
    {
     "organisation": "SHOPEE",
-    "chamadas": 10808944.0,
-    "share_pct": 0.9
+    "chamadas": 16099816.0,
+    "share_pct": 1.3
+   },
+   {
+    "organisation": "CLOUDWALK",
+    "chamadas": 13741511.0,
+    "share_pct": 1.1
    },
    {
     "organisation": "BANCO BTG PACTUAL",
-    "chamadas": 10749454.0,
+    "chamadas": 11442286.0,
     "share_pct": 0.9
    },
    {
     "organisation": "SICREDI",
-    "chamadas": 10526224.0,
+    "chamadas": 10760889.0,
     "share_pct": 0.9
    },
    {
     "organisation": "NEON PAGAMENTOS",
-    "chamadas": 9337464.0,
+    "chamadas": 9547751.0,
     "share_pct": 0.8
    },
    {
     "organisation": "99PAY INSTITUICAO DE PAGAMENTO S.A.",
-    "chamadas": 4212743.0,
-    "share_pct": 0.3
+    "chamadas": 5654481.0,
+    "share_pct": 0.5
    },
    {
     "organisation": "STONE",
-    "chamadas": 3908613.0,
-    "share_pct": 0.3
+    "chamadas": 4938286.0,
+    "share_pct": 0.4
    },
    {
     "organisation": "SICOOB",
-    "chamadas": 3522353.0,
+    "chamadas": 3797271.0,
     "share_pct": 0.3
    },
    {
     "organisation": "RECARGAPAY",
-    "chamadas": 3287980.0,
+    "chamadas": 3210691.0,
     "share_pct": 0.3
    }
   ]
  },
  "concentracao": {
   "dados_transacionais": {
-   "top1_pct": 24.2,
-   "top5_pct": 61.3,
-   "top10_pct": 89.3,
-   "fora_top5_pct": 38.7,
-   "hhi_parcial": 1112,
+   "top1_pct": 23.5,
+   "top5_pct": 60.4,
+   "top10_pct": 88.7,
+   "fora_top5_pct": 39.6,
+   "hhi_parcial": 1081,
    "nota": "shares sobre o universo DIVULGADO (top-20 do dashboard) — HHI é limite inferior parcial"
   },
   "dados_abertos": {
-   "top1_pct": 21.8,
-   "top5_pct": 80.0,
-   "top10_pct": 96.6,
-   "fora_top5_pct": 20.0,
-   "hhi_parcial": 1465,
+   "top1_pct": 19.9,
+   "top5_pct": 76.3,
+   "top10_pct": 96.7,
+   "fora_top5_pct": 23.7,
+   "hhi_parcial": 1346,
    "nota": "shares sobre o universo DIVULGADO (top-20 do dashboard) — HHI é limite inferior parcial"
   },
   "iniciacao_pagamento": {
-   "top1_pct": 24.6,
-   "top5_pct": 66.5,
-   "top10_pct": 92.9,
-   "fora_top5_pct": 33.5,
-   "hhi_parcial": 1226,
+   "top1_pct": 24.9,
+   "top5_pct": 66.1,
+   "top10_pct": 92.2,
+   "fora_top5_pct": 33.9,
+   "hhi_parcial": 1225,
    "nota": "shares sobre o universo DIVULGADO (top-20 do dashboard) — HHI é limite inferior parcial"
   }
  },
@@ -2110,105 +2238,105 @@
    "endpoints": [
     {
      "nome": "Saldos da Conta",
-     "chamadas": 12565892392.0
+     "chamadas": 12473169963.0
     },
     {
      "nome": "Obtém a lista de recursos consentidos pelo cliente",
-     "chamadas": 11702741970.0
+     "chamadas": 10835557885.0
     },
     {
      "nome": "Transações recentes da Conta",
-     "chamadas": 7344367646.0
+     "chamadas": 6955574233.0
     },
     {
      "nome": "Saldos",
-     "chamadas": 5876398750.0
+     "chamadas": 5436026707.0
     },
     {
      "nome": "Limites da Conta",
-     "chamadas": 5494257134.0
+     "chamadas": 5092857917.0
     },
     {
      "nome": "Transações recentes de cartão de crédito",
-     "chamadas": 3937279847.0
+     "chamadas": 3792088328.0
     },
     {
      "nome": "Pagamentos do Contrato",
-     "chamadas": 3882203855.0
+     "chamadas": 3690800709.0
     },
     {
      "nome": "Limites de cartão de crédito",
-     "chamadas": 3745757423.0
+     "chamadas": 3544136803.0
     },
     {
      "nome": "Transações recentes",
-     "chamadas": 3735486093.0
+     "chamadas": 3363032931.0
     },
     {
      "nome": "Parcelas do Contrato",
-     "chamadas": 3032453618.0
+     "chamadas": 2885272430.0
     }
    ],
    "familias": [
     {
      "nome": "Contas",
-     "chamadas": 29667952928.0
-    },
-    {
-     "nome": "Renda Fixa Bancária",
-     "chamadas": 12606175878.0
+     "chamadas": 28570326472.0
     },
     {
      "nome": "Cartão de Crédito",
-     "chamadas": 12389685542.0
+     "chamadas": 11801396514.0
+    },
+    {
+     "nome": "Renda Fixa Bancária",
+     "chamadas": 11698772098.0
     },
     {
      "nome": "Recursos",
-     "chamadas": 11702741970.0
+     "chamadas": 10835557885.0
     },
     {
      "nome": "Operações de Crédito - Empréstimos",
-     "chamadas": 9698906360.0
+     "chamadas": 9273504246.0
     },
     {
      "nome": "Consentimento",
-     "chamadas": 2475782860.0
+     "chamadas": 2170126882.0
     },
     {
      "nome": "Renda Variável",
-     "chamadas": 2163902279.0
+     "chamadas": 2035072395.0
     },
     {
      "nome": "Dados Cadastrais",
-     "chamadas": 1771961402.0
+     "chamadas": 1751315439.0
     },
     {
      "nome": "Operações de Crédito - Financiamentos",
-     "chamadas": 1256852803.0
+     "chamadas": 1251905501.0
     },
     {
      "nome": "Fundos de Investimento",
-     "chamadas": 922779535.0
+     "chamadas": 838468361.0
     },
     {
      "nome": "Títulos do Tesouro Direto",
-     "chamadas": 689410448.0
+     "chamadas": 602450633.0
     },
     {
      "nome": "Renda Fixa Crédito",
-     "chamadas": 240270004.0
-    },
-    {
-     "nome": "Operações de Crédito - Direitos Creditórios Descontados",
-     "chamadas": 158950145.0
+     "chamadas": 214768504.0
     },
     {
      "nome": "Operações de Crédito - Adiantamento a Depositantes",
-     "chamadas": 158692140.0
+     "chamadas": 166788230.0
+    },
+    {
+     "nome": "Operações de Crédito - Direitos Creditórios Descontados",
+     "chamadas": 166515120.0
     },
     {
      "nome": "Câmbio",
-     "chamadas": 29266444.0
+     "chamadas": 28649829.0
     }
    ]
   },
@@ -2216,97 +2344,97 @@
    "endpoints": [
     {
      "nome": "Conjunto de informações de Câmbio para taxa online",
-     "chamadas": 2816955.0
+     "chamadas": 3359392.0
     },
     {
      "nome": "Correspondentes Bancários",
-     "chamadas": 821557.0
+     "chamadas": 817061.0
     },
     {
      "nome": "Lista de produtos de renda fixa bancária",
-     "chamadas": 671762.0
+     "chamadas": 769936.0
     },
     {
      "nome": "Cartão de crédito de pessoa natural",
-     "chamadas": 445421.0
+     "chamadas": 449007.0
     },
     {
      "nome": "Dependências próprias",
-     "chamadas": 388831.0
+     "chamadas": 382374.0
     },
     {
      "nome": "Empréstimos pessoa natural",
-     "chamadas": 300556.0
-    },
-    {
-     "nome": "Canais de atendimento eletrônico",
-     "chamadas": 293596.0
-    },
-    {
-     "nome": "Canais de atendimento telefônico",
-     "chamadas": 292314.0
+     "chamadas": 289674.0
     },
     {
      "nome": "Empréstimos pessoa jurídica",
-     "chamadas": 279114.0
+     "chamadas": 266598.0
+    },
+    {
+     "nome": "Canais de atendimento eletrônico",
+     "chamadas": 265808.0
     },
     {
      "nome": "Financiamento pessoa natural",
-     "chamadas": 267596.0
+     "chamadas": 265306.0
+    },
+    {
+     "nome": "Canais de atendimento telefônico",
+     "chamadas": 263693.0
     }
    ],
    "familias": [
     {
      "nome": "Câmbio",
-     "chamadas": 3038921.0
+     "chamadas": 3563374.0
     },
     {
      "nome": "Canais de Atendimento",
-     "chamadas": 1834293.0
+     "chamadas": 1768455.0
     },
     {
      "nome": "Investimentos ",
-     "chamadas": 953182.0
+     "chamadas": 1092115.0
     },
     {
      "nome": "Empréstimos",
-     "chamadas": 579670.0
+     "chamadas": 556272.0
     },
     {
      "nome": "Cartão de Crédito",
-     "chamadas": 543110.0
+     "chamadas": 540224.0
     },
     {
      "nome": "Financiamentos",
-     "chamadas": 519081.0
+     "chamadas": 496205.0
     },
     {
      "nome": "Adiantamento a Depositantes",
-     "chamadas": 359865.0
+     "chamadas": 343803.0
     },
     {
      "nome": "Contas",
-     "chamadas": 131926.0
+     "chamadas": 147677.0
     },
     {
      "nome": "Credenciamento",
-     "chamadas": 95199.0
+     "chamadas": 96320.0
     },
     {
      "nome": "Direitos Creditórios Descontados",
-     "chamadas": 52664.0
-    },
-    {
-     "nome": "Seguros",
-     "chamadas": 33758.0
+     "chamadas": 71580.0
     },
     {
      "nome": "Previdência",
-     "chamadas": 33028.0
+     "chamadas": 38782.0
+    },
+    {
+     "nome": "Seguros",
+     "chamadas": 34019.0
     },
     {
      "nome": "Títulos de Capitalização",
-     "chamadas": 5666.0
+     "chamadas": 6555.0
     }
    ]
   },
@@ -2314,57 +2442,57 @@
    "endpoints": [
     {
      "nome": "Consultar consentimento para iniciação de pagamento",
-     "chamadas": 483012266.0
+     "chamadas": 517564419.0
     },
     {
      "nome": "Pix - Consultar transações de pagamento",
-     "chamadas": 195511668.0
-    },
-    {
-     "nome": "Pix - Consultar iniciação",
-     "chamadas": 192207684.0
+     "chamadas": 205433371.0
     },
     {
      "nome": "Pix - Criar iniciação de pagamento",
-     "chamadas": 159840724.0
+     "chamadas": 175016640.0
+    },
+    {
+     "nome": "Pix - Consultar iniciação",
+     "chamadas": 166739888.0
     },
     {
      "nome": "Criar consentimento",
-     "chamadas": 49037581.0
+     "chamadas": 44997965.0
     },
     {
      "nome": "Pix - Criar iniciação",
-     "chamadas": 42728052.0
+     "chamadas": 38597281.0
     },
     {
      "nome": "Obter parâmetros para autenticação FIDO2",
-     "chamadas": 38329573.0
+     "chamadas": 32660389.0
     },
     {
      "nome": "autorização de um consentimentode pagamentos na jornada sem redirecionamento",
-     "chamadas": 35775223.0
+     "chamadas": 30824485.0
     },
     {
      "nome": "Criar consentimento para iniciação de pagamento",
-     "chamadas": 15154031.0
+     "chamadas": 14087995.0
     },
     {
      "nome": "Consultar consentimento",
-     "chamadas": 8503884.0
+     "chamadas": 8963935.0
     }
    ],
    "familias": [
     {
      "nome": "Iniciação de Pagamentos Automáticos",
-     "chamadas": 853971556.0
+     "chamadas": 912509926.0
     },
     {
      "nome": "Iniciação de Pagamentos",
-     "chamadas": 292928030.0
+     "chamadas": 260241030.0
     },
     {
      "nome": "Pagamentos sem Redirecionamento",
-     "chamadas": 93272801.0
+     "chamadas": 80453160.0
     }
    ]
   }
@@ -2374,21 +2502,21 @@
    "versao": "1.0",
    "cobertura": "sistema (por organização indisponível)",
    "confianca": "moderada",
-   "confianca_motivo": "histórico de 25 semanas nas rotas públicas — variação anual indisponível (declarado)",
+   "confianca_motivo": "histórico de 29 semanas nas rotas públicas — variação anual indisponível (declarado)",
    "componentes": [
     {
      "nome": "consentimentos transmitidos (nível)",
-     "valor": 299537718.0,
+     "valor": 310694177.0,
      "peso": "—"
     },
     {
      "nome": "crescimento 4 semanas (transmitidos)",
-     "valor": 6.84,
+     "valor": 3.72,
      "peso": 0.5
     },
     {
      "nome": "crescimento 4 semanas (recebidos)",
-     "valor": 7.55,
+     "valor": 5.76,
      "peso": 0.5
     }
    ]
@@ -2397,16 +2525,16 @@
    "versao": "1.0",
    "cobertura": "sistema",
    "confianca": "moderada",
-   "confianca_motivo": "histórico de 25 semanas nas rotas públicas — variação anual indisponível (declarado)",
+   "confianca_motivo": "histórico de 29 semanas nas rotas públicas — variação anual indisponível (declarado)",
    "componentes": [
     {
      "nome": "chamadas transacionais por consentimento ativo (semana)",
      "peso": 1.0,
-     "valor": 30.0
+     "valor": 28.6
     },
     {
      "nome": "crescimento das chamadas 4 semanas (%)",
-     "valor": 4.39,
+     "valor": -1.25,
      "peso": "—"
     }
    ]
@@ -2418,25 +2546,25 @@
    "versao": "1.0",
    "cobertura": "sistema por fase (por organização indisponível)",
    "confianca": "moderada",
-   "confianca_motivo": "histórico de 25 semanas nas rotas públicas — variação anual indisponível (declarado)",
+   "confianca_motivo": "histórico de 29 semanas nas rotas públicas — variação anual indisponível (declarado)",
    "componentes": [
     {
      "nome": "taxa de sucesso — dados transacionais",
      "peso": 0.33,
-     "valor": 97.36,
-     "tendencia_4s_pp": 0.72
+     "valor": 97.43,
+     "tendencia_4s_pp": 0.07
     },
     {
      "nome": "taxa de sucesso — dados abertos",
      "peso": 0.33,
-     "valor": 99.93,
-     "tendencia_4s_pp": 0.05
+     "valor": 99.72,
+     "tendencia_4s_pp": -0.22
     },
     {
      "nome": "taxa de sucesso — iniciacao pagamento",
      "peso": 0.33,
-     "valor": 88.93,
-     "tendencia_4s_pp": -1.79
+     "valor": 92.58,
+     "tendencia_4s_pp": 3.65
     }
    ]
   }
@@ -2444,11 +2572,11 @@
  "alertas_of": [
   {
    "indicador": "taxa de sucesso — iniciacao pagamento",
-   "valor": 88.93,
+   "valor": 92.58,
    "limiar": 97,
    "severidade": "relevante",
-   "persistencia_semanas": 17,
-   "data": "2026-10-30",
+   "persistencia_semanas": 21,
+   "data": "2026-11-27",
    "fonte": "Dashboard do Cidadão",
    "regra": "sucesso < 97% (relevante se < 95%)"
   }
@@ -2457,53 +2585,53 @@
   "pares": [
    {
     "organisation": "NUBANK",
-    "share_chamadas_pct": 24.2,
-    "share_carteira_pct": 1.03
+    "share_chamadas_pct": 23.5,
+    "share_carteira_pct": 1.08
    },
    {
     "organisation": "MERCADO PAGO",
-    "share_chamadas_pct": 10.4,
-    "share_carteira_pct": 0.3
+    "share_chamadas_pct": 10.5,
+    "share_carteira_pct": 0.33
    },
    {
     "organisation": "SANTANDER BRASIL",
-    "share_chamadas_pct": 9.1,
-    "share_carteira_pct": 7.34
+    "share_chamadas_pct": 8.9,
+    "share_carteira_pct": 7.26
    },
    {
     "organisation": "PICPAY",
     "share_chamadas_pct": 8.7,
-    "share_carteira_pct": 0.39
+    "share_carteira_pct": 0.42
    },
    {
     "organisation": "BRADESCO",
-    "share_chamadas_pct": 6.6,
-    "share_carteira_pct": 12.57
+    "share_chamadas_pct": 6.5,
+    "share_carteira_pct": 12.53
    },
    {
     "organisation": "CAIXA ECONOMICA FEDERAL",
-    "share_chamadas_pct": 6.2,
-    "share_carteira_pct": 18.45
+    "share_chamadas_pct": 6.4,
+    "share_carteira_pct": 18.59
    },
    {
     "organisation": "BANCO INTER",
-    "share_chamadas_pct": 4.5,
-    "share_carteira_pct": 0.63
+    "share_chamadas_pct": 4.8,
+    "share_carteira_pct": 0.64
    },
    {
     "organisation": "BANCO BTG PACTUAL",
     "share_chamadas_pct": 3.3,
-    "share_carteira_pct": 2.38
+    "share_carteira_pct": 2.43
    },
    {
     "organisation": "PAGSEGURO",
-    "share_chamadas_pct": 1.6,
+    "share_chamadas_pct": 1.7,
     "share_carteira_pct": 0.01
    },
    {
     "organisation": "SICREDI",
     "share_chamadas_pct": 1.3,
-    "share_carteira_pct": 0.68
+    "share_carteira_pct": 0.69
    },
    {
     "organisation": "SICOOB",
@@ -2512,24 +2640,24 @@
    },
    {
     "organisation": "CLOUDWALK",
-    "share_chamadas_pct": 0.8,
+    "share_chamadas_pct": 0.9,
     "share_carteira_pct": 0.0
    }
   ],
-  "spearman_rho": 0.36,
+  "spearman_rho": 0.33,
   "n": 12,
   "leitura": "Associação de POSTOS entre participação nas chamadas transacionais do Open Finance e participação na carteira de crédito (universo top-30 IF.data ∩ top-20 OF). Associação exploratória — NÃO implica causalidade; amostra pequena e truncada."
  },
  "qualidade_dados": {
   "semanas_por_serie": {
-   "of_consentimentos_transmitidos": 25,
-   "of_consentimentos_recebidos": 25,
-   "of_chamadas_dados_transacionais": 25,
-   "of_chamadas_dados_abertos": 30,
-   "of_chamadas_iniciacao_pagamento": 25,
-   "of_sucesso_dados_transacionais": 25,
-   "of_sucesso_dados_abertos": 30,
-   "of_sucesso_iniciacao_pagamento": 25
+   "of_consentimentos_transmitidos": 29,
+   "of_consentimentos_recebidos": 29,
+   "of_chamadas_dados_transacionais": 29,
+   "of_chamadas_dados_abertos": 34,
+   "of_chamadas_iniciacao_pagamento": 29,
+   "of_sucesso_dados_transacionais": 29,
+   "of_sucesso_dados_abertos": 34,
+   "of_sucesso_iniciacao_pagamento": 29
   },
   "orgs_ranking_sem_match_diretorio": 10,
   "indisponiveis": [
@@ -2544,15 +2672,15 @@
   "nota": "Ausência de organização no ranking divulgado (top-20) NÃO significa atividade zero."
  },
  "consentimentos_atual": {
-  "ref": "2026-10-30",
-  "v": 299537718.0
+  "ref": "2026-11-27",
+  "v": 310694177.0
  },
  "participantes": {
-  "total": 105,
+  "total": 104,
   "por_papel": {
    "CONTA": 83,
-   "PAGTO": 70,
-   "DADOS": 79,
+   "PAGTO": 72,
+   "DADOS": 80,
    "CCORR": 23,
    "RA/CA": 1,
    "FORTEC": 1,

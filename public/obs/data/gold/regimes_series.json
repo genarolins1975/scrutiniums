@@ -5,19 +5,19 @@
    "label": "Inadimplência total (Δ mensal)",
    "transformacao": "diff",
    "estado_hipotese": "estabilização/melhora",
-   "drift_6m_vs_12m_previos": -0.004,
+   "drift_6m_vs_12m_previos": -0.012,
    "cusum": {
     "ultimo_disparo": {
      "data": "2026-02-01",
      "direcao": "alta",
-     "estatistica": 5.76
+     "estatistica": 5.67
     },
-    "cusum_atual": 2.32,
+    "cusum_atual": 2.48,
     "limiar": 5.0
    },
    "quebra_estrutural": {
     "data_quebra": "2021-04-01",
-    "supF": 12.6,
+    "supF": 13.1,
     "critico_5pct_aprox": 8.85,
     "significativa": true,
     "media_antes": -0.013,
@@ -31,23 +31,23 @@
    "label": "Inadimplência PF (Δ mensal)",
    "transformacao": "diff",
    "estado_hipotese": "estabilização/melhora",
-   "drift_6m_vs_12m_previos": -0.002,
+   "drift_6m_vs_12m_previos": -0.001,
    "cusum": {
     "ultimo_disparo": {
      "data": "2025-08-01",
      "direcao": "alta",
-     "estatistica": 5.92
+     "estatistica": 5.84
     },
-    "cusum_atual": 3.59,
+    "cusum_atual": 3.95,
     "limiar": 5.0
    },
    "quebra_estrutural": {
     "data_quebra": "2024-07-01",
-    "supF": 19.3,
+    "supF": 20.6,
     "critico_5pct_aprox": 8.85,
     "significativa": true,
     "media_antes": -0.011,
-    "media_depois": 0.086,
+    "media_depois": 0.088,
     "direcao": "deterioração"
    },
    "aviso": "Mudança de regime é hipótese estatística sujeita a revisão de dados — não é fato."
@@ -57,19 +57,19 @@
    "label": "Inadimplência PJ (Δ mensal)",
    "transformacao": "diff",
    "estado_hipotese": "estabilização/melhora",
-   "drift_6m_vs_12m_previos": -0.007,
+   "drift_6m_vs_12m_previos": -0.032,
    "cusum": {
     "ultimo_disparo": {
      "data": "2020-11-01",
      "direcao": "baixa",
-     "estatistica": -5.48
+     "estatistica": -5.51
     },
     "cusum_atual": 0.0,
     "limiar": 5.0
    },
    "quebra_estrutural": {
     "data_quebra": "2021-04-01",
-    "supF": 4.5,
+    "supF": 4.6,
     "critico_5pct_aprox": 8.85,
     "significativa": false,
     "media_antes": -0.009,
@@ -83,23 +83,23 @@
    "label": "Concessões (var. interanual)",
    "transformacao": "yoy",
    "estado_hipotese": "estabilização/melhora",
-   "drift_6m_vs_12m_previos": 1.048,
+   "drift_6m_vs_12m_previos": 1.667,
    "cusum": {
     "ultimo_disparo": {
      "data": "2022-01-01",
      "direcao": "alta",
-     "estatistica": 6.36
+     "estatistica": 6.37
     },
-    "cusum_atual": 0.52,
+    "cusum_atual": 0.32,
     "limiar": 5.0
    },
    "quebra_estrutural": {
     "data_quebra": "2017-10-01",
-    "supF": 57.3,
+    "supF": 57.5,
     "critico_5pct_aprox": 8.85,
     "significativa": true,
     "media_antes": 0.951,
-    "media_depois": 12.472,
+    "media_depois": 12.446,
     "direcao": "deterioração"
    },
    "aviso": "Mudança de regime é hipótese estatística sujeita a revisão de dados — não é fato."
@@ -109,23 +109,23 @@
    "label": "Saldo de crédito (var. interanual)",
    "transformacao": "yoy",
    "estado_hipotese": "aceleração",
-   "drift_6m_vs_12m_previos": -1.365,
+   "drift_6m_vs_12m_previos": -1.558,
    "cusum": {
     "ultimo_disparo": {
      "data": "2020-11-01",
      "direcao": "alta",
-     "estatistica": 5.59
+     "estatistica": 5.61
     },
-    "cusum_atual": 1.44,
+    "cusum_atual": 1.72,
     "limiar": 5.0
    },
    "quebra_estrutural": {
     "data_quebra": "2020-03-01",
-    "supF": 58.3,
+    "supF": 57.4,
     "critico_5pct_aprox": 8.85,
     "significativa": true,
     "media_antes": 6.415,
-    "media_depois": 12.303,
+    "media_depois": 12.241,
     "direcao": "deterioração"
    },
    "aviso": "Mudança de regime é hipótese estatística sujeita a revisão de dados — não é fato."
@@ -135,19 +135,19 @@
    "label": "Spread médio (Δ mensal)",
    "transformacao": "diff",
    "estado_hipotese": "estabilização/melhora",
-   "drift_6m_vs_12m_previos": -0.143,
+   "drift_6m_vs_12m_previos": -0.037,
    "cusum": {
     "ultimo_disparo": null,
-    "cusum_atual": 0.63,
+    "cusum_atual": 0.0,
     "limiar": 5.0
    },
    "quebra_estrutural": {
     "data_quebra": "2021-10-01",
-    "supF": 3.4,
+    "supF": 3.2,
     "critico_5pct_aprox": 8.85,
     "significativa": false,
     "media_antes": -0.034,
-    "media_depois": 0.129,
+    "media_depois": 0.124,
     "direcao": "deterioração"
    },
    "aviso": "Mudança de regime é hipótese estatística sujeita a revisão de dados — não é fato."

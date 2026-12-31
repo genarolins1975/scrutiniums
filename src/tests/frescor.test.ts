@@ -4,7 +4,7 @@ import { join } from "node:path";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { ConteudoFrescor } from "@/components/dados/SeloFrescor";
-import { LIMITE_ATRASO_DIAS, PROMESSA_ATUALIZACAO, publicadoEmBrasilia, situacaoFrescor } from "@/lib/frescor";
+import { LIMITE_ATRASO_DIAS, PROMESSA_ATUALIZACAO, publicadoEmBrasilia, situacaoFrescor, vintagesDoCredito } from "@/lib/frescor";
 import limiares from "@/lib/frescor/limiares.json";
 
 /**
@@ -18,6 +18,24 @@ import limiares from "@/lib/frescor/limiares.json";
 const raiz = process.cwd();
 const ler = (p: string) => readFileSync(join(raiz, p), "utf-8");
 const GERADO = "2026-09-24T15:25:15+00:00";
+
+describe("data-base das fontes do Crédito", () => {
+  it("vem do grupo que mostra os números, não do topo congelado; grupo retido mantém a data dele", () => {
+    const meta = {
+      vintages: { sgs: "2026-08", ifdata: "2026-06", scr: "2026-08" },
+      grupos: { pulse: { vintages: { sgs: "2026-11", ifdata: "2026-09" } }, instituicoes: { vintages: { sgs: "2026-09", ifdata: "2026-06" } } },
+    };
+    expect(vintagesDoCredito(meta)).toEqual({ sgs: "2026-11", ifdata: "2026-06", scr: "2026-08" });
+    expect(vintagesDoCredito({ vintages: { sgs: "2026-08" } })).toEqual({ sgs: "2026-08" });
+    expect(vintagesDoCredito(null)).toEqual({});
+  });
+
+  it("na gold publicada, os quatro grupos de referência existem", () => {
+    const meta = JSON.parse(readFileSync(join(process.cwd(), "public/obs/data/gold/meta.json"), "utf-8"));
+    if (!meta.grupos) return;
+    for (const g of ["pulse", "panorama", "instituicoes", "market"]) expect(meta.grupos[g]?.vintages, g).toBeTruthy();
+  });
+});
 
 describe("situação de frescor", () => {
   it("data da publicação no horário de Brasília", () => {

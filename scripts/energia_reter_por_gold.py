@@ -161,11 +161,16 @@ def decidir(resultado, codigos_suites, mapa_completo, paginas, dependencias, log
 
 def expandir(resultado, codigos_suites, mapa_completo, dependencias, retidas, log_python=""):
     """Rodada 1 reprovada: a retenção cresce para todas as golds de cada teste de dado reprovado (sem a restrição
-    pela rota citada na asserção), mais o fechamento. Devolve a decisão nova ou modo tudo."""
+    pela rota citada na asserção), mais o fechamento. Devolve a decisão nova, a mesma marcada `estavel` quando só reprovou
+    teste que não retém, ou modo tudo."""
     paginas = {}  # sem restrição por rota: a asserção já falhou sobre a publicação recomposta
     d = decidir(resultado, codigos_suites, mapa_completo, paginas, dependencias, log_python)
     if d["modo"] == "tudo":
         return d
+    if d["modo"] == "nada" and retidas:
+        # nenhum teste de dado reprovou sobre a publicação recomposta: teste de interface não retém (decisão do dono de 03/11/2026)
+        return {"modo": "parcial", "motivo": "", "golds": fechar(retidas, dependencias), "interface": d["interface"],
+                "desconhecidos": d["desconhecidos"], "estavel": True}
     golds = {g: list(m) for g, m in retidas.items()}
     for g, m in d["golds"].items():
         golds.setdefault(g, []).extend(m)
@@ -362,7 +367,7 @@ def main(argv=None):
     (saida / "energia-retencao.md").write_text(texto, encoding="utf-8")
     (saida / "energia-retencao.json").write_text(json.dumps(decisao, ensure_ascii=False, indent=1), encoding="utf-8")
     print(texto)
-    if decisao["modo"] == "parcial" and args.aplicar:
+    if decisao["modo"] == "parcial" and args.aplicar and not decisao.get("estavel"):
         refeitos, removidos = reter(decisao["golds"], args.raiz, publicada_git(args.raiz))
         print(f"{len(refeitos)} arquivos devolvidos à versão publicada, {len(removidos)} removidos.")
         print("reconstruídos sobre a publicação recomposta:", ", ".join(recompor(args.raiz)))

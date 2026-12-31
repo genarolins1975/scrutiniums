@@ -9,15 +9,15 @@
   "sede": "Brasília/DF",
   "segmento": "S3",
   "grupo_pares": "S3 — porte entre 0,1% e 1% do PIB",
-  "n_pares": 70,
+  "n_pares": 74,
   "conglomerado_prudencial": "C0081184",
   "capital": "não classificado",
   "modelo": null,
   "consolidacao": "Conglomerado prudencial (IF.data tipo 2)",
-  "data_base": "2026-T2",
-  "data_base_universo": "2026-T2",
+  "data_base": "2026-T3",
+  "data_base_universo": "2026-T3",
   "sem_balanco_na_data_base": null,
-  "atualizado_em": "2026-11-26T20:21:56+00:00",
+  "atualizado_em": "2026-12-30T19:52:16+00:00",
   "aviso_pares": null,
   "cnpj": "raiz 00.655.522"
  },
@@ -29,28 +29,28 @@
   "pontos_fortes": [
    {
     "tipo": "ok",
-    "texto": "Basileia de 58.7% (acima da mediana do grupo S3: 16.5%).",
+    "texto": "Basileia de 61.7% (acima da mediana do grupo S3: 16.2%).",
     "base": "BCB IF.data (Informações de Capital)"
    },
    {
     "tipo": "ok",
-    "texto": "Carteira cresceu 3.9% em 4 trimestres.",
+    "texto": "Carteira cresceu 3.2% em 4 trimestres.",
     "base": "BCB IF.data (Olinda)"
    },
    {
     "tipo": "ok",
-    "texto": "ROE do período de 1.6%.",
+    "texto": "ROE do período de 0.5%.",
     "base": "calculado sobre IF.data"
    }
   ],
   "pontos_atencao": [],
   "mudancas_recentes": [
    {
-    "texto": "Patrimônio líquido: +3.2% no trimestre.",
+    "texto": "Ativos totais: -4.2% no trimestre.",
     "base": "BCB IF.data (Olinda)"
    },
    {
-    "texto": "Índice de Basileia: +0.62p.p. no trimestre.",
+    "texto": "Índice de Basileia: +2.94p.p. no trimestre.",
     "base": "BCB IF.data (Informações de Capital)"
    }
   ],
@@ -66,7 +66,7 @@
  },
  "grupo_pares_composicao": {
   "criterio": "Segmento prudencial (Res. CMN 4.553) — corte por porte/relevância sistêmica; NÃO diferencia modelo de negócio",
-  "quantidade": 70,
+  "quantidade": 74,
   "maiores_membros": [
    {
     "cod": "C0052072",
@@ -77,12 +77,12 @@
     "nome": "JP MORGAN CHASE"
    },
    {
-    "cod": "C0051987",
-    "nome": "DAYCOVAL"
-   },
-   {
     "cod": "10573521",
     "nome": "MERCADO PAGO INSTITUIÇÃO DE PAGAMENTO LT"
+   },
+   {
+    "cod": "C0051987",
+    "nome": "DAYCOVAL"
    },
    {
     "cod": "C0051884",
@@ -93,133 +93,133 @@
     "nome": "STONE PAGAMENTOS S.A."
    },
    {
-    "cod": "08561701",
-    "nome": "PAGSEGURO INTERNET INSTITUIÇÃO DE PAGAME"
-   },
-   {
     "cod": "C0041856",
     "nome": "ABC-BRASIL"
+   },
+   {
+    "cod": "08561701",
+    "nome": "PAGSEGURO INTERNET INSTITUIÇÃO DE PAGAME"
    },
    {
     "cod": "04902979",
     "nome": "BANCO DA AMAZONIA S.A."
    },
    {
-    "cod": "59109165",
-    "nome": "BANCO VOLKSWAGEN S.A."
-   },
-   {
     "cod": "01522368",
     "nome": "BANCO BNP PARIBAS BRASIL S.A."
+   },
+   {
+    "cod": "59109165",
+    "nome": "BANCO VOLKSWAGEN S.A."
    },
    {
     "cod": "01023570",
     "nome": "BANCO RABOBANK INTERNATIONAL BRASIL S.A."
    },
    {
-    "cod": "C0052182",
-    "nome": "PAGBANK-PAGSEGURO"
+    "cod": "C0052632",
+    "nome": "PICPAY - FINANCEIRO"
    },
    {
     "cod": "C0051956",
     "nome": "AGIBANK"
    },
    {
-    "cod": "C0030290",
-    "nome": "BMG"
+    "cod": "C0051255",
+    "nome": "BOFA MERRILL LYNCH"
    }
   ],
   "quartis_basileia": {
-   "q1": 13.9,
-   "mediana": 16.5,
-   "q3": 22.0
+   "q1": 13.7,
+   "mediana": 16.2,
+   "q3": 21.2
   },
   "estabilidade": "Composição varia trimestralmente conforme entrada/saída de dados no IF.data."
  },
  "kpis": [
   {
    "label": "Ativos totais",
-   "v": 11286494120.41,
+   "v": 10817452603.08,
    "unit": "R$",
-   "d_tri": 1.6,
-   "periodo": "2026-T2",
+   "d_tri": -4.2,
+   "periodo": "2026-T3",
    "d_tri_tipo": "%",
    "hist": [
-    11181568755.11,
     11135660200.16,
     11149831002.13,
     11111608874.63,
-    11286494120.41
+    11286494120.41,
+    10817452603.08
    ],
    "fonte": "BCB IF.data (Olinda)"
   },
   {
    "label": "Patrimônio líquido",
-   "v": 7931639621.84,
+   "v": 8020126000.44,
    "unit": "R$",
-   "d_tri": 3.2,
-   "periodo": "2026-T2",
+   "d_tri": 1.1,
+   "periodo": "2026-T3",
    "d_tri_tipo": "%",
    "hist": [
-    7529363829.81,
     7554634179.07,
     7674747372.88,
     7688486434.62,
-    7931639621.84
+    7931639621.84,
+    8020126000.44
    ],
    "fonte": "BCB IF.data (Olinda)"
   },
   {
    "label": "Carteira de crédito",
-   "v": 5130633698.16,
+   "v": 5045006469.93,
    "unit": "R$",
-   "d_tri": -1.3,
-   "periodo": "2026-T2",
+   "d_tri": -1.7,
+   "periodo": "2026-T3",
    "d_tri_tipo": "%",
    "hist": [
-    4939515202.23,
     4890341283.19,
     4816869569.68,
     5199558787.72,
-    5130633698.16
+    5130633698.16,
+    5045006469.93
    ],
    "fonte": "BCB IF.data (Olinda)"
   },
   {
    "label": "Lucro líquido (acum. ano IF.data)",
-   "v": 123226151.65,
+   "v": 41765508.14,
    "unit": "R$",
    "d_tri": null,
-   "periodo": "2026-T2",
+   "periodo": "2026-T3",
    "d_tri_tipo": "%",
    "hist": [
-    76987747.2,
     96666254.33,
     137602655.37,
     45471335.68,
-    123226151.65
+    123226151.65,
+    41765508.14
    ],
    "fonte": "BCB IF.data (Olinda)"
   },
   {
    "label": "Índice de Basileia",
-   "v": 58.734856866473194,
+   "v": 61.676235791466404,
    "unit": "%",
-   "d_tri": 0.62,
-   "periodo": "2026-T2",
+   "d_tri": 2.94,
+   "periodo": "2026-T3",
    "d_tri_tipo": "p.p.",
    "hist": [
-    50.7472,
     55.3096,
     56.1225,
     58.1185,
-    58.7349
+    58.7349,
+    61.6762
    ],
    "fonte": "BCB IF.data (Informações de Capital)"
   },
   {
    "label": "ROE do período (padronizado)",
-   "v": 1.55,
+   "v": 0.52,
    "unit": "%",
    "d_tri": null,
    "d_tri_tipo": "p.p.",
@@ -230,58 +230,58 @@
  "destaques": [
   {
    "tipo": "ok",
-   "texto": "Basileia de 58.7% (acima da mediana do grupo S3: 16.5%).",
+   "texto": "Basileia de 61.7% (acima da mediana do grupo S3: 16.2%).",
    "base": "BCB IF.data (Informações de Capital)"
   },
   {
    "tipo": "ok",
-   "texto": "Carteira cresceu 3.9% em 4 trimestres.",
+   "texto": "Carteira cresceu 3.2% em 4 trimestres.",
    "base": "BCB IF.data (Olinda)"
   },
   {
    "tipo": "ok",
-   "texto": "ROE do período de 1.6%.",
+   "texto": "ROE do período de 0.5%.",
    "base": "calculado sobre IF.data"
   }
  ],
  "capital_tabela": [
   {
    "indicador": "Índice de Basileia",
-   "valor": 58.73,
+   "valor": 61.68,
    "unit": "%",
-   "d_tri": 0.62,
+   "d_tri": 2.94,
    "vs_pares": "acima",
-   "mediana_grupo": 16.5,
+   "mediana_grupo": 16.23,
    "percentil": 100.0
   },
   {
    "indicador": "Ativo ÷ PL (alavancagem contábil)",
-   "valor": 1.42,
+   "valor": 1.35,
    "unit": "×",
    "d_tri": null,
    "vs_pares": "abaixo",
-   "mediana_grupo": 9.6,
-   "percentil": 2.9
+   "mediana_grupo": 9.74,
+   "percentil": 4.1
   },
   {
    "indicador": "ROE do período",
-   "valor": 1.55,
+   "valor": 0.52,
    "unit": "%",
    "d_tri": null,
    "vs_pares": "abaixo",
-   "mediana_grupo": 5.01,
-   "percentil": 20.3
+   "mediana_grupo": 2.51,
+   "percentil": 20.5
   }
  ],
  "carteira": {
   "donut_cliente": [
    {
     "label": "Pessoa Física",
-    "v": 5214988874.36
+    "v": 5132360920.04
    },
    {
     "label": "Pessoa Jurídica",
-    "v": 55129786.97
+    "v": 50475701.05
    }
   ],
   "perfil": {
@@ -289,11 +289,11 @@
    "top_mod_pf": [
     [
      "habitacao",
-     98.7
+     98.6
     ],
     [
      "outros_creditos",
-     1.3
+     1.4
     ]
    ],
    "top_mod_pj": [
@@ -303,542 +303,542 @@
     ]
    ]
   },
-  "total_pf": 5214988874.36,
-  "total_pj": 55129786.97
+  "total_pf": 5132360920.04,
+  "total_pj": 50475701.05
  },
  "evolucao_base100": {
   "Ativos": [
    {
-    "p": "2015-T3",
+    "p": "2015-T4",
     "v": 100.0
    },
    {
-    "p": "2015-T4",
-    "v": 102.2
-   },
-   {
     "p": "2016-T1",
-    "v": 102.6
+    "v": 100.3
    },
    {
     "p": "2016-T2",
-    "v": 103.9
+    "v": 101.6
    },
    {
     "p": "2016-T3",
-    "v": 107.6
+    "v": 105.2
    },
    {
     "p": "2016-T4",
-    "v": 109.6
+    "v": 107.2
    },
    {
     "p": "2017-T1",
-    "v": 109.2
+    "v": 106.8
    },
    {
     "p": "2017-T2",
-    "v": 115.1
+    "v": 112.5
    },
    {
     "p": "2017-T3",
-    "v": 121.7
+    "v": 119.0
    },
    {
     "p": "2017-T4",
-    "v": 126.2
+    "v": 123.5
    },
    {
     "p": "2018-T1",
-    "v": 129.1
+    "v": 126.3
    },
    {
     "p": "2018-T2",
-    "v": 131.8
+    "v": 128.9
    },
    {
     "p": "2018-T3",
-    "v": 144.2
+    "v": 141.0
    },
    {
     "p": "2018-T4",
-    "v": 147.6
+    "v": 144.4
    },
    {
     "p": "2019-T1",
-    "v": 143.8
+    "v": 140.6
    },
    {
     "p": "2019-T2",
-    "v": 142.3
+    "v": 139.2
    },
    {
     "p": "2019-T3",
-    "v": 155.9
+    "v": 152.5
    },
    {
     "p": "2019-T4",
-    "v": 157.5
+    "v": 154.0
    },
    {
     "p": "2020-T1",
-    "v": 155.4
+    "v": 152.0
    },
    {
     "p": "2020-T2",
-    "v": 164.5
+    "v": 160.9
    },
    {
     "p": "2020-T3",
-    "v": 172.9
+    "v": 169.1
    },
    {
     "p": "2020-T4",
-    "v": 180.2
+    "v": 176.3
    },
    {
     "p": "2021-T1",
-    "v": 175.3
+    "v": 171.5
    },
    {
     "p": "2021-T2",
-    "v": 173.9
+    "v": 170.1
    },
    {
     "p": "2021-T3",
-    "v": 189.0
+    "v": 184.8
    },
    {
     "p": "2021-T4",
-    "v": 183.8
+    "v": 179.8
    },
    {
     "p": "2022-T1",
-    "v": 182.0
+    "v": 178.0
    },
    {
     "p": "2022-T2",
-    "v": 172.9
+    "v": 169.1
    },
    {
     "p": "2022-T3",
-    "v": 188.4
+    "v": 184.2
    },
    {
     "p": "2022-T4",
-    "v": 190.3
+    "v": 186.1
    },
    {
     "p": "2023-T1",
-    "v": 191.6
+    "v": 187.4
    },
    {
     "p": "2023-T2",
-    "v": 192.5
+    "v": 188.2
    },
    {
     "p": "2023-T3",
-    "v": 200.1
+    "v": 195.7
    },
    {
     "p": "2023-T4",
-    "v": 200.2
+    "v": 195.8
    },
    {
     "p": "2024-T1",
-    "v": 180.5
+    "v": 176.5
    },
    {
     "p": "2024-T2",
-    "v": 179.5
+    "v": 175.6
    },
    {
     "p": "2024-T3",
-    "v": 196.8
+    "v": 192.5
    },
    {
     "p": "2024-T4",
-    "v": 198.4
+    "v": 194.0
    },
    {
     "p": "2025-T1",
-    "v": 193.2
+    "v": 188.9
    },
    {
     "p": "2025-T2",
-    "v": 192.3
+    "v": 188.1
    },
    {
     "p": "2025-T3",
-    "v": 191.5
+    "v": 187.3
    },
    {
     "p": "2025-T4",
-    "v": 191.8
+    "v": 187.6
    },
    {
     "p": "2026-T1",
-    "v": 191.1
+    "v": 186.9
    },
    {
     "p": "2026-T2",
-    "v": 194.1
+    "v": 189.9
+   },
+   {
+    "p": "2026-T3",
+    "v": 182.0
    }
   ],
   "Carteira": [
    {
-    "p": "2015-T3",
+    "p": "2015-T4",
     "v": 100.0
    },
    {
-    "p": "2015-T4",
-    "v": 104.5
-   },
-   {
     "p": "2016-T1",
-    "v": 118.0
+    "v": 113.0
    },
    {
     "p": "2016-T2",
-    "v": 126.3
+    "v": 120.9
    },
    {
     "p": "2016-T3",
-    "v": 129.2
+    "v": 123.7
    },
    {
     "p": "2016-T4",
-    "v": 129.5
+    "v": 124.0
    },
    {
     "p": "2017-T1",
-    "v": 136.8
+    "v": 130.9
    },
    {
     "p": "2017-T2",
-    "v": 134.5
+    "v": 128.8
    },
    {
     "p": "2017-T3",
-    "v": 131.1
+    "v": 125.5
    },
    {
     "p": "2017-T4",
-    "v": 128.2
+    "v": 122.7
    },
    {
     "p": "2018-T1",
-    "v": 137.4
+    "v": 131.6
    },
    {
     "p": "2018-T2",
-    "v": 134.6
+    "v": 128.9
    },
    {
     "p": "2018-T3",
-    "v": 130.0
+    "v": 124.4
    },
    {
     "p": "2018-T4",
-    "v": 130.4
+    "v": 124.9
    },
    {
     "p": "2019-T1",
-    "v": 129.8
+    "v": 124.3
    },
    {
     "p": "2019-T2",
-    "v": 128.5
+    "v": 123.0
    },
    {
     "p": "2019-T3",
-    "v": 173.9
+    "v": 166.5
    },
    {
     "p": "2019-T4",
-    "v": 170.5
+    "v": 163.3
    },
    {
     "p": "2020-T1",
-    "v": 167.1
+    "v": 159.9
    },
    {
     "p": "2020-T2",
-    "v": 164.4
+    "v": 157.4
    },
    {
     "p": "2020-T3",
-    "v": 160.2
+    "v": 153.4
    },
    {
     "p": "2020-T4",
-    "v": 159.3
+    "v": 152.5
    },
    {
     "p": "2021-T1",
-    "v": 157.2
+    "v": 150.5
    },
    {
     "p": "2021-T2",
-    "v": 159.3
+    "v": 152.5
    },
    {
     "p": "2021-T3",
-    "v": 223.5
+    "v": 214.0
    },
    {
     "p": "2021-T4",
-    "v": 217.9
+    "v": 208.6
    },
    {
     "p": "2022-T1",
-    "v": 272.2
+    "v": 260.6
    },
    {
     "p": "2022-T2",
-    "v": 282.0
+    "v": 270.0
    },
    {
     "p": "2022-T3",
-    "v": 334.9
+    "v": 320.6
    },
    {
     "p": "2022-T4",
-    "v": 338.8
+    "v": 324.3
    },
    {
     "p": "2023-T1",
-    "v": 385.4
+    "v": 368.9
    },
    {
     "p": "2023-T2",
-    "v": 392.5
+    "v": 375.7
    },
    {
     "p": "2023-T3",
-    "v": 391.7
+    "v": 375.0
    },
    {
     "p": "2023-T4",
-    "v": 388.5
+    "v": 371.9
    },
    {
     "p": "2024-T1",
-    "v": 382.8
+    "v": 366.5
    },
    {
     "p": "2024-T2",
-    "v": 393.4
+    "v": 376.6
    },
    {
     "p": "2024-T3",
-    "v": 401.4
+    "v": 384.3
    },
    {
     "p": "2024-T4",
-    "v": 395.1
+    "v": 378.3
    },
    {
     "p": "2025-T1",
-    "v": 395.1
+    "v": 378.2
    },
    {
     "p": "2025-T2",
-    "v": 391.9
+    "v": 375.1
    },
    {
     "p": "2025-T3",
-    "v": 388.0
+    "v": 371.4
    },
    {
     "p": "2025-T4",
-    "v": 382.1
+    "v": 365.8
    },
    {
     "p": "2026-T1",
-    "v": 412.5
+    "v": 394.9
    },
    {
     "p": "2026-T2",
-    "v": 407.0
+    "v": 389.6
+   },
+   {
+    "p": "2026-T3",
+    "v": 383.1
    }
   ],
   "PL": [
    {
-    "p": "2015-T3",
+    "p": "2015-T4",
     "v": 100.0
    },
    {
-    "p": "2015-T4",
-    "v": 101.0
-   },
-   {
     "p": "2016-T1",
-    "v": 100.4
+    "v": 99.4
    },
    {
     "p": "2016-T2",
-    "v": 99.6
+    "v": 98.6
    },
    {
     "p": "2016-T3",
-    "v": 102.5
+    "v": 101.5
    },
    {
     "p": "2016-T4",
-    "v": 104.8
+    "v": 103.8
    },
    {
     "p": "2017-T1",
-    "v": 103.7
+    "v": 102.7
    },
    {
     "p": "2017-T2",
-    "v": 105.7
+    "v": 104.7
    },
    {
     "p": "2017-T3",
-    "v": 111.7
+    "v": 110.7
    },
    {
     "p": "2017-T4",
-    "v": 116.6
+    "v": 115.5
    },
    {
     "p": "2018-T1",
-    "v": 120.7
+    "v": 119.6
    },
    {
     "p": "2018-T2",
-    "v": 123.3
+    "v": 122.1
    },
    {
     "p": "2018-T3",
-    "v": 129.8
+    "v": 128.6
    },
    {
     "p": "2018-T4",
-    "v": 131.0
+    "v": 129.7
    },
    {
     "p": "2019-T1",
-    "v": 131.4
+    "v": 130.1
    },
    {
     "p": "2019-T2",
-    "v": 128.4
+    "v": 127.2
    },
    {
     "p": "2019-T3",
-    "v": 131.5
+    "v": 130.2
    },
    {
     "p": "2019-T4",
-    "v": 133.3
+    "v": 132.1
    },
    {
     "p": "2020-T1",
-    "v": 135.3
+    "v": 134.0
    },
    {
     "p": "2020-T2",
-    "v": 143.8
+    "v": 142.5
    },
    {
     "p": "2020-T3",
-    "v": 152.9
+    "v": 151.4
    },
    {
     "p": "2020-T4",
-    "v": 160.0
+    "v": 158.5
    },
    {
     "p": "2021-T1",
-    "v": 160.9
+    "v": 159.4
    },
    {
     "p": "2021-T2",
-    "v": 163.0
+    "v": 161.4
    },
    {
     "p": "2021-T3",
-    "v": 168.0
+    "v": 166.4
    },
    {
     "p": "2021-T4",
-    "v": 167.0
+    "v": 165.4
    },
    {
     "p": "2022-T1",
-    "v": 160.8
+    "v": 159.3
    },
    {
     "p": "2022-T2",
-    "v": 156.8
+    "v": 155.3
    },
    {
     "p": "2022-T3",
-    "v": 154.9
+    "v": 153.4
    },
    {
     "p": "2022-T4",
-    "v": 153.1
+    "v": 151.7
    },
    {
     "p": "2023-T1",
-    "v": 147.6
+    "v": 146.2
    },
    {
     "p": "2023-T2",
-    "v": 145.2
+    "v": 143.8
    },
    {
     "p": "2023-T3",
-    "v": 146.6
+    "v": 145.2
    },
    {
     "p": "2023-T4",
-    "v": 147.6
+    "v": 146.1
    },
    {
     "p": "2024-T1",
-    "v": 147.3
+    "v": 145.9
    },
    {
     "p": "2024-T2",
-    "v": 149.1
+    "v": 147.7
    },
    {
     "p": "2024-T3",
-    "v": 153.1
+    "v": 151.6
    },
    {
     "p": "2024-T4",
-    "v": 153.3
+    "v": 151.8
    },
    {
     "p": "2025-T1",
-    "v": 148.2
+    "v": 146.8
    },
    {
     "p": "2025-T2",
-    "v": 146.5
+    "v": 145.1
    },
    {
     "p": "2025-T3",
-    "v": 147.0
+    "v": 145.6
    },
    {
     "p": "2025-T4",
-    "v": 149.4
+    "v": 147.9
    },
    {
     "p": "2026-T1",
-    "v": 149.6
+    "v": 148.2
    },
    {
     "p": "2026-T2",
-    "v": 154.4
+    "v": 152.9
+   },
+   {
+    "p": "2026-T3",
+    "v": 154.6
    }
   ]
  },
@@ -846,287 +846,240 @@
  "comparacao_grupo": {
   "roe": {
    "valores": [
-    5.01,
-    5.43,
-    1.55,
-    4.76,
-    7.33,
-    -3.81,
-    9.9,
-    4.85,
-    4.49,
-    -5.33,
-    0.0,
-    8.73,
-    8.6,
-    -6.03,
-    6.52,
-    6.43,
-    0.25,
-    2.88,
-    4.44,
-    4.76,
-    10.62,
-    -3.86,
-    9.49,
-    2.65,
-    1.19,
-    6.65,
-    4.5,
-    2.36,
-    6.07,
-    4.81,
-    11.01,
-    5.46,
-    8.59,
-    17.52,
-    9.03,
-    7.05,
-    -4.93,
-    3.42,
-    0.04,
-    6.8,
-    17.51,
-    7.95,
-    1.63,
-    6.22,
-    -2.78,
-    11.7,
-    9.56,
-    11.78,
-    5.64,
-    4.89,
-    14.14,
-    3.29,
-    27.02,
-    7.69,
-    -6.35,
-    17.98,
-    -0.72,
-    12.46,
-    3.02,
-    4.8,
-    2.5,
     3.27,
+    0.88,
+    0.52,
+    2.22,
+    4.09,
+    -3.26,
+    4.82,
+    -0.67,
+    2.63,
+    -5.07,
+    -0.0,
+    3.06,
+    2.27,
+    -1.46,
+    2.98,
+    1.92,
+    0.25,
+    1.04,
+    1.99,
+    1.66,
+    4.69,
+    -0.41,
+    3.31,
+    0.48,
+    0.65,
+    3.81,
+    0.34,
+    1.0,
+    3.7,
+    3.0,
+    4.11,
+    2.18,
+    4.62,
+    8.37,
+    3.3,
+    3.22,
+    -1.13,
+    0.88,
+    -1.98,
+    3.68,
+    9.93,
+    4.06,
+    2.91,
+    2.52,
+    -2.62,
+    6.57,
+    5.6,
+    5.36,
     3.65,
-    1.84,
-    5.62,
-    6.72,
-    0.15,
-    7.01,
-    -0.47,
-    7.35
+    2.58,
+    6.84,
+    0.8,
+    5.43,
+    4.03,
+    6.7,
+    11.01,
+    -2.35,
+    5.97,
+    2.56,
+    1.29,
+    1.02,
+    2.18,
+    2.51,
+    1.3,
+    3.55,
+    1.58,
+    1.32,
+    1.65,
+    2.42,
+    0.7,
+    -0.52,
+    3.09,
+    -39.86,
+    6.65
    ],
-   "meu": 1.55,
-   "mediana": 5.01
+   "meu": 0.52,
+   "mediana": 2.51
   },
   "basileia": {
    "valores": [
-    13.87,
-    26.38,
-    58.73,
-    14.21,
-    15.86,
-    15.75,
-    13.01,
-    13.02,
-    16.74,
-    9.08,
-    36.62,
+    13.5,
+    25.67,
+    61.68,
+    13.04,
+    15.51,
+    15.25,
+    13.44,
+    12.88,
+    16.72,
+    13.12,
+    34.47,
     15.68,
-    20.25,
-    12.87,
-    14.74,
-    18.96,
-    22.01,
-    20.95,
-    29.3,
-    24.97,
-    11.23,
-    12.49,
-    19.43,
-    34.56,
-    27.8,
-    17.29,
-    13.98,
-    18.74,
-    16.1,
-    13.06,
-    33.81,
-    22.04,
-    21.69,
-    17.22,
-    14.89,
-    13.32,
-    35.86,
-    16.5,
-    15.32,
-    16.18,
-    14.31,
-    26.72,
-    13.08,
-    28.73,
-    13.89,
-    29.79,
-    14.4,
-    12.84,
-    23.36,
-    13.89,
-    17.21,
-    17.91,
-    12.67,
-    15.04,
-    13.85,
-    12.57,
-    21.26,
-    32.29,
-    28.85,
-    16.58,
-    15.06,
-    15.93
+    20.36,
+    14.27,
+    15.25,
+    19.01,
+    21.22,
+    20.96,
+    28.7,
+    25.26,
+    12.19,
+    12.46,
+    19.33,
+    32.07,
+    27.56,
+    16.62,
+    13.44,
+    18.66,
+    16.23,
+    13.93,
+    34.15,
+    20.6,
+    24.54,
+    18.45,
+    15.24,
+    13.47,
+    40.0,
+    15.31,
+    15.82,
+    16.23,
+    12.79,
+    24.89,
+    13.15,
+    27.6,
+    13.63,
+    30.99,
+    15.64,
+    14.33,
+    20.61,
+    12.75,
+    16.76,
+    17.71,
+    13.67,
+    16.61,
+    14.06,
+    12.91,
+    20.58,
+    36.93,
+    26.54,
+    17.54,
+    15.54,
+    15.82,
+    13.4
    ],
-   "meu": 58.73,
-   "mediana": 16.5
+   "meu": 61.68,
+   "mediana": 16.23
   },
   "alav": {
    "valores": [
-    27.55,
-    22.72,
-    1.42,
-    9.6,
-    22.53,
-    9.26,
-    9.29,
-    9.26,
-    9.56,
-    8.25,
-    14.2,
-    6.93,
-    35.51,
-    12.0,
-    18.99,
-    6.61,
+    27.58,
+    23.0,
+    1.35,
+    9.74,
+    23.46,
+    8.79,
+    9.02,
+    9.24,
+    9.18,
+    8.28,
+    14.8,
+    7.27,
+    38.82,
+    12.04,
+    18.48,
+    6.81,
     1.88,
-    6.22,
-    5.09,
-    3.91,
-    15.58,
-    11.64,
-    6.17,
-    7.21,
-    4.62,
-    20.72,
-    8.98,
-    7.23,
-    10.76,
-    18.86,
-    4.76,
-    5.35,
-    8.73,
-    13.76,
-    17.0,
-    11.56,
-    3.42,
-    15.65,
-    11.75,
-    9.3,
-    20.85,
-    5.49,
-    8.56,
-    2.55,
-    19.08,
-    5.73,
-    13.62,
-    14.06,
-    10.24,
-    14.91,
-    20.0,
-    7.06,
-    27.8,
-    12.19,
-    35.37,
-    24.43,
-    3.12,
-    4.39,
-    11.27,
+    6.52,
     5.15,
-    1.34,
-    4.8,
-    29.6,
-    12.48,
-    6.79,
-    15.99,
-    18.67,
-    39.04,
+    3.91,
+    15.14,
+    11.46,
+    6.36,
+    8.26,
+    4.96,
+    21.27,
+    8.3,
+    7.19,
+    10.95,
+    18.3,
+    4.77,
+    5.02,
+    11.83,
+    13.01,
+    17.0,
+    10.18,
+    3.13,
+    15.64,
+    12.14,
+    9.37,
+    21.84,
+    6.82,
+    8.57,
+    3.04,
+    21.2,
+    7.38,
+    13.46,
+    12.76,
+    8.61,
+    15.42,
+    18.84,
+    6.72,
+    27.07,
+    11.11,
+    36.09,
+    23.09,
+    3.14,
+    4.51,
+    11.23,
+    6.77,
+    1.31,
+    4.6,
+    27.48,
+    13.46,
+    7.07,
+    14.13,
+    21.07,
+    17.91,
+    1.01,
     1.07,
-    5.76
+    4.59,
+    11.09,
+    15.6,
+    6.58
    ],
-   "meu": 1.42,
-   "mediana": 9.6
+   "meu": 1.35,
+   "mediana": 9.74
   }
  },
  "comparacao_pares": {
-  "dimensoes": {
-   "capital_basileia": {
-    "valor": 58.73,
-    "percentil_pares": 100.0,
-    "mediana_pares": 16.18,
-    "q1_pares": 13.89,
-    "q3_pares": 22.02
-   },
-   "rentabilidade": {
-    "valor": 1.55,
-    "percentil_pares": 17.5,
-    "mediana_pares": 5.44,
-    "q1_pares": 2.83,
-    "q3_pares": 8.11
-   },
-   "alavancagem": {
-    "valor": 1.42,
-    "percentil_pares": 0.0,
-    "mediana_pares": 10.5,
-    "q1_pares": 6.51,
-    "q3_pares": 16.24
-   },
-   "concentracao_credito": {
-    "valor": 45.46,
-    "percentil_pares": 46.0,
-    "mediana_pares": 47.09,
-    "q1_pares": 14.02,
-    "q3_pares": 68.16
-   },
-   "dependencia_captacoes": {
-    "valor": 28.61,
-    "percentil_pares": 19.0,
-    "mediana_pares": 72.89,
-    "q1_pares": 47.62,
-    "q3_pares": 82.12
-   }
-  },
-  "dimensoes_disponiveis": "5/6",
-  "vulnerabilidade": {
-   "tipo": "CENÁRIO",
-   "cenario": "severamente adverso",
-   "delta_inad_pp": [
-    0.54,
-    1.26
-   ],
-   "impacto_basileia_pp": [
-    -1.05,
-    -0.45
-   ],
-   "basileia_atual_pct": 58.73,
-   "basileia_pos_choque_pct": [
-    57.68,
-    58.29
-   ],
-   "metodo": "Δinad agregada (elasticidades × choques severos; elasticidades com sinal contraintuitivo são excluídas) × carteira × LGD 45% ÷ RWA. Aproximação: choque agregado aplicado uniformemente; sem mitigação de garantias/hedge."
-  },
-  "regra_editorial": "regra_nominal_v1",
-  "nota": "Score composto e faixa verbal de risco não são publicados por instituição nomeada: as faixas não foram calibradas contra desfechos conhecidos (regra editorial de 24/09/2026, docs/CONSTITUICAO.md, art. 5). Cada métrica segue publicada como valor observado, com percentil, mediana e quartis do grupo de pares, data base e fonte."
+  "indisponivel": "Comparação por dimensões calculada para o corte das 100 maiores IFs por ativo; esta instituição está fora do corte (sem valor, nunca zero).",
+  "regra_editorial": "regra_nominal_v1"
  },
  "atraso_produtos": {
-  "data_base": "2026-T2",
+  "data_base": "2026-T3",
   "fonte": "BCB IF.data — subcoluna 'Vencido a Partir de 15 Dias' dos relatórios 123 (PF) / 128 (PJ), por modalidade × instituição",
   "nota": "Atraso ≥15 dias da modalidade (vencido ÷ carteira). Conceito de ATRASO — não é a inadimplência >90d (Res. 4.966), que a fonte pública não decompõe por modalidade. Percentil dentro do universo de instituições que reportam o produto (percentil alto = mais atraso que os pares do produto).",
   "itens": [
@@ -1134,16 +1087,12 @@
     "slug": "imobiliario-pf",
     "produto": "Crédito imobiliário (habitação)",
     "seg": "PF",
-    "carteira_brl": 5146065231.03,
+    "carteira_brl": 5058050362.98,
     "atraso15_pct": 0.08,
-    "mediana_produto_pct": 0.12,
-    "percentil_no_produto": 42.9,
-    "n_universo": 127,
+    "mediana_produto_pct": 0.15,
+    "percentil_no_produto": 37.9,
+    "n_universo": 154,
     "serie": [
-     {
-      "p": "2025-T2",
-      "pct": 0.09
-     },
      {
       "p": "2025-T3",
       "pct": 0.08
@@ -1158,6 +1107,10 @@
      },
      {
       "p": "2026-T2",
+      "pct": 0.08
+     },
+     {
+      "p": "2026-T3",
       "pct": 0.08
      }
     ]

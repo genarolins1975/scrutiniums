@@ -45,7 +45,7 @@ export function ContaLuzNaMinhaCidade({
   const uid = useId();
   const idioma = useIdioma();
   const tx = useTx();
-  const { dataBR, mesAno, num, reais } = formatos(idioma);
+  const { dataBR, num, reais } = formatos(idioma);
   const porCnpj = useMemo(() => new Map(distribuidoras.map((d) => [d[0], d])), [distribuidoras]);
   const esquema = useMemo(() => ({
     dist: CAMPO_DIST,
@@ -74,7 +74,7 @@ export function ContaLuzNaMinhaCidade({
   const mesCorrente = useMesCorrente(mesDaPagina);
   const situacao = situacaoBandeira(bandeiraVigente, mesCorrente);
   const usada = bandeiraUsada(situacao);
-  // a mesma escolha do simulador completo na opção "bandeira do mês": sem acionamento publicado, a bandeira fica fora (nunca vira verde)
+  // a mesma escolha do simulador completo na opção "bandeira do mês": sem o mês corrente no arquivo, a bandeira fica fora (nunca vira verde nem repete a anterior)
   const adicional = usada?.bandeira ? (usada.rs_mwh ?? null) : null;
   const semBandeira = !usada?.bandeira || adicional === null;
 
@@ -250,7 +250,7 @@ export function ContaLuzNaMinhaCidade({
                 `${num(kwh, 0)} kWh in the month, residential class, ${nomeLigacao(LIGACAO, idioma)} connection: ${reais(r.energia)} for energy and grid use (TE + TUSD)`,
               )}
               {semBandeira
-                ? tx("; a bandeira fica fora porque não há valor publicado.", "; the tariff flag is left out because no value is published.")
+                ? tx("; a bandeira do mês fica fora porque não está no arquivo lido.", "; the month's tariff flag is left out because it is not in the file read.")
                 : tx(
                     ` e ${reais(r.bandeira)} da bandeira ${bandeiraNoIdioma(usada?.bandeira ?? "", idioma).toLowerCase()}.`,
                     ` and ${reais(r.bandeira)} for the ${bandeiraNoIdioma(usada?.bandeira ?? "", idioma).toLowerCase()} tariff flag.`,
@@ -279,18 +279,9 @@ export function ContaLuzNaMinhaCidade({
               ) : (
                 <>
                   <span className="font-medium">
-                    {usada?.bandeira
-                      ? `${bandeiraNoIdioma(usada.bandeira, idioma)}, ${mesAno(`${usada.mes}-01`)}${
-                          usada.rs_mwh === null ? tx(", sem valor publicado", ", no published value") : usada.rs_mwh === 0 ? tx(", sem acréscimo", ", no surcharge") : `, ${reais(usada.rs_mwh / 1000, 5)}/kWh`
-                        }.`
-                      : tx("Nenhuma: não há bandeira publicada.", "None: no tariff flag is published.")}
+                    {tx("Nenhuma: a estimativa sai sem bandeira.", "None: the estimate has no tariff flag.")}
                   </span>{" "}
-                  <span className="text-carvao-muted">
-                    {fraseBandeira(situacao, idioma)}
-                    {situacao.estado === "mes_ausente"
-                      ? tx(" A estimativa usa a última registrada, que não é a do mês corrente.", " The estimate uses the latest recorded one, which is not the current month's.")
-                      : ""}
-                  </span>
+                  <span className="text-carvao-muted">{fraseBandeira(situacao, idioma)}</span>
                 </>
               )}
             </dd>

@@ -1101,8 +1101,13 @@ class GoldPublicada(unittest.TestCase):
         proc = {(i["conjunto"], i["modulo"]): i for i in g["procedimentos"]["itens"]}
         self.assertEqual((proc[("PRORET", "Submódulo 2.1")]["conferencia"], proc[("PRORET", "Submódulo 2.1")]["conferencia_versao"]),
                          ("confirmada_por_ato_integrado", "confere"))
-        self.assertEqual((proc[("PRORET", "Submódulo 4.3")]["versao_na_pagina"], proc[("PRORET", "Submódulo 4.3")]["versao_no_ato"],
-                          proc[("PRORET", "Submódulo 4.3")]["conferencia_versao"]), ("1.3", "1.1", "diverge"))
+        # a divergência é da versão 1.3 (REN nº 1.114/2025); em 01/12/2026 a página passou à 1.4 (REN nº 1.183/2026), sem ato lido
+        s43 = proc[("PRORET", "Submódulo 4.3")]
+        if s43["ato_na_pagina"] == "Resolução Normativa nº 1.114/2025":
+            self.assertEqual((s43["versao_na_pagina"], s43["versao_no_ato"], s43["conferencia_versao"]), ("1.3", "1.1", "diverge"))
+        else:
+            self.assertGreater(s43["data_ato_na_pagina"], "2025-02-11")
+            self.assertEqual(s43["conferencia_versao"] is None, s43["versao_no_ato"] is None)
         self.assertEqual(proc[("PRORET", "Submódulo 3.1 A")]["ato_na_pagina"], "Resolução Normativa nº 1.114/2025")
         self.assertEqual(proc[("PRORET", "Submódulo 9.3")]["ato_na_pagina"], "Despacho nº 3.606/2025")
         p73 = proc[("PRORET", "Submódulo 7.3")]["atos_posteriores"][0]

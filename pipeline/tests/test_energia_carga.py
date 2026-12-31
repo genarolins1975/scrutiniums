@@ -650,7 +650,9 @@ class GoldPublicada(unittest.TestCase):
 
     def test_validacao_publicada(self):
         v = self.g["p025"]["validacao"]
-        self.assertEqual([(q["sm"], q["dia"], q["regras"]) for q in v["quarentena"]], [("NE", "2018-08-25", ["F2", "F3"])])
+        # dia recente pode entrar em quarentena até o ONS consolidar o Balanço (S em 25/12/2026); no histórico, só o NE de 2018
+        self.assertEqual([(q["sm"], q["dia"], q["regras"]) for q in v["quarentena"] if q["dia"] < "2026-10-01"], [("NE", "2018-08-25", ["F2", "F3"])])
+        self.assertTrue(all(q["regras"] for q in v["quarentena"]))
         self.assertEqual([(q["sm"], q["dia"]) for q in v["atipicos_conferidos"]],
                          [("S", "2015-01-06"), ("S", "2015-01-07"), ("S", "2015-01-08")])
         self.assertTrue(all("balanço" in q["conferencia"] for q in v["atipicos_conferidos"]))
@@ -665,10 +667,14 @@ class GoldPublicada(unittest.TestCase):
     def test_carga_json_e_csv_diario_com_ausencia_visivel(self):
         with open(os.path.join(base.GOLD, "carga.json"), encoding="utf-8") as f:
             cj = json.load(f)
-        self.assertEqual([(q["sm"], q["dia"]) for q in cj["validacao"]["quarentena"]], [("NE", "2018-08-25")])
+        quarentena = [(q["sm"], q["dia"]) for q in cj["validacao"]["quarentena"]]
+        self.assertEqual([q for q in quarentena if q[1] < "2026-10-01"], [("NE", "2018-08-25")])
         linhas = {}
         with open(os.path.join(base.SERIES, "carga_diaria.csv"), encoding="utf-8") as f:
             for r in csv.DictReader(f, delimiter=";"):
+                for sm, dia in quarentena:
+                    if r["data"] == dia:
+                        self.assertEqual((r[sm], r["SIN_calculado"]), ("", ""), (sm, dia))   # em quarentena: vazio, nunca o valor suspeito
                 if r["data"] in ("2013-12-01", "2014-02-01", "2015-04-09", "2018-08-25"):
                     linhas[r["data"]] = r
         for d in ("2013-12-01", "2014-02-01", "2015-04-09"):

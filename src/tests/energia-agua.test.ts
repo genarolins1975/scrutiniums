@@ -415,7 +415,8 @@ describe("P017: gráfico, tabela e exportação usam as mesmas linhas", () => {
     const sin = G.armazenamento.subsistemas.find((s) => s.sm === "SIN")!;
     const md = G.armazenamento.dia.slice(5);
     const banda = H.bandas_ear.find((b) => b.md === md);
-    if (banda) {
+    // as faixas só se comparam na mesma edição: com uma das golds retida, cada uma tem a sua base histórica
+    if (banda && H.gerado_em.slice(0, 10) === G.gerado_em.slice(0, 10)) {
       expect(banda.SIN_p10).toBeCloseTo(sin.p10!, 2);
       expect(banda.SIN_p50).toBeCloseTo(sin.p50!, 2);
       expect(banda.SIN_p90).toBeCloseTo(sin.p90!, 2);
