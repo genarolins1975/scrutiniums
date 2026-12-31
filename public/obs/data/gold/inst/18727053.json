@@ -2,8 +2,8 @@
  "cod_inst": "18727053",
  "caso": null,
  "cabecalho": {
-  "nome_comercial": "Pagar.Me Instituicao De Pagamento S.A",
-  "razao_social_fonte_bcb": "PAGAR.ME INSTITUICAO DE PAGAMENTO S.A",
+  "nome_comercial": "Pagar.Me S.A.",
+  "razao_social_fonte_bcb": "PAGAR.ME S.A.",
   "codigo_bcb": "18727053",
   "tcb": "N4",
   "sede": "São Paulo/SP",
@@ -17,7 +17,7 @@
   "data_base": "2026-T3",
   "data_base_universo": "2026-T3",
   "sem_balanco_na_data_base": null,
-  "atualizado_em": "2026-12-30T19:52:30+00:00",
+  "atualizado_em": "2026-12-31T17:40:29+00:00",
   "aviso_pares": null,
   "cnpj": "raiz 18.727.053"
  },

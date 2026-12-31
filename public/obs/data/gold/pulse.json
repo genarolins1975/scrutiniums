@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T19:52:06+00:00",
+ "gerado_em": "2026-12-31T17:40:10+00:00",
  "series": {
   "saldo_total": {
    "tipo": "DADO OBSERVADO",
@@ -14,18 +14,18 @@
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20539/dados",
     "segment": "total",
     "category": "estoque",
-    "last_collected_at": "2026-12-30T19:16:01+00:00"
+    "last_collected_at": "2026-12-31T16:59:55+00:00"
    },
    "qualidade": {
-    "score": 84.8,
+    "score": 84.1,
     "componentes": {
      "completude": 100.0,
-     "atualidade": 68.9,
+     "atualidade": 66.7,
      "historico": 100.0,
      "estabilidade": 60.9,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 59,
+    "dias_sem_atualizar": 60,
     "ultima_ref": "2026-11-01",
     "n_obs": 179,
     "n_revisoes": 14
@@ -2103,18 +2103,18 @@
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20541/dados",
     "segment": "pf",
     "category": "estoque",
-    "last_collected_at": "2026-12-30T19:16:04+00:00"
+    "last_collected_at": "2026-12-31T16:59:57+00:00"
    },
    "qualidade": {
-    "score": 84.8,
+    "score": 84.1,
     "componentes": {
      "completude": 100.0,
-     "atualidade": 68.9,
+     "atualidade": 66.7,
      "historico": 100.0,
      "estabilidade": 60.9,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 59,
+    "dias_sem_atualizar": 60,
     "ultima_ref": "2026-11-01",
     "n_obs": 179,
     "n_revisoes": 14
@@ -4192,18 +4192,18 @@
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20540/dados",
     "segment": "pj",
     "category": "estoque",
-    "last_collected_at": "2026-12-30T19:16:02+00:00"
+    "last_collected_at": "2026-12-31T16:59:56+00:00"
    },
    "qualidade": {
-    "score": 84.8,
+    "score": 84.1,
     "componentes": {
      "completude": 100.0,
-     "atualidade": 68.9,
+     "atualidade": 66.7,
      "historico": 100.0,
      "estabilidade": 60.9,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 59,
+    "dias_sem_atualizar": 60,
     "ultima_ref": "2026-11-01",
     "n_obs": 179,
     "n_revisoes": 14
@@ -6281,18 +6281,18 @@
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20631/dados",
     "segment": "total",
     "category": "concessoes",
-    "last_collected_at": "2026-12-30T19:16:05+00:00"
+    "last_collected_at": "2026-12-31T17:00:00+00:00"
    },
    "qualidade": {
-    "score": 84.4,
+    "score": 83.7,
     "componentes": {
      "completude": 100.0,
-     "atualidade": 68.9,
+     "atualidade": 66.7,
      "historico": 100.0,
      "estabilidade": 58.1,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 59,
+    "dias_sem_atualizar": 60,
     "ultima_ref": "2026-11-01",
     "n_obs": 179,
     "n_revisoes": 15
@@ -8370,18 +8370,18 @@
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20633/dados",
     "segment": "pf",
     "category": "concessoes",
-    "last_collected_at": "2026-12-30T19:16:10+00:00"
+    "last_collected_at": "2026-12-31T17:00:02+00:00"
    },
    "qualidade": {
-    "score": 84.4,
+    "score": 83.7,
     "componentes": {
      "completude": 100.0,
-     "atualidade": 68.9,
+     "atualidade": 66.7,
      "historico": 100.0,
      "estabilidade": 58.1,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 59,
+    "dias_sem_atualizar": 60,
     "ultima_ref": "2026-11-01",
     "n_obs": 179,
     "n_revisoes": 15
@@ -10459,18 +10459,18 @@
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20632/dados",
     "segment": "pj",
     "category": "concessoes",
-    "last_collected_at": "2026-12-30T19:16:06+00:00"
+    "last_collected_at": "2026-12-31T17:00:01+00:00"
    },
    "qualidade": {
-    "score": 84.8,
+    "score": 84.1,
     "componentes": {
      "completude": 100.0,
-     "atualidade": 68.9,
+     "atualidade": 66.7,
      "historico": 100.0,
      "estabilidade": 60.9,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 59,
+    "dias_sem_atualizar": 60,
     "ultima_ref": "2026-11-01",
     "n_obs": 179,
     "n_revisoes": 14
@@ -12548,18 +12548,18 @@
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20714/dados",
     "segment": "total",
     "category": "taxa",
-    "last_collected_at": "2026-12-30T19:16:13+00:00"
+    "last_collected_at": "2026-12-31T17:00:03+00:00"
    },
    "qualidade": {
-    "score": 85.2,
+    "score": 84.6,
     "componentes": {
      "completude": 100.0,
-     "atualidade": 68.9,
+     "atualidade": 66.7,
      "historico": 100.0,
      "estabilidade": 63.7,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 59,
+    "dias_sem_atualizar": 60,
     "ultima_ref": "2026-11-01",
     "n_obs": 179,
     "n_revisoes": 13
@@ -13966,18 +13966,18 @@
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20716/dados",
     "segment": "pf",
     "category": "taxa",
-    "last_collected_at": "2026-12-30T19:16:16+00:00"
+    "last_collected_at": "2026-12-31T17:00:07+00:00"
    },
    "qualidade": {
-    "score": 87.3,
+    "score": 86.7,
     "componentes": {
      "completude": 100.0,
-     "atualidade": 68.9,
+     "atualidade": 66.7,
      "historico": 100.0,
      "estabilidade": 77.7,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 59,
+    "dias_sem_atualizar": 60,
     "ultima_ref": "2026-11-01",
     "n_obs": 179,
     "n_revisoes": 8
@@ -15384,18 +15384,18 @@
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20715/dados",
     "segment": "pj",
     "category": "taxa",
-    "last_collected_at": "2026-12-30T19:16:15+00:00"
+    "last_collected_at": "2026-12-31T17:00:06+00:00"
    },
    "qualidade": {
-    "score": 85.2,
+    "score": 84.6,
     "componentes": {
      "completude": 100.0,
-     "atualidade": 68.9,
+     "atualidade": 66.7,
      "historico": 100.0,
      "estabilidade": 63.7,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 59,
+    "dias_sem_atualizar": 60,
     "ultima_ref": "2026-11-01",
     "n_obs": 179,
     "n_revisoes": 13
@@ -16802,18 +16802,18 @@
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20783/dados",
     "segment": "total",
     "category": "spread",
-    "last_collected_at": "2026-12-30T19:16:17+00:00"
+    "last_collected_at": "2026-12-31T17:00:10+00:00"
    },
    "qualidade": {
-    "score": 85.2,
+    "score": 84.6,
     "componentes": {
      "completude": 100.0,
-     "atualidade": 68.9,
+     "atualidade": 66.7,
      "historico": 100.0,
      "estabilidade": 63.7,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 59,
+    "dias_sem_atualizar": 60,
     "ultima_ref": "2026-11-01",
     "n_obs": 179,
     "n_revisoes": 13
@@ -18220,18 +18220,18 @@
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20785/dados",
     "segment": "pf",
     "category": "spread",
-    "last_collected_at": "2026-12-30T19:16:19+00:00"
+    "last_collected_at": "2026-12-31T17:00:14+00:00"
    },
    "qualidade": {
-    "score": 86.9,
+    "score": 86.2,
     "componentes": {
      "completude": 100.0,
-     "atualidade": 68.9,
+     "atualidade": 66.7,
      "historico": 100.0,
      "estabilidade": 74.9,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 59,
+    "dias_sem_atualizar": 60,
     "ultima_ref": "2026-11-01",
     "n_obs": 179,
     "n_revisoes": 9
@@ -19638,18 +19638,18 @@
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20784/dados",
     "segment": "pj",
     "category": "spread",
-    "last_collected_at": "2026-12-30T19:16:18+00:00"
+    "last_collected_at": "2026-12-31T17:00:12+00:00"
    },
    "qualidade": {
-    "score": 84.8,
+    "score": 84.1,
     "componentes": {
      "completude": 100.0,
-     "atualidade": 68.9,
+     "atualidade": 66.7,
      "historico": 100.0,
      "estabilidade": 60.9,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 59,
+    "dias_sem_atualizar": 60,
     "ultima_ref": "2026-11-01",
     "n_obs": 179,
     "n_revisoes": 14
@@ -21056,18 +21056,18 @@
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.21082/dados",
     "segment": "total",
     "category": "inadimplencia",
-    "last_collected_at": "2026-12-30T19:16:20+00:00"
+    "last_collected_at": "2026-12-31T17:00:15+00:00"
    },
    "qualidade": {
-    "score": 86.9,
+    "score": 86.2,
     "componentes": {
      "completude": 100.0,
-     "atualidade": 68.9,
+     "atualidade": 66.7,
      "historico": 100.0,
      "estabilidade": 74.9,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 59,
+    "dias_sem_atualizar": 60,
     "ultima_ref": "2026-11-01",
     "n_obs": 179,
     "n_revisoes": 9
@@ -22474,18 +22474,18 @@
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.21084/dados",
     "segment": "pf",
     "category": "inadimplencia",
-    "last_collected_at": "2026-12-30T19:16:23+00:00"
+    "last_collected_at": "2026-12-31T17:00:18+00:00"
    },
    "qualidade": {
-    "score": 88.6,
+    "score": 87.9,
     "componentes": {
      "completude": 100.0,
-     "atualidade": 68.9,
+     "atualidade": 66.7,
      "historico": 100.0,
      "estabilidade": 86.0,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 59,
+    "dias_sem_atualizar": 60,
     "ultima_ref": "2026-11-01",
     "n_obs": 179,
     "n_revisoes": 5
@@ -23892,18 +23892,18 @@
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.21083/dados",
     "segment": "pj",
     "category": "inadimplencia",
-    "last_collected_at": "2026-12-30T19:16:21+00:00"
+    "last_collected_at": "2026-12-31T17:00:16+00:00"
    },
    "qualidade": {
-    "score": 88.2,
+    "score": 87.5,
     "componentes": {
      "completude": 100.0,
-     "atualidade": 68.9,
+     "atualidade": 66.7,
      "historico": 100.0,
      "estabilidade": 83.2,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 59,
+    "dias_sem_atualizar": 60,
     "ultima_ref": "2026-11-01",
     "n_obs": 179,
     "n_revisoes": 6
@@ -25310,18 +25310,18 @@
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20622/dados",
     "segment": "total",
     "category": "credito_pib",
-    "last_collected_at": "2026-12-30T19:16:24+00:00"
+    "last_collected_at": "2026-12-31T17:00:19+00:00"
    },
    "qualidade": {
-    "score": 75.7,
+    "score": 75.0,
     "componentes": {
      "completude": 100.0,
-     "atualidade": 68.9,
+     "atualidade": 66.7,
      "historico": 100.0,
      "estabilidade": 0.0,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 59,
+    "dias_sem_atualizar": 60,
     "ultima_ref": "2026-11-01",
     "n_obs": 179,
     "n_revisoes": 40
@@ -26728,7 +26728,7 @@
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.29037/dados",
     "segment": "pf",
     "category": "capacidade_pagamento",
-    "last_collected_at": "2026-12-30T19:16:25+00:00"
+    "last_collected_at": "2026-12-31T17:00:20+00:00"
    },
    "qualidade": {
     "score": 65.2,
@@ -26739,7 +26739,7 @@
      "estabilidade": 69.1,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 90,
+    "dias_sem_atualizar": 91,
     "ultima_ref": "2026-10-01",
     "n_obs": 178,
     "n_revisoes": 11
@@ -28138,7 +28138,7 @@
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.29034/dados",
     "segment": "pf",
     "category": "capacidade_pagamento",
-    "last_collected_at": "2026-12-30T19:16:25+00:00"
+    "last_collected_at": "2026-12-31T17:00:21+00:00"
    },
    "qualidade": {
     "score": 65.7,
@@ -28149,7 +28149,7 @@
      "estabilidade": 71.9,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 90,
+    "dias_sem_atualizar": 91,
     "ultima_ref": "2026-10-01",
     "n_obs": 178,
     "n_revisoes": 10
@@ -29548,7 +29548,7 @@
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados",
     "segment": "macro",
     "category": "juros",
-    "last_collected_at": "2026-12-30T19:16:27+00:00"
+    "last_collected_at": "2026-12-31T17:00:23+00:00"
    },
    "qualidade": {
     "score": 100.0,
@@ -29560,15 +29560,11 @@
      "transparencia": 100.0
     },
     "dias_sem_atualizar": 0,
-    "ultima_ref": "2026-12-30",
-    "n_obs": 5478,
+    "ultima_ref": "2026-12-31",
+    "n_obs": 5479,
     "n_revisoes": 0
    },
    "obs": [
-    {
-     "ref": "2026-06-14",
-     "v": 14.5
-    },
     {
      "ref": "2026-06-15",
      "v": 14.5
@@ -30364,13 +30360,13 @@
     {
      "ref": "2026-12-30",
      "v": 13.75
+    },
+    {
+     "ref": "2026-12-31",
+     "v": 13.75
     }
    ],
    "yoy": [
-    {
-     "ref": "2026-06-14",
-     "v": -1.695
-    },
     {
      "ref": "2026-06-15",
      "v": -1.695
@@ -31166,6 +31162,10 @@
     {
      "ref": "2026-12-30",
      "v": -8.333
+    },
+    {
+     "ref": "2026-12-31",
+     "v": -8.333
     }
    ]
   },
@@ -31182,18 +31182,18 @@
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados",
     "segment": "macro",
     "category": "inflacao",
-    "last_collected_at": "2026-12-30T19:16:28+00:00"
+    "last_collected_at": "2026-12-31T17:00:23+00:00"
    },
    "qualidade": {
-    "score": 90.7,
+    "score": 90.0,
     "componentes": {
      "completude": 100.0,
-     "atualidade": 68.9,
+     "atualidade": 66.7,
      "historico": 100.0,
      "estabilidade": 100.0,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 59,
+    "dias_sem_atualizar": 60,
     "ultima_ref": "2026-11-01",
     "n_obs": 179,
     "n_revisoes": 0
@@ -32600,7 +32600,7 @@
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.24363/dados",
     "segment": "macro",
     "category": "atividade",
-    "last_collected_at": "2026-12-30T19:16:29+00:00"
+    "last_collected_at": "2026-12-31T17:00:24+00:00"
    },
    "qualidade": {
     "score": 54.9,
@@ -32611,7 +32611,7 @@
      "estabilidade": 0.0,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 90,
+    "dias_sem_atualizar": 91,
     "ultima_ref": "2026-10-01",
     "n_obs": 178,
     "n_revisoes": 699
@@ -34010,18 +34010,18 @@
     "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6381/periodos/-120/variaveis/4099?localidades=N1[all]",
     "segment": "macro",
     "category": "emprego",
-    "last_collected_at": "2026-12-30T19:18:24+00:00"
+    "last_collected_at": "2026-12-31T17:02:35+00:00"
    },
    "qualidade": {
-    "score": 90.7,
+    "score": 90.0,
     "componentes": {
      "completude": 100.0,
-     "atualidade": 68.9,
+     "atualidade": 66.7,
      "historico": 100.0,
      "estabilidade": 100.0,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 59,
+    "dias_sem_atualizar": 60,
     "ultima_ref": "2026-11-01",
     "n_obs": 177,
     "n_revisoes": 0
@@ -35412,18 +35412,18 @@
     "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='ABPO12_PAPEL12')",
     "segment": "macro",
     "category": "antecedente",
-    "last_collected_at": "2026-12-30T19:18:31+00:00"
+    "last_collected_at": "2026-12-31T17:02:41+00:00"
    },
    "qualidade": {
-    "score": 84.7,
+    "score": 84.0,
     "componentes": {
      "completude": 100.0,
-     "atualidade": 68.9,
+     "atualidade": 66.7,
      "historico": 100.0,
      "estabilidade": 60.0,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 59,
+    "dias_sem_atualizar": 60,
     "ultima_ref": "2026-11-01",
     "n_obs": 563,
     "n_revisoes": 45
@@ -37046,18 +37046,18 @@
     "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='BM12_ERC12')",
     "segment": "macro",
     "category": "antecedente",
-    "last_collected_at": "2026-12-30T19:18:33+00:00"
+    "last_collected_at": "2026-12-31T17:02:44+00:00"
    },
    "qualidade": {
-    "score": 86.9,
+    "score": 86.2,
     "componentes": {
      "completude": 100.0,
-     "atualidade": 68.9,
+     "atualidade": 66.7,
      "historico": 100.0,
      "estabilidade": 74.6,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 59,
+    "dias_sem_atualizar": 60,
     "ultima_ref": "2026-11-01",
     "n_obs": 887,
     "n_revisoes": 45

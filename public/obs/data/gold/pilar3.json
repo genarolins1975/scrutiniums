@@ -1,6 +1,6 @@
 {
  "disponivel": true,
- "gerado_em": "2026-12-30T19:52:13+00:00",
+ "gerado_em": "2026-12-31T17:40:16+00:00",
  "titulo": "Liquidez e capital — Pilar 3 (KM1)",
  "metricas": {
   "icp_pct": {
@@ -4681,6 +4681,10 @@
      {
       "p": "2026-1",
       "v": 2.5
+     },
+     {
+      "p": "2026-2",
+      "v": 2.5
      }
     ],
     "alavancagem_pct": [
@@ -4703,6 +4707,10 @@
      {
       "p": "2026-1",
       "v": 3.68
+     },
+     {
+      "p": "2026-2",
+      "v": 2.93
      }
     ],
     "basileia_pct": [
@@ -4725,6 +4733,10 @@
      {
       "p": "2026-1",
       "v": 16.34
+     },
+     {
+      "p": "2026-2",
+      "v": 13.06
      }
     ],
     "icp_pct": [
@@ -4747,6 +4759,10 @@
      {
       "p": "2026-1",
       "v": 16.34
+     },
+     {
+      "p": "2026-2",
+      "v": 13.06
      }
     ],
     "margem_capital_principal_pct": [
@@ -4769,6 +4785,10 @@
      {
       "p": "2026-1",
       "v": 9.34
+     },
+     {
+      "p": "2026-2",
+      "v": 6.06
      }
     ],
     "nivel1_pct": [
@@ -4791,18 +4811,22 @@
      {
       "p": "2026-1",
       "v": 16.34
+     },
+     {
+      "p": "2026-2",
+      "v": 13.06
      }
     ]
    },
    "ultimo": {
     "acp_total_pct": 2.5,
-    "alavancagem_pct": 3.68,
-    "basileia_pct": 16.34,
-    "icp_pct": 16.34,
-    "margem_capital_principal_pct": 9.34,
-    "nivel1_pct": 16.34
+    "alavancagem_pct": 2.93,
+    "basileia_pct": 13.06,
+    "icp_pct": 13.06,
+    "margem_capital_principal_pct": 6.06,
+    "nivel1_pct": 13.06
    },
-   "periodo_ultimo": "2026-1"
+   "periodo_ultimo": "2026-2"
   },
   {
    "cnpj8": "82639451",
@@ -7004,6 +7028,10 @@
      {
       "p": "2026-1",
       "v": 2.5
+     },
+     {
+      "p": "2026-2",
+      "v": 2.5
      }
     ],
     "alavancagem_pct": [
@@ -7026,6 +7054,10 @@
      {
       "p": "2026-1",
       "v": 12.86
+     },
+     {
+      "p": "2026-2",
+      "v": 12.6
      }
     ],
     "basileia_pct": [
@@ -7048,6 +7080,10 @@
      {
       "p": "2026-1",
       "v": 18.76
+     },
+     {
+      "p": "2026-2",
+      "v": 18.74
      }
     ],
     "icp_pct": [
@@ -7070,6 +7106,10 @@
      {
       "p": "2026-1",
       "v": 18.76
+     },
+     {
+      "p": "2026-2",
+      "v": 18.74
      }
     ],
     "margem_capital_principal_pct": [
@@ -7092,6 +7132,10 @@
      {
       "p": "2026-1",
       "v": 11.76
+     },
+     {
+      "p": "2026-2",
+      "v": 11.74
      }
     ],
     "nivel1_pct": [
@@ -7114,18 +7158,22 @@
      {
       "p": "2026-1",
       "v": 18.76
+     },
+     {
+      "p": "2026-2",
+      "v": 18.74
      }
     ]
    },
    "ultimo": {
     "acp_total_pct": 2.5,
-    "alavancagem_pct": 12.86,
-    "basileia_pct": 18.76,
-    "icp_pct": 18.76,
-    "margem_capital_principal_pct": 11.76,
-    "nivel1_pct": 18.76
+    "alavancagem_pct": 12.6,
+    "basileia_pct": 18.74,
+    "icp_pct": 18.74,
+    "margem_capital_principal_pct": 11.74,
+    "nivel1_pct": 18.74
    },
-   "periodo_ultimo": "2026-1"
+   "periodo_ultimo": "2026-2"
   },
   {
    "cnpj8": "03502961",

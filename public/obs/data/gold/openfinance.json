@@ -15,7 +15,7 @@
     "url": "https://dashboard.openfinancebrasil.org.br/api/consents",
     "segment": "of",
     "category": "openfinance",
-    "last_collected_at": "2026-12-30T19:21:00+00:00"
+    "last_collected_at": "2026-12-31T17:04:59+00:00"
    },
    "obs": [
     {
@@ -144,7 +144,7 @@
      "estabilidade": 65.5,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 33,
+    "dias_sem_atualizar": 34,
     "ultima_ref": "2026-11-27",
     "n_obs": 29,
     "n_revisoes": 2
@@ -162,7 +162,7 @@
     "url": "https://dashboard.openfinancebrasil.org.br/api/consents",
     "segment": "of",
     "category": "openfinance",
-    "last_collected_at": "2026-12-30T19:21:00+00:00"
+    "last_collected_at": "2026-12-31T17:05:00+00:00"
    },
    "obs": [
     {
@@ -291,7 +291,7 @@
      "estabilidade": 82.8,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 33,
+    "dias_sem_atualizar": 34,
     "ultima_ref": "2026-11-27",
     "n_obs": 29,
     "n_revisoes": 1
@@ -309,7 +309,7 @@
     "url": "https://dashboard.openfinancebrasil.org.br/api/api-requests",
     "segment": "of",
     "category": "openfinance",
-    "last_collected_at": "2026-12-30T19:21:02+00:00"
+    "last_collected_at": "2026-12-31T17:05:01+00:00"
    },
    "obs": [
     {
@@ -438,7 +438,7 @@
      "estabilidade": 82.8,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 33,
+    "dias_sem_atualizar": 34,
     "ultima_ref": "2026-11-27",
     "n_obs": 29,
     "n_revisoes": 1
@@ -456,7 +456,7 @@
     "url": "https://dashboard.openfinancebrasil.org.br/api/api-requests",
     "segment": "of",
     "category": "openfinance",
-    "last_collected_at": "2026-12-30T19:21:07+00:00"
+    "last_collected_at": "2026-12-31T17:05:07+00:00"
    },
    "obs": [
     {
@@ -605,7 +605,7 @@
      "estabilidade": 100.0,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 12,
+    "dias_sem_atualizar": 13,
     "ultima_ref": "2026-12-18",
     "n_obs": 34,
     "n_revisoes": 0
@@ -623,7 +623,7 @@
     "url": "https://dashboard.openfinancebrasil.org.br/api/api-requests",
     "segment": "of",
     "category": "openfinance",
-    "last_collected_at": "2026-12-30T19:21:10+00:00"
+    "last_collected_at": "2026-12-31T17:05:10+00:00"
    },
    "obs": [
     {
@@ -752,7 +752,7 @@
      "estabilidade": 100.0,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 33,
+    "dias_sem_atualizar": 34,
     "ultima_ref": "2026-11-27",
     "n_obs": 29,
     "n_revisoes": 0
@@ -770,7 +770,7 @@
     "url": "https://dashboard.openfinancebrasil.org.br/api/api-requests",
     "segment": "of",
     "category": "openfinance",
-    "last_collected_at": "2026-12-30T19:21:06+00:00"
+    "last_collected_at": "2026-12-31T17:05:06+00:00"
    },
    "obs": [
     {
@@ -899,7 +899,7 @@
      "estabilidade": 82.8,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 33,
+    "dias_sem_atualizar": 34,
     "ultima_ref": "2026-11-27",
     "n_obs": 29,
     "n_revisoes": 1
@@ -917,7 +917,7 @@
     "url": "https://dashboard.openfinancebrasil.org.br/api/api-requests",
     "segment": "of",
     "category": "openfinance",
-    "last_collected_at": "2026-12-30T19:21:09+00:00"
+    "last_collected_at": "2026-12-31T17:05:09+00:00"
    },
    "obs": [
     {
@@ -1066,7 +1066,7 @@
      "estabilidade": 100.0,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 12,
+    "dias_sem_atualizar": 13,
     "ultima_ref": "2026-12-18",
     "n_obs": 34,
     "n_revisoes": 0
@@ -1084,7 +1084,7 @@
     "url": "https://dashboard.openfinancebrasil.org.br/api/api-requests",
     "segment": "of",
     "category": "openfinance",
-    "last_collected_at": "2026-12-30T19:21:12+00:00"
+    "last_collected_at": "2026-12-31T17:05:12+00:00"
    },
    "obs": [
     {
@@ -1213,7 +1213,7 @@
      "estabilidade": 100.0,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 33,
+    "dias_sem_atualizar": 34,
     "ultima_ref": "2026-11-27",
     "n_obs": 29,
     "n_revisoes": 0

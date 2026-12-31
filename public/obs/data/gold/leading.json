@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T19:52:38+00:00",
+ "gerado_em": "2026-12-31T17:40:34+00:00",
  "versao_metodologica": "v1.0 (MVP Fase 1)",
  "principio": "Nenhum indicador isolado determina a conclusão. Coincidente ≠ antecedente ≠ contexto ≠ associação. 'Antecedente candidato' aqui NÃO é validação plena — a promoção usa o protocolo da aba Protocolo e regimes.",
  "sintese": {
@@ -3826,23 +3826,23 @@
    },
    {
     "p": "202607",
-    "v": -11.571
+    "v": -11.557
    },
    {
     "p": "202608",
-    "v": -15.319
+    "v": -15.305
    },
    {
     "p": "202609",
-    "v": -14.958
+    "v": -14.944
    },
    {
     "p": "202610",
-    "v": -25.224
+    "v": -25.211
    },
    {
     "p": "202611",
-    "v": -34.653
+    "v": -34.64
    }
   ]
  },

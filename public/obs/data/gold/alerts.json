@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T19:52:14+00:00",
+ "gerado_em": "2026-12-31T17:40:16+00:00",
  "alertas": [
   {
    "id": "inad_pf_level",
@@ -109,7 +109,7 @@
      "v": 6.26
     }
    ],
-   "disparos_anteriores": 47,
+   "disparos_anteriores": 48,
    "recorrente": true
   },
   {
@@ -220,23 +220,44 @@
      "v": 28.92
     }
    ],
-   "disparos_anteriores": 113,
+   "disparos_anteriores": 114,
    "recorrente": true
   },
   {
    "id": "stale_data",
    "nivel": "informativo",
-   "titulo": "36 séries mensais além do limiar de atualidade (100 dias desde a referência)",
-   "explicacao": "Defasagem conta a partir da data de referência (inclui o atraso normal de publicação da fonte). Mais defasadas: Convolações de RJ em falência (mov. 202) — agregado TJSP,TJRJ,TJMG,TJRS,TJPR,TJSC,TJBA,TJGO (243 dias); Extinções de processos de RJ (mov. 456) — agregado TJSP,TJRJ,TJMG,TJRS,TJPR,TJSC,TJBA,TJGO (243 dias); Falências ajuizadas — TJMG (novos processos/mês) (151 dias). Ausência de dado novo NÃO foi interpretada como zero.",
+   "titulo": "15 séries mensais além do limiar de atualidade (100 dias desde a referência)",
+   "explicacao": "Defasagem conta a partir da data de referência (inclui o atraso normal de publicação da fonte). Mais defasadas: Convolações de RJ em falência (mov. 202) — agregado TJSP,TJRJ,TJMG,TJRS,TJPR,TJSC,TJBA,TJGO (244 dias); Extinções de processos de RJ (mov. 456) — agregado TJSP,TJRJ,TJMG,TJRS,TJPR,TJSC,TJBA,TJGO (244 dias); Falências ajuizadas — TJMG (novos processos/mês) (152 dias). Ausência de dado novo NÃO foi interpretada como zero.",
    "serie": "*",
-   "valor": 36,
+   "valor": 15,
    "limiar": 100,
    "fonte": "múltiplas",
-   "disparos_anteriores": 63,
+   "disparos_anteriores": 64,
    "recorrente": true
   }
  ],
  "historico": [
+  {
+   "run_at": "2026-12-31T17:40:16+00:00",
+   "alert_id": "inad_pf_level",
+   "nivel": "relevante",
+   "titulo": "Inadimplência PF acima de 6%",
+   "valor": 6.26
+  },
+  {
+   "run_at": "2026-12-31T17:40:16+00:00",
+   "alert_id": "comprometimento_high",
+   "nivel": "atencao",
+   "titulo": "Comprometimento de renda acima de 28%",
+   "valor": 28.92
+  },
+  {
+   "run_at": "2026-12-31T17:40:16+00:00",
+   "alert_id": "stale_data",
+   "nivel": "informativo",
+   "titulo": "15 séries mensais além do limiar de atualidade (100 dias desde a referência)",
+   "valor": 15.0
+  },
   {
    "run_at": "2026-12-30T19:52:14+00:00",
    "alert_id": "inad_pf_level",
@@ -771,27 +792,6 @@
   },
   {
    "run_at": "2026-12-05T19:17:51+00:00",
-   "alert_id": "comprometimento_high",
-   "nivel": "atencao",
-   "titulo": "Comprometimento de renda acima de 28%",
-   "valor": 29.02
-  },
-  {
-   "run_at": "2026-12-05T19:17:51+00:00",
-   "alert_id": "stale_data",
-   "nivel": "informativo",
-   "titulo": "5 séries mensais além do limiar de atualidade (100 dias desde a referência)",
-   "valor": 5.0
-  },
-  {
-   "run_at": "2026-12-04T19:24:58+00:00",
-   "alert_id": "inad_pf_level",
-   "nivel": "relevante",
-   "titulo": "Inadimplência PF acima de 6%",
-   "valor": 6.13
-  },
-  {
-   "run_at": "2026-12-04T19:24:58+00:00",
    "alert_id": "comprometimento_high",
    "nivel": "atencao",
    "titulo": "Comprometimento de renda acima de 28%",

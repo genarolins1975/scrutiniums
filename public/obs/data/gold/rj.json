@@ -17,7 +17,7 @@
      "url": "https://api-publica.datajud.cnj.jus.br",
      "segment": "pj",
      "category": "recuperacao_judicial",
-     "last_collected_at": "2026-12-30T19:47:11+00:00"
+     "last_collected_at": "2026-12-31T17:35:12+00:00"
     },
     "qualidade": {
      "score": 50.4,
@@ -28,7 +28,7 @@
       "estabilidade": 0.0,
       "transparencia": 100.0
      },
-     "dias_sem_atualizar": 90,
+     "dias_sem_atualizar": 91,
      "ultima_ref": "2026-10-01",
      "n_obs": 94,
      "n_revisoes": 638
@@ -767,7 +767,7 @@
        "estabilidade": 0.0,
        "transparencia": 100.0
       },
-      "dias_sem_atualizar": 120,
+      "dias_sem_atualizar": 121,
       "ultima_ref": "2026-09-01",
       "n_obs": 93,
       "n_revisoes": 188
@@ -1171,7 +1171,7 @@
        "estabilidade": 0.0,
        "transparencia": 100.0
       },
-      "dias_sem_atualizar": 120,
+      "dias_sem_atualizar": 121,
       "ultima_ref": "2026-09-01",
       "n_obs": 93,
       "n_revisoes": 366
@@ -1575,7 +1575,7 @@
        "estabilidade": 19.4,
        "transparencia": 100.0
       },
-      "dias_sem_atualizar": 120,
+      "dias_sem_atualizar": 121,
       "ultima_ref": "2026-09-01",
       "n_obs": 93,
       "n_revisoes": 15
@@ -1979,7 +1979,7 @@
        "estabilidade": 19.4,
        "transparencia": 100.0
       },
-      "dias_sem_atualizar": 120,
+      "dias_sem_atualizar": 121,
       "ultima_ref": "2026-09-01",
       "n_obs": 93,
       "n_revisoes": 15
@@ -2383,7 +2383,7 @@
        "estabilidade": 0.0,
        "transparencia": 100.0
       },
-      "dias_sem_atualizar": 120,
+      "dias_sem_atualizar": 121,
       "ultima_ref": "2026-09-01",
       "n_obs": 93,
       "n_revisoes": 28
@@ -2787,7 +2787,7 @@
        "estabilidade": 68.1,
        "transparencia": 100.0
       },
-      "dias_sem_atualizar": 90,
+      "dias_sem_atualizar": 91,
       "ultima_ref": "2026-10-01",
       "n_obs": 94,
       "n_revisoes": 6
@@ -3195,7 +3195,7 @@
        "estabilidade": 89.4,
        "transparencia": 100.0
       },
-      "dias_sem_atualizar": 90,
+      "dias_sem_atualizar": 91,
       "ultima_ref": "2026-10-01",
       "n_obs": 94,
       "n_revisoes": 2
@@ -3603,7 +3603,7 @@
        "estabilidade": 30.1,
        "transparencia": 100.0
       },
-      "dias_sem_atualizar": 120,
+      "dias_sem_atualizar": 121,
       "ultima_ref": "2026-09-01",
       "n_obs": 93,
       "n_revisoes": 13
@@ -4270,7 +4270,7 @@
      "url": "https://api-publica.datajud.cnj.jus.br",
      "segment": "pj",
      "category": "recuperacao_judicial",
-     "last_collected_at": "2026-12-30T19:47:11+00:00"
+     "last_collected_at": "2026-12-31T17:35:12+00:00"
     },
     "qualidade": {
      "score": 50.4,
@@ -4281,7 +4281,7 @@
       "estabilidade": 0.0,
       "transparencia": 100.0
      },
-     "dias_sem_atualizar": 90,
+     "dias_sem_atualizar": 91,
      "ultima_ref": "2026-10-01",
      "n_obs": 94,
      "n_revisoes": 713
@@ -5020,7 +5020,7 @@
        "estabilidade": 0.0,
        "transparencia": 100.0
       },
-      "dias_sem_atualizar": 151,
+      "dias_sem_atualizar": 152,
       "ultima_ref": "2026-08-01",
       "n_obs": 92,
       "n_revisoes": 188
@@ -5420,7 +5420,7 @@
        "estabilidade": 0.0,
        "transparencia": 100.0
       },
-      "dias_sem_atualizar": 151,
+      "dias_sem_atualizar": 152,
       "ultima_ref": "2026-08-01",
       "n_obs": 92,
       "n_revisoes": 394
@@ -5820,7 +5820,7 @@
        "estabilidade": 29.3,
        "transparencia": 100.0
       },
-      "dias_sem_atualizar": 151,
+      "dias_sem_atualizar": 152,
       "ultima_ref": "2026-08-01",
       "n_obs": 92,
       "n_revisoes": 13
@@ -6220,7 +6220,7 @@
        "estabilidade": 8.6,
        "transparencia": 100.0
       },
-      "dias_sem_atualizar": 120,
+      "dias_sem_atualizar": 121,
       "ultima_ref": "2026-09-01",
       "n_obs": 93,
       "n_revisoes": 17
@@ -6624,7 +6624,7 @@
        "estabilidade": 8.6,
        "transparencia": 100.0
       },
-      "dias_sem_atualizar": 120,
+      "dias_sem_atualizar": 121,
       "ultima_ref": "2026-09-01",
       "n_obs": 93,
       "n_revisoes": 17
@@ -7028,7 +7028,7 @@
        "estabilidade": 62.4,
        "transparencia": 100.0
       },
-      "dias_sem_atualizar": 120,
+      "dias_sem_atualizar": 121,
       "ultima_ref": "2026-09-01",
       "n_obs": 93,
       "n_revisoes": 7
@@ -7432,7 +7432,7 @@
        "estabilidade": 89.4,
        "transparencia": 100.0
       },
-      "dias_sem_atualizar": 90,
+      "dias_sem_atualizar": 91,
       "ultima_ref": "2026-10-01",
       "n_obs": 94,
       "n_revisoes": 2
@@ -7840,7 +7840,7 @@
        "estabilidade": 57.0,
        "transparencia": 100.0
       },
-      "dias_sem_atualizar": 120,
+      "dias_sem_atualizar": 121,
       "ultima_ref": "2026-09-01",
       "n_obs": 93,
       "n_revisoes": 8
@@ -8530,7 +8530,7 @@
      "estabilidade": 100.0,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 243,
+    "dias_sem_atualizar": 244,
     "ultima_ref": "2026-05-01",
     "n_obs": 89,
     "n_revisoes": 0
@@ -9221,7 +9221,7 @@
      "estabilidade": 100.0,
      "transparencia": 100.0
     },
-    "dias_sem_atualizar": 243,
+    "dias_sem_atualizar": 244,
     "ultima_ref": "2026-05-01",
     "n_obs": 89,
     "n_revisoes": 0

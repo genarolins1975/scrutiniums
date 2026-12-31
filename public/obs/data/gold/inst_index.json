@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T19:52:31+00:00",
+ "gerado_em": "2026-12-31T17:40:29+00:00",
  "paginas": 1462,
  "anomes": "202609",
  "instituicoes": [
@@ -1165,8 +1165,8 @@
   },
   {
    "cod": "18727053",
-   "nome": "Pagar.Me Instituicao De Pagamento S.A",
-   "razao": "PAGAR.ME INSTITUICAO DE PAGAMENTO S.A",
+   "nome": "Pagar.Me S.A.",
+   "razao": "PAGAR.ME S.A.",
    "sr": "S3",
    "ativo_brl": 9202106150.63,
    "piloto": false,
