@@ -104,7 +104,7 @@ export type LinhaAtualidade = {
   ultimo: string | null;
   /** O período ainda não terminou na data da publicação (mês ou ano em curso). */
   emCurso: boolean;
-  /** Último mês com dado, quando o período de referência é um ano em curso e o módulo de origem publica o mês ("jun/2026"). */
+  /** Último mês com dado, quando o período de referência é um ano (em curso ou já encerrado no calendário) e o módulo de origem publica o mês ("jun/2026"). */
   ultimoMes: string | null;
   /** O que o mês é ("último mês nacional completo"). */
   ultimoMesRotulo: string | null;
@@ -143,8 +143,9 @@ export function linhasAtualidade(
       const ultimo = periodo ?? vigencia;
       const emCurso = Boolean(a?.periodo_parcial) || Boolean(fim && hoje && fim > hoje);
       const refino = refinos[fc.id];
-      // o mês só vale para o ano em curso que a publicação já mostra: "jun/2026" refina "2026", e nada mais
-      const mes = emCurso && refino && ultimo && /^\d{4}$/.test(ultimo) && refino.periodo.endsWith(`${idioma === "en" ? " " : "/"}${ultimo}`) ? refino : null;
+      // o mês só vale para o ano que a publicação já mostra: "jun/2026" refina "2026", e nada mais. Vale também depois de 31/12: o
+      // ano acabou no calendário, mas o arquivo anual continua com meses por chegar, e "2026" sozinho diria que ele está completo
+      const mes = refino && ultimo && /^\d{4}$/.test(ultimo) && refino.periodo.endsWith(`${idioma === "en" ? " " : "/"}${ultimo}`) ? refino : null;
       const cadencia = a?.cadencia ?? null;
       const publicado = c?.capturas?.ultima_publicacao_fonte?.slice(0, 10) ?? null;
       const tolerancia = cadencia ? pub?.regras?.sla?.[cadencia]?.tolerancia_dias : null;
@@ -178,6 +179,13 @@ export function linhasAtualidade(
 export function refinosDePeriodo(qualidade: { disponivel?: boolean; ultimo_mes_completo?: string | null } | null, idioma: Idioma = idiomaEnergia()): Record<string, RefinoDePeriodo> {
   const mes = qualidade && qualidade.disponivel === true ? periodoLegivel(qualidade.ultimo_mes_completo, idioma) : null;
   return mes ? { "aneel_qualidade/aneel_continuidade": { periodo: mes, rotulo: tx("último mês nacional completo", "latest complete national month", idioma) } } : {};
+}
+
+/** O que acompanha o último mês de um arquivo anual: o que o mês é e se o ano do arquivo ainda corre. */
+export function notaDoMesNoArquivoAnual(l: Pick<LinhaAtualidade, "ultimoMesRotulo" | "ultimo" | "emCurso">, idioma: Idioma = idiomaEnergia()): string {
+  return l.emCurso
+    ? tx(`${l.ultimoMesRotulo}; o arquivo é anual, e ${l.ultimo} está em curso`, `${l.ultimoMesRotulo}; the file is annual, and ${l.ultimo} is in progress`, idioma)
+    : tx(`${l.ultimoMesRotulo}; o arquivo é o anual de ${l.ultimo}`, `${l.ultimoMesRotulo}; the file is the annual one for ${l.ultimo}`, idioma);
 }
 
 /** Em que palavras o período em curso se diz: o ano, o mês ou, no grão que não se reconhece, o período. */

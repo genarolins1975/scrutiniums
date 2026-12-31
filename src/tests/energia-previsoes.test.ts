@@ -896,6 +896,25 @@ describe.skipIf(!gold.disponivel)("páginas renderizadas no servidor", () => {
     }
   });
 
+  /** Trechos em que o valor retido aparece: todos, ou só os apresentados como desempenho quando o valor também é de previsão publicada. */
+  const vazamentos = (c: string, r: string, publicos: ReadonlySet<string>): string[] => {
+    const t = c.replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, "\u00a0");
+    const achados: string[] = [];
+    for (let i = t.indexOf(r); i >= 0; i = t.indexOf(r, i + 1)) achados.push(t.slice(Math.max(0, i - 80), i + r.length));
+    if (!achados.length && c.includes(r)) achados.push(r); // em atributo
+    return publicos.has(r) ? achados.filter((x) => /\bMAE\b|\berros?\b|\bganhos?\b|\bcobertura\b/i.test(x)) : achados;
+  };
+
+  it("a busca por desempenho retido acusa o vazamento e aceita só a coincidência com previsão publicada", () => {
+    const v = "R$\u00a0128,84";
+    const faixa = `<p>Faixa P10 a P90: R$\u00a057,31/MWh a ${v}/MWh.</p>`;
+    expect(vazamentos(faixa, v, new Set([v]))).toEqual([]);
+    expect(vazamentos(faixa, v, new Set())).toHaveLength(1);
+    expect(vazamentos(`<p>MAE do B0: <b>${v}</b></p>`, v, new Set([v]))).toHaveLength(1);
+    expect(vazamentos(`<p>Erro absoluto médio de ${v}</p>`, v, new Set([v]))).toHaveLength(1);
+    expect(vazamentos(`<p aria-label="${v}"></p>`, v, new Set())).toHaveLength(1);
+  });
+
   it("nenhuma página leva número de desempenho retido (conferido contra os resultados internos, quando existem)", () => {
     if (G.desempenho.publicado) return;
     const caminho = join(raiz, "data", "energia", "previsoes", "validacao_interna", "previsoes_desempenho_interno.json");
@@ -911,9 +930,14 @@ describe.skipIf(!gold.disponivel)("páginas renderizadas no servidor", () => {
       for (const v of [l.mae, l.ganho_vs_b0]) if (typeof v === "number") retidos.add(`R$\u00a0${br2(v)}`);
       if (typeof l.cobertura_p10_p90 === "number") retidos.add(`${(l.cobertura_p10_p90 * 100).toLocaleString("pt-BR", { minimumFractionDigits: 1, maximumFractionDigits: 1 })}%`);
     }
+    // Um valor retido pode coincidir, ao centavo, com uma previsão pública: em 31/12/2026 o P90 da primeira semana do SE/CO era R$ 128,84,
+    // igual a um erro médio retido, e a gold do dia ficou presa. O valor que é de previsão publicada pode aparecer, mas nunca apresentado
+    // como desempenho; qualquer outro valor retido continua proibido na página inteira.
+    const publicos = new Set<string>();
+    for (const x of celulasGold) for (const v of [x.previsao, x.quantis?.p10, x.quantis?.p90]) if (typeof v === "number") publicos.add(`R$\u00a0${br2(v)}`);
     for (const h of [prev, mods, ...Object.values(fichas)]) {
       const c = conteudo(h);
-      for (const r of Array.from(retidos)) expect(c, r).not.toContain(r);
+      for (const r of Array.from(retidos)) expect(vazamentos(c, r, publicos), r).toEqual([]);
       // nenhum MAE, ganho ou cobertura escritos como número na página
       expect(c).not.toMatch(/MAE (do|de) [^<]{0,40}R\$\u00a0\d/);
     }

@@ -451,15 +451,19 @@ describe("conciliações: contagens que pareciam divergir, explicadas no ponto d
   const horario = csv("public/energia/series/pld_cmo_horario.csv");
   const limitesDia = csv("public/energia/series/pld_limites_diario.csv");
 
-  it("(2) horas entre os limites em 2026 no Sudeste/Centro-Oeste: 'página de limites' contra 'CMO e formação', a diferença é o DESSEM publicado", () => {
+  it("(2) horas entre os limites no ano mais recente, no Sudeste/Centro-Oeste: 'página de limites' contra 'CMO e formação', a diferença é o DESSEM publicado", () => {
     const pisoTeto = new Map<string, [number, number]>();
     for (const r of limitesDia) if (r.sm === "SE") pisoTeto.set(r.data, [Number(r.pld_min), Number(r.pld_max_horario)]);
+    // o ano mais recente da série, parcial até a hora de 31/12 chegar (a gold de 31/12/2026 fechou o ano e o texto deixou de dizer "parcial")
+    const ultima = horario[horario.length - 1].data_hora_local;
+    const ano = ultima.slice(0, 4);
+    const parcial = ultima.slice(5, 10) !== "12-31";
     let todas = 0;
     let comCmo = 0;
     let horasAno = 0;
     let horasComCmo = 0;
     for (const r of horario) {
-      if (!r.data_hora_local.startsWith("2026")) continue;
+      if (!r.data_hora_local.startsWith(ano)) continue;
       const [piso, teto] = pisoTeto.get(r.data_hora_local.slice(0, 10))!;
       const p = Number(r.PLD_SE);
       const entre = Math.abs(p - piso) > 0.005 && Math.abs(p - teto) > 0.005;
@@ -468,11 +472,15 @@ describe("conciliações: contagens que pareciam divergir, explicadas no ponto d
       if (entre) todas++;
       if (entre && r.CMO_SE !== "") comCmo++;
     }
-    expect(todas).not.toBe(comCmo);
-    // a nota da página de CMO traz os dois números e a razão, e a página de limites mostra o primeiro
-    const nota = `Na página de limites, 2026 (ano parcial) tem ${br(todas, 0)} horas entre os limites do Sudeste/Centro-Oeste; aqui são ${br(comCmo, 0)}, porque entram só as horas com o CMO do DESSEM publicado (${br(horasComCmo, 0)} das ${br(horasAno, 0)} horas do ano).`;
-    expect(html.cmo).toContain(esc(nota));
     expect(html.limites).toContain(br(todas, 0));
+    if (todas === comCmo || comCmo === 0) {
+      // sem diferença a explicar (início do ano, com o DESSEM de todas as horas): sem nota
+      expect(html.cmo).not.toContain("Na página de limites, ");
+      return;
+    }
+    // a nota da página de CMO traz os dois números e a razão, e a página de limites mostra o primeiro
+    const nota = `Na página de limites, ${ano}${parcial ? " (ano parcial)" : ""} tem ${br(todas, 0)} horas entre os limites do Sudeste/Centro-Oeste; aqui são ${br(comCmo, 0)}, porque entram só as horas com o CMO do DESSEM publicado (${br(horasComCmo, 0)} das ${br(horasAno, 0)} horas do ano).`;
+    expect(html.cmo).toContain(esc(nota));
     // a resposta completa continua com o número daqui
     expect(html.cmo).toContain(`nas ${br(comCmo, 0)} horas com o PLD entre os limites`);
   });
