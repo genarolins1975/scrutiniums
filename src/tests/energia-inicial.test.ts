@@ -32,7 +32,7 @@ import {
   type SinalDisponivel,
   type SinalHome,
 } from "@/lib/energia/home-sinais";
-import { linhasAtualidade, periodoLegivel, refinosDePeriodo } from "@/lib/energia/home";
+import { linhasAtualidade, notaDoMesNoArquivoAnual, periodoLegivel, refinosDePeriodo } from "@/lib/energia/home";
 import { num, pct as pctFmt, reais } from "@/lib/energia/formato";
 import { SIGLAS } from "@/lib/energia/siglas";
 import { lerCsv } from "@/lib/energia/qualidade";
@@ -1034,18 +1034,25 @@ describe("a página renderizada: siglas, mapa no celular, atualidade e busca", (
     const pub = gold<PublicacaoAtualidade & { disponivel?: boolean }>("publicacao.json");
     const linhas = linhasAtualidade(pub, new Set(DATASETS_INTEGRADOS.map((d) => d.slug)), refinosDePeriodo(QUALIDADE));
     const q = linhas.find((l) => l.tema === "Qualidade")!;
-    expect(q.ultimoMes).toBe(periodoLegivel(QUALIDADE.ultimo_mes_completo));
-    expect(t).toContain(`${q.ultimoMes} último mês nacional completo; o arquivo é anual, e ${q.ultimo} está em curso`);
+    // o mês refina o ano do arquivo enquanto os dois são do mesmo ano, com o ano em curso ou já encerrado no calendário (de 31/12 até a
+    // fonte abrir o arquivo do ano seguinte); quando o arquivo já traz o ano novo e o mês é do anterior, fica só o ano
+    const mesmoAno = QUALIDADE.ultimo_mes_completo!.slice(0, 4) === q.ultimo;
+    expect(q.ultimoMes).toBe(mesmoAno ? periodoLegivel(QUALIDADE.ultimo_mes_completo) : null);
+    if (mesmoAno) expect(t).toContain(`${q.ultimoMes} ${notaDoMesNoArquivoAnual(q)}`);
+    else expect(t).toContain(`${q.ultimo} ano em curso`);
     expect(t).toContain(`pela publicação do arquivo, em ${q.publicadoEm}`);
     expect(t).toContain("pelo último período");
     // a regra, com o exemplo vindo da própria linha e as tolerâncias da publicação
     expect(f).toContain('data-nota-atualidade="regra"');
     expect(t).toContain("Como a situação é medida.");
-    expect(t).toContain(`em Qualidade, o arquivo foi publicado em ${q.publicadoEm} e o último mês nacional completo é ${q.ultimoMes}`);
+    if (mesmoAno && q.codigoSituacao === "EM DIA") expect(t).toContain(`em Qualidade, o arquivo foi publicado em ${q.publicadoEm} e o último mês nacional completo é ${q.ultimoMes}`);
     expect(t).toContain(`mensal, ${pub.regras!.sla!.mensal!.tolerancia_dias} dias`);
-    // o ano em curso sem mês conhecido (Regulação) continua dito como em curso, sem mês inventado
-    expect(linhas.find((l) => l.tema === "Regulação")).toMatchObject({ ultimo: "2026", ultimoMes: null, emCurso: true });
-    expect(t).toContain("ano em curso");
+    // o ano sem mês conhecido (Regulação) nunca ganha mês inventado, e só é dito em curso enquanto corre na data da publicação
+    const reg = linhas.find((l) => l.tema === "Regulação")!;
+    expect(reg.ultimo).toMatch(/^\d{4}$/);
+    expect(reg.ultimoMes).toBeNull();
+    expect(reg.emCurso).toBe(`${reg.ultimo}-12-31` > pub.referencia.hoje);
+    if (reg.emCurso) expect(t).toContain("ano em curso");
     // a fonte atrasada tem forma própria (losango com moldura), as demais não
     const atrasadas = linhas.filter((l) => l.atrasado).length;
     expect(atrasadas).toBeGreaterThan(0);

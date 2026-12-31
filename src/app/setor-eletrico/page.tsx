@@ -39,6 +39,7 @@ import {
   indiceBusca,
   linhasAtualidade,
   nomeDoPeriodoEmCurso,
+  notaDoMesNoArquivoAnual,
   periodoLegivel,
   refinosDePeriodo,
   regraDeAtualidade,
@@ -1783,7 +1784,7 @@ export default function MapaDoObservatorio() {
                     <p className="mt-1 text-carvao-muted">
                       {tx("Último período:", "Latest period:")} <span className="text-carvao">{l.ultimoMes ?? l.ultimo ?? tx("sem período nesta publicação", "no period in this publication")}</span>
                       {l.ultimoMes
-                        ? tx(` (${l.ultimoMesRotulo}; o arquivo é anual, e ${l.ultimo} está em curso)`, ` (${l.ultimoMesRotulo}; the file is annual, and ${l.ultimo} is in progress)`)
+                        ? ` (${notaDoMesNoArquivoAnual(l)})`
                         : l.emCurso
                           ? ` (${nomeDoPeriodoEmCurso(l.ultimo)})`
                           : ""}
@@ -1834,14 +1835,7 @@ export default function MapaDoObservatorio() {
                           {l.ultimoMes ?? l.ultimo ?? <span className="text-mineral">{tx("sem período nesta publicação", "no period in this publication")}</span>}
                           {l.ultimoMes ? (
                             <span className="block text-xs text-mineral">
-                              {tx(
-                                <>
-                                  {l.ultimoMesRotulo}; o arquivo é anual, e {l.ultimo} está em curso
-                                </>,
-                                <>
-                                  {l.ultimoMesRotulo}; the file is annual, and {l.ultimo} is in progress
-                                </>,
-                              )}
+                              {notaDoMesNoArquivoAnual(l)}
                             </span>
                           ) : (
                             l.emCurso && <span className="block text-xs text-mineral">{nomeDoPeriodoEmCurso(l.ultimo)}</span>

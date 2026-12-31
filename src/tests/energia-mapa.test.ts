@@ -12,6 +12,7 @@ import {
   linhasAtualidade,
   marcaDoGrupo,
   nomeDoPeriodoEmCurso,
+  notaDoMesNoArquivoAnual,
   periodoLegivel,
   refinosDePeriodo,
   regraDeAtualidade,
@@ -574,7 +575,21 @@ describe("atualidade das fontes (P003)", () => {
     const linhas = linhasAtualidade(pub, new Set(), refinos);
     const q = linhas.find((l) => l.tema === "Qualidade")!;
     expect(q).toMatchObject({ ultimo: "2026", ultimoMes: "jun/2026", ultimoMesRotulo: "último mês nacional completo", situacao: "em dia", base: "publicacao", publicadoEm: "05/09/2026" });
-    // o mês só refina o mesmo ano e só o período em curso: nunca troca um período por outro
+    expect(notaDoMesNoArquivoAnual(q)).toBe("último mês nacional completo; o arquivo é anual, e 2026 está em curso");
+    // virada do ano (publicação de 31/12/2026, que reteve a gold do dia): a gold deixa de marcar o período como parcial, o arquivo segue
+    // parado em jun/2026 e o mês continua à vista, sem dizer que o ano está em curso
+    for (const hoje of ["2026-12-31", "2027-01-01", "2027-02-15"]) {
+      const virada: PublicacaoAtualidade = {
+        ...pub,
+        referencia: { hoje },
+        conjuntos: pub.conjuntos.map((c) => ({ ...c, atualidade: { ...c.atualidade!, periodo_parcial: undefined } })),
+      };
+      const v = linhasAtualidade(virada, new Set(), refinos).find((l) => l.tema === "Qualidade")!;
+      expect(v, hoje).toMatchObject({ ultimo: "2026", emCurso: false, ultimoMes: "jun/2026" });
+      expect(notaDoMesNoArquivoAnual(v), hoje).toBe("último mês nacional completo; o arquivo é o anual de 2026");
+      expect(regraDeAtualidade([v]).comMesAtras, hoje).toHaveLength(1);
+    }
+    // o mês só refina o mesmo ano: nunca troca um período por outro
     expect(linhasAtualidade(pub, new Set(), { "aneel_qualidade/aneel_continuidade": { periodo: "jun/2025", rotulo: "x" } }).find((l) => l.tema === "Qualidade")!.ultimoMes).toBeNull();
     expect(linhasAtualidade(pub, new Set(), { "energia/ccee_pld_horario": { periodo: "jun/2026", rotulo: "x" } }).find((l) => l.rotulo.startsWith("PLD horário"))!.ultimoMes).toBeNull();
     // módulo indisponível ou sem mês: nenhum refino
@@ -592,12 +607,20 @@ describe("atualidade das fontes (P003)", () => {
     expect(nomeDoPeriodoEmCurso("2026")).toBe("ano em curso");
     expect(nomeDoPeriodoEmCurso("set/2026")).toBe("mês em curso");
     expect(nomeDoPeriodoEmCurso("28/09/2026")).toBe("período em curso");
-    // na publicação real: DEC e FEC mostram jun/2026 (o último mês nacional completo da gold), e Regulação segue no ano em curso, sem mês
+    // na publicação real: DEC e FEC mostram o último mês nacional completo da gold quando ele é do ano do arquivo, e Regulação fica só no
+    // ano, em curso ou não conforme a data da publicação
     const real = JSON.parse(ler("public/energia/gold/publicacao.json")) as PublicacaoAtualidade & { disponivel: boolean };
     const quali = JSON.parse(ler("public/energia/gold/qualidade.json")) as { disponivel: boolean; ultimo_mes_completo: string };
     const lr = linhasAtualidade(real, new Set(), refinosDePeriodo(quali));
-    expect(lr.find((l) => l.tema === "Qualidade")).toMatchObject({ ultimoMes: periodoLegivel(quali.ultimo_mes_completo), base: "publicacao", situacao: "em dia" });
-    expect(lr.find((l) => l.tema === "Regulação")).toMatchObject({ ultimo: "2026", emCurso: true, ultimoMes: null, base: "publicacao" });
+    expect(lr.find((l) => l.tema === "Qualidade")).toMatchObject({
+      ultimoMes: quali.ultimo_mes_completo.slice(0, 4) === lr.find((l) => l.tema === "Qualidade")!.ultimo ? periodoLegivel(quali.ultimo_mes_completo) : null,
+      base: "publicacao",
+      situacao: "em dia",
+    });
+    const reg = lr.find((l) => l.tema === "Regulação")!;
+    expect(reg).toMatchObject({ ultimoMes: null, base: "publicacao" });
+    expect(reg.ultimo).toMatch(/^\d{4}$/);
+    expect(reg.emCurso).toBe(`${reg.ultimo}-12-31` > real.referencia.hoje);
     expect(lr.find((l) => l.tema === "Perdas")).toMatchObject({ base: "periodo", emCurso: false });
   });
 
