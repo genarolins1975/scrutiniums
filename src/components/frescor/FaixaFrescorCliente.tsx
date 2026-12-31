@@ -45,6 +45,7 @@ const TEXTOS = {
   pt: {
     rotulo: "Atualização dos dados",
     atualizadoEm: "Atualizado em",
+    atualizadoEntre: "Atualizado entre",
     referencia: "Referência",
     cadencia: "Cadência",
     naoInformada: "data não informada",
@@ -60,6 +61,7 @@ const TEXTOS = {
   en: {
     rotulo: "Data updates",
     atualizadoEm: "Updated on",
+    atualizadoEntre: "Updated between",
     referencia: "Reference",
     cadencia: "Frequency",
     naoInformada: "date not reported",
@@ -101,6 +103,22 @@ function Situacao({ s, idioma, prefixo }: { s: SituacaoDominio; idioma: Idioma; 
   );
 }
 
+/** Data da publicação; com parte retida, a mais antiga e a mais recente, para a data velha não valer pela página inteira. */
+function Atualizado({ d, s, idioma }: { d: DadosFrescor; s: SituacaoDominio | null; idioma: Idioma }) {
+  const t = TEXTOS[idioma];
+  const antiga = dataPublicacao(d.publicadoEm, idioma);
+  const recente = s?.estado === "retida" ? dataPublicacao(d.parteMaisRecente, idioma) : null;
+  return antiga && recente && recente !== antiga ? (
+    <>
+      <span className="text-mineral">{t.atualizadoEntre}</span> <span className="tabular-nums text-carvao">{`${antiga} ${idioma === "en" ? "and" : "e"} ${recente}`}</span>
+    </>
+  ) : (
+    <>
+      <span className="text-mineral">{t.atualizadoEm}</span> <span className="tabular-nums text-carvao">{antiga ?? t.naoInformada}</span>
+    </>
+  );
+}
+
 /** Os quatro campos de um domínio: data, referência, cadência e situação. */
 function Campos({ d, s, idioma }: { d: DadosFrescor; s: SituacaoDominio | null; idioma: Idioma }) {
   const t = TEXTOS[idioma];
@@ -109,7 +127,7 @@ function Campos({ d, s, idioma }: { d: DadosFrescor; s: SituacaoDominio | null; 
   return (
     <>
       <span data-frescor-campo="atualizado">
-        <span className="text-mineral">{t.atualizadoEm}</span> <span className="tabular-nums text-carvao">{dataPublicacao(d.publicadoEm, idioma) ?? t.naoInformada}</span>
+        <Atualizado d={d} s={s} idioma={idioma} />
       </span>
       <span data-frescor-campo="referencia">
         <span className="text-mineral">{t.referencia}</span>{" "}
@@ -211,7 +229,7 @@ export function ConteudoFaixaFrescor({ dados, variante, idioma = "pt", conteiner
             <span className="text-carvao">{x.rotulo}</span>
             {situacoes[0] && situacoes[0].estado !== "em-dia" && (
               <span>
-                <span className="text-mineral">{t.atualizadoEm}</span> <span className="tabular-nums text-carvao">{dataPublicacao(d.publicadoEm, idioma) ?? t.naoInformada}</span>
+                <Atualizado d={d} s={situacoes[0]} idioma={idioma} />
               </span>
             )}
             <span>

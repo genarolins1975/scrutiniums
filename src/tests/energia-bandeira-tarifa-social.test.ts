@@ -86,7 +86,8 @@ describe("bandeira do mês corrente", () => {
   it("mês corrente ausente: declarado, com a última registrada e o mês dela, sem repetir o anterior como vigente", () => {
     const s = situacaoBandeira(OUTUBRO, "2026-11");
     expect(s.estado).toBe("mes_ausente");
-    expect(bandeiraUsada(s)?.mes).toBe("2026-10");
+    // a estimativa não aplica a bandeira de outro mês: em dezembro de 2026 a conta somava a amarela de setembro com a verde em vigor
+    expect(bandeiraUsada(s)).toBeNull();
     expect(fraseBandeira(s, "pt")).toBe("A bandeira de nov/2026 não está no arquivo da ANEEL lido pelo observatório; a última registrada é a de out/2026 (verde).");
     expect(fraseBandeira(s, "en")).toBe("The tariff flag for Nov 2026 is not in the ANEEL file read by the observatory; the latest recorded is the one for Oct 2026 (green).");
     expect(rotuloBandeira(s, "pt")).not.toContain("corrente (");
@@ -163,6 +164,8 @@ describe.skipIf(!conta?.disponivel || !geradaComOsCampos(conta))("bandeira na go
     expect(html).toContain('data-bandeira-estado="mes_ausente"');
     expect(html).not.toContain('data-bandeira-estado="corrente"');
     expect(html).toContain("não está no arquivo da ANEEL lido pelo observatório; a última registrada é a de");
+    // e a estimativa padrão do simulador sai sem ela
+    expect(html).toContain("sem a bandeira do mês");
   });
 });
 

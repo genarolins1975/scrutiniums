@@ -484,6 +484,11 @@ jobs:
                 echo "::error::a retenção não pôde crescer; tudo retido"
                 exit 1
               fi
+              # só testes que não retêm reprovaram sobre a publicação recomposta: ela segue como está
+              ESTAVEL=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1])).get('estavel', False))" "$RUNNER_TEMP/energia-retida/energia-retencao.json")
+              if [ "$ESTAVEL" = "True" ]; then
+                break
+              fi
             done
           fi
           echo "modo=$MODO" >> "$GITHUB_OUTPUT"

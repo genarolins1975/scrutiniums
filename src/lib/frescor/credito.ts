@@ -15,6 +15,24 @@ import limiares from "./limiares.json";
 
 export const LIMITE_ATRASO_DIAS: number = limiares.cadencias.diaria.limite;
 
+/** Grupo da publicação cujos números cada fonte data nas páginas de apresentação do Crédito. */
+const GRUPO_DA_FONTE = { sgs: "pulse", scr: "panorama", ifdata: "instituicoes", b3: "market" } as const;
+
+/**
+ * Data-base de cada fonte, lida do grupo que mostra os números dela. O `vintages` do topo do meta.json congela quando há grupo
+ * retido (de 18/10 a 29/12/2026 dizia ago/2026 com séries de nov/2026 no ar); só vale para meta sem grupos.
+ */
+export function vintagesDoCredito(
+  meta: { vintages?: Record<string, string>; grupos?: Record<string, { vintages?: Record<string, string> } | undefined> } | null | undefined,
+): Record<string, string> {
+  const saida: Record<string, string> = {};
+  for (const [fonte, grupo] of Object.entries(GRUPO_DA_FONTE)) {
+    const v = meta?.grupos?.[grupo]?.vintages?.[fonte] ?? meta?.vintages?.[fonte];
+    if (v) saida[fonte] = v;
+  }
+  return saida;
+}
+
 /** O que o sistema garante, em uma frase. Usada no selo e nas páginas que prometem atualização. */
 export const PROMESSA_ATUALIZACAO =
   "Coleta diária. Cada publicação só vai ao ar depois de aprovada nos testes de conteúdo; " +

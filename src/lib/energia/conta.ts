@@ -1016,7 +1016,7 @@ export function respostaSimulacao(
   const b = bandeira === null ? "" : minuscula(bandeiraNoIdioma(bandeira, idioma));
   const band =
     bandeira === null
-      ? tx(", sem a bandeira, cujo adicional não está publicado para o mês", ", without the tariff flag, whose surcharge is not published for the month")
+      ? tx(", sem a bandeira do mês, que não está no arquivo lido", ", without the month's tariff flag, which is not in the file read")
       : r.bandeira > 0
         ? tx(`, dos quais ${reais(r.bandeira)} de bandeira ${b} sobre ${num(r.kwh_bandeira, 0)} kWh`, `, of which ${reais(r.bandeira)} from the ${b} tariff flag on ${num(r.kwh_bandeira, 0)} kWh`)
         : tx(`, sem acréscimo de bandeira (${b})`, `, with no tariff flag surcharge (${b})`);
